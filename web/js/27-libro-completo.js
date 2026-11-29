@@ -159,12 +159,51 @@ function setPerSubVista(v){
   if($("#vista-per"))$("#vista-per").hidden=v!=="per";
   if($("#vista-casas"))$("#vista-casas").hidden=v!=="cas";
   if($("#vista-simbolos"))$("#vista-simbolos").hidden=v!=="sim";
+  if($("#vista-otros"))$("#vista-otros").hidden=v!=="otros";
   $("#sub-per")?.setAttribute("aria-selected",String(v==="per"));
   $("#sub-cas")?.setAttribute("aria-selected",String(v==="cas"));
   $("#sub-sim")?.setAttribute("aria-selected",String(v==="sim"));
+  $("#sub-otros")?.setAttribute("aria-selected",String(v==="otros"));
   if(v==="per")drawFaces();
   if(v==="cas")renderCasas();
   if(v==="sim")renderSimbolos();
+  if(v==="otros")renderOtrosPersonajes();
+}
+
+function renderOtrosPersonajes(){
+  const list=$("#otros-lista");
+  const query=normTxt($("#otros-q").value).trim();
+  const records=Object.entries(LINAJE.referencias).filter(([,r])=>r.fuera_de_corte);
+  const visible=records.filter(([,r])=>!query||normTxt([r.nombre,...(r.variantes||[]),r.origen,r.nota].join(" ")).includes(query));
+  visible.sort((a,b)=>a[1].nombre.localeCompare(b[1].nombre,"es"));
+  $("#otros-count").textContent=`${visible.length} de ${records.length} personajes`;
+  list.replaceChildren(...visible.map(([id,r])=>el("button",{type:"button",class:"kin otro-personaje",onclick:()=>openFichaOtro(id)},
+    el("strong",{},r.nombre),r.origen?el("small",{},r.origen):null)));
+  if(!visible.length)list.append(el("p",{class:"note"},query?"Nadie coincide con la búsqueda.":"Aún no hay otros personajes registrados."));
+}
+
+function openFichaOtro(id){
+  const record=LINAJE.referencias[id];
+  if(!record?.fuera_de_corte)return;
+  fichaIr(()=>{
+    const f=$("#ficha"), dl=el("dl");
+    dlPair(dl,"También citado como",record.variantes?.join(", "));
+    dlPair(dl,"Origen",record.origen);
+    dlPair(dl,"Nacimiento",record.nacimiento);
+    dlPair(dl,"Fallecimiento",record.muerte);
+    dlPair(dl,"Confianza histórica",record.conf);
+    f.replaceChildren(fichaNavBar(),el("span",{class:"label"},"Otros personajes"),el("h2",{},record.nombre));
+    if(dl.childElementCount)f.append(dl);
+    if(record.nota)f.append(el("p",{},record.nota));
+    const [father,mother]=parentsOf(id);
+    const family=[father?kin(father,"Padre"):null,mother?kin(mother,"Madre"):null,...childrenOf(id).map(child=>kin(child,"Hijo/a"))].filter(Boolean);
+    if(family.length)f.append(el("span",{class:"label"},"Familia"),el("div",{class:"kgrid"},...family));
+    const sources=(record.fuentes||[]).filter(({url})=>/^https:\/\//i.test(url));
+    if(sources.length)f.append(el("span",{class:"label"},"Fuentes"),el("ul",{class:"ficha-list"},...sources.map(({url,nombre})=>
+      el("li",{},el("a",{href:url,target:"_blank",rel:"noopener noreferrer"},nombre)))));
+    f.hidden=false;
+    f.querySelector(".x")?.focus();
+  });
 }
 
 /* ---------- Filtros y vista de Casas ---------- */
@@ -568,6 +607,8 @@ function renderFichaPersonaje5Tabs(c,container){
 $("#sub-per")?.addEventListener("click",()=>setPerSubVista("per"));
 $("#sub-cas")?.addEventListener("click",()=>setPerSubVista("cas"));
 $("#sub-sim")?.addEventListener("click",()=>setPerSubVista("sim"));
+$("#sub-otros")?.addEventListener("click",()=>setPerSubVista("otros"));
+$("#otros-q")?.addEventListener("input",renderOtrosPersonajes);
 $("#b-guia-hab")?.addEventListener("click",()=>abrirGuiaHab("erudicion"));
 $("#guia-close")?.addEventListener("click",cerrarGuiaHab);
 $("#guia-modal")?.addEventListener("click",e=>{if(e.target.id==="guia-modal")cerrarGuiaHab()});

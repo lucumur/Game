@@ -303,6 +303,77 @@
    "nota": "Duquesa de Rohan por derecho propio, princesa de Léon",
    "conf": "confirmado",
    "fuente": "https://patrimoines-archives.morbihan.fr/fileadmin/Archives/actualites/Fonds_d_archives/IR/FRAD056_00000027H.pdf"
+  },
+  "walter-lawless-luttrell": {
+   "nombre": "Walter Lawless",
+   "variantes": ["Gualtero Laules"],
+   "origen": "Kilkenny, Irlanda",
+   "nota": "De Talbot’s Inch, cerca de Kilkenny. John O’Hart lo identifica como capitán de Luttrell’s Horse en el ejército irlandés de Jacobo II.",
+   "conf": "confirmado",
+   "fuera_de_corte": true,
+   "fuentes": [
+    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="},
+    {"nombre": "John O’Hart, Irish Pedigrees, linaje Lawless", "url": "https://www.libraryireland.com/Pedigrees2/lawless.php"},
+    {"nombre": "Dictionary of Irish Biography, Patrick Lawless", "url": "https://www.dib.ie/node/20411"}
+   ]
+  },
+  "anne-bryan-jenkinstown": {
+   "nombre": "Anne Bryan",
+   "variantes": ["Ana Briaon", "Ana Briaen"],
+   "origen": "Jenkinstown, Irlanda",
+   "nota": "Vecina de Kilkenny con Walter Lawless, su marido, según el expediente de Alcántara de su hijo Patricio.",
+   "conf": "confirmado",
+   "fuera_de_corte": true,
+   "fuentes": [
+    {"nombre": "Expedientes de Alcántara de Patricio y Thomas Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="}
+   ]
+  },
+  "richard-lawless-confederacion": {
+   "nombre": "Richard Lawless",
+   "variantes": ["Ricardo Laules"],
+   "origen": "Kilkenny, Irlanda",
+   "muerte": "1670",
+   "nota": "Procurador del Consejo Supremo de la Confederación Católica Irlandesa.",
+   "conf": "confirmado",
+   "fuera_de_corte": true,
+   "fuentes": [
+    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="},
+    {"nombre": "Dictionary of Irish Biography, Patrick Lawless", "url": "https://www.dib.ie/node/20411"}
+   ]
+  },
+  "margaret-denn-grenan": {
+   "nombre": "Margaret Denn",
+   "variantes": ["Margarita Denn"],
+   "origen": "Talbot’s Inch, Irlanda",
+   "nota": "De la familia Denn de Grenan según O’Hart. El expediente de Alcántara registra su nacimiento en Talbot’s Inch y su vecindad en Kilkenny.",
+   "conf": "confirmado",
+   "fuera_de_corte": true,
+   "fuentes": [
+    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="},
+    {"nombre": "John O’Hart, Irish Pedigrees, linaje Lawless", "url": "https://www.libraryireland.com/Pedigrees2/lawless.php"}
+   ]
+  },
+  "john-bryan-jenkinstown": {
+   "nombre": "John Bryan",
+   "variantes": ["Juan de Briaen"],
+   "origen": "Jenkinstown, Irlanda",
+   "nota": "Natural y vecino de Jenkinstown según el expediente de Alcántara de su nieto Patricio Laules.",
+   "conf": "confirmado",
+   "fuera_de_corte": true,
+   "fuentes": [
+    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="}
+   ]
+  },
+  "anne-staines-kilkenny": {
+   "nombre": "Anne Staines",
+   "variantes": ["Ana Staines"],
+   "origen": "Kilkenny, Irlanda",
+   "nota": "Natural de Kilkenny y vecina de Jenkinstown según el expediente de Alcántara de su nieto Patricio Laules.",
+   "conf": "confirmado",
+   "fuera_de_corte": true,
+   "fuentes": [
+    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="}
+   ]
   }
  },
  "padres": {
@@ -513,6 +584,18 @@
   "anne-julie-rohan-chabot": [
    "henri-chabot",
    "marguerite-rohan"
+  ],
+  "patricio-laules": [
+   "walter-lawless-luttrell",
+   "anne-bryan-jenkinstown"
+  ],
+  "walter-lawless-luttrell": [
+   "richard-lawless-confederacion",
+   "margaret-denn-grenan"
+  ],
+  "anne-bryan-jenkinstown": [
+   "john-bryan-jenkinstown",
+   "anne-staines-kilkenny"
   ]
  },
  "consortes": [

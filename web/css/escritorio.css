@@ -570,6 +570,9 @@ button.kin:hover{border-color:var(--gilt)}
 
 /* ---------- Libro de caras unificado (Casas, Símbolos, 5 pestañas en ficha) ---------- */
 .per-subbar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.otros-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.otro-personaje{padding:10px 12px;font-size:.94rem}
+.otro-personaje small{margin-top:3px}
 .ficha-nav{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .ficha-nav .x{margin-left:auto}
 .ficha-tabs{display:flex;flex-wrap:wrap;gap:4px;margin-block:2px;overflow:visible;min-width:0;border-bottom:1px solid var(--line)}

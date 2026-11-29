@@ -2,17 +2,21 @@
 function who(id){
   if(!id)return null;
   const c=PERSONAJES.find(x=>x.id===id); if(c)return {id,nombre:c.nombre,nac:c.nacimiento.slice(0,4),muerte:null,canon:c,nota:c.titulo};
-  const r=LINAJE.referencias[id]; return r?{id,nombre:r.nombre,nac:r.nacimiento,muerte:r.muerte,canon:null,nota:r.nota}:null;
+  const r=LINAJE.referencias[id]; return r?{id,nombre:r.nombre,nac:r.nacimiento,muerte:r.muerte,fueraDeCorte:r.fuera_de_corte,nota:r.nota}:null;
 }
 const parentsOf=id=>LINAJE.padres[id]||[null,null];
 const byBirth=(a,b)=>(who(a)?.nac||"").localeCompare(who(b)?.nac||"");
+const childrenOf=id=>Object.keys(LINAJE.padres).filter(child=>LINAJE.padres[child].includes(id)).sort(byBirth);
 function kin(id,role,extra){
   const w=who(id);
   if(!w)return el("span",{class:"kin empty"},role,el("small",{},"Desconocido"));
-  const yrs=w.muerte?`${w.nac}–${w.muerte} †`:`n. ${w.nac}`;
-  const kids=[role?el("small",{},role):"",w.nombre,el("small",{},yrs+(extra?" · "+extra:""))];
-  return w.canon?el("button",{class:"kin"+(w.muerte?" dead":""),onclick:()=>openFicha(w.canon),title:w.nota},...kids)
-               :el("span",{class:"kin"+(w.muerte?" dead":""),title:w.nota},...kids);
+  const years=w.nac&&w.muerte?`${w.nac}–${w.muerte} †`:w.muerte?`† ${w.muerte}`:w.nac?`n. ${w.nac}`:"";
+  const detail=[years,extra].filter(Boolean).join(" · ");
+  const content=[role?el("small",{},role):null,w.nombre,detail?el("small",{},detail):null];
+  const attrs={class:"kin"+(w.muerte?" dead":""),title:w.nota};
+  if(w.canon)return el("button",{...attrs,type:"button",onclick:()=>openFicha(w.canon)},...content);
+  if(w.fueraDeCorte)return el("button",{...attrs,type:"button",onclick:()=>openFichaOtro(w.id)},...content);
+  return el("span",attrs,...content);
 }
 function familyBlock(id){
   const [f,m]=parentsOf(id);
@@ -28,7 +32,7 @@ function familyBlock(id){
   group("Consortes",cons.map(c=>kin(c.a===id?c.b:c.a,c.estado==="vigente"||c.estado==="prometidos"?(c.estado==="prometidos"?"Prometida/o":"Consorte"):"Consorte anterior",EST[c.estado].replace("{d}",c.desde).replace("{h}",c.hasta||""))));
   const sibs=Object.entries(LINAJE.padres).filter(([k,v])=>k!==id&&((f&&v[0]===f)||(m&&v[1]===m))).map(([k,v])=>[k,v[0]===f&&v[1]===m]);
   group("Hermanos",sibs.sort((a,b)=>byBirth(a[0],b[0])).map(([k,full])=>kin(k,"",full?"":"medio hermano")));
-  group("Hijos",Object.entries(LINAJE.padres).filter(([k,v])=>v.includes(id)).map(([k])=>k).sort(byBirth).map(k=>kin(k)));
+  group("Hijos",childrenOf(id).map(k=>kin(k)));
   group("Relaciones conocidas",LINAJE.especiales.filter(e=>e.de===id).map(e=>kin(e.a,e.tipo)));
   return out;
 }
