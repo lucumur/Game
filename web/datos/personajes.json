@@ -450,7 +450,8 @@
       "ministro",
       "cortesano",
       "versalles",
-      "orden-san-luis"
+      "orden-san-luis",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -1446,7 +1447,8 @@
       "casa-rey",
       "gobernador",
       "versalles",
-      "orden-san-luis"
+      "orden-san-luis",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -1906,7 +1908,8 @@
       "principe-sangre",
       "ministro",
       "cortesano",
-      "versalles"
+      "versalles",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -2660,7 +2663,8 @@
     "simbolos": [
       "principe-sangre",
       "cortesano",
-      "versalles"
+      "versalles",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -2821,7 +2825,8 @@
     "simbolos": [
       "legitimado",
       "cortesano",
-      "ile-de-france"
+      "ile-de-france",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -3129,7 +3134,8 @@
       "legitimado",
       "gobernador",
       "cortesano",
-      "versalles"
+      "versalles",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -3615,7 +3621,8 @@
       "par",
       "mariscal",
       "parisino",
-      "orden-san-luis"
+      "orden-san-luis",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -4948,7 +4955,8 @@
       "cardenal",
       "principe-extranjero",
       "casa-rey",
-      "versalles"
+      "versalles",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -5988,7 +5996,8 @@
     "simbolos": [
       "rey",
       "principe-sangre",
-      "extranjero"
+      "extranjero",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -9222,7 +9231,8 @@
       "cardenal",
       "duque",
       "par",
-      "parisino"
+      "parisino",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -10046,7 +10056,7 @@
     "casa": "Beauvau",
     "estatus_familia": "Alta Nobleza de Espada / Arzobispo-Primado",
     "titulo": "Arzobispo y Primado de Narbona",
-    "titulo_nob": "Arzobispo y Primado de Narbona, Presidente Nato de los Estados Generales del Languedoc, Comendador del Espíritu Santo",
+    "titulo_nob": "Arzobispo y Primado de Narbona, Presidente Nato de los Estados Generales del Languedoc, Comendador del Espíritu Santo desde el 3 de junio de 1724",
     "puesto": "Arzobispo de Narbona · Presidente de los Estados de Languedoc",
     "cargo": "Arzobispo de Narbona · Presidente de los Estados de Languedoc",
     "padre": "Jacques de Beauvau, marqués du Rivau",
@@ -12845,7 +12855,8 @@
       "militar",
       "ministro",
       "parisino",
-      "orden-san-luis"
+      "orden-san-luis",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -14523,7 +14534,7 @@
     "titulo": "Marqués du Châtel",
     "titulo_nob": "Marqués du Châtel (tierras adquiridas en Bretaña)",
     "puesto": "Gran financiero de Francia (antiguo concesionario de Luisiana; futuro fermier général en 1726)",
-    "cargo": "Financiero de la corte y gran tesorero honorario del Espíritu Santo (hasta 1724)",
+    "cargo": "Financiero de la corte y gran tesorero de la Orden del Espíritu Santo",
     "padre": "Antoine Crozat (mercader capitoul de Toulouse)",
     "madre": "Catherine de Saporta",
     "lugar_familia": "Hermano mayor de Pierre Crozat (p102); padre del futuro marqués de Thugny y de la condesa d'Évreux",
@@ -14563,7 +14574,8 @@
     "simbolos": [
       "financiero",
       "marques-conde",
-      "parisino"
+      "parisino",
+      "orden-espiritu-santo"
     ],
     "apelaciones": [
       {
@@ -15066,7 +15078,10 @@
       "epee",
       "service"
     ],
-    "hitos": "Ex embajador en Londres tras Utrecht; en junio de 1722 ejerce como Primer Gentilhombre de la Cámara hasta su muerte en abril de 1723 [confirmado]"
+    "hitos": "Ex embajador en Londres tras Utrecht; en junio de 1722 ejerce como Primer Gentilhombre de la Cámara hasta su muerte en abril de 1723 [confirmado]",
+    "simbolos": [
+      "orden-espiritu-santo"
+    ]
   },
   {
     "id": "p151",
@@ -15147,7 +15162,10 @@
       "epee",
       "service"
     ],
-    "hitos": "Dirige la Petite Écurie desde 1692; coleccionista célebre de grabados y oficial de caballería [confirmado]"
+    "hitos": "Dirige la Petite Écurie desde 1692; coleccionista célebre de grabados y oficial de caballería [confirmado]",
+    "simbolos": [
+      "orden-espiritu-santo"
+    ]
   },
   {
     "id": "p154",
