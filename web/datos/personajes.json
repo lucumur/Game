@@ -449,7 +449,8 @@
       "principe-sangre",
       "ministro",
       "cortesano",
-      "versalles"
+      "versalles",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -1444,7 +1445,8 @@
       "mariscal",
       "casa-rey",
       "gobernador",
-      "versalles"
+      "versalles",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -3612,7 +3614,8 @@
       "duque",
       "par",
       "mariscal",
-      "parisino"
+      "parisino",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -4206,7 +4209,8 @@
       "noble-toga",
       "ministro",
       "cortesano",
-      "versalles"
+      "versalles",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -7483,7 +7487,8 @@
       "principe-extranjero",
       "duque",
       "par",
-      "parisino"
+      "parisino",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -7987,7 +7992,8 @@
       "gobernador",
       "militar",
       "casa-rey",
-      "parisino"
+      "parisino",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -12838,7 +12844,8 @@
       "mariscal",
       "militar",
       "ministro",
-      "parisino"
+      "parisino",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -12928,7 +12935,8 @@
       "duque",
       "par",
       "mariscal",
-      "parisino"
+      "parisino",
+      "orden-san-luis"
     ],
     "apelaciones": [
       {
@@ -14842,7 +14850,10 @@
     "rangos": [
       "robe"
     ],
-    "hitos": "Ex embajador en La Haya; nombrado Secretario de Estado de la Marina en marzo de 1722 y luego de Asuntos Exteriores en 1723 [confirmado]"
+    "hitos": "Ex embajador en La Haya; nombrado Secretario de Estado de la Marina en marzo de 1722 y luego de Asuntos Exteriores en 1723 [confirmado]",
+    "simbolos": [
+      "orden-san-luis"
+    ]
   },
   {
     "id": "p143",
@@ -14867,7 +14878,10 @@
     "rangos": [
       "robe"
     ],
-    "hitos": "Asume en abril de 1722 la Tenencia General de Policía de París (hasta enero de 1724); futuro Secretario de Estado de la Guerra [confirmado]"
+    "hitos": "Asume en abril de 1722 la Tenencia General de Policía de París (hasta enero de 1724); futuro Secretario de Estado de la Guerra [confirmado]",
+    "simbolos": [
+      "orden-san-luis"
+    ]
   },
   {
     "id": "p144",
@@ -14967,7 +14981,10 @@
     "rangos": [
       "epee"
     ],
-    "hitos": "Manda el arma de dragones desde 1704; futuro Mariscal de Francia (1734) y Duque de Coigny (1747) [confirmado]"
+    "hitos": "Manda el arma de dragones desde 1704; futuro Mariscal de Francia (1734) y Duque de Coigny (1747) [confirmado]",
+    "simbolos": [
+      "orden-san-luis"
+    ]
   },
   {
     "id": "p148",
@@ -14992,7 +15009,10 @@
     "rangos": [
       "epee"
     ],
-    "hitos": "Sucesor técnico de la administración de fortificaciones desde 1715; futuro Mariscal de Francia en 1734 [confirmado]"
+    "hitos": "Sucesor técnico de la administración de fortificaciones desde 1715; futuro Mariscal de Francia en 1734 [confirmado]",
+    "simbolos": [
+      "orden-san-luis"
+    ]
   },
   {
     "id": "p149",
@@ -15205,7 +15225,10 @@
       "epee",
       "service"
     ],
-    "hitos": "Sobrino del célebre Charles de Batz-Castelmore; manda la 1.ª compañía de Mosqueteros de la Guardia desde 1716 [confirmado]"
+    "hitos": "Sobrino del célebre Charles de Batz-Castelmore; manda la 1.ª compañía de Mosqueteros de la Guardia desde 1716 [confirmado]",
+    "simbolos": [
+      "orden-san-luis"
+    ]
   },
   {
     "id": "p157",

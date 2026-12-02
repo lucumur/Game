@@ -694,6 +694,46 @@
     }
   },
   {
+    "id": "orden-san-luis",
+    "nombre": "Ordre de Saint-Louis",
+    "grupo": "Condecoraciones",
+    "desc": "Orden real y militar francesa fundada por Luis XIV en 1693.",
+    "svg": "<path d='M9 2h6l-3 7 7-3v6l-7-3 3 7H9l3-7-7 3V6l7 3-3-7z' transform='translate(0 3)'/><circle cx='12' cy='12' r='2'/>",
+    "ficha": {
+      "significado": "Luis XIV creó la orden para distinguir el servicio de los oficiales católicos. Tenía tres grados: chevalier, commandeur y grand’croix.",
+      "motivo": "Cruz de esmalte blanco con flores de lis doradas entre los brazos y san Luis en el medallón central.",
+      "color": {
+        "nombre": "Esmalte blanco, oro y cinta roja",
+        "muestra": "#a62829",
+        "texto": "Los caballeros llevaban la cruz en el ojal. Los comendadores la llevaban en banda y las grandes cruces añadían una placa."
+      },
+      "contexto": "En abril de 1719, el edicto dio título de grand’croix a tres grandes oficiales. Claude Le Blanc fue gran preboste y maestro de ceremonias, el conde de Morville fue secretario y registrador, y el conde d’Argenson asumió la cancillería en 1721.",
+      "confianza": "confirmado",
+      "fuentes": [
+        {
+          "nombre": "Musée de la Légion d’honneur · Fundación, grados e insignias",
+          "url": "https://www.legiondhonneur.fr/sites/default/files/ordre_de_saint-louis_institution_du_mcrite_militaire_mcdaillon_de_vctcrance.pdf"
+        },
+        {
+          "nombre": "Edicto de abril de 1719 · Grandes oficiales de la orden",
+          "url": "https://www.samlhoc.fr/phaleristique/ordres-chevalerie/ordre_saint_louis/#:~:text=un%20Grand%E2%80%99Croix%20Grand%20Pr%C3%A9v%C3%B4t"
+        },
+        {
+          "nombre": "J.-F.-L. d’Hozier · Repertorio de titulares y oficiales",
+          "url": "https://www.samlhoc.fr/phaleristique/ordres-chevalerie/ordre_saint_louis_titulaires/"
+        },
+        {
+          "nombre": "Brian Da Silva · Primera recepción de 1693 y nombramiento de Claude Le Blanc",
+          "url": "https://www.academia.edu/126840299/DA_SILVA_Brian_Lordre_de_Saint_Louis_R%C3%A9compenser_le_m%C3%A9rite_militaire_dans_la_France_dAncien_R%C3%A9gime_XVIIe_XVIIIe_si%C3%A8cles_"
+        },
+        {
+          "nombre": "Manuscrito de Vauban dedicado a Claude Le Blanc, ca. 1718 · Lote 86",
+          "url": "https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/cat-vent_alde06-03-2014-cat.pdf#page=157"
+        }
+      ]
+    }
+  },
+  {
     "id": "versalles",
     "nombre": "Versailles",
     "grupo": "Residencia",
