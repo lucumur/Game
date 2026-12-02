@@ -774,6 +774,38 @@
     }
   },
   {
+    "id": "orden-san-lazaro",
+    "nombre": "Ordre de Saint-Lazare",
+    "grupo": "Condecoraciones",
+    "desc": "Órdenes reales, militares y hospitalarias del Monte Carmelo y San Lázaro de Jerusalén.",
+    "svg": "<path d='M7 2l5 3 5-3-2 7 7-2-3 5 3 5-7-2 2 7-5-3-5 3 2-7-7 2 3-5-3-5 7 2z'/><circle cx='12' cy='12' r='2'/>",
+    "ficha": {
+      "significado": "Enrique IV reunió en 1608 la orden de Notre-Dame du Mont-Carmel con la de Saint-Lazare de Jérusalem, de origen hospitalario.",
+      "motivo": "Cruz de ocho puntas con flores de lis entre los brazos. Su medallón mostraba a la Virgen en una cara y a san Lázaro en la otra.",
+      "color": {
+        "nombre": "Amaranto, verde y oro",
+        "muestra": "#8c3b54",
+        "texto": "La cinta de 1722 era de color amaranto. La imagen del catálogo usa la cruz coronada y la cinta verde de las reformas del último tercio del siglo XVIII."
+      },
+      "contexto": "Luis de Orleans, entonces duque de Chartres e hijo del Regente, fue nombrado gran maestre en 1720 y recibido solemnemente en 1721. Ejercía esa dignidad en junio de 1722.",
+      "confianza": "confirmado",
+      "fuentes": [
+        {
+          "nombre": "Grande chancellerie de la Légion d’honneur · Unión de las órdenes e insignias",
+          "url": "https://www.legiondhonneur.fr/fr/la-france-frise"
+        },
+        {
+          "nombre": "Musée de la Légion d’honneur · La cruz, el lema y las reformas de la insignia",
+          "url": "https://www.legiondhonneur.fr/sites/default/files/ordres_rcunis_de_notre-dame_du_mont_carmel.pdf"
+        },
+        {
+          "nombre": "Société archéologique de l’Orléanais · Gran maestrazgo del duque de Chartres",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/M%C3%A9moires_de_la_Soci%C3%A9t%C3%A9_arch%C3%A9ologique_de_l%27Orl%C3%A9anais_%28IA_MemoiresDeLaSocieteArchOrleanais9%29.pdf#page=104"
+        }
+      ]
+    }
+  },
+  {
     "id": "versalles",
     "nombre": "Versailles",
     "grupo": "Residencia",
