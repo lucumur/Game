@@ -636,6 +636,11 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .ap-tag.vig{border-color:var(--gilt);color:var(--gilt)}
 .ap-tag.fut{border-style:dashed;color:var(--accent);border-color:var(--accent)}
 .ap-nota{font-size:.84rem;color:var(--muted);line-height:1.35}
+.corte-nom{font-weight:500}
+.corte-nom.vig{color:var(--gilt);font-weight:600}
+.corte-nom.fut{color:var(--muted)}
+.ap-tag.tipo{background:var(--chip);color:var(--ink)}
+.ap-fuente{font-size:.76rem;color:var(--muted);font-style:italic}
 #ficha .bar{display:flex;align-items:center;gap:8px;padding-top:4px;position:static;border:0;background:none}
 #ficha .bar i{display:block;height:6px;background:var(--accent);border-radius:3px;min-width:2px}
 #ficha .bar.elite i{background:var(--gilt)}

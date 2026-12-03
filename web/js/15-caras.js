@@ -68,7 +68,8 @@ function nombreLibroCardEl(c){
 }
 function drawFacesLibro(){
   const par=esPartida();
-  const q=($("#q")?.value||"").trim().toLowerCase(), fp=par?"":($("#f-pres")?.value||""), fc=par?"":($("#f-casa")?.value||"");
+  const norm=s=>typeof normTxt==="function"?normTxt(s):String(s||"").toLowerCase();
+  const q=norm($("#q")?.value||"").trim(), fp=par?"":($("#f-pres")?.value||""), fc=par?"":($("#f-casa")?.value||"");
   const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fs=par?"":($("#f-sim")?.value||"");
   modoCarasUI();
   const hNom=id=>typeof Heraldica!=="undefined"?Heraldica.nombre(id):"";
@@ -87,7 +88,12 @@ function drawFacesLibro(){
     &&(!fr||resDe(c).includes(fr))
     &&(!fs||(c.simbolos||[]).includes(fs))
     &&(!fc||(typeof Heraldica!=="undefined"&&Heraldica.coincideCasa(c,fc)))
-    &&(!q||[c.nombre,c.nombre_nac,(c.apodos||[]).join(" "),(c.apelaciones||[]).map(a=>a.texto).join(" "),c.titulo_nob,c.puesto,c.casa,hNom(c.casa_id),hNom(c.casa_materna_id),hNom(c.casa_alianza_id)].join(" ").toLowerCase().includes(q))
+    &&(!q||norm([
+      c.nombre,c.nombre_nac,(c.apodos||[]).join(" "),(c.apelaciones||[]).map(a=>a.texto).join(" "),
+      c.titulo_nob,c.puesto,c.casa,hNom(c.casa_id),hNom(c.casa_materna_id),hNom(c.casa_alianza_id),
+      ...(c.nombramientos||[]).map(x=>[x.nombre,x.tipo,x.nota,x.fecha,x.fuente].join(" ")),
+      ...(c.patrimonio||[]).map(x=>[x.nombre,x.tipo,x.nota,x.fecha,x.fuente].join(" "))
+    ].join(" ")).includes(q))
   );
   if(ord&&typeof ORD_KEY!=="undefined"&&ORD_KEY[ord]){
     const k=ORD_KEY[ord];

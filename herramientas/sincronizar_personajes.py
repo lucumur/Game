@@ -49,6 +49,10 @@ PATRONES_PLEBEYOS = {
     "grid_2x2_tricolor", "tres_bandas",
 }
 CONFIANZAS_CASA = {"confirmado", "probable", "por_verificar"}
+TIPOS_NOMBRAMIENTO = {"orden", "titulo_secundario", "cargo", "grado", "privilegio"}
+TIPOS_PATRIMONIO = {"tierra", "residencia", "renta", "bien"}
+ESTADOS_CORTE = {"vigente", "anterior", "futura"}
+CONFIANZAS_CORTE = {"confirmado", "probable", "dudoso"}
 CORRECCIONES_NOTAS = {
     "mariana-victoria",
     "noailles",
@@ -260,6 +264,29 @@ def validar(datos, canon_obj, pj00):
             errores.append(f"{pid} ({eid}): presencia 'reside' sin residencia en palacio/Versalles ({res!r})")
         if pv == "ausente" and ("residente_palacio" in res or "habitante_versalles" in res):
             errores.append(f"{pid} ({eid}): presencia 'ausente' con residencia en palacio/Versalles ({res!r})")
+
+        for campo, tipos_ok in (("nombramientos", TIPOS_NOMBRAMIENTO), ("patrimonio", TIPOS_PATRIMONIO)):
+            lista_corte = d.get(campo)
+            if lista_corte is None:
+                continue
+            if not isinstance(lista_corte, list):
+                errores.append(f"{pid} ({eid}): {campo} debe ser una lista")
+                continue
+            for idx, item in enumerate(lista_corte):
+                if not isinstance(item, dict):
+                    errores.append(f"{pid} ({eid}): {campo}[{idx}] debe ser un objeto")
+                    continue
+                if not str(item.get("nombre") or "").strip():
+                    errores.append(f"{pid} ({eid}): {campo}[{idx}] sin nombre")
+                tp = item.get("tipo")
+                if tp is not None and tp not in tipos_ok:
+                    errores.append(f"{pid} ({eid}): {campo}[{idx}] tipo inválido ({tp!r})")
+                est_c = item.get("estado")
+                if est_c not in ESTADOS_CORTE:
+                    errores.append(f"{pid} ({eid}): {campo}[{idx}] estado inválido ({est_c!r})")
+                conf_c = item.get("conf")
+                if conf_c not in CONFIANZAS_CORTE:
+                    errores.append(f"{pid} ({eid}): {campo}[{idx}] conf inválida ({conf_c!r})")
 
     canon_list = canon_obj.get("personajes", [])
     if len(canon_list) != len(datos):

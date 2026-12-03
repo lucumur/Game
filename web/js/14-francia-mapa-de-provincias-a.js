@@ -1057,6 +1057,12 @@ const ARMAS_SEDES = {
     "conf": "a",
     "fuente": "https://archives.yonne.fr/"
   },
+  "dioc-rouen": {
+    "denominacion": "Armas del Arzobispado de Ruan (Primado de Normandía)",
+    "blason": "De gules, una cruz arzobispal (doble) de oro puesta en banda y un báculo episcopal de plata puesto en barra, pasados en aspa. Documentado en lámina heráldica de la Bibliothèque Royale (BnF, fol. 12, con las armas de Ruan y del arzobispo Louis de La Vergne de Tressan).",
+    "conf": "a",
+    "fuente": "https://gallica.bnf.fr/"
+  },
   "dioc-tours": {
     "denominacion": "Armas del Cabildo catedralicio de Saint-Gatien de Tours",
     "blason": "De gules, una cruz patada de plata. Documentado en la heráldica monumental del cabildo metropolitano (claustro de la Psalette).",

@@ -481,6 +481,22 @@ function openFichaSimbolo(sid,reset=false){
 }
 
 /* ---------- Ficha de personaje unificada: 5 pestañas en Mundo ---------- */
+const NOMB_TIPO={orden:"Orden",titulo_secundario:"Título",cargo:"Cargo",grado:"Grado",privilegio:"Privilegio"};
+const PATR_TIPO={tierra:"Tierra",residencia:"Residencia",renta:"Renta",bien:"Bien"};
+function renderListaCorteEl(items,tipoMap){
+  const dl=el("dl",{});
+  items.forEach(x=>{
+    const line=el("div",{class:"ap-line"});
+    if(x.tipo)line.append(el("span",{class:"ap-tag tipo"},tipoMap[x.tipo]||x.tipo));
+    line.append(el("span",{class:"corte-nom"+(x.estado==="vigente"?" vig":x.estado==="futura"?" fut":"")},x.nombre));
+    if(x.estado==="vigente")line.append(el("span",{class:"ap-tag vig"},"1722"));
+    else if(x.estado==="anterior")line.append(el("span",{class:"ap-tag"},"anterior"));
+    else if(x.estado==="futura")line.append(el("span",{class:"ap-tag fut"},"futura"));
+    if(x.conf&&x.conf!=="confirmado")line.append(el("span",{class:"ap-tag conf",title:"Confianza histórica: "+x.conf},x.conf));
+    dlPair(dl,x.fecha||"—",el("div",{class:"ap-dd"},line,x.nota?el("div",{class:"ap-nota"},x.nota):null,x.fuente?el("div",{class:"ap-fuente"},"Fuente: "+x.fuente):null));
+  });
+  return dl;
+}
 function renderFichaPersonaje5Tabs(c,container){
   const TABS=[["resumen","Resumen"],["familia","Familia"],["corte","Corte"],["perfil","Perfil"],["notas","Notas"]];
   const bar=el("div",{class:"tabs ficha-tabs",role:"tablist","aria-label":"Secciones de la ficha"});
@@ -539,7 +555,10 @@ function renderFichaPersonaje5Tabs(c,container){
       const dl=el("dl",{});
       [["Presencia",PRES[c.presencia_versalles]||""],["Dónde vive",c.ubicacion],["En la corte",c.llegada_corte],["Estudios",c.educacion],["Vocación",c.vocacion],["Religión",c.religion],["Lengua",c.lengua],["Riqueza",c.riqueza!=null?c.riqueza+"/10":""],["Favor",c.favor!=null?String(c.favor):""],["Quiere",c.quiere],["Oculta",c.oculta],["1722–23",c.hitos]]
         .forEach(([k,v])=>dlPair(dl,k,v));
-      body.append(dl.childElementCount?dl:el("p",{class:"note"},"Sin datos cortesanos registrados."));
+      if(dl.childElementCount)body.append(dl);
+      if(c.nombramientos?.length)body.append(el("span",{class:"label"},"Nombramientos"),renderListaCorteEl(c.nombramientos,NOMB_TIPO));
+      if(c.patrimonio?.length)body.append(el("span",{class:"label"},"Patrimonio"),renderListaCorteEl(c.patrimonio,PATR_TIPO));
+      if(!body.childElementCount)body.append(el("p",{class:"note"},"Sin datos cortesanos registrados."));
       return;
     }
     if(t==="perfil"){
