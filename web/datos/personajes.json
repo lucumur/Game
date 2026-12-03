@@ -451,7 +451,8 @@
       "cortesano",
       "versalles",
       "orden-san-luis",
-      "orden-espiritu-santo"
+      "orden-espiritu-santo",
+      "toison-oro"
     ],
     "apelaciones": [
       {
@@ -3136,7 +3137,8 @@
       "gobernador",
       "cortesano",
       "versalles",
-      "orden-espiritu-santo"
+      "orden-espiritu-santo",
+      "toison-oro"
     ],
     "apelaciones": [
       {
@@ -3623,7 +3625,8 @@
       "mariscal",
       "parisino",
       "orden-san-luis",
-      "orden-espiritu-santo"
+      "orden-espiritu-santo",
+      "toison-oro"
     ],
     "apelaciones": [
       {
@@ -3782,7 +3785,8 @@
       "duque",
       "par",
       "cortesano",
-      "provinciano"
+      "provinciano",
+      "toison-oro"
     ],
     "apelaciones": [
       {
@@ -5998,7 +6002,8 @@
       "rey",
       "principe-sangre",
       "extranjero",
-      "orden-espiritu-santo"
+      "orden-espiritu-santo",
+      "toison-oro"
     ],
     "apelaciones": [
       {
@@ -11917,7 +11922,56 @@
     ],
     "casa_id": "lawless",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "nombramientos": [
+      {
+        "tipo": "orden",
+        "nombre": "Caballero de la Orden de Alcántara",
+        "fecha": "1708",
+        "estado": "vigente",
+        "nota": "Orden militar española; ingresado en marzo de 1708 siendo brigadier y subteniente de la 1.ª compañía de Guardias de Corps",
+        "conf": "confirmado",
+        "fuente": "Diccionario Biográfico Español (RAH); expediente de ingreso en Alcántara (1708)"
+      },
+      {
+        "tipo": "grado",
+        "nombre": "Teniente General de los Reales Ejércitos",
+        "fecha": "1719",
+        "estado": "vigente",
+        "nota": "Grado militar al servicio de Felipe V de España",
+        "conf": "confirmado",
+        "fuente": "Diccionario Biográfico Español (RAH)"
+      },
+      {
+        "tipo": "cargo",
+        "nombre": "Enviado extraordinario y plenipotenciario en Londres",
+        "fecha": "1713–1714",
+        "estado": "anterior",
+        "nota": "Misión diplomática de Felipe V en Gran Bretaña tras Utrecht",
+        "conf": "confirmado",
+        "fuente": "Diccionario Biográfico Español (RAH)"
+      },
+      {
+        "tipo": "cargo",
+        "nombre": "Capitán General del Reino de Mallorca",
+        "fecha": "1725–1739",
+        "estado": "futura",
+        "nota": "Gobernador y capitán general de Mallorca en dos mandatos tras la embajada de París, hasta su muerte en Palma",
+        "conf": "confirmado",
+        "fuente": "Diccionario Biográfico Español (RAH)"
+      }
+    ],
+    "patrimonio": [
+      {
+        "tipo": "renta",
+        "nombre": "Pensión sobre encomienda de Indias",
+        "fecha": "c. 1708",
+        "estado": "vigente",
+        "nota": "Concedida c. 1708 junto a su ingreso en Alcántara; vigencia exacta en 1722 por verificar",
+        "conf": "probable",
+        "fuente": "Estudios sobre la diáspora irlandesa al servicio de Felipe V (Dialnet)"
+      }
+    ]
   },
   {
     "id": "p105",
@@ -12857,7 +12911,8 @@
       "ministro",
       "parisino",
       "orden-san-luis",
-      "orden-espiritu-santo"
+      "orden-espiritu-santo",
+      "toison-oro"
     ],
     "apelaciones": [
       {
@@ -12948,7 +13003,8 @@
       "par",
       "mariscal",
       "parisino",
-      "orden-san-luis"
+      "orden-san-luis",
+      "toison-oro"
     ],
     "apelaciones": [
       {
@@ -14838,7 +14894,16 @@
     "rangos": [
       "robe"
     ],
-    "hitos": "Canciller de Francia desde 1717; apartado a sus tierras de Fresnes en febrero de 1722 por oponerse a Dubois, conservando la dignidad vitalicia [confirmado]"
+    "hitos": "Canciller de Francia desde 1717; apartado a sus tierras de Fresnes en febrero de 1722 por oponerse a Dubois, conservando la dignidad vitalicia [confirmado]",
+    "escritorio_id": "henri-francois-daguesseau",
+    "casa_id": "aguesseau",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-toga",
+      "ministro",
+      "ile-de-france"
+    ]
   },
   {
     "id": "p142",
@@ -14865,8 +14930,15 @@
     ],
     "hitos": "Ex embajador en La Haya; nombrado Secretario de Estado de la Marina en marzo de 1722 y luego de Asuntos Exteriores en 1723 [confirmado]",
     "simbolos": [
-      "orden-san-luis"
-    ]
+      "orden-san-luis",
+      "noble-toga",
+      "ministro",
+      "parisino"
+    ],
+    "escritorio_id": "charles-fleuriau-morville",
+    "casa_id": "fleuriau",
+    "casa_materna_id": null,
+    "casa_alianza_id": null
   },
   {
     "id": "p143",
@@ -14893,8 +14965,15 @@
     ],
     "hitos": "Asume en abril de 1722 la Tenencia General de Policía de París (hasta enero de 1724); futuro Secretario de Estado de la Guerra [confirmado]",
     "simbolos": [
-      "orden-san-luis"
-    ]
+      "orden-san-luis",
+      "noble-toga",
+      "marques-conde",
+      "parisino"
+    ],
+    "escritorio_id": "marc-pierre-dargenson",
+    "casa_id": "voyer-dargenson",
+    "casa_materna_id": null,
+    "casa_alianza_id": null
   },
   {
     "id": "p144",
@@ -14919,7 +14998,16 @@
     "rangos": [
       "robe"
     ],
-    "hitos": "Magistrado galicano clave como enlace entre la Corona y el Parlamento de París durante toda la Regencia y el reinado de Luis XV [confirmado]"
+    "hitos": "Magistrado galicano clave como enlace entre la Corona y el Parlamento de París durante toda la Regencia y el reinado de Luis XV [confirmado]",
+    "escritorio_id": "guillaume-joly-fleury",
+    "casa_id": "joly-fleury",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-toga",
+      "parlamentario",
+      "parisino"
+    ]
   },
   {
     "id": "p145",
@@ -14944,7 +15032,16 @@
     "rangos": [
       "robe"
     ],
-    "hitos": "Cabeza de la dinastía togada Nicolay al frente de la Cámara de Cuentas hasta 1734 [confirmado en cargo; fechas probables]"
+    "hitos": "Cabeza de la dinastía togada Nicolay al frente de la Cámara de Cuentas hasta 1734 [confirmado en cargo; fechas probables]",
+    "escritorio_id": "jean-aymar-nicolay",
+    "casa_id": "nicolay",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-toga",
+      "parlamentario",
+      "parisino"
+    ]
   },
   {
     "id": "p146",
@@ -14969,7 +15066,16 @@
     "rangos": [
       "robe"
     ],
-    "hitos": "Antiguo embajador en Constantinopla, Lisboa y La Haya; preboste de los mercaderes de París en 1720–1725 [confirmado en cargo; año 1644 probable]"
+    "hitos": "Antiguo embajador en Constantinopla, Lisboa y La Haya; preboste de los mercaderes de París en 1720–1725 [confirmado en cargo; año 1644 probable]",
+    "escritorio_id": "pierre-antoine-chateauneuf",
+    "casa_id": "castagnere-chateauneuf",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-toga",
+      "marques-conde",
+      "parisino"
+    ]
   },
   {
     "id": "p147",
@@ -14996,8 +15102,16 @@
     ],
     "hitos": "Manda el arma de dragones desde 1704; futuro Mariscal de Francia (1734) y Duque de Coigny (1747) [confirmado]",
     "simbolos": [
-      "orden-san-luis"
-    ]
+      "orden-san-luis",
+      "noble-espada",
+      "marques-conde",
+      "militar",
+      "parisino"
+    ],
+    "escritorio_id": "francois-franquetot-coigny",
+    "casa_id": "franquetot-coigny",
+    "casa_materna_id": null,
+    "casa_alianza_id": null
   },
   {
     "id": "p148",
@@ -15024,8 +15138,17 @@
     ],
     "hitos": "Sucesor técnico de la administración de fortificaciones desde 1715; futuro Mariscal de Francia en 1734 [confirmado]",
     "simbolos": [
-      "orden-san-luis"
-    ]
+      "orden-san-luis",
+      "noble-espada",
+      "marques-conde",
+      "militar",
+      "parisino",
+      "toison-oro"
+    ],
+    "escritorio_id": "claude-bidal-asfeld",
+    "casa_id": "bidal-asfeld",
+    "casa_materna_id": null,
+    "casa_alianza_id": null
   },
   {
     "id": "p149",
@@ -15051,7 +15174,17 @@
       "legitime",
       "epee"
     ],
-    "hitos": "Legitimado en 1706 por Luis XIV; General de las Galeras desde 1716 y Gran Prior de la Orden de Malta en Francia [confirmado]"
+    "hitos": "Legitimado en 1706 por Luis XIV; General de las Galeras desde 1716 y Gran Prior de la Orden de Malta en Francia [confirmado]",
+    "escritorio_id": "jean-philippe-dorleans",
+    "casa_id": "borbon-orleans",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "legitimado",
+      "noble-espada",
+      "militar",
+      "parisino"
+    ]
   },
   {
     "id": "p150",
@@ -15081,8 +15214,18 @@
     ],
     "hitos": "Ex embajador en Londres tras Utrecht; en junio de 1722 ejerce como Primer Gentilhombre de la Cámara hasta su muerte en abril de 1723 [confirmado]",
     "simbolos": [
-      "orden-espiritu-santo"
-    ]
+      "orden-espiritu-santo",
+      "duque",
+      "par",
+      "noble-espada",
+      "casa-rey",
+      "gobernador",
+      "versalles"
+    ],
+    "escritorio_id": "louis-daumont",
+    "casa_id": "aumont",
+    "casa_materna_id": null,
+    "casa_alianza_id": null
   },
   {
     "id": "p151",
@@ -15110,7 +15253,19 @@
       "epee",
       "service"
     ],
-    "hitos": "Acumula el cargo de Primer Gentilhombre de la Cámara con el gobierno militar de París desde 1704 [confirmado]"
+    "hitos": "Acumula el cargo de Primer Gentilhombre de la Cámara con el gobierno militar de París desde 1704 [confirmado]",
+    "escritorio_id": "francois-potier-gesvres",
+    "casa_id": "potier-gesvres",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "duque",
+      "par",
+      "noble-espada",
+      "casa-rey",
+      "gobernador",
+      "versalles"
+    ]
   },
   {
     "id": "p152",
@@ -15136,7 +15291,17 @@
       "epee",
       "service"
     ],
-    "hitos": "Dirige el servicio ordinario de la mesa real bajo el Gran Maestre de Francia hasta su muerte en noviembre de 1723 [confirmado]"
+    "hitos": "Dirige el servicio ordinario de la mesa real bajo el Gran Maestre de Francia hasta su muerte en noviembre de 1723 [confirmado]",
+    "escritorio_id": "louis-sanguin-livry",
+    "casa_id": "sanguin-livry",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-espada",
+      "marques-conde",
+      "casa-rey",
+      "versalles"
+    ]
   },
   {
     "id": "p153",
@@ -15165,8 +15330,16 @@
     ],
     "hitos": "Dirige la Petite Écurie desde 1692; coleccionista célebre de grabados y oficial de caballería [confirmado]",
     "simbolos": [
-      "orden-espiritu-santo"
-    ]
+      "orden-espiritu-santo",
+      "noble-espada",
+      "casa-rey",
+      "salon-letras",
+      "versalles"
+    ],
+    "escritorio_id": "jacques-louis-beringhen",
+    "casa_id": "beringhen",
+    "casa_materna_id": null,
+    "casa_alianza_id": null
   },
   {
     "id": "p154",
@@ -15192,7 +15365,17 @@
       "epee",
       "service"
     ],
-    "hitos": "Organiza las recepciones diplomáticas, lutos y el ceremonial de la consagración de Luis XV en Reims (octubre de 1722) [confirmado]"
+    "hitos": "Organiza las recepciones diplomáticas, lutos y el ceremonial de la consagración de Luis XV en Reims (octubre de 1722) [confirmado]",
+    "escritorio_id": "thomas-dreux-breze",
+    "casa_id": "dreux-breze",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-espada",
+      "marques-conde",
+      "casa-rey",
+      "versalles"
+    ]
   },
   {
     "id": "p155",
@@ -15218,7 +15401,17 @@
       "epee",
       "service"
     ],
-    "hitos": "Ejerce la jurisdicción policial y judicial sumaria sobre el recinto real de Versalles y la corte [confirmado]"
+    "hitos": "Ejerce la jurisdicción policial y judicial sumaria sobre el recinto real de Versalles y la corte [confirmado]",
+    "escritorio_id": "louis-bouchet-sourches",
+    "casa_id": "bouchet-sourches",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-espada",
+      "marques-conde",
+      "casa-rey",
+      "versalles"
+    ]
   },
   {
     "id": "p156",
@@ -15246,8 +15439,17 @@
     ],
     "hitos": "Sobrino del célebre Charles de Batz-Castelmore; manda la 1.ª compañía de Mosqueteros de la Guardia desde 1716 [confirmado]",
     "simbolos": [
-      "orden-san-luis"
-    ]
+      "orden-san-luis",
+      "noble-espada",
+      "marques-conde",
+      "militar",
+      "casa-rey",
+      "parisino"
+    ],
+    "escritorio_id": "joseph-montesquiou-dartagnan",
+    "casa_id": "montesquiou",
+    "casa_materna_id": null,
+    "casa_alianza_id": null
   },
   {
     "id": "p157",
@@ -15273,6 +15475,55 @@
       "epee",
       "service"
     ],
-    "hitos": "Oficial general al mando de la 2.ª compañía de Mosqueteros de la Guardia (Negros) desde 1716 [confirmado en cargo; año 1673 probable]"
+    "hitos": "Oficial general al mando de la 2.ª compañía de Mosqueteros de la Guardia (Negros) desde 1716 [confirmado en cargo; año 1673 probable]",
+    "escritorio_id": "philippe-montboissier-canillac",
+    "casa_id": "montboissier-canillac",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "simbolos": [
+      "noble-espada",
+      "militar",
+      "casa-rey",
+      "parisino"
+    ]
+  },
+  {
+    "id": "p158",
+    "escritorio_id": "jacques-louis-rouvroy-ruffec",
+    "orden": 158,
+    "nombre": "Jacques-Louis de Rouvroy de Saint-Simon",
+    "nombre_nac": "Jacques-Louis de Rouvroy",
+    "sexo": "M",
+    "anio": 1698,
+    "edad": "23",
+    "nacimiento": "29/07/1698",
+    "muerte": "16/07/1746",
+    "casa": "Rouvroy de Saint-Simon",
+    "casa_id": "rouvroy-saint-simon",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "Louis de Rouvroy, duque de Saint-Simon (p22)",
+    "madre": "Marie-Gabrielle de Durfort de Lorges",
+    "titulo_nob": "Duque de Ruffec / Vidame de Chartres",
+    "cargo": "Coronel de caballería; Caballero del Toisón de Oro",
+    "puesto": "Mestre de camp de cavalerie",
+    "faccion": "Orleans / Saint-Simon",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "epee"
+    ],
+    "simbolos": [
+      "duque",
+      "toison-oro",
+      "noble-espada",
+      "militar",
+      "cortesano",
+      "parisino"
+    ],
+    "hitos": "Hijo mayor del duque de Saint-Simon; nombrado caballero de la Orden del Toisón de Oro por Felipe V en febrero de 1722 tras la embajada de su padre en Madrid [confirmado]."
   }
 ]
