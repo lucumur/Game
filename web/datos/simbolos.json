@@ -152,6 +152,30 @@
     }
   },
   {
+    "id": "grande-espana",
+    "nombre": "Grand d’Espagne",
+    "grupo": "Dignidad",
+    "desc": "Grandeza de España, dignidad nobiliaria que daba el privilegio de cubrirse ante el rey de España.",
+    "svg": "<path d='M5 14c0-4 3-7 7-7s7 3 7 7H5z'/><path d='M3 14h18v2H3z'/><path d='M8 16v3h8v-3'/>",
+    "ficha": {
+      "significado": "Máxima dignidad nobiliaria de la monarquía española, equiparada en protocolo a los pares de Francia y ligada al privilegio de cubrirse ante el rey.",
+      "motivo": "El sombrero cubierto evoca la ceremonia de la cobertura ante el monarca español.",
+      "color": {
+        "nombre": "Oro y púrpura",
+        "muestra": "#6e2230",
+        "texto": "Color provisional del icono vectorial mientras se añade la imagen definitiva."
+      },
+      "contexto": "En 1722 varias casas francesas ostentaban la grandeza de primera clase concedida por Felipe V (Saint-Simon, Villars, Noailles, Estrées, Berwick, Saint-Aignan, Nevers).",
+      "confianza": "confirmado",
+      "fuentes": [
+        {
+          "nombre": "Saint-Simon · Mémoires (Lista de Grandes de España en 1722)",
+          "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_de_Saint-Simon"
+        }
+      ]
+    }
+  },
+  {
     "id": "marques-conde",
     "nombre": "Marquis / Comte",
     "grupo": "Dignidad",
@@ -827,6 +851,204 @@
           "url": "https://en.chateauversailles.fr/discover/history/key-dates/spain-and-versailles"
         }
       ]
+    }
+  },
+  {
+    "id": "orden-san-miguel",
+    "nombre": "Ordre de Saint-Michel",
+    "grupo": "Condecoraciones",
+    "desc": "Orden real francesa del cordón negro; en 1722 distingue el mérito civil, artístico, médico y financiero (titulares exclusivos).",
+    "svg": "<circle cx='12' cy='12' r='6'/><path d='M12 3v3m0 12v3M7 8l5 4 5-4M9 15h6'/>",
+    "ficha": {
+      "significado": "Orden real fundada por Luis XI en 1469. Aunque los caballeros del Espíritu Santo la recibían la víspera, en 1722 distingue por sí sola a arquitectos, médicos, artistas y grandes financieros.",
+      "motivo": "Medallón oval de oro con el arcángel San Miguel suspendido de cinta negra (cordón noir).",
+      "color": {
+        "nombre": "Oro y cinta negra",
+        "muestra": "#222024",
+        "texto": "El negro del cordón noir y el oro de las conchas definen la insignia."
+      },
+      "contexto": "En el Libro se asigna solo a los titulares exclusivos del cordón noir (como Robert de Cotte y Samuel Bernard) para no duplicar los emblemas de los 19 caballeros del Espíritu Santo.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "orden-malta",
+    "nombre": "Ordre de Malte",
+    "grupo": "Condecoraciones",
+    "desc": "Orden soberana y militar de San Juan de Jerusalén (cruz blanca de ocho puntas).",
+    "svg": "<path d='M9 3l3 3 3-3-2 7 7-2-3 3 3 3-7-2 2 7-3-3-3 3 2-7-7 2 3-3-3-3 7 2z'/>",
+    "ficha": {
+      "significado": "Orden hospitalaria y militar católica de gran arraigo en la nobleza de espada francesa, estructurada en prioratos y encomiendas.",
+      "motivo": "Cruz blanca de ocho puntas (cruz de Malta) sobre cinta negra.",
+      "color": {
+        "nombre": "Esmalte blanco y negro",
+        "muestra": "#2b2b30",
+        "texto": "La cruz blanca destaca sobre el fondo oscuro de la orden."
+      },
+      "contexto": "En junio de 1722 el Chevalier d'Orléans (hijo legitimado del Regente) ejerce como Gran Prior de Francia de la orden.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "orden-jarretera",
+    "nombre": "Ordre de la Jarretière",
+    "grupo": "Condecoraciones",
+    "desc": "Orden inglesa de la Jarretera (creación jacobita entre exiliados estuardo en Francia).",
+    "svg": "<circle cx='12' cy='12' r='7'/><path d='M9 12h6M12 9v6M6 17l3-2'/>",
+    "ficha": {
+      "significado": "Máxima orden de caballería inglesa. En la corte francesa de 1722 aparece vinculada a las creaciones de Jacobo II Estuardo en el exilio.",
+      "motivo": "La liga azul con hebilla dorada alrededor del escudo de San Jorge.",
+      "color": {
+        "nombre": "Azul jarretera y oro",
+        "muestra": "#1c4a8a",
+        "texto": "El azul intenso de la liga identifica el emblema."
+      },
+      "contexto": "El mariscal duque de Berwick recibió la Jarretera de su padre Jacobo II en 1688.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "orden-espuela-oro",
+    "nombre": "Ordre de l’Éperon d’or",
+    "grupo": "Condecoraciones",
+    "desc": "Orden pontificia de la Espuela de Oro / Milicia Dorada (caballeros de Letrán).",
+    "svg": "<path d='M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z'/><path d='M12 17v4m-3-1h6'/>",
+    "ficha": {
+      "significado": "Orden pontificia concedida por la Santa Sede o los condes palatinos de Letrán en reconocimiento a méritos artísticos, diplomáticos o civiles.",
+      "motivo": "Cruz maltesa de oro con una pequeña espuela suspendida entre sus brazos inferiores.",
+      "color": {
+        "nombre": "Oro y cinta roja",
+        "muestra": "#8f2c2c",
+        "texto": "El oro de la milicia destaca sobre la cinta roja pontificia."
+      },
+      "contexto": "François Couperin figura en el Libro como caballero de la Orden de Letrán.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "orden-santiago",
+    "nombre": "Orden de Santiago",
+    "grupo": "Condecoraciones",
+    "desc": "Orden militar española de Santiago (cruz roja en forma de espada).",
+    "svg": "<path d='M12 3v18M8 7c0-2 2-3 4-1 2-2 4-1 4 1 0 2-2 3-4 3s-4-1-4-3zm-2 4h12'/>",
+    "ficha": {
+      "significado": "Orden militar y religiosa española fundada en el siglo XII, muy presente entre mandos y diplomáticos al servicio de Felipe V.",
+      "motivo": "La cruz-espada flordelisada de gules característica de los caballeros santiaguistas.",
+      "color": {
+        "nombre": "Gules y marfil",
+        "muestra": "#8c1d24",
+        "texto": "El rojo carmesí de la cruz remite al emblema tradicional de Santiago."
+      },
+      "contexto": "En la corte francesa de 1722 aparece ligada al entorno diplomático y militar hispano-jacobita.",
+      "confianza": "probable"
+    }
+  },
+  {
+    "id": "academia-francesa",
+    "nombre": "Académie française",
+    "grupo": "Círculos y partidos",
+    "desc": "Miembro de los Cuarenta Inmortales de la Academia Francesa en junio de 1722.",
+    "svg": "<path d='M7 18c-2-3-2-8 1-12M17 18c2-3 2-8-1-12M9 19h6M10 9h4v6h-4z'/>",
+    "ficha": {
+      "significado": "Reúne a los miembros de la Academia Francesa presentes en la corte y los salones en junio de 1722, desde grandes prelados y mariscales hasta escritores.",
+      "motivo": "La corona de laurel y la cúpula evocan a los Cuarenta Inmortales.",
+      "color": {
+        "nombre": "Verde académico y oro",
+        "muestra": "#244c3a",
+        "texto": "El verde y el laurel distinguen el cuerpo literario del resto de emblemas."
+      },
+      "contexto": "En junio de 1722 ya eran académicos Fleury, Villars, el cardenal de Rohan, Richelieu, Mesmes, Estrées y Fontenelle (Dubois será elegido en noviembre de 1722).",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "orden-mouche-miel",
+    "nombre": "Ordre de la Mouche à Miel",
+    "grupo": "Círculos y partidos",
+    "desc": "Orden de la Abeja, círculo cortesano y literario fundado en Sceaux por la duquesa del Maine.",
+    "svg": "<ellipse cx='12' cy='13' rx='3' ry='5'/><path d='M9 10c-3-2-5 0-4 2s3 1 4 0m6-2c3-2 5 0 4 2s-3 1-4 0M11 8l-1-3m3 3l1-3'/>",
+    "ficha": {
+      "significado": "Orden galante, festiva y opositora instituida en 1703 en el dominio de Sceaux por Ana Luisa Benedicta de Borbón, duquesa del Maine.",
+      "motivo": "La abeja de oro alude a la medalla y divisa del círculo de Sceaux («Piccola sì, ma fa pur gravi le ferite»).",
+      "color": {
+        "nombre": "Miel y oro",
+        "muestra": "#8f6520",
+        "texto": "El tono dorado recuerda las medallas de la orden de Sceaux."
+      },
+      "contexto": "Tras la conspiración de Cellamare (1718) y su perdón en 1720, la duquesa del Maine mantiene en Sceaux una corte propia frente a Versalles.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "vieille-cour",
+    "nombre": "La Vieille Cour",
+    "grupo": "Círculos y partidos",
+    "desc": "Veteranos y partidarios del estilo de Luis XIV, opuestos a la Regencia y a Dubois.",
+    "svg": "<circle cx='12' cy='12' r='4'/><path d='M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6l2.1-2.1'/>",
+    "ficha": {
+      "significado": "Agrupa a los mariscales, antiguos ministros y damas fieles a las formas y jerarquías del reinado de Luis XIV, críticos con el Regente y el cardenal Dubois.",
+      "motivo": "El sol poniente evoca el recuerdo del Rey Sol y la antigua etiqueta.",
+      "color": {
+        "nombre": "Bronce antiguo",
+        "muestra": "#5a4632",
+        "texto": "Color sobrio que separa a los veteranos de la corte de la generación de la Regencia."
+      },
+      "contexto": "En junio de 1722 reúne figuras como Villeroy, Ventadour, Maine, Villars, Huxelles, Tallard y Torcy.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "clan-chantilly",
+    "nombre": "Clan de Chantilly",
+    "grupo": "Círculos y partidos",
+    "desc": "Círculo político y financiero de Monsieur le Duc (Condé), Madame de Prie y los hermanos Pâris.",
+    "svg": "<path d='M4 17h16M6 17V9l6-4 6 4v8M10 17v-4h4v4'/>",
+    "ficha": {
+      "significado": "Red política, cortesana y financiera articulada en torno a Luis Enrique de Borbón (Monsieur le Duc), su madre, su favorita la marquesa de Prie y los financieros hermanos Pâris.",
+      "motivo": "La silueta del palacio alude a Chantilly, centro de poder de la casa de Condé.",
+      "color": {
+        "nombre": "Carmesí y oro",
+        "muestra": "#73202e",
+        "texto": "Color provisional del círculo de Chantilly."
+      },
+      "contexto": "En 1722 este grupo controla el Visa financiero mediante los hermanos Pâris y prepara el futuro ascenso ministerial de Monsieur le Duc en diciembre de 1723.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "apelantes",
+    "nombre": "Appelants",
+    "grupo": "Círculos y partidos",
+    "desc": "Prelados y magistrados opuestos a la bula Unigenitus que apelan a un concilio general.",
+    "svg": "<path d='M6 4h9l3 3v13H6z'/><path d='M9 10h6M9 14h6M12 7v10'/>",
+    "ficha": {
+      "significado": "Corriente galicana y jansenista que rechazó la bula Unigenitus (1713) y apeló formalmente a un futuro concilio ecuménico.",
+      "motivo": "El pliego de apelación recuerda las actas solemnes presentadas por obispos y parlamentos.",
+      "color": {
+        "nombre": "Pizarra austera",
+        "muestra": "#3e4652",
+        "texto": "Tono austero que distingue al partido apelante."
+      },
+      "contexto": "En junio de 1722 destacan el cardenal de Noailles (arzobispo de París), Jean Soanen (obispo de Senez) y Charles-Joachim Colbert (obispo de Montpellier).",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "constitutionnaires",
+    "nombre": "Constitutionnaires",
+    "grupo": "Círculos y partidos",
+    "desc": "Defensores de la bula papal Unigenitus y de la línea ortodoxa frente al jansenismo.",
+    "svg": "<path d='M12 3v18M8 7h8M9 19h6'/><circle cx='12' cy='9' r='2'/>",
+    "ficha": {
+      "significado": "Partido eclesiástico y político favorable a la aceptación plena de la constitución papal Unigenitus contra las tesis jansenistas.",
+      "motivo": "La cruz papal con llaves cruzadas remite a la autoridad doctrinal de Roma.",
+      "color": {
+        "nombre": "Púrpura romana",
+        "muestra": "#5d2348",
+        "texto": "Púrpura asociada a Roma y al partido de la bula."
+      },
+      "contexto": "Incluye al nuncio Massei, los cardenales Bissy, Rohan y Dubois, el confesor real padre de Linières y prelados alineados con Roma como Belsunce y Beauvau.",
+      "confianza": "confirmado"
     }
   },
   {
