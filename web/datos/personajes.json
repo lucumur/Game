@@ -4500,6 +4500,7 @@
     ],
     "simbolos": [
       "marques-conde",
+      "orden-espiritu-santo",
       "ministro",
       "cortesano",
       "versalles"
@@ -8095,6 +8096,7 @@
     ],
     "simbolos": [
       "marques-conde",
+      "orden-espiritu-santo",
       "parlamentario",
       "salon-letras",
       "parisino"
@@ -15525,5 +15527,118 @@
       "parisino"
     ],
     "hitos": "Hijo mayor del duque de Saint-Simon; nombrado caballero de la Orden del Toisón de Oro por Felipe V en febrero de 1722 tras la embajada de su padre en Madrid [confirmado]."
+  },
+  {
+    "id": "p159",
+    "escritorio_id": "nicolas-chalon-du-ble-huxelles",
+    "orden": 159,
+    "nombre": "Nicolas Chalon du Blé, mariscal d'Huxelles",
+    "nombre_nac": "Nicolas Chalon du Blé",
+    "sexo": "M",
+    "anio": 1652,
+    "edad": "70",
+    "nacimiento": "24/01/1652",
+    "muerte": "10/04/1730",
+    "casa": "Chalon du Blé d'Huxelles",
+    "casa_id": "chalon-du-ble",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": "Marqués d'Huxelles; Mariscal de Francia",
+    "cargo": "Consejero del Consejo de Regencia; Mariscal de Francia; Gobernador de Alsacia",
+    "puesto": "Conseiller au Conseil de Régence (1718–1723)",
+    "faccion": "Regencia / Antigua Corte",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "epee"
+    ],
+    "simbolos": [
+      "marques-conde",
+      "mariscal",
+      "orden-espiritu-santo",
+      "ministro",
+      "gobernador",
+      "noble-espada",
+      "parisino"
+    ],
+    "hitos": "Caballero del Espíritu Santo desde 1688; mariscal de Francia (1703); presidente del Consejo de Asuntos Exteriores (1715–1718) y miembro del Consejo de Regencia en 1722; portó la mano de justicia en el sacre de Luis XV en octubre de 1722 [confirmado]."
+  },
+  {
+    "id": "p160",
+    "escritorio_id": "camille-dhostun-tallard",
+    "orden": 160,
+    "nombre": "Camille d'Hostun, duque y mariscal de Tallard",
+    "nombre_nac": "Camille d'Hostun de La Baume",
+    "sexo": "M",
+    "anio": 1652,
+    "edad": "70",
+    "nacimiento": "14/02/1652",
+    "muerte": "20/03/1728",
+    "casa": "Hostun de Tallard",
+    "casa_id": "hostun-tallard",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": "Duque de Hostun, Par y Mariscal de Francia",
+    "cargo": "Mariscal de Francia; miembro del Consejo de Regencia (apartado en 1722)",
+    "puesto": "Maréchal de France; Conseiller de Régence (1717–1722)",
+    "faccion": "Antigua Corte",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "pair",
+      "epee"
+    ],
+    "simbolos": [
+      "duque",
+      "par",
+      "mariscal",
+      "orden-espiritu-santo",
+      "ministro",
+      "noble-espada",
+      "parisino"
+    ],
+    "hitos": "Caballero del Espíritu Santo desde 1705; mariscal de Francia (1703) y duque-par (1712/1715); miembro del Consejo de Regencia desde 1717, apartado en 1722 por oponerse al Regente y a Dubois; ministro de Estado en 1726 [confirmado]."
+  },
+  {
+    "id": "p161",
+    "escritorio_id": "jean-baptiste-colbert-torcy",
+    "orden": 161,
+    "nombre": "Jean-Baptiste Colbert, marqués de Torcy",
+    "nombre_nac": "Jean-Baptiste Colbert",
+    "sexo": "M",
+    "anio": 1665,
+    "edad": "56",
+    "nacimiento": "14/09/1665",
+    "muerte": "02/09/1746",
+    "casa": "Colbert",
+    "casa_id": "colbert",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": "Marqués de Torcy",
+    "cargo": "Ministro de Estado en el Consejo de Regencia; ex Secretario de Estado de Asuntos Exteriores",
+    "puesto": "Ministre d'État au Conseil de Régence (1715–1723)",
+    "faccion": "Antigua Corte / Colbert",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "robe"
+    ],
+    "simbolos": [
+      "marques-conde",
+      "orden-espiritu-santo",
+      "ministro",
+      "noble-toga",
+      "parisino"
+    ],
+    "hitos": "Sobrino del gran Colbert; ex canciller de la Orden del Espíritu Santo (1701–1716, con cordón azul conservado); desplazado de Exteriores y Postas por Dubois (1721), conserva su asiento en el Consejo de Regencia en 1722 [confirmado]."
   }
 ]
