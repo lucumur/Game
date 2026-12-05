@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+    <g id="lhead_u" stroke="#000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Cou arraché et crinière d'azur -->
+      <path d="M -45,45 C -38,15 -42,-15 -34,-42 C -46,-46 -50,-62 -36,-70 C -26,-78 -10,-80 4,-74 C 12,-84 26,-78 30,-66 C 48,-62 58,-44 52,-22 C 66,-10 62,16 44,28 C 54,42 44,58 28,55 L 22,74 L 6,56 L -8,78 L -18,56 L -34,74 L -28,48 Z" fill="#2b5df2"/>
+      <!-- Gueule et museau de profil vers dextre -->
+      <path d="M -34,-42 C -55,-42 -66,-30 -64,-18 C -60,-8 -46,-6 -34,-10 C -48,4 -60,12 -52,24 C -44,32 -28,28 -16,18" fill="#2b5df2"/>
+      <!-- Langue de gueules -->
+      <path d="M -38,6 C -58,4 -68,14 -60,22 C -50,22 -42,16 -34,12 Z" fill="#e20909"/>
+      <!-- Dents d'argent -->
+      <polygon points="-58,-10 -52,-2 -46,-10" fill="#ffffff"/>
+      <polygon points="-50,18 -46,10 -40,18" fill="#ffffff"/>
+      <!-- Oreille et œil -->
+      <path d="M -12,-58 C -6,-74 8,-74 12,-58 Z" fill="#2b5df2"/>
+      <circle cx="-28" cy="-38" r="5" fill="#ffffff"/>
+      <circle cx="-30" cy="-38" r="2.2" fill="#000"/>
+    </g>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#fcef3c"/>
+    <!-- Chef de gueules -->
+    <rect x="-10" y="0" width="620" height="172" fill="#e20909" stroke="#000" stroke-width="2.5"/>
+    <!-- Trois têtes de lion arrachées d'azur (2 et 1) -->
+    <use xlink:href="#lhead_u" transform="translate(158, 285) scale(1.18)"/>
+    <use xlink:href="#lhead_u" transform="translate(442, 285) scale(1.18)"/>
+    <use xlink:href="#lhead_u" transform="translate(300, 495) scale(1.18)"/>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

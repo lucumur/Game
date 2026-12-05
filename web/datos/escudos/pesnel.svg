@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+    <g id="merl_u" fill="#000000" stroke="#555555" stroke-width="3.5"><path d="M51 143.5c-4 10-9.6 16.6-16 21.6 11 3 16 7 21.4 11 6-7 12.5-14 21.6-18v-14.4H51z" /><path d="M15 14c4-4 8-7 12.4-9 7-3 15.6-2 19 0 20.4 12 22 32.4 8 52-14 19-16.5 25.5-17.6 34.5 39 0 79.6 1.5 124.7-.5-6 7-7 14-6.6 22.6-22.6 12.4-39 31-38.6 54.6-12 2-15 2-23 9.5-10-17.4-28-29-57-38.6-18-6-32-20-31.4-44.4.5-15 9-28 20-39.4l-9.5-7L15 14Z" /><circle cx="35" cy="25" r="7" /><path d="M36 94.5C46 83 57.7 69.5 89 68c20.6-1 42-2 50-10 1.6 11-3 19-13 23-14 4.4-27 5.6-41.5 6.4 13-1 24-1 41.5-6.6 10 0 7 9 3 13-9.5 7-22 6-33.5 9l25-4c8 2 5 6 1.4 9-7 5-18.6 6-28.4 9l20-5c7 3 2.5 7-3 10.6-15.6 9-34 7.6-50 8" /></g>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#2b5df2"/>
+    <!-- Trois fasces d'argent -->
+    <rect x="-10" y="75" width="620" height="118" fill="#ffffff" stroke="#000" stroke-width="2.5"/>
+    <rect x="-10" y="255" width="620" height="118" fill="#ffffff" stroke="#000" stroke-width="2.5"/>
+    <rect x="-10" y="435" width="620" height="118" fill="#ffffff" stroke="#000" stroke-width="2.5"/>
+    <!-- Neuf merlettes de sable (4, 3, 2) -->
+    <use xlink:href="#merl_u" transform="translate(88, 134) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(228, 134) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(372, 134) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(512, 134) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(148, 314) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(300, 314) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(452, 314) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(215, 494) scale(0.54) translate(-82, -88)"/>
+    <use xlink:href="#merl_u" transform="translate(385, 494) scale(0.54) translate(-82, -88)"/>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

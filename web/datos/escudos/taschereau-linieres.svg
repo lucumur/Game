@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+    <g id="r_A" stroke-width="3.5"><path id="r_B" stroke-miterlimit="5" d="M324 333h-48c16.3 16.54 21 30.4 24 43 3-12.6 7.7-26.46 24-43Z"/><g id="r_C"><use xlink:href="#r_B" transform="scale(-1) rotate(35 894.454 -950.629)"/><use xlink:href="#r_B" transform="matrix(.2935,-.9604,.9604,.2935,-58.5,487)"/></g><use xlink:href="#r_C" transform="scale(-1,1)" x="-600"/><path id="r_D" d="M306 274.6h-12c-9.2-13.1-18.2-25.7-27.3-38.8-3.7-5.6-3-12.6-1.5-20.3 4-10.5 11.6-13 20.7-11.5 4.9 1.6 8.3 4 14.1 3.6 5.7.4 9.1-2 14.1-3.6 9.1-1.5 16.7 1 20.7 11.5 1.5 7.6 2.2 14.7-1.5 20.3L306 274.6Z"/><g id="r_E"><use xlink:href="#r_D" transform="matrix(.2935,-.9604,.9604,.2935,-58.5,487)"/><use xlink:href="#r_D" transform="matrix(-.8191,-.5736,.5736,-.8191,383,685)"/></g><use xlink:href="#r_E" transform="scale(-1,1)" x="-600"/><path id="r_F" d="M300 230c-.857 20.952-4.286 33.524-6 44h12c-1.714-10.476-5.143-23.048-6-44Z"/><g id="r_G" stroke="#111"><use xlink:href="#r_F" transform="scale(-1) rotate(35 894.454 -950.629)"/><use xlink:href="#r_F" transform="matrix(.2935,-.9604,.9604,.2935,-58.5,487)"/></g><use xlink:href="#r_G" transform="scale(-1,1)" x="-600"/><circle cx="300" cy="282" r="24"/></g>
+    <g id="rose_t" fill="#e20909" stroke="#000" stroke-width="5" transform="scale(0.28) translate(-300, -282)">
+      <use xlink:href="#r_A"/>
+    </g>
+    <g id="rosier_u">
+      <!-- Tiges et feuilles de sinople -->
+      <path d="M 0,115 C -2,55 -2,0 0,-52 M -2,55 C -38,28 -68,-8 -72,-36 M 2,35 C 40,8 68,-14 75,-28" fill="none" stroke="#5ab532" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 0,115 C -2,55 -2,0 0,-52" fill="none" stroke="#000" stroke-width="1.8"/>
+      <g fill="#5ab532" stroke="#000" stroke-width="2">
+        <ellipse cx="-26" cy="72" rx="18" ry="8" transform="rotate(-25 -26 72)"/>
+        <ellipse cx="26" cy="64" rx="18" ry="8" transform="rotate(20 26 64)"/>
+        <ellipse cx="-42" cy="24" rx="16" ry="7" transform="rotate(-40 -42 24)"/>
+        <ellipse cx="42" cy="14" rx="16" ry="7" transform="rotate(35 42 14)"/>
+        <ellipse cx="-16" cy="-16" rx="15" ry="7" transform="rotate(-30 -16 -16)"/>
+        <ellipse cx="18" cy="-22" rx="15" ry="7" transform="rotate(30 18 -22)"/>
+      </g>
+      <!-- Trois roses de gueules -->
+      <use xlink:href="#rose_t" x="0" y="-76"/>
+      <use xlink:href="#rose_t" x="-74" y="-38"/>
+      <use xlink:href="#rose_t" x="76" y="-26"/>
+    </g>
+    <g id="epee_saut">
+      <!-- Deux épées d'argent en sautoir + 4 croisettes -->
+      <g fill="#ffffff" stroke="#000" stroke-width="2.2">
+        <!-- Épée / et \ -->
+        <g transform="rotate(45)">
+          <polygon points="-7,-118 0,-138 7,-118 7,62 -7,62"/>
+          <rect x="-26" y="62" width="52" height="10" rx="4"/>
+          <rect x="-5" y="72" width="10" height="32"/>
+          <circle cx="0" cy="110" r="9"/>
+        </g>
+        <g transform="rotate(-45)">
+          <polygon points="-7,-118 0,-138 7,-118 7,62 -7,62"/>
+          <rect x="-26" y="62" width="52" height="10" rx="4"/>
+          <rect x="-5" y="72" width="10" height="32"/>
+          <circle cx="0" cy="110" r="9"/>
+        </g>
+        <!-- Quatre croisettes alésées d'argent -->
+        <path d="M -8,-108 H 8 V -92 H 24 V -76 H 8 V -60 H -8 V -76 H -24 V -92 H -8 Z"/>
+        <path d="M -8,60 H 8 V 76 H 24 V 92 H 8 V 108 H -8 V 92 H -24 V 76 H -8 Z"/>
+        <path d="M -92,-24 H -76 V -8 H -60 V 8 H -76 V 24 H -92 V 8 H -108 V -8 H -92 Z"/>
+        <path d="M 76,-24 H 92 V -8 H 108 V 8 H 92 V 24 H 76 V 8 H 60 V -8 H 76 Z"/>
+      </g>
+    </g>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#fcef3c"/>
+    <!-- Q2 & Q3 azur -->
+    <rect x="300" y="-10" width="310" height="310" fill="#2b5df2"/>
+    <rect x="-10" y="300" width="310" height="370" fill="#2b5df2"/>
+    <!-- Q1 & Q4 rosiers -->
+    <use xlink:href="#rosier_u" transform="translate(154, 178) scale(1.02)"/>
+    <use xlink:href="#rosier_u" transform="translate(425, 456) scale(0.95)"/>
+    <!-- Q2 & Q3 épées + croisettes -->
+    <use xlink:href="#epee_saut" transform="translate(446, 154) scale(0.95)"/>
+    <use xlink:href="#epee_saut" transform="translate(174, 452) scale(0.92)"/>
+    <line x1="300" y1="-10" x2="300" y2="670" stroke="#000" stroke-width="2.5"/>
+    <line x1="-10" y1="300" x2="610" y2="300" stroke="#000" stroke-width="2.5"/>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

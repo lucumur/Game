@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#2b5df2"/>
+    <!-- Échiqueté d'or et d'azur -->
+    <rect x="68.0" y="68.0" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="145.3" y="68.0" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="222.7" y="68.0" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="300.0" y="68.0" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="377.3" y="68.0" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="454.7" y="68.0" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="68.0" y="142.9" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="145.3" y="142.9" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="222.7" y="142.9" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="300.0" y="142.9" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="377.3" y="142.9" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="454.7" y="142.9" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="68.0" y="217.7" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="145.3" y="217.7" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="222.7" y="217.7" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="300.0" y="217.7" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="377.3" y="217.7" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="454.7" y="217.7" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="68.0" y="292.6" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="145.3" y="292.6" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="222.7" y="292.6" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="300.0" y="292.6" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="377.3" y="292.6" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="454.7" y="292.6" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="68.0" y="367.4" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="145.3" y="367.4" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="222.7" y="367.4" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="300.0" y="367.4" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="377.3" y="367.4" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="454.7" y="367.4" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="68.0" y="442.3" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="145.3" y="442.3" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="222.7" y="442.3" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="300.0" y="442.3" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="377.3" y="442.3" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="454.7" y="442.3" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="68.0" y="517.1" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="145.3" y="517.1" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="222.7" y="517.1" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="300.0" y="517.1" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <rect x="377.3" y="517.1" width="77.9" height="75.5" fill="#fcef3c" stroke="#000" stroke-width="1.2"/>
+    <rect x="454.7" y="517.1" width="77.9" height="75.5" fill="#2b5df2" stroke="#000" stroke-width="1.2"/>
+    <!-- Franc-quartier d'or au griffon de sable (dextre chef intérieur) -->
+    <rect x="68" y="68" width="185" height="190" fill="#fcef3c" stroke="#000" stroke-width="2.5"/>
+    <g transform="translate(160, 165) scale(0.28) translate(-300, -320)" stroke="#444">
+      <!-- Griffon rampant de sable (aile + corps de lion + tête d'aigle) -->
+      <path d="M 381,314 C 414,371 488,333 432,278 C 373,220 398,181 403,146 C 374,179 349,215 391,260 C 428,300 403,322 380,310 L 352,262 C 375,232 395,180 355,140 C 318,162 292,190 278,220 L 210,165 C 245,155 278,125 292,95 C 258,108 232,102 215,92 C 252,72 288,52 315,72 C 325,52 310,32 285,35 C 260,38 242,58 212,68 L 178,62 L 202,84 L 185,95 L 215,105 C 218,125 235,148 248,162 L 155,188 L 130,204 L 160,205 L 142,226 L 175,212 L 238,205 C 228,238 228,278 245,305 L 155,342 L 135,362 L 165,360 L 148,382 L 180,365 L 252,328 C 258,365 268,402 256,435 L 215,492 L 190,498 L 215,512 L 200,535 L 228,516 L 265,528 L 278,448 C 298,425 325,418 348,432 L 365,510 L 348,532 L 372,530 L 366,554 L 392,530 L 415,538 L 382,422 C 375,382 372,348 381,314 Z" fill="#000000" stroke="#555" stroke-width="5"/>
+      <circle cx="242" cy="84" r="6" fill="#ffffff"/>
+    </g>
+    <!-- Bordure de gueules -->
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z M 68,68 L 68,265 A 480,370 0 0,0 300,582 A 480,370 0 0,0 532,265 L 532,68 Z" fill="#e20909" fill-rule="evenodd" stroke="#000" stroke-width="2.5"/>
+    <!-- Huit besants d'or sur la bordure -->
+    <g fill="#fcef3c" stroke="#000" stroke-width="2.2">
+      <circle cx="130" cy="36" r="22"/>
+      <circle cx="300" cy="36" r="22"/>
+      <circle cx="470" cy="36" r="22"/>
+      <circle cx="36" cy="265" r="22"/>
+      <circle cx="564" cy="265" r="22"/>
+      <circle cx="105" cy="480" r="22"/>
+      <circle cx="495" cy="480" r="22"/>
+      <circle cx="300" cy="616" r="22"/>
+    </g>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+    <path id="c_sem" d="M -28,-12 A 30,30 0 1,0 28,-12 A 24,24 0 1,1 -28,-12 Z" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#2b5df2"/>
+    <!-- Semé de croissants d'argent -->
+    <use xlink:href="#c_sem" x="65" y="48"/>
+    <use xlink:href="#c_sem" x="185" y="48"/>
+    <use xlink:href="#c_sem" x="300" y="48"/>
+    <use xlink:href="#c_sem" x="415" y="48"/>
+    <use xlink:href="#c_sem" x="535" y="48"/>
+    <use xlink:href="#c_sem" x="5" y="128"/>
+    <use xlink:href="#c_sem" x="125" y="128"/>
+    <use xlink:href="#c_sem" x="245" y="128"/>
+    <use xlink:href="#c_sem" x="355" y="128"/>
+    <use xlink:href="#c_sem" x="475" y="128"/>
+    <use xlink:href="#c_sem" x="595" y="128"/>
+    <use xlink:href="#c_sem" x="65" y="208"/>
+    <use xlink:href="#c_sem" x="185" y="208"/>
+    <use xlink:href="#c_sem" x="300" y="208"/>
+    <use xlink:href="#c_sem" x="415" y="208"/>
+    <use xlink:href="#c_sem" x="535" y="208"/>
+    <use xlink:href="#c_sem" x="5" y="288"/>
+    <use xlink:href="#c_sem" x="125" y="288"/>
+    <use xlink:href="#c_sem" x="245" y="288"/>
+    <use xlink:href="#c_sem" x="355" y="288"/>
+    <use xlink:href="#c_sem" x="475" y="288"/>
+    <use xlink:href="#c_sem" x="595" y="288"/>
+    <use xlink:href="#c_sem" x="65" y="368"/>
+    <use xlink:href="#c_sem" x="185" y="368"/>
+    <use xlink:href="#c_sem" x="300" y="368"/>
+    <use xlink:href="#c_sem" x="415" y="368"/>
+    <use xlink:href="#c_sem" x="535" y="368"/>
+    <use xlink:href="#c_sem" x="5" y="448"/>
+    <use xlink:href="#c_sem" x="125" y="448"/>
+    <use xlink:href="#c_sem" x="245" y="448"/>
+    <use xlink:href="#c_sem" x="355" y="448"/>
+    <use xlink:href="#c_sem" x="475" y="448"/>
+    <use xlink:href="#c_sem" x="595" y="448"/>
+    <use xlink:href="#c_sem" x="65" y="528"/>
+    <use xlink:href="#c_sem" x="185" y="528"/>
+    <use xlink:href="#c_sem" x="300" y="528"/>
+    <use xlink:href="#c_sem" x="415" y="528"/>
+    <use xlink:href="#c_sem" x="535" y="528"/>
+    <use xlink:href="#c_sem" x="5" y="605"/>
+    <use xlink:href="#c_sem" x="125" y="605"/>
+    <use xlink:href="#c_sem" x="245" y="605"/>
+    <use xlink:href="#c_sem" x="355" y="605"/>
+    <use xlink:href="#c_sem" x="475" y="605"/>
+    <use xlink:href="#c_sem" x="595" y="605"/>
+    <!-- Trois besants d'or brochant (2 et 1) -->
+    <g fill="#fcef3c" stroke="#000" stroke-width="3">
+      <circle cx="172" cy="198" r="88"/>
+      <circle cx="428" cy="198" r="88"/>
+      <circle cx="300" cy="445" r="88"/>
+    </g>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+    <g id="herm_u" fill="#000000">
+      <circle cx="0" cy="-36" r="6"/><circle cx="-12" cy="-24" r="6"/><circle cx="12" cy="-24" r="6"/>
+      <path d="M 0,-18 C -4,4 -10,22 -22,38 L -8,30 L 0,44 L 8,30 L 22,38 C 10,22 4,4 0,-18 Z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#2b5df2"/>
+    <!-- Fasce crénelée de quatre pièces d'or -->
+    <path d="M -10,280 L 42,280 L 42,240 L 122,240 L 122,280 L 188,280 L 188,240 L 268,240 L 268,280 L 332,280 L 332,240 L 412,240 L 412,280 L 478,280 L 478,240 L 558,240 L 558,280 L 610,280 L 610,368 L -10,368 Z" fill="#fcef3c" stroke="#000" stroke-width="2.6"/>
+    <!-- Croissant d'argent en pointe -->
+    <path d="M 232,448 A 76,76 0 1,0 368,448 A 60,60 0 1,1 232,448 Z" fill="#ffffff" stroke="#000" stroke-width="2.5"/>
+    <!-- Chef d'argent chargé de trois mouchetures d'hermine de sable -->
+    <rect x="-10" y="0" width="620" height="172" fill="#ffffff" stroke="#000" stroke-width="2.5"/>
+    <use xlink:href="#herm_u" transform="translate(135, 88) scale(1.2)"/>
+    <use xlink:href="#herm_u" transform="translate(300, 88) scale(1.2)"/>
+    <use xlink:href="#herm_u" transform="translate(465, 88) scale(1.2)"/>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>
