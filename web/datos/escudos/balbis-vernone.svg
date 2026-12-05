@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#fcef3c"/>
+    <polygon points="-100,63.1 700,863.1 700,916.9 -100,116.9" fill="#2b5df2" stroke="#000" stroke-width="2.5"/>
+    <polygon points="-100,-31.9 700,768.1 700,821.9 -100,21.9" fill="#2b5df2" stroke="#000" stroke-width="2.5"/>
+    <polygon points="-100,-126.9 700,673.1 700,726.9 -100,-73.1" fill="#2b5df2" stroke="#000" stroke-width="2.5"/>
+    <polygon points="-100,-221.9 700,578.1 700,631.9 -100,-168.1" fill="#2b5df2" stroke="#000" stroke-width="2.5"/>
+    <polygon points="-100,-316.9 700,483.1 700,536.9 -100,-263.1" fill="#2b5df2" stroke="#000" stroke-width="2.5"/>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

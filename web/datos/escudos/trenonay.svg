@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#2b5df2"/>
+    <!-- Chevron d'argent -->
+    <path d="M 300,205 L 610,485 L 545,565 L 300,342 L 55,565 L -10,485 Z" fill="#ffffff" stroke="#000" stroke-width="2.5"/>
+    <!-- Étoile d'or en chef -->
+    <path d="M 300.00,56.00 L 313.92,98.84 L 358.97,98.84 L 322.52,125.32 L 336.44,168.16 L 300.00,141.68 L 263.56,168.16 L 277.48,125.32 L 241.03,98.84 L 286.08,98.84 Z" fill="#fcef3c" stroke="#000" stroke-width="2.5"/>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

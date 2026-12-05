@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+    <path id="tref_u" d="M 319.28572,347.71933 C 229.87664,217.91078 496.97763,215.93502 411.07143,347.36219 C 556.96408,313.58862 515.83937,517.29687 402.85714,445.21933 C 345.23604,521.38704 448.65245,555.42889 357.14286,622.36218 C 409.09983,512.35638 326.96296,552.24989 341.42857,453.79075 C 238.40523,515.74612 176.76202,359.60705 319.28572,347.71933 z " transform="scale(0.165) translate(-367, -419)" fill="#fcef3c" stroke="#000" stroke-width="14"/>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#ffffff"/>
+    <!-- Deux fasces de gueules -->
+    <rect x="-10" y="220" width="620" height="88" fill="#e20909" stroke="#000" stroke-width="2.5"/>
+    <rect x="-10" y="395" width="620" height="88" fill="#e20909" stroke="#000" stroke-width="2.5"/>
+    <!-- 3 trèfles d'or sur la 1re fasce -->
+    <use xlink:href="#tref_u" x="135" y="264"/>
+    <use xlink:href="#tref_u" x="300" y="264"/>
+    <use xlink:href="#tref_u" x="465" y="264"/>
+    <!-- 2 trèfles d'or sur la 2e fasce -->
+    <use xlink:href="#tref_u" x="205" y="439"/>
+    <use xlink:href="#tref_u" x="395" y="439"/>
+    <!-- Chef d'azur chargé d'une aigle d'or -->
+    <rect x="-10" y="0" width="620" height="168" fill="#2b5df2" stroke="#000" stroke-width="2.5"/>
+    <g transform="translate(300, 84) scale(0.56, 0.255) translate(-300, -310)" stroke="#000" stroke-width="3">
+      None
+    </g>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>
