@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#2b5df2"/>
+    <!-- Aigle d'or au vol abaissé -->
+    <g fill="#fcef3c" stroke="#000" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Queue -->
+      <path d="M 272,462 L 245,568 L 274,552 L 300,592 L 326,552 L 355,568 L 328,462 Z"/>
+      <line x1="286" y1="472" x2="274" y2="552"/>
+      <line x1="300" y1="472" x2="300" y2="592"/>
+      <line x1="314" y1="472" x2="326" y2="552"/>
+      <!-- Ailes abaissées (pendant vers le bas) -->
+      <path d="M 272,272 C 218,248 154,274 118,332 C 88,382 76,435 90,486 C 110,444 122,428 134,408 C 124,448 122,482 132,516 C 148,476 158,448 168,424 C 164,458 166,488 176,512 C 192,476 198,442 204,418 C 204,446 210,472 222,490 C 238,450 248,408 265,372 Z"/>
+      <path d="M 328,272 C 382,248 446,274 482,332 C 512,382 524,435 510,486 C 490,444 478,428 466,408 C 476,448 478,482 468,516 C 452,476 442,448 432,424 C 436,458 434,488 424,512 C 408,476 402,442 396,418 C 396,446 390,472 378,490 C 362,450 352,408 335,372 Z"/>
+      <!-- Cuisses et serres -->
+      <path d="M 272,415 C 242,438 228,468 232,492 L 214,508 L 236,506 L 230,528 L 248,512 L 265,524 L 258,495 C 268,468 282,444 290,425 Z"/>
+      <path d="M 328,415 C 358,438 372,468 368,492 L 386,508 L 364,506 L 370,528 L 352,512 L 335,524 L 342,495 C 332,468 318,444 310,425 Z"/>
+      <!-- Corps et tête -->
+      <path d="M 284,262 C 266,245 256,220 264,202 C 272,188 292,186 306,196 L 324,192 L 314,208 L 326,216 L 308,220 C 316,244 334,274 336,334 C 338,395 322,450 300,468 C 278,450 262,395 264,334 C 266,296 276,274 284,262 Z"/>
+      <!-- Rémiges / plumetis -->
+      <path d="M 232,302 C 186,320 144,368 122,422 M 244,334 C 204,358 176,404 156,456 M 368,302 C 414,320 456,368 478,422 M 356,334 C 396,358 424,404 444,456" fill="none"/>
+      <circle cx="286" cy="206" r="4" fill="#000"/>
+    </g>
+    <!-- Chef d'argent chargé de trois tourteaux de gueules -->
+    <rect x="-10" y="0" width="620" height="172" fill="#ffffff" stroke="#000" stroke-width="2.5"/>
+    <circle cx="135" cy="86" r="52" fill="#e20909" stroke="#000" stroke-width="2.5"/>
+    <circle cx="300" cy="86" r="52" fill="#e20909" stroke="#000" stroke-width="2.5"/>
+    <circle cx="465" cy="86" r="52" fill="#e20909" stroke="#000" stroke-width="2.5"/>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

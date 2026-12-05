@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#fcef3c"/>
+    <!-- Châtaignier arraché de sinople -->
+    <g fill="#5ab532" stroke="#000" stroke-width="2.8" stroke-linejoin="round">
+      <!-- Tronc et racines arrachées -->
+      <path d="M 262,285 L 205,220 L 222,208 L 272,258 L 292,190 L 308,190 L 328,258 L 378,208 L 395,220 L 338,285 C 325,355 326,435 344,492 C 365,508 402,522 430,520 C 402,538 372,535 352,524 C 366,545 385,568 404,580 C 374,578 345,556 326,530 C 322,555 325,585 335,606 C 314,588 304,562 300,536 C 296,562 286,588 265,606 C 275,585 278,555 274,530 C 255,556 226,578 196,580 C 215,568 234,545 248,524 C 228,535 198,538 170,520 C 198,522 235,508 256,492 C 274,435 275,355 262,285 Z"/>
+      <!-- Ramure lobulée -->
+      <path d="M 300,48 C 254,48 218,72 212,100 C 166,92 134,125 144,164 C 102,180 104,240 148,258 C 138,298 182,332 232,318 C 258,342 342,342 368,318 C 418,332 462,298 452,258 C 496,240 498,180 456,164 C 466,125 434,92 388,100 C 382,72 346,48 300,48 Z"/>
+    </g>
+    <!-- Quatre châtaignes d'or -->
+    <g fill="#fcef3c" stroke="#000" stroke-width="2.5">
+      <circle cx="222" cy="148" r="20"/>
+      <circle cx="378" cy="148" r="20"/>
+      <circle cx="198" cy="242" r="20"/>
+      <circle cx="402" cy="242" r="20"/>
+    </g>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

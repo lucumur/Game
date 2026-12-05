@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#fcef3c"/>
+    <!-- Bœuf passant de gueules -->
+    <g fill="#e20909" stroke="#000" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Queue -->
+      <path d="M 455,270 C 498,255 526,286 520,340 C 516,374 522,395 534,405 C 516,412 500,395 502,368 C 504,335 498,292 456,288 Z"/>
+      <!-- Sabots et pattes postérieures (gauche en arrière) -->
+      <path d="M 380,348 C 392,388 408,425 404,462 L 385,468 L 408,472 L 424,464 C 430,425 418,382 414,344 Z"/>
+      <!-- Patte antérieure gauche levée (passante) -->
+      <path d="M 192,355 L 152,395 L 122,392 L 112,412 L 154,418 L 210,372 Z"/>
+      <!-- Corps puissant du bœuf -->
+      <path d="M 145,250 C 175,212 225,210 278,225 C 335,236 392,228 438,242 C 470,252 478,290 462,332 C 455,352 465,420 468,468 L 435,468 L 425,356 C 365,368 295,365 245,356 C 242,402 246,442 252,468 L 218,468 C 210,432 204,385 196,356 C 172,348 158,332 150,315 C 138,326 122,332 104,328 C 84,322 72,300 78,282 C 84,264 112,248 130,248 Z"/>
+      <!-- Cornes d'or/argent ou gueules (ici gueules/argent? "au boeuf de gueules" -> uni gueules avec ombres et fanon) -->
+      <path d="M 118,248 C 102,226 108,200 128,192 C 118,210 120,228 134,242 Z" fill="#fcef3c"/>
+      <path d="M 142,244 C 136,220 148,196 168,192 C 155,208 152,226 156,244 Z" fill="#fcef3c"/>
+      <!-- Oreille -->
+      <path d="M 146,254 C 160,246 176,252 178,266 C 164,272 152,268 146,254 Z"/>
+      <!-- Fanon -->
+      <path d="M 122,324 C 132,350 156,368 182,366" fill="none" stroke="#000" stroke-width="2.5"/>
+      <!-- Oeil -->
+      <circle cx="116" cy="274" r="5" fill="#fff"/>
+      <circle cx="115" cy="274" r="2.2" fill="#000"/>
+    </g>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>

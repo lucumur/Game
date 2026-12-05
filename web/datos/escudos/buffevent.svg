@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="660" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="C"><path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#C)">
+    <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="#2b5df2"/>
+    <!-- Croix fleuronnée d'or -->
+    <g transform="translate(300, 315) scale(1.06) translate(-300, -280)" fill="#fcef3c" stroke="#000" stroke-width="3">
+      <g stroke-linecap="round" stroke-linejoin="round">
+<path d="M452 312.2H334.2v126.6h-68.4V312.2H148v-68.4h117.8V126h68.4v117.8H452"/>
+<path id="cf_arm" d="m265.8 209 .05-83.38c0-8.71-8.38-15.78-18.7-15.78-10.31 0-18.68 7.07-18.68 15.78-7.9-5.49-12.47-13.67-12.47-22.3 0-15.97 15.32-28.92 34.23-28.92a38.3 38.3 0 0 1 21.74 6.6c0-16.92 10.68-32.55 28.03-41 17.35 8.45 28.03 24.08 28.03 41a38.3 38.3 0 0 1 21.74-6.6c18.9 0 34.23 12.95 34.23 28.91 0 8.64-4.57 16.82-12.47 22.31 0-8.71-8.36-15.78-18.69-15.78-10.31 0-18.69 7.07-18.69 15.78l.05 83.38"/>
+<use xlink:href="#cf_arm" transform="rotate(-90,298.75,279.25)" id="cf_arm2"/>
+<use xlink:href="#cf_arm2" transform="scale(-1,1)" x="-600"/>
+<use xlink:href="#cf_arm" transform="scale(1,-1)" y="-556"/>
+</g>
+      <!-- Vidage central laissant voir le champ d'azur -->
+      <path d="M 282,148 L 318,148 L 318,260 L 430,260 L 430,296 L 318,296 L 318,408 L 282,408 L 282,296 L 170,296 L 170,260 L 282,260 Z" fill="#2b5df2" stroke="#000" stroke-width="2.8" stroke-linejoin="miter"/>
+    </g>
+  </g>
+  <path d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z" fill="url(#G)" stroke="#000" stroke-width="3"/>
+</svg>
