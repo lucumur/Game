@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="480" viewBox="0 0 420 480" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Escudo de Cornelis Hop</title>
+  <desc id="descripcion">En campo azul, un chevrón de oro acompañado de tres roeles del mismo metal, dos arriba y uno abajo.</desc>
+  <defs>
+    <path id="silueta" d="M18 17H402L398 304
+      C398 333 390 350 374 363
+      C334 395 252 436 210 463
+      C168 436 86 395 46 363
+      C30 350 22 333 22 304Z"/>
+    <clipPath id="campo">
+      <use href="#silueta"/>
+    </clipPath>
+  </defs>
+  <use href="#silueta" fill="#075493"/>
+  <g fill="#efbd24" clip-path="url(#campo)">
+    <path d="M4 311 210 53 416 311V369L210 119 4 369Z"/>
+    <circle cx="80" cy="97" r="33"/>
+    <circle cx="340" cy="97" r="33"/>
+    <circle cx="210" cy="314" r="36"/>
+  </g>
+  <use href="#silueta" fill="none" stroke="#063f70" stroke-width="5" stroke-linejoin="round"/>
+</svg>
