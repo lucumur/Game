@@ -1,0 +1,18 @@
+<svg width="600" height="660" viewBox="0 0 600 660" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <radialGradient id="G" cx="221" cy="226" r="300" gradientTransform="matrix(1.35,0,0,1.35,-77,-85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".31"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#666" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".13"/>
+    </radialGradient>
+    <clipPath id="K">
+      <path id="S" d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/>
+    </clipPath>
+  </defs>
+  <use xlink:href="#S" fill="#fcef3c"/>
+  <g clip-path="url(#K)">
+    <path d="M 192 175.26 A 165 165 0 1 0 408 175.26 A 122 122 0 1 1 192 175.26 Z" fill="#000000" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <use xlink:href="#S" fill="url(#G)" stroke="#000000" stroke-width="3"/>
+</svg>
