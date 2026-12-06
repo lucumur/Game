@@ -4871,6 +4871,892 @@
       "muerte": null,
       "casa_id": "villars",
       "nota": "Hijo único del mariscal de Villars y futuro segundo duque de Villars"
+    },
+    "marie-catherine-grolee": {
+      "nombre": "Marie-Catherine de Grolée-Viriville",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1701",
+      "nota": "Duquesa de Tallard; esposa del mariscal Camille d'Hostun"
+    },
+    "julie-francoise-crussol": {
+      "nombre": "Julie-Françoise de Crussol d'Uzès",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1669",
+      "casa_id": "crussol-uzes",
+      "nota": "Hija de Emmanuel II de Crussol; duquesa de Antin y esposa de Louis-Antoine de Pardaillan"
+    },
+    "marie-henriette-beauvilliers": {
+      "nombre": "Marie-Henriette de Beauvilliers",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1685",
+      "muerte": "1718",
+      "casa_id": "beauvilliers",
+      "nota": "Hija del duque Paul de Beauvilliers; primera esposa de Louis II de Rochechouart, duque de Mortemart"
+    },
+    "louise-leontine-borbon": {
+      "nombre": "Louise-Léontine de Borbón-Soissons",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1696",
+      "muerte": "1721",
+      "nota": "Primera esposa de Charles-Philippe d'Albert, duque de Luynes"
+    },
+    "marie-anne-beaumanoir": {
+      "nombre": "Marie-Anne-Romaine de Beaumanoir-Lavardin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1688",
+      "nota": "Duquesa de Chaulnes; esposa de Louis-Auguste d'Albert d'Ailly"
+    },
+    "marie-armande-la-tremoille": {
+      "nombre": "Marie-Armande-Victoire de La Trémoille",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1677",
+      "muerte": "1717",
+      "casa_id": "la-tremoille",
+      "nota": "Primera esposa de Emmanuel-Théodose de La Tour d'Auvergne, duque de Bouillon"
+    },
+    "anne-marie-simiane": {
+      "nombre": "Anne-Marie-Christiane de Simiane",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1698",
+      "muerte": "1722",
+      "nota": "Tercera esposa de Emmanuel-Théodose de La Tour d'Auvergne, duque de Bouillon"
+    },
+    "charlotte-felicite-durfort": {
+      "nombre": "Charlotte-Félicité de Durfort de Duras",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1672",
+      "nota": "Primera esposa de Paul-Jules de La Porte, duque de Mazarin"
+    },
+    "marianna-spinola": {
+      "nombre": "Marianna Spinola",
+      "origen": "Italia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1678",
+      "muerte": "1718",
+      "nota": "Duquesa consorte de Nevers; esposa de Philippe-Jules-François Mancini"
+    },
+    "marie-madeleine-le-tellier": {
+      "nombre": "Marie-Madeleine Le Tellier de Louvois",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1697",
+      "nota": "Segunda esposa de François, segundo duque de Harcourt"
+    },
+    "anne-marie-bullion": {
+      "nombre": "Anne-Marie-Marguerite de Bullion de Fervaques",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1684",
+      "nota": "Segunda esposa de Jean-Charles de Crussol, duque de Uzès"
+    },
+    "marie-christine-noailles": {
+      "nombre": "Marie-Christine de Noailles",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1672",
+      "casa_id": "noailles",
+      "nota": "Hija de Anne-Jules de Noailles; duquesa consorte de Gramont"
+    },
+    "marie-genevieve-montlezun": {
+      "nombre": "Marie-Anne de Montlezun",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1689",
+      "nota": "Primera esposa de Paul-Hippolyte de Beauvilliers, duque de Saint-Aignan"
+    },
+    "madeleine-charlotte-le-tellier": {
+      "nombre": "Madeleine-Charlotte Le Tellier de Louvois",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1665",
+      "nota": "Hija del marqués de Louvois; esposa de François VIII de La Rochefoucauld"
+    },
+    "olympe-brouilly-piennes": {
+      "nombre": "Olympe de Brouilly de Piennes",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1673",
+      "nota": "Duquesa de Aumont; esposa de Louis d'Aumont"
+    },
+    "marie-madeleine-seigliere": {
+      "nombre": "Marie-Madeleine-Geneviève-Louise de Seiglière",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1664",
+      "muerte": "1702",
+      "nota": "Duquesa consorte de Gesvres; esposa de François-Bernard Potier"
+    },
+    "louise-marie-therese-melun": {
+      "nombre": "Louise-Marie-Thérèse de Melun",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1666",
+      "muerte": "1683",
+      "casa_id": "melun-epinoy",
+      "nota": "Primera esposa de Armand de Béthune, duque de Charost"
+    },
+    "honora-burke": {
+      "nombre": "Honora Burke",
+      "origen": "Irlanda",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1674",
+      "muerte": "1698",
+      "nota": "Primera esposa del duque de Berwick"
+    },
+    "anne-bulkeley": {
+      "nombre": "Anne Bulkeley",
+      "origen": "Inglaterra",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1675",
+      "nota": "Segunda esposa de James FitzJames, primer duque de Berwick"
+    },
+    "charlotte-rouvroy-chimay": {
+      "nombre": "Charlotte de Rouvroy de Saint-Simon",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1696",
+      "casa_id": "rouvroy-saint-simon",
+      "nota": "Princesa de Chimay; hija mayor del memorialista Saint-Simon"
+    },
+    "armand-jean-rouvroy": {
+      "nombre": "Armand-Jean de Rouvroy, marqués de Ruffec",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1699",
+      "casa_id": "rouvroy-saint-simon",
+      "nota": "Hijo menor del memorialista Saint-Simon"
+    },
+    "louis-nicolas-villeroy": {
+      "nombre": "Louis-Nicolas de Neufville, duque de Villeroy",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1663",
+      "casa_id": "neufville-villeroy",
+      "nota": "Hijo mayor del mariscal de Villeroy y futuro tercer duque"
+    },
+    "camille-neufville-villeroy": {
+      "nombre": "Camille de Neufville de Villeroy",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1666",
+      "casa_id": "neufville-villeroy",
+      "nota": "Hijo del mariscal François de Neufville de Villeroy"
+    },
+    "francois-catherine-neufville": {
+      "nombre": "François-Catherine de Neufville, caballero de Villeroy",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1670",
+      "muerte": "1700",
+      "casa_id": "neufville-villeroy",
+      "nota": "Caballero de Malta y oficial; hijo del mariscal de Villeroy"
+    },
+    "madeleine-therese-neufville": {
+      "nombre": "Madeleine-Thérèse de Neufville de Villeroy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1666",
+      "casa_id": "neufville-villeroy",
+      "nota": "Religiosa carmelita; hija del mariscal de Villeroy"
+    },
+    "francoise-madeleine-neufville": {
+      "nombre": "Françoise-Madeleine de Neufville de Villeroy",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1668",
+      "casa_id": "neufville-villeroy",
+      "nota": "Esposa de Jean de Souza, conde de Prado; hija del mariscal de Villeroy"
+    },
+    "catherine-anne-neufville": {
+      "nombre": "Catherine-Anne de Neufville de Villeroy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1674",
+      "casa_id": "neufville-villeroy",
+      "nota": "Religiosa del Calvario; hija del mariscal de Villeroy"
+    },
+    "francois-hostun": {
+      "nombre": "François d'Hostun, marqués de La Baume",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1678",
+      "muerte": "1704",
+      "casa_id": "hostun-tallard",
+      "nota": "Primogénito del mariscal Tallard, herido mortalmente en Blenheim"
+    },
+    "marie-joseph-hostun": {
+      "nombre": "Marie-Joseph d'Hostun, duque de Hostun",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1684",
+      "casa_id": "hostun-tallard",
+      "nota": "Segundo duque de Tallard; esposo de Marie-Isabelle de Rohan"
+    },
+    "catherine-ferdinande-hostun": {
+      "nombre": "Catherine-Ferdinande d'Hostun",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1682",
+      "casa_id": "hostun-tallard",
+      "nota": "Hija del mariscal Camille d'Hostun de Tallard"
+    },
+    "louise-francoise-rohan": {
+      "nombre": "Louise-Françoise de Rohan-Soubise",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1695",
+      "casa_id": "rohan-soubise",
+      "nota": "Duquesa de La Meilleraye por matrimonio con Guy-Jules-Paul de La Porte Mazarin"
+    },
+    "charlotte-armande-rohan": {
+      "nombre": "Charlotte-Armande de Rohan-Soubise",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1696",
+      "casa_id": "rohan-soubise",
+      "nota": "Abadesa de Jouarre; hija de Hercule-Mériadec de Rohan"
+    },
+    "jules-francois-rohan-soubise": {
+      "nombre": "Jules-François-Louis de Rohan, príncipe de Soubise",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1697",
+      "casa_id": "rohan-soubise",
+      "nota": "Heredero de Soubise y esposo de Anne-Julie de Melun"
+    },
+    "louise-gabrielle-rohan": {
+      "nombre": "Louise-Gabrielle-Julie de Rohan-Soubise",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1704",
+      "casa_id": "rohan-soubise",
+      "nota": "Princesa de Guéméné por matrimonio con Hercule-Mériadec de Rohan-Guéméné"
+    },
+    "charles-rohan-soubise": {
+      "nombre": "Charles de Rohan, príncipe de Soubise",
+      "origen": "Versalles, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1715",
+      "casa_id": "rohan-soubise",
+      "nota": "Hijo de Jules-François-Louis de Rohan y futuro mariscal de Francia"
+    },
+    "charlotte-rohan-1680": {
+      "nombre": "Charlotte de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1680",
+      "casa_id": "rohan-guemene",
+      "nota": "Princesa de Masserano por matrimonio; hija de Charles III de Rohan"
+    },
+    "francois-armand-rohan": {
+      "nombre": "François-Armand de Rohan, príncipe de Montbazon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1682",
+      "muerte": "1717",
+      "casa_id": "rohan-guemene",
+      "nota": "Príncipe de Montbazon; hijo de Charles III de Rohan"
+    },
+    "anne-therese-rohan": {
+      "nombre": "Anne-Thérèse de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1684",
+      "casa_id": "rohan-guemene",
+      "nota": "Abadesa de Jouarre; hija de Charles III de Rohan"
+    },
+    "louis-charles-casimir-rohan": {
+      "nombre": "Louis-Charles-Casimir de Rohan, conde de Rochefort",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1686",
+      "casa_id": "rohan-guemene",
+      "nota": "Hijo de Charles III de Rohan-Guéméné"
+    },
+    "hercule-meriadec-rohan-guemene": {
+      "nombre": "Hercule-Mériadec de Rohan, sexto duque de Montbazon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1688",
+      "casa_id": "rohan-guemene",
+      "nota": "Heredero de Guéméné y Montbazon; esposo de Louise-Gabrielle de Rohan-Soubise"
+    },
+    "marie-anne-benigne-rohan": {
+      "nombre": "Marie-Anne-Bénigne de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1690",
+      "casa_id": "rohan-guemene",
+      "nota": "Abadesa de Panthemont; hija de Charles III de Rohan"
+    },
+    "marie-anne-rohan-1690": {
+      "nombre": "Marie-Anne de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1690",
+      "muerte": "1711",
+      "casa_id": "rohan-guemene",
+      "nota": "Religiosa; hija de Charles III de Rohan"
+    },
+    "angelique-eleonore-rohan": {
+      "nombre": "Angélique-Éléonore de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1691",
+      "casa_id": "rohan-guemene",
+      "nota": "Abadesa; hija de Charles III de Rohan"
+    },
+    "charles-rohan-rochefort": {
+      "nombre": "Charles de Rohan, príncipe de Rochefort",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1693",
+      "casa_id": "rohan-guemene",
+      "nota": "Fundador de la rama de Rochefort; hijo de Charles III de Rohan"
+    },
+    "louis-constantin-rohan": {
+      "nombre": "Louis-Constantin de Rohan-Guéméné",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1697",
+      "casa_id": "rohan-guemene",
+      "nota": "Futuro obispo-príncipe de Estrasburgo y cardenal; hijo de Charles III de Rohan"
+    },
+    "louis-pardaillan-gondrin": {
+      "nombre": "Louis de Pardaillan de Gondrin, marqués de Gondrin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1688",
+      "muerte": "1712",
+      "casa_id": "pardaillan-gondrin",
+      "nota": "Hijo mayor del duque de Antin; primer esposo de Marie-Victoire de Noailles"
+    },
+    "pierre-pardaillan-antin": {
+      "nombre": "Pierre de Pardaillan de Gondrin d'Antin",
+      "origen": "Versalles, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1692",
+      "casa_id": "pardaillan-gondrin",
+      "nota": "Eclesiástico y futuro obispo-duque de Langres; hijo del duque de Antin"
+    },
+    "marie-louise-mortemart": {
+      "nombre": "Marie-Louise de Rochechouart-Mortemart",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1704",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Hija mayor de Louis II, duque de Mortemart"
+    },
+    "louis-paul-mortemart": {
+      "nombre": "Louis-Paul de Rochechouart-Mortemart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1710",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Príncipe de Tonnay-Charente; hijo de Louis II, duque de Mortemart"
+    },
+    "charles-auguste-mortemart": {
+      "nombre": "Charles-Auguste de Rochechouart-Mortemart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1714",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Hijo de Louis II de Mortemart y futuro quinto duque"
+    },
+    "henriette-athenais-mortemart": {
+      "nombre": "Henriette-Athénaïs de Rochechouart-Mortemart",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1715",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Hija de Louis II, duque de Mortemart"
+    },
+    "marie-charles-louis-luynes": {
+      "nombre": "Marie-Charles-Louis d'Albert, quinto duque de Luynes",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1717",
+      "casa_id": "albert-luynes",
+      "nota": "Hijo único del duque Charles-Philippe de Luynes"
+    },
+    "louis-marie-chaulnes": {
+      "nombre": "Louis-Marie d'Albert, vidame de Amiens",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1705",
+      "casa_id": "albert-chaulnes",
+      "nota": "Hijo mayor del duque Louis-Auguste de Chaulnes"
+    },
+    "charles-francois-chaulnes": {
+      "nombre": "Charles-François d'Albert, duque de Picquigny",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1707",
+      "casa_id": "albert-chaulnes",
+      "nota": "Hijo del duque Louis-Auguste de Chaulnes"
+    },
+    "marie-therese-chaulnes": {
+      "nombre": "Marie-Thérèse d'Albert de Chaulnes",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1709",
+      "casa_id": "albert-chaulnes",
+      "nota": "Hija del duque Louis-Auguste de Chaulnes"
+    },
+    "marie-francoise-chaulnes": {
+      "nombre": "Marie-Françoise-de-Sales d'Albert de Chaulnes",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1710",
+      "casa_id": "albert-chaulnes",
+      "nota": "Religiosa; hija del duque Louis-Auguste de Chaulnes"
+    },
+    "michel-ferdinand-chaulnes": {
+      "nombre": "Michel-Ferdinand d'Albert, quinto duque de Chaulnes",
+      "origen": "Versalles, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1714",
+      "casa_id": "albert-chaulnes",
+      "nota": "Hijo del duque de Chaulnes y futuro científico y par de Francia"
+    },
+    "armande-bouillon": {
+      "nombre": "Armande de La Tour d'Auvergne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1697",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Princesa de Épinoy; hija mayor de Emmanuel-Théodose, duque de Bouillon"
+    },
+    "frederic-maurice-casimir-bouillon": {
+      "nombre": "Frédéric-Maurice-Casimir de La Tour d'Auvergne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1702",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Príncipe de Turenne; hijo de Emmanuel-Théodose de Bouillon"
+    },
+    "marie-hortense-bouillon": {
+      "nombre": "Marie-Hortense-Victoire de La Tour d'Auvergne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1704",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Duquesa de Thouars por matrimonio; hija de Emmanuel-Théodose de Bouillon"
+    },
+    "charles-godefroy-bouillon": {
+      "nombre": "Charles-Godefroy de La Tour d'Auvergne",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1706",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Futuro quinto duque de Bouillon; hijo de Emmanuel-Théodose"
+    },
+    "godefroy-girault-bouillon": {
+      "nombre": "Godefroy-Girault de La Tour d'Auvergne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1708",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Duque de Château-Thierry; hijo de Emmanuel-Théodose de Bouillon"
+    },
+    "anne-marie-louise-bouillon": {
+      "nombre": "Anne-Marie-Louise de La Tour d'Auvergne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1722",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Hija de Emmanuel-Théodose de Bouillon y Anne-Marie-Christiane de Simiane"
+    },
+    "armande-felicite-mazarin": {
+      "nombre": "Armande-Félicité de La Porte Mazarin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1691",
+      "casa_id": "la-porte-mazarin",
+      "nota": "Marquesa de Nesle; hija de Paul-Jules, duque de Mazarin"
+    },
+    "guy-jules-paul-mazarin": {
+      "nombre": "Guy-Jules-Paul de La Porte Mazarin",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1701",
+      "casa_id": "la-porte-mazarin",
+      "nota": "Hijo del duque de Mazarin y esposo de Louise-Françoise de Rohan"
+    },
+    "louis-jules-mancini": {
+      "nombre": "Louis-Jules Mancini-Mazarini, duque de Nivernois",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1716",
+      "casa_id": "mancini",
+      "nota": "Hijo único de Philippe-Jules-François Mancini y futuro académico y diplomático"
+    },
+    "francoise-claire-harcourt": {
+      "nombre": "Françoise-Claire d'Harcourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1718",
+      "casa_id": "harcourt",
+      "nota": "Hija mayor de François, segundo duque de Harcourt"
+    },
+    "angelique-adelaide-harcourt": {
+      "nombre": "Angélique-Adélaïde d'Harcourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1719",
+      "casa_id": "harcourt",
+      "nota": "Hija de François, segundo duque de Harcourt"
+    },
+    "gabrielle-lydie-harcourt": {
+      "nombre": "Gabrielle-Lydie d'Harcourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1722",
+      "casa_id": "harcourt",
+      "nota": "Hija de François, segundo duque de Harcourt"
+    },
+    "charles-emmanuel-crussol": {
+      "nombre": "Charles-Emmanuel de Crussol, octavo duque de Uzès",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1707",
+      "casa_id": "crussol-uzes",
+      "nota": "Heredero de Uzès; hijo de Jean-Charles de Crussol"
+    },
+    "anne-julie-francoise-crussol": {
+      "nombre": "Anne-Julie-Françoise de Crussol d'Uzès",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1713",
+      "casa_id": "crussol-uzes",
+      "nota": "Hija de Jean-Charles de Crussol, duque de Uzès"
+    },
+    "antoine-vi-gramont": {
+      "nombre": "Antoine VI de Gramont, duque de Guiche",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1688",
+      "casa_id": "gramont",
+      "nota": "Primogénito de Antoine V de Gramont y teniente general"
+    },
+    "louis-gramont": {
+      "nombre": "Louis de Gramont, conde de Lesparre",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1689",
+      "casa_id": "gramont",
+      "nota": "Hijo de Antoine V de Gramont y futuro sexto duque de Gramont"
+    },
+    "marie-adelaide-gramont": {
+      "nombre": "Marie-Adélaïde de Gramont",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1700",
+      "casa_id": "gramont",
+      "nota": "Hija de Antoine V de Gramont"
+    },
+    "paul-francois-beauvilliers": {
+      "nombre": "Paul-François de Beauvilliers",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1710",
+      "casa_id": "beauvilliers",
+      "nota": "Hijo de Paul-Hippolyte de Beauvilliers, duque de Saint-Aignan"
+    },
+    "paul-louis-beauvilliers": {
+      "nombre": "Paul-Louis de Beauvilliers",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1711",
+      "casa_id": "beauvilliers",
+      "nota": "Hijo de Paul-Hippolyte de Beauvilliers, duque de Saint-Aignan"
+    },
+    "paul-hippolyte-beauvilliers-1712": {
+      "nombre": "Paul-Hippolyte de Beauvilliers, marqués de La Ferté-Saint-Aignan",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1712",
+      "casa_id": "beauvilliers",
+      "nota": "Futuro vicealmirante de Francia; hijo del duque de Saint-Aignan"
+    },
+    "francois-la-rochefoucauld-1681": {
+      "nombre": "François de La Rochefoucauld",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1681",
+      "muerte": "1699",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Primogénito de François VIII de La Rochefoucauld"
+    },
+    "michel-camille-la-rochefoucauld": {
+      "nombre": "Michel-Camille de La Rochefoucauld",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1686",
+      "muerte": "1712",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Hijo de François VIII de La Rochefoucauld"
+    },
+    "roger-la-rochefoucauld": {
+      "nombre": "Roger de La Rochefoucauld, abad de Bec",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1687",
+      "muerte": "1717",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Hijo de François VIII de La Rochefoucauld"
+    },
+    "alexandre-la-rochefoucauld": {
+      "nombre": "Alexandre de La Rochefoucauld, quinto duque de La Rochefoucauld",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1690",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Heredero y futuro quinto duque de La Rochefoucauld"
+    },
+    "guy-la-rochefoucauld": {
+      "nombre": "Guy de La Rochefoucauld, duque de La Roche-Guyon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1698",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Hijo de François VIII de La Rochefoucauld"
+    },
+    "emilie-la-rochefoucauld": {
+      "nombre": "Émilie de La Rochefoucauld",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1700",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Hija de François VIII de La Rochefoucauld"
+    },
+    "louis-marie-daumont": {
+      "nombre": "Louis-Marie d'Aumont, marqués de Villequier",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1691",
+      "casa_id": "aumont",
+      "nota": "Hijo y futuro cuarto duque de Aumont"
+    },
+    "francois-potier-1692": {
+      "nombre": "François-Joachim-Bernard Potier, marqués de Gesvres",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1692",
+      "casa_id": "potier-gesvres",
+      "nota": "Hijo mayor del duque de Gesvres y futuro gobernador de París"
+    },
+    "louis-leon-potier": {
+      "nombre": "Louis-Léon Potier, duque de Tresmes",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1695",
+      "casa_id": "potier-gesvres",
+      "nota": "Hijo de François-Bernard Potier, duque de Gesvres"
+    },
+    "etienne-rene-potier": {
+      "nombre": "Étienne-René Potier de Gesvres",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1697",
+      "casa_id": "potier-gesvres",
+      "nota": "Futuro obispo de Beauvais y cardenal; hijo del duque de Gesvres"
+    },
+    "marie-francoise-potier": {
+      "nombre": "Marie-Françoise Potier de Gesvres",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1697",
+      "casa_id": "potier-gesvres",
+      "nota": "Hija de François-Bernard Potier, duque de Gesvres"
+    },
+    "louis-joseph-bethune": {
+      "nombre": "Louis-Joseph de Béthune, marqués de Charost",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1681",
+      "muerte": "1709",
+      "casa_id": "bethune",
+      "nota": "Primogénito del duque Armand de Béthune-Charost, muerto en Malplaquet"
+    },
+    "paul-francois-bethune": {
+      "nombre": "Paul-François de Béthune, duque de Ancenis",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1682",
+      "casa_id": "bethune",
+      "nota": "Hijo del duque Armand de Béthune-Charost y futuro cuarto duque"
+    },
+    "james-francis-fitzjames": {
+      "nombre": "James Francis Fitz-James Stuart, duque de Liria",
+      "origen": "Saint-Germain-en-Laye, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1696",
+      "casa_id": "fitzjames",
+      "nota": "Primogénito del duque de Berwick y embajador de España en Viena y Moscú"
+    },
+    "henry-james-fitzjames": {
+      "nombre": "Henry James FitzJames, segundo duque de Fitz-James",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1702",
+      "muerte": "1721",
+      "casa_id": "fitzjames",
+      "nota": "Hijo del duque de Berwick y de Anne Bulkeley"
+    },
+    "henriette-fitzjames": {
+      "nombre": "Henriette de Fitz-James",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1705",
+      "casa_id": "fitzjames",
+      "nota": "Hija del primer duque de Berwick"
+    },
+    "marie-emilie-fitzjames": {
+      "nombre": "Marie-Émilie de Fitz-James",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1708",
+      "casa_id": "fitzjames",
+      "nota": "Hija del primer duque de Berwick"
+    },
+    "francois-fitzjames": {
+      "nombre": "François de Fitz-James",
+      "origen": "Saint-Germain-en-Laye, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1709",
+      "casa_id": "fitzjames",
+      "nota": "Futuro tercer duque de Fitz-James y obispo de Soissons"
+    },
+    "charles-fitzjames": {
+      "nombre": "Charles de Fitz-James",
+      "origen": "Saint-Germain-en-Laye, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1712",
+      "casa_id": "fitzjames",
+      "nota": "Futuro cuarto duque de Fitz-James y mariscal de Francia"
+    },
+    "edouard-fitzjames": {
+      "nombre": "Édouard de Fitz-James",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1716",
+      "casa_id": "fitzjames",
+      "nota": "Hijo del primer duque de Berwick"
+    },
+    "anne-sophie-fitzjames": {
+      "nombre": "Anne-Sophie de Fitz-James",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1719",
+      "casa_id": "fitzjames",
+      "nota": "Hija del primer duque de Berwick"
     }
   },
   "padres": {
@@ -6253,6 +7139,326 @@
     "maria-luisa-saboya": [
       "victor-amadeo",
       "ana-maria-orleans"
+    ],
+    "marie-christine-noailles": [
+      "anne-jules-noailles",
+      "marie-francoise-bournonville"
+    ],
+    "charlotte-rouvroy-chimay": [
+      "saint-simon",
+      "marie-gabrielle-durfort"
+    ],
+    "armand-jean-rouvroy": [
+      "saint-simon",
+      "marie-gabrielle-durfort"
+    ],
+    "louis-nicolas-villeroy": [
+      "villeroy",
+      "marguerite-marie-cosse-brissac"
+    ],
+    "camille-neufville-villeroy": [
+      "villeroy",
+      "marguerite-marie-cosse-brissac"
+    ],
+    "francois-catherine-neufville": [
+      "villeroy",
+      "marguerite-marie-cosse-brissac"
+    ],
+    "madeleine-therese-neufville": [
+      "villeroy",
+      "marguerite-marie-cosse-brissac"
+    ],
+    "francoise-madeleine-neufville": [
+      "villeroy",
+      "marguerite-marie-cosse-brissac"
+    ],
+    "catherine-anne-neufville": [
+      "villeroy",
+      "marguerite-marie-cosse-brissac"
+    ],
+    "francois-hostun": [
+      "camille-dhostun-tallard",
+      "marie-catherine-grolee"
+    ],
+    "marie-joseph-hostun": [
+      "camille-dhostun-tallard",
+      "marie-catherine-grolee"
+    ],
+    "catherine-ferdinande-hostun": [
+      "camille-dhostun-tallard",
+      "marie-catherine-grolee"
+    ],
+    "louise-francoise-rohan": [
+      "hercule-meriadec-rohan",
+      "anne-genevieve-levis"
+    ],
+    "charlotte-armande-rohan": [
+      "hercule-meriadec-rohan",
+      "anne-genevieve-levis"
+    ],
+    "jules-francois-rohan-soubise": [
+      "hercule-meriadec-rohan",
+      "anne-genevieve-levis"
+    ],
+    "louise-gabrielle-rohan": [
+      "hercule-meriadec-rohan",
+      "anne-genevieve-levis"
+    ],
+    "charles-rohan-soubise": [
+      "jules-francois-rohan-soubise",
+      "princesse-de-soubise"
+    ],
+    "charlotte-rohan-1680": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "francois-armand-rohan": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "anne-therese-rohan": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "louis-charles-casimir-rohan": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "hercule-meriadec-rohan-guemene": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "marie-anne-benigne-rohan": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "marie-anne-rohan-1690": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "angelique-eleonore-rohan": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "charles-rohan-rochefort": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "louis-constantin-rohan": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "louis-pardaillan-gondrin": [
+      "antin",
+      "julie-francoise-crussol"
+    ],
+    "pierre-pardaillan-antin": [
+      "antin",
+      "julie-francoise-crussol"
+    ],
+    "marie-louise-mortemart": [
+      "louis-mortemart",
+      "marie-henriette-beauvilliers"
+    ],
+    "louis-paul-mortemart": [
+      "louis-mortemart",
+      "marie-henriette-beauvilliers"
+    ],
+    "charles-auguste-mortemart": [
+      "louis-mortemart",
+      "marie-henriette-beauvilliers"
+    ],
+    "henriette-athenais-mortemart": [
+      "louis-mortemart",
+      "marie-henriette-beauvilliers"
+    ],
+    "marie-charles-louis-luynes": [
+      "charles-philippe-luynes",
+      "louise-leontine-borbon"
+    ],
+    "louis-marie-chaulnes": [
+      "louis-auguste-chaulnes",
+      "marie-anne-beaumanoir"
+    ],
+    "charles-francois-chaulnes": [
+      "louis-auguste-chaulnes",
+      "marie-anne-beaumanoir"
+    ],
+    "marie-therese-chaulnes": [
+      "louis-auguste-chaulnes",
+      "marie-anne-beaumanoir"
+    ],
+    "marie-francoise-chaulnes": [
+      "louis-auguste-chaulnes",
+      "marie-anne-beaumanoir"
+    ],
+    "michel-ferdinand-chaulnes": [
+      "louis-auguste-chaulnes",
+      "marie-anne-beaumanoir"
+    ],
+    "armande-bouillon": [
+      "emmanuel-theodose-bouillon",
+      "marie-armande-la-tremoille"
+    ],
+    "frederic-maurice-casimir-bouillon": [
+      "emmanuel-theodose-bouillon",
+      "marie-armande-la-tremoille"
+    ],
+    "marie-hortense-bouillon": [
+      "emmanuel-theodose-bouillon",
+      "marie-armande-la-tremoille"
+    ],
+    "charles-godefroy-bouillon": [
+      "emmanuel-theodose-bouillon",
+      "marie-armande-la-tremoille"
+    ],
+    "godefroy-girault-bouillon": [
+      "emmanuel-theodose-bouillon",
+      "marie-armande-la-tremoille"
+    ],
+    "anne-marie-louise-bouillon": [
+      "emmanuel-theodose-bouillon",
+      "anne-marie-simiane"
+    ],
+    "armande-felicite-mazarin": [
+      "paul-jules-mazarin",
+      "charlotte-felicite-durfort"
+    ],
+    "guy-jules-paul-mazarin": [
+      "paul-jules-mazarin",
+      "charlotte-felicite-durfort"
+    ],
+    "louis-jules-mancini": [
+      "philippe-jules-mancini",
+      "marianna-spinola"
+    ],
+    "francoise-claire-harcourt": [
+      "francois-harcourt",
+      "marie-madeleine-le-tellier"
+    ],
+    "angelique-adelaide-harcourt": [
+      "francois-harcourt",
+      "marie-madeleine-le-tellier"
+    ],
+    "gabrielle-lydie-harcourt": [
+      "francois-harcourt",
+      "marie-madeleine-le-tellier"
+    ],
+    "charles-emmanuel-crussol": [
+      "jean-charles-uzes",
+      "anne-marie-bullion"
+    ],
+    "anne-julie-francoise-crussol": [
+      "jean-charles-uzes",
+      "anne-marie-bullion"
+    ],
+    "antoine-vi-gramont": [
+      "antoine-gramont",
+      "marie-christine-noailles"
+    ],
+    "louis-gramont": [
+      "antoine-gramont",
+      "marie-christine-noailles"
+    ],
+    "marie-adelaide-gramont": [
+      "antoine-gramont",
+      "marie-christine-noailles"
+    ],
+    "paul-francois-beauvilliers": [
+      "paul-hippolyte-st-aignan",
+      "marie-genevieve-montlezun"
+    ],
+    "paul-louis-beauvilliers": [
+      "paul-hippolyte-st-aignan",
+      "marie-genevieve-montlezun"
+    ],
+    "paul-hippolyte-beauvilliers-1712": [
+      "paul-hippolyte-st-aignan",
+      "marie-genevieve-montlezun"
+    ],
+    "francois-la-rochefoucauld-1681": [
+      "francois-la-rochefoucauld",
+      "madeleine-charlotte-le-tellier"
+    ],
+    "michel-camille-la-rochefoucauld": [
+      "francois-la-rochefoucauld",
+      "madeleine-charlotte-le-tellier"
+    ],
+    "roger-la-rochefoucauld": [
+      "francois-la-rochefoucauld",
+      "madeleine-charlotte-le-tellier"
+    ],
+    "alexandre-la-rochefoucauld": [
+      "francois-la-rochefoucauld",
+      "madeleine-charlotte-le-tellier"
+    ],
+    "guy-la-rochefoucauld": [
+      "francois-la-rochefoucauld",
+      "madeleine-charlotte-le-tellier"
+    ],
+    "emilie-la-rochefoucauld": [
+      "francois-la-rochefoucauld",
+      "madeleine-charlotte-le-tellier"
+    ],
+    "louis-marie-daumont": [
+      "louis-daumont",
+      "olympe-brouilly-piennes"
+    ],
+    "francois-potier-1692": [
+      "francois-potier-gesvres",
+      "marie-madeleine-seigliere"
+    ],
+    "louis-leon-potier": [
+      "francois-potier-gesvres",
+      "marie-madeleine-seigliere"
+    ],
+    "etienne-rene-potier": [
+      "francois-potier-gesvres",
+      "marie-madeleine-seigliere"
+    ],
+    "marie-francoise-potier": [
+      "francois-potier-gesvres",
+      "marie-madeleine-seigliere"
+    ],
+    "louis-joseph-bethune": [
+      "charost",
+      "louise-marie-therese-melun"
+    ],
+    "paul-francois-bethune": [
+      "charost",
+      "louise-marie-therese-melun"
+    ],
+    "james-francis-fitzjames": [
+      "duc-de-berwick",
+      "honora-burke"
+    ],
+    "henry-james-fitzjames": [
+      "duc-de-berwick",
+      "anne-bulkeley"
+    ],
+    "henriette-fitzjames": [
+      "duc-de-berwick",
+      "anne-bulkeley"
+    ],
+    "marie-emilie-fitzjames": [
+      "duc-de-berwick",
+      "anne-bulkeley"
+    ],
+    "francois-fitzjames": [
+      "duc-de-berwick",
+      "anne-bulkeley"
+    ],
+    "charles-fitzjames": [
+      "duc-de-berwick",
+      "anne-bulkeley"
+    ],
+    "edouard-fitzjames": [
+      "duc-de-berwick",
+      "anne-bulkeley"
+    ],
+    "anne-sophie-fitzjames": [
+      "duc-de-berwick",
+      "anne-bulkeley"
     ]
   },
   "consortes": [
@@ -6449,6 +7655,209 @@
       "a": "honore-armand-villars",
       "b": "amable-gabrielle-noailles",
       "desde": "1721",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "saint-simon",
+      "b": "marie-gabrielle-durfort",
+      "desde": "1695",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "villeroy",
+      "b": "marguerite-marie-cosse-brissac",
+      "desde": "1662",
+      "hasta": "1708",
+      "estado": "viudez"
+    },
+    {
+      "a": "camille-dhostun-tallard",
+      "b": "marie-catherine-grolee",
+      "desde": "1677",
+      "hasta": "1701",
+      "estado": "viudez"
+    },
+    {
+      "a": "hercule-meriadec-rohan",
+      "b": "anne-genevieve-levis",
+      "desde": "1694",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "rohan-guemene",
+      "b": "charlotte-elisabeth-cochefilet",
+      "desde": "1679",
+      "hasta": "1719",
+      "estado": "viudez"
+    },
+    {
+      "a": "antin",
+      "b": "julie-francoise-crussol",
+      "desde": "1686",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "louis-mortemart",
+      "b": "marie-henriette-beauvilliers",
+      "desde": "1703",
+      "hasta": "1718",
+      "estado": "viudez"
+    },
+    {
+      "a": "charles-philippe-luynes",
+      "b": "louise-leontine-borbon",
+      "desde": "1710",
+      "hasta": "1721",
+      "estado": "viudez"
+    },
+    {
+      "a": "louis-auguste-chaulnes",
+      "b": "marie-anne-beaumanoir",
+      "desde": "1704",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "emmanuel-theodose-bouillon",
+      "b": "marie-armande-la-tremoille",
+      "desde": "1696",
+      "hasta": "1717",
+      "estado": "viudez"
+    },
+    {
+      "a": "emmanuel-theodose-bouillon",
+      "b": "anne-marie-simiane",
+      "desde": "1720",
+      "hasta": "1722",
+      "estado": "viudez"
+    },
+    {
+      "a": "paul-jules-mazarin",
+      "b": "charlotte-felicite-durfort",
+      "desde": "1685",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "philippe-jules-mancini",
+      "b": "marianna-spinola",
+      "desde": "1709",
+      "hasta": "1718",
+      "estado": "viudez"
+    },
+    {
+      "a": "francois-harcourt",
+      "b": "marie-madeleine-le-tellier",
+      "desde": "1717",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "jean-charles-uzes",
+      "b": "anne-marie-bullion",
+      "desde": "1706",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "antoine-gramont",
+      "b": "marie-christine-noailles",
+      "desde": "1687",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "paul-hippolyte-st-aignan",
+      "b": "marie-genevieve-montlezun",
+      "desde": "1707",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "francois-la-rochefoucauld",
+      "b": "madeleine-charlotte-le-tellier",
+      "desde": "1679",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "louis-daumont",
+      "b": "olympe-brouilly-piennes",
+      "desde": "1690",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "francois-potier-gesvres",
+      "b": "marie-madeleine-seigliere",
+      "desde": "1690",
+      "hasta": "1702",
+      "estado": "viudez"
+    },
+    {
+      "a": "charost",
+      "b": "louise-marie-therese-melun",
+      "desde": "1681",
+      "hasta": "1683",
+      "estado": "viudez"
+    },
+    {
+      "a": "duc-de-berwick",
+      "b": "honora-burke",
+      "desde": "1695",
+      "hasta": "1698",
+      "estado": "viudez"
+    },
+    {
+      "a": "duc-de-berwick",
+      "b": "anne-bulkeley",
+      "desde": "1700",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "ventadour",
+      "b": "louis-charles-levis",
+      "desde": "1671",
+      "hasta": "1717",
+      "estado": "viudez"
+    },
+    {
+      "a": "marie-joseph-hostun",
+      "b": "duchesse-de-tallard",
+      "desde": "1713",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "jules-francois-rohan-soubise",
+      "b": "princesse-de-soubise",
+      "desde": "1714",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "louis-pardaillan-gondrin",
+      "b": "marie-victoire-gondrin",
+      "desde": "1707",
+      "hasta": "1712",
+      "estado": "viudez"
+    },
+    {
+      "a": "guy-jules-paul-mazarin",
+      "b": "louise-francoise-rohan",
+      "desde": "1716",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "hercule-meriadec-rohan-guemene",
+      "b": "louise-gabrielle-rohan",
+      "desde": "1718",
       "hasta": null,
       "estado": "vigente"
     }
