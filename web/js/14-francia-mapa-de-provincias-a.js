@@ -1069,6 +1069,12 @@ const ARMAS_SEDES = {
     "conf": "a",
     "fuente": "https://saprat.fr/"
   },
+  "dioc-bourges": {
+    "denominacion": "Armas de la Archidiócesis y ciudad de Bourges",
+    "blason": "De azur, tres carneros pasantes de plata (2 y 1), bordura engrelada de gules; jefe cosido de azur cargado de tres flores de lis de oro. Escudo tradicional de Bourges adoptado en la heráldica de su archidiócesis.",
+    "conf": "a",
+    "fuente": "https://www.diocese-bourges.org/"
+  },
   "dioc-lyon": {
     "denominacion": "Armas del Cabildo primacial (Canónigos-Condes de Lyon)",
     "blason": "De gules, un grifo de plata y un león de oro afrontados.",
@@ -1082,6 +1088,18 @@ const ARMAS_SEDES = {
     "fuente": "https://commons.wikimedia.org/wiki/File:Blason-dioc%C3%A8se-Besan%C3%A7on.svg",
     "autor": "Barsupilami1512 (recreación vectorial)",
     "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "dioc-vienne": {
+    "denominacion": "Armas históricas de la ciudad arzobispal de Vienne (Antiguo Régimen)",
+    "blason": "De oro, un olmo arrancado de sinople cargado en su copa de un cáliz y una hostia de oro, con filacteria de plata brochant sobre el tronco con la divisa VIENNA CIVITAS SANCTA en letras de sable (forma del Antiguo Régimen, anterior a 1887).",
+    "conf": "a",
+    "fuente": "https://armorialdefrance.fr/page_blason.php?ville=12095"
+  },
+  "dioc-bordeaux": {
+    "denominacion": "Armas históricas de la ciudad empleadas para la sede de Burdeos",
+    "blason": "De gules, la Grosse Cloche de plata abierta y mazonada de sable, sumada de un leopardo de oro; mar de azur ondulado de plata cargado de un creciente de plata; jefe de azur sembrado de lises de oro. Armas cívicas históricas bajo el timbre arzobispal.",
+    "conf": "a",
+    "fuente": "https://fr.wikipedia.org/wiki/Armoiries_de_Bordeaux"
   },
   "dioc-auch": {
     "denominacion": "Cuartel arzobispal de las armas históricas de Auch",
@@ -1192,11 +1210,23 @@ const ARMAS_SEDES = {
     "conf": "a",
     "fuente": "https://www.geneanet.org/"
   },
+  "dioc-montpellier": {
+    "denominacion": "Armas históricas de la ciudad empleadas para la sede de Montpellier",
+    "blason": "De azur, trono gótico de oro con Nuestra Señora vestida de gules y azur sosteniendo al Niño Jesús, accostée en jefe de las letras A y M de plata, y sostenida en punta de un escudete de plata con roel de gules. Armas cívicas históricas bajo el timbre episcopal.",
+    "conf": "a",
+    "fuente": "https://armorialdefrance.fr/page_blason.php?ville=13063"
+  },
   "dioc-auxerre": {
     "denominacion": "Armas del Cabildo catedralicio de Saint-Étienne de Auxerre",
     "blason": "De azur, tres piedras (cailloux) de plata en alusión al martirio de san Esteban.",
     "conf": "a",
     "fuente": "https://archives.yonne.fr/"
+  },
+  "dioc-marseille": {
+    "denominacion": "Armas históricas de la ciudad empleadas para la sede de Marsella",
+    "blason": "De plata, una cruz plena de azur. Armas cívicas históricas bajo el timbre episcopal.",
+    "conf": "a",
+    "fuente": "https://fr.wikipedia.org/wiki/Armoiries_de_Marseille"
   },
   "dioc-nantes": {
     "denominacion": "Armas del Cabildo catedralicio de Saint-Pierre-et-Saint-Paul de Nantes",

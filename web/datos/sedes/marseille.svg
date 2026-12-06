@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="230" viewBox="0 0 200 230" role="img">
+<title>Armes du diocèse et de la ville de Marseille</title>
+<defs>
+<radialGradient id="argent-grad" cx="42%" cy="35%" r="72%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="100%" stop-color="#e3e6ec"/>
+</radialGradient>
+<clipPath id="ecu"><path d="M6 6H194V108Q194 186 100 224Q6 186 6 108Z"/></clipPath>
+</defs>
+<g clip-path="url(#ecu)">
+<path fill="url(#argent-grad)" d="M6 6H194V108Q194 186 100 224Q6 186 6 108Z"/>
+<path d="M100 0V230M0 90H200" fill="none" stroke="#1652c8" stroke-width="34"/>
+</g>
+<path d="M6 6H194V108Q194 186 100 224Q6 186 6 108Z" fill="none" stroke="#181818" stroke-width="3"/>
+</svg>
