@@ -1,842 +1,1244 @@
 {
- "schema_version": 1,
- "capa": "publica",
- "fecha_referencia": "1722-06-15",
- "nota": "Solo hechos conocidos en la corte en junio de 1722. Fechas por verificar.",
- "referencias": {
-  "luis-xiii": {
-   "nombre": "Luis XIII",
-   "nacimiento": "1601",
-   "muerte": "1643",
-   "nota": "Rey de Francia"
+  "schema_version": 1,
+  "capa": "publica",
+  "fecha_referencia": "1722-06-15",
+  "nota": "Solo hechos conocidos en la corte en junio de 1722. Fechas por verificar.",
+  "referencias": {
+    "luis-xiii": {
+      "nombre": "Luis XIII",
+      "nacimiento": "1601",
+      "muerte": "1643",
+      "nota": "Rey de Francia",
+      "fuera_de_corte": true,
+      "origen": "Fontainebleau, Francia",
+      "casa_id": "borbon-francia",
+      "conf": "confirmado"
+    },
+    "ana-austria": {
+      "nombre": "Ana de Austria",
+      "nacimiento": "1601",
+      "muerte": "1666",
+      "nota": "Reina de Francia",
+      "fuera_de_corte": true,
+      "origen": "Valladolid, España",
+      "conf": "confirmado"
+    },
+    "luis-xiv": {
+      "nombre": "Luis XIV",
+      "nacimiento": "1638",
+      "muerte": "1715",
+      "nota": "Rey de Francia",
+      "fuera_de_corte": true,
+      "origen": "Saint-Germain-en-Laye, Francia",
+      "casa_id": "borbon-francia",
+      "conf": "confirmado"
+    },
+    "maria-teresa": {
+      "nombre": "María Teresa de Austria",
+      "nacimiento": "1638",
+      "muerte": "1683",
+      "nota": "Reina de Francia",
+      "fuera_de_corte": true,
+      "origen": "El Escorial, España",
+      "conf": "confirmado"
+    },
+    "montespan": {
+      "nombre": "Madame de Montespan",
+      "nacimiento": "1640",
+      "muerte": "1707",
+      "nota": "Favorita de Luis XIV",
+      "fuera_de_corte": true,
+      "origen": "Lussac-les-Châteaux, Poitou, Francia",
+      "casa_id": "rochechouart-mortemart",
+      "conf": "confirmado"
+    },
+    "maintenon": {
+      "nombre": "Madame de Maintenon",
+      "nacimiento": "1635",
+      "muerte": "1719",
+      "nota": "Esposa morganática de Luis XIV",
+      "fuera_de_corte": true,
+      "origen": "Niort, Poitou, Francia",
+      "casa_id": "aubigne",
+      "conf": "confirmado"
+    },
+    "monsieur": {
+      "nombre": "Felipe I de Orleans, Monsieur",
+      "nacimiento": "1640",
+      "muerte": "1701",
+      "nota": "Hermano de Luis XIV",
+      "fuera_de_corte": true,
+      "origen": "Saint-Germain-en-Laye, Francia",
+      "casa_id": "borbon-orleans",
+      "conf": "confirmado"
+    },
+    "henriette-angleterre": {
+      "nombre": "Enriqueta de Inglaterra",
+      "nacimiento": "1644",
+      "muerte": "1670",
+      "nota": "Primera esposa de Monsieur",
+      "fuera_de_corte": true,
+      "origen": "Exeter, Inglaterra",
+      "conf": "confirmado"
+    },
+    "elector-palatino": {
+      "nombre": "Carlos I Luis, elector palatino",
+      "nacimiento": "1617",
+      "muerte": "1680",
+      "nota": "Elector palatino; padre de Liselotte",
+      "fuera_de_corte": true,
+      "origen": "Heidelberg, Palatinado",
+      "casa_id": "wittelsbach-palatinado",
+      "conf": "confirmado"
+    },
+    "charlotte-hesse": {
+      "nombre": "Carlota de Hesse-Kassel",
+      "nacimiento": "1627",
+      "muerte": "1686",
+      "nota": "Princesa de Hesse-Kassel; madre de Liselotte",
+      "fuera_de_corte": true,
+      "origen": "Kassel, Hesse-Kassel",
+      "casa_id": "hesse-kassel",
+      "conf": "confirmado"
+    },
+    "gran-delfin": {
+      "nombre": "Luis, el Gran Delfín",
+      "nacimiento": "1661",
+      "muerte": "1711",
+      "nota": "Hijo de Luis XIV",
+      "fuera_de_corte": true,
+      "origen": "Fontainebleau, Francia",
+      "casa_id": "borbon-francia",
+      "conf": "confirmado"
+    },
+    "mav-baviera": {
+      "nombre": "María Ana Victoria de Baviera",
+      "nacimiento": "1660",
+      "muerte": "1690",
+      "nota": "Delfina",
+      "fuera_de_corte": true,
+      "origen": "Múnich, Baviera",
+      "casa_id": "wittelsbach-baviera",
+      "conf": "confirmado"
+    },
+    "borgona": {
+      "nombre": "Luis, duque de Borgoña",
+      "nacimiento": "1682",
+      "muerte": "1712",
+      "nota": "Delfín",
+      "fuera_de_corte": true,
+      "origen": "Versalles, Francia",
+      "casa_id": "borbon-francia",
+      "conf": "confirmado"
+    },
+    "maria-adelaida": {
+      "nombre": "María Adelaida de Saboya",
+      "nacimiento": "1685",
+      "muerte": "1712",
+      "nota": "Delfina",
+      "fuera_de_corte": true,
+      "origen": "Turín, Saboya",
+      "casa_id": "saboya",
+      "conf": "confirmado"
+    },
+    "bretana": {
+      "nombre": "Luis, duque de Bretaña",
+      "nacimiento": "1707",
+      "muerte": "1712",
+      "nota": "Hermano mayor de Luis XV",
+      "fuera_de_corte": true,
+      "origen": "Versalles, Francia",
+      "casa_id": "borbon-francia",
+      "conf": "confirmado"
+    },
+    "berry": {
+      "nombre": "Carlos, duque de Berry",
+      "nacimiento": "1686",
+      "muerte": "1714",
+      "nota": "Nieto de Luis XIV",
+      "fuera_de_corte": true,
+      "origen": "Versalles, Francia",
+      "casa_id": "borbon-francia",
+      "conf": "confirmado"
+    },
+    "duquesa-berry": {
+      "nombre": "María Luisa Isabel de Orleans, duquesa de Berry",
+      "nacimiento": "1695",
+      "muerte": "1719",
+      "nota": "Hija mayor del Regente",
+      "fuera_de_corte": true,
+      "origen": "Versalles, Francia",
+      "casa_id": "borbon-orleans",
+      "conf": "confirmado"
+    },
+    "felipe-v": {
+      "nombre": "Felipe V de España",
+      "nacimiento": "1683",
+      "muerte": null,
+      "nota": "Rey de España; nieto de Luis XIV"
+    },
+    "maria-luisa-saboya": {
+      "nombre": "María Luisa Gabriela de Saboya",
+      "nacimiento": "1688",
+      "muerte": "1714",
+      "nota": "Primera esposa de Felipe V",
+      "fuera_de_corte": true,
+      "origen": "Turín, Saboya",
+      "casa_id": "saboya",
+      "conf": "confirmado"
+    },
+    "isabel-farnesio": {
+      "nombre": "Isabel de Farnesio",
+      "nacimiento": "1692",
+      "muerte": null,
+      "nota": "Reina de España",
+      "fuera_de_corte": true,
+      "origen": "Parma, Ducado de Parma",
+      "casa_id": "farnesio",
+      "conf": "confirmado"
+    },
+    "victor-amadeo": {
+      "nombre": "Víctor Amadeo II",
+      "nacimiento": "1666",
+      "muerte": null,
+      "nota": "Rey de Cerdeña, duque de Saboya",
+      "fuera_de_corte": true,
+      "origen": "Turín, Saboya",
+      "casa_id": "saboya",
+      "conf": "confirmado"
+    },
+    "ana-maria-orleans": {
+      "nombre": "Ana María de Orleans",
+      "nacimiento": "1669",
+      "muerte": null,
+      "nota": "Reina de Cerdeña; hija de Monsieur",
+      "fuera_de_corte": true,
+      "origen": "Saint-Cloud, Francia",
+      "casa_id": "borbon-orleans",
+      "conf": "confirmado"
+    },
+    "duquesa-lorena": {
+      "nombre": "Isabel Carlota de Orleans",
+      "nacimiento": "1676",
+      "muerte": null,
+      "nota": "Duquesa de Lorena; hermana del Regente",
+      "fuera_de_corte": true,
+      "origen": "Saint-Cloud, Francia",
+      "casa_id": "borbon-orleans",
+      "conf": "confirmado"
+    },
+    "luis-asturias": {
+      "nombre": "Luis, príncipe de Asturias",
+      "nacimiento": "1707",
+      "muerte": null,
+      "nota": "Heredero de España",
+      "fuera_de_corte": true,
+      "origen": "Madrid, España",
+      "casa_id": "borbon-espana",
+      "conf": "confirmado"
+    },
+    "francesco-este": {
+      "nombre": "Francisco de Este",
+      "nacimiento": "1698",
+      "muerte": null,
+      "nota": "Príncipe heredero de Módena",
+      "fuera_de_corte": true,
+      "origen": "Módena, Ducado de Módena",
+      "casa_id": "este",
+      "conf": "confirmado"
+    },
+    "gran-conde": {
+      "nombre": "Luis II de Borbón, el Gran Condé",
+      "nacimiento": "1621",
+      "muerte": "1686",
+      "nota": "Príncipe de Condé y primer príncipe de la sangre",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conde",
+      "conf": "confirmado"
+    },
+    "henri-jules": {
+      "nombre": "Enrique Julio de Borbón-Condé",
+      "nacimiento": "1643",
+      "muerte": "1709",
+      "nota": "Príncipe de Condé",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conde",
+      "conf": "confirmado"
+    },
+    "luis-iii-conde": {
+      "nombre": "Luis III de Borbón-Condé",
+      "nacimiento": "1668",
+      "muerte": "1710",
+      "nota": "Príncipe de Condé",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conde",
+      "conf": "confirmado"
+    },
+    "mlle-bourbon": {
+      "nombre": "María Ana Gabriela de Borbón-Condé",
+      "nacimiento": "1690",
+      "muerte": null,
+      "nota": "Mademoiselle de Bourbon; religiosa",
+      "fuera_de_corte": true,
+      "origen": "Versalles, Francia",
+      "casa_id": "borbon-conde",
+      "conf": "confirmado"
+    },
+    "armand-conti": {
+      "nombre": "Armando de Borbón, príncipe de Conti",
+      "nacimiento": "1629",
+      "muerte": "1666",
+      "nota": "Primer príncipe de Conti",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conti",
+      "conf": "confirmado"
+    },
+    "martinozzi": {
+      "nombre": "Ana María Martinozzi",
+      "nacimiento": "1637",
+      "muerte": "1672",
+      "nota": "Sobrina de Mazarino",
+      "fuera_de_corte": true,
+      "origen": "Fano, Estados Pontificios",
+      "conf": "confirmado"
+    },
+    "francois-louis-conti": {
+      "nombre": "Francisco Luis, príncipe de Conti",
+      "nacimiento": "1664",
+      "muerte": "1709",
+      "nota": "Príncipe de Conti (el Gran Conti)",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conti",
+      "conf": "confirmado"
+    },
+    "marie-anne-conti": {
+      "nombre": "María Ana de Borbón-Conti",
+      "nacimiento": "1689",
+      "muerte": "1720",
+      "nota": "Primera esposa de Monsieur le Duc",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conti",
+      "conf": "confirmado"
+    },
+    "louis-francois-conti": {
+      "nombre": "Luis Francisco de Borbón-Conti",
+      "nacimiento": "1717",
+      "muerte": null,
+      "nota": "Hijo del príncipe de Conti",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conti",
+      "conf": "confirmado"
+    },
+    "mlle-du-maine": {
+      "nombre": "Luisa Francisca de Borbón",
+      "nacimiento": "1707",
+      "muerte": null,
+      "nota": "Mademoiselle du Maine",
+      "fuera_de_corte": true,
+      "origen": "Versalles, Francia",
+      "casa_id": "borbon-maine",
+      "conf": "confirmado"
+    },
+    "ventadour": {
+      "nombre": "Madame de Ventadour",
+      "nacimiento": "1654",
+      "muerte": null,
+      "nota": "Gobernanta de los Hijos de Francia"
+    },
+    "villeroy": {
+      "nombre": "Mariscal de Villeroy",
+      "nacimiento": "1644",
+      "muerte": null,
+      "nota": "Gobernador del rey"
+    },
+    "fleury": {
+      "nombre": "André-Hercule de Fleury",
+      "nacimiento": "1653",
+      "muerte": null,
+      "nota": "Obispo; preceptor del rey"
+    },
+    "dubois": {
+      "nombre": "Cardenal Dubois",
+      "nacimiento": "1656",
+      "muerte": null,
+      "nota": "Antiguo preceptor del Regente; ministro"
+    },
+    "prie": {
+      "nombre": "Marquesa de Prie",
+      "nacimiento": "1698",
+      "muerte": null,
+      "nota": "Amante de Monsieur le Duc"
+    },
+    "la-valliere": {
+      "nombre": "Louise de La Vallière",
+      "nacimiento": "1644",
+      "muerte": "1710",
+      "nota": "Favorita de Luis XIV; madre de María Ana de Borbón (Mademoiselle de Blois / Conti)",
+      "fuera_de_corte": true,
+      "origen": "Tours, Turena, Francia",
+      "casa_id": "la-baume-le-blanc",
+      "conf": "confirmado"
+    },
+    "louis-armand-i-conti": {
+      "nombre": "Luis Armando I de Borbón, príncipe de Conti",
+      "nacimiento": "1661",
+      "muerte": "1685",
+      "nota": "Hermano mayor del Gran Conti; primer esposo de Mademoiselle de Blois",
+      "fuera_de_corte": true,
+      "origen": "París, Francia",
+      "casa_id": "borbon-conti",
+      "conf": "confirmado"
+    },
+    "francois-rohan-soubise": {
+      "nombre": "François de Rohan",
+      "nacimiento": "1630",
+      "muerte": "1712",
+      "nota": "Primer príncipe de Soubise, conde de Rochefort",
+      "conf": "confirmado",
+      "fuente": "https://bibale.irht.cnrs.fr/29381",
+      "fuera_de_corte": true,
+      "origen": "Francia",
+      "casa_id": "rohan-soubise"
+    },
+    "anne-julie-rohan-chabot": {
+      "nombre": "Anne Julie de Rohan-Chabot",
+      "nacimiento": "1648",
+      "muerte": "1709",
+      "nota": "Dama de Soubise y princesa de Soubise por matrimonio",
+      "conf": "confirmado",
+      "fuente": "https://www.archives-nationales.culture.gouv.fr/lhotel-de-soubise",
+      "fuera_de_corte": true,
+      "origen": "Francia",
+      "casa_id": "rohan-chabot"
+    },
+    "hercule-rohan-montbazon": {
+      "nombre": "Hercule de Rohan",
+      "nacimiento": "1568",
+      "muerte": "1654",
+      "nota": "Duque de Montbazon y par de Francia",
+      "conf": "confirmado",
+      "fuente": "https://data.bnf.fr/fr/ark:/12148/cb13496303f",
+      "fuera_de_corte": true,
+      "origen": "Francia",
+      "casa_id": "rohan-guemene"
+    },
+    "marie-bretagne-avaugour": {
+      "nombre": "Marie de Bretagne d’Avaugour",
+      "nacimiento": "1610",
+      "muerte": "1657",
+      "nota": "Duquesa de Montbazon por matrimonio",
+      "conf": "confirmado",
+      "fuente": "https://siefar.org/gb/personnage/marie-davaugour/",
+      "fuera_de_corte": true,
+      "origen": "Sainte-Suzanne, Maine, Francia"
+    },
+    "henri-chabot": {
+      "nombre": "Henri de Chabot",
+      "nacimiento": "c. 1616",
+      "muerte": "1655",
+      "nota": "Duque de Rohan y par de Francia",
+      "conf": "confirmado",
+      "fuente": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D27012332",
+      "fuera_de_corte": true,
+      "origen": "Jarnac, Charente, Francia",
+      "casa_id": "rohan-chabot"
+    },
+    "marguerite-rohan": {
+      "nombre": "Marguerite de Rohan",
+      "nacimiento": "1617",
+      "muerte": "1684",
+      "nota": "Duquesa de Rohan por derecho propio, princesa de Léon",
+      "conf": "confirmado",
+      "fuente": "https://patrimoines-archives.morbihan.fr/fileadmin/Archives/actualites/Fonds_d_archives/IR/FRAD056_00000027H.pdf",
+      "fuera_de_corte": true,
+      "origen": "Pontivy, Bretaña, Francia",
+      "casa_id": "rohan-chabot"
+    },
+    "walter-lawless-luttrell": {
+      "nombre": "Walter Lawless",
+      "variantes": [
+        "Gualtero Laules"
+      ],
+      "origen": "Kilkenny, Irlanda",
+      "nota": "De Talbot’s Inch, cerca de Kilkenny. John O’Hart lo identifica como capitán de Luttrell’s Horse en el ejército irlandés de Jacobo II.",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuentes": [
+        {
+          "nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)",
+          "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="
+        },
+        {
+          "nombre": "John O’Hart, Irish Pedigrees, linaje Lawless",
+          "url": "https://www.libraryireland.com/Pedigrees2/lawless.php"
+        },
+        {
+          "nombre": "Dictionary of Irish Biography, Patrick Lawless",
+          "url": "https://www.dib.ie/node/20411"
+        }
+      ],
+      "casa_id": "lawless"
+    },
+    "anne-bryan-jenkinstown": {
+      "nombre": "Anne Bryan",
+      "variantes": [
+        "Ana Briaon",
+        "Ana Briaen"
+      ],
+      "origen": "Jenkinstown, Irlanda",
+      "nota": "Vecina de Kilkenny con Walter Lawless, su marido, según el expediente de Alcántara de su hijo Patricio.",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuentes": [
+        {
+          "nombre": "Expedientes de Alcántara de Patricio y Thomas Laules (Madrid, 1709)",
+          "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="
+        }
+      ]
+    },
+    "richard-lawless-confederacion": {
+      "nombre": "Richard Lawless",
+      "variantes": [
+        "Ricardo Laules"
+      ],
+      "origen": "Kilkenny, Irlanda",
+      "muerte": "1670",
+      "nota": "Procurador del Consejo Supremo de la Confederación Católica Irlandesa.",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuentes": [
+        {
+          "nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)",
+          "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="
+        },
+        {
+          "nombre": "Dictionary of Irish Biography, Patrick Lawless",
+          "url": "https://www.dib.ie/node/20411"
+        }
+      ],
+      "casa_id": "lawless"
+    },
+    "margaret-denn-grenan": {
+      "nombre": "Margaret Denn",
+      "variantes": [
+        "Margarita Denn"
+      ],
+      "origen": "Talbot’s Inch, Irlanda",
+      "nota": "De la familia Denn de Grenan según O’Hart. El expediente de Alcántara registra su nacimiento en Talbot’s Inch y su vecindad en Kilkenny.",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuentes": [
+        {
+          "nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)",
+          "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="
+        },
+        {
+          "nombre": "John O’Hart, Irish Pedigrees, linaje Lawless",
+          "url": "https://www.libraryireland.com/Pedigrees2/lawless.php"
+        }
+      ]
+    },
+    "john-bryan-jenkinstown": {
+      "nombre": "John Bryan",
+      "variantes": [
+        "Juan de Briaen"
+      ],
+      "origen": "Jenkinstown, Irlanda",
+      "nota": "Natural y vecino de Jenkinstown según el expediente de Alcántara de su nieto Patricio Laules.",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuentes": [
+        {
+          "nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)",
+          "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="
+        }
+      ]
+    },
+    "anne-staines-kilkenny": {
+      "nombre": "Anne Staines",
+      "variantes": [
+        "Ana Staines"
+      ],
+      "origen": "Kilkenny, Irlanda",
+      "nota": "Natural de Kilkenny y vecina de Jenkinstown según el expediente de Alcántara de su nieto Patricio Laules.",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuentes": [
+        {
+          "nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)",
+          "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="
+        }
+      ]
+    },
+    "odoardo-farnesio": {
+      "nombre": "Odoardo Farnesio",
+      "nacimiento": "1666",
+      "muerte": "1693",
+      "origen": "Colorno, Ducado de Parma",
+      "casa_id": "farnesio",
+      "nota": "Príncipe heredero de Parma; padre de Isabel de Farnesio",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "dorotea-sofia-neoburgo": {
+      "nombre": "Dorotea Sofía de Neoburgo",
+      "nacimiento": "1670",
+      "muerte": "1748",
+      "origen": "Neoburgo del Danubio, Baviera",
+      "casa_id": "wittelsbach-palatinado",
+      "nota": "Duquesa consorte de Parma; madre de Isabel de Farnesio",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "gabriel-mortemart": {
+      "nombre": "Gabriel de Rochechouart, duque de Mortemart",
+      "nacimiento": "1600",
+      "muerte": "1675",
+      "origen": "Francia",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Primer duque de Mortemart y gobernador de París; padre de Madame de Montespan",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "diane-grandseigne": {
+      "nombre": "Diane de Grandseigne",
+      "nacimiento": "c. 1610",
+      "muerte": "1666",
+      "origen": "Lussac-les-Châteaux, Poitou, Francia",
+      "nota": "Duquesa consorte de Mortemart; madre de Madame de Montespan",
+      "conf": "probable",
+      "fuera_de_corte": true
+    },
+    "federico-v-palatino": {
+      "nombre": "Federico V, elector palatino",
+      "nacimiento": "1596",
+      "muerte": "1632",
+      "origen": "Deinschwang, Alto Palatinado",
+      "casa_id": "wittelsbach-palatinado",
+      "nota": "Elector palatino y efímero rey de Bohemia («el Rey de Invierno»)",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "isabel-estuardo": {
+      "nombre": "Isabel Estuardo",
+      "nacimiento": "1596",
+      "muerte": "1662",
+      "origen": "Palacio de Falkland, Escocia",
+      "nota": "Hija de Jacobo I de Inglaterra y VI de Escocia; reina de Bohemia",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "guillermo-v-hesse": {
+      "nombre": "Guillermo V, landgrave de Hesse-Kassel",
+      "nacimiento": "1602",
+      "muerte": "1637",
+      "origen": "Kassel, Hesse-Kassel",
+      "casa_id": "hesse-kassel",
+      "nota": "Landgrave de Hesse-Kassel; abuelo materno de Liselotte",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "amalia-hanau": {
+      "nombre": "Amalia Isabel de Hanau-Münzenberg",
+      "nacimiento": "1602",
+      "muerte": "1651",
+      "origen": "Hanau, Hesse",
+      "nota": "Landgravina y regente de Hesse-Kassel; abuela materna de Liselotte",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "claire-clemence-maille": {
+      "nombre": "Claire-Clémence de Maillé-Brézé",
+      "nacimiento": "1628",
+      "muerte": "1694",
+      "origen": "Castillo de Brézé, Anjou, Francia",
+      "nota": "Sobrina del cardenal Richelieu; esposa del Gran Condé",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "eduardo-palatinado": {
+      "nombre": "Eduardo del Palatinado-Simmern",
+      "nacimiento": "1625",
+      "muerte": "1663",
+      "origen": "La Haya, Provincias Unidas",
+      "casa_id": "wittelsbach-palatinado",
+      "nota": "Príncipe palatino convertido al catolicismo; padre de Ana Enriqueta, princesa de Condé",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "ana-gonzaga": {
+      "nombre": "Ana Gonzaga de Cléveris y Nevers",
+      "nacimiento": "1616",
+      "muerte": "1684",
+      "origen": "París, Francia",
+      "casa_id": "gonzaga",
+      "nota": "Princesa palatina; figura influyente en la corte de Luis XIV y madre de Ana Enriqueta de Condé",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "fernando-maria-baviera": {
+      "nombre": "Fernando María, elector de Baviera",
+      "nacimiento": "1636",
+      "muerte": "1679",
+      "origen": "Múnich, Baviera",
+      "casa_id": "wittelsbach-baviera",
+      "nota": "Elector de Baviera; abuelo materno de Felipe V de España",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "enriqueta-adelaida-saboya": {
+      "nombre": "Enriqueta Adelaida de Saboya",
+      "nacimiento": "1636",
+      "muerte": "1676",
+      "origen": "Turín, Saboya",
+      "casa_id": "saboya",
+      "nota": "Electora consorte de Baviera; abuela materna de Felipe V de España",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "laurent-le-blanc": {
+      "nombre": "Laurent de La Baume Le Blanc",
+      "nacimiento": "1611",
+      "muerte": "1651",
+      "origen": "Tours, Turena, Francia",
+      "casa_id": "la-baume-le-blanc",
+      "nota": "Señor de La Vallière y gobernador de Amboise; padre de Louise de La Vallière",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "francoise-le-provost": {
+      "nombre": "Françoise Le Provost",
+      "nacimiento": "c. 1615",
+      "muerte": "1686",
+      "origen": "Turena, Francia",
+      "nota": "Madre de Louise de La Vallière; viuda de Laurent de La Baume Le Blanc",
+      "conf": "probable",
+      "fuera_de_corte": true
+    },
+    "carlos-gonzaga-nevers": {
+      "nombre": "Carlos I Gonzaga, duque de Mantua",
+      "nacimiento": "1580",
+      "muerte": "1637",
+      "origen": "París, Francia",
+      "casa_id": "gonzaga",
+      "nota": "Duque de Nevers, Rethel y Mantua; padre de Ana Gonzaga",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "catherine-lorraine-mayenne": {
+      "nombre": "Catalina de Lorena-Mayena",
+      "nacimiento": "1585",
+      "muerte": "1618",
+      "origen": "Francia",
+      "nota": "Hija de Carlos, duque de Mayena; duquesa de Nevers y madre de Ana Gonzaga",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    }
   },
-  "ana-austria": {
-   "nombre": "Ana de Austria",
-   "nacimiento": "1601",
-   "muerte": "1666",
-   "nota": "Reina de Francia"
+  "padres": {
+    "luis-xiv": [
+      "luis-xiii",
+      "ana-austria"
+    ],
+    "monsieur": [
+      "luis-xiii",
+      "ana-austria"
+    ],
+    "gran-delfin": [
+      "luis-xiv",
+      "maria-teresa"
+    ],
+    "francoise-marie-blois": [
+      "luis-xiv",
+      "montespan"
+    ],
+    "louise-francoise-duchesse": [
+      "luis-xiv",
+      "montespan"
+    ],
+    "duc-du-maine": [
+      "luis-xiv",
+      "montespan"
+    ],
+    "comte-de-toulouse": [
+      "luis-xiv",
+      "montespan"
+    ],
+    "liselotte": [
+      "elector-palatino",
+      "charlotte-hesse"
+    ],
+    "felipe-ii-orleans": [
+      "monsieur",
+      "liselotte"
+    ],
+    "duquesa-lorena": [
+      "monsieur",
+      "liselotte"
+    ],
+    "ana-maria-orleans": [
+      "monsieur",
+      "henriette-angleterre"
+    ],
+    "borgona": [
+      "gran-delfin",
+      "mav-baviera"
+    ],
+    "felipe-v": [
+      "gran-delfin",
+      "mav-baviera"
+    ],
+    "berry": [
+      "gran-delfin",
+      "mav-baviera"
+    ],
+    "maria-adelaida": [
+      "victor-amadeo",
+      "ana-maria-orleans"
+    ],
+    "luis-xv": [
+      "borgona",
+      "maria-adelaida"
+    ],
+    "bretana": [
+      "borgona",
+      "maria-adelaida"
+    ],
+    "mariana-victoria": [
+      "felipe-v",
+      "isabel-farnesio"
+    ],
+    "luis-asturias": [
+      "felipe-v",
+      "maria-luisa-saboya"
+    ],
+    "duquesa-berry": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
+    "louise-adelaide-chelles": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
+    "charlotte-aglae": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
+    "luis-orleans-chartres": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
+    "louise-elisabeth-montpensier": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
+    "philippine-elisabeth-beaujolais": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
+    "louise-diane": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
+    "henri-jules": [
+      "gran-conde",
+      "claire-clemence-maille"
+    ],
+    "luis-iii-conde": [
+      "henri-jules",
+      "anne-henriette"
+    ],
+    "marie-therese-conti": [
+      "henri-jules",
+      "anne-henriette"
+    ],
+    "duchesse-du-maine": [
+      "henri-jules",
+      "anne-henriette"
+    ],
+    "mlle-bourbon": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "luis-enrique-borbon": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "louise-elisabeth-conti": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "louise-anne-charolais": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "marie-anne-clermont": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "charles-charolais": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "henriette-vermandois": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "elisabeth-sens": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "louis-clermont": [
+      "luis-iii-conde",
+      "louise-francoise-duchesse"
+    ],
+    "francois-louis-conti": [
+      "armand-conti",
+      "martinozzi"
+    ],
+    "marie-anne-conti": [
+      "francois-louis-conti",
+      "marie-therese-conti"
+    ],
+    "louis-armand-conti": [
+      "francois-louis-conti",
+      "marie-therese-conti"
+    ],
+    "louise-adelaide-roche": [
+      "francois-louis-conti",
+      "marie-therese-conti"
+    ],
+    "louis-francois-conti": [
+      "louis-armand-conti",
+      "louise-elisabeth-conti"
+    ],
+    "prince-de-dombes": [
+      "duc-du-maine",
+      "duchesse-du-maine"
+    ],
+    "comte-d-eu": [
+      "duc-du-maine",
+      "duchesse-du-maine"
+    ],
+    "mlle-du-maine": [
+      "duc-du-maine",
+      "duchesse-du-maine"
+    ],
+    "marie-anne-blois-conti": [
+      "luis-xiv",
+      "la-valliere"
+    ],
+    "louis-armand-i-conti": [
+      "armand-conti",
+      "martinozzi"
+    ],
+    "cardenal-rohan": [
+      "francois-rohan-soubise",
+      "anne-julie-rohan-chabot"
+    ],
+    "francois-rohan-soubise": [
+      "hercule-rohan-montbazon",
+      "marie-bretagne-avaugour"
+    ],
+    "anne-julie-rohan-chabot": [
+      "henri-chabot",
+      "marguerite-rohan"
+    ],
+    "patricio-laules": [
+      "walter-lawless-luttrell",
+      "anne-bryan-jenkinstown"
+    ],
+    "walter-lawless-luttrell": [
+      "richard-lawless-confederacion",
+      "margaret-denn-grenan"
+    ],
+    "anne-bryan-jenkinstown": [
+      "john-bryan-jenkinstown",
+      "anne-staines-kilkenny"
+    ],
+    "isabel-farnesio": [
+      "odoardo-farnesio",
+      "dorotea-sofia-neoburgo"
+    ],
+    "montespan": [
+      "gabriel-mortemart",
+      "diane-grandseigne"
+    ],
+    "elector-palatino": [
+      "federico-v-palatino",
+      "isabel-estuardo"
+    ],
+    "charlotte-hesse": [
+      "guillermo-v-hesse",
+      "amalia-hanau"
+    ],
+    "anne-henriette": [
+      "eduardo-palatinado",
+      "ana-gonzaga"
+    ],
+    "eduardo-palatinado": [
+      "federico-v-palatino",
+      "isabel-estuardo"
+    ],
+    "ana-gonzaga": [
+      "carlos-gonzaga-nevers",
+      "catherine-lorraine-mayenne"
+    ],
+    "mav-baviera": [
+      "fernando-maria-baviera",
+      "enriqueta-adelaida-saboya"
+    ],
+    "la-valliere": [
+      "laurent-le-blanc",
+      "francoise-le-provost"
+    ]
   },
-  "luis-xiv": {
-   "nombre": "Luis XIV",
-   "nacimiento": "1638",
-   "muerte": "1715",
-   "nota": "Rey de Francia"
-  },
-  "maria-teresa": {
-   "nombre": "María Teresa de Austria",
-   "nacimiento": "1638",
-   "muerte": "1683",
-   "nota": "Reina de Francia"
-  },
-  "montespan": {
-   "nombre": "Madame de Montespan",
-   "nacimiento": "1640",
-   "muerte": "1707",
-   "nota": "Favorita de Luis XIV"
-  },
-  "maintenon": {
-   "nombre": "Madame de Maintenon",
-   "nacimiento": "1635",
-   "muerte": "1719",
-   "nota": "Esposa morganática de Luis XIV"
-  },
-  "monsieur": {
-   "nombre": "Felipe I de Orleans, Monsieur",
-   "nacimiento": "1640",
-   "muerte": "1701",
-   "nota": "Hermano de Luis XIV"
-  },
-  "henriette-angleterre": {
-   "nombre": "Enriqueta de Inglaterra",
-   "nacimiento": "1644",
-   "muerte": "1670",
-   "nota": "Primera esposa de Monsieur"
-  },
-  "elector-palatino": {
-   "nombre": "Carlos I Luis, elector palatino",
-   "nacimiento": "1617",
-   "muerte": "1680",
-   "nota": ""
-  },
-  "charlotte-hesse": {
-   "nombre": "Carlota de Hesse-Kassel",
-   "nacimiento": "1627",
-   "muerte": "1686",
-   "nota": ""
-  },
-  "gran-delfin": {
-   "nombre": "Luis, el Gran Delfín",
-   "nacimiento": "1661",
-   "muerte": "1711",
-   "nota": "Hijo de Luis XIV"
-  },
-  "mav-baviera": {
-   "nombre": "María Ana Victoria de Baviera",
-   "nacimiento": "1660",
-   "muerte": "1690",
-   "nota": "Delfina"
-  },
-  "borgona": {
-   "nombre": "Luis, duque de Borgoña",
-   "nacimiento": "1682",
-   "muerte": "1712",
-   "nota": "Delfín"
-  },
-  "maria-adelaida": {
-   "nombre": "María Adelaida de Saboya",
-   "nacimiento": "1685",
-   "muerte": "1712",
-   "nota": "Delfina"
-  },
-  "bretana": {
-   "nombre": "Luis, duque de Bretaña",
-   "nacimiento": "1707",
-   "muerte": "1712",
-   "nota": "Hermano mayor de Luis XV"
-  },
-  "berry": {
-   "nombre": "Carlos, duque de Berry",
-   "nacimiento": "1686",
-   "muerte": "1714",
-   "nota": "Nieto de Luis XIV"
-  },
-  "duquesa-berry": {
-   "nombre": "María Luisa Isabel de Orleans, duquesa de Berry",
-   "nacimiento": "1695",
-   "muerte": "1719",
-   "nota": "Hija mayor del Regente"
-  },
-  "felipe-v": {
-   "nombre": "Felipe V de España",
-   "nacimiento": "1683",
-   "muerte": null,
-   "nota": "Rey de España; nieto de Luis XIV"
-  },
-  "maria-luisa-saboya": {
-   "nombre": "María Luisa Gabriela de Saboya",
-   "nacimiento": "1688",
-   "muerte": "1714",
-   "nota": "Primera esposa de Felipe V"
-  },
-  "isabel-farnesio": {
-   "nombre": "Isabel de Farnesio",
-   "nacimiento": "1692",
-   "muerte": null,
-   "nota": "Reina de España"
-  },
-  "victor-amadeo": {
-   "nombre": "Víctor Amadeo II",
-   "nacimiento": "1666",
-   "muerte": null,
-   "nota": "Rey de Cerdeña, duque de Saboya"
-  },
-  "ana-maria-orleans": {
-   "nombre": "Ana María de Orleans",
-   "nacimiento": "1669",
-   "muerte": null,
-   "nota": "Reina de Cerdeña; hija de Monsieur"
-  },
-  "duquesa-lorena": {
-   "nombre": "Isabel Carlota de Orleans",
-   "nacimiento": "1676",
-   "muerte": null,
-   "nota": "Duquesa de Lorena; hermana del Regente"
-  },
-  "luis-asturias": {
-   "nombre": "Luis, príncipe de Asturias",
-   "nacimiento": "1707",
-   "muerte": null,
-   "nota": "Heredero de España"
-  },
-  "francesco-este": {
-   "nombre": "Francisco de Este",
-   "nacimiento": "1698",
-   "muerte": null,
-   "nota": "Príncipe heredero de Módena"
-  },
-  "gran-conde": {
-   "nombre": "Luis II de Borbón, el Gran Condé",
-   "nacimiento": "1621",
-   "muerte": "1686",
-   "nota": ""
-  },
-  "henri-jules": {
-   "nombre": "Enrique Julio de Borbón-Condé",
-   "nacimiento": "1643",
-   "muerte": "1709",
-   "nota": "Príncipe de Condé"
-  },
-  "luis-iii-conde": {
-   "nombre": "Luis III de Borbón-Condé",
-   "nacimiento": "1668",
-   "muerte": "1710",
-   "nota": "Príncipe de Condé"
-  },
-  "mlle-bourbon": {
-   "nombre": "María Ana Gabriela de Borbón-Condé",
-   "nacimiento": "1690",
-   "muerte": null,
-   "nota": "Mademoiselle de Bourbon; religiosa"
-  },
-  "armand-conti": {
-   "nombre": "Armando de Borbón, príncipe de Conti",
-   "nacimiento": "1629",
-   "muerte": "1666",
-   "nota": ""
-  },
-  "martinozzi": {
-   "nombre": "Ana María Martinozzi",
-   "nacimiento": "1637",
-   "muerte": "1672",
-   "nota": "Sobrina de Mazarino"
-  },
-  "francois-louis-conti": {
-   "nombre": "Francisco Luis, príncipe de Conti",
-   "nacimiento": "1664",
-   "muerte": "1709",
-   "nota": ""
-  },
-  "marie-anne-conti": {
-   "nombre": "María Ana de Borbón-Conti",
-   "nacimiento": "1689",
-   "muerte": "1720",
-   "nota": "Primera esposa de Monsieur le Duc"
-  },
-  "louis-francois-conti": {
-   "nombre": "Luis Francisco de Borbón-Conti",
-   "nacimiento": "1717",
-   "muerte": null,
-   "nota": "Hijo del príncipe de Conti"
-  },
-  "mlle-du-maine": {
-   "nombre": "Luisa Francisca de Borbón",
-   "nacimiento": "1707",
-   "muerte": null,
-   "nota": "Mademoiselle du Maine"
-  },
-  "ventadour": {
-   "nombre": "Madame de Ventadour",
-   "nacimiento": "1654",
-   "muerte": null,
-   "nota": "Gobernanta de los Hijos de Francia"
-  },
-  "villeroy": {
-   "nombre": "Mariscal de Villeroy",
-   "nacimiento": "1644",
-   "muerte": null,
-   "nota": "Gobernador del rey"
-  },
-  "fleury": {
-   "nombre": "André-Hercule de Fleury",
-   "nacimiento": "1653",
-   "muerte": null,
-   "nota": "Obispo; preceptor del rey"
-  },
-  "dubois": {
-   "nombre": "Cardenal Dubois",
-   "nacimiento": "1656",
-   "muerte": null,
-   "nota": "Antiguo preceptor del Regente; ministro"
-  },
-  "prie": {
-   "nombre": "Marquesa de Prie",
-   "nacimiento": "1698",
-   "muerte": null,
-   "nota": "Amante de Monsieur le Duc"
-  },
-  "la-valliere": {
-   "nombre": "Louise de La Vallière",
-   "nacimiento": "1644",
-   "muerte": "1710",
-   "nota": "Favorita de Luis XIV; madre de María Ana de Borbón (Mademoiselle de Blois / Conti)"
-  },
-  "louis-armand-i-conti": {
-   "nombre": "Luis Armando I de Borbón, príncipe de Conti",
-   "nacimiento": "1661",
-   "muerte": "1685",
-   "nota": "Hermano mayor del Gran Conti; primer esposo de Mademoiselle de Blois"
-  },
-  "francois-rohan-soubise": {
-   "nombre": "François de Rohan",
-   "nacimiento": "1630",
-   "muerte": "1712",
-   "nota": "Primer príncipe de Soubise, conde de Rochefort",
-   "conf": "confirmado",
-   "fuente": "https://bibale.irht.cnrs.fr/29381"
-  },
-  "anne-julie-rohan-chabot": {
-   "nombre": "Anne Julie de Rohan-Chabot",
-   "nacimiento": "1648",
-   "muerte": "1709",
-   "nota": "Dama de Soubise y princesa de Soubise por matrimonio",
-   "conf": "confirmado",
-   "fuente": "https://www.archives-nationales.culture.gouv.fr/lhotel-de-soubise"
-  },
-  "hercule-rohan-montbazon": {
-   "nombre": "Hercule de Rohan",
-   "nacimiento": "1568",
-   "muerte": "1654",
-   "nota": "Duque de Montbazon y par de Francia",
-   "conf": "confirmado",
-   "fuente": "https://data.bnf.fr/fr/ark:/12148/cb13496303f"
-  },
-  "marie-bretagne-avaugour": {
-   "nombre": "Marie de Bretagne d’Avaugour",
-   "nacimiento": "1610",
-   "muerte": "1657",
-   "nota": "Duquesa de Montbazon por matrimonio",
-   "conf": "confirmado",
-   "fuente": "https://siefar.org/gb/personnage/marie-davaugour/"
-  },
-  "henri-chabot": {
-   "nombre": "Henri de Chabot",
-   "nacimiento": "c. 1616",
-   "muerte": "1655",
-   "nota": "Duque de Rohan y par de Francia",
-   "conf": "confirmado",
-   "fuente": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D27012332"
-  },
-  "marguerite-rohan": {
-   "nombre": "Marguerite de Rohan",
-   "nacimiento": "1617",
-   "muerte": "1684",
-   "nota": "Duquesa de Rohan por derecho propio, princesa de Léon",
-   "conf": "confirmado",
-   "fuente": "https://patrimoines-archives.morbihan.fr/fileadmin/Archives/actualites/Fonds_d_archives/IR/FRAD056_00000027H.pdf"
-  },
-  "walter-lawless-luttrell": {
-   "nombre": "Walter Lawless",
-   "variantes": ["Gualtero Laules"],
-   "origen": "Kilkenny, Irlanda",
-   "nota": "De Talbot’s Inch, cerca de Kilkenny. John O’Hart lo identifica como capitán de Luttrell’s Horse en el ejército irlandés de Jacobo II.",
-   "conf": "confirmado",
-   "fuera_de_corte": true,
-   "fuentes": [
-    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="},
-    {"nombre": "John O’Hart, Irish Pedigrees, linaje Lawless", "url": "https://www.libraryireland.com/Pedigrees2/lawless.php"},
-    {"nombre": "Dictionary of Irish Biography, Patrick Lawless", "url": "https://www.dib.ie/node/20411"}
-   ]
-  },
-  "anne-bryan-jenkinstown": {
-   "nombre": "Anne Bryan",
-   "variantes": ["Ana Briaon", "Ana Briaen"],
-   "origen": "Jenkinstown, Irlanda",
-   "nota": "Vecina de Kilkenny con Walter Lawless, su marido, según el expediente de Alcántara de su hijo Patricio.",
-   "conf": "confirmado",
-   "fuera_de_corte": true,
-   "fuentes": [
-    {"nombre": "Expedientes de Alcántara de Patricio y Thomas Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="}
-   ]
-  },
-  "richard-lawless-confederacion": {
-   "nombre": "Richard Lawless",
-   "variantes": ["Ricardo Laules"],
-   "origen": "Kilkenny, Irlanda",
-   "muerte": "1670",
-   "nota": "Procurador del Consejo Supremo de la Confederación Católica Irlandesa.",
-   "conf": "confirmado",
-   "fuera_de_corte": true,
-   "fuentes": [
-    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="},
-    {"nombre": "Dictionary of Irish Biography, Patrick Lawless", "url": "https://www.dib.ie/node/20411"}
-   ]
-  },
-  "margaret-denn-grenan": {
-   "nombre": "Margaret Denn",
-   "variantes": ["Margarita Denn"],
-   "origen": "Talbot’s Inch, Irlanda",
-   "nota": "De la familia Denn de Grenan según O’Hart. El expediente de Alcántara registra su nacimiento en Talbot’s Inch y su vecindad en Kilkenny.",
-   "conf": "confirmado",
-   "fuera_de_corte": true,
-   "fuentes": [
-    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="},
-    {"nombre": "John O’Hart, Irish Pedigrees, linaje Lawless", "url": "https://www.libraryireland.com/Pedigrees2/lawless.php"}
-   ]
-  },
-  "john-bryan-jenkinstown": {
-   "nombre": "John Bryan",
-   "variantes": ["Juan de Briaen"],
-   "origen": "Jenkinstown, Irlanda",
-   "nota": "Natural y vecino de Jenkinstown según el expediente de Alcántara de su nieto Patricio Laules.",
-   "conf": "confirmado",
-   "fuera_de_corte": true,
-   "fuentes": [
-    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="}
-   ]
-  },
-  "anne-staines-kilkenny": {
-   "nombre": "Anne Staines",
-   "variantes": ["Ana Staines"],
-   "origen": "Kilkenny, Irlanda",
-   "nota": "Natural de Kilkenny y vecina de Jenkinstown según el expediente de Alcántara de su nieto Patricio Laules.",
-   "conf": "confirmado",
-   "fuera_de_corte": true,
-   "fuentes": [
-    {"nombre": "Expediente de Alcántara de Patricio Laules (Madrid, 1709)", "url": "https://irishmanuscripts.ie/digital/Spanish%20Knights%20of%20Irish%20Origin%20Vol%20IV.pdf?x33853="}
-   ]
-  }
- },
- "padres": {
-  "luis-xiv": [
-   "luis-xiii",
-   "ana-austria"
+  "consortes": [
+    {
+      "a": "luis-xiii",
+      "b": "ana-austria",
+      "desde": "1615",
+      "hasta": "1643",
+      "estado": "viudez"
+    },
+    {
+      "a": "luis-xiv",
+      "b": "maria-teresa",
+      "desde": "1660",
+      "hasta": "1683",
+      "estado": "viudez"
+    },
+    {
+      "a": "luis-xiv",
+      "b": "maintenon",
+      "desde": "1683",
+      "hasta": "1715",
+      "estado": "muerte"
+    },
+    {
+      "a": "monsieur",
+      "b": "henriette-angleterre",
+      "desde": "1661",
+      "hasta": "1670",
+      "estado": "viudez"
+    },
+    {
+      "a": "monsieur",
+      "b": "liselotte",
+      "desde": "1671",
+      "hasta": "1701",
+      "estado": "viudez"
+    },
+    {
+      "a": "elector-palatino",
+      "b": "charlotte-hesse",
+      "desde": "1650",
+      "hasta": "1680",
+      "estado": "muerte"
+    },
+    {
+      "a": "gran-delfin",
+      "b": "mav-baviera",
+      "desde": "1680",
+      "hasta": "1690",
+      "estado": "viudez"
+    },
+    {
+      "a": "borgona",
+      "b": "maria-adelaida",
+      "desde": "1697",
+      "hasta": "1712",
+      "estado": "muerte"
+    },
+    {
+      "a": "berry",
+      "b": "duquesa-berry",
+      "desde": "1710",
+      "hasta": "1714",
+      "estado": "viudez"
+    },
+    {
+      "a": "felipe-v",
+      "b": "maria-luisa-saboya",
+      "desde": "1701",
+      "hasta": "1714",
+      "estado": "viudez"
+    },
+    {
+      "a": "felipe-v",
+      "b": "isabel-farnesio",
+      "desde": "1714",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "victor-amadeo",
+      "b": "ana-maria-orleans",
+      "desde": "1684",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "felipe-ii-orleans",
+      "b": "francoise-marie-blois",
+      "desde": "1692",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "luis-xv",
+      "b": "mariana-victoria",
+      "desde": "1721",
+      "hasta": null,
+      "estado": "prometidos"
+    },
+    {
+      "a": "luis-asturias",
+      "b": "louise-elisabeth-montpensier",
+      "desde": "1722",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "francesco-este",
+      "b": "charlotte-aglae",
+      "desde": "1720",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "henri-jules",
+      "b": "anne-henriette",
+      "desde": "1663",
+      "hasta": "1709",
+      "estado": "viudez"
+    },
+    {
+      "a": "luis-iii-conde",
+      "b": "louise-francoise-duchesse",
+      "desde": "1685",
+      "hasta": "1710",
+      "estado": "viudez"
+    },
+    {
+      "a": "armand-conti",
+      "b": "martinozzi",
+      "desde": "1654",
+      "hasta": "1666",
+      "estado": "viudez"
+    },
+    {
+      "a": "francois-louis-conti",
+      "b": "marie-therese-conti",
+      "desde": "1688",
+      "hasta": "1709",
+      "estado": "viudez"
+    },
+    {
+      "a": "luis-enrique-borbon",
+      "b": "marie-anne-conti",
+      "desde": "1713",
+      "hasta": "1720",
+      "estado": "viudez"
+    },
+    {
+      "a": "louis-armand-conti",
+      "b": "louise-elisabeth-conti",
+      "desde": "1713",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "duc-du-maine",
+      "b": "duchesse-du-maine",
+      "desde": "1692",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "louis-armand-i-conti",
+      "b": "marie-anne-blois-conti",
+      "desde": "1680",
+      "hasta": "1685",
+      "estado": "viudez"
+    },
+    {
+      "a": "noailles",
+      "b": "duchesse-de-noailles",
+      "desde": "1698",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "villars",
+      "b": "duchesse-de-villars",
+      "desde": "1702",
+      "hasta": null,
+      "estado": "vigente"
+    }
   ],
-  "monsieur": [
-   "luis-xiii",
-   "ana-austria"
-  ],
-  "gran-delfin": [
-   "luis-xiv",
-   "maria-teresa"
-  ],
-  "francoise-marie-blois": [
-   "luis-xiv",
-   "montespan"
-  ],
-  "louise-francoise-duchesse": [
-   "luis-xiv",
-   "montespan"
-  ],
-  "duc-du-maine": [
-   "luis-xiv",
-   "montespan"
-  ],
-  "comte-de-toulouse": [
-   "luis-xiv",
-   "montespan"
-  ],
-  "liselotte": [
-   "elector-palatino",
-   "charlotte-hesse"
-  ],
-  "felipe-ii-orleans": [
-   "monsieur",
-   "liselotte"
-  ],
-  "duquesa-lorena": [
-   "monsieur",
-   "liselotte"
-  ],
-  "ana-maria-orleans": [
-   "monsieur",
-   "henriette-angleterre"
-  ],
-  "borgona": [
-   "gran-delfin",
-   "mav-baviera"
-  ],
-  "felipe-v": [
-   "gran-delfin",
-   "mav-baviera"
-  ],
-  "berry": [
-   "gran-delfin",
-   "mav-baviera"
-  ],
-  "maria-adelaida": [
-   "victor-amadeo",
-   "ana-maria-orleans"
-  ],
-  "luis-xv": [
-   "borgona",
-   "maria-adelaida"
-  ],
-  "bretana": [
-   "borgona",
-   "maria-adelaida"
-  ],
-  "mariana-victoria": [
-   "felipe-v",
-   "isabel-farnesio"
-  ],
-  "luis-asturias": [
-   "felipe-v",
-   "maria-luisa-saboya"
-  ],
-  "duquesa-berry": [
-   "felipe-ii-orleans",
-   "francoise-marie-blois"
-  ],
-  "louise-adelaide-chelles": [
-   "felipe-ii-orleans",
-   "francoise-marie-blois"
-  ],
-  "charlotte-aglae": [
-   "felipe-ii-orleans",
-   "francoise-marie-blois"
-  ],
-  "luis-orleans-chartres": [
-   "felipe-ii-orleans",
-   "francoise-marie-blois"
-  ],
-  "louise-elisabeth-montpensier": [
-   "felipe-ii-orleans",
-   "francoise-marie-blois"
-  ],
-  "philippine-elisabeth-beaujolais": [
-   "felipe-ii-orleans",
-   "francoise-marie-blois"
-  ],
-  "louise-diane": [
-   "felipe-ii-orleans",
-   "francoise-marie-blois"
-  ],
-  "henri-jules": [
-   "gran-conde",
-   null
-  ],
-  "luis-iii-conde": [
-   "henri-jules",
-   "anne-henriette"
-  ],
-  "marie-therese-conti": [
-   "henri-jules",
-   "anne-henriette"
-  ],
-  "duchesse-du-maine": [
-   "henri-jules",
-   "anne-henriette"
-  ],
-  "mlle-bourbon": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "luis-enrique-borbon": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "louise-elisabeth-conti": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "louise-anne-charolais": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "marie-anne-clermont": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "charles-charolais": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "henriette-vermandois": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "elisabeth-sens": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "louis-clermont": [
-   "luis-iii-conde",
-   "louise-francoise-duchesse"
-  ],
-  "francois-louis-conti": [
-   "armand-conti",
-   "martinozzi"
-  ],
-  "marie-anne-conti": [
-   "francois-louis-conti",
-   "marie-therese-conti"
-  ],
-  "louis-armand-conti": [
-   "francois-louis-conti",
-   "marie-therese-conti"
-  ],
-  "louise-adelaide-roche": [
-   "francois-louis-conti",
-   "marie-therese-conti"
-  ],
-  "louis-francois-conti": [
-   "louis-armand-conti",
-   "louise-elisabeth-conti"
-  ],
-  "prince-de-dombes": [
-   "duc-du-maine",
-   "duchesse-du-maine"
-  ],
-  "comte-d-eu": [
-   "duc-du-maine",
-   "duchesse-du-maine"
-  ],
-  "mlle-du-maine": [
-   "duc-du-maine",
-   "duchesse-du-maine"
-  ],
-  "marie-anne-blois-conti": [
-   "luis-xiv",
-   "la-valliere"
-  ],
-  "louis-armand-i-conti": [
-   "armand-conti",
-   "martinozzi"
-  ],
-  "cardenal-rohan": [
-   "francois-rohan-soubise",
-   "anne-julie-rohan-chabot"
-  ],
-  "francois-rohan-soubise": [
-   "hercule-rohan-montbazon",
-   "marie-bretagne-avaugour"
-  ],
-  "anne-julie-rohan-chabot": [
-   "henri-chabot",
-   "marguerite-rohan"
-  ],
-  "patricio-laules": [
-   "walter-lawless-luttrell",
-   "anne-bryan-jenkinstown"
-  ],
-  "walter-lawless-luttrell": [
-   "richard-lawless-confederacion",
-   "margaret-denn-grenan"
-  ],
-  "anne-bryan-jenkinstown": [
-   "john-bryan-jenkinstown",
-   "anne-staines-kilkenny"
+  "especiales": [
+    {
+      "de": "luis-xv",
+      "a": "ventadour",
+      "tipo": "Su antigua gobernanta"
+    },
+    {
+      "de": "luis-xv",
+      "a": "villeroy",
+      "tipo": "Gobernador"
+    },
+    {
+      "de": "luis-xv",
+      "a": "fleury",
+      "tipo": "Preceptor"
+    },
+    {
+      "de": "mariana-victoria",
+      "a": "ventadour",
+      "tipo": "Gobernanta"
+    },
+    {
+      "de": "felipe-ii-orleans",
+      "a": "dubois",
+      "tipo": "Antiguo preceptor; ministro"
+    },
+    {
+      "de": "luis-enrique-borbon",
+      "a": "prie",
+      "tipo": "Amante"
+    },
+    {
+      "de": "felipe-ii-orleans",
+      "a": "duchesse-de-phalaris",
+      "tipo": "Favorita (1720–1723)"
+    },
+    {
+      "de": "mariana-victoria",
+      "a": "princesse-de-soubise",
+      "tipo": "Sub-gobernanta (desde abr. 1722)"
+    },
+    {
+      "de": "mariana-victoria",
+      "a": "madame-de-la-lande",
+      "tipo": "Sub-gobernanta"
+    },
+    {
+      "de": "comte-de-toulouse",
+      "a": "marie-victoire-gondrin",
+      "tipo": "Futuro matrimonio secreto (feb. 1723)"
+    },
+    {
+      "de": "duchesse-du-maine",
+      "a": "mlle-de-launay",
+      "tipo": "Secretaria y confidente en Sceaux"
+    }
   ]
- },
- "consortes": [
-  {
-   "a": "luis-xiii",
-   "b": "ana-austria",
-   "desde": "1615",
-   "hasta": "1643",
-   "estado": "viudez"
-  },
-  {
-   "a": "luis-xiv",
-   "b": "maria-teresa",
-   "desde": "1660",
-   "hasta": "1683",
-   "estado": "viudez"
-  },
-  {
-   "a": "luis-xiv",
-   "b": "maintenon",
-   "desde": "1683",
-   "hasta": "1715",
-   "estado": "muerte"
-  },
-  {
-   "a": "monsieur",
-   "b": "henriette-angleterre",
-   "desde": "1661",
-   "hasta": "1670",
-   "estado": "viudez"
-  },
-  {
-   "a": "monsieur",
-   "b": "liselotte",
-   "desde": "1671",
-   "hasta": "1701",
-   "estado": "viudez"
-  },
-  {
-   "a": "elector-palatino",
-   "b": "charlotte-hesse",
-   "desde": "1650",
-   "hasta": "1680",
-   "estado": "muerte"
-  },
-  {
-   "a": "gran-delfin",
-   "b": "mav-baviera",
-   "desde": "1680",
-   "hasta": "1690",
-   "estado": "viudez"
-  },
-  {
-   "a": "borgona",
-   "b": "maria-adelaida",
-   "desde": "1697",
-   "hasta": "1712",
-   "estado": "muerte"
-  },
-  {
-   "a": "berry",
-   "b": "duquesa-berry",
-   "desde": "1710",
-   "hasta": "1714",
-   "estado": "viudez"
-  },
-  {
-   "a": "felipe-v",
-   "b": "maria-luisa-saboya",
-   "desde": "1701",
-   "hasta": "1714",
-   "estado": "viudez"
-  },
-  {
-   "a": "felipe-v",
-   "b": "isabel-farnesio",
-   "desde": "1714",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "victor-amadeo",
-   "b": "ana-maria-orleans",
-   "desde": "1684",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "felipe-ii-orleans",
-   "b": "francoise-marie-blois",
-   "desde": "1692",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "luis-xv",
-   "b": "mariana-victoria",
-   "desde": "1721",
-   "hasta": null,
-   "estado": "prometidos"
-  },
-  {
-   "a": "luis-asturias",
-   "b": "louise-elisabeth-montpensier",
-   "desde": "1722",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "francesco-este",
-   "b": "charlotte-aglae",
-   "desde": "1720",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "henri-jules",
-   "b": "anne-henriette",
-   "desde": "1663",
-   "hasta": "1709",
-   "estado": "viudez"
-  },
-  {
-   "a": "luis-iii-conde",
-   "b": "louise-francoise-duchesse",
-   "desde": "1685",
-   "hasta": "1710",
-   "estado": "viudez"
-  },
-  {
-   "a": "armand-conti",
-   "b": "martinozzi",
-   "desde": "1654",
-   "hasta": "1666",
-   "estado": "viudez"
-  },
-  {
-   "a": "francois-louis-conti",
-   "b": "marie-therese-conti",
-   "desde": "1688",
-   "hasta": "1709",
-   "estado": "viudez"
-  },
-  {
-   "a": "luis-enrique-borbon",
-   "b": "marie-anne-conti",
-   "desde": "1713",
-   "hasta": "1720",
-   "estado": "viudez"
-  },
-  {
-   "a": "louis-armand-conti",
-   "b": "louise-elisabeth-conti",
-   "desde": "1713",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "duc-du-maine",
-   "b": "duchesse-du-maine",
-   "desde": "1692",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "louis-armand-i-conti",
-   "b": "marie-anne-blois-conti",
-   "desde": "1680",
-   "hasta": "1685",
-   "estado": "viudez"
-  },
-  {
-   "a": "noailles",
-   "b": "duchesse-de-noailles",
-   "desde": "1698",
-   "hasta": null,
-   "estado": "vigente"
-  },
-  {
-   "a": "villars",
-   "b": "duchesse-de-villars",
-   "desde": "1702",
-   "hasta": null,
-   "estado": "vigente"
-  }
- ],
- "especiales": [
-  {
-   "de": "luis-xv",
-   "a": "ventadour",
-   "tipo": "Su antigua gobernanta"
-  },
-  {
-   "de": "luis-xv",
-   "a": "villeroy",
-   "tipo": "Gobernador"
-  },
-  {
-   "de": "luis-xv",
-   "a": "fleury",
-   "tipo": "Preceptor"
-  },
-  {
-   "de": "mariana-victoria",
-   "a": "ventadour",
-   "tipo": "Gobernanta"
-  },
-  {
-   "de": "felipe-ii-orleans",
-   "a": "dubois",
-   "tipo": "Antiguo preceptor; ministro"
-  },
-  {
-   "de": "luis-enrique-borbon",
-   "a": "prie",
-   "tipo": "Amante"
-  },
-  {
-   "de": "felipe-ii-orleans",
-   "a": "duchesse-de-phalaris",
-   "tipo": "Favorita (1720–1723)"
-  },
-  {
-   "de": "mariana-victoria",
-   "a": "princesse-de-soubise",
-   "tipo": "Sub-gobernanta (desde abr. 1722)"
-  },
-  {
-   "de": "mariana-victoria",
-   "a": "madame-de-la-lande",
-   "tipo": "Sub-gobernanta"
-  },
-  {
-   "de": "comte-de-toulouse",
-   "a": "marie-victoire-gondrin",
-   "tipo": "Futuro matrimonio secreto (feb. 1723)"
-  },
-  {
-   "de": "duchesse-du-maine",
-   "a": "mlle-de-launay",
-   "tipo": "Secretaria y confidente en Sceaux"
-  }
- ]
 }
