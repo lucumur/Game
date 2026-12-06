@@ -3294,6 +3294,561 @@
       "nacimiento": "1613",
       "muerte": "1671",
       "nota": "Margravina de Bergen-op-Zoom; abuela materna de Henri-Oswald"
+    },
+    "jean-paris-moirans": {
+      "nombre": "Jean Pâris",
+      "origen": "Moirans, Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "paris",
+      "nota": "Mercader y posadero en Moirans; padre de los cuatro hermanos Pâris"
+    },
+    "justine-trenonay": {
+      "nombre": "Justine Trenonay",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "trenonay",
+      "nota": "Madre de los cuatro hermanos Pâris"
+    },
+    "antoine-i-crozat": {
+      "nombre": "Antoine I Crozat",
+      "origen": "Toulouse, Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1630",
+      "muerte": "1690",
+      "casa_id": "crozat",
+      "nota": "Mercader, banquero y capitoul de Toulouse; padre de Antoine y Pierre Crozat"
+    },
+    "catherine-de-saporta": {
+      "nombre": "Catherine de Saporta",
+      "origen": "Toulouse, Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1632",
+      "muerte": "1677",
+      "casa_id": "saporta",
+      "nota": "Madre de Antoine y Pierre Crozat"
+    },
+    "rigal-de-saporta": {
+      "nombre": "Rigal de Saporta",
+      "origen": "Toulouse, Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "saporta",
+      "nota": "Jurista y capitoul de Toulouse; abuelo materno de los hermanos Crozat"
+    },
+    "gabrielle-de-rossignol": {
+      "nombre": "Gabrielle de Rossignol",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Antoine y Pierre Crozat"
+    },
+    "samuel-bernard-sr": {
+      "nombre": "Samuel-Jacques Bernard",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1615",
+      "muerte": "1687",
+      "casa_id": "bernard",
+      "nota": "Pintor miniaturista, grabador y profesor de la Academia Real; padre del banquero Samuel Bernard"
+    },
+    "william-law-lauriston": {
+      "nombre": "William Law of Lauriston",
+      "origen": "Edimburgo, Escocia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1688",
+      "casa_id": "law-lauriston",
+      "nota": "Orfebre y banquero de Edimburgo; padre de John Law"
+    },
+    "jean-campbell": {
+      "nombre": "Jean Campbell of Schankstown",
+      "origen": "Escocia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "campbell",
+      "nota": "Madre de John Law of Lauriston"
+    },
+    "james-law-brunton": {
+      "nombre": "James Law, barón de Brunton",
+      "origen": "Escocia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "casa_id": "law-lauriston",
+      "nota": "Abuelo paterno de John Law"
+    },
+    "margaret-preston": {
+      "nombre": "Margaret Preston",
+      "origen": "Escocia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de John Law"
+    },
+    "james-campbell-schankstown": {
+      "nombre": "James Campbell of Schankstown",
+      "origen": "Escocia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "casa_id": "campbell",
+      "nota": "Abuelo materno de John Law"
+    },
+    "guillaume-iii-castanier": {
+      "nombre": "Guillaume III Castanier",
+      "origen": "Carcasona, Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1645",
+      "muerte": "1705",
+      "casa_id": "castanier",
+      "nota": "Mercader de paños y cónsul de Carcasona; padre de François Castanier"
+    },
+    "francoise-bourlat": {
+      "nombre": "Françoise Bourlat",
+      "origen": "Carcasona, Languedoc, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nota": "Madre de François Castanier"
+    },
+    "pierre-savalette": {
+      "nombre": "Pierre Savalette",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1641",
+      "muerte": "1722",
+      "casa_id": "savalette",
+      "nota": "Notario real del Châtelet de París; padre de Charles Savalette"
+    },
+    "marie-bonneau": {
+      "nombre": "Marie Bonneau",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1646",
+      "casa_id": "bonneau",
+      "nota": "Madre de Charles Savalette"
+    },
+    "paul-savalette": {
+      "nombre": "Paul Savalette",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "savalette",
+      "nota": "Abuelo paterno de Charles Savalette"
+    },
+    "jeanne-dameron": {
+      "nombre": "Jeanne Dameron",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Charles Savalette"
+    },
+    "theophile-thellusson": {
+      "nombre": "Théophile Thellusson",
+      "origen": "Ginebra",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1646",
+      "muerte": "1705",
+      "casa_id": "thellusson",
+      "nota": "Comerciante hugonote establecido entre Lyon y Ginebra; padre de Isaac Thellusson"
+    },
+    "jeanne-guiguer": {
+      "nombre": "Jeanne Guiguer",
+      "origen": "Ginebra",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1662",
+      "muerte": "1712",
+      "casa_id": "guiguer",
+      "nota": "Madre de Isaac Thellusson"
+    },
+    "isaac-thellusson-sr": {
+      "nombre": "Isaac de Thellusson",
+      "origen": "Ginebra",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "casa_id": "thellusson",
+      "nota": "Abuelo paterno de Isaac Thellusson"
+    },
+    "leonard-guiguer": {
+      "nombre": "Léonard Guiguer",
+      "origen": "Ginebra",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1632",
+      "muerte": "1710",
+      "casa_id": "guiguer",
+      "nota": "Abuelo materno de Isaac Thellusson"
+    },
+    "elisabeth-tourton": {
+      "nombre": "Élisabeth Tourton",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Isaac Thellusson"
+    },
+    "francois-arouet": {
+      "nombre": "François Arouet",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1649",
+      "muerte": "1722",
+      "casa_id": "arouet",
+      "nota": "Notario y recaudador en la Cámara de Cuentas; padre de Voltaire"
+    },
+    "marie-marguerite-daumard": {
+      "nombre": "Marie-Marguerite Daumard",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1660",
+      "muerte": "1701",
+      "casa_id": "daumard",
+      "nota": "Madre de Voltaire"
+    },
+    "francois-arouet-sr": {
+      "nombre": "François Arouet (abuelo)",
+      "origen": "Poitou, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "arouet",
+      "nota": "Mercader y burgués de Saint-Loup; abuelo paterno de Voltaire"
+    },
+    "marguerite-desnoyers": {
+      "nombre": "Marguerite Desnoyers",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Voltaire"
+    },
+    "antoine-daumard": {
+      "nombre": "Antoine Daumard",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "daumard",
+      "nota": "Oficial de la Moneda de París; abuelo materno de Voltaire"
+    },
+    "marie-gautier": {
+      "nombre": "Marie Gautier",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Voltaire"
+    },
+    "jacques-de-secondat": {
+      "nombre": "Jacques de Secondat",
+      "origen": "Guyena, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1654",
+      "muerte": "1713",
+      "casa_id": "secondat-montesquieu",
+      "nota": "Oficial y señor de La Brède; padre de Montesquieu"
+    },
+    "marie-francoise-pesnel": {
+      "nombre": "Marie-Françoise de Pesnel",
+      "origen": "Guyena, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1665",
+      "muerte": "1696",
+      "casa_id": "pesnel",
+      "nota": "Baronesa de La Brède; madre de Montesquieu"
+    },
+    "jean-baptiste-gaston-secondat": {
+      "nombre": "Jean-Baptiste-Gaston de Secondat",
+      "origen": "Burdeos, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1612",
+      "muerte": "1678",
+      "casa_id": "secondat-montesquieu",
+      "nota": "Presidente à mortier del Parlamento de Burdeos; abuelo paterno de Montesquieu"
+    },
+    "marie-dubernet": {
+      "nombre": "Marie Dubernet",
+      "origen": "Guyena, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Montesquieu"
+    },
+    "pierre-de-pesnel": {
+      "nombre": "Pierre de Pesnel, barón de La Brède",
+      "origen": "Guyena, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "pesnel",
+      "nota": "Barón de La Brède; abuelo materno de Montesquieu"
+    },
+    "marie-de-la-serre": {
+      "nombre": "Marie de La Serre",
+      "origen": "Guyena, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Dama de Olivier; abuela materna de Montesquieu"
+    },
+    "francois-le-bovier": {
+      "nombre": "François Le Bovier de Fontenelle",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "le-bovier",
+      "nota": "Abogado en el Parlamento de Ruan; padre de Fontenelle"
+    },
+    "marthe-corneille": {
+      "nombre": "Marthe Corneille",
+      "origen": "Ruan, Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "corneille",
+      "nota": "Hermana de los dramaturgos Pierre y Thomas Corneille; madre de Fontenelle"
+    },
+    "isaie-le-bovier": {
+      "nombre": "Isaïe Le Bovier",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "le-bovier",
+      "nota": "Abogado en Normandía; abuelo paterno de Fontenelle"
+    },
+    "pierre-corneille-sr": {
+      "nombre": "Pierre Corneille (padre)",
+      "origen": "Ruan, Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "corneille",
+      "nota": "Maestro particular de aguas y bosques en Ruan; padre de Pierre Corneille"
+    },
+    "marthe-le-pesant": {
+      "nombre": "Marthe Le Pesant",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Fontenelle y madre de Pierre Corneille"
+    },
+    "charles-couperin": {
+      "nombre": "Charles Couperin",
+      "origen": "Chaumes-en-Brie, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1639",
+      "muerte": "1679",
+      "casa_id": "couperin",
+      "nota": "Organista de Saint-Gervais en París; padre de François Couperin"
+    },
+    "marie-guerin-paris": {
+      "nombre": "Marie Guérin",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1689",
+      "casa_id": "guerin-paris",
+      "nota": "Madre de François Couperin"
+    },
+    "charles-couperin-sr": {
+      "nombre": "Charles Couperin (abuelo)",
+      "origen": "Chaumes-en-Brie, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1595",
+      "muerte": "1654",
+      "casa_id": "couperin",
+      "nota": "Patriarca de la dinastía musical Couperin"
+    },
+    "marie-andriot": {
+      "nombre": "Marie Andriot",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de François Couperin"
+    },
+    "michel-lalande-sr": {
+      "nombre": "Michel Lalande",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "lalande",
+      "nota": "Maestro sastre en París; padre de Michel-Richard de Lalande"
+    },
+    "claude-dumoustier": {
+      "nombre": "Claude Dumoustier",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "dumoustier",
+      "nota": "Madre de Michel-Richard de Lalande"
+    },
+    "charles-de-cotte": {
+      "nombre": "Charles de Cotte",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1662",
+      "casa_id": "de-cotte",
+      "nota": "Arquitecto real; padre de Robert de Cotte"
+    },
+    "anne-du-fay": {
+      "nombre": "Anne du Fay",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de Robert de Cotte"
+    },
+    "fremin-de-cotte": {
+      "nombre": "Frémin de Cotte",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "de-cotte",
+      "nota": "Abuelo paterno de Robert de Cotte"
+    },
+    "john-marshall-mareschal": {
+      "nombre": "John Marshall",
+      "origen": "Irlanda",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "mareschal",
+      "nota": "Gentilhombre y militar irlandés al servicio de Francia; padre del cirujano Georges Mareschal"
+    },
+    "denis-dodart": {
+      "nombre": "Denis Dodart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1634",
+      "muerte": "1707",
+      "casa_id": "dodart",
+      "nota": "Médico, botánico y miembro de la Academia de Ciencias; padre de Claude Jean-Baptiste Dodart"
+    },
+    "marie-bouland": {
+      "nombre": "Marie Bouland",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1670",
+      "casa_id": "bouland",
+      "nota": "Madre de Claude Jean-Baptiste Dodart"
+    },
+    "jean-dodart": {
+      "nombre": "Jean Dodart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "dodart",
+      "nota": "Notario público; abuelo paterno de Claude Jean-Baptiste Dodart"
+    },
+    "marie-dubois-dodart": {
+      "nombre": "Marie Dubois",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Claude Jean-Baptiste Dodart"
+    },
+    "robert-couvreur": {
+      "nombre": "Robert Couvreur",
+      "origen": "Champaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "couvreur",
+      "nota": "Sombrerero de Damery; padre de Adrienne Lecouvreur"
+    },
+    "marie-couvreur": {
+      "nombre": "Marie Couvreur",
+      "origen": "Champaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de Adrienne Lecouvreur"
+    },
+    "antoine-guerin-tencin": {
+      "nombre": "Antoine Guérin, señor de Tencin",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1641",
+      "muerte": "1705",
+      "casa_id": "guerin-tencin",
+      "nota": "Presidente del Parlamento de Delfinado; padre de Madame de Tencin"
+    },
+    "louise-de-buffevent": {
+      "nombre": "Louise de Buffévent",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1651",
+      "muerte": "1719",
+      "casa_id": "buffevent",
+      "nota": "Madre de Madame de Tencin"
+    },
+    "francois-guerin-tencin": {
+      "nombre": "François Guérin de Tencin",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "guerin-tencin",
+      "nota": "Abuelo paterno de Madame de Tencin"
+    },
+    "justine-du-faure": {
+      "nombre": "Justine du Faure",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Dama de Tencin; abuela paterna de Madame de Tencin"
+    },
+    "etienne-marguenat-courcelles": {
+      "nombre": "Étienne de Marguenat, señor de Courcelles",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1650",
+      "casa_id": "marguenat-courcelles",
+      "nota": "Maestro de cuentas en París; padre de la marquesa de Lambert"
+    },
+    "monique-passart": {
+      "nombre": "Monique Passart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1692",
+      "casa_id": "passart",
+      "nota": "Madre de la marquesa de Lambert"
+    },
+    "nicolas-de-marguenat": {
+      "nombre": "Nicolas de Marguenat",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "marguenat-courcelles",
+      "nota": "Abuelo paterno de la marquesa de Lambert"
+    },
+    "barbe-moreau": {
+      "nombre": "Barbe Moreau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de la marquesa de Lambert"
+    },
+    "claude-passart": {
+      "nombre": "Claude Passart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1650",
+      "casa_id": "passart",
+      "nota": "Abuelo materno de la marquesa de Lambert"
+    },
+    "anne-drouart": {
+      "nombre": "Anne Drouart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de la marquesa de Lambert"
     }
   },
   "padres": {
@@ -4216,6 +4771,166 @@
     "franziska-hohenzollern": [
       "eitel-friedrich-ii-hohenzollern",
       "maria-elisabeth-van-den-bergh"
+    ],
+    "joseph-paris-duverney": [
+      "jean-paris-moirans",
+      "justine-trenonay"
+    ],
+    "antoine-paris": [
+      "jean-paris-moirans",
+      "justine-trenonay"
+    ],
+    "jean-paris-monmartel": [
+      "jean-paris-moirans",
+      "justine-trenonay"
+    ],
+    "claude-paris-montagne": [
+      "jean-paris-moirans",
+      "justine-trenonay"
+    ],
+    "pierre-crozat": [
+      "antoine-i-crozat",
+      "catherine-de-saporta"
+    ],
+    "antoine-crozat": [
+      "antoine-i-crozat",
+      "catherine-de-saporta"
+    ],
+    "samuel-bernard": [
+      "samuel-bernard-sr",
+      null
+    ],
+    "john-law": [
+      "william-law-lauriston",
+      "jean-campbell"
+    ],
+    "francois-castanier": [
+      "guillaume-iii-castanier",
+      "francoise-bourlat"
+    ],
+    "charles-savalette": [
+      "pierre-savalette",
+      "marie-bonneau"
+    ],
+    "isaac-thellusson": [
+      "theophile-thellusson",
+      "jeanne-guiguer"
+    ],
+    "voltaire": [
+      "francois-arouet",
+      "marie-marguerite-daumard"
+    ],
+    "montesquieu": [
+      "jacques-de-secondat",
+      "marie-francoise-pesnel"
+    ],
+    "fontenelle": [
+      "francois-le-bovier",
+      "marthe-corneille"
+    ],
+    "couperin": [
+      "charles-couperin",
+      "marie-guerin-paris"
+    ],
+    "lalande": [
+      "michel-lalande-sr",
+      "claude-dumoustier"
+    ],
+    "robert-de-cotte": [
+      "charles-de-cotte",
+      "anne-du-fay"
+    ],
+    "mareschal": [
+      "john-marshall-mareschal",
+      null
+    ],
+    "dodart": [
+      "denis-dodart",
+      "marie-bouland"
+    ],
+    "adrienne-lecouvreur": [
+      "robert-couvreur",
+      "marie-couvreur"
+    ],
+    "madame-de-tencin": [
+      "antoine-guerin-tencin",
+      "louise-de-buffevent"
+    ],
+    "marquise-de-lambert": [
+      "etienne-marguenat-courcelles",
+      "monique-passart"
+    ],
+    "catherine-de-saporta": [
+      "rigal-de-saporta",
+      "gabrielle-de-rossignol"
+    ],
+    "william-law-lauriston": [
+      "james-law-brunton",
+      "margaret-preston"
+    ],
+    "jean-campbell": [
+      "james-campbell-schankstown",
+      null
+    ],
+    "pierre-savalette": [
+      "paul-savalette",
+      "jeanne-dameron"
+    ],
+    "theophile-thellusson": [
+      "isaac-thellusson-sr",
+      null
+    ],
+    "jeanne-guiguer": [
+      "leonard-guiguer",
+      "elisabeth-tourton"
+    ],
+    "francois-arouet": [
+      "francois-arouet-sr",
+      "marguerite-desnoyers"
+    ],
+    "marie-marguerite-daumard": [
+      "antoine-daumard",
+      "marie-gautier"
+    ],
+    "jacques-de-secondat": [
+      "jean-baptiste-gaston-secondat",
+      "marie-dubernet"
+    ],
+    "marie-francoise-pesnel": [
+      "pierre-de-pesnel",
+      "marie-de-la-serre"
+    ],
+    "francois-le-bovier": [
+      "isaie-le-bovier",
+      null
+    ],
+    "marthe-corneille": [
+      "pierre-corneille-sr",
+      "marthe-le-pesant"
+    ],
+    "charles-couperin": [
+      "charles-couperin-sr",
+      "marie-andriot"
+    ],
+    "charles-de-cotte": [
+      "fremin-de-cotte",
+      null
+    ],
+    "denis-dodart": [
+      "jean-dodart",
+      "marie-dubois-dodart"
+    ],
+    "antoine-guerin-tencin": [
+      "francois-guerin-tencin",
+      "justine-du-faure"
+    ],
+    "etienne-marguenat-courcelles": [
+      "nicolas-de-marguenat",
+      "barbe-moreau"
+    ],
+    "monique-passart": [
+      "claude-passart",
+      "anne-drouart"
     ]
   },
   "consortes": [
