@@ -3849,6 +3849,562 @@
       "conf": "confirmado",
       "fuera_de_corte": true,
       "nota": "Abuela materna de la marquesa de Lambert"
+    },
+    "rene-francois-la-vieuville": {
+      "nombre": "René-François de La Vieuville",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1652",
+      "casa_id": "la-vieuville",
+      "nota": "Caballero de honor de la reina María Teresa; padre de Madame de Parabère"
+    },
+    "marie-louise-la-chaussee-deu": {
+      "nombre": "Marie-Louise de La Chaussée d'Eu",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1715",
+      "casa_id": "la-chaussee-deu",
+      "nota": "Dama de honor de la duquesa de Berry; madre de Madame de Parabère"
+    },
+    "charles-ii-la-vieuville": {
+      "nombre": "Charles II, duque de La Vieuville",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1616",
+      "muerte": "1689",
+      "casa_id": "la-vieuville",
+      "nota": "Duque de La Vieuville; abuelo paterno de Madame de Parabère"
+    },
+    "francoise-marie-vienne": {
+      "nombre": "Françoise-Marie de Vienne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Condesa de Châteauvieux y duquesa de La Vieuville; abuela paterna de Madame de Parabère"
+    },
+    "francois-gaston-foix-rabat": {
+      "nombre": "François-Gaston de Foix, conde de Rabat",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1622",
+      "muerte": "1695",
+      "casa_id": "foix-rabat",
+      "nota": "Conde de Rabat; padre de la condesa de Sabran"
+    },
+    "dorothee-podenas": {
+      "nombre": "Dorothée-Théodore de Podenas",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "podenas",
+      "nota": "Madre de la condesa de Sabran"
+    },
+    "yves-dalegre": {
+      "nombre": "Yves d'Alègre, marqués de Tourzel",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1653",
+      "muerte": "1733",
+      "casa_id": "alegre",
+      "nota": "Marqués de Tourzel y mariscal de Francia; padre de la marquesa de Rupelmonde"
+    },
+    "jeanne-de-garaud": {
+      "nombre": "Jeanne de Garaud",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "garaud",
+      "nota": "Madre de la marquesa de Rupelmonde"
+    },
+    "emmanuel-dalegre": {
+      "nombre": "Emmanuel de Tourzel, marqués d'Alègre",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "alegre",
+      "nota": "Abuelo paterno de la marquesa de Rupelmonde"
+    },
+    "marie-raimond-modene": {
+      "nombre": "Marie de Raimond de Modène",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de la marquesa de Rupelmonde"
+    },
+    "fiacre-biaudos-casteja": {
+      "nombre": "Fiacre de Biaudos, conde de Castéja",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1641",
+      "casa_id": "biaudos-casteja",
+      "nota": "Teniente del rey en la isla de Ré; padre de Madame de La Lande"
+    },
+    "jeanne-francoise-guillerme": {
+      "nombre": "Jeanne-Françoise de Guillermé",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "guillerme",
+      "nota": "Madre de Madame de La Lande"
+    },
+    "cordier-peintre": {
+      "nombre": "Cordier (pintor)",
+      "origen": "París, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "casa_id": "cordier-launay",
+      "nota": "Pintor parisiense exiliado en Inglaterra; padre de Mademoiselle de Launay"
+    },
+    "dame-de-launay": {
+      "nombre": "Señora de Launay",
+      "origen": "París, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "casa_id": "cordier-launay",
+      "nota": "Madre de Mademoiselle de Launay (nombre de pila no conservado en las Memorias)"
+    },
+    "rene-gaspard-castries": {
+      "nombre": "René-Gaspard de La Croix, marqués de Castries",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1611",
+      "muerte": "1674",
+      "casa_id": "la-croix-castries",
+      "nota": "Marqués de Castries; padre de Joseph-François de Castries"
+    },
+    "elisabeth-de-bonzi": {
+      "nombre": "Élisabeth de Bonzi",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1626",
+      "muerte": "1708",
+      "casa_id": "bonzi",
+      "nota": "Madre del marqués Joseph-François de Castries"
+    },
+    "jean-la-croix-castries": {
+      "nombre": "Jean de La Croix, conde de Castries",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "la-croix-castries",
+      "nota": "Abuelo paterno de Joseph-François de Castries"
+    },
+    "louise-de-lhopital": {
+      "nombre": "Louise de L'Hôpital",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Joseph-François de Castries"
+    },
+    "francesco-de-bonzi": {
+      "nombre": "Francesco de Bonzi",
+      "origen": "Florencia, Italia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "bonzi",
+      "nota": "Conde de Bonzi y senador florentino; abuelo materno del marqués de Castries"
+    },
+    "cristina-riario": {
+      "nombre": "Cristina Riario",
+      "origen": "Italia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Condesa Riario; abuela materna del marqués de Castries"
+    },
+    "robert-jean-franquetot": {
+      "nombre": "Robert-Jean-Antoine de Franquetot, conde de Coigny",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1648",
+      "muerte": "1704",
+      "casa_id": "franquetot-coigny",
+      "nota": "Teniente general de los ejércitos del rey; padre del mariscal de Coigny"
+    },
+    "marie-francoise-matignon": {
+      "nombre": "Marie-Françoise Goyon de Matignon",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1648",
+      "muerte": "1719",
+      "nota": "Condesa de Coigny; madre del mariscal François de Franquetot"
+    },
+    "jean-antoine-franquetot": {
+      "nombre": "Jean-Antoine de Franquetot",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "franquetot-coigny",
+      "nota": "Presidente del Parlamento de Ruan; abuelo paterno del mariscal de Coigny"
+    },
+    "madeleine-patry": {
+      "nombre": "Madeleine Patry",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Dama de Villeray; abuela paterna del mariscal de Coigny"
+    },
+    "francois-goyon-matignon": {
+      "nombre": "François Goyon de Matignon, conde de Thorigny",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Teniente general en Normandía; abuelo materno del mariscal de Coigny"
+    },
+    "anne-malon-bercy": {
+      "nombre": "Anne de Malon de Bercy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna del mariscal de Coigny"
+    },
+    "pierre-bidal": {
+      "nombre": "Pierre Bidal, barón de Asfeld",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1612",
+      "muerte": "1682",
+      "casa_id": "bidal-asfeld",
+      "nota": "Banquero, mercader y barón; padre del mariscal Claude-François Bidal d'Asfeld"
+    },
+    "catherine-bastonneau": {
+      "nombre": "Catherine Bastonneau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1620",
+      "muerte": "1690",
+      "nota": "Madre del mariscal Claude-François Bidal d'Asfeld"
+    },
+    "arnaud-montesquiou": {
+      "nombre": "Arnaud de Montesquiou, señor de Artagnan",
+      "origen": "Gascuña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1652",
+      "casa_id": "montesquiou",
+      "nota": "Padre del mariscal Joseph de Montesquiou d'Artagnan"
+    },
+    "anne-de-lambes": {
+      "nombre": "Anne de Lambès",
+      "origen": "Gascuña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre del mariscal Joseph de Montesquiou d'Artagnan"
+    },
+    "jean-gaspard-montboissier": {
+      "nombre": "Jean-Gaspard de Montboissier-Canillac",
+      "origen": "Auvernia, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1651",
+      "muerte": "1713",
+      "casa_id": "montboissier-canillac",
+      "nota": "Marqués de Montboissier; padre de Philippe-Claude de Montboissier-Canillac"
+    },
+    "marie-claire-destaing": {
+      "nombre": "Marie-Claire d'Estaing",
+      "origen": "Auvernia, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1730",
+      "nota": "Madre de Philippe-Claude de Montboissier-Canillac"
+    },
+    "jacques-iii-sanguin": {
+      "nombre": "Jacques III Sanguin, señor de Livry",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1621",
+      "casa_id": "sanguin-livry",
+      "nota": "Mayordomo del rey Luis XIV; padre de Louis Sanguin de Livry"
+    },
+    "marie-de-bordeaux": {
+      "nombre": "Marie de Bordeaux",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre del marqués Louis Sanguin de Livry"
+    },
+    "jacques-sanguin-sr": {
+      "nombre": "Jacques Sanguin, señor de Livry",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "sanguin-livry",
+      "nota": "Abuelo paterno de Louis Sanguin de Livry"
+    },
+    "marie-de-moy": {
+      "nombre": "Marie de Moy",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Louis Sanguin de Livry"
+    },
+    "henri-de-beringhen": {
+      "nombre": "Henri de Beringhen",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1674",
+      "casa_id": "beringhen",
+      "nota": "Primer caballerizo del rey y gobernador de Marsella; padre de Jacques-Louis de Beringhen"
+    },
+    "anne-du-ble": {
+      "nombre": "Anne du Blé d'Uxelles",
+      "origen": "Borgoña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "chalon-du-ble",
+      "nota": "Hija de Jacques Chalon du Blé; madre de Jacques-Louis de Beringhen"
+    },
+    "pierre-de-beringhen": {
+      "nombre": "Pierre de Beringhen",
+      "origen": "Países Bajos",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "beringhen",
+      "nota": "Primer ayuda de cámara de Enrique IV; abuelo paterno de Jacques-Louis de Beringhen"
+    },
+    "anne-de-pisseleu": {
+      "nombre": "Anne de Pisseleu",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Jacques-Louis de Beringhen"
+    },
+    "thomas-ii-dreux": {
+      "nombre": "Thomas II de Dreux, marqués de Brézé",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1731",
+      "casa_id": "dreux-breze",
+      "nota": "Consejero del Parlamento de París; padre de Thomas Dreux-Brézé"
+    },
+    "marie-madeleine-bodinet": {
+      "nombre": "Marie-Madeleine Bodinet",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1647",
+      "muerte": "1716",
+      "nota": "Madre del marqués Thomas Dreux-Brézé"
+    },
+    "pierre-dreux": {
+      "nombre": "Pierre Dreux",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1612",
+      "muerte": "1653",
+      "casa_id": "dreux-breze",
+      "nota": "Abuelo paterno de Thomas Dreux-Brézé"
+    },
+    "marie-seguier-dreux": {
+      "nombre": "Marie Séguier",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1620",
+      "nota": "Abuela paterna de Thomas Dreux-Brézé"
+    },
+    "louis-francois-bouchet-sourches": {
+      "nombre": "Louis-François du Bouchet, marqués de Sourches",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1645",
+      "muerte": "1716",
+      "casa_id": "bouchet-sourches",
+      "nota": "Gran preboste de Francia y memorialista; padre de Louis du Bouchet de Sourches"
+    },
+    "marie-genevieve-chambes": {
+      "nombre": "Marie-Geneviève de Chambes de Montsoreau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1639",
+      "muerte": "1715",
+      "nota": "Madre del marqués Louis du Bouchet de Sourches"
+    },
+    "jean-du-bouchet": {
+      "nombre": "Jean du Bouchet, marqués de Sourches",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "bouchet-sourches",
+      "nota": "Abuelo paterno de Louis du Bouchet de Sourches"
+    },
+    "catherine-de-beaumanoir": {
+      "nombre": "Catherine de Beaumanoir",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Louis du Bouchet de Sourches"
+    },
+    "aymar-de-nicolay": {
+      "nombre": "Aymar de Nicolaÿ",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1604",
+      "muerte": "1671",
+      "casa_id": "nicolay",
+      "nota": "Primer presidente de la Cámara de Cuentas de París; padre de Jean-Aymar de Nicolay"
+    },
+    "madeleine-le-goux": {
+      "nombre": "Madeleine Le Goux de La Berchère",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de Jean-Aymar de Nicolay"
+    },
+    "jean-de-nicolay": {
+      "nombre": "Jean de Nicolaÿ",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "nicolay",
+      "nota": "Primer presidente de la Cámara de Cuentas; abuelo paterno de Jean-Aymar de Nicolay"
+    },
+    "marie-amelot": {
+      "nombre": "Marie Amelot",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Jean-Aymar de Nicolay"
+    },
+    "jacques-louis-castagnery": {
+      "nombre": "Jacques-Louis de Castagnéry, barón de Châteauneuf",
+      "origen": "Saboya",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1687",
+      "casa_id": "castagnere-chateauneuf",
+      "nota": "Padre de Pierre-Antoine de Castagnère de Châteauneuf"
+    },
+    "francoise-marie-regard": {
+      "nombre": "Françoise-Marie de Regard",
+      "origen": "Saboya",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de Pierre-Antoine de Castagnère de Châteauneuf"
+    },
+    "pierre-antoine-castagnery-sr": {
+      "nombre": "Pierre-Antoine de Castagnéry",
+      "origen": "Chambéry, Saboya",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1662",
+      "casa_id": "castagnere-chateauneuf",
+      "nota": "Abuelo paterno de Pierre-Antoine de Castagnère de Châteauneuf"
+    },
+    "claudine-de-gex": {
+      "nombre": "Claudine de Gex",
+      "origen": "Saboya",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de Pierre-Antoine de Castagnère de Châteauneuf"
+    },
+    "jerome-blouin": {
+      "nombre": "Jérôme Blouin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "blouin",
+      "nota": "Primer ayuda de cámara de Luis XIV; padre de Louis Blouin"
+    },
+    "marie-armande-senechal": {
+      "nombre": "Marie-Armande Sénéchal",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "senechal",
+      "nota": "Madre de Louis Blouin"
+    },
+    "gabriel-bachelier": {
+      "nombre": "Gabriel Bachelier",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "bachelier",
+      "nota": "Ayuda de guardarropa real; padre de François-Gabriel Bachelier"
+    },
+    "jeanne-de-villemandy": {
+      "nombre": "Jeanne de Villemandy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de François-Gabriel Bachelier"
+    },
+    "antonio-alvares-da-cunha": {
+      "nombre": "D. António Álvares da Cunha",
+      "origen": "Portugal",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "cunha",
+      "nota": "Señor de Tábua y guarda mayor de la Torre do Tombo; padre de Dom Luís da Cunha"
+    },
+    "maria-manuel-vilhena": {
+      "nombre": "Maria Manuel de Vilhena",
+      "origen": "Portugal",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "vilhena",
+      "nota": "Madre de Dom Luís da Cunha"
+    },
+    "hans-heinrich-schaub": {
+      "nombre": "Hans Heinrich Schaub",
+      "origen": "Basilea, Suiza",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "schaub",
+      "nota": "Padre del diplomático Sir Luke Schaub"
+    },
+    "barbara-schaub": {
+      "nombre": "Barbara Schaub",
+      "origen": "Basilea, Suiza",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de Sir Luke Schaub"
+    },
+    "jacob-hop": {
+      "nombre": "Jacob Hop, barón Hop",
+      "origen": "Ámsterdam, Provincias Unidas",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1654",
+      "muerte": "1725",
+      "casa_id": "hop",
+      "nota": "Regente de Ámsterdam y tesorero general de las Provincias Unidas; padre de Cornelis Hop"
+    },
+    "isabella-hooft": {
+      "nombre": "Isabella Hooft",
+      "origen": "Ámsterdam, Provincias Unidas",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "hooft",
+      "nota": "Madre del diplomático Cornelis Hop"
+    },
+    "lorenzo-massei": {
+      "nombre": "Lorenzo Massei",
+      "origen": "Montepulciano, Toscana",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "massei",
+      "nota": "Patricio de Montepulciano de origen luqués; padre del nuncio Bartolomeo Massei"
     }
   },
   "padres": {
@@ -4931,6 +5487,146 @@
     "monique-passart": [
       "claude-passart",
       "anne-drouart"
+    ],
+    "parabere": [
+      "rene-francois-la-vieuville",
+      "marie-louise-la-chaussee-deu"
+    ],
+    "comtesse-de-sabran": [
+      "francois-gaston-foix-rabat",
+      "dorothee-podenas"
+    ],
+    "marquise-de-rupelmonde": [
+      "yves-dalegre",
+      "jeanne-de-garaud"
+    ],
+    "madame-de-la-lande": [
+      "fiacre-biaudos-casteja",
+      "jeanne-francoise-guillerme"
+    ],
+    "mlle-de-launay": [
+      "cordier-peintre",
+      "dame-de-launay"
+    ],
+    "joseph-castries": [
+      "rene-gaspard-castries",
+      "elisabeth-de-bonzi"
+    ],
+    "francois-franquetot-coigny": [
+      "robert-jean-franquetot",
+      "marie-francoise-matignon"
+    ],
+    "claude-bidal-asfeld": [
+      "pierre-bidal",
+      "catherine-bastonneau"
+    ],
+    "joseph-montesquiou-dartagnan": [
+      "arnaud-montesquiou",
+      "anne-de-lambes"
+    ],
+    "philippe-montboissier-canillac": [
+      "jean-gaspard-montboissier",
+      "marie-claire-destaing"
+    ],
+    "louis-sanguin-livry": [
+      "jacques-iii-sanguin",
+      "marie-de-bordeaux"
+    ],
+    "jacques-louis-beringhen": [
+      "henri-de-beringhen",
+      "anne-du-ble"
+    ],
+    "thomas-dreux-breze": [
+      "thomas-ii-dreux",
+      "marie-madeleine-bodinet"
+    ],
+    "louis-bouchet-sourches": [
+      "louis-francois-bouchet-sourches",
+      "marie-genevieve-chambes"
+    ],
+    "jean-aymar-nicolay": [
+      "aymar-de-nicolay",
+      "madeleine-le-goux"
+    ],
+    "pierre-antoine-chateauneuf": [
+      "jacques-louis-castagnery",
+      "francoise-marie-regard"
+    ],
+    "louis-blouin": [
+      "jerome-blouin",
+      "marie-armande-senechal"
+    ],
+    "bachelier": [
+      "gabriel-bachelier",
+      "jeanne-de-villemandy"
+    ],
+    "luis-da-cunha": [
+      "antonio-alvares-da-cunha",
+      "maria-manuel-vilhena"
+    ],
+    "luke-schaub": [
+      "hans-heinrich-schaub",
+      "barbara-schaub"
+    ],
+    "cornelis-hop": [
+      "jacob-hop",
+      "isabella-hooft"
+    ],
+    "bartolomeo-massei": [
+      "lorenzo-massei",
+      null
+    ],
+    "rene-francois-la-vieuville": [
+      "charles-ii-la-vieuville",
+      "francoise-marie-vienne"
+    ],
+    "yves-dalegre": [
+      "emmanuel-dalegre",
+      "marie-raimond-modene"
+    ],
+    "rene-gaspard-castries": [
+      "jean-la-croix-castries",
+      "louise-de-lhopital"
+    ],
+    "elisabeth-de-bonzi": [
+      "francesco-de-bonzi",
+      "cristina-riario"
+    ],
+    "robert-jean-franquetot": [
+      "jean-antoine-franquetot",
+      "madeleine-patry"
+    ],
+    "marie-francoise-matignon": [
+      "francois-goyon-matignon",
+      "anne-malon-bercy"
+    ],
+    "jacques-iii-sanguin": [
+      "jacques-sanguin-sr",
+      "marie-de-moy"
+    ],
+    "henri-de-beringhen": [
+      "pierre-de-beringhen",
+      "anne-de-pisseleu"
+    ],
+    "anne-du-ble": [
+      "jacques-chalon-du-ble",
+      "claude-phelypeaux"
+    ],
+    "thomas-ii-dreux": [
+      "pierre-dreux",
+      "marie-seguier-dreux"
+    ],
+    "louis-francois-bouchet-sourches": [
+      "jean-du-bouchet",
+      "catherine-de-beaumanoir"
+    ],
+    "aymar-de-nicolay": [
+      "jean-de-nicolay",
+      "marie-amelot"
+    ],
+    "jacques-louis-castagnery": [
+      "pierre-antoine-castagnery-sr",
+      "claudine-de-gex"
     ]
   },
   "consortes": [
