@@ -1,8 +1,10 @@
 /* ---------- Linaje (CK-style) ---------- */
 function who(id){
   if(!id)return null;
-  const c=PERSONAJES.find(x=>x.id===id); if(c)return {id,nombre:c.nombre,nac:c.nacimiento.slice(0,4),muerte:null,canon:c,nota:c.titulo};
-  const r=LINAJE.referencias[id]; return r?{id,nombre:r.nombre,nac:r.nacimiento,muerte:r.muerte,fueraDeCorte:r.fuera_de_corte,nota:r.nota}:null;
+  const c=PERSONAJES.find(x=>x.id===id);
+  if(c)return {id,nombre:c.nombre,nac:c.nacimiento.slice(0,4),muerte:null,canon:c,nota:c.titulo,casa_id:c.casa_id||null,origen:c.nacimiento||null};
+  const r=LINAJE.referencias[id];
+  return r?{id,nombre:r.nombre,nac:r.nacimiento,muerte:r.muerte,fueraDeCorte:r.fuera_de_corte,nota:r.nota,casa_id:r.casa_id||null,origen:r.origen||null}:null;
 }
 const parentsOf=id=>LINAJE.padres[id]||[null,null];
 const byBirth=(a,b)=>(who(a)?.nac||"").localeCompare(who(b)?.nac||"");
@@ -12,11 +14,15 @@ function kin(id,role,extra){
   if(!w)return el("span",{class:"kin empty"},role,el("small",{},"Desconocido"));
   const years=w.nac&&w.muerte?`${w.nac}–${w.muerte} †`:w.muerte?`† ${w.muerte}`:w.nac?`n. ${w.nac}`:"";
   const detail=[years,extra].filter(Boolean).join(" · ");
-  const content=[role?el("small",{},role):null,w.nombre,detail?el("small",{},detail):null];
-  const attrs={class:"kin"+(w.muerte?" dead":""),title:w.nota};
-  if(w.canon)return el("button",{...attrs,type:"button",onclick:()=>openFicha(w.canon)},...content);
-  if(w.fueraDeCorte)return el("button",{...attrs,type:"button",onclick:()=>openFichaOtro(w.id)},...content);
-  return el("span",attrs,...content);
+  const hasEsc=w.casa_id&&typeof Heraldica!=="undefined"&&Heraldica.get(w.casa_id);
+  const escEl=hasEsc?Heraldica.escudoEl(w.casa_id,{size:22,rol:w.nombre}):null;
+  const txtEl=el("span",{class:"kin-txt"},role?el("small",{},role):null,el("span",{class:"kin-nm"},w.nombre),detail?el("small",{},detail):null);
+  const body=escEl?el("span",{class:"kin-in"},escEl,txtEl):txtEl;
+  const tip=[w.origen,w.nota].filter(Boolean).join(" — ");
+  const attrs={class:"kin"+(w.muerte?" dead":""),title:tip||""};
+  if(w.canon)return el("button",{...attrs,type:"button",onclick:()=>openFicha(w.canon)},body);
+  if(w.fueraDeCorte)return el("button",{...attrs,type:"button",onclick:()=>openFichaOtro(w.id)},body);
+  return el("span",attrs,body);
 }
 function familyBlock(id){
   const [f,m]=parentsOf(id);

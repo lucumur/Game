@@ -174,11 +174,19 @@ function renderOtrosPersonajes(){
   const list=$("#otros-lista");
   const query=normTxt($("#otros-q").value).trim();
   const records=Object.entries(LINAJE.referencias).filter(([,r])=>r.fuera_de_corte);
-  const visible=records.filter(([,r])=>!query||normTxt([r.nombre,...(r.variantes||[]),r.origen,r.nota].join(" ")).includes(query));
+  const casaNom=cid=>cid&&typeof Heraldica!=="undefined"?Heraldica.nombre(cid):"";
+  const visible=records.filter(([,r])=>!query||normTxt([r.nombre,...(r.variantes||[]),r.origen,r.nota,r.nacimiento,r.muerte,casaNom(r.casa_id)].join(" ")).includes(query));
   visible.sort((a,b)=>a[1].nombre.localeCompare(b[1].nombre,"es"));
   $("#otros-count").textContent=`${visible.length} de ${records.length} personajes`;
-  list.replaceChildren(...visible.map(([id,r])=>el("button",{type:"button",class:"kin otro-personaje",onclick:()=>openFichaOtro(id)},
-    el("strong",{},r.nombre),r.origen?el("small",{},r.origen):null)));
+  list.replaceChildren(...visible.map(([id,r])=>{
+    const hasEsc=r.casa_id&&typeof Heraldica!=="undefined"&&Heraldica.get(r.casa_id);
+    const esc=hasEsc?Heraldica.escudoEl(r.casa_id,{size:36,rol:r.nombre}):null;
+    const fechas=r.nacimiento&&r.muerte?`${r.nacimiento}–${r.muerte} †`:r.muerte?`† ${r.muerte}`:r.nacimiento?`n. ${r.nacimiento}`:"";
+    const sub=[fechas,r.origen].filter(Boolean).join(" · ");
+    return el("button",{type:"button",class:"kin otro-personaje"+(r.muerte?" dead":""),onclick:()=>openFichaOtro(id)},
+      esc||"",
+      el("span",{class:"otro-meta"},el("strong",{},r.nombre),sub?el("small",{},sub):null));
+  }));
   if(!visible.length)list.append(el("p",{class:"note"},query?"Nadie coincide con la búsqueda.":"Aún no hay otros personajes registrados."));
 }
 
@@ -193,6 +201,13 @@ function openFichaOtro(id){
     dlPair(dl,"Fallecimiento",record.muerte);
     dlPair(dl,"Confianza histórica",record.conf);
     f.replaceChildren(fichaNavBar(),el("span",{class:"label"},"Otros personajes"),el("h2",{},record.nombre));
+    const casaObj=record.casa_id&&typeof Heraldica!=="undefined"?Heraldica.get(record.casa_id):null;
+    if(casaObj){
+      const chip=el("button",{type:"button",class:"kin casa-chip otro-casa",onclick:()=>openFichaCasa(casaObj.id)},
+        Heraldica.escudoEl(casaObj.id,{size:30,rol:casaObj.nombre}),
+        el("span",{class:"otro-casa-txt"},el("small",{},"Casa"),el("strong",{},casaObj.nombre)));
+      f.append(chip);
+    }
     if(dl.childElementCount)f.append(dl);
     if(record.nota)f.append(el("p",{},record.nota));
     const [father,mother]=parentsOf(id);

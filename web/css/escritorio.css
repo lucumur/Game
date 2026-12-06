@@ -352,6 +352,9 @@ button.plate:hover{border-color:var(--gilt)}
 .g4{grid-template-columns:repeat(4,minmax(0,1fr))} .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .trow.me{grid-template-columns:minmax(0,1fr);justify-items:center}
 .kin{border:1px solid var(--line);border-radius:var(--r);padding:4px 6px;font-size:.82rem;text-align:left;background:var(--paper);min-width:0;line-height:1.2;overflow-wrap:anywhere}
+.kin-in{display:flex;align-items:flex-start;gap:6px;min-width:0}
+.kin-txt{display:block;min-width:0;flex:1}
+.kin-nm{display:block}
 .kin small{display:block;color:var(--muted);font-size:.75rem}
 button.kin:hover{border-color:var(--gilt)}
 .kin.dead{opacity:.7} .kin.empty{border-style:dashed;color:var(--muted)} .kin.self{border-color:var(--gilt);min-width:60%;text-align:center}
@@ -570,9 +573,12 @@ button.kin:hover{border-color:var(--gilt)}
 
 /* ---------- Libro de caras unificado (Casas, Símbolos, 5 pestañas en ficha) ---------- */
 .per-subbar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
-.otros-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
-.otro-personaje{padding:10px 12px;font-size:.94rem}
-.otro-personaje small{margin-top:3px}
+.otros-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.otro-personaje{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:.92rem}
+.otro-meta{display:grid;gap:2px;min-width:0;flex:1}
+.otro-personaje small{margin-top:0}
+.otro-casa{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;margin-bottom:4px}
+.otro-casa-txt{display:grid;gap:1px}
 .ficha-nav{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .ficha-nav .x{margin-left:auto}
 .ficha-tabs{display:flex;flex-wrap:wrap;gap:4px;margin-block:2px;overflow:visible;min-width:0;border-bottom:1px solid var(--line)}
