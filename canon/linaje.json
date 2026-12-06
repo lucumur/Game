@@ -740,6 +740,822 @@
       "nota": "Hija de Carlos, duque de Mayena; duquesa de Nevers y madre de Ana Gonzaga",
       "conf": "confirmado",
       "fuera_de_corte": true
+    },
+    "anne-genevieve-levis": {
+      "nombre": "Anne-Geneviève de Lévis",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1673",
+      "muerte": "1727",
+      "casa_id": "levis",
+      "nota": "Princesa de Turenne y luego princesa de Soubise; madre de la duquesa de Tallard"
+    },
+    "louis-charles-levis": {
+      "nombre": "Louis-Charles de Lévis, duque de Ventadour",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1647",
+      "muerte": "1717",
+      "casa_id": "levis",
+      "nota": "Duque de Ventadour y gobernador del Lemosín"
+    },
+    "philippe-mothe-houdancourt": {
+      "nombre": "Philippe de La Mothe-Houdancourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1605",
+      "muerte": "1657",
+      "casa_id": "la-motte-houdancourt",
+      "nota": "Mariscal de Francia y duque de Cardona; padre de Madame de Ventadour"
+    },
+    "louise-de-prie": {
+      "nombre": "Louise de Prie",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1624",
+      "muerte": "1709",
+      "casa_id": "prie",
+      "nota": "Marquesa de Toucy y gobernanta de los Hijos de Francia; madre de Madame de Ventadour"
+    },
+    "philippe-i-mothe-houdancourt": {
+      "nombre": "Philippe I de La Mothe-Houdancourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1558",
+      "muerte": "1652",
+      "casa_id": "la-motte-houdancourt",
+      "nota": "Señor de Houdancourt"
+    },
+    "louise-plessis-picquet": {
+      "nombre": "Louise Charles du Plessis-Picquet",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nota": "Tercera esposa de Philippe I de La Mothe-Houdancourt"
+    },
+    "louis-de-prie": {
+      "nombre": "Louis de Prie, marqués de Toucy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "prie",
+      "nota": "Marqués de Toucy; abuelo materno de Madame de Ventadour"
+    },
+    "francoise-saint-gelais": {
+      "nombre": "Françoise de Saint-Gelais-Lusignan",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Madame de Ventadour"
+    },
+    "charles-ii-rohan-guemene": {
+      "nombre": "Charles II de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1633",
+      "muerte": "1699",
+      "casa_id": "rohan-guemene",
+      "nota": "Duque de Montbazon y príncipe de Guéméné"
+    },
+    "jeanne-armande-schomberg": {
+      "nombre": "Jeanne-Armande de Schomberg",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1633",
+      "muerte": "1706",
+      "casa_id": "schomberg",
+      "nota": "Princesa de Guéméné por matrimonio"
+    },
+    "louis-viii-rohan-guemene": {
+      "nombre": "Louis VIII de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1598",
+      "muerte": "1667",
+      "casa_id": "rohan-guemene",
+      "nota": "Duque de Montbazon y par de Francia"
+    },
+    "anne-rohan-guemene": {
+      "nombre": "Anne de Rohan-Guéméné",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1606",
+      "muerte": "1685",
+      "casa_id": "rohan-guemene",
+      "nota": "Princesa de Guéméné por derecho propio"
+    },
+    "henri-de-schomberg": {
+      "nombre": "Henri de Schomberg",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1575",
+      "muerte": "1632",
+      "casa_id": "schomberg",
+      "nota": "Mariscal de Francia y superintendente de Finanzas"
+    },
+    "anne-de-la-guiche": {
+      "nombre": "Anne de La Guiche",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1663",
+      "nota": "Esposa del mariscal Henri de Schomberg"
+    },
+    "charlotte-elisabeth-cochefilet": {
+      "nombre": "Charlotte-Élisabeth de Cochefilet",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1657",
+      "muerte": "1719",
+      "casa_id": "cochefilet-vaucelas",
+      "nota": "Duquesa de Montbazon; madre del arzobispo Armand-Jules de Rohan"
+    },
+    "charles-cochefilet": {
+      "nombre": "Charles de Cochefilet, conde de Vauvineux",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1661",
+      "casa_id": "cochefilet-vaucelas",
+      "nota": "Conde de Vauvineux"
+    },
+    "francoise-angelique-aubry": {
+      "nombre": "Françoise-Angélique Aubry",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1641",
+      "nota": "Condesa de Vauvineux; abuela materna de Armand-Jules de Rohan"
+    },
+    "anne-jules-noailles": {
+      "nombre": "Anne-Jules de Noailles",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1650",
+      "muerte": "1708",
+      "casa_id": "noailles",
+      "nota": "Segundo duque de Noailles y mariscal de Francia"
+    },
+    "marie-francoise-bournonville": {
+      "nombre": "Marie-Françoise de Bournonville",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1656",
+      "muerte": "1748",
+      "casa_id": "bournonville",
+      "nota": "Duquesa consorte de Noailles; madre de Adrien Maurice de Noailles"
+    },
+    "anne-de-noailles": {
+      "nombre": "Anne de Noailles",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1613",
+      "muerte": "1678",
+      "casa_id": "noailles",
+      "nota": "Primer duque de Noailles y par de Francia"
+    },
+    "louise-boyer": {
+      "nombre": "Louise Boyer",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1632",
+      "muerte": "1697",
+      "casa_id": "boyer",
+      "nota": "Dama de honor de Ana de Austria; madre del cardenal y de Anne-Jules de Noailles"
+    },
+    "francois-de-noailles": {
+      "nombre": "François de Noailles, conde de Ayen",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1584",
+      "muerte": "1645",
+      "casa_id": "noailles",
+      "nota": "Conde de Ayen y embajador en Roma"
+    },
+    "rose-de-roquelaure": {
+      "nombre": "Rose de Roquelaure",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Condesa de Ayen; abuela paterna del cardenal de Noailles"
+    },
+    "antoine-boyer": {
+      "nombre": "Antoine Boyer, señor de Sainte-Geneviève-des-Bois",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "boyer",
+      "nota": "Abuelo materno del cardenal y de Anne-Jules de Noailles"
+    },
+    "francoise-de-wignacourt": {
+      "nombre": "Françoise de Wignacourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna del cardenal y de Anne-Jules de Noailles"
+    },
+    "ambroise-francois-bournonville": {
+      "nombre": "Ambroise-François de Bournonville",
+      "origen": "Países Bajos Españoles",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1619",
+      "muerte": "1693",
+      "casa_id": "bournonville",
+      "nota": "Duque de Bournonville y gobernador de París"
+    },
+    "lucrece-francoise-la-vieuville": {
+      "nombre": "Lucrèce-Françoise de La Vieuville",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1629",
+      "muerte": "1678",
+      "casa_id": "la-vieuville",
+      "nota": "Duquesa de Bournonville"
+    },
+    "charles-daubigne": {
+      "nombre": "Charles d'Aubigné, conde de Maintenon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1634",
+      "muerte": "1703",
+      "casa_id": "aubigne",
+      "nota": "Hermano de Madame de Maintenon y gobernador de Berry"
+    },
+    "genevieve-pietre": {
+      "nombre": "Geneviève Piètre",
+      "origen": "París, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "1657",
+      "muerte": "1728",
+      "casa_id": "pietre",
+      "nota": "Esposa de Charles d'Aubigné y madre de la duquesa de Noailles"
+    },
+    "constant-daubigne": {
+      "nombre": "Constant d'Aubigné",
+      "origen": "Pons, Saintonge, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1585",
+      "muerte": "1647",
+      "casa_id": "aubigne",
+      "nota": "Padre de Madame de Maintenon y de Charles d'Aubigné"
+    },
+    "jeanne-de-cardilhac": {
+      "nombre": "Jeanne de Cardilhac",
+      "origen": "Burdeos, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1611",
+      "muerte": "1650",
+      "nota": "Madre de Madame de Maintenon y de Charles d'Aubigné"
+    },
+    "pierre-pietre": {
+      "nombre": "Pierre Piètre",
+      "origen": "París, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "casa_id": "pietre",
+      "nota": "Procurador del rey y abuelo materno de Françoise-Charlotte d'Aubigné"
+    },
+    "louise-le-picart": {
+      "nombre": "Louise Le Picart",
+      "origen": "París, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Françoise-Charlotte d'Aubigné"
+    },
+    "claude-rouvroy-saint-simon": {
+      "nombre": "Claude de Rouvroy, duque de Saint-Simon",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1607",
+      "muerte": "1693",
+      "casa_id": "rouvroy-saint-simon",
+      "nota": "Favorito de Luis XIII, primer duque de Saint-Simon y padre del memorialista"
+    },
+    "charlotte-laubespine": {
+      "nombre": "Charlotte de L'Aubespine",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1725",
+      "casa_id": "laubespine",
+      "nota": "Duquesa de Saint-Simon; madre del memorialista"
+    },
+    "louis-rouvroy-saint-simon": {
+      "nombre": "Louis de Rouvroy de Saint-Simon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "rouvroy-saint-simon",
+      "nota": "Señor de Le Plessier; abuelo paterno del memorialista Saint-Simon"
+    },
+    "denise-la-fontaine": {
+      "nombre": "Denise de La Fontaine",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna del memorialista Saint-Simon"
+    },
+    "francois-laubespine": {
+      "nombre": "François de L'Aubespine, marqués de Hauterive",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1586",
+      "muerte": "1670",
+      "casa_id": "laubespine",
+      "nota": "Marqués de Hauterive y gobernador de Breda"
+    },
+    "eleonore-de-volvire": {
+      "nombre": "Éléonore de Volvire",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Marquesa de Ruffec; abuela materna del memorialista Saint-Simon"
+    },
+    "marie-gabrielle-durfort": {
+      "nombre": "Marie-Gabrielle de Durfort de Lorges",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1678",
+      "muerte": "1743",
+      "nota": "Duquesa consorte de Saint-Simon; madre de Jacques-Louis de Rouvroy"
+    },
+    "guy-aldonce-durfort-lorges": {
+      "nombre": "Guy Aldonce de Durfort, duque de Lorges",
+      "origen": "Duras, Guyena, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1630",
+      "muerte": "1702",
+      "nota": "Mariscal de Francia y duque de Lorges-Quintin"
+    },
+    "genevieve-de-fremont": {
+      "nombre": "Geneviève de Frémont d'Auneuil",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1658",
+      "muerte": "1727",
+      "nota": "Duquesa de Lorges; abuela materna de Jacques-Louis de Rouvroy"
+    },
+    "nicolas-neufville-villeroy": {
+      "nombre": "Nicolas de Neufville, duque de Villeroy",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1598",
+      "muerte": "1685",
+      "casa_id": "neufville-villeroy",
+      "nota": "Primer duque de Villeroy, mariscal de Francia y ayo de Luis XIV"
+    },
+    "madeleine-de-crequy": {
+      "nombre": "Madeleine de Créquy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1609",
+      "muerte": "1675",
+      "casa_id": "crequy",
+      "nota": "Duquesa consorte de Villeroy; madre del mariscal de Villeroy"
+    },
+    "charles-neufville-villeroy": {
+      "nombre": "Charles de Neufville, marqués de Villeroy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1566",
+      "muerte": "1642",
+      "casa_id": "neufville-villeroy",
+      "nota": "Marqués de Alincourt y gobernador del Lionesado"
+    },
+    "jacqueline-de-harlay": {
+      "nombre": "Jacqueline de Harlay",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1618",
+      "nota": "Marquesa de Alincourt; abuela paterna del mariscal de Villeroy"
+    },
+    "charles-de-crequy": {
+      "nombre": "Charles de Créquy, duque de Lesdiguières",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1578",
+      "muerte": "1638",
+      "casa_id": "crequy",
+      "nota": "Mariscal y par de Francia; abuelo materno del mariscal de Villeroy"
+    },
+    "madeleine-de-bonne": {
+      "nombre": "Madeleine de Bonne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Hija del condestable Lesdiguières; abuela materna del mariscal de Villeroy"
+    },
+    "marguerite-marie-cosse-brissac": {
+      "nombre": "Marguerite-Marie de Cossé-Brissac",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1648",
+      "muerte": "1708",
+      "casa_id": "cosse-brissac",
+      "nota": "Duquesa consorte de Villeroy; madre del arzobispo François-Paul de Neufville"
+    },
+    "louis-cosse-brissac": {
+      "nombre": "Louis de Cossé, duque de Brissac",
+      "origen": "Castillo de Brissac, Anjou, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1625",
+      "muerte": "1661",
+      "casa_id": "cosse-brissac",
+      "nota": "Tercer duque de Brissac y gran panetero de Francia"
+    },
+    "marguerite-francoise-gondi": {
+      "nombre": "Marguerite-Françoise de Gondi",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1615",
+      "muerte": "1670",
+      "nota": "Duquesa de Beaupréau; abuela materna de François-Paul de Neufville"
+    },
+    "louis-henri-pardaillan-gondrin": {
+      "nombre": "Louis Henri de Pardaillan de Gondrin",
+      "origen": "Gondrin, Gascuña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1691",
+      "casa_id": "pardaillan-gondrin",
+      "nota": "Marqués de Montespan; esposo de Madame de Montespan y padre del duque de Antin"
+    },
+    "roger-hector-pardaillan-gondrin": {
+      "nombre": "Roger-Hector de Pardaillan de Gondrin",
+      "origen": "Gascuña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1661",
+      "casa_id": "pardaillan-gondrin",
+      "nota": "Marqués de Antin; abuelo paterno de Louis-Antoine de Pardaillan"
+    },
+    "marie-christine-zamet": {
+      "nombre": "Marie-Christine Zamet",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Dama de Épernon; abuela paterna del duque de Antin"
+    },
+    "louis-i-mortemart": {
+      "nombre": "Louis I de Rochechouart, duque de Mortemart",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1663",
+      "muerte": "1688",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Segundo duque de Mortemart y general de las galeras"
+    },
+    "marie-anne-colbert": {
+      "nombre": "Marie-Anne Colbert",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1665",
+      "muerte": "1750",
+      "casa_id": "colbert",
+      "nota": "Hija de Jean-Baptiste Colbert; duquesa de Mortemart"
+    },
+    "louis-victor-vivonne": {
+      "nombre": "Louis-Victor de Rochechouart, duque de Vivonne",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1636",
+      "muerte": "1688",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Mariscal de Francia y duque de Mortemart; hermano de Madame de Montespan"
+    },
+    "antoinette-louise-mesmes": {
+      "nombre": "Antoinette-Louise de Mesmes",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1709",
+      "casa_id": "mesmes",
+      "nota": "Duquesa consorte de Vivonne y Mortemart"
+    },
+    "jean-baptiste-colbert": {
+      "nombre": "Jean-Baptiste Colbert",
+      "origen": "Reims, Champaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1619",
+      "muerte": "1683",
+      "casa_id": "colbert",
+      "nota": "Controlador general de Finanzas y ministro de Luis XIV"
+    },
+    "marie-charron": {
+      "nombre": "Marie Charron de Ménars",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1630",
+      "muerte": "1687",
+      "nota": "Esposa de Jean-Baptiste Colbert; abuela materna del duque de Mortemart"
+    },
+    "pierre-de-villars": {
+      "nombre": "Pierre de Villars, marqués de Villars",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1623",
+      "muerte": "1698",
+      "casa_id": "villars",
+      "nota": "Marqués de Villars, consejero de Estado y embajador; padre del mariscal Villars"
+    },
+    "marie-gigault-bellefonds": {
+      "nombre": "Marie Gigault de Bellefonds",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1624",
+      "muerte": "1706",
+      "casa_id": "gigault-bellefonds",
+      "nota": "Escritora epistolar; madre del mariscal Villars"
+    },
+    "claude-iii-villars": {
+      "nombre": "Claude III de Villars",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "villars",
+      "nota": "Señor de La Chapelle y maestre de campo; abuelo paterno del mariscal Villars"
+    },
+    "charlotte-louet-calvisson": {
+      "nombre": "Charlotte de Louet de Nogaret de Calvisson",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna del mariscal Villars"
+    },
+    "bernardin-gigault-bellefonds": {
+      "nombre": "Bernardin Gigault de Bellefonds",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "gigault-bellefonds",
+      "nota": "Gobernador de Valognes y Caen; abuelo materno del mariscal Villars"
+    },
+    "jeanne-suzanne-aux-epaules": {
+      "nombre": "Jeanne-Suzanne Aux-Épaules",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Dama de L'Isle-Marie; abuela materna del mariscal Villars"
+    },
+    "armand-jean-vignerot-richelieu": {
+      "nombre": "Armand-Jean de Vignerot du Plessis, duque de Richelieu",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1629",
+      "muerte": "1715",
+      "casa_id": "vignerot-richelieu",
+      "nota": "Segundo duque de Richelieu y sobrino nieto del cardenal Richelieu"
+    },
+    "anne-marguerite-acigne": {
+      "nombre": "Anne-Marguerite d'Acigné",
+      "origen": "Bretaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1653",
+      "muerte": "1698",
+      "casa_id": "acigne",
+      "nota": "Duquesa consorte de Richelieu; madre del tercer duque"
+    },
+    "francois-vignerot-pont-courlay": {
+      "nombre": "François de Vignerot, marqués de Pont-Courlay",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1609",
+      "muerte": "1646",
+      "casa_id": "vignerot-richelieu",
+      "nota": "General de las galeras y gobernador de El Havre"
+    },
+    "marie-francoise-guemadeuc": {
+      "nombre": "Marie-Françoise de Guémadeuc",
+      "origen": "Bretaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Marquesa de Pont-Courlay; abuela paterna del duque de Richelieu"
+    },
+    "jean-leonard-acigne": {
+      "nombre": "Jean-Léonard d'Acigné, conde de Grand-Bois",
+      "origen": "Bretaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "acigne",
+      "nota": "Abuelo materno del tercer duque de Richelieu"
+    },
+    "marie-anne-acigne": {
+      "nombre": "Marie-Anne d'Acigné",
+      "origen": "Bretaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "acigne",
+      "nota": "Abuela materna del tercer duque de Richelieu"
+    },
+    "jean-ii-estrees": {
+      "nombre": "Jean II d'Estrées",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1624",
+      "muerte": "1707",
+      "casa_id": "estrees",
+      "nota": "Mariscal y vicealmirante de Francia; padre de Victor-Marie d'Estrées"
+    },
+    "marie-marguerite-morin": {
+      "nombre": "Marie-Marguerite Morin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1636",
+      "muerte": "1714",
+      "casa_id": "morin",
+      "nota": "Esposa de Jean II d'Estrées y madre del mariscal Victor-Marie d'Estrées"
+    },
+    "francois-annibal-estrees": {
+      "nombre": "François-Annibal d'Estrées",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1573",
+      "muerte": "1670",
+      "casa_id": "estrees",
+      "nota": "Primer duque de Estrées y mariscal de Francia"
+    },
+    "marie-de-bethune": {
+      "nombre": "Marie de Béthune",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1602",
+      "muerte": "1628",
+      "casa_id": "bethune",
+      "nota": "Hija de Philippe de Béthune; duquesa de Estrées"
+    },
+    "jacques-morin": {
+      "nombre": "Jacques Morin, señor de Châteauneuf",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "morin",
+      "nota": "Secretario del rey; abuelo materno de Victor-Marie d'Estrées"
+    },
+    "anne-yvelin": {
+      "nombre": "Anne Yvelin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Victor-Marie d'Estrées"
+    },
+    "jacobo-ii-inglaterra": {
+      "nombre": "Jacobo II de Inglaterra y VII de Escocia",
+      "origen": "Palacio de St. James, Londres, Inglaterra",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1633",
+      "muerte": "1701",
+      "nota": "Rey de Inglaterra y Escocia depuesto en 1688; padre natural del duque de Berwick"
+    },
+    "arabella-churchill": {
+      "nombre": "Arabella Churchill",
+      "origen": "Ashe House, Devon, Inglaterra",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1648",
+      "muerte": "1730",
+      "casa_id": "churchill",
+      "nota": "Hermana del duque de Marlborough y madre del duque de Berwick"
+    },
+    "carlos-i-inglaterra": {
+      "nombre": "Carlos I de Inglaterra y Escocia",
+      "origen": "Dunfermline, Escocia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1600",
+      "muerte": "1649",
+      "nota": "Rey de Inglaterra y Escocia; abuelo paterno del duque de Berwick"
+    },
+    "enriqueta-maria-francia": {
+      "nombre": "Enriqueta María de Francia",
+      "origen": "Palacio del Louvre, París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1609",
+      "muerte": "1669",
+      "casa_id": "borbon-francia",
+      "nota": "Hija de Enrique IV de Francia; reina consorte de Inglaterra"
+    },
+    "winston-churchill-sr": {
+      "nombre": "Sir Winston Churchill",
+      "origen": "Dorset, Inglaterra",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1620",
+      "muerte": "1688",
+      "casa_id": "churchill",
+      "nota": "Historiador y oficial realista inglés; abuelo materno del duque de Berwick"
+    },
+    "elizabeth-drake": {
+      "nombre": "Elizabeth Drake",
+      "origen": "Devon, Inglaterra",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1622",
+      "muerte": "1698",
+      "nota": "Abuela materna del duque de Berwick"
+    },
+    "roger-hostun-la-baume": {
+      "nombre": "Roger d'Hostun de La Baume, marqués de La Baume",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1623",
+      "muerte": "1712",
+      "casa_id": "hostun-tallard",
+      "nota": "Conde de Tallard; padre del mariscal Tallard"
+    },
+    "catherine-bonne-auriac": {
+      "nombre": "Catherine de Bonne d'Auriac",
+      "origen": "Castillo de Tallard, Delfinado, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1630",
+      "nota": "Vizcondesa de Tallard y nieta del condestable Lesdiguières; madre del mariscal Tallard"
+    },
+    "balthazar-gadagne-hostun": {
+      "nombre": "Balthazar de Gadagne d'Hostun",
+      "origen": "Delfinado, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1590",
+      "muerte": "1640",
+      "casa_id": "hostun-tallard",
+      "nota": "Marqués de La Baume; abuelo paterno del mariscal Tallard"
+    },
+    "francoise-de-tournon": {
+      "nombre": "Françoise de Tournon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna del mariscal Tallard"
+    },
+    "alexandre-de-bonne": {
+      "nombre": "Alexandre de Bonne, vizconde de Tallard",
+      "origen": "Delfinado, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Señor de Auriac; abuelo materno del mariscal Tallard"
+    },
+    "marie-neufville-villeroy": {
+      "nombre": "Marie de Neufville-Villeroy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "neufville-villeroy",
+      "nota": "Hija de Charles de Neufville-Villeroy; abuela materna del mariscal Tallard"
     }
   },
   "padres": {
@@ -998,6 +1814,218 @@
     "la-valliere": [
       "laurent-le-blanc",
       "francoise-le-provost"
+    ],
+    "hercule-meriadec-rohan": [
+      "francois-rohan-soubise",
+      "anne-julie-rohan-chabot"
+    ],
+    "duchesse-de-tallard": [
+      "hercule-meriadec-rohan",
+      "anne-genevieve-levis"
+    ],
+    "ventadour": [
+      "philippe-mothe-houdancourt",
+      "louise-de-prie"
+    ],
+    "rohan-guemene": [
+      "charles-ii-rohan-guemene",
+      "jeanne-armande-schomberg"
+    ],
+    "armand-jules-rohan": [
+      "rohan-guemene",
+      "charlotte-elisabeth-cochefilet"
+    ],
+    "louis-antoine-noailles": [
+      "anne-de-noailles",
+      "louise-boyer"
+    ],
+    "noailles": [
+      "anne-jules-noailles",
+      "marie-francoise-bournonville"
+    ],
+    "marie-victoire-gondrin": [
+      "anne-jules-noailles",
+      "marie-francoise-bournonville"
+    ],
+    "duchesse-de-noailles": [
+      "charles-daubigne",
+      "genevieve-pietre"
+    ],
+    "saint-simon": [
+      "claude-rouvroy-saint-simon",
+      "charlotte-laubespine"
+    ],
+    "jacques-louis-rouvroy-ruffec": [
+      "saint-simon",
+      "marie-gabrielle-durfort"
+    ],
+    "villeroy": [
+      "nicolas-neufville-villeroy",
+      "madeleine-de-crequy"
+    ],
+    "francois-paul-neufville": [
+      "villeroy",
+      "marguerite-marie-cosse-brissac"
+    ],
+    "antin": [
+      "louis-henri-pardaillan-gondrin",
+      "montespan"
+    ],
+    "louis-mortemart": [
+      "louis-i-mortemart",
+      "marie-anne-colbert"
+    ],
+    "villars": [
+      "pierre-de-villars",
+      "marie-gigault-bellefonds"
+    ],
+    "armand-richelieu": [
+      "armand-jean-vignerot-richelieu",
+      "anne-marguerite-acigne"
+    ],
+    "marechal-destrees": [
+      "jean-ii-estrees",
+      "marie-marguerite-morin"
+    ],
+    "duc-de-berwick": [
+      "jacobo-ii-inglaterra",
+      "arabella-churchill"
+    ],
+    "camille-dhostun-tallard": [
+      "roger-hostun-la-baume",
+      "catherine-bonne-auriac"
+    ],
+    "maintenon": [
+      "constant-daubigne",
+      "jeanne-de-cardilhac"
+    ],
+    "anne-genevieve-levis": [
+      "louis-charles-levis",
+      "ventadour"
+    ],
+    "philippe-mothe-houdancourt": [
+      "philippe-i-mothe-houdancourt",
+      "louise-plessis-picquet"
+    ],
+    "louise-de-prie": [
+      "louis-de-prie",
+      "francoise-saint-gelais"
+    ],
+    "charles-ii-rohan-guemene": [
+      "louis-viii-rohan-guemene",
+      "anne-rohan-guemene"
+    ],
+    "jeanne-armande-schomberg": [
+      "henri-de-schomberg",
+      "anne-de-la-guiche"
+    ],
+    "charlotte-elisabeth-cochefilet": [
+      "charles-cochefilet",
+      "francoise-angelique-aubry"
+    ],
+    "anne-jules-noailles": [
+      "anne-de-noailles",
+      "louise-boyer"
+    ],
+    "marie-francoise-bournonville": [
+      "ambroise-francois-bournonville",
+      "lucrece-francoise-la-vieuville"
+    ],
+    "anne-de-noailles": [
+      "francois-de-noailles",
+      "rose-de-roquelaure"
+    ],
+    "louise-boyer": [
+      "antoine-boyer",
+      "francoise-de-wignacourt"
+    ],
+    "charles-daubigne": [
+      "constant-daubigne",
+      "jeanne-de-cardilhac"
+    ],
+    "genevieve-pietre": [
+      "pierre-pietre",
+      "louise-le-picart"
+    ],
+    "claude-rouvroy-saint-simon": [
+      "louis-rouvroy-saint-simon",
+      "denise-la-fontaine"
+    ],
+    "charlotte-laubespine": [
+      "francois-laubespine",
+      "eleonore-de-volvire"
+    ],
+    "marie-gabrielle-durfort": [
+      "guy-aldonce-durfort-lorges",
+      "genevieve-de-fremont"
+    ],
+    "nicolas-neufville-villeroy": [
+      "charles-neufville-villeroy",
+      "jacqueline-de-harlay"
+    ],
+    "madeleine-de-crequy": [
+      "charles-de-crequy",
+      "madeleine-de-bonne"
+    ],
+    "marguerite-marie-cosse-brissac": [
+      "louis-cosse-brissac",
+      "marguerite-francoise-gondi"
+    ],
+    "louis-henri-pardaillan-gondrin": [
+      "roger-hector-pardaillan-gondrin",
+      "marie-christine-zamet"
+    ],
+    "louis-i-mortemart": [
+      "louis-victor-vivonne",
+      "antoinette-louise-mesmes"
+    ],
+    "marie-anne-colbert": [
+      "jean-baptiste-colbert",
+      "marie-charron"
+    ],
+    "louis-victor-vivonne": [
+      "gabriel-mortemart",
+      "diane-grandseigne"
+    ],
+    "pierre-de-villars": [
+      "claude-iii-villars",
+      "charlotte-louet-calvisson"
+    ],
+    "marie-gigault-bellefonds": [
+      "bernardin-gigault-bellefonds",
+      "jeanne-suzanne-aux-epaules"
+    ],
+    "armand-jean-vignerot-richelieu": [
+      "francois-vignerot-pont-courlay",
+      "marie-francoise-guemadeuc"
+    ],
+    "anne-marguerite-acigne": [
+      "jean-leonard-acigne",
+      "marie-anne-acigne"
+    ],
+    "jean-ii-estrees": [
+      "francois-annibal-estrees",
+      "marie-de-bethune"
+    ],
+    "marie-marguerite-morin": [
+      "jacques-morin",
+      "anne-yvelin"
+    ],
+    "jacobo-ii-inglaterra": [
+      "carlos-i-inglaterra",
+      "enriqueta-maria-francia"
+    ],
+    "arabella-churchill": [
+      "winston-churchill-sr",
+      "elizabeth-drake"
+    ],
+    "roger-hostun-la-baume": [
+      "balthazar-gadagne-hostun",
+      "francoise-de-tournon"
+    ],
+    "catherine-bonne-auriac": [
+      "alexandre-de-bonne",
+      "marie-neufville-villeroy"
     ]
   },
   "consortes": [
