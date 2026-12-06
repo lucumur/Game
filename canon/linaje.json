@@ -2511,6 +2511,789 @@
       "conf": "confirmado",
       "fuera_de_corte": true,
       "nota": "Estadista y miembro de la Duma de los Boyardos; abuelo materno de Vasili Lúkich Dolgorúkov"
+    },
+    "jean-dubois": {
+      "nombre": "Jean Dubois",
+      "origen": "Brive-la-Gaillarde, Lemosín, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "dubois",
+      "nota": "Médico y boticario en Brive-la-Gaillarde; padre del cardenal Dubois"
+    },
+    "marie-de-joyet": {
+      "nombre": "Marie de Joyet",
+      "origen": "Lemosín, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "joyet",
+      "nota": "Madre del cardenal Guillaume Dubois"
+    },
+    "jean-de-fleury": {
+      "nombre": "Jean de Fleury",
+      "origen": "Lodève, Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "fleury",
+      "nota": "Recaudador de rentas en Lodève; padre del cardenal Fleury"
+    },
+    "diane-la-treilhe": {
+      "nombre": "Diane de La Treilhe",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "la-treilhe",
+      "nota": "Madre del cardenal André-Hercule de Fleury"
+    },
+    "pierre-fleury": {
+      "nombre": "Pierre Fleury",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "fleury",
+      "nota": "Tesorero y recaudador; abuelo paterno del cardenal Fleury"
+    },
+    "lucrece-de-rosset": {
+      "nombre": "Lucrèce de Rosset",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna del cardenal André-Hercule de Fleury"
+    },
+    "jean-jacques-la-treilhe": {
+      "nombre": "Jean-Jacques de La Treilhe",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "la-treilhe",
+      "nota": "Señor de Fozières; abuelo materno del cardenal Fleury"
+    },
+    "helene-sarret-fabregues": {
+      "nombre": "Hélène de Sarret de Fabrègues",
+      "origen": "Languedoc, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna del cardenal Fleury"
+    },
+    "etienne-berthelot-pleneuf": {
+      "nombre": "Étienne Berthelot de Pléneuf",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "berthelot-pleneuf",
+      "nota": "Financiero y comisario de artillería; padre de la marquesa de Prie"
+    },
+    "agnes-rioult-douilly": {
+      "nombre": "Agnès Rioult d'Ouilly",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "rioult-douilly",
+      "nota": "Madre de la marquesa de Prie"
+    },
+    "francois-berthelot": {
+      "nombre": "François Berthelot",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "berthelot-pleneuf",
+      "nota": "Señor de Pléneuf y municionero; abuelo paterno de la marquesa de Prie"
+    },
+    "anne-regnault-uchy": {
+      "nombre": "Anne Regnault d'Uchy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna de la marquesa de Prie"
+    },
+    "pierre-rioult-douilly": {
+      "nombre": "Pierre Rioult d'Ouilly",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "rioult-douilly",
+      "nota": "Recaudador general de Finanzas; abuelo materno de la marquesa de Prie"
+    },
+    "marie-mestayer": {
+      "nombre": "Marie Mestayer",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de la marquesa de Prie"
+    },
+    "charles-fleuriau-armenonville": {
+      "nombre": "Charles Fleuriau d'Armenonville",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1604",
+      "muerte": "1694",
+      "casa_id": "fleuriau",
+      "nota": "Señor de Armenonville; padre de Joseph Fleuriau d'Armenonville"
+    },
+    "francoise-guillemin": {
+      "nombre": "Françoise Guillemin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "guillemin",
+      "nota": "Madre de Joseph Fleuriau d'Armenonville"
+    },
+    "marie-jeanne-gilbert": {
+      "nombre": "Marie-Jeanne Gilbert de Saint-Lubin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Esposa de Joseph Fleuriau d'Armenonville y madre de Morville"
+    },
+    "charles-gilbert": {
+      "nombre": "Charles Gilbert",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuelo materno de Charles-Jean-Baptiste Fleuriau de Morville"
+    },
+    "marguerite-robert": {
+      "nombre": "Marguerite Robert",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Charles-Jean-Baptiste Fleuriau de Morville"
+    },
+    "charles-gaspard-dodun-sr": {
+      "nombre": "Charles-Gaspard Dodun",
+      "origen": "Borgoña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "dodun",
+      "nota": "Consejero del Parlamento de París; padre del controlador general Dodun"
+    },
+    "anne-marie-gayardon": {
+      "nombre": "Anne-Marie Gayardon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "gayardon",
+      "nota": "Madre de Charles-Gaspard Dodun"
+    },
+    "louis-le-blanc": {
+      "nombre": "Louis Le Blanc",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "le-blanc",
+      "nota": "Intendente de Normandía; padre de Claude Le Blanc"
+    },
+    "suzanne-bazin-bezons": {
+      "nombre": "Suzanne Bazin de Bezons",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "bazin-bezons",
+      "nota": "Madre de Claude Le Blanc"
+    },
+    "claude-bazin-bezons": {
+      "nombre": "Claude Bazin de Bezons",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1617",
+      "muerte": "1684",
+      "casa_id": "bazin-bezons",
+      "nota": "Consejero de Estado, intendente del Languedoc y miembro de la Academia Francesa"
+    },
+    "marie-targer": {
+      "nombre": "Marie Targer",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Claude Le Blanc"
+    },
+    "jerome-phelypeaux-pontchartrain": {
+      "nombre": "Jérôme Phélypeaux, conde de Pontchartrain",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1674",
+      "muerte": "1747",
+      "casa_id": "phelypeaux",
+      "nota": "Secretario de Estado de Marina y Casa del Rey; padre del conde de Maurepas"
+    },
+    "christine-eleonore-la-rochefoucauld": {
+      "nombre": "Christine-Éléonore de La Rochefoucauld",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1679",
+      "muerte": "1708",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Condesa consorte de Pontchartrain; madre de Maurepas"
+    },
+    "louis-phelypeaux-pontchartrain": {
+      "nombre": "Louis Phélypeaux, conde de Pontchartrain",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1643",
+      "muerte": "1727",
+      "casa_id": "phelypeaux",
+      "nota": "Canciller de Francia y controlador general de Finanzas"
+    },
+    "marie-de-maupeou": {
+      "nombre": "Marie de Maupeou",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1714",
+      "nota": "Condesa de Pontchartrain; abuela paterna de Maurepas"
+    },
+    "frederic-charles-la-rochefoucauld": {
+      "nombre": "Frédéric-Charles de La Rochefoucauld, conde de Roye y Roucy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1632",
+      "muerte": "1690",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Teniente general hugonote exiliado tras la revocación del Edicto de Nantes; abuelo materno de Maurepas"
+    },
+    "elisabeth-de-durfort": {
+      "nombre": "Élisabeth de Durfort",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1632",
+      "muerte": "1715",
+      "nota": "Condesa de Roye y Roucy; abuela materna de Maurepas"
+    },
+    "balthasar-phelypeaux": {
+      "nombre": "Balthasar Phélypeaux, marqués de Châteauneuf",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1638",
+      "muerte": "1700",
+      "casa_id": "phelypeaux",
+      "nota": "Secretario de Estado; padre del marqués de La Vrillière"
+    },
+    "marie-marguerite-fourcy": {
+      "nombre": "Marie-Marguerite de Fourcy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1653",
+      "muerte": "1711",
+      "casa_id": "fourcy",
+      "nota": "Marquesa de Châteauneuf; madre de Louis Phélypeaux de La Vrillière"
+    },
+    "louis-phelypeaux-vrilliere-sr": {
+      "nombre": "Louis Phélypeaux, señor de La Vrillière",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1599",
+      "muerte": "1681",
+      "casa_id": "phelypeaux",
+      "nota": "Secretario de Estado; abuelo paterno del marqués de La Vrillière"
+    },
+    "marie-particelli": {
+      "nombre": "Marie Particelli",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1670",
+      "nota": "Hija de Michel Particelli d'Émery; abuela paterna del marqués de La Vrillière"
+    },
+    "jean-de-fourcy": {
+      "nombre": "Jean de Fourcy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1623",
+      "muerte": "1655",
+      "casa_id": "fourcy",
+      "nota": "Señor de Chessy; abuelo materno del marqués de La Vrillière"
+    },
+    "marguerite-fleuriau": {
+      "nombre": "Marguerite Fleuriau d'Armenonville",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1638",
+      "muerte": "1671",
+      "casa_id": "fleuriau",
+      "nota": "Abuela materna del marqués de La Vrillière"
+    },
+    "louis-fouquet-belle-isle": {
+      "nombre": "Louis Fouquet, marqués de Belle-Isle",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1661",
+      "muerte": "1738",
+      "casa_id": "fouquet",
+      "nota": "Hijo de Nicolas Fouquet; padre del mariscal de Belle-Isle"
+    },
+    "catherine-agnes-levis": {
+      "nombre": "Catherine-Agnès de Lévis-Charlus",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1660",
+      "muerte": "1729",
+      "casa_id": "levis",
+      "nota": "Madre del mariscal de Belle-Isle"
+    },
+    "marie-madeleine-castille": {
+      "nombre": "Marie-Madeleine de Castille",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1635",
+      "muerte": "1716",
+      "nota": "Segunda esposa de Nicolas Fouquet; abuela paterna de Belle-Isle"
+    },
+    "charles-antoine-levis": {
+      "nombre": "Charles-Antoine de Lévis, conde de Charlus",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1643",
+      "muerte": "1719",
+      "casa_id": "levis",
+      "nota": "Abuelo materno del mariscal de Belle-Isle"
+    },
+    "marie-francoise-bethisy": {
+      "nombre": "Marie-Françoise de Béthisy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1719",
+      "nota": "Condesa de Charlus; abuela materna del mariscal de Belle-Isle"
+    },
+    "louis-lorena-armagnac": {
+      "nombre": "Louis de Lorena, conde de Armagnac",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1641",
+      "muerte": "1718",
+      "casa_id": "lorena-armagnac",
+      "nota": "Conde de Armagnac y Gran Caballerizo de Francia («Monsieur le Grand»)"
+    },
+    "catherine-neufville-villeroy": {
+      "nombre": "Catherine de Neufville de Villeroy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1639",
+      "muerte": "1707",
+      "casa_id": "neufville-villeroy",
+      "nota": "Condesa consorte de Armagnac; madre de Carlos de Lorena"
+    },
+    "henri-lorena-harcourt": {
+      "nombre": "Henri de Lorena, conde de Harcourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1601",
+      "muerte": "1666",
+      "casa_id": "lorena-armagnac",
+      "nota": "Conde de Harcourt y Gran Caballerizo de Francia («Cadet la Perle»)"
+    },
+    "marguerite-cambout-coislin": {
+      "nombre": "Marguerite-Philippe du Cambout de Coislin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1622",
+      "muerte": "1674",
+      "nota": "Condesa de Harcourt; abuela paterna de Carlos de Lorena"
+    },
+    "marie-louise-le-bel-sery": {
+      "nombre": "Marie-Louise-Madeleine Le Bel de La Boissière de Séry",
+      "origen": "Ruan, Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1684",
+      "muerte": "1748",
+      "nota": "Condesa de Argenton; favorita del Regente y madre del Chevalier d'Orléans"
+    },
+    "daniel-le-bel-boissiere": {
+      "nombre": "Daniel Le Bel, señor de La Boissière",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1710",
+      "nota": "Abuelo materno de Jean-Philippe d'Orléans"
+    },
+    "genevieve-du-cerceau": {
+      "nombre": "Geneviève-Antoinette du Cerceau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Jean-Philippe d'Orléans"
+    },
+    "anne-rohan-montbazon": {
+      "nombre": "Anne de Rohan-Montbazon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1684",
+      "casa_id": "rohan-guemene",
+      "nota": "Segunda esposa del duque de Luynes; madre de la condesa de Verrue"
+    },
+    "charles-albert-luynes": {
+      "nombre": "Charles d'Albert, primer duque de Luynes",
+      "origen": "Pont-Saint-Esprit, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1578",
+      "muerte": "1621",
+      "casa_id": "albert-luynes",
+      "nota": "Primer duque de Luynes y condestable de Francia"
+    },
+    "marie-rohan-chevreuse": {
+      "nombre": "Marie de Rohan-Montbazon, duquesa de Chevreuse",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1600",
+      "muerte": "1679",
+      "casa_id": "rohan-guemene",
+      "nota": "Duquesa de Luynes y luego célebre duquesa de Chevreuse"
+    },
+    "henri-daguesseau": {
+      "nombre": "Henri d'Aguesseau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1635",
+      "muerte": "1716",
+      "casa_id": "aguesseau",
+      "nota": "Intendente y consejero de Estado; padre del canciller d'Aguesseau"
+    },
+    "claire-eugenie-le-picart": {
+      "nombre": "Claire-Eugénie Le Picart de Périgny",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre del canciller Henri François d'Aguesseau"
+    },
+    "antoine-daguesseau": {
+      "nombre": "Antoine d'Aguesseau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "aguesseau",
+      "nota": "Primer presidente del Parlamento de Burdeos; abuelo paterno del canciller d'Aguesseau"
+    },
+    "catherine-de-gives": {
+      "nombre": "Catherine de Givès",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna del canciller d'Aguesseau"
+    },
+    "jean-le-picart": {
+      "nombre": "Jean Le Picart",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuelo materno del canciller Henri François d'Aguesseau"
+    },
+    "catherine-talon": {
+      "nombre": "Catherine Talon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna del canciller Henri François d'Aguesseau"
+    },
+    "jean-francois-joly-fleury": {
+      "nombre": "Jean-François Joly de Fleury",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1636",
+      "muerte": "1702",
+      "casa_id": "joly-fleury",
+      "nota": "Consejero del Parlamento de París; padre de Guillaume-François Joly de Fleury"
+    },
+    "madeleine-anne-talon": {
+      "nombre": "Madeleine-Anne Talon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1644",
+      "muerte": "1684",
+      "nota": "Hija de Omer Talon; madre de Guillaume-François Joly de Fleury"
+    },
+    "francois-joly": {
+      "nombre": "François Joly",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1635",
+      "casa_id": "joly-fleury",
+      "nota": "Abuelo paterno de Guillaume-François Joly de Fleury"
+    },
+    "omer-talon": {
+      "nombre": "Omer Talon",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1595",
+      "muerte": "1652",
+      "nota": "Abogado general del Parlamento de París"
+    },
+    "jean-jacques-mesmes": {
+      "nombre": "Jean-Jacques de Mesmes, conde de Avaux",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1640",
+      "muerte": "1688",
+      "casa_id": "mesmes",
+      "nota": "Presidente à mortier del Parlamento de París; padre de Jean-Antoine de Mesmes"
+    },
+    "marguerite-bertrand-baziniere": {
+      "nombre": "Marguerite Bertrand de La Bazinière",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1645",
+      "casa_id": "bertrand-baziniere",
+      "nota": "Madre del primer presidente Jean-Antoine de Mesmes"
+    },
+    "jean-antoine-mesmes-irval": {
+      "nombre": "Jean-Antoine de Mesmes, señor de Irval",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1598",
+      "muerte": "1673",
+      "casa_id": "mesmes",
+      "nota": "Presidente del Parlamento de París; abuelo paterno del primer presidente"
+    },
+    "anne-courtin": {
+      "nombre": "Anne Courtin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "courtin",
+      "nota": "Abuela paterna de Jean-Antoine de Mesmes"
+    },
+    "mace-bertrand-baziniere": {
+      "nombre": "Macé Bertrand de La Bazinière",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1623",
+      "muerte": "1688",
+      "casa_id": "bertrand-baziniere",
+      "nota": "Tesorero del Ahorro; abuelo materno de Jean-Antoine de Mesmes"
+    },
+    "louise-de-barbezieres": {
+      "nombre": "Louise de Barbezières",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1618",
+      "muerte": "1679",
+      "nota": "Abuela materna de Jean-Antoine de Mesmes"
+    },
+    "marc-rene-voyer-dargenson": {
+      "nombre": "Marc-René de Voyer de Paulmy, marqués d'Argenson",
+      "origen": "Venecia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1652",
+      "muerte": "1721",
+      "casa_id": "voyer-dargenson",
+      "nota": "Lugarteniente general de policía y guardasellos de Francia; padre de Marc-Pierre d'Argenson"
+    },
+    "marguerite-le-fevre-caumartin": {
+      "nombre": "Marguerite Le Fèvre de Caumartin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1672",
+      "muerte": "1719",
+      "nota": "Madre del conde Marc-Pierre d'Argenson"
+    },
+    "rene-voyer-dargenson-1623": {
+      "nombre": "René de Voyer de Paulmy d'Argenson",
+      "origen": "Blois, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1623",
+      "muerte": "1700",
+      "casa_id": "voyer-dargenson",
+      "nota": "Embajador en Venecia y consejero de Estado"
+    },
+    "marguerite-houllier-poyade": {
+      "nombre": "Marguerite Houllier de La Poyade",
+      "origen": "Angoumois, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1635",
+      "casa_id": "houllier-poyade",
+      "nota": "Madre del arzobispo François-Élie y abuela de Marc-Pierre d'Argenson"
+    },
+    "louis-francois-caumartin": {
+      "nombre": "Louis-François Le Fèvre de Caumartin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1624",
+      "muerte": "1687",
+      "nota": "Intendente y consejero de Estado; abuelo materno de Marc-Pierre d'Argenson"
+    },
+    "urbaine-sainte-marthe": {
+      "nombre": "Urbaine de Sainte-Marthe",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1625",
+      "nota": "Abuela materna de Marc-Pierre d'Argenson"
+    },
+    "rene-voyer-paulmy-1596": {
+      "nombre": "René de Voyer, señor de Paulmy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1596",
+      "muerte": "1651",
+      "casa_id": "voyer-dargenson",
+      "nota": "Intendente y embajador en Venecia; abuelo paterno del arzobispo François-Élie d'Argenson"
+    },
+    "jeanne-gueffault": {
+      "nombre": "Jeanne Gueffault, dama de Argenson",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna del arzobispo François-Élie d'Argenson"
+    },
+    "charles-colbert-croissy": {
+      "nombre": "Charles Colbert, marqués de Croissy",
+      "origen": "Reims, Champaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1629",
+      "muerte": "1696",
+      "casa_id": "colbert",
+      "nota": "Marqués de Croissy y secretario de Estado de Asuntos Exteriores; hermano de Jean-Baptiste Colbert"
+    },
+    "francoise-marguerite-beraud": {
+      "nombre": "Françoise-Marguerite Béraud",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1642",
+      "muerte": "1719",
+      "casa_id": "beraud",
+      "nota": "Madre del marqués de Torcy y de Charles-Joachim Colbert"
+    },
+    "nicolas-colbert-vandieres": {
+      "nombre": "Nicolas Colbert, señor de Vandières",
+      "origen": "Reims, Champaña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1590",
+      "muerte": "1661",
+      "casa_id": "colbert",
+      "nota": "Comerciante de paños y oficial financiero en Reims y París; padre de Jean-Baptiste Colbert y Croissy"
+    },
+    "marie-pussort": {
+      "nombre": "Marie Pussort",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1601",
+      "muerte": "1659",
+      "nota": "Madre de Jean-Baptiste Colbert y de Charles Colbert de Croissy"
+    },
+    "joachim-beraud": {
+      "nombre": "Joachim Béraud",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1603",
+      "muerte": "1683",
+      "casa_id": "beraud",
+      "nota": "Financiero y gran audienciero de Francia; abuelo materno de Torcy"
+    },
+    "claude-thiard-bissy": {
+      "nombre": "Claude de Thiard, conde de Bissy",
+      "origen": "Pierre-de-Bresse, Borgoña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1621",
+      "muerte": "1701",
+      "casa_id": "thiard-bissy",
+      "nota": "Teniente general; padre del cardenal Henri-Pons de Thiard de Bissy"
+    },
+    "eleonore-de-neucheze": {
+      "nombre": "Éléonore de Neuchèze",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "neucheze",
+      "nota": "Madre del cardenal Henri-Pons de Thiard de Bissy"
+    },
+    "ponthus-thiard-bissy": {
+      "nombre": "Ponthus de Thiard de Bissy",
+      "origen": "Borgoña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "thiard-bissy",
+      "nota": "Abuelo paterno del cardenal de Bissy"
+    },
+    "jeanne-bouton": {
+      "nombre": "Jeanne Bouton",
+      "origen": "Borgoña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela paterna del cardenal de Bissy"
+    },
+    "frederic-maurice-ii-auvergne": {
+      "nombre": "Frédéric-Maurice de La Tour d'Auvergne, conde de Auvernia",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1642",
+      "muerte": "1707",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Conde de Auvernia y margrave de Bergen-op-Zoom; padre de Henri-Oswald"
+    },
+    "franziska-hohenzollern": {
+      "nombre": "Franziska von Hohenzollern-Hechingen",
+      "origen": "Sacro Imperio",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1642",
+      "muerte": "1698",
+      "casa_id": "hohenzollern",
+      "nota": "Margravina de Bergen-op-Zoom; madre de Henri-Oswald de La Tour d'Auvergne"
+    },
+    "eitel-friedrich-ii-hohenzollern": {
+      "nombre": "Eitel Friedrich II de Hohenzollern-Hechingen",
+      "origen": "Sacro Imperio",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1601",
+      "muerte": "1661",
+      "casa_id": "hohenzollern",
+      "nota": "Príncipe de Hohenzollern-Hechingen; abuelo materno de Henri-Oswald"
+    },
+    "maria-elisabeth-van-den-bergh": {
+      "nombre": "María Isabel van den Bergh",
+      "origen": "Países Bajos",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1613",
+      "muerte": "1671",
+      "nota": "Margravina de Bergen-op-Zoom; abuela materna de Henri-Oswald"
     }
   },
   "padres": {
@@ -3213,6 +3996,226 @@
     "anna-zhelyabuzhskaya": [
       "ivan-zhelyabuzhsky",
       null
+    ],
+    "dubois": [
+      "jean-dubois",
+      "marie-de-joyet"
+    ],
+    "fleury": [
+      "jean-de-fleury",
+      "diane-la-treilhe"
+    ],
+    "prie": [
+      "etienne-berthelot-pleneuf",
+      "agnes-rioult-douilly"
+    ],
+    "armenonville": [
+      "charles-fleuriau-armenonville",
+      "francoise-guillemin"
+    ],
+    "charles-fleuriau-morville": [
+      "armenonville",
+      "marie-jeanne-gilbert"
+    ],
+    "dodun": [
+      "charles-gaspard-dodun-sr",
+      "anne-marie-gayardon"
+    ],
+    "le-blanc": [
+      "louis-le-blanc",
+      "suzanne-bazin-bezons"
+    ],
+    "maurepas": [
+      "jerome-phelypeaux-pontchartrain",
+      "christine-eleonore-la-rochefoucauld"
+    ],
+    "la-vrilliere": [
+      "balthasar-phelypeaux",
+      "marie-marguerite-fourcy"
+    ],
+    "belle-isle": [
+      "louis-fouquet-belle-isle",
+      "catherine-agnes-levis"
+    ],
+    "carlos-de-lorena": [
+      "louis-lorena-armagnac",
+      "catherine-neufville-villeroy"
+    ],
+    "henri-louis-evreux": [
+      "godefroy-maurice-bouillon",
+      "marie-anne-mancini"
+    ],
+    "jean-philippe-dorleans": [
+      "felipe-ii-orleans",
+      "marie-louise-le-bel-sery"
+    ],
+    "comtesse-de-verrue": [
+      "louis-charles-luynes",
+      "anne-rohan-montbazon"
+    ],
+    "henri-francois-daguesseau": [
+      "henri-daguesseau",
+      "claire-eugenie-le-picart"
+    ],
+    "guillaume-joly-fleury": [
+      "jean-francois-joly-fleury",
+      "madeleine-anne-talon"
+    ],
+    "jean-antoine-mesmes": [
+      "jean-jacques-mesmes",
+      "marguerite-bertrand-baziniere"
+    ],
+    "marc-pierre-dargenson": [
+      "marc-rene-voyer-dargenson",
+      "marguerite-le-fevre-caumartin"
+    ],
+    "francois-elie-voyer-argenson": [
+      "rene-voyer-dargenson-1623",
+      "marguerite-houllier-poyade"
+    ],
+    "jean-baptiste-colbert-torcy": [
+      "charles-colbert-croissy",
+      "francoise-marguerite-beraud"
+    ],
+    "charles-joachim-colbert": [
+      "charles-colbert-croissy",
+      "francoise-marguerite-beraud"
+    ],
+    "henri-thiard-bissy": [
+      "claude-thiard-bissy",
+      "eleonore-de-neucheze"
+    ],
+    "henri-oswald-auvergne": [
+      "frederic-maurice-ii-auvergne",
+      "franziska-hohenzollern"
+    ],
+    "jean-de-fleury": [
+      "pierre-fleury",
+      "lucrece-de-rosset"
+    ],
+    "diane-la-treilhe": [
+      "jean-jacques-la-treilhe",
+      "helene-sarret-fabregues"
+    ],
+    "etienne-berthelot-pleneuf": [
+      "francois-berthelot",
+      "anne-regnault-uchy"
+    ],
+    "agnes-rioult-douilly": [
+      "pierre-rioult-douilly",
+      "marie-mestayer"
+    ],
+    "marie-jeanne-gilbert": [
+      "charles-gilbert",
+      "marguerite-robert"
+    ],
+    "suzanne-bazin-bezons": [
+      "claude-bazin-bezons",
+      "marie-targer"
+    ],
+    "jerome-phelypeaux-pontchartrain": [
+      "louis-phelypeaux-pontchartrain",
+      "marie-de-maupeou"
+    ],
+    "christine-eleonore-la-rochefoucauld": [
+      "frederic-charles-la-rochefoucauld",
+      "elisabeth-de-durfort"
+    ],
+    "balthasar-phelypeaux": [
+      "louis-phelypeaux-vrilliere-sr",
+      "marie-particelli"
+    ],
+    "marie-marguerite-fourcy": [
+      "jean-de-fourcy",
+      "marguerite-fleuriau"
+    ],
+    "louis-fouquet-belle-isle": [
+      "nicolas-fouquet",
+      "marie-madeleine-castille"
+    ],
+    "catherine-agnes-levis": [
+      "charles-antoine-levis",
+      "marie-francoise-bethisy"
+    ],
+    "louis-lorena-armagnac": [
+      "henri-lorena-harcourt",
+      "marguerite-cambout-coislin"
+    ],
+    "catherine-neufville-villeroy": [
+      "nicolas-neufville-villeroy",
+      "madeleine-de-crequy"
+    ],
+    "marie-louise-le-bel-sery": [
+      "daniel-le-bel-boissiere",
+      "genevieve-du-cerceau"
+    ],
+    "anne-rohan-montbazon": [
+      "hercule-rohan-montbazon",
+      "marie-bretagne-avaugour"
+    ],
+    "louis-charles-luynes": [
+      "charles-albert-luynes",
+      "marie-rohan-chevreuse"
+    ],
+    "henri-daguesseau": [
+      "antoine-daguesseau",
+      "catherine-de-gives"
+    ],
+    "claire-eugenie-le-picart": [
+      "jean-le-picart",
+      "catherine-talon"
+    ],
+    "jean-francois-joly-fleury": [
+      "francois-joly",
+      null
+    ],
+    "madeleine-anne-talon": [
+      "omer-talon",
+      null
+    ],
+    "jean-jacques-mesmes": [
+      "jean-antoine-mesmes-irval",
+      "anne-courtin"
+    ],
+    "marguerite-bertrand-baziniere": [
+      "mace-bertrand-baziniere",
+      "louise-de-barbezieres"
+    ],
+    "marc-rene-voyer-dargenson": [
+      "rene-voyer-dargenson-1623",
+      "marguerite-houllier-poyade"
+    ],
+    "marguerite-le-fevre-caumartin": [
+      "louis-francois-caumartin",
+      "urbaine-sainte-marthe"
+    ],
+    "rene-voyer-dargenson-1623": [
+      "rene-voyer-paulmy-1596",
+      "jeanne-gueffault"
+    ],
+    "charles-colbert-croissy": [
+      "nicolas-colbert-vandieres",
+      "marie-pussort"
+    ],
+    "francoise-marguerite-beraud": [
+      "joachim-beraud",
+      null
+    ],
+    "jean-baptiste-colbert": [
+      "nicolas-colbert-vandieres",
+      "marie-pussort"
+    ],
+    "claude-thiard-bissy": [
+      "ponthus-thiard-bissy",
+      "jeanne-bouton"
+    ],
+    "frederic-maurice-ii-auvergne": [
+      "frederic-maurice-bouillon",
+      "eleonora-van-den-bergh"
+    ],
+    "franziska-hohenzollern": [
+      "eitel-friedrich-ii-hohenzollern",
+      "maria-elisabeth-van-den-bergh"
     ]
   },
   "consortes": [
