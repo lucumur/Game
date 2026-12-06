@@ -4701,6 +4701,176 @@
       "conf": "confirmado",
       "fuera_de_corte": true,
       "nota": "Abuela materna de Niklas Peter von Gedda"
+    },
+    "maria-luisa-orleans": {
+      "nombre": "María Luisa de Orleans",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1662",
+      "muerte": "1689",
+      "casa_id": "borbon-orleans",
+      "nota": "Reina consorte de España (esposa de Carlos II); hija mayor de Monsieur y Enriqueta de Inglaterra"
+    },
+    "carlos-ii-palatino": {
+      "nombre": "Carlos II, elector palatino",
+      "origen": "Heidelberg, Palatinado",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1651",
+      "muerte": "1685",
+      "casa_id": "wittelsbach-palatinado",
+      "nota": "Elector palatino; hermano mayor de Liselotte"
+    },
+    "fernando-vi-espana": {
+      "nombre": "Infante Fernando de Borbón (futuro Fernando VI)",
+      "origen": "Madrid, España",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1713",
+      "muerte": null,
+      "casa_id": "borbon-espana",
+      "nota": "Infante de España; hijo de Felipe V y María Luisa Gabriela de Saboya"
+    },
+    "carlos-iii-espana": {
+      "nombre": "Infante Carlos de Borbón (futuro Carlos III)",
+      "origen": "Madrid, España",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1716",
+      "muerte": null,
+      "casa_id": "borbon-espana",
+      "nota": "Infante de España; hijo mayor de Felipe V e Isabel de Farnesio"
+    },
+    "felipe-parma": {
+      "nombre": "Infante Felipe de Borbón (futuro duque de Parma)",
+      "origen": "Madrid, España",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1720",
+      "muerte": null,
+      "casa_id": "borbon-espana",
+      "nota": "Infante de España; hijo de Felipe V e Isabel de Farnesio"
+    },
+    "victor-amadeo-piamonte": {
+      "nombre": "Víctor Amadeo, príncipe de Piamonte",
+      "origen": "Turín, Saboya",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1699",
+      "muerte": "1715",
+      "casa_id": "saboya",
+      "nota": "Príncipe heredero de Saboya y Piamonte; fallecido joven"
+    },
+    "carlos-manuel-iii-cerdena": {
+      "nombre": "Carlos Manuel de Saboya, príncipe de Piamonte",
+      "origen": "Turín, Saboya",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1701",
+      "muerte": null,
+      "casa_id": "saboya",
+      "nota": "Heredero de Víctor Amadeo II de Cerdeña"
+    },
+    "marie-anne-vendome": {
+      "nombre": "María Ana de Borbón, duquesa de Vendôme",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1678",
+      "muerte": "1718",
+      "casa_id": "borbon-conde",
+      "nota": "Duquesa consorte de Vendôme; hija de Enrique Julio de Condé y Ana Enriqueta"
+    },
+    "luis-vermandois": {
+      "nombre": "Luis de Borbón, conde de Vermandois",
+      "origen": "Saint-Germain-en-Laye, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1667",
+      "muerte": "1683",
+      "casa_id": "borbon-legitimados",
+      "nota": "Almirante de Francia; hijo legitimado de Luis XIV y Louise de La Vallière"
+    },
+    "angelique-de-froissy": {
+      "nombre": "Angélique de Froissy",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1700",
+      "muerte": null,
+      "casa_id": "borbon-orleans",
+      "nota": "Hija natural del Regente Felipe II de Orleans y Charlotte Desmares, legitimada en 1722"
+    },
+    "francoise-adelaide-noailles": {
+      "nombre": "Françoise-Adélaïde de Noailles",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1704",
+      "muerte": null,
+      "casa_id": "noailles",
+      "nota": "Condesa de Armagnac por matrimonio con Carlos de Lorena; hija mayor del duque de Noailles"
+    },
+    "amable-gabrielle-noailles": {
+      "nombre": "Amable-Gabrielle de Noailles",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1706",
+      "muerte": null,
+      "casa_id": "noailles",
+      "nota": "Esposa de Honoré-Armand de Villars; hija del duque de Noailles"
+    },
+    "marie-louise-noailles": {
+      "nombre": "Marie-Louise de Noailles",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1710",
+      "muerte": null,
+      "casa_id": "noailles",
+      "nota": "Hija del duque Adrien Maurice de Noailles"
+    },
+    "louis-noailles-1713": {
+      "nombre": "Louis de Noailles, duque de Ayen",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1713",
+      "muerte": null,
+      "casa_id": "noailles",
+      "nota": "Heredero del ducado de Noailles y futuro mariscal de Francia"
+    },
+    "philippe-noailles-mouchy": {
+      "nombre": "Philippe de Noailles, conde de Noailles",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1715",
+      "muerte": null,
+      "casa_id": "noailles",
+      "nota": "Hijo del duque de Noailles y futuro mariscal de Mouchy"
+    },
+    "marie-anne-francoise-noailles": {
+      "nombre": "Marie-Anne-Françoise de Noailles",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1721",
+      "muerte": null,
+      "casa_id": "noailles",
+      "nota": "Hija menor del duque Adrien Maurice de Noailles"
+    },
+    "honore-armand-villars": {
+      "nombre": "Honoré-Armand de Villars",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1702",
+      "muerte": null,
+      "casa_id": "villars",
+      "nota": "Hijo único del mariscal de Villars y futuro segundo duque de Villars"
     }
   },
   "padres": {
@@ -6011,6 +6181,78 @@
     "juliana-rosina-lonn": [
       "lars-lonn",
       "sofia-menschewer"
+    ],
+    "maria-luisa-orleans": [
+      "monsieur",
+      "henriette-angleterre"
+    ],
+    "carlos-ii-palatino": [
+      "elector-palatino",
+      "charlotte-hesse"
+    ],
+    "fernando-vi-espana": [
+      "felipe-v",
+      "maria-luisa-saboya"
+    ],
+    "carlos-iii-espana": [
+      "felipe-v",
+      "isabel-farnesio"
+    ],
+    "felipe-parma": [
+      "felipe-v",
+      "isabel-farnesio"
+    ],
+    "victor-amadeo-piamonte": [
+      "victor-amadeo",
+      "ana-maria-orleans"
+    ],
+    "carlos-manuel-iii-cerdena": [
+      "victor-amadeo",
+      "ana-maria-orleans"
+    ],
+    "marie-anne-vendome": [
+      "henri-jules",
+      "anne-henriette"
+    ],
+    "luis-vermandois": [
+      "luis-xiv",
+      "la-valliere"
+    ],
+    "angelique-de-froissy": [
+      "felipe-ii-orleans",
+      null
+    ],
+    "francoise-adelaide-noailles": [
+      "noailles",
+      "duchesse-de-noailles"
+    ],
+    "amable-gabrielle-noailles": [
+      "noailles",
+      "duchesse-de-noailles"
+    ],
+    "marie-louise-noailles": [
+      "noailles",
+      "duchesse-de-noailles"
+    ],
+    "louis-noailles-1713": [
+      "noailles",
+      "duchesse-de-noailles"
+    ],
+    "philippe-noailles-mouchy": [
+      "noailles",
+      "duchesse-de-noailles"
+    ],
+    "marie-anne-francoise-noailles": [
+      "noailles",
+      "duchesse-de-noailles"
+    ],
+    "honore-armand-villars": [
+      "villars",
+      "duchesse-de-villars"
+    ],
+    "maria-luisa-saboya": [
+      "victor-amadeo",
+      "ana-maria-orleans"
     ]
   },
   "consortes": [
@@ -6193,6 +6435,20 @@
       "a": "villars",
       "b": "duchesse-de-villars",
       "desde": "1702",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "carlos-de-lorena",
+      "b": "francoise-adelaide-noailles",
+      "desde": "1717",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "honore-armand-villars",
+      "b": "amable-gabrielle-noailles",
+      "desde": "1721",
       "hasta": null,
       "estado": "vigente"
     }
