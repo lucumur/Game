@@ -490,6 +490,25 @@
     }
   },
   {
+    "id": "enfants-versailles",
+    "nombre": "Enfants de Versailles",
+    "grupo": "Papel en la corte",
+    "desc": "Príncipes, princesas y niños de la corte menores de 12 años en junio de 1722.",
+    "svg": "<path d='M4 17h16l-1.5-8-4.5 4-2-6-2 6-4.5-4z'/><path d='M5 20h14'/><circle cx='12' cy='5' r='1'/><circle cx='5.5' cy='7' r='1'/><circle cx='18.5' cy='7' r='1'/>",
+    "ficha": {
+      "significado": "Distingue a los niños y niñas de la alta nobleza y casas reales menores de 12 años en junio de 1722, cuya crianza, alianzas pactadas desde la infancia y casa de educación forman parte de la vida palaciega.",
+      "motivo": "Una pequeña diadema de tres puntas perladas evoca la infancia principesca y las alianzas dinásticas aún en formación.",
+      "color": {
+        "nombre": "Oro de interfaz",
+        "muestra": "#9c7a2a",
+        "texto": "Color común del icono vectorial mientras se sube una ilustración propia."
+      },
+      "contexto": "En junio de 1722, la infanta Mariana Victoria (4 años) ya vive en Francia como prometida de Luis XV al cuidado de la duquesa de Ventadour; también figuran bajo los 12 años Luisa Diana de Orleans (5 años) y Felipa Isabel de Orleans (7 años).",
+      "confianza": "confirmado",
+      "fuentes": []
+    }
+  },
+  {
     "id": "ministro",
     "nombre": "Ministre / Conseil",
     "grupo": "Papel en la corte",
