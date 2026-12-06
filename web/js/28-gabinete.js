@@ -119,23 +119,44 @@ function irMapaDesdeGabinete(capa){
   if(typeof go==="function")go("francia");
 }
 
+const GAB_INSIGNIAS={soberania:"👑",gran_oficio:"⚖",comision:"📜",oficio_venal:"🔏",empleo_militar:"⚔",colegiado:"🏛",contrato:"💰"};
+
+function gabInsignia(a){
+  return a.insignia||GAB_INSIGNIAS[a.naturaleza]||"⚜";
+}
+
+function gabSelloEl(a,grande=false){
+  if(a.sello){
+    return el("img",{
+      class:"gab-sello-img"+(grande?" grande":""),
+      src:a.sello,
+      alt:a.nombre_fr?`Sello: ${a.nombre_fr}`:`Sello de ${a.nombre}`,
+      loading:"lazy"
+    });
+  }
+  return el("span",{class:"gab-insignia","aria-hidden":"true"},gabInsignia(a));
+}
+
 function tarjetaAsientoEl(g,a,rutaLabel=null){
   const sub=a.subgabinete_id?GAB_BY_ID[a.subgabinete_id]:null;
   const enl=a.enlace_gabinete_id?GAB_BY_ID[a.enlace_gabinete_id]:null;
   const subN=sub?(sub.asientos||[]).length:0;
-  const card=el("div",{class:"gab-card",tabindex:"0",role:"button","aria-label":a.nombre,
-    onclick:()=>openFichaAsiento(g.id,a.id),
-    onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaAsiento(g.id,a.id)}}},
+  const attrs={class:"gab-card",tabindex:"0",role:"button","aria-label":a.nombre,"data-nat":a.naturaleza||""};
+  if(a.estado)attrs["data-estado"]=a.estado;
+  attrs.onclick=()=>openFichaAsiento(g.id,a.id);
+  attrs.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaAsiento(g.id,a.id)}};
+  const card=el("div",attrs,
     el("div",{class:"gab-card-top"},
-      el("span",{class:"gab-num"},"#"+a.num),
+      el("span",{class:"gab-num"},gabSelloEl(a,false),"#"+a.num),
       el("span",{class:"tag"},natLabel(a.naturaleza))
     ),
     rutaLabel?el("div",{class:"gab-ruta-tag"},rutaLabel):null,
     el("h3",{},a.nombre),
     a.nombre_fr?el("p",{class:"gab-fr"},el("em",{},a.nombre_fr)):null,
+    a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null,
     el("div",{class:"gab-meta"},
-      a.plazas?el("span",{class:"note"},a.plazas):null,
-      gabPortadorEl(a,true)
+      gabPortadorEl(a,true),
+      a.plazas?el("span",{class:"note"},a.plazas):null
     ),
     a.resumen?el("p",{class:"gab-desc"},a.resumen):null,
     el("div",{class:"gab-acts"},
@@ -168,6 +189,46 @@ function drawIndiceRama(rama,gabActualId){
   wrap.append(det);
 }
 
+function gabTimelineEl(hitos){
+  if(!Array.isArray(hitos)||!hitos.length)return null;
+  return el("div",{class:"gab-timeline"},
+    el("div",{class:"gab-tl-head"},el("span",{class:"label"},"Relevos y hitos políticos (1722–1723)")),
+    el("div",{class:"gab-tl-track"},
+      ...hitos.map(h=>el("div",{class:"gab-tl-item"},
+        el("span",{class:"gab-tl-dot","aria-hidden":"true"}),
+        el("span",{class:"gab-tl-fecha"},h.fecha),
+        el("strong",{class:"gab-tl-tit"},h.titulo),
+        h.detalle?el("p",{class:"note"},h.detalle):null
+      ))
+    )
+  );
+}
+
+function cabeceraGabineteEl(gab,padre,conSubir=true){
+  const counts=contarDescendientes(gab.id);
+  const subCount=(gab.asientos||[]).filter(a=>a.subgabinete_id).length;
+  const boxAttrs={class:"gab-head-box gab-banner"};
+  if(gab.banner)boxAttrs.style=`background-image:linear-gradient(180deg,rgba(11,21,42,.72),rgba(11,21,42,.92)),url('${gab.banner}')`;
+  return el("div",boxAttrs,
+    el("div",{class:"gab-head-top"},
+      el("div",{class:"gab-head-tags"},
+        el("span",{class:"tag ej"},`Sección ${gab.codigo}`),
+        el("span",{class:"tag"},`Nivel ${gab.nivel}`),
+        el("span",{class:"note"},`${counts.directos} directos`+(counts.total>counts.directos?` · ${counts.total} con subgabinetes`:"")+(subCount?` · ${subCount} con gabinete propio`:""))
+      ),
+      conSubir&&padre?el("button",{type:"button",class:"btn sm",onclick:()=>abrirGabinete(padre.id)},`↑ Subir a ${padre.codigo}. ${padre.nombre}`):null
+    ),
+    el("h2",{},gab.nombre),
+    gab.nombre_fr?el("p",{class:"gab-head-fr"},el("em",{},gab.nombre_fr)):null,
+    el("p",{class:"gab-preside"},el("span",{class:"label"},"Preside: "),gab.preside||"—"),
+    gab.nota?el("p",{class:"note"},gab.nota):null,
+    gab.importancia?el("div",{class:"gab-importancia"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},gab.importancia)
+    ):null
+  );
+}
+
 function drawGabinete(){
   if(!gabInit){
     gabInit=true;
@@ -197,7 +258,7 @@ function drawGabinete(){
   const gab=GAB_BY_ID[gabId]||GAB_BY_ID[rama.raiz_id];
 
   if(crumb)crumb.innerHTML="";
-  if(head)head.innerHTML="";
+  if(head){head.innerHTML="";head.hidden=false;}
   seats.innerHTML="";
 
   /* Si hay búsqueda o filtro por naturaleza, busca en todos los niveles de la rama actual */
@@ -209,7 +270,9 @@ function drawGabinete(){
         if(fnat&&a.naturaleza!==fnat)return;
         if(words.length){
           const titTxt=(a.titulares||[]).map(t=>`${t.nombre} ${t.nota||""}`).join(" ");
-          const hayStr=[a.nombre,a.nombre_fr,natLabel(a.naturaleza),a.plazas,a.escalafon,a.resumen,a.titular_nombre,titTxt,g.nombre,g.codigo].join(" ");
+          const candTxt=(a.siguientes_candidatos||[]).map(c=>`${c.nombre} ${c.nota||""}`).join(" ");
+          const podTxt=Array.isArray(a.poderes)?a.poderes.join(" "):(a.poderes||"");
+          const hayStr=[a.nombre,a.nombre_fr,natLabel(a.naturaleza),a.plazas,a.escalafon,a.resumen,a.oficio,a.profesiograma,podTxt,a.relevo,a.titular_nombre,titTxt,candTxt,g.nombre,g.nombre_fr,g.codigo].join(" ");
           const hay=typeof normTxt==="function"?normTxt(hayStr):hayStr.toLowerCase();
           if(!words.every(w=>hay.includes(w)))return;
         }
@@ -259,30 +322,32 @@ function drawGabinete(){
     });
   }
 
-  /* 2. Cabecera del gabinete abierto */
-  const padre=gab.padre_id?GAB_BY_ID[gab.padre_id]:null;
-  const counts=contarDescendientes(gab.id);
-  const subCount=(gab.asientos||[]).filter(a=>a.subgabinete_id).length;
-  if(head){
-    head.append(
-      el("div",{class:"gab-head-top"},
-        el("div",{class:"gab-head-tags"},
-          el("span",{class:"tag ej"},`Gabinete ${gab.codigo}`),
-          el("span",{class:"tag"},`Nivel ${gab.nivel}`),
-          el("span",{class:"note"},`${counts.directos} directos`+(counts.total>counts.directos?` · ${counts.total} con subgabinetes`:"")+(subCount?` · ${subCount} con gabinete propio`:""))
-        ),
-        padre?el("button",{type:"button",class:"btn sm",onclick:()=>abrirGabinete(padre.id)},`↑ Subir a ${padre.codigo}. ${padre.nombre}`):null
-      ),
-      el("h2",{},gab.nombre),
-      el("p",{class:"gab-preside"},el("span",{class:"label"},"Preside: "),gab.preside||"—"),
-      gab.nota?el("p",{class:"note"},gab.nota):null
-    );
+  /* 2. Si estamos en la raíz de la rama y hay múltiples secciones de nivel 1, mostrarlas en bloques */
+  const seccionesN1=(GAB_DATA.gabinetes||[]).filter(g=>g.rama===rama.id&&g.nivel===1);
+  if(gab.id===rama.raiz_id&&seccionesN1.length>1){
+    if(head)head.hidden=true;
+    seccionesN1.forEach(sec=>{
+      const gridCls="gab-grid"+((sec.asientos||[]).length===5?" gab-grid-5":"");
+      const grid=el("div",{class:gridCls});
+      (sec.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(sec,a)));
+      seats.append(
+        el("section",{class:"gab-sec"},
+          el("div",{class:"gab-head"},cabeceraGabineteEl(sec,null,false)),
+          grid,
+          gabTimelineEl(sec.hitos)
+        )
+      );
+    });
+    drawIndiceRama(rama,gab.id);
+    return;
   }
 
-  /* 3. Rejilla compartimental de asientos directos */
-  const grid=el("div",{class:"gab-grid"});
+  /* 3. Cabecera del gabinete abierto + rejilla única */
+  const padre=gab.padre_id?GAB_BY_ID[gab.padre_id]:null;
+  if(head)head.append(cabeceraGabineteEl(gab,padre,true));
+  const grid=el("div",{class:"gab-grid"+((gab.asientos||[]).length===5?" gab-grid-5":"")});
   (gab.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(gab,a)));
-  seats.append(grid);
+  seats.append(grid,gabTimelineEl(gab.hitos));
 
   /* 4. Índice plegable de la rama */
   drawIndiceRama(rama,gab.id);
@@ -322,21 +387,82 @@ function openFichaAsiento(gabId,asientoId,reset=false){
       );
     }
 
-    const fuentes=[...new Set((a.titulares||[]).map(t=>t.fuente).filter(Boolean))];
+    const fuentes=[...new Set([
+      ...(a.titulares||[]).map(t=>t.fuente),
+      ...(a.siguientes_candidatos||[]).map(c=>c.fuente)
+    ].filter(Boolean))];
+    const poderesEl=Array.isArray(a.poderes)&&a.poderes.length
+      ? el("ul",{class:"gab-poderes-list"},...a.poderes.map(p=>el("li",{},p)))
+      : a.poderes?el("p",{},a.poderes):null;
+    const candsEl=Array.isArray(a.siguientes_candidatos)&&a.siguientes_candidatos.length
+      ? el("div",{class:"gab-cand-list"},...a.siguientes_candidatos.map(c=>
+          el("div",{class:"gab-cand-item"},
+            el("div",{class:"gab-cand-head"},
+              c.id?gabPersonaBtn(c.id,c.nombre,false):el("strong",{class:"gab-cand-nom"},c.nombre),
+              gabConfBadge(c.confianza)
+            ),
+            c.nota?el("p",{class:"note"},c.nota):null
+          )
+        ))
+      : null;
+    const tieneDetalle=Boolean(a.oficio||a.profesiograma||poderesEl||a.relevo||candsEl);
+    let detalleEl=null;
+    if(tieneDetalle){
+      const tabs=[];
+      if(a.oficio||a.profesiograma||a.resumen){
+        tabs.push({id:"oficio",label:"Oficio",nodes:[
+          a.oficio||a.resumen?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Oficio"),el("p",{},a.oficio||a.resumen)):null,
+          a.profesiograma?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Profesiograma (1722)"),el("p",{},a.profesiograma)):null
+        ].filter(Boolean)});
+      }
+      if(poderesEl){
+        tabs.push({id:"poderes",label:"Poderes",nodes:[
+          el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Poderes y atribuciones"),poderesEl)
+        ]});
+      }
+      if(a.relevo||a.estado_txt){
+        tabs.push({id:"relevo",label:"Relevo",nodes:[
+          a.estado_txt?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Situación en 1722"),el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt)):null,
+          a.relevo?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Cómo se cambia de puesto"),el("p",{},a.relevo)):null
+        ].filter(Boolean)});
+      }
+      if(candsEl){
+        tabs.push({id:"candidatos",label:"Candidatos",nodes:[
+          el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Siguiente candidato posible (1722)"),candsEl)
+        ]});
+      }
+      const tabBtns=[], panels=[];
+      const tabBar=el("div",{class:"gab-ficha-tabs",role:"tablist","aria-label":"Detalles del cargo"});
+      const panelWrap=el("div",{class:"gab-ficha-panels"});
+      tabs.forEach((t,idx)=>{
+        const b=el("button",{type:"button",role:"tab",class:"btn sm","aria-selected":String(idx===0)},t.label);
+        const p=el("div",{class:"gab-ficha-panel",hidden:idx!==0},...t.nodes);
+        b.onclick=()=>{
+          tabBtns.forEach((x,j)=>x.setAttribute("aria-selected",String(j===idx)));
+          panels.forEach((x,j)=>{x.hidden=j!==idx});
+        };
+        tabBtns.push(b); panels.push(p);
+        tabBar.append(b); panelWrap.append(p);
+      });
+      detalleEl=el("div",{class:"gab-ficha-sec"},tabBar,panelWrap);
+    }else{
+      detalleEl=el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Competencias y función"),el("p",{},a.resumen||"—"));
+    }
     f.append(
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
-      el("span",{class:"label"},`Asiento #${a.num} · Gabinete ${g.codigo}`),
-      el("h2",{},a.nombre),
+      el("span",{class:"label"},`Asiento #${a.num} · ${g.codigo} ${g.nombre}`),
+      el("h2",{class:"gab-ficha-title"},gabSelloEl(a,true),el("span",{},a.nombre)),
       a.nombre_fr?el("p",{class:"tipo-fr"},el("em",{},a.nombre_fr)):null,
       el("div",{class:"row"},
         el("span",{class:"tag"},natLabel(a.naturaleza)),
+        a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null,
         sub?el("button",{type:"button",class:"btn sm gab-btn-sub",onclick:()=>{abrirGabinete(sub.id);if(typeof fichaCerrar==="function")fichaCerrar();else f.hidden=true}},`▸ Subgabinete (${(sub.asientos||[]).length})`):null,
         enl?el("button",{type:"button",class:"btn sm",onclick:()=>{abrirGabinete(enl.id);if(typeof fichaCerrar==="function")fichaCerrar();else f.hidden=true}},`↗ Ir a ${enl.codigo}`):null,
         a.enlace_mapa?.capa?el("button",{type:"button",class:"btn sm",onclick:()=>{if(typeof fichaCerrar==="function")fichaCerrar();else f.hidden=true;irMapaDesdeGabinete(a.enlace_mapa.capa)}},"Ver en el mapa de Francia →"):null
       ),
       el("div",{class:"rule"}),
       dl,
-      el("span",{class:"label"},"Competencias y función"),el("p",{},a.resumen||"—"),
+      detalleEl,
       el("span",{class:"label"},"Ruta jerárquica"),rutaBtns,
       sub?el("span",{class:"label"},`Subgabinete directo (${(sub.asientos||[]).length} asientos)`):null,
       subBox,

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <linearGradient id="smin-rim" x1="18%" y1="12%" x2="84%" y2="88%">
+      <stop offset="0%" stop-color="#B32E36" />
+      <stop offset="50%" stop-color="#8B1E24" />
+      <stop offset="100%" stop-color="#4D0C10" />
+    </linearGradient>
+    <linearGradient id="smin-field" x1="22%" y1="16%" x2="78%" y2="86%">
+      <stop offset="0%" stop-color="#5C1015" />
+      <stop offset="100%" stop-color="#661318" />
+    </linearGradient>
+    <linearGradient id="smin-fig" x1="20%" y1="12%" x2="80%" y2="88%">
+      <stop offset="0%" stop-color="#F7D78B" />
+      <stop offset="52%" stop-color="#E6B85C" />
+      <stop offset="100%" stop-color="#9C7221" />
+    </linearGradient>
+    <filter id="smin-relief" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0.6" dy="1.1" stdDeviation="0.7" flood-color="#3B070A" flood-opacity="0.75" />
+    </filter>
+  </defs>
+  <!-- Sello circular de lacre orgánico sobre lienzo 100% transparente -->
+  <path d="M60 6.5
+           C72.2 6.3, 84.1 10.4, 93.8 17.5
+           C103.2 24.4, 110.8 35.3, 113.0 47.0
+           C115.1 58.2, 113.8 70.6, 108.5 81.1
+           C103.2 91.5, 94.3 100.7, 83.8 106.2
+           C73.4 111.7, 60.8 114.2, 49.2 112.6
+           C37.6 111.0, 26.2 105.7, 18.1 97.3
+           C10.1 89.0, 6.4 76.9, 6.1 65.2
+           C5.8 53.2, 8.8 40.7, 15.5 30.6
+           C22.1 20.6, 32.5 12.8, 43.9 9.2
+           C49.1 7.5, 54.6 6.6, 60 6.5 Z"
+        fill="url(#smin-rim)" stroke="#4D0C10" stroke-width="0.9" />
+  <path d="M21 31 C29.5 18, 44.5 11, 61 10.7 C71.5 10.5, 81.5 13.6, 89.5 19.2"
+        stroke="#B32E36" stroke-width="1.3" stroke-linecap="round" opacity="0.85" />
+
+  <!-- Campo hundido -->
+  <circle cx="60" cy="60" r="43.5" fill="url(#smin-field)" stroke="#3B070A" stroke-width="1.4" />
+  <circle cx="60" cy="60" r="42.2" stroke="#B32E36" stroke-width="0.6" opacity="0.55" />
+
+  <!-- Anillo interior punteado (grènetis) -->
+  <g fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.45">
+    <circle cx="98.5" cy="60.0" r="1.25" /><circle cx="97.8" cy="67.5" r="1.25" /><circle cx="95.6" cy="74.7" r="1.25" /><circle cx="92.0" cy="81.4" r="1.25" /><circle cx="87.2" cy="87.2" r="1.25" /><circle cx="81.4" cy="92.0" r="1.25" /><circle cx="74.7" cy="95.6" r="1.25" /><circle cx="67.5" cy="97.8" r="1.25" /><circle cx="60.0" cy="98.5" r="1.25" /><circle cx="52.5" cy="97.8" r="1.25" /><circle cx="45.3" cy="95.6" r="1.25" /><circle cx="38.6" cy="92.0" r="1.25" /><circle cx="32.8" cy="87.2" r="1.25" /><circle cx="28.0" cy="81.4" r="1.25" /><circle cx="24.4" cy="74.7" r="1.25" /><circle cx="22.2" cy="67.5" r="1.25" /><circle cx="21.5" cy="60.0" r="1.25" /><circle cx="22.2" cy="52.5" r="1.25" /><circle cx="24.4" cy="45.3" r="1.25" /><circle cx="28.0" cy="38.6" r="1.25" /><circle cx="32.8" cy="32.8" r="1.25" /><circle cx="38.6" cy="28.0" r="1.25" /><circle cx="45.3" cy="24.4" r="1.25" /><circle cx="52.5" cy="22.2" r="1.25" /><circle cx="60.0" cy="21.5" r="1.25" /><circle cx="67.5" cy="22.2" r="1.25" /><circle cx="74.7" cy="24.4" r="1.25" /><circle cx="81.4" cy="28.0" r="1.25" /><circle cx="87.2" cy="32.8" r="1.25" /><circle cx="92.0" cy="38.6" r="1.25" /><circle cx="95.6" cy="45.3" r="1.25" /><circle cx="97.8" cy="52.5" r="1.25" />
+  </g>
+  <circle cx="60" cy="60" r="35.2" stroke="#3B070A" stroke-width="0.9" />
+  <circle cx="60" cy="60" r="34.4" stroke="#B32E36" stroke-width="0.5" opacity="0.45" />
+
+  <g filter="url(#smin-relief)" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- 1. Parte superior: Sol Radiante de rayos alternos rectos y flamígeros -->
+    <g transform="translate(60, 38)">
+      <!-- Disco solar central -->
+      <circle cx="0" cy="0" r="6.2" fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.75" />
+      <circle cx="0" cy="0" r="3.6" stroke="#3B070A" stroke-width="0.65" opacity="0.6" />
+
+      <!-- 4 rayos rectos cardinales -->
+      <polygon points="0,-13.5 -1.4,-7.2 1.4,-7.2" fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+      <polygon points="0,13.5 -1.4,7.2 1.4,7.2" fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+      <polygon points="-13.5,0 -7.2,-1.4 -7.2,1.4" fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+      <polygon points="13.5,0 7.2,-1.4 7.2,1.4" fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+
+      <!-- 4 rayos flamígeros diagonales -->
+      <path d="M5.2 -5.2 C7.5 -6.2, 7.8 -8.8, 10.2 -10.2 C8.8 -7.8, 6.2 -7.5, 5.2 -5.2 Z"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+      <path d="M-5.2 -5.2 C-7.5 -6.2, -7.8 -8.8, -10.2 -10.2 C-8.8 -7.8, -6.2 -7.5, -5.2 -5.2 Z"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+      <path d="M5.2 5.2 C7.5 6.2, 7.8 8.8, 10.2 10.2 C8.8 7.8, 6.2 7.5, 5.2 5.2 Z"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+      <path d="M-5.2 5.2 C-7.5 6.2, -7.8 8.8, -10.2 10.2 C-8.8 7.8, -6.2 7.5, -5.2 5.2 Z"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.55" />
+    </g>
+
+    <!-- 2. Pluma de ave diagonal detrás de la cartera ministerial -->
+    <g>
+      <!-- Raquis curvo -->
+      <path d="M36 88 C47 76, 65 62, 86 48" stroke="#9C7221" stroke-width="2.6" />
+      <path d="M36 88 C47 76, 65 62, 86 48" stroke="url(#smin-fig)" stroke-width="1.6" />
+      <!-- Barbas de la pluma visibles arriba-derecha y abajo-izquierda -->
+      <path d="M68 57 C72 51, 79 48, 86 48 C81 53.5, 76 58, 70 61 Z"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.7" />
+      <path d="M38 86 C41 80, 45 76, 50 74 L46 82 C42.5 84.5, 40 85.5, 38 86 Z"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.7" />
+    </g>
+
+    <!-- 3. Cartera Ministerial Cerrada (Portefeuille du Conseil) -->
+    <g transform="translate(60, 71)">
+      <!-- Cuerpo rectangular del portafolio -->
+      <rect x="-21" y="-13" width="42" height="26" rx="2.5"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.75" />
+
+      <!-- Solapa superior triangular -->
+      <path d="M-20.5 -12.5 L0 2.5 L20.5 -12.5 Z"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.75" />
+      <path d="M-19 -11.5 L0 1.2 L19 -11.5" stroke="#3B070A" stroke-width="0.65" opacity="0.55" />
+
+      <!-- Dos correas verticales con hebillas -->
+      <rect x="-13.5" y="-13.2" width="3.4" height="26.4" rx="0.8"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.7" />
+      <rect x="10.1" y="-13.2" width="3.4" height="26.4" rx="0.8"
+            fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.7" />
+      <!-- Hebillas metálicas -->
+      <rect x="-14.2" y="1" width="4.8" height="3.6" rx="0.7" fill="url(#smin-fig)" stroke="#3B070A" stroke-width="0.75" />
+      <rect x="9.4" y="1" width="4.8" height="3.6" rx="0.7" fill="url(#smin-fig)" stroke="#3B070A" stroke-width="0.75" />
+
+      <!-- Escudete y cierre central con Flor de Lis -->
+      <circle cx="0" cy="3.2" r="4.8" fill="url(#smin-fig)" stroke="#9C7221" stroke-width="0.75" />
+      <!-- Pequeña Flor de Lis en el cierre -->
+      <path d="M0 0.2 C-0.9 1.8, -0.9 3.6, 0 5 C0.9 3.6, 0.9 1.8, 0 0.2 Z" fill="#3B070A" />
+      <path d="M-2.6 3.5 C-1.6 2.3, -0.5 3, 0 4 C0.5 3, 1.6 2.3, 2.6 3.5" stroke="#3B070A" stroke-width="0.85" />
+    </g>
+  </g>
+</svg>

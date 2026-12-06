@@ -50,17 +50,155 @@
       "nivel": 1,
       "padre_id": null,
       "nombre": "Mesa de Gobierno Supremo",
-      "preside": "Rey de Francia (menor en 1722) / Regente del Reino",
-      "nota": "Círculo político directo del Rey y del Regente. Cada gran ramo delega en su propio subgabinete.",
+      "nombre_fr": "Conseil d'en haut",
+      "preside": "Luis XV (Rey menor) y Felipe II de Orleans (Regente)",
+      "nota": "Cúspide política de la monarquía francesa en junio de 1722: soberanía regia, autoridad de Regencia, dirección ministerial y guarda del Sello Real.",
+      "importancia": "El Conseil d'en haut —órgano supremo del Estado donde Luis XIV decidía la paz, la guerra y las altas cuestiones políticas con unos pocos ministros de Estado— fue sustituido formalmente durante la minoría de edad (1715–1723) por el Conseil de Régence, aunque en la práctica de junio de 1722 las decisiones clave se concentran en estas cinco figuras: el Rey menor cuya consagración se prepara, el Regente que ejerce el poder soberano, el Primer Ministro que centraliza los despachos desde agosto, el Canciller inamovible exiliado y el Guardasellos que ejecuta la ley real.",
+      "hitos": [
+        {"fecha": "15 jun. 1722", "titulo": "Regreso a Versalles", "detalle": "Luis XV y la corte retornan al palacio tras la etapa parisina de la Regencia."},
+        {"fecha": "23 ago. 1722", "titulo": "Dubois, Primer Ministro", "detalle": "Guillaume Dubois restablece el cargo de Principal ministre d'État."},
+        {"fecha": "25 oct. 1722", "titulo": "Consagración en Reims", "detalle": "El joven rey recibe la unción real con la Santa Ampolla."},
+        {"fecha": "16 feb. 1723", "titulo": "Mayoría de Luis XV", "detalle": "Termina legalmente la Regencia de Felipe II de Orleans."},
+        {"fecha": "Ago.–Dic. 1723", "titulo": "Doble relevo", "detalle": "Fallecen Dubois (10 ago.) y Orleans (2 dic.); Monsieur le Duc toma el poder."}
+      ],
       "asientos": [
         {
-          "id": "c-primer-ministro",
+          "id": "c-rey",
           "num": 1,
+          "nombre": "Rey de Francia y de Navarra",
+          "nombre_fr": "Roi de France et de Navarre",
+          "naturaleza": "soberania",
+          "estado": "menor",
+          "estado_txt": "Menor hasta feb. 1723",
+          "insignia": "👑",
+          "sello": "datos/sellos/roi-france-navarre.svg",
+          "plazas": "1 titular (Corona hereditaria)",
+          "resumen": "Fuente de toda soberanía, justicia y gracia en el Reino; menor de edad en junio de 1722 hasta su mayoría legal el 16 de febrero de 1723.",
+          "oficio": "Cabeza suprema de la monarquía absoluta de derecho divino y titular único de la soberanía del Reino de Francia y de Navarra. En junio de 1722 regresa a Versalles con doce años bajo la autoridad legal del Regente y la tutela de su preceptor Fleury.",
+          "profesiograma": "Príncipe primogénito de la Casa de Borbón por línea masculina legítima, consagrado con el óleo de la Santa Ampolla en Reims (25/10/1722) y educado en las letras, el ceremonial de corte, las finanzas y la devoción católica.",
+          "poderes": [
+            "Sanción última de edictos, ordenanzas y déclarations reales mediante la fórmula «Car tel est notre plaisir».",
+            "Nombramiento y revocación de ministros, secretarios de Estado, gobernadores, mariscales y obispos (concordato de Bolonia).",
+            "Derecho de guerra y paz, acuñación de moneda, concesión de títulos, pensiones y gracias (lettres de cachet).",
+            "Celebración de Lit de justice ante el Parlamento de París para imponer el registro de leyes."
+          ],
+          "relevo": "Vitalicio y hereditario de varón en varón por primogenitura según las Leyes Fundamentales del Reino (Ley Sálica), sin abdicación ni elección. Su minoría legal concluye al cumplir 13 años el 16 de febrero de 1723.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-5",
+          "enlace_mapa": null,
+          "titular_id": "p01",
+          "titular_nombre": "Luis XV",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p01",
+              "nombre": "Luis XV",
+              "nota": "Regresa a Versalles el 15/06/1722; consagración en Reims el 25/10/1722; mayoría el 16/02/1723",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "siguientes_candidatos": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "nota": "Heredero presuntivo inmediato al trono en junio de 1722 conforme a los tratados de Utrecht (1713) tras la renuncia de Felipe V de España.",
+              "confianza": "confirmado",
+              "fuente": "Tratado de Utrecht (1713) / Base de personajes"
+            },
+            {
+              "id": "p06",
+              "nombre": "Luis de Orleans",
+              "nota": "Duque de Chartres; segundo en la línea sucesoria francesa en caso de faltar Luis XV y el Regente.",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "c-regente",
+          "num": 2,
+          "nombre": "Regente del Reino",
+          "nombre_fr": "Régent du Royaume",
+          "naturaleza": "soberania",
+          "estado": "fin_prox",
+          "estado_txt": "Cesa el 16/02/1723",
+          "insignia": "⚜",
+          "sello": "datos/sellos/regent-royaume.svg",
+          "plazas": "1 asiento (extraordinario de minoría)",
+          "resumen": "Ejerce la plenitud del poder ejecutivo y la presidencia de los Consejos en nombre del Rey menor hasta el 16 de febrero de 1723.",
+          "oficio": "Depositario provisional de la autoridad soberana durante la minoría de Luis XV. Investido en septiembre de 1715 tras la anulación del testamento de Luis XIV por el Parlamento de París.",
+          "profesiograma": "Primer Príncipe de la Sangre (sobrino de Luis XIV) con rango dinástico inmediato tras la rama reinante, experiencia militar y conocimiento de las facciones cortesanas y del Parlamento.",
+          "poderes": [
+            "Presidencia del Consejo de Regencia y decisión ejecutiva sobre política exterior, ejército y hacienda en nombre del Rey.",
+            "Distribución de beneficios eclesiásticos (fecho del Consejo de Conciencia), gobiernos provinciales y pensiones reales.",
+            "Mando de las tropas de la Corona y facultad de convocar o desterrar a magistrados y cortesanos."
+          ],
+          "relevo": "Cargo extraordinario vinculado a la minoría del monarca: se extingue automáticamente por derecho el 16 de febrero de 1723. Si Felipe II de Orleans falleciera o quedara incapacitado antes de esa fecha, correspondería al Parlamento de París investir a un nuevo Regente entre los príncipes de la sangre adultos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": {
+            "capa": "apanajes",
+            "entidad_id": "ap-orleans"
+          },
+          "titular_id": "p03",
+          "titular_nombre": "Felipe II de Orleans",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "nota": "Regente desde septiembre de 1715 hasta la mayoría del Rey (feb. 1723)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "siguientes_candidatos": [
+            {
+              "id": "p12",
+              "nombre": "Luis Enrique de Borbón",
+              "nota": "Monsieur le Duc, jefe del Consejo de Regencia y Superintendente de la Educación del Rey; príncipe de la sangre adulto (29 años) mejor posicionado ante el Parlamento de París si Orleans muriera antes de febrero de 1723.",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Memorias de la Regencia"
+            },
+            {
+              "id": "p06",
+              "nombre": "Luis de Orleans",
+              "nota": "Duque de Chartres, hijo de Felipe II; heredaría el rango de Primer Príncipe de la Sangre (18 años en junio de 1722), aunque con menor peso político y experiencia que Monsieur le Duc.",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Saint-Simon"
+            },
+            {
+              "id": null,
+              "nombre": "Extinción legal del cargo (16/02/1723)",
+              "nota": "Si Felipe II sobrevive hasta la mayoría legal de Luis XV, la Regencia concluye sin sucesor ante el Parlamento de París.",
+              "confianza": "confirmado",
+              "fuente": "Edicto de mayoría de 1723 / Saint-Simon"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "c-primer-ministro",
+          "num": 3,
           "nombre": "Primer Ministro de Estado",
           "nombre_fr": "Principal ministre d'État",
           "naturaleza": "comision",
+          "estado": "vacante_prox",
+          "estado_txt": "Vacante en jun. · Dubois en ago. 1722",
+          "insignia": "📜",
+          "sello": "datos/sellos/principal-ministre.svg",
           "plazas": "1 asiento (extraordinario)",
-          "resumen": "Cargo no permanente que concentra el despacho político superior ante el Rey (reintroducido en agosto de 1722).",
+          "resumen": "Cargo no permanente que concentra el despacho político superior ante el Rey y coordina a los Secretarios de Estado (reintroducido en agosto de 1722).",
+          "oficio": "Comisión política excepcional (vacante desde la muerte de Mazarino en 1661 hasta su restablecimiento el 23 de agosto de 1722 para el cardenal Dubois) que sitúa a un ministro por encima de todos los despachos.",
+          "profesiograma": "Ministro de plena confianza del soberano o del Regente; en 1722 requiere autoridad sobre las redes diplomáticas, control del Consejo de Conciencia y, en el caso de Dubois, la púrpura cardenalicia para preceder en el Consejo a los pares y mariscales.",
+          "poderes": [
+            "Despacho diario y exclusivo («travail») con el Rey y el Regente, filtrando todos los asuntos de Estado.",
+            "Coordinación jerárquica de los cuatro Secretarios de Estado y del Interventor General de Finanzas.",
+            "Dirección de la línea diplomática y de la política religiosa (registro y aplicación de la bula Unigenitus)."
+          ],
+          "relevo": "Comisión revocable ad nutum a voluntad del Rey (o del Regente). No tiene duración fija ni carácter venal; cesa por destitución, dimisión o muerte del titular.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
@@ -76,16 +214,51 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
+          "siguientes_candidatos": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "nota": "Tras la muerte de Dubois en agosto de 1723, el antiguo Regente asumirá personalmente el título de Principal ministre hasta su propio fallecimiento en diciembre.",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Diario de Marais"
+            },
+            {
+              "id": "p12",
+              "nombre": "Luis Enrique de Borbón",
+              "nota": "Apoyado por la facción Condé y Madame de Prie para tomar la dirección ministerial a la muerte de Orleans.",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Memorias de 1722–1723"
+            },
+            {
+              "id": "p08",
+              "nombre": "André-Hercule de Fleury",
+              "nota": "Preceptor del joven Rey; consolida su ascendiente privado sobre Luis XV tras la caída de Villeroy (ago. 1722).",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Saint-Simon"
+            }
+          ],
           "escalafon": null
         },
         {
           "id": "c-canciller",
-          "num": 2,
-          "nombre": "Canciller de Francia / Guardasellos",
-          "nombre_fr": "Chancelier de France / Garde des sceaux",
+          "num": 4,
+          "nombre": "Canciller de Francia",
+          "nombre_fr": "Chancelier de France",
           "naturaleza": "gran_oficio",
-          "plazas": "1 titular (+ Guardasellos si aplica)",
-          "resumen": "Jefe inamovible de la justicia y custodia del gran sello real; sus funciones ejecutivas pasan al Guardasellos en caso de desgracia.",
+          "estado": "exilio",
+          "estado_txt": "En desgracia · Exiliado en Fresnes",
+          "insignia": "⚖",
+          "sello": "datos/sellos/chancelier-france.svg",
+          "plazas": "1 titular vitalicio",
+          "resumen": "Primer magistrado del Reino y Gran Oficial inamovible de la Corona; titular de la justicia superior aunque exiliado en Fresnes desde febrero de 1722.",
+          "oficio": "El más alto Gran Oficio civil de la Corona, cabeza suprema de la magistratura, de los parlamentos y de la legislación real. Es el único gran oficial que nunca viste luto por el Rey, pues encarna la continuidad perpetua de la justicia.",
+          "profesiograma": "Magistrado de la más alta nobleza de toga, formado como consejero, abogado o procurador general del Parlamento de París y maestre de súplicas antes de presidir el Consejo Privado.",
+          "poderes": [
+            "Presidencia nata de todos los Consejos de Justicia y del Consejo Privado (o de las Partes) en ausencia del Rey.",
+            "Supervisión de todos los tribunales soberanos del reino, censura real de imprenta y redacción de grandes ordenanzas.",
+            "Cuando conserva los sellos: examen, sellado y promulgación jurídica de toda carta patente o edicto real (en 1722 esta función ejecutiva está delegada en el Guardasellos)."
+          ],
+          "relevo": "Oficio vitalicio e inamovible: el Rey no puede destituir al Canciller ni nombrar sucesor mientras viva. Si cae en desgracia (como d'Aguesseau en febrero de 1722), es exiliado de la corte y se le retiran los sellos, pero conserva título, honores y rango de por vida.",
           "subgabinete_id": "gab-1a",
           "enlace_gabinete_id": "gab-2",
           "enlace_mapa": null,
@@ -96,23 +269,98 @@
             {
               "id": "p141",
               "nombre": "Henri François d'Aguesseau",
-              "nota": "Canciller titular (exiliado en Fresnes desde feb. 1722)",
+              "nota": "Canciller titular inamovible (exiliado en sus tierras de Fresnes desde feb. 1722)",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
-            },
+            }
+          ],
+          "siguientes_candidatos": [
             {
               "id": "p25",
               "nombre": "Joseph Fleuriau d'Armenonville",
-              "nota": "Guardasellos en ejercicio (desde feb. 1722)",
-              "confianza": "confirmado",
+              "nota": "Guardasellos en ejercicio en 1722 y candidato natural de la corte en caso de fallecimiento o dimisión de d'Aguesseau.",
+              "confianza": "probable",
               "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p144",
+              "nombre": "Guillaume-François Joly de Fleury",
+              "nota": "Procurador general del Parlamento de París; figura togada de prestigio en la órbita de d'Aguesseau.",
+              "confianza": "dudoso",
+              "fuente": "Base de personajes"
             }
           ],
           "escalafon": null
         },
         {
+          "id": "c-guardasellos",
+          "num": 5,
+          "nombre": "Guardasellos de Francia",
+          "nombre_fr": "Garde des sceaux de France",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "En ejercicio desde feb. 1722",
+          "insignia": "🔏",
+          "sello": "datos/sellos/garde-des-sceaux.svg",
+          "plazas": "1 asiento (comisión)",
+          "resumen": "Custodio efectivo del Gran Sello Real en ejercicio desde febrero de 1722 ante el exilio del Canciller d'Aguesseau.",
+          "oficio": "Comisión extraordinaria creada cuando el Rey retira los sellos a un Canciller en desgracia o desea suplirle. Ejerce en la práctica la firma y validación jurídica diaria de la monarquía en Versalles.",
+          "profesiograma": "Antiguo maestre de súplicas, intendente o secretario de Estado leal al Regente y a Dubois, con dominio de la cancillería real y disposición a refrendar medidas impopulares ante el Parlamento.",
+          "poderes": [
+            "Custodia material del Gran Sello de Francia y celebración semanal de la audiencia del sello.",
+            "Derecho de veto o remonstrance técnica ante el Rey sobre edictos y gracias contrarias a las ordenanzas.",
+            "Dirección efectiva de la Grande Chancellerie, licencias de librería e imprenta y despacho judicial en el Consejo."
+          ],
+          "relevo": "Comisión revocable ad nutum en cualquier momento por orden del Rey (al exigir la devolución de las cajas del Sello). Puede reunirse de nuevo en la persona del Canciller titular sin esperar vacante.",
+          "subgabinete_id": "gab-1a",
+          "enlace_gabinete_id": "gab-2",
+          "enlace_mapa": null,
+          "titular_id": "p25",
+          "titular_nombre": "Joseph Fleuriau d'Armenonville",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "nota": "Guardasellos en ejercicio desde febrero de 1722",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "siguientes_candidatos": [
+            {
+              "id": "p141",
+              "nombre": "Henri François d'Aguesseau",
+              "nota": "Canciller titular exiliado; recuperará los sellos al ser llamado de nuevo a la corte en 1727 (o cuando cambie la correlación política).",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Saint-Simon"
+            },
+            {
+              "id": "p142",
+              "nombre": "Charles-Jean-Baptiste Fleuriau de Morville",
+              "nota": "Hijo de Armenonville y secretario de Estado de Marina en 1722, parte del ascenso de la casa Fleuriau.",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
+        }
+      ]
+    },
+    {
+      "id": "gab-1-despachos",
+      "codigo": "1.II",
+      "rama": "consejos",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Secretarías de Estado, Finanzas y Consejos",
+      "nombre_fr": "Secrétariats d'État, Finances et Conseils du Roi",
+      "preside": "El Regente y los Secretarios de Estado",
+      "nota": "Despachos ejecutivos y consejos colegiados que ejecutan las decisiones del Conseil d'en haut.",
+      "asientos": [
+        {
           "id": "c-controleur-general",
-          "num": 3,
+          "num": 1,
           "nombre": "Interventor General de Finanzas",
           "nombre_fr": "Contrôleur général des finances",
           "naturaleza": "comision",
@@ -137,7 +385,7 @@
         },
         {
           "id": "c-sec-exteriores",
-          "num": 4,
+          "num": 2,
           "nombre": "Secretario de Estado de Asuntos Exteriores",
           "nombre_fr": "Secrétaire d'État des Affaires étrangères",
           "naturaleza": "comision",
@@ -162,7 +410,7 @@
         },
         {
           "id": "c-sec-guerra",
-          "num": 5,
+          "num": 3,
           "nombre": "Secretario de Estado de la Guerra",
           "nombre_fr": "Secrétaire d'État de la Guerre",
           "naturaleza": "comision",
@@ -187,7 +435,7 @@
         },
         {
           "id": "c-sec-marina",
-          "num": 6,
+          "num": 4,
           "nombre": "Secretario de Estado de la Marina",
           "nombre_fr": "Secrétaire d'État de la Marine",
           "naturaleza": "comision",
@@ -212,7 +460,7 @@
         },
         {
           "id": "c-sec-maison",
-          "num": 7,
+          "num": 5,
           "nombre": "Secretario de Estado de la Casa del Rey",
           "nombre_fr": "Secrétaire d'État de la Maison du Roi",
           "naturaleza": "comision",
@@ -244,7 +492,7 @@
         },
         {
           "id": "c-consejos-rey",
-          "num": 8,
+          "num": 6,
           "nombre": "Cuerpo de Consejos del Rey",
           "nombre_fr": "Conseils du Roi",
           "naturaleza": "colegiado",
@@ -261,7 +509,7 @@
         },
         {
           "id": "c-policia-paris",
-          "num": 9,
+          "num": 7,
           "nombre": "Teniente General de Policía de París",
           "nombre_fr": "Lieutenant général de police de Paris",
           "naturaleza": "oficio_venal",
@@ -417,7 +665,7 @@
       "codigo": "1.B",
       "rama": "consejos",
       "nivel": 2,
-      "padre_id": "gab-1",
+      "padre_id": "gab-1-despachos",
       "nombre": "Despacho del Interventor General de Finanzas",
       "preside": "Interventor General de Finanzas",
       "nota": "Coordina el tesoro, los impuestos directos e indirectos, el comercio y los intendentes en las generalidades.",
@@ -592,7 +840,7 @@
       "codigo": "1.C",
       "rama": "consejos",
       "nivel": 2,
-      "padre_id": "gab-1",
+      "padre_id": "gab-1-despachos",
       "nombre": "Secretaría de Asuntos Exteriores",
       "preside": "Secretario de Estado de Asuntos Exteriores",
       "nota": "Incluye la correspondencia cifrada, la red diplomática en Europa y agentes reservados.",
@@ -735,7 +983,7 @@
       "codigo": "1.D",
       "rama": "consejos",
       "nivel": 2,
-      "padre_id": "gab-1",
+      "padre_id": "gab-1-despachos",
       "nombre": "Despacho de la Secretaría de Guerra",
       "preside": "Secretario de Estado de la Guerra",
       "nota": "Oficinas civiles de dirección militar y logística; los mandos armados figuran en la rama Ejército.",
@@ -806,7 +1054,7 @@
       "codigo": "1.E",
       "rama": "consejos",
       "nivel": 2,
-      "padre_id": "gab-1",
+      "padre_id": "gab-1-despachos",
       "nombre": "Despacho de la Secretaría de Marina",
       "preside": "Secretario de Estado de la Marina",
       "nota": "Administra la flota, colonias americanas y comercio de ultramar.",
@@ -869,7 +1117,7 @@
       "codigo": "1.F",
       "rama": "consejos",
       "nivel": 2,
-      "padre_id": "gab-1",
+      "padre_id": "gab-1-despachos",
       "nombre": "Despacho de la Secretaría de la Casa del Rey",
       "preside": "Secretario de Estado de la Casa del Rey",
       "nota": "Su departamento incluye el interior de la corte, París, el clero y un bloque de provincias generales.",
@@ -957,7 +1205,7 @@
       "codigo": "1.G",
       "rama": "consejos",
       "nivel": 2,
-      "padre_id": "gab-1",
+      "padre_id": "gab-1-despachos",
       "nombre": "Consejos del Rey",
       "preside": "Rey de Francia / Regente del Reino (y Canciller en el Consejo Privado)",
       "nota": "En teoría un solo Conseil du Roi, dividido en formaciones especializadas según la materia.",
@@ -1286,7 +1534,7 @@
       "codigo": "1.H",
       "rama": "consejos",
       "nivel": 2,
-      "padre_id": "gab-1",
+      "padre_id": "gab-1-despachos",
       "nombre": "Tenencia General de Policía de París",
       "preside": "Teniente General de Policía de París",
       "nota": "Brazo ejecutivo directo del poder real sobre la capital.",
