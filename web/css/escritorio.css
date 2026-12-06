@@ -610,6 +610,12 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .sim-ico svg,.sim-ico img{width:100%;height:100%;object-fit:contain;display:block}
 .sim-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 9px 3px 6px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:.85rem}
 .sim-pill:hover,.sim-pill:focus-visible{border-color:var(--gilt);background:var(--chip)}
+.ficha-sims-top{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-block:6px 10px;width:100%}
+.ficha-sim-btn{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;padding:7px 5px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer;font-family:inherit}
+.ficha-sim-btn:hover,.ficha-sim-btn:focus-visible{border-color:var(--gilt);background:var(--chip)}
+.ficha-sim-btn .sim-ico{width:50px;height:50px;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:4px}
+.ficha-sim-btn:hover .sim-ico,.ficha-sim-btn:focus-visible .sim-ico{border-color:var(--gilt)}
+.ficha-sim-nom{font-size:12px;line-height:1.18;color:var(--ink)}
 .sim-ficha-cabecera{display:flex;align-items:center;gap:14px}
 .sim-ficha-cabecera h2{margin:0}
 .sim-muestra{display:inline-block;width:12px;height:12px;border:1px solid var(--muted);border-radius:50%;vertical-align:middle;margin-right:6px}

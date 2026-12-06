@@ -382,12 +382,12 @@ function simIcoEl(id){
   else{const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("aria-hidden","true");svg.innerHTML=s.svg||"<circle cx='12' cy='12' r='6'/>";sp.append(svg)}
   return sp;
 }
-function simPillsFichaEl(c){
+function simMedallasFichaEl(c){
   const ids=c?.simbolos||[]; if(!ids.length)return null;
-  const w=el("div",{class:"sims-row"});
+  const w=el("div",{class:"ficha-sims-top"});
   ids.forEach(id=>{
     const s=(SIMBOLOS||[]).find(x=>x.id===id)||{id,nombre:id,desc:""};
-    w.append(el("button",{type:"button",class:"sim-pill",title:s.desc||"",onclick:e=>{e.stopPropagation();openFichaSimbolo(id)}},simIcoEl(id),el("span",{},s.nombre)));
+    w.append(el("button",{type:"button",class:"ficha-sim-btn",title:s.desc?s.nombre+" — "+s.desc:s.nombre,onclick:e=>{e.stopPropagation();openFichaSimbolo(id)}},simIcoEl(id),el("span",{class:"ficha-sim-nom"},s.nombre)));
   });
   return w;
 }
@@ -523,8 +523,6 @@ function renderFichaPersonaje5Tabs(c,container){
       const fcEl=fichaCasasEl(c);
       if(fcEl)body.append(el("span",{class:"label"},"Casas y heráldica"),fcEl);
       else if(c.casa)body.append(el("span",{class:"label"},"Casa"),el("p",{},c.casa));
-      const sp=simPillsFichaEl(c);
-      if(sp)body.append(el("span",{class:"label"},"Símbolos"),sp);
       if(typeof titulosDePersonaje==="function"){
         const ts=titulosDePersonaje(c);
         if(ts.length)body.append(el("span",{class:"label"},"Títulos que porta"),el("div",{class:"jer-subs"},...ts.map(ti=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTitulo(ti.id)},ti.nombre))));
@@ -618,6 +616,8 @@ function renderFichaPersonaje5Tabs(c,container){
   };
 
   TABS.forEach(([k,tit])=>bar.append(el("button",{type:"button",role:"tab","data-tab":k,"aria-selected":String(k===fichaTab),onclick:()=>pintarTab(k)},tit)));
+  const simsTop=simMedallasFichaEl(c);
+  if(simsTop)container.append(simsTop);
   container.append(bar,body);
   pintarTab(TABS.some(([k])=>k===fichaTab)?fichaTab:"resumen");
 }
