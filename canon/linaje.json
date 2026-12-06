@@ -1556,6 +1556,961 @@
       "fuera_de_corte": true,
       "casa_id": "neufville-villeroy",
       "nota": "Hija de Charles de Neufville-Villeroy; abuela materna del mariscal Tallard"
+    },
+    "honore-charles-luynes": {
+      "nombre": "Honoré-Charles d'Albert de Luynes, duque de Montfort",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1669",
+      "muerte": "1704",
+      "casa_id": "albert-luynes",
+      "nota": "Duque de Montfort; padre del duque Charles-Philippe de Luynes"
+    },
+    "marie-anne-courcillon": {
+      "nombre": "Marie-Anne-Jeanne de Courcillon de Dangeau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1672",
+      "muerte": "1714",
+      "casa_id": "courcillon",
+      "nota": "Hija del memorialista Dangeau; madre de Charles-Philippe d'Albert de Luynes"
+    },
+    "charles-honore-luynes": {
+      "nombre": "Charles-Honoré d'Albert, tercer duque de Luynes",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1646",
+      "muerte": "1712",
+      "casa_id": "albert-luynes",
+      "nota": "Duque de Luynes y de Chevreuse; padre del duque de Chaulnes"
+    },
+    "jeanne-marie-colbert": {
+      "nombre": "Jeanne-Marie-Thérèse Colbert",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1650",
+      "muerte": "1732",
+      "casa_id": "colbert",
+      "nota": "Hija de Jean-Baptiste Colbert; duquesa de Luynes y madre del duque de Chaulnes"
+    },
+    "philippe-courcillon-dangeau": {
+      "nombre": "Philippe de Courcillon, marqués de Dangeau",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1638",
+      "muerte": "1720",
+      "casa_id": "courcillon",
+      "nota": "Marqués de Dangeau y memorialista de la corte de Luis XIV"
+    },
+    "anne-francoise-morin": {
+      "nombre": "Anne-Françoise Morin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1682",
+      "casa_id": "morin",
+      "nota": "Primera esposa del marqués de Dangeau; abuela materna del duque de Luynes"
+    },
+    "louis-charles-luynes": {
+      "nombre": "Louis-Charles d'Albert, segundo duque de Luynes",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1620",
+      "muerte": "1690",
+      "casa_id": "albert-luynes",
+      "nota": "Par de Francia y traductor vinculado a Port-Royal"
+    },
+    "louise-marie-seguier": {
+      "nombre": "Louise-Marie Séguier",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1629",
+      "muerte": "1678",
+      "nota": "Marquesa d'O; abuela paterna del duque de Chaulnes"
+    },
+    "godefroy-maurice-bouillon": {
+      "nombre": "Godefroy-Maurice de La Tour d'Auvergne, duque de Bouillon",
+      "origen": "Sedán, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1636",
+      "muerte": "1721",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Duque de Bouillon y gran chambelán de Francia"
+    },
+    "marie-anne-mancini": {
+      "nombre": "Marie-Anne Mancini",
+      "origen": "Roma, Estados Pontificios",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1649",
+      "muerte": "1714",
+      "casa_id": "mancini",
+      "nota": "Sobrina del cardenal Mazarino; duquesa de Bouillon y mecenas literaria"
+    },
+    "frederic-maurice-bouillon": {
+      "nombre": "Frédéric-Maurice de La Tour d'Auvergne, duque de Bouillon",
+      "origen": "Sedán, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1605",
+      "muerte": "1652",
+      "casa_id": "la-tour-dauvergne",
+      "nota": "Príncipe de Sedán y hermano mayor de Turenne"
+    },
+    "eleonora-van-den-bergh": {
+      "nombre": "Éléonore-Catherine Fébronie de Bergh",
+      "origen": "Bergen op Zoom, Países Bajos",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1613",
+      "muerte": "1657",
+      "nota": "Duquesa de Bouillon; abuela paterna de Emmanuel-Théodose"
+    },
+    "michele-lorenzo-mancini": {
+      "nombre": "Michele Lorenzo Mancini",
+      "origen": "Roma, Estados Pontificios",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1602",
+      "muerte": "1656",
+      "casa_id": "mancini",
+      "nota": "Barón romano; padre de las «Mazarinettes» y de Philippe-Julien Mancini"
+    },
+    "girolama-mazarini": {
+      "nombre": "Girolama Mazarini",
+      "origen": "Roma, Estados Pontificios",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1608",
+      "muerte": "1656",
+      "nota": "Hermana del cardenal Mazarino"
+    },
+    "armand-charles-la-porte": {
+      "nombre": "Armand-Charles de La Porte, duque de La Meilleraye y Mazarin",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1632",
+      "muerte": "1713",
+      "casa_id": "la-porte-mazarin",
+      "nota": "Duque de Mazarin; padre de Paul-Jules de La Porte"
+    },
+    "hortense-mancini": {
+      "nombre": "Hortense Mancini",
+      "origen": "Roma, Estados Pontificios",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1646",
+      "muerte": "1699",
+      "casa_id": "mancini",
+      "nota": "Duquesa de Mazarin y sobrina predilecta del cardenal Mazarino"
+    },
+    "charles-la-porte-meilleraye": {
+      "nombre": "Charles de La Porte, mariscal de La Meilleraye",
+      "origen": "Parthenay, Poitou, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1602",
+      "muerte": "1664",
+      "casa_id": "la-porte-mazarin",
+      "nota": "Mariscal de Francia y gran maestre de la artillería"
+    },
+    "marie-coiffier-effiat": {
+      "nombre": "Marie Coëffier d'Effiat",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1610",
+      "muerte": "1633",
+      "nota": "Hija del mariscal d'Effiat; abuela paterna del duque de Mazarin"
+    },
+    "philippe-julien-mancini": {
+      "nombre": "Philippe-Julien Mancini, duque de Nevers",
+      "origen": "Roma, Estados Pontificios",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1641",
+      "muerte": "1707",
+      "casa_id": "mancini",
+      "nota": "Sobrino del cardenal Mazarino; duque de Nevers"
+    },
+    "diane-gabrielle-damas": {
+      "nombre": "Diane-Gabrielle de Damas de Thianges",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1656",
+      "muerte": "1715",
+      "casa_id": "damas-thianges",
+      "nota": "Sobrina de Madame de Montespan; duquesa de Nevers"
+    },
+    "claude-leonor-damas": {
+      "nombre": "Claude-Léonor Damas, marqués de Thianges",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1620",
+      "muerte": "1702",
+      "casa_id": "damas-thianges",
+      "nota": "Marqués de Thianges; abuelo materno del duque de Nevers"
+    },
+    "gabrielle-mortemart": {
+      "nombre": "Gabrielle de Rochechouart de Mortemart",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1630",
+      "muerte": "1693",
+      "casa_id": "rochechouart-mortemart",
+      "nota": "Marquesa de Thianges y hermana de Madame de Montespan"
+    },
+    "henri-dharcourt": {
+      "nombre": "Henri d'Harcourt, primer duque de Harcourt",
+      "origen": "Thury-Harcourt, Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1654",
+      "muerte": "1718",
+      "casa_id": "harcourt",
+      "nota": "Mariscal de Francia y embajador en Madrid; padre de François d'Harcourt"
+    },
+    "marie-anne-brulart": {
+      "nombre": "Marie-Anne-Claude Brulart de Genlis",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1670",
+      "muerte": "1750",
+      "casa_id": "brulart",
+      "nota": "Duquesa consorte de Harcourt"
+    },
+    "francois-harcourt-beuvron": {
+      "nombre": "François d'Harcourt, marqués de Beuvron",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1627",
+      "muerte": "1705",
+      "casa_id": "harcourt",
+      "nota": "Marqués de Beuvron; abuelo paterno de François d'Harcourt"
+    },
+    "catherine-le-tellier": {
+      "nombre": "Catherine Le Tellier",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1628",
+      "muerte": "1659",
+      "nota": "Marquesa de Beuvron; abuela paterna de François d'Harcourt"
+    },
+    "pierre-brulart-genlis": {
+      "nombre": "Pierre Brulart, marqués de Genlis",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1648",
+      "muerte": "1713",
+      "casa_id": "brulart",
+      "nota": "Marqués de Genlis; abuelo materno de François d'Harcourt"
+    },
+    "marie-madeleine-fortia": {
+      "nombre": "Marie-Madeleine de Fortia",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1715",
+      "nota": "Marquesa de Genlis; abuela materna de François d'Harcourt"
+    },
+    "emmanuel-ii-crussol": {
+      "nombre": "Emmanuel II de Crussol, quinto duque de Uzès",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1642",
+      "muerte": "1692",
+      "casa_id": "crussol-uzes",
+      "nota": "Quinto duque de Uzès; padre de Jean-Charles de Crussol"
+    },
+    "marie-julie-sainte-maure": {
+      "nombre": "Marie-Julie de Sainte-Maure",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1646",
+      "muerte": "1695",
+      "casa_id": "sainte-maure",
+      "nota": "Duquesa de Montausier y de Uzès; madre de Jean-Charles de Crussol"
+    },
+    "francois-crussol-uzes": {
+      "nombre": "François de Crussol, cuarto duque de Uzès",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1604",
+      "muerte": "1680",
+      "casa_id": "crussol-uzes",
+      "nota": "Cuarto duque de Uzès; abuelo paterno de Jean-Charles de Crussol"
+    },
+    "marguerite-dapchier": {
+      "nombre": "Marguerite d'Apchier",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1617",
+      "muerte": "1708",
+      "nota": "Condesa de Vazeilles y duquesa de Uzès"
+    },
+    "charles-sainte-maure-montausier": {
+      "nombre": "Charles de Sainte-Maure, duque de Montausier",
+      "origen": "Montausier, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1610",
+      "muerte": "1690",
+      "casa_id": "sainte-maure",
+      "nota": "Gobernador del Gran Delfín; abuelo materno del duque de Uzès"
+    },
+    "julie-dangennes": {
+      "nombre": "Julie d'Angennes",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1607",
+      "muerte": "1671",
+      "nota": "Duquesa de Montausier y figura célebre del Hôtel de Rambouillet"
+    },
+    "antoine-iv-gramont": {
+      "nombre": "Antoine IV de Gramont, tercer duque de Gramont",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1641",
+      "muerte": "1720",
+      "casa_id": "gramont",
+      "nota": "Tercer duque de Gramont y conde de Guiche"
+    },
+    "marie-charlotte-castelnau": {
+      "nombre": "Marie-Charlotte de Castelnau",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1648",
+      "muerte": "1694",
+      "casa_id": "castelnau",
+      "nota": "Duquesa consorte de Gramont; madre de Antoine V de Gramont"
+    },
+    "antoine-iii-gramont": {
+      "nombre": "Antoine III de Gramont",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1604",
+      "muerte": "1678",
+      "casa_id": "gramont",
+      "nota": "Mariscal y par de Francia; primer duque de Gramont"
+    },
+    "francoise-marguerite-chivre": {
+      "nombre": "Françoise-Marguerite du Plessis de Chivré",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1608",
+      "muerte": "1689",
+      "nota": "Sobrina del cardenal Richelieu; abuela paterna de Antoine V de Gramont"
+    },
+    "jacques-de-castelnau": {
+      "nombre": "Jacques de Castelnau, mariscal de Francia",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1620",
+      "muerte": "1658",
+      "casa_id": "castelnau",
+      "nota": "Marqués y mariscal de Castelnau; abuelo materno de Antoine V de Gramont"
+    },
+    "marie-de-girard": {
+      "nombre": "Marie de Girard",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1618",
+      "muerte": "1696",
+      "nota": "Dama de La Buzardière; abuela materna de Antoine V de Gramont"
+    },
+    "francois-beauvilliers": {
+      "nombre": "François de Beauvilliers, primer duque de Saint-Aignan",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1610",
+      "muerte": "1687",
+      "casa_id": "beauvilliers",
+      "nota": "Primer duque de Saint-Aignan y miembro de la Academia Francesa"
+    },
+    "francoise-gere-rance": {
+      "nombre": "Françoise Geré de Rancé",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1642",
+      "muerte": "1728",
+      "casa_id": "gere-rance",
+      "nota": "Segunda esposa del duque François de Saint-Aignan; madre de Paul-Hippolyte"
+    },
+    "honorat-beauvilliers": {
+      "nombre": "Honorat de Beauvilliers, conde de Saint-Aignan",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1579",
+      "muerte": "1622",
+      "casa_id": "beauvilliers",
+      "nota": "Conde de Saint-Aignan; abuelo paterno de Paul-Hippolyte de Beauvilliers"
+    },
+    "jacqueline-la-grange": {
+      "nombre": "Jacqueline de La Grange d'Arquian",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1632",
+      "nota": "Condesa de Saint-Aignan; abuela paterna de Paul-Hippolyte"
+    },
+    "francois-gere-rance": {
+      "nombre": "François Geré, señor de Rancé",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "gere-rance",
+      "nota": "Abuelo materno de Paul-Hippolyte de Beauvilliers"
+    },
+    "marie-saint-chamans": {
+      "nombre": "Marie de Saint-Chamans",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna de Paul-Hippolyte de Beauvilliers"
+    },
+    "francois-vii-la-rochefoucauld": {
+      "nombre": "François VII de La Rochefoucauld",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1634",
+      "muerte": "1714",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Tercer duque de La Rochefoucauld y gran montero de Francia"
+    },
+    "jeanne-charlotte-plessis-liancourt": {
+      "nombre": "Jeanne-Charlotte du Plessis-Liancourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1644",
+      "muerte": "1669",
+      "casa_id": "plessis-liancourt",
+      "nota": "Heredera de Liancourt; madre de François VIII de La Rochefoucauld"
+    },
+    "francois-vi-la-rochefoucauld": {
+      "nombre": "François VI de La Rochefoucauld",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1613",
+      "muerte": "1680",
+      "casa_id": "la-rochefoucauld",
+      "nota": "Segundo duque de La Rochefoucauld y autor de las Máximas"
+    },
+    "andree-de-vivonne": {
+      "nombre": "Andrée de Vivonne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1612",
+      "muerte": "1670",
+      "nota": "Duquesa de La Rochefoucauld; abuela paterna de François VIII"
+    },
+    "henri-roger-plessis-liancourt": {
+      "nombre": "Henri-Roger du Plessis-Liancourt",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1646",
+      "casa_id": "plessis-liancourt",
+      "nota": "Conde de La Roche-Guyon; abuelo materno de François VIII de La Rochefoucauld"
+    },
+    "anne-elisabeth-lannoy": {
+      "nombre": "Anne-Élisabeth de Lannoy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1626",
+      "muerte": "1654",
+      "nota": "Condesa de La Roche-Guyon; abuela materna de François VIII"
+    },
+    "charles-louis-la-tremoille": {
+      "nombre": "Charles Louis Bretagne de La Trémoille",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1683",
+      "muerte": "1719",
+      "casa_id": "la-tremoille",
+      "nota": "Sexto duque de Thouars; padre de Charles Armand René de La Trémoille"
+    },
+    "marie-madeleine-la-fayette": {
+      "nombre": "Marie-Madeleine Motier de La Fayette",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1691",
+      "muerte": "1717",
+      "casa_id": "motier-la-fayette",
+      "nota": "Nieta de la escritora Madame de La Fayette; madre del duque de La Trémoille"
+    },
+    "charles-belgique-la-tremoille": {
+      "nombre": "Charles Belgique Hollande de La Trémoille",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1655",
+      "muerte": "1709",
+      "casa_id": "la-tremoille",
+      "nota": "Quinto duque de Thouars; abuelo paterno de Charles Armand René"
+    },
+    "madeleine-crequy-tremoille": {
+      "nombre": "Madeleine de Créquy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1655",
+      "muerte": "1707",
+      "casa_id": "crequy",
+      "nota": "Hija de Charles III de Créquy; duquesa de La Trémoille"
+    },
+    "rene-armand-la-fayette": {
+      "nombre": "René-Armand Motier, marqués de La Fayette",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1659",
+      "muerte": "1694",
+      "casa_id": "motier-la-fayette",
+      "nota": "Hijo de Madame de La Fayette; abuelo materno de Charles Armand René"
+    },
+    "marie-madeleine-marillac": {
+      "nombre": "Marie-Madeleine de Marillac",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Marquesa de La Fayette; abuela materna de Charles Armand René de La Trémoille"
+    },
+    "louis-marie-aumont": {
+      "nombre": "Louis-Marie-Victor d'Aumont",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1632",
+      "muerte": "1704",
+      "casa_id": "aumont",
+      "nota": "Segundo duque de Aumont; padre de Louis d'Aumont"
+    },
+    "madeleine-fare-le-tellier": {
+      "nombre": "Madeleine-Fare Le Tellier",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1645",
+      "muerte": "1668",
+      "nota": "Hija del canciller Michel Le Tellier; madre de Louis d'Aumont"
+    },
+    "antoine-aumont": {
+      "nombre": "Antoine d'Aumont de Rochebaron",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1601",
+      "muerte": "1669",
+      "casa_id": "aumont",
+      "nota": "Primer duque de Aumont y mariscal de Francia"
+    },
+    "catherine-scarron": {
+      "nombre": "Catherine Scarron de Vaures",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1615",
+      "muerte": "1691",
+      "nota": "Duquesa de Aumont; abuela paterna de Louis d'Aumont"
+    },
+    "michel-le-tellier": {
+      "nombre": "Michel Le Tellier",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1603",
+      "muerte": "1685",
+      "nota": "Canciller de Francia y padre de Louvois"
+    },
+    "elisabeth-turpin": {
+      "nombre": "Élisabeth Turpin de Vauvredon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1607",
+      "muerte": "1698",
+      "nota": "Esposa del canciller Michel Le Tellier; abuela materna de Louis d'Aumont"
+    },
+    "leon-potier-gesvres": {
+      "nombre": "Léon Potier, primer duque de Gesvres",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1620",
+      "muerte": "1704",
+      "casa_id": "potier-gesvres",
+      "nota": "Primer duque de Gesvres y gobernador de París; padre de François-Bernard Potier"
+    },
+    "marie-francoise-du-val": {
+      "nombre": "Marie-Françoise-Angélique du Val de Fontenay-Mareuil",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1632",
+      "muerte": "1702",
+      "nota": "Duquesa consorte de Gesvres; madre de François-Bernard Potier"
+    },
+    "rene-potier-tresmes": {
+      "nombre": "René Potier, duque de Tresmes",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1579",
+      "muerte": "1670",
+      "casa_id": "potier-gesvres",
+      "nota": "Duque de Tresmes y capitán de guardias; abuelo paterno del duque de Gesvres"
+    },
+    "marguerite-piney-luxembourg": {
+      "nombre": "Marguerite de Piney-Luxembourg",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1645",
+      "nota": "Duquesa de Tresmes; abuela paterna del duque de Gesvres"
+    },
+    "francois-du-val-fontenay": {
+      "nombre": "François du Val, marqués de Fontenay-Mareuil",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Embajador y memorialista; abuelo materno del duque de Gesvres"
+    },
+    "suzanne-dauxy": {
+      "nombre": "Suzanne d'Auxy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Abuela materna del duque de Gesvres"
+    },
+    "louis-armand-bethune-charost": {
+      "nombre": "Louis-Armand de Béthune, segundo duque de Charost",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1717",
+      "casa_id": "bethune",
+      "nota": "Segundo duque de Charost; padre de Armand de Béthune"
+    },
+    "marie-fouquet": {
+      "nombre": "Marie Fouquet",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1640",
+      "muerte": "1716",
+      "casa_id": "fouquet",
+      "nota": "Hija de Nicolas Fouquet; duquesa de Charost y madre de Armand de Béthune"
+    },
+    "louis-bethune-charost": {
+      "nombre": "Louis de Béthune, primer duque de Charost",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1605",
+      "muerte": "1680",
+      "casa_id": "bethune",
+      "nota": "Primer duque de Charost y lugarteniente general"
+    },
+    "marie-lescalopier": {
+      "nombre": "Marie L'Escalopier",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1687",
+      "nota": "Duquesa de Charost; abuela paterna de Armand de Béthune"
+    },
+    "nicolas-fouquet": {
+      "nombre": "Nicolas Fouquet",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1615",
+      "muerte": "1680",
+      "casa_id": "fouquet",
+      "nota": "Superintendente de Finanzas de Luis XIV"
+    },
+    "louise-fourche": {
+      "nombre": "Louise Fourché de Quéhillac",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1641",
+      "nota": "Primera esposa de Nicolas Fouquet; abuela materna de Armand de Béthune"
+    },
+    "louis-chalon-du-ble": {
+      "nombre": "Louis Chalon du Blé, marqués de Huxelles",
+      "origen": "Borgoña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1658",
+      "casa_id": "chalon-du-ble",
+      "nota": "Marqués de Huxelles, muerto en el sitio de Gravelinas; padre del mariscal"
+    },
+    "marie-le-bailleul": {
+      "nombre": "Marie Le Bailleul",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1626",
+      "muerte": "1712",
+      "nota": "Marquesa de Huxelles; madre del mariscal Nicolas Chalon du Blé"
+    },
+    "jacques-chalon-du-ble": {
+      "nombre": "Jacques Chalon du Blé",
+      "origen": "Borgoña, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1629",
+      "casa_id": "chalon-du-ble",
+      "nota": "Gobernador de Chalon-sur-Saône; abuelo paterno del mariscal d'Huxelles"
+    },
+    "claude-phelypeaux": {
+      "nombre": "Claude Phélypeaux",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "phelypeaux",
+      "nota": "Abuela paterna del mariscal d'Huxelles"
+    },
+    "nicolas-de-bailleul": {
+      "nombre": "Nicolas de Bailleul",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1586",
+      "muerte": "1662",
+      "nota": "Preboste de los mercaderes de París y superintendente de Finanzas"
+    },
+    "elisabeth-mallier": {
+      "nombre": "Élisabeth-Marie Mallier du Houssay",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1601",
+      "muerte": "1630",
+      "nota": "Abuela materna del mariscal d'Huxelles"
+    },
+    "claude-balthazar-blonel": {
+      "nombre": "Claude Balthazar Blonel d'Haraucourt",
+      "origen": "Delfinado, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1626",
+      "muerte": "1706",
+      "casa_id": "blonel-haraucourt",
+      "nota": "Caballero de Delfinado; padre de la duquesa de Phalaris"
+    },
+    "therese-marie-falcoz": {
+      "nombre": "Thérèse-Marie Falcoz de La Blache",
+      "origen": "Delfinado, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1678",
+      "muerte": "1771",
+      "casa_id": "falcoz-la-blache",
+      "nota": "Madre de la duquesa de Phalaris"
+    },
+    "alexandre-falcoz-la-blache": {
+      "nombre": "Alexandre Falcoz de La Blache",
+      "origen": "Delfinado, Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1635",
+      "casa_id": "falcoz-la-blache",
+      "nota": "Abuelo materno de la duquesa de Phalaris"
+    },
+    "gabrielle-levis-chateaumorand": {
+      "nombre": "Gabrielle de Lévis-Châteaumorand",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "casa_id": "levis",
+      "nota": "Abuela materna de la duquesa de Phalaris"
+    },
+    "louis-i-melun": {
+      "nombre": "Louis I de Melun, príncipe de Épinoy",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1673",
+      "muerte": "1704",
+      "casa_id": "melun-epinoy",
+      "nota": "Príncipe de Épinoy; padre de la princesa de Soubise"
+    },
+    "elisabeth-therese-lorena": {
+      "nombre": "Élisabeth-Thérèse de Lorena-Lillebonne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1664",
+      "muerte": "1748",
+      "casa_id": "lorena",
+      "nota": "Princesa de Épinoy; madre de Anne-Julie de Melun"
+    },
+    "alexandre-guillaume-melun": {
+      "nombre": "Alexandre-Guillaume de Melun, príncipe de Épinoy",
+      "origen": "Países Bajos Españoles",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1619",
+      "muerte": "1679",
+      "casa_id": "melun-epinoy",
+      "nota": "Príncipe de Épinoy; abuelo paterno de Anne-Julie de Melun"
+    },
+    "jeanne-pelagie-rohan-chabot": {
+      "nombre": "Jeanne-Pélagie de Rohan-Chabot",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1659",
+      "muerte": "1698",
+      "casa_id": "rohan-chabot",
+      "nota": "Hija de Henri Chabot y Marguerite de Rohan; abuela paterna de la princesa de Soubise"
+    },
+    "francois-lorena-lillebonne": {
+      "nombre": "François-Marie de Lorena, príncipe de Lillebonne",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1623",
+      "muerte": "1694",
+      "casa_id": "lorena",
+      "nota": "Príncipe de Lillebonne; abuelo materno de la princesa de Soubise"
+    },
+    "anne-de-lorena-lillebonne": {
+      "nombre": "Anne de Lorena-Vaudémont",
+      "origen": "Lorena",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1639",
+      "muerte": "1720",
+      "casa_id": "lorena",
+      "nota": "Princesa de Lillebonne; abuela materna de la princesa de Soubise"
+    },
+    "pierre-jacques-rocque-varengeville": {
+      "nombre": "Pierre-Jacques Roque de Varengeville",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "rocque-varengeville",
+      "nota": "Embajador de Francia en Venecia; padre de la mariscala de Villars"
+    },
+    "charlotte-courtin": {
+      "nombre": "Charlotte-Angélique Courtin",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1661",
+      "muerte": "1732",
+      "casa_id": "courtin",
+      "nota": "Madre de la mariscala de Villars"
+    },
+    "jacques-rocque-varengeville": {
+      "nombre": "Jacques Roque de Varengeville",
+      "origen": "Normandía, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "rocque-varengeville",
+      "nota": "Consejero en el Parlamento de Normandía; abuelo paterno de la duquesa de Villars"
+    },
+    "anne-rouille": {
+      "nombre": "Anne Rouillé",
+      "origen": "Francia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1625",
+      "nota": "Abuela paterna de la duquesa de Villars"
+    },
+    "honore-courtin": {
+      "nombre": "Honoré Courtin",
+      "origen": "París, Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1626",
+      "muerte": "1703",
+      "casa_id": "courtin",
+      "nota": "Diplomático y consejero de Estado"
+    },
+    "luka-dolgorukov": {
+      "nombre": "Príncipe Luka Fiódorovich Dolgorúkov",
+      "origen": "Zarato de Rusia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1645",
+      "muerte": "1710",
+      "casa_id": "dolgorukov",
+      "nota": "Stólnik y voivoda; padre del príncipe Vasili Lúkich Dolgorúkov"
+    },
+    "anna-zhelyabuzhskaya": {
+      "nombre": "Anna Ivánovna Zheliabúzhskaya",
+      "origen": "Zarato de Rusia",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "nacimiento": "c. 1657",
+      "nota": "Madre del príncipe Vasili Lúkich Dolgorúkov"
+    },
+    "fyodor-dolgorukov": {
+      "nombre": "Príncipe Fiódor Fiódorovich Dolgorúkov",
+      "origen": "Zarato de Rusia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1664",
+      "casa_id": "dolgorukov",
+      "nota": "Okólnichi; abuelo paterno de Vasili Lúkich Dolgorúkov"
+    },
+    "anna-lyapunova": {
+      "nombre": "Anna Vladímirovna Liapunova",
+      "origen": "Zarato de Rusia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1664",
+      "nota": "Abuela paterna de Vasili Lúkich Dolgorúkov"
+    },
+    "ivan-zhelyabuzhsky": {
+      "nombre": "Iván Afanásievich Zheliabuzhski",
+      "origen": "Zarato de Rusia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Estadista y miembro de la Duma de los Boyardos; abuelo materno de Vasili Lúkich Dolgorúkov"
     }
   },
   "padres": {
@@ -2026,6 +2981,238 @@
     "catherine-bonne-auriac": [
       "alexandre-de-bonne",
       "marie-neufville-villeroy"
+    ],
+    "charles-philippe-luynes": [
+      "honore-charles-luynes",
+      "marie-anne-courcillon"
+    ],
+    "louis-auguste-chaulnes": [
+      "charles-honore-luynes",
+      "jeanne-marie-colbert"
+    ],
+    "emmanuel-theodose-bouillon": [
+      "godefroy-maurice-bouillon",
+      "marie-anne-mancini"
+    ],
+    "paul-jules-mazarin": [
+      "armand-charles-la-porte",
+      "hortense-mancini"
+    ],
+    "philippe-jules-mancini": [
+      "philippe-julien-mancini",
+      "diane-gabrielle-damas"
+    ],
+    "francois-harcourt": [
+      "henri-dharcourt",
+      "marie-anne-brulart"
+    ],
+    "jean-charles-uzes": [
+      "emmanuel-ii-crussol",
+      "marie-julie-sainte-maure"
+    ],
+    "antoine-gramont": [
+      "antoine-iv-gramont",
+      "marie-charlotte-castelnau"
+    ],
+    "paul-hippolyte-st-aignan": [
+      "francois-beauvilliers",
+      "francoise-gere-rance"
+    ],
+    "francois-la-rochefoucauld": [
+      "francois-vii-la-rochefoucauld",
+      "jeanne-charlotte-plessis-liancourt"
+    ],
+    "la-tremoille": [
+      "charles-louis-la-tremoille",
+      "marie-madeleine-la-fayette"
+    ],
+    "louis-daumont": [
+      "louis-marie-aumont",
+      "madeleine-fare-le-tellier"
+    ],
+    "francois-potier-gesvres": [
+      "leon-potier-gesvres",
+      "marie-francoise-du-val"
+    ],
+    "charost": [
+      "louis-armand-bethune-charost",
+      "marie-fouquet"
+    ],
+    "nicolas-chalon-du-ble-huxelles": [
+      "louis-chalon-du-ble",
+      "marie-le-bailleul"
+    ],
+    "duchesse-de-phalaris": [
+      "claude-balthazar-blonel",
+      "therese-marie-falcoz"
+    ],
+    "princesse-de-soubise": [
+      "louis-i-melun",
+      "elisabeth-therese-lorena"
+    ],
+    "duchesse-de-villars": [
+      "pierre-jacques-rocque-varengeville",
+      "charlotte-courtin"
+    ],
+    "vasili-dolgorukov": [
+      "luka-dolgorukov",
+      "anna-zhelyabuzhskaya"
+    ],
+    "honore-charles-luynes": [
+      "charles-honore-luynes",
+      "jeanne-marie-colbert"
+    ],
+    "marie-anne-courcillon": [
+      "philippe-courcillon-dangeau",
+      "anne-francoise-morin"
+    ],
+    "charles-honore-luynes": [
+      "louis-charles-luynes",
+      "louise-marie-seguier"
+    ],
+    "jeanne-marie-colbert": [
+      "jean-baptiste-colbert",
+      "marie-charron"
+    ],
+    "godefroy-maurice-bouillon": [
+      "frederic-maurice-bouillon",
+      "eleonora-van-den-bergh"
+    ],
+    "marie-anne-mancini": [
+      "michele-lorenzo-mancini",
+      "girolama-mazarini"
+    ],
+    "armand-charles-la-porte": [
+      "charles-la-porte-meilleraye",
+      "marie-coiffier-effiat"
+    ],
+    "hortense-mancini": [
+      "michele-lorenzo-mancini",
+      "girolama-mazarini"
+    ],
+    "philippe-julien-mancini": [
+      "michele-lorenzo-mancini",
+      "girolama-mazarini"
+    ],
+    "diane-gabrielle-damas": [
+      "claude-leonor-damas",
+      "gabrielle-mortemart"
+    ],
+    "gabrielle-mortemart": [
+      "gabriel-mortemart",
+      "diane-grandseigne"
+    ],
+    "henri-dharcourt": [
+      "francois-harcourt-beuvron",
+      "catherine-le-tellier"
+    ],
+    "marie-anne-brulart": [
+      "pierre-brulart-genlis",
+      "marie-madeleine-fortia"
+    ],
+    "emmanuel-ii-crussol": [
+      "francois-crussol-uzes",
+      "marguerite-dapchier"
+    ],
+    "marie-julie-sainte-maure": [
+      "charles-sainte-maure-montausier",
+      "julie-dangennes"
+    ],
+    "antoine-iv-gramont": [
+      "antoine-iii-gramont",
+      "francoise-marguerite-chivre"
+    ],
+    "marie-charlotte-castelnau": [
+      "jacques-de-castelnau",
+      "marie-de-girard"
+    ],
+    "francois-beauvilliers": [
+      "honorat-beauvilliers",
+      "jacqueline-la-grange"
+    ],
+    "francoise-gere-rance": [
+      "francois-gere-rance",
+      "marie-saint-chamans"
+    ],
+    "francois-vii-la-rochefoucauld": [
+      "francois-vi-la-rochefoucauld",
+      "andree-de-vivonne"
+    ],
+    "jeanne-charlotte-plessis-liancourt": [
+      "henri-roger-plessis-liancourt",
+      "anne-elisabeth-lannoy"
+    ],
+    "charles-louis-la-tremoille": [
+      "charles-belgique-la-tremoille",
+      "madeleine-crequy-tremoille"
+    ],
+    "marie-madeleine-la-fayette": [
+      "rene-armand-la-fayette",
+      "marie-madeleine-marillac"
+    ],
+    "louis-marie-aumont": [
+      "antoine-aumont",
+      "catherine-scarron"
+    ],
+    "madeleine-fare-le-tellier": [
+      "michel-le-tellier",
+      "elisabeth-turpin"
+    ],
+    "leon-potier-gesvres": [
+      "rene-potier-tresmes",
+      "marguerite-piney-luxembourg"
+    ],
+    "marie-francoise-du-val": [
+      "francois-du-val-fontenay",
+      "suzanne-dauxy"
+    ],
+    "louis-armand-bethune-charost": [
+      "louis-bethune-charost",
+      "marie-lescalopier"
+    ],
+    "marie-fouquet": [
+      "nicolas-fouquet",
+      "louise-fourche"
+    ],
+    "louis-chalon-du-ble": [
+      "jacques-chalon-du-ble",
+      "claude-phelypeaux"
+    ],
+    "marie-le-bailleul": [
+      "nicolas-de-bailleul",
+      "elisabeth-mallier"
+    ],
+    "therese-marie-falcoz": [
+      "alexandre-falcoz-la-blache",
+      "gabrielle-levis-chateaumorand"
+    ],
+    "louis-i-melun": [
+      "alexandre-guillaume-melun",
+      "jeanne-pelagie-rohan-chabot"
+    ],
+    "elisabeth-therese-lorena": [
+      "francois-lorena-lillebonne",
+      "anne-de-lorena-lillebonne"
+    ],
+    "jeanne-pelagie-rohan-chabot": [
+      "henri-chabot",
+      "marguerite-rohan"
+    ],
+    "pierre-jacques-rocque-varengeville": [
+      "jacques-rocque-varengeville",
+      "anne-rouille"
+    ],
+    "charlotte-courtin": [
+      "honore-courtin",
+      null
+    ],
+    "luka-dolgorukov": [
+      "fyodor-dolgorukov",
+      "anna-lyapunova"
+    ],
+    "anna-zhelyabuzhskaya": [
+      "ivan-zhelyabuzhsky",
+      null
     ]
   },
   "consortes": [
