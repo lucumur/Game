@@ -809,6 +809,8 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-silla[data-nat="comision"]{--nat-col:#5c9ce6}
 .gab-silla[data-nat="oficio_venal"]{--nat-col:#76b888}
 .gab-silla[data-nat="colegiado"]{--nat-col:#a78be0}
+.gab-silla[data-nat="empleo_militar"]{--nat-col:#d98245}
+.gab-silla[data-nat="contrato"]{--nat-col:#c7a960}
 .gab-silla[data-pos="cabecera"]{border-color:rgba(219,182,94,.7);box-shadow:0 6px 18px rgba(219,182,94,.16)}
 .gab-silla[data-estado="exilio"]{border-style:dashed;border-color:rgba(200,82,104,.75);opacity:.88}
 .gab-silla[data-estado="vacante_prox"]{border-style:dashed;border-color:rgba(148,163,184,.55)}
@@ -907,5 +909,64 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
   .gab-reg-stage>.gab-mesa-tapis-reg{order:0;grid-area:tapis;align-self:stretch;min-height:300px;border-radius:999px / 54px;padding:14px}
   .gab-ext-stage>.gab-mesa-tapis-ext{order:0;grid-area:tapis;align-self:stretch;min-height:230px;border-radius:999px / 48px;padding:14px}
   .gab-reg-stage>.gab-silla[data-pos="base"],.gab-ext-stage>.gab-silla[data-pos="base"]{grid-area:base;justify-self:center;width:100%;max-width:560px}
+}
+
+/* Mesa de Ejército (6 sillas) y podio central del Point d'honneur */
+.gab-mesa-ej{background:radial-gradient(ellipse at 50% 45%,rgba(148,68,36,.24),rgba(11,21,42,.92) 72%),var(--paper)}
+.gab-ej-stage,.gab-ej-top,.gab-ej-col-izq,.gab-ej-col-der{display:grid;gap:10px}
+.gab-mesa-tapis-ej{background:radial-gradient(ellipse at 50% 40%,#54221b,#2e110d 72%,#190806)}
+@media(min-width:960px){
+  .gab-ej-stage{grid-template-columns:minmax(275px,1.2fr) minmax(210px,.9fr) minmax(275px,1.2fr);grid-template-areas:"top top top" "izq tapis der";gap:14px 16px;align-items:stretch}
+  .gab-ej-top{grid-area:top;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .gab-ej-col-izq{grid-area:izq;gap:12px;align-content:stretch}
+  .gab-ej-col-der{grid-area:der;gap:12px;align-content:stretch}
+  .gab-ej-stage>.gab-mesa-tapis-ej{order:0;grid-area:tapis;align-self:stretch;min-height:230px;border-radius:999px / 48px;padding:14px}
+}
+.gab-cong-stage{position:relative;display:grid;justify-items:center;gap:10px}
+.gab-cong-centro{display:grid;justify-items:center;gap:4px;padding:8px 12px;border:1px solid rgba(219,182,94,.7);border-radius:10px;background:rgba(11,21,42,.94);color:var(--ink);text-align:center;cursor:pointer;max-width:230px;box-shadow:0 6px 18px rgba(0,0,0,.55);transition:border-color .15s,transform .15s}
+.gab-cong-centro:hover,.gab-cong-centro:focus-visible{border-color:#f7d78b;transform:translateY(-2px)}
+.gab-cong-centro-avs{display:flex;align-items:center;justify-content:center}
+.gab-cong-centro-av{width:34px;height:34px;border-radius:50%;overflow:hidden;border:1.5px solid var(--gilt);background:var(--panel);display:grid;place-items:center;box-shadow:0 0 0 2px var(--paper)}
+.gab-cong-centro-av+.gab-cong-centro-av{margin-left:-9px}
+.gab-cong-centro-av img.pt{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.gab-cong-centro-av svg{width:72%;height:72%}
+.gab-cong-centro-tit{font-size:.78rem;line-height:1.15;color:var(--gilt)}
+.gab-cong-centro-sub{font-size:.68rem;line-height:1.15;color:var(--muted)}
+@media(min-width:720px){
+  .gab-cong-stage.con-centro .gab-cong-centro{position:absolute;bottom:14px;left:50%;transform:translateX(-50%)}
+  .gab-cong-stage.con-centro .gab-cong-centro:hover,.gab-cong-stage.con-centro .gab-cong-centro:focus-visible{transform:translateX(-50%) translateY(-2px)}
+}
+.gab-ej-extras{display:grid;gap:10px;padding-top:4px}
+
+/* Justicia: Cúspide, Parlamento de París + Plano 4 Salones, 14 Parlamentos Provinciales y Policía */
+.gab-cong-centro-avs.unico .gab-cong-centro-av{width:50px;height:50px}
+.gab-mesa-jus{background:radial-gradient(ellipse at 50% 45%,rgba(116,42,76,.26),rgba(11,21,42,.92) 72%),var(--paper)}
+.gab-mesa-tapis-jus{background:radial-gradient(ellipse at 50% 40%,#4c1b35,#2a0d1d 72%,#160710)}
+.gab-parl-stage,.gab-prov-parl-stage,.gab-prov-parl-col-izq,.gab-prov-parl-col-der{display:grid;gap:10px}
+@media(min-width:960px){
+  .gab-parl-stage{grid-template-columns:minmax(275px,1.2fr) minmax(210px,.9fr) minmax(275px,1.2fr);grid-template-areas:"cabecera cabecera cabecera" "izq tapis der" "base base base";gap:14px 16px;align-items:stretch}
+  .gab-parl-stage>.gab-silla[data-pos="cabecera"]{grid-area:cabecera;justify-self:center;width:100%;max-width:540px}
+  .gab-parl-stage>.gab-silla[data-pos="izq"]{grid-area:izq}
+  .gab-parl-stage>.gab-mesa-tapis-jus{order:0;grid-area:tapis;align-self:stretch;min-height:190px;border-radius:999px / 44px;padding:14px}
+  .gab-parl-stage>.gab-silla[data-pos="der"]{grid-area:der}
+  .gab-parl-stage>.gab-silla[data-pos="base"]{grid-area:base;justify-self:center;width:100%;max-width:540px}
+
+  .gab-prov-parl-stage{grid-template-columns:minmax(275px,1.25fr) minmax(195px,.82fr) minmax(275px,1.25fr);grid-template-areas:"izq tapis der";gap:12px 16px;align-items:stretch}
+  .gab-prov-parl-col-izq{grid-area:izq;gap:10px;align-content:stretch}
+  .gab-prov-parl-col-der{grid-area:der;gap:10px;align-content:stretch}
+  .gab-prov-parl-stage>.gab-mesa-tapis-jus{order:0;grid-area:tapis;align-self:stretch;min-height:360px;border-radius:999px / 64px;padding:14px}
+}
+.gab-salones-wrap{background:radial-gradient(ellipse at 50% 0%,rgba(219,182,94,.08),transparent 65%),var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:grid;gap:12px}
+.gab-salones-plan{display:grid;gap:12px;padding:12px;border:1px dashed rgba(219,182,94,.42);border-radius:var(--r);background:rgba(8,16,32,.6)}
+.gab-salon{position:relative;display:grid;gap:5px;align-content:start;text-align:left;padding:12px 14px;border:1.5px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,rgba(76,27,53,.18),rgba(11,21,42,.92));color:var(--ink);cursor:pointer;transition:border-color .15s,transform .15s,background .15s}
+.gab-salon:hover,.gab-salon:focus-visible{border-color:var(--gilt);transform:translateY(-2px);background:var(--chip)}
+.gab-salon.grand-chambre{border-color:rgba(219,182,94,.65);background:linear-gradient(180deg,rgba(219,182,94,.12),rgba(76,27,53,.24) 55%,rgba(11,21,42,.94));box-shadow:inset 0 0 0 1px rgba(219,182,94,.22)}
+.gab-salon-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.gab-salon-meta{font-family:var(--f-display);font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gilt)}
+.gab-salon-tit{font-size:1rem;line-height:1.2;color:var(--ink)}
+.gab-salon-desc{font-size:.8rem;line-height:1.35;color:var(--muted);margin:2px 0 0}
+@media(min-width:820px){
+  .gab-salones-plan{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gab-salon.grand-chambre{grid-column:1 / -1}
 }
 

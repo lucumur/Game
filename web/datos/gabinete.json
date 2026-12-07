@@ -1152,7 +1152,7 @@
           "naturaleza": "comision",
           "plazas": "1 asiento",
           "resumen": "Administración de los ejércitos, plazas fuertes y departamento de provincias fronterizas.",
-          "subgabinete_id": "gab-1d",
+          "subgabinete_id": null,
           "enlace_gabinete_id": "gab-3",
           "enlace_mapa": null,
           "titular_id": "p27",
@@ -1178,8 +1178,8 @@
           "naturaleza": "comision",
           "plazas": "1 asiento",
           "resumen": "Armada real, galeras, arsenales, colonias, compañías marítimas y consulados.",
-          "subgabinete_id": "gab-1e",
-          "enlace_gabinete_id": "gab-3f",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-3",
           "enlace_mapa": null,
           "titular_id": "p142",
           "titular_nombre": "Charles-Jean-Baptiste Fleuriau de Morville",
@@ -1254,8 +1254,8 @@
           "naturaleza": "oficio_venal",
           "plazas": "1 asiento (comisión clave)",
           "resumen": "Despacha directamente con el Regente y la Casa del Rey sobre orden público, abastos, imprenta y vigilancia urbana en París.",
-          "subgabinete_id": "gab-1h",
-          "enlace_gabinete_id": null,
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-1h",
           "enlace_mapa": null,
           "titular_id": "p143",
           "titular_nombre": "Marc-Pierre de Voyer de Paulmy, conde d'Argenson",
@@ -2144,147 +2144,13 @@
           ],
           "relevo": "Nombramiento regio por comisión vinculada a Marina y cámaras de comercio.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-1e",
+          "enlace_gabinete_id": "gab-3",
           "enlace_mapa": null,
           "titular_id": null,
           "titular_nombre": "Consuls de nation (coordinados con Marina)",
           "tipo_asiento": "colectivo",
           "titulares": [],
           "escalafon": "~30 Consuls de nation en puertos extranjeros y Levante"
-        }
-      ]
-    },
-    {
-      "id": "gab-1d",
-      "codigo": "1.D",
-      "rama": "consejos",
-      "nivel": 2,
-      "padre_id": "gab-1-despachos",
-      "nombre": "Despacho de la Secretaría de Guerra",
-      "preside": "Secretario de Estado de la Guerra",
-      "nota": "Oficinas civiles de dirección militar y logística; los mandos armados figuran en la rama Ejército.",
-      "asientos": [
-        {
-          "id": "c1d-commis",
-          "num": 1,
-          "nombre": "Primeros Oficiales de Guerra",
-          "nombre_fr": "Premiers commis de la Guerre",
-          "naturaleza": "comision",
-          "plazas": "Jefes de despacho (movimientos, disciplina, pensiones)",
-          "resumen": "Preparan despachos de grados, rutas de marcha y presupuestos militares.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Premiers commis de la Guerra (movimientos, disciplina, pensiones)"
-        },
-        {
-          "id": "c1d-fortificaciones",
-          "num": 2,
-          "nombre": "Comisariado de Fortificaciones e Ingenieros",
-          "nombre_fr": "Directeur des fortifications",
-          "naturaleza": "comision",
-          "plazas": "1 dirección técnica",
-          "resumen": "Supervisa planos, presupuestos y obras de ciudadelas fronterizas.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-3b",
-          "enlace_mapa": null,
-          "titular_id": "p148",
-          "titular_nombre": "Claude François Bidal, marqués d'Asfeld",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p148",
-              "nombre": "Claude François Bidal, marqués d'Asfeld",
-              "nota": "Director General de Fortificaciones",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "c1d-enlace-plume",
-          "num": 3,
-          "nombre": "Enlace con Administración y Revistas militares",
-          "nombre_fr": "Intendants d'armée / Commissaires des guerres",
-          "naturaleza": "comision",
-          "plazas": "Cuerpo administrativo de guerra",
-          "resumen": "Coordina suministros, cuarteles y control de efectivos en campaña y guarnición.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-3e",
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Intendentes de ejército y cuerpo de Commissaires des guerres"
-        }
-      ]
-    },
-    {
-      "id": "gab-1e",
-      "codigo": "1.E",
-      "rama": "consejos",
-      "nivel": 2,
-      "padre_id": "gab-1-despachos",
-      "nombre": "Despacho de la Secretaría de Marina",
-      "preside": "Secretario de Estado de la Marina",
-      "nota": "Administra la flota, colonias americanas y comercio de ultramar.",
-      "asientos": [
-        {
-          "id": "c1e-commis",
-          "num": 1,
-          "nombre": "Primeros Oficiales de Marina",
-          "nombre_fr": "Premiers commis de la Marine",
-          "naturaleza": "comision",
-          "plazas": "Jefes de oficina (Ponant, Levant, Fondos)",
-          "resumen": "Controlan suministros navales, matrículas de marineros y órdenes a puertos.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Premiers commis de Marina (Ponant, Levant, Colonias, Fondos)"
-        },
-        {
-          "id": "c1e-colonias",
-          "num": 2,
-          "nombre": "Oficina de Colonias y Compañías",
-          "nombre_fr": "Bureau des Colonies",
-          "naturaleza": "comision",
-          "plazas": "Despacho ultramarino",
-          "resumen": "Correspondencia con gobernadores e intendentes de Nueva Francia, Antillas e Índico.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Despacho de Colonias (Nueva Francia, Antillas, Luisiana, Índico)"
-        },
-        {
-          "id": "c1e-consulados",
-          "num": 3,
-          "nombre": "Consulados de Levante y Poniente",
-          "nombre_fr": "Consuls et Échelles du Levant",
-          "naturaleza": "comision",
-          "plazas": "Red consular marítima",
-          "resumen": "Jurisdicción comercial y diplomática sobre las escalas mediterráneas y puertos atlánticos.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Échelles du Levant y red consular marítima"
         }
       ]
     },
@@ -2713,69 +2579,6 @@
       ]
     },
     {
-      "id": "gab-1h",
-      "codigo": "1.H",
-      "rama": "consejos",
-      "nivel": 2,
-      "padre_id": "gab-1-despachos",
-      "nombre": "Tenencia General de Policía de París",
-      "preside": "Teniente General de Policía de París",
-      "nota": "Brazo ejecutivo directo del poder real sobre la capital.",
-      "asientos": [
-        {
-          "id": "c1h-comisarios",
-          "num": 1,
-          "nombre": "Comisarios Examinadores del Châtelet",
-          "nombre_fr": "Commissaires au Châtelet",
-          "naturaleza": "oficio_venal",
-          "plazas": "48 comisarios por barrios de París",
-          "resumen": "Instruyen denuncias locales, vigilan posadas, mercados y orden vecinal en cada cuartel.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "48 Commissaires au Châtelet repartidos por los 20 barrios de París"
-        },
-        {
-          "id": "c1h-inspectores",
-          "num": 2,
-          "nombre": "Inspectores de Policía",
-          "nombre_fr": "Inspecteurs de police",
-          "naturaleza": "comision",
-          "plazas": "20–40 inspectores especializados",
-          "resumen": "Vigilancia discreta de extranjeros, imprentas clandestinas, salones, juego y libelos.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "~20–40 Inspecteurs de police de vigilancia urbana"
-        },
-        {
-          "id": "c1h-guet",
-          "num": 3,
-          "nombre": "Guet Real y Guardia de París",
-          "nombre_fr": "Chevalier du guet / Garde de Paris",
-          "naturaleza": "empleo_militar",
-          "plazas": "Compañías a pie y a caballo",
-          "resumen": "Rondas armadas nocturnas y mantenimiento del orden en calles, puentes y teatros.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Chevalier du guet + compañías a pie y a caballo de la Garde de Paris"
-        }
-      ]
-    },
-    {
       "id": "gab-2",
       "codigo": "2",
       "rama": "justicia",
@@ -2783,7 +2586,7 @@
       "padre_id": null,
       "nombre": "Cúspide Judicial del Reino",
       "preside": "Rey de Francia (fuente de justicia) / Canciller de Francia",
-      "nota": "En el Antiguo Régimen las Cortes Soberanas ejercen mediante oficios venales y reclaman el derecho de registro y remontranzas.",
+      "nota": "Las grandes cortes soberanas que imparten justicia en nombre del Rey, registran los edictos y controlan las cuentas y la moneda.",
       "asientos": [
         {
           "id": "j-grand-conseil",
@@ -2800,7 +2603,9 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Corte soberana semestral: 1 Primer Presidente, 8 Presidentes y ~54 Consejeros"
+          "escalafon": "Corte soberana semestral: 1 Primer Presidente, 8 Presidentes y ~54 Consejeros",
+          "estado": "ejercicio",
+          "estado_txt": "Corte soberana semestral"
         },
         {
           "id": "j-parlamento-paris",
@@ -2810,7 +2615,7 @@
           "naturaleza": "oficio_venal",
           "plazas": "1.ª Corte Soberana y Corte de los Pares",
           "resumen": "Cubre cerca de un tercio del reino, registra las leyes reales y juzga a los Pares de Francia.",
-          "subgabinete_id": "gab-2a",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": {
             "capa": "parlamentos"
@@ -2827,7 +2632,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Jurisdicción sobre 1/3 del Reino"
         },
         {
           "id": "j-parlamentos-prov",
@@ -2837,7 +2644,7 @@
           "naturaleza": "oficio_venal",
           "plazas": "14 cortes territoriales",
           "resumen": "Cortes supremas de apelación y registro de edictos en las provincias fuera de la jurisdicción de París.",
-          "subgabinete_id": "gab-2b",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": {
             "capa": "parlamentos"
@@ -2846,7 +2653,9 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "14 cortes territoriales (11 parlamentos provinciales + 1 consejo provincial + 2 consejos soberanos)"
+          "escalafon": "14 cortes territoriales (11 parlamentos provinciales + 1 consejo provincial + 2 consejos soberanos)",
+          "estado": "ejercicio",
+          "estado_txt": "14 cortes territoriales"
         },
         {
           "id": "j-chambre-comptes",
@@ -2871,7 +2680,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Cuentas reales · subgabinete 2.C"
         },
         {
           "id": "j-aides-monnaies",
@@ -2888,7 +2699,9 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "2 cortes soberanas especializadas: Cour des aides y Cour des monnaies"
+          "escalafon": "2 cortes soberanas especializadas: Cour des aides y Cour des monnaies",
+          "estado": "ejercicio",
+          "estado_txt": "Contencioso fiscal y moneda"
         },
         {
           "id": "j-chatelet-ordinaria",
@@ -2905,19 +2718,23 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "4 escalones: Châtelet de París → ~100 Présidiaux → ~400 Bailliages/Sénéchaussées → Prévôtés"
+          "escalafon": "4 escalones: Châtelet de París → ~100 Présidiaux → ~400 Bailliages/Sénéchaussées → Prévôtés",
+          "estado": "ejercicio",
+          "estado_txt": "Justicia ordinaria · subgabinete 2.D"
         }
-      ]
+      ],
+      "nombre_fr": "Cours souveraines & Justice du Royaume",
+      "importancia": "En junio de 1722, la cúspide judicial del Reino se articula entre el Parlamento de París, los trece parlamentos y consejos soberanos provinciales, el Gran Consejo (jurisdicción itinerante del Rey), las cortes especializadas de Cuentas, Ayudas y Monedas, y la base ordinaria de Châtelet, Presidiales y Bailías."
     },
     {
       "id": "gab-2a",
       "codigo": "2.A",
       "rama": "justicia",
-      "nivel": 2,
-      "padre_id": "gab-2",
-      "nombre": "Mesa Directiva del Parlamento de París",
-      "preside": "Primer Presidente del Parlamento de París",
-      "nota": "Modelo interno replicado (a menor escala) en los parlamentos provinciales.",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Parlamento de París",
+      "preside": "Jean-Antoine de Mesmes (Primer Presidente)",
+      "nota": "Tribunal supremo con jurisdicción sobre un tercio de Francia; registra los edictos reales y conserva el derecho de remontrances.",
       "asientos": [
         {
           "id": "j2a-premier-pres",
@@ -2942,7 +2759,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "En ejercicio desde 1712 · jun. 1722"
         },
         {
           "id": "j2a-mortier",
@@ -2959,34 +2778,25 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "9 Présidents à mortier de la Grand'Chambre"
-        },
-        {
-          "id": "j2a-salas",
-          "num": 3,
-          "nombre": "Cámaras del Parlamento (Consejeros por sala)",
-          "nombre_fr": "Chambres du Parlement",
-          "naturaleza": "colegiado",
-          "plazas": "4 salas principales",
-          "resumen": "Distribución interna de consejeros clérigos y laicos por materia y antigüedad.",
-          "subgabinete_id": "gab-2a1",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "4 salas: Grand'Chambre, 5 Enquêtes, 2 Requêtes y Tournelle"
+          "escalafon": "9 Présidents à mortier de la Grand'Chambre",
+          "estado": "ejercicio",
+          "estado_txt": "9 oficios venales · Grand'Chambre",
+          "oficio": "Los nueve magistrados de toga de más alto rango tras el Primer Presidente; llevan el birrete redondo de terciopelo negro galonado de oro (mortier).",
+          "poderes": [
+            "Presidir las audiencias ordinarias de la Grand'Chambre y la Tournelle",
+            "Reemplazar por antigüedad al Primer Presidente en las sesiones"
+          ],
+          "relevo": "Oficios venales patrimoniales de altísimo prestigio dentro de la nobleza de toga parlamentaria."
         },
         {
           "id": "j2a-gens-du-roi",
-          "num": 4,
+          "num": 3,
           "nombre": "Gente del Rey / Ministerio Público",
           "nombre_fr": "Gens du roi (Parquet)",
           "naturaleza": "oficio_venal",
           "plazas": "Procurador + Abogados Generales",
           "resumen": "Representan los intereses de la Corona y el orden público dentro del Parlamento.",
-          "subgabinete_id": "gab-2a2",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p144",
@@ -3001,11 +2811,19 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Procurador General + 3 Abogados Generales",
+          "oficio": "El Parquet representa la autoridad del Rey ante el Parlamento: un Procurador General (conclusiones escritas y policía interior) y tres Abogados Generales (alegatos orales en audiencia).",
+          "poderes": [
+            "Presenta los edictos reales para registro, formula conclusiones escritas y defiende el dominio real.",
+            "Pronuncian los alegatos orales en audiencia pública en nombre del Rey."
+          ],
+          "relevo": "Joly de Fleury ejerce como Procureur général vitalicio (desde 1717); los Avocats généraux suelen ascender a Presidentes de Mortero."
         },
         {
           "id": "j2a-greffiers",
-          "num": 5,
+          "num": 4,
           "nombre": "Escribano en Jefe y Primer Ujier",
           "nombre_fr": "Greffier en chef / Premier huissier",
           "naturaleza": "oficio_venal",
@@ -3018,23 +2836,14 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Greffiers en chef (civil/criminal) y Premier huissier"
-        }
-      ]
-    },
-    {
-      "id": "gab-2a1",
-      "codigo": "2.A.1",
-      "rama": "justicia",
-      "nivel": 3,
-      "padre_id": "gab-2a",
-      "nombre": "Salas del Parlamento de París",
-      "preside": "Primer Presidente y Presidentes de Mortero",
-      "nota": "Los consejeros más jóvenes entran en Enquêtes/Requêtes y ascienden por antigüedad a la Grand'Chambre.",
-      "asientos": [
+          "escalafon": "Greffiers en chef (civil/criminal) y Premier huissier",
+          "estado": "ejercicio",
+          "estado_txt": "Escribanías civil/criminal y ujieres",
+          "oficio": "Aseguran el registro de arrêts, la publicación de ordenanzas y la disciplina formal de la barra del Parlamento."
+        },
         {
           "id": "j2a1-grand-chambre",
-          "num": 1,
+          "num": 5,
           "nombre": "Grand'Chambre",
           "nombre_fr": "Grand'Chambre",
           "naturaleza": "colegiado",
@@ -3047,11 +2856,20 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Consejeros decanos (laicos y clérigos) + Pares de Francia en sesiones solemnes"
+          "escalafon": "Consejeros decanos (laicos y clérigos) + Pares de Francia en sesiones solemnes",
+          "estado": "ejercicio",
+          "estado_txt": "Sala Suprema · Pares y decanos",
+          "sala_meta": "Estrado Real · Lits de justice",
+          "oficio": "Cámara matriz donde se celebran los Lits de justice, se reciben los Pares de Francia y se juzgan las causas de regalía y apelaciones mayores.",
+          "poderes": [
+            "Registrar los edictos reales en asamblea plenaria",
+            "Juzgar en última instancia causas civiles mayores y procesos de Pares"
+          ],
+          "relevo": "Integrada por los consejeros más antiguos (decanos laicos y clérigos) ascendidos desde las Enquêtes."
         },
         {
           "id": "j2a1-enquetes",
-          "num": 2,
+          "num": 6,
           "nombre": "Cámaras de Encuestas",
           "nombre_fr": "Chambres des Enquêtes",
           "naturaleza": "colegiado",
@@ -3064,11 +2882,20 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "5 cámaras de Enquêtes (~150 consejeros instructores)"
+          "escalafon": "5 cámaras de Enquêtes (~150 consejeros instructores)",
+          "estado": "ejercicio",
+          "estado_txt": "5 Salas · ~150 consejeros",
+          "sala_meta": "5 Cámaras de Instrucción",
+          "oficio": "Cinco cámaras (1.ª a 5.ª de Enquêtes) que instruyen las causas por escrito y forman la cantera joven del Parlamento, a menudo más combativa frente al Consejo Real.",
+          "poderes": [
+            "Instruir y relatar procesos apelados por escrito",
+            "Participar en las asambleas generales de todas las cámaras reunidas"
+          ],
+          "relevo": "Oficios venales de consejero al Parlamento; acceso habitual tras prácticas de abogado."
         },
         {
           "id": "j2a1-requetes",
-          "num": 3,
+          "num": 7,
           "nombre": "Cámaras de Súplicas del Palacio",
           "nombre_fr": "Chambres des Requêtes du Palais",
           "naturaleza": "colegiado",
@@ -3081,11 +2908,19 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "2 cámaras de Requêtes del Palacio"
+          "escalafon": "2 cámaras de Requêtes del Palacio",
+          "estado": "ejercicio",
+          "estado_txt": "2 Salas · Privilegios de Committimus",
+          "sala_meta": "2 Cámaras de Privilegiados",
+          "oficio": "Dos cámaras encargadas de juzgar en primera instancia las causas personales y posesorias de quienes gozan de privilegio de Committimus (corte, prelados, altos oficiales).",
+          "poderes": [
+            "Conocer en primera instancia los pleitos de privilegiados de la Casa del Rey y nobleza curial"
+          ],
+          "relevo": "Consejeros titulares de oficio parlamentario asignados a las cámaras de Requêtes."
         },
         {
           "id": "j2a1-tournelle",
-          "num": 4,
+          "num": 8,
           "nombre": "Cámara Criminal (Tournelle)",
           "nombre_fr": "Chambre de la Tournelle",
           "naturaleza": "colegiado",
@@ -3098,73 +2933,36 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Turno rotatorio de consejeros laicos para causas criminales"
-        }
-      ]
-    },
-    {
-      "id": "gab-2a2",
-      "codigo": "2.A.2",
-      "rama": "justicia",
-      "nivel": 3,
-      "padre_id": "gab-2a",
-      "nombre": "Gente del Rey (Parquet)",
-      "preside": "Procurador General del Parlamento",
-      "nota": "Enlace obligado entre las órdenes del Canciller/Regente y los magistrados del Parlamento.",
-      "asientos": [
-        {
-          "id": "j2a2-procureur",
-          "num": 1,
-          "nombre": "Procurador General",
-          "nombre_fr": "Procureur général",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 titular (+ sustitutos)",
-          "resumen": "Presenta los edictos reales para registro, formula conclusiones escritas y defiende el dominio real.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p144",
-          "titular_nombre": "Guillaume-François Joly de Fleury",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p144",
-              "nombre": "Guillaume-François Joly de Fleury",
-              "nota": "Procurador General (1717–1746)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
+          "escalafon": "Turno rotatorio de consejeros laicos para causas criminales",
+          "estado": "ejercicio",
+          "estado_txt": "Sala Criminal · Turno rotatorio",
+          "sala_meta": "Jurisdicción Criminal Soberana",
+          "oficio": "Sala criminal del Parlamento donde sirven por rotación semestral consejeros laicos (los consejeros clérigos no juzgan causas de sangre) presididos por Presidentes de Mortero.",
+          "poderes": [
+            "Fallar en apelación definitiva condenas capitales, galeras y destierros",
+            "Ordenar suplicios o conmutaciones en apelación criminal"
           ],
-          "escalafon": null
-        },
-        {
-          "id": "j2a2-avocats",
-          "num": 2,
-          "nombre": "Abogados Generales",
-          "nombre_fr": "Avocats généraux",
-          "naturaleza": "oficio_venal",
-          "plazas": "3 plazas en París",
-          "resumen": "Pronuncian los alegatos orales en audiencia pública en nombre del Rey.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "3 Avocats généraux del Parlamento de París"
+          "relevo": "Servicio por turno entre consejeros laicos de la Grand'Chambre y las Enquêtes."
         }
+      ],
+      "nombre_fr": "Parlement de Paris · Palais de la Cité",
+      "importancia": "En el Palais de la Cité, la mesa directiva encabezada por el Primer Presidente de Mesmes, los nueve Presidentes de Mortero y la Gente del Rey (Joly de Fleury) coordina las audiencias solemnes de la Grand'Chambre, las cinco cámaras de Encuestas, las dos de Súplicas y la cámara criminal de la Tournelle.",
+      "salones": [
+        "j2a1-grand-chambre",
+        "j2a1-enquetes",
+        "j2a1-requetes",
+        "j2a1-tournelle"
       ]
     },
     {
       "id": "gab-2b",
       "codigo": "2.B",
       "rama": "justicia",
-      "nivel": 2,
-      "padre_id": "gab-2",
+      "nivel": 1,
+      "padre_id": null,
       "nombre": "Parlamentos Provinciales y Consejos Soberanos",
       "preside": "Cada corte tiene su Primer Presidente nombrado por el Rey",
-      "nota": "Todos replican la estructura de Primer Presidente, Presidentes, Consejeros y Gens du roi.",
+      "nota": "Catorce cortes soberanas territoriales (once parlamentos provinciales, un consejo provincial y dos consejos soberanos) que custodian las leyes locales.",
       "asientos": [
         {
           "id": "j2b-toulouse",
@@ -3191,7 +2989,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Bertier"
         },
         {
           "id": "j2b-grenoble",
@@ -3218,7 +3018,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Grammont"
         },
         {
           "id": "j2b-burdeos",
@@ -3252,7 +3054,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de La Caze"
         },
         {
           "id": "j2b-dijon",
@@ -3279,7 +3083,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Berbisey"
         },
         {
           "id": "j2b-ruan",
@@ -3306,7 +3112,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Pontcarré"
         },
         {
           "id": "j2b-aix",
@@ -3333,7 +3141,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente Le Bret"
         },
         {
           "id": "j2b-rennes",
@@ -3360,7 +3170,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Brilhac"
         },
         {
           "id": "j2b-pau",
@@ -3387,7 +3199,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Fenoyl"
         },
         {
           "id": "j2b-metz",
@@ -3414,7 +3228,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Chasot"
         },
         {
           "id": "j2b-besanzon",
@@ -3441,7 +3257,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente Jobelot"
         },
         {
           "id": "j2b-douai",
@@ -3468,7 +3286,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Pollinchove"
         },
         {
           "id": "j2b-artois",
@@ -3487,7 +3307,9 @@
           "titular_nombre": null,
           "tipo_asiento": "por_verificar",
           "titulares": [],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Corte territorial (1722)"
         },
         {
           "id": "j2b-colmar",
@@ -3514,7 +3336,9 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Presidente de Corberon"
         },
         {
           "id": "j2b-perpinan",
@@ -3533,9 +3357,175 @@
           "titular_nombre": null,
           "tipo_asiento": "por_verificar",
           "titulares": [],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Corte territorial (1722)"
         }
-      ]
+      ],
+      "nombre_fr": "Parlements provinciaux & Conseils souverains",
+      "importancia": "Fuera del extenso resorte de París, estas catorce cortes ejercen justicia soberana y derecho de registro en las provincias del Reino, combinando élites de toga provinciales como el Barón de Montesquieu en Burdeos o el Primer Presidente Le Bret en Aix."
+    },
+    {
+      "id": "gab-1h",
+      "codigo": "2.P",
+      "rama": "justicia",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Tenencia General de Policía de París",
+      "preside": "Marc-Pierre de Voyer de Paulmy, conde d'Argenson",
+      "nota": "Orden público, vigilancia urbana, abastos, imprenta, cafés y patrullas nocturnas de París bajo el Teniente General de Policía.",
+      "asientos": [
+        {
+          "id": "c1h-teniente",
+          "num": 1,
+          "nombre": "Teniente General de Policía de París",
+          "nombre_fr": "Lieutenant général de police de Paris",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "Desde abril de 1722 · París y Châtelet",
+          "plazas": "1 magistrado jefe (comisión clave)",
+          "resumen": "Despacha directamente con el Regente y la Casa del Rey sobre orden público, abastos, imprenta, teatros y vigilancia urbana en París.",
+          "oficio": "Magistrado jefe residente en el Châtelet que reúne competencias policiales, administrativas, sanitarias y de seguridad sobre toda la capital.",
+          "poderes": [
+            "Dirigir a los 48 comisarios del Châtelet, inspectores y rondas del Guet Real",
+            "Controlar precios del pan, censura de imprentas, cafés, alojamientos extranjeros y policía secreta"
+          ],
+          "relevo": "Comisión política de extrema confianza (el conde d'Argenson ejercerá entre 1722 y 1724 antes de regresar más tarde al ministerio de Guerra).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p143",
+          "titular_nombre": "Marc-Pierre de Voyer de Paulmy, conde d'Argenson",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p143",
+              "nombre": "Marc-Pierre de Voyer de Paulmy, conde d'Argenson",
+              "nota": "Desde abril de 1722",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "c1h-comisarios",
+          "num": 2,
+          "nombre": "Comisarios Examinadores del Châtelet",
+          "nombre_fr": "Commissaires au Châtelet",
+          "naturaleza": "oficio_venal",
+          "plazas": "48 comisarios por barrios de París",
+          "resumen": "Instruyen denuncias locales, vigilan posadas, mercados y orden vecinal en cada cuartel.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "48 Commissaires au Châtelet repartidos por los 20 barrios de París",
+          "estado": "ejercicio",
+          "estado_txt": "48 comisarios · 20 barrios de París",
+          "oficio": "Magistrados instructores de proximidad distribuidos por los 20 quartiers de París; levantan atestados, vigilan mercados y reciben denuncias vecinales.",
+          "poderes": [
+            "Instruir primeras diligencias, sellados por defunción y orden de barrio",
+            "Supervisar rondas y precios locales"
+          ],
+          "relevo": "48 oficios venales de comisarios examinadores al Châtelet de París."
+        },
+        {
+          "id": "c1h-inspectores",
+          "num": 3,
+          "nombre": "Inspectores de Policía",
+          "nombre_fr": "Inspecteurs de police",
+          "naturaleza": "comision",
+          "plazas": "20–40 inspectores especializados",
+          "resumen": "Vigilancia discreta de extranjeros, imprentas clandestinas, salones, juego y libelos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "~20–40 Inspecteurs de police de vigilancia urbana",
+          "estado": "ejercicio",
+          "estado_txt": "~20–40 inspectores urbanos",
+          "oficio": "Cuerpo ejecutivo de vigilancia secreta, hoteles amueblados, imprenta clandestina, mendicidad y delitos callejeros bajo órdenes directas del Teniente General.",
+          "poderes": [
+            "Vigilar cafés, casas de juego, libreros y forasteros llegados a París",
+            "Ejecutar órdenes de arresto y letras de cachet policiales"
+          ],
+          "relevo": "Oficios venales creados bajo Luis XIV y reorganizados durante la Regencia."
+        },
+        {
+          "id": "c1h-guet",
+          "num": 4,
+          "nombre": "Guet Real y Guardia de París",
+          "nombre_fr": "Chevalier du guet / Garde de Paris",
+          "naturaleza": "empleo_militar",
+          "plazas": "Compañías a pie y a caballo",
+          "resumen": "Rondas armadas nocturnas y mantenimiento del orden en calles, puentes y teatros.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Chevalier du guet + compañías a pie y a caballo de la Garde de Paris",
+          "estado": "ejercicio",
+          "estado_txt": "Chevalier du guet · patrullas a pie y a caballo",
+          "oficio": "Fuerza armada permanente de París mandada por el Chevalier du guet, encargada de rondas nocturnas, arrestos y disolución de tumultos.",
+          "poderes": [
+            "Patrullar calles de París de día y de noche (guet royal y garde de Paris)",
+            "Prestar auxilio armado a comisarios e inspectores"
+          ],
+          "relevo": "Mando militar-policial por provisión real (Chevalier du guet) con compañías asalariadas."
+        }
+      ],
+      "nombre_fr": "Lieutenance générale de police de Paris",
+      "importancia": "Instituida en 1667 y dirigida desde abril de 1722 por el conde d'Argenson (hijo del célebre antiguo guardasellos), articula los 48 Comisarios Examinadores repartidos en los 20 barrios de París, los Inspectores de Policía y la fuerza armada del Guet y la Guardia.",
+      "congreso": {
+        "titulo": "Hemiciclo de la Policía de París",
+        "subtitulo": "El Teniente General en el centro rodeado por los 3 cuerpos policiales y de patrulla (124 puestos esquemáticos · pulsa un sector o el podio para su ficha)",
+        "etiqueta_centro": "PARÍS · 1722",
+        "centro_asiento": {
+          "gab_id": "gab-1h",
+          "asiento_id": "c1h-teniente",
+          "titulo": "Teniente General de Policía",
+          "subtitulo": "Conde d'Argenson · París, 1722"
+        },
+        "sectores": [
+          {
+            "id": "com",
+            "nombre": "Comisarios Examinadores del Châtelet",
+            "escanos": 48,
+            "etiqueta": "48 comisarios (20 barrios)",
+            "color": "#e6c267",
+            "gab_id": "gab-1h",
+            "asiento_id": "c1h-comisarios"
+          },
+          {
+            "id": "ins",
+            "nombre": "Inspectores de Policía",
+            "escanos": 40,
+            "etiqueta": "~20–40 inspectores (probable)",
+            "color": "#5c9ce6",
+            "gab_id": "gab-1h",
+            "asiento_id": "c1h-inspectores"
+          },
+          {
+            "id": "gue",
+            "nombre": "Guet Real y Guardia de París",
+            "escanos": 36,
+            "etiqueta": "Compañías a pie y a caballo",
+            "color": "#c85268",
+            "gab_id": "gab-1h",
+            "asiento_id": "c1h-guet"
+          }
+        ]
+      }
     },
     {
       "id": "gab-2c",
@@ -3702,19 +3692,304 @@
       "rama": "ejercito",
       "nivel": 1,
       "padre_id": null,
-      "nombre": "Alto Mando de Armas",
-      "preside": "Rey de Francia / Regente (con Sec. de Guerra y Sec. de Marina)",
-      "nota": "Los cuerpos de guardia de élite de la Casa Militar del Rey tienen su propio gabinete dentro de Maison (5.C.1 y 5.C.2).",
+      "nombre": "Alto Mando de Armas y Marina",
+      "nombre_fr": "Armées du Roi, Marine & Haut Commandement",
+      "preside": "Secretarios de Estado de Guerra y de Marina / Mariscales de Francia",
+      "nota": "Dirección política, administrativa y operativa de las fuerzas terrestres, la artillería, las fortificaciones y la Marina Real en junio de 1722.",
+      "importancia": "En junio de 1722, el aparato militar de la Monarquía combina las dos Secretarías de Estado ejecutivas (Guerra con Claude Le Blanc y Marina con Morville), el mando técnico de Fortificaciones (Asfeld), los grandes cargos coroneles y de artillería, la administración de intendencia/colonias y el vasto escalafón de oficiales generales bajo la jurisdicción de honor del Tribunal de los Mariscales.",
+      "congreso": {
+        "titulo": "Hemiciclo 1 · Administración de Guerra, Marina y Ultramar",
+        "subtitulo": "Cuerpos administrativos de los despachos militares y marítimos (114 puestos esquemáticos · pulsa un sector para su ficha)",
+        "etiqueta_centro": "ADM. MILITAR",
+        "sectores": [
+          {
+            "id": "int-a",
+            "nombre": "Intendants d'armée",
+            "escanos": 12,
+            "etiqueta": "~12 intendentes",
+            "color": "#e6c267",
+            "gab_id": "gab-3",
+            "asiento_id": "e-int-armee"
+          },
+          {
+            "id": "comm-g",
+            "nombre": "Commissaires des guerres",
+            "escanos": 40,
+            "etiqueta": "~40 comisarios",
+            "color": "#5c9ce6",
+            "gab_id": "gab-3",
+            "asiento_id": "e-commissaires-guerres"
+          },
+          {
+            "id": "pc-g",
+            "nombre": "Premiers commis de la Guerre",
+            "escanos": 10,
+            "etiqueta": "Oficinas Guerra",
+            "color": "#c85268",
+            "gab_id": "gab-3",
+            "asiento_id": "e-commis-guerre"
+          },
+          {
+            "id": "pc-m",
+            "nombre": "Premiers commis de la Marine",
+            "escanos": 10,
+            "etiqueta": "Oficinas Marina",
+            "color": "#4fa8d5",
+            "gab_id": "gab-3",
+            "asiento_id": "e-commis-marine"
+          },
+          {
+            "id": "col",
+            "nombre": "Bureau des Colonies",
+            "escanos": 12,
+            "etiqueta": "Despacho Ultramar",
+            "color": "#76b888",
+            "gab_id": "gab-3",
+            "asiento_id": "e-bureau-colonies"
+          },
+          {
+            "id": "lev",
+            "nombre": "Consuls et Échelles du Levant",
+            "escanos": 30,
+            "etiqueta": "~30 consulados",
+            "color": "#d98245",
+            "gab_id": "gab-3",
+            "asiento_id": "e-consuls-levant"
+          }
+        ]
+      },
+      "congreso_2": {
+        "titulo": "Hemiciclo 2 · Oficiales Generales y Tribunal del Point d'honneur",
+        "subtitulo": "Escala 1:2 (185 puntos → ~370 oficiales generales en lista) con los 4 Mariscales del Point d'honneur en el podio central",
+        "etiqueta_centro": "ESCALA 1:2",
+        "centro_asiento": {
+          "gab_id": "gab-3",
+          "asiento_id": "e-point-honneur",
+          "titulo": "Tribunal del Point d'honneur",
+          "subtitulo": "4 Mariscales de Francia · Connétablie"
+        },
+        "sectores": [
+          {
+            "id": "ltg",
+            "nombre": "Tenientes Generales de los Ejércitos",
+            "escanos": 50,
+            "etiqueta": "~100 oficiales (1:2)",
+            "color": "#e6c267",
+            "gab_id": "gab-3",
+            "asiento_id": "e-tenientes-gen"
+          },
+          {
+            "id": "mdc",
+            "nombre": "Mariscales de Campo (Maréchaux de camp)",
+            "escanos": 60,
+            "etiqueta": "~120 oficiales (1:2)",
+            "color": "#5c9ce6",
+            "gab_id": "gab-3",
+            "asiento_id": "e-mariscales-campo"
+          },
+          {
+            "id": "bri",
+            "nombre": "Brigadieres de los Ejércitos",
+            "escanos": 75,
+            "etiqueta": "~150 oficiales (1:2)",
+            "color": "#c85268",
+            "gab_id": "gab-3",
+            "asiento_id": "e-brigadiers"
+          }
+        ]
+      },
       "asientos": [
         {
-          "id": "e-mariscales",
+          "id": "e-sec-guerra",
           "num": 1,
+          "nombre": "Secretario de Estado de la Guerra",
+          "nombre_fr": "Secrétaire d'État de la Guerre",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Administración de los ejércitos, plazas fuertes y departamento de provincias fronterizas.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p27",
+          "titular_nombre": "Claude Le Blanc",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p27",
+              "nombre": "Claude Le Blanc",
+              "nota": "Titular en junio de 1722",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/secretaire_de_la_guerre.svg",
+          "estado": "ejercicio",
+          "estado_txt": "En ejercicio desde 1718 · jun. 1722",
+          "oficio": "Una de las cuatro Secretarías de Estado ejecutivas. Administra ejércitos de campaña, reclutas, ascensos, fortificaciones, ordenanzas militares y provincias fronterizas.",
+          "poderes": [
+            "Refrendar despachos de oficiales generales, coroneles y gobernadores de plazas",
+            "Dirigir suministros, cuarteles de invierno, etapas y las oficinas de Guerra"
+          ],
+          "relevo": "Comisión revocable; Claude Le Blanc ejerce desde 1718 (será apartado en 1723 por el marqués de Breteuil)."
+        },
+        {
+          "id": "e-sec-marina",
+          "num": 2,
+          "nombre": "Secretario de Estado de la Marina",
+          "nombre_fr": "Secrétaire d'État de la Marine",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Armada real, galeras, arsenales, colonias, compañías marítimas y consulados.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-3f",
+          "enlace_mapa": null,
+          "titular_id": "p142",
+          "titular_nombre": "Charles-Jean-Baptiste Fleuriau de Morville",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p142",
+              "nombre": "Charles-Jean-Baptiste Fleuriau de Morville",
+              "nota": "Desde marzo de 1722",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/secretaire_de_la_marine.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Titular desde marzo de 1722",
+          "oficio": "Secretaría de Estado encargada de arsenales, flotas de Ponant y Levant, galeras, colonias ultramarinas y consulados marítimos.",
+          "poderes": [
+            "Administrar puertos de guerra (Brest, Tolón, Rochefort), escuadras y galeras",
+            "Supervisar el Bureau des Colonies, los consulados del Levante y las compañías marítimas"
+          ],
+          "relevo": "Comisión revocable; Morville asumirá además Exteriores en agosto de 1723."
+        },
+        {
+          "id": "e-fortificaciones",
+          "num": 3,
+          "nombre": "Comisariado de Fortificaciones e Ingenieros",
+          "nombre_fr": "Directeur des fortifications",
+          "naturaleza": "comision",
+          "plazas": "1 dirección técnica",
+          "resumen": "Supervisa planos, presupuestos y obras de ciudadelas fronterizas.",
+          "subgabinete_id": "gab-3b",
+          "enlace_gabinete_id": "gab-3b",
+          "enlace_mapa": null,
+          "titular_id": "p148",
+          "titular_nombre": "Claude François Bidal, marqués d'Asfeld",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p148",
+              "nombre": "Claude François Bidal, marqués d'Asfeld",
+              "nota": "Director General de Fortificaciones",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Director General · Ingenieros del Rey",
+          "oficio": "Dirección técnica de plazas fuertes, fronteras fortificadas y del cuerpo de Ingénieurs du Roi legado por Vauban.",
+          "poderes": [
+            "Dirigir obras de defensa, sitios y cuerpo de ingenieros militares",
+            "Coordinar con Guerra los presupuestos anuales de fortificaciones"
+          ],
+          "relevo": "Comisión técnica suprema (el marqués d'Asfeld conservará la dirección durante décadas)."
+        },
+        {
+          "id": "e-artilleria",
+          "num": 4,
+          "nombre": "Gran Maestre de la Artillería",
+          "nombre_fr": "Grand maître de l'artillerie",
+          "naturaleza": "gran_oficio",
+          "plazas": "1 Gran Oficio",
+          "resumen": "Mando autónomo de piezas de artillería, pólvoras, arsenales y trenes de asedio.",
+          "subgabinete_id": "gab-3b",
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p18",
+          "titular_nombre": "Luis Augusto de Borbón, Duque de Maine",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p18",
+              "nombre": "Luis Augusto de Borbón, Duque de Maine",
+              "nota": "Gran Maestre de la Artillería",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Gran Oficio · Duque de Maine"
+        },
+        {
+          "id": "e-col-infanteria",
+          "num": 5,
+          "nombre": "Coronel General de la Infantería",
+          "nombre_fr": "Colonel général de l'infanterie",
+          "naturaleza": "gran_oficio",
+          "plazas": "1 alto oficio (restablecido en 1721)",
+          "resumen": "Inspección y mando superior sobre los regimientos de infantería de línea.",
+          "subgabinete_id": "gab-3c",
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p06",
+          "titular_nombre": "Luis de Orleans, Duque de Chartres",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p06",
+              "nombre": "Luis de Orleans, Duque de Chartres",
+              "nota": "Coronel General de la Infantería (desde 1721)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Restablecido para Chartres (1721)"
+        },
+        {
+          "id": "e-col-caballeria",
+          "num": 6,
+          "nombre": "Coronel General de la Caballería Ligera",
+          "nombre_fr": "Colonel général de la cavalerie légère",
+          "naturaleza": "gran_oficio",
+          "plazas": "1 alto oficio",
+          "resumen": "Mando superior de los regimientos de caballería (coordina también el arma de dragones).",
+          "subgabinete_id": "gab-3d",
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p49",
+          "titular_nombre": "Conde de Évreux",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p49",
+              "nombre": "Conde de Évreux",
+              "nota": "Coronel General de la Caballería Ligera",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Conde de Évreux"
+        },
+        {
+          "id": "e-mariscales",
+          "num": 7,
           "nombre": "Colegio de Mariscales de Francia",
           "nombre_fr": "Maréchaux de France",
           "naturaleza": "gran_oficio",
           "plazas": "Cuerpo vitalicio supremo",
           "resumen": "Máxima dignidad militar vitalicia del Reino; mandan ejércitos en campaña y forman el tribunal del Point d'honneur.",
-          "subgabinete_id": "gab-3a",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p09",
@@ -3767,83 +4042,8 @@
           "escalafon": null
         },
         {
-          "id": "e-artilleria",
-          "num": 2,
-          "nombre": "Gran Maestre de la Artillería",
-          "nombre_fr": "Grand maître de l'artillerie",
-          "naturaleza": "gran_oficio",
-          "plazas": "1 Gran Oficio",
-          "resumen": "Mando autónomo de piezas de artillería, pólvoras, arsenales y trenes de asedio.",
-          "subgabinete_id": "gab-3b",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p18",
-          "titular_nombre": "Luis Augusto de Borbón, Duque de Maine",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p18",
-              "nombre": "Luis Augusto de Borbón, Duque de Maine",
-              "nota": "Gran Maestre de la Artillería",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "e-col-infanteria",
-          "num": 3,
-          "nombre": "Coronel General de la Infantería",
-          "nombre_fr": "Colonel général de l'infanterie",
-          "naturaleza": "gran_oficio",
-          "plazas": "1 alto oficio (restablecido en 1721)",
-          "resumen": "Inspección y mando superior sobre los regimientos de infantería de línea.",
-          "subgabinete_id": "gab-3c",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p06",
-          "titular_nombre": "Luis de Orleans, Duque de Chartres",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p06",
-              "nombre": "Luis de Orleans, Duque de Chartres",
-              "nota": "Coronel General de la Infantería (desde 1721)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "e-col-caballeria",
-          "num": 4,
-          "nombre": "Coronel General de la Caballería Ligera",
-          "nombre_fr": "Colonel général de la cavalerie légère",
-          "naturaleza": "gran_oficio",
-          "plazas": "1 alto oficio",
-          "resumen": "Mando superior de los regimientos de caballería (coordina también el arma de dragones).",
-          "subgabinete_id": "gab-3d",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p49",
-          "titular_nombre": "Conde de Évreux",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p49",
-              "nombre": "Conde de Évreux",
-              "nota": "Coronel General de la Caballería Ligera",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
           "id": "e-col-suizos",
-          "num": 5,
+          "num": 8,
           "nombre": "Coronel General de los Suizos y Grisones",
           "nombre_fr": "Colonel général des Suisses et Grisons",
           "naturaleza": "gran_oficio",
@@ -3868,14 +4068,14 @@
         },
         {
           "id": "e-plume-guerra",
-          "num": 6,
+          "num": 9,
           "nombre": "Administración y Orden Militar",
           "nombre_fr": "Intendance militaire et Maréchaussée",
           "naturaleza": "comision",
           "plazas": "3 cuerpos administrativos/policiales",
           "resumen": "Logística en campaña, revistas de tropa contra fraudes y policía rural de caminos.",
           "subgabinete_id": "gab-3e",
-          "enlace_gabinete_id": "gab-1d",
+          "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
           "titular_nombre": null,
@@ -3885,14 +4085,14 @@
         },
         {
           "id": "e-almirante",
-          "num": 7,
+          "num": 10,
           "nombre": "Almirante de Francia y General de las Galeras",
           "nombre_fr": "Amiral de France / Général des galères",
           "naturaleza": "gran_oficio",
           "plazas": "2 grandes dignidades navales",
           "resumen": "Autoridad suprema y derechos de almirantazgo sobre la Marina Real y las galeras del Mediterráneo.",
           "subgabinete_id": "gab-3f",
-          "enlace_gabinete_id": "gab-1e",
+          "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p20",
           "titular_nombre": "Luis Alejandro de Borbón, Conde de Toulouse",
@@ -3914,22 +4114,164 @@
             }
           ],
           "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-3a",
-      "codigo": "3.A",
-      "rama": "ejercito",
-      "nivel": 2,
-      "padre_id": "gab-3",
-      "nombre": "Mando de Campaña y Oficiales Generales",
-      "preside": "Colegio de Mariscales de Francia / Secretario de Guerra",
-      "nota": "Los grados de oficial general se conceden por comisión o patente real para dirigir grandes unidades.",
-      "asientos": [
+        },
         {
-          "id": "e3a-point-honneur",
-          "num": 1,
+          "id": "e-int-armee",
+          "num": 11,
+          "nombre": "Intendentes de Ejército",
+          "nombre_fr": "Intendants d'armée",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Comisarios en fronteras y campañas",
+          "plazas": "~12 comisiones territoriales y de campaña (probable)",
+          "resumen": "Comisarios reales adscritos a los ejércitos en campaña y provincias fronterizas para víveres, hospitales, pagas y disciplina.",
+          "oficio": "Representan la autoridad civil y financiera de la Secretaría de Guerra junto a los generales en jefe.",
+          "poderes": [
+            "Ordenar pagas, forrajes, hospitales militares y contribuciones en campaña",
+            "Ejercer policía militar y justicia sumaria sobre proveedores"
+          ],
+          "relevo": "Comisión extraída habitualmente del cuerpo de intendentes provinciales o maîtres des requêtes.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-3e",
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Intendentes de ejército y frontera",
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "~12 Intendants d'armée designados por campaña y frontera"
+        },
+        {
+          "id": "e-commissaires-guerres",
+          "num": 12,
+          "nombre": "Comisarios de Guerra",
+          "nombre_fr": "Commissaires des guerres",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "Revistas, cuarteles y alojamientos",
+          "plazas": "Cuerpo de Commissaires ordonnateurs y des guerres (~40 plazas esquemáticas)",
+          "resumen": "Pasan revista periódica a compañías y regimientos para verificar efectivos reales, pagas, armamento y etapas de marcha.",
+          "oficio": "Oficiales de pluma que impiden los 'passe-volants' (soldados fantasma) y controlan la administración en guarniciones y marchas.",
+          "poderes": [
+            "Pasar revista mensual a infantería y caballería antes de librar las pagas",
+            "Vigilar cuarteles, hospitales de plaza y suministros locales"
+          ],
+          "relevo": "Oficios venales agrupados bajo los Commissaires ordonnateurs.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-3e",
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Commissaires ordonnateurs et des guerres",
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Cuerpo de Commissaires des guerres en plazas y fronteras"
+        },
+        {
+          "id": "e-commis-guerre",
+          "num": 13,
+          "nombre": "Primeros Oficiales de Guerra",
+          "nombre_fr": "Premiers commis de la Guerre",
+          "naturaleza": "comision",
+          "plazas": "Jefes de despacho (movimientos, disciplina, pensiones)",
+          "resumen": "Preparan despachos de grados, rutas de marcha y presupuestos militares.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Premiers commis de la Guerra (movimientos, disciplina, pensiones)",
+          "estado": "ejercicio",
+          "estado_txt": "Oficinas de Guerra (movimientos y pensiones)",
+          "sello": "datos/sellos/secretaire_de_la_guerre.svg",
+          "oficio": "Jefes permanentes de las mesas técnicas de la Secretaría de Guerra: ordenanzas, reclutamiento, artillería, desertores y pensiones de los Inválidos.",
+          "poderes": [
+            "Mantener los registros de tropas y oficiales del Reino",
+            "Preparar el despacho diario de órdenes de marcha y comisiones"
+          ],
+          "relevo": "Carrera burocrática estable en las oficinas del ministerio."
+        },
+        {
+          "id": "e-commis-marine",
+          "num": 14,
+          "nombre": "Primeros Oficiales de Marina",
+          "nombre_fr": "Premiers commis de la Marine",
+          "naturaleza": "comision",
+          "plazas": "Jefes de oficina (Ponant, Levant, Fondos)",
+          "resumen": "Controlan suministros navales, matrículas de marineros y órdenes a puertos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Premiers commis de Marina (Ponant, Levant, Colonias, Fondos)",
+          "estado": "ejercicio",
+          "estado_txt": "Ponant, Levant, Colonias y Fondos",
+          "sello": "datos/sellos/secretaire_de_la_marine.svg",
+          "oficio": "Primeros oficiales permanentes que dirigen las mesas de Ponant, Levant, Fondos, Inválidos de Marina y Clases de marinería.",
+          "poderes": [
+            "Preparar armamentos navales y cuentas de los arsenales reales",
+            "Coordinar la inscripción marítima (système des classes)"
+          ],
+          "relevo": "Carrera administrativa especializada dentro de la Secretaría de Marina."
+        },
+        {
+          "id": "e-bureau-colonies",
+          "num": 15,
+          "nombre": "Oficina de Colonias y Compañías",
+          "nombre_fr": "Bureau des Colonies",
+          "naturaleza": "comision",
+          "plazas": "Despacho ultramarino",
+          "resumen": "Correspondencia con gobernadores e intendentes de Nueva Francia, Antillas e Índico.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Despacho de Colonias (Nueva Francia, Antillas, Luisiana, Índico)",
+          "estado": "ejercicio",
+          "estado_txt": "Nueva Francia, Antillas, Luisiana e Índico",
+          "sello": "datos/sellos/secretaire_de_la_marine.svg",
+          "oficio": "Negociado central de la Marina para las posesiones ultramarinas, guarniciones coloniales, gobernadores e intendentes de América e Índico.",
+          "poderes": [
+            "Despachar instrucciones a gobernadores e intendentes coloniales",
+            "Coordinar envíos militares y comercio reservado con las compañías"
+          ],
+          "relevo": "Dirección técnica subordinada al Secretario de Estado de la Marina."
+        },
+        {
+          "id": "e-consuls-levant",
+          "num": 16,
+          "nombre": "Consulados de Levante y Poniente",
+          "nombre_fr": "Consuls et Échelles du Levant",
+          "naturaleza": "comision",
+          "plazas": "Red consular marítima",
+          "resumen": "Jurisdicción comercial y diplomática sobre las escalas mediterráneas y puertos atlánticos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Échelles du Levant y red consular marítima",
+          "estado": "ejercicio",
+          "estado_txt": "Échelles du Levant y red consular",
+          "sello": "datos/sellos/secretaire_de_la_marine.svg",
+          "oficio": "Consulados franceses en el Imperio otomano, Berbería y Mediterráneo, administrados por Marina con enlace comercial de Marsella.",
+          "poderes": [
+            "Ejercer jurisdicción consular sobre súbditos franceses en Levante",
+            "Vigilar sanidad marítima, comercio mediterráneo y avisos navales"
+          ],
+          "relevo": "Comisiones consulares nombradas por el Rey a propuesta de Marina y Cámara de Comercio de Marsella."
+        },
+        {
+          "id": "e-point-honneur",
+          "num": 17,
           "nombre": "Tribunal del Point d'honneur (Connétablie)",
           "nombre_fr": "Tribunal des Maréchaux de France",
           "naturaleza": "colegiado",
@@ -3971,11 +4313,19 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "4 Mariscales · Jurisdicción de honor",
+          "oficio": "Tribunal soberano de los Mariscales de Francia encargado de prevenir duelos, arbitrar agravios entre gentilhombres y velar por el código de honor nobiliario.",
+          "poderes": [
+            "Citar y arrestar preventivamente a nobles enfrentados por ofensas",
+            "Dictar reparaciones de honor inapelables en todo el Reino"
+          ],
+          "relevo": "Ejercido colegiadamente por el Colegio de Mariscales de Francia (sede en la Connétablie)."
         },
         {
-          "id": "e3a-tenientes-gen",
-          "num": 2,
+          "id": "e-tenientes-gen",
+          "num": 18,
           "nombre": "Tenientes Generales de los Ejércitos del Rey",
           "nombre_fr": "Lieutenants généraux des armées",
           "naturaleza": "empleo_militar",
@@ -3988,11 +4338,19 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Escalafón superior de oficiales generales (~100+ tenientes generales en lista)"
+          "escalafon": "Escalafón superior de oficiales generales (~100+ tenientes generales en lista)",
+          "estado": "ejercicio",
+          "estado_txt": "~100 oficiales en lista (escala 1:2)",
+          "oficio": "Máximo grado ordinario de mando en campaña por debajo de los Mariscales de Francia; mandan ejércitos secundarios o alas completas.",
+          "poderes": [
+            "Mandar divisiones, alas y sitios en campaña por orden de antigüedad",
+            "Ejercer tenencias generales de provincias o plazas mayores"
+          ],
+          "relevo": "Promoción por antigüedad y servicio en el cuadro de oficiales generales (tableau)."
         },
         {
-          "id": "e3a-mariscales-campo",
-          "num": 3,
+          "id": "e-mariscales-campo",
+          "num": 19,
           "nombre": "Mariscales de Campo",
           "nombre_fr": "Maréchaux de camp",
           "naturaleza": "empleo_militar",
@@ -4005,11 +4363,19 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Escalafón intermedio de oficiales generales (Maréchaux de camp)"
+          "escalafon": "Escalafón intermedio de oficiales generales (Maréchaux de camp)",
+          "estado": "ejercicio",
+          "estado_txt": "~120 oficiales en lista (escala 1:2)",
+          "oficio": "Grado intermedio entre Brigadier y Teniente General; primer rango considerado propiamente oficial general del Ejército.",
+          "poderes": [
+            "Mandar brigadas combinadas, puestos avanzados y reconocimientos de plaza",
+            "Ascender por antigüedad en promociones generales a Teniente General"
+          ],
+          "relevo": "Promoción real desde el grado de Brigadier."
         },
         {
-          "id": "e3a-brigadiers",
-          "num": 4,
+          "id": "e-brigadiers",
+          "num": 20,
           "nombre": "Brigadieres de los Ejércitos",
           "nombre_fr": "Brigadiers des armées",
           "naturaleza": "empleo_militar",
@@ -4022,7 +4388,14 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Brigadieres de Infantería, Caballería y Dragones"
+          "escalafon": "Brigadieres de Infantería, Caballería y Dragones",
+          "estado": "ejercicio",
+          "estado_txt": "~150 oficiales en lista (escala 1:2)",
+          "oficio": "Escalón de entrada al mando superior creado por Luis XIV para coroneles veteranos al mando táctico de una brigada de regimientos.",
+          "poderes": [
+            "Mandar una brigada de dos o más regimientos en batalla o acantonamiento"
+          ],
+          "relevo": "Promoción por antigüedad y mérito entre los Mestres de camp y coroneles."
         }
       ]
     },

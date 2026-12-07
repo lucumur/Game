@@ -316,8 +316,8 @@ function gabCongresoEl(cong){
 
   const sectores=cong.sectores;
   const total=sectores.reduce((s,x)=>s+(x.escanos||0),0);
-  const radii=total>125?[106,136,166,196,226,256]:[122,156,190,224,258];
-  const dotR=total>125?"5.8":"7.2";
+  const radii=total>155?[116,139,162,185,208,231,254]:total>125?[106,136,166,196,226,256]:[122,156,190,224,258];
+  const dotR=total>155?"4.8":total>125?"5.8":"7.2";
   const sumR=radii.reduce((s,r)=>s+r,0);
   const counts=radii.map(r=>Math.max(1,Math.round((r/sumR)*total)));
   let diff=total-counts.reduce((s,n)=>s+n,0);
@@ -371,31 +371,54 @@ function gabCongresoEl(cong){
     svg.appendChild(g);
   });
 
-  const pod=document.createElementNS(NS,"path");
-  pod.setAttribute("d","M 250 304 A 70 70 0 0 1 390 304 Z");
-  pod.setAttribute("fill","rgba(219,182,94,0.14)");
-  pod.setAttribute("stroke","rgba(219,182,94,0.55)");
-  pod.setAttribute("stroke-width","1.4");
-  svg.appendChild(pod);
+  const ca=cong.centro_asiento;
+  const caA=ca?GAB_BY_ID[ca.gab_id]?.asientos?.find(a=>a.id===ca.asiento_id):null;
+  let centroEl=null;
+  if(ca&&caA){
+    const caTits=Array.isArray(caA.titulares)?caA.titulares.slice(0,4):[];
+    const avRow=el("div",{class:"gab-cong-centro-avs"+(caTits.length===1?" unico":"")},...caTits.map(t=>{
+      const L=t?.id&&typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===t.id||c.escritorio_id===t.id):null;
+      const src=typeof RETR!=="undefined"&&(L?.id||t?.id)?RETR[L?.id||t?.id]:null;
+      return el("span",{class:"gab-cong-centro-av",title:t.nombre},
+        src?el("img",{class:"pt",src,alt:t.nombre}):(typeof bust==="function"?bust():"")
+      );
+    }));
+    centroEl=el("button",{
+      type:"button",
+      class:"gab-cong-centro",
+      onclick:()=>openFichaAsiento(ca.gab_id,ca.asiento_id)
+    },
+      avRow,
+      el("strong",{class:"gab-cong-centro-tit"},ca.titulo||caA.nombre),
+      el("span",{class:"gab-cong-centro-sub"},ca.subtitulo||`${caTits.length} asientos · pulsa para ficha`)
+    );
+  } else {
+    const pod=document.createElementNS(NS,"path");
+    pod.setAttribute("d","M 250 304 A 70 70 0 0 1 390 304 Z");
+    pod.setAttribute("fill","rgba(219,182,94,0.14)");
+    pod.setAttribute("stroke","rgba(219,182,94,0.55)");
+    pod.setAttribute("stroke-width","1.4");
+    svg.appendChild(pod);
 
-  const podNum=document.createElementNS(NS,"text");
-  podNum.setAttribute("x","320");
-  podNum.setAttribute("y","279");
-  podNum.setAttribute("text-anchor","middle");
-  podNum.setAttribute("fill","#dbb65e");
-  podNum.setAttribute("font-size","18");
-  podNum.setAttribute("font-weight","600");
-  podNum.textContent=String(total);
-  svg.appendChild(podNum);
+    const podNum=document.createElementNS(NS,"text");
+    podNum.setAttribute("x","320");
+    podNum.setAttribute("y","279");
+    podNum.setAttribute("text-anchor","middle");
+    podNum.setAttribute("fill","#dbb65e");
+    podNum.setAttribute("font-size","18");
+    podNum.setAttribute("font-weight","600");
+    podNum.textContent=String(total);
+    svg.appendChild(podNum);
 
-  const podLbl=document.createElementNS(NS,"text");
-  podLbl.setAttribute("x","320");
-  podLbl.setAttribute("y","295");
-  podLbl.setAttribute("text-anchor","middle");
-  podLbl.setAttribute("fill","#b4bcd0");
-  podLbl.setAttribute("font-size","10");
-  podLbl.textContent=cong.etiqueta_centro||"ESCAÑOS FISCALES";
-  svg.appendChild(podLbl);
+    const podLbl=document.createElementNS(NS,"text");
+    podLbl.setAttribute("x","320");
+    podLbl.setAttribute("y","295");
+    podLbl.setAttribute("text-anchor","middle");
+    podLbl.setAttribute("fill","#b4bcd0");
+    podLbl.setAttribute("font-size","10");
+    podLbl.textContent=cong.etiqueta_centro||"ESCAÑOS FISCALES";
+    svg.appendChild(podLbl);
+  }
 
   const leyenda=el("div",{class:"gab-cong-legend"},
     ...sectores.map(sec=>{
@@ -424,7 +447,7 @@ function gabCongresoEl(cong){
       el("span",{class:"label"},cong.titulo||"Cuerpo de Recaudación y Gran Finanza"),
       cong.subtitulo?el("span",{class:"note"},cong.subtitulo):null
     ),
-    svg,
+    el("div",{class:"gab-cong-stage"+(centroEl?" con-centro":"")},svg,centroEl),
     leyenda,
     banca
   );
@@ -577,10 +600,199 @@ function gabMesaExteriorEl(sec){
   );
 }
 
-const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-finanzas","gab-exterior"]);
+function gabMesaEjercitoEl(sec){
+  if(!sec||sec.id!=="gab-3"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
+
+  const top=[mk("e-sec-guerra","top-1",true),mk("e-sec-marina","top-2",true)].filter(Boolean);
+  const izq=[mk("e-fortificaciones","izq-1"),mk("e-artilleria","izq-2")].filter(Boolean);
+  const der=[mk("e-col-infanteria","der-1"),mk("e-col-caballeria","der-2")].filter(Boolean);
+  const extras=["e-mariscales","e-col-suizos","e-plume-guerra","e-almirante"]
+    .map(id=>byId[id]).filter(Boolean).map(a=>tarjetaAsientoEl(sec,a));
+
+  return el("div",{class:"gab-mesa-block gab-mesa-ej-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-ej","aria-label":"Mesa Principal del Alto Mando de Ejército y Marina (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Alto Mando de Armas y Marina · Versalles, 1722"),
+        el("span",{class:"note"},"Pulsa cualquier silla o sector de los hemiciclos para abrir su ficha completa")
+      ),
+      el("div",{class:"gab-ej-stage"},
+        el("div",{class:"gab-ej-top"},...top),
+        el("div",{class:"gab-ej-col-izq"},...izq),
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-ej","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚔"),
+            el("strong",{class:"gab-mesa-tit"},"Armées & Marine"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Mando Militar · 1722")
+          )
+        ),
+        el("div",{class:"gab-ej-col-der"},...der)
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null,
+    gabCongresoEl(sec.congreso),
+    gabCongresoEl(sec.congreso_2),
+    extras.length?el("div",{class:"gab-ej-extras"},
+      el("span",{class:"label"},"Colegio de Mariscales, Suizos, Almirantazgo y subgabinetes de armas"),
+      el("div",{class:"gab-grid"},...extras)
+    ):null
+  );
+}
+
+function gabMesaJusticiaEl(sec){
+  if(!sec||sec.id!=="gab-2"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
+
+  const top=[mk("j-parlamento-paris","top-1",true),mk("j-grand-conseil","top-2")].filter(Boolean);
+  const izq=[mk("j-parlamentos-prov","izq-1"),mk("j-chambre-comptes","izq-2")].filter(Boolean);
+  const der=[mk("j-aides-monnaies","der-1"),mk("j-chatelet-ordinaria","der-2")].filter(Boolean);
+
+  return el("div",{class:"gab-mesa-block gab-mesa-jus-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa de la Cúspide Judicial del Reino (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Cours souveraines & Justice du Royaume · 1722"),
+        el("span",{class:"note"},"Pulsa cualquier corte o tribunal para abrir su ficha completa")
+      ),
+      el("div",{class:"gab-ej-stage"},
+        el("div",{class:"gab-ej-top"},...top),
+        el("div",{class:"gab-ej-col-izq"},...izq),
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚖"),
+            el("strong",{class:"gab-mesa-tit"},"Cúspide Judicial"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Justicia del Reino · 1722")
+          )
+        ),
+        el("div",{class:"gab-ej-col-der"},...der)
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
+  );
+}
+
+function gabMesaParlamentoParisEl(sec){
+  if(!sec||sec.id!=="gab-2a"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
+
+  const cab=mk("j2a-premier-pres","cabecera",true);
+  const izq=mk("j2a-mortier","izq");
+  const der=mk("j2a-gens-du-roi","der");
+  const base=mk("j2a-greffiers","base");
+  const salIds=Array.isArray(sec.salones)?sec.salones:["j2a1-grand-chambre","j2a1-enquetes","j2a1-requetes","j2a1-tournelle"];
+  const salones=salIds.map(id=>byId[id]).filter(Boolean);
+
+  return el("div",{class:"gab-mesa-block gab-mesa-parl-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa Directiva del Parlamento de París (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Parlement de Paris · Mesa Directiva, Palais de la Cité (1722)"),
+        el("span",{class:"note"},"Pulsa cualquier silla o sala del Palacio para abrir su ficha completa")
+      ),
+      el("div",{class:"gab-parl-stage"},
+        cab,
+        izq,
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚖"),
+            el("strong",{class:"gab-mesa-tit"},"Parlement de Paris"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Palais de la Cité · 1722")
+          )
+        ),
+        der,
+        base
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null,
+    salones.length?el("div",{class:"gab-salones-wrap","aria-label":"Plano arquitectónico de las Salas del Parlamento de París"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Plano Arquitectónico · Salas del Palais de la Cité"),
+        el("span",{class:"note"},"Grand'Chambre arriba · Cámaras de Encuestas, Súplicas y Tournelle abajo")
+      ),
+      el("div",{class:"gab-salones-plan"},
+        ...salones.map(s=>el("button",{
+          type:"button",
+          class:"gab-salon"+(s.id==="j2a1-grand-chambre"?" grand-chambre":""),
+          onclick:()=>openFichaAsiento(sec.id,s.id)
+        },
+          el("div",{class:"gab-salon-top"},
+            el("span",{class:"gab-salon-meta"},s.sala_meta||"Cámara del Parlamento"),
+            s.estado_txt?el("span",{class:"gab-estado","data-estado":s.estado||"ejercicio"},s.estado_txt):null
+          ),
+          el("strong",{class:"gab-salon-tit"},s.nombre),
+          s.nombre_fr?el("span",{class:"gab-silla-fr"},s.nombre_fr):null,
+          s.resumen?el("p",{class:"gab-salon-desc"},s.resumen):null
+        ))
+      )
+    ):null
+  );
+}
+
+function gabMesaParlamentosProvEl(sec){
+  if(!sec||sec.id!=="gab-2b"||!Array.isArray(sec.asientos))return null;
+  const half=Math.ceil(sec.asientos.length/2);
+  const izq=sec.asientos.slice(0,half).map((a,i)=>gabSillaMesaEl(sec.id,a,{pos:"izq-"+(i+1)}));
+  const der=sec.asientos.slice(half).map((a,i)=>gabSillaMesaEl(sec.id,a,{pos:"der-"+(i+1)}));
+
+  return el("div",{class:"gab-mesa-block gab-mesa-prov-parl-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa de los 14 Parlamentos Provinciales y Consejos Soberanos (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Parlements provinciaux & Conseils souverains · 14 Cortes (1722)"),
+        el("span",{class:"note"},"Pulsa cualquier parlamento para abrir la ficha de su corte y Primer Presidente")
+      ),
+      el("div",{class:"gab-prov-parl-stage"},
+        el("div",{class:"gab-prov-parl-col-izq"},...izq),
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚖"),
+            el("strong",{class:"gab-mesa-tit"},"14 Cortes Soberanas"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Parlamentos Provinciales · 1722")
+          )
+        ),
+        el("div",{class:"gab-prov-parl-col-der"},...der)
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
+  );
+}
+
+function gabPoliciaParisEl(sec){
+  if(!sec||sec.id!=="gab-1h"||!sec.congreso)return null;
+  return el("div",{class:"gab-mesa-block gab-mesa-pol-block"},
+    gabCongresoEl(sec.congreso),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
+  );
+}
+
+const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h"]);
 
 function gabMesaVisualEl(sec){
-  return gabMesaConsejoEl(sec)||gabMesaRegenciaEl(sec)||gabMesaCancilleriaEl(sec)||gabMesaFinanzasEl(sec)||gabMesaExteriorEl(sec);
+  return gabMesaConsejoEl(sec)
+    ||gabMesaRegenciaEl(sec)
+    ||gabMesaCancilleriaEl(sec)
+    ||gabMesaFinanzasEl(sec)
+    ||gabMesaExteriorEl(sec)
+    ||gabMesaEjercitoEl(sec)
+    ||gabMesaJusticiaEl(sec)
+    ||gabMesaParlamentoParisEl(sec)
+    ||gabMesaParlamentosProvEl(sec)
+    ||gabPoliciaParisEl(sec);
 }
 
 function cabeceraGabineteEl(gab,padre,conSubir=true){
