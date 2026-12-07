@@ -173,18 +173,31 @@ function drawIndiceRama(rama,gabActualId){
   const wrap=$("#gab-indice"); if(!wrap)return;
   wrap.innerHTML="";
   const gabsRama=(GAB_DATA?.gabinetes||[]).filter(g=>g.rama===rama.id);
-  const det=el("details",{class:"leyenda-pleb gab-indice"},
-    el("summary",{},`Índice completo de ${rama.nombre} `,el("span",{},`(${gabsRama.length} gabinetes · salto rápido)`)),
-    el("div",{class:"gab-indice-list"},
-      ...gabsRama.map(g=>{
-        const act=g.id===gabActualId;
-        return el("button",{type:"button",class:"gab-idx-btn"+(act?" cur":""),"data-nivel":String(g.nivel),onclick:()=>abrirGabinete(g.id)},
-          el("span",{class:"gab-idx-cod"},g.codigo),
-          el("span",{class:"gab-idx-nom"},g.nombre),
-          el("span",{class:"note"},`${(g.asientos||[]).length} asientos`)
-        );
-      })
-    )
+  const byIdRama=new Set(gabsRama.map(g=>g.id));
+  const hijosPorPadre=Object.create(null);
+  const raices=[];
+  gabsRama.forEach(g=>{
+    if(g.padre_id&&byIdRama.has(g.padre_id)){
+      (hijosPorPadre[g.padre_id] ||= []).push(g);
+    }else{
+      raices.push(g);
+    }
+  });
+  const renderNodo=g=>{
+    const act=g.id===gabActualId;
+    const hijos=hijosPorPadre[g.id]||[];
+    return el("li",{class:"gab-org-item","data-nivel":String(g.nivel||1)},
+      el("button",{type:"button",class:"gab-org-node"+(act?" cur":""),"aria-current":act?"location":null,onclick:()=>abrirGabinete(g.id)},
+        el("span",{class:"gab-org-cod"},g.codigo),
+        el("span",{class:"gab-org-nom"},g.nombre),
+        el("span",{class:"gab-org-cnt"},`${(g.asientos||[]).length}`)
+      ),
+      hijos.length?el("ul",{class:"gab-org-children"},...hijos.map(renderNodo)):null
+    );
+  };
+  const det=el("details",{class:"leyenda-pleb gab-indice gab-org"},
+    el("summary",{},`Mini-organigrama de ${rama.nombre} `,el("span",{},`(${gabsRama.length} gabinetes · clic para desplegar)`)),
+    el("ul",{class:"gab-org-tree"},...raices.map(renderNodo))
   );
   wrap.append(det);
 }
@@ -200,6 +213,73 @@ function gabTimelineEl(hitos){
         el("strong",{class:"gab-tl-tit"},h.titulo),
         h.detalle?el("p",{class:"note"},h.detalle):null
       ))
+    )
+  );
+}
+
+function gabMesaConsejoEl(sec){
+  if(!sec||sec.id!=="gab-1"||!Array.isArray(sec.asientos)||sec.asientos.length<5)return null;
+  const posDe={
+    "c-rey":"cabecera",
+    "c-regente":"izq-sup",
+    "c-primer-ministro":"der-sup",
+    "c-guardasellos":"izq-inf",
+    "c-canciller":"der-inf"
+  };
+  const fallbackPos=["cabecera","izq-sup","der-sup","izq-inf","der-inf"];
+  const ordenPos={"cabecera":0,"izq-sup":1,"der-sup":2,"izq-inf":3,"der-inf":4};
+  const sillas=sec.asientos.map((a,idx)=>{
+    const pos=posDe[a.id]||fallbackPos[idx]||"der-inf";
+    const tit=Array.isArray(a.titulares)&&a.titulares.length?a.titulares[0]:null;
+    const tid=tit?.id||a.titular_id||null;
+    const tnom=tit?.nombre||a.titular_nombre||"Vacante en jun. 1722";
+    const L=tid&&typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===tid||c.escritorio_id===tid):null;
+    const src=typeof RETR!=="undefined"&&(L?.id||tid)?RETR[L?.id||tid]:null;
+    const av=el("span",{class:"gab-silla-av"},
+      src?el("img",{class:"pt",src,alt:"Retrato de "+tnom}):(typeof bust==="function"?bust():"")
+    );
+    return {
+      pos,
+      node:el("button",{
+        type:"button",
+        class:"gab-silla",
+        "data-pos":pos,
+        "data-estado":a.estado||"",
+        "data-nat":a.naturaleza||"",
+        "aria-label":`${a.nombre} (${tnom})`,
+        onclick:()=>openFichaAsiento(sec.id,a.id)
+      },
+        el("div",{class:"gab-silla-media"},
+          av,
+          el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
+        ),
+        el("div",{class:"gab-silla-info"},
+          el("div",{class:"gab-silla-top"},
+            el("span",{class:"gab-silla-num"},"#"+a.num),
+            el("strong",{class:"gab-silla-nom"},a.nombre)
+          ),
+          a.nombre_fr?el("span",{class:"gab-silla-fr"},a.nombre_fr):null,
+          el("span",{class:"gab-silla-tit"},tnom),
+          a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null
+        )
+      )
+    };
+  }).sort((x,y)=>(ordenPos[x.pos]??9)-(ordenPos[y.pos]??9)).map(x=>x.node);
+
+  return el("div",{class:"gab-mesa-wrap","aria-label":"Mesa del Conseil d'en haut (1722)"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Cabinet du Conseil · Versalles, 1722"),
+      el("span",{class:"note"},"Pulsa cualquier asiento para abrir su ficha completa")
+    ),
+    el("div",{class:"gab-mesa-stage"},
+      el("div",{class:"gab-mesa-tapis","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"⚜"),
+          el("strong",{class:"gab-mesa-tit"},"Conseil d'en haut"),
+          el("span",{class:"gab-mesa-sub"},"Mesa del Consejo · 1722")
+        )
+      ),
+      ...sillas
     )
   );
 }
@@ -333,6 +413,7 @@ function drawGabinete(){
       seats.append(
         el("section",{class:"gab-sec"},
           el("div",{class:"gab-head"},cabeceraGabineteEl(sec,null,false)),
+          gabMesaConsejoEl(sec),
           grid,
           gabTimelineEl(sec.hitos)
         )
@@ -345,9 +426,13 @@ function drawGabinete(){
   /* 3. Cabecera del gabinete abierto + rejilla única */
   const padre=gab.padre_id?GAB_BY_ID[gab.padre_id]:null;
   if(head)head.append(cabeceraGabineteEl(gab,padre,true));
+  const mesa=gabMesaConsejoEl(gab);
+  if(mesa)seats.append(mesa);
   const grid=el("div",{class:"gab-grid"+((gab.asientos||[]).length===5?" gab-grid-5":"")});
   (gab.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(gab,a)));
-  seats.append(grid,gabTimelineEl(gab.hitos));
+  seats.append(grid);
+  const tl=gabTimelineEl(gab.hitos);
+  if(tl)seats.append(tl);
 
   /* 4. Índice plegable de la rama */
   drawIndiceRama(rama,gab.id);
