@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <radialGradient id="sifn-wax" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#2D558E" />
+      <stop offset="55%" stop-color="#1B365D" />
+      <stop offset="100%" stop-color="#0D1B30" />
+    </radialGradient>
+    <linearGradient id="sifn-field" x1="20%" y1="15%" x2="85%" y2="88%">
+      <stop offset="0%" stop-color="#0F1F38" />
+      <stop offset="100%" stop-color="#122542" />
+    </linearGradient>
+    <linearGradient id="sifn-fig" x1="25%" y1="15%" x2="80%" y2="88%">
+      <stop offset="0%" stop-color="#F7D78B" />
+      <stop offset="52%" stop-color="#E6B85C" />
+      <stop offset="100%" stop-color="#9C7221" />
+    </linearGradient>
+    <filter id="sifn-drop" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#0A0807" flood-opacity="0.34" />
+    </filter>
+    <filter id="sifn-relief" x="-10%" y="-10%" width="120%" height="124%">
+      <feDropShadow dx="0.8" dy="1.3" stdDeviation="0.85" flood-color="#090706" flood-opacity="0.52" />
+    </filter>
+  </defs>
+  <g filter="url(#sifn-drop)">
+    <path d="M60 4.5
+             C73 4.2, 85 8.8, 94.5 16.5
+             C104.2 24.5, 111.5 35.8, 114.2 48.5
+             C116.8 60.8, 114.5 74.2, 108.2 85.5
+             C101.8 97.2, 91.2 106.5, 78.8 111.2
+             C66.2 115.8, 52.2 115.8, 39.8 111.2
+             C27.2 106.5, 16.8 97.2, 10.5 85.2
+             C4.2 73.5, 2.8 59.5, 5.8 46.8
+             C8.8 34.2, 16.2 22.8, 26.5 15.2
+             C36.2 8.2, 47.8 4.8, 60 4.5 Z"
+          fill="url(#sifn-wax)" />
+    <path d="M60 7.2
+             C72.2 7, 83.8 11.2, 92.8 18.6
+             C102 26.2, 108.8 37, 111.4 49
+             C113.8 60.6, 111.6 73.2, 105.6 84
+             C99.5 95, 89.4 103.8, 77.6 108.2
+             C65.6 112.6, 52.4 112.6, 40.6 108.2
+             C28.8 103.8, 18.8 95, 12.8 83.6
+             C6.8 72.5, 5.5 59.2, 8.4 47.2
+             C11.2 35.2, 18.2 24.4, 28 17.2
+             C37.2 10.6, 48.2 7.4, 60 7.2 Z"
+          stroke="#2D558E" stroke-width="1.35" stroke-opacity="0.72" />
+    <circle cx="60" cy="60" r="44.5" fill="#081120" />
+    <circle cx="60" cy="60" r="42.8" fill="url(#sifn-field)" stroke="#2D558E" stroke-width="0.9" stroke-opacity="0.55" />
+    <circle cx="60" cy="60" r="39.2" stroke="url(#sifn-fig)" stroke-width="1.7" stroke-dasharray="1.35 2.75" stroke-linecap="round" />
+    <circle cx="60" cy="60" r="36.4" stroke="url(#sifn-fig)" stroke-width="0.65" stroke-opacity="0.7" />
+  </g>
+
+  <g filter="url(#sifn-relief)" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(60, 32)">
+      <path d="M0 -8.5 C-2 -4.5, -2 -0.5, 0 2.5 C2 -0.5, 2 -4.5, 0 -8.5 Z"
+            fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+      <path d="M-0.6 1.8 C-3.5 -1.3, -7 -1.3, -7.3 1.8 C-7.5 4.2, -4.8 5, -2.6 3.7 Z"
+            fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.65" />
+      <path d="M0.6 1.8 C3.5 -1.3, 7 -1.3, 7.3 1.8 C7.5 4.2, 4.8 5, 2.6 3.7 Z"
+            fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.65" />
+      <rect x="-4.5" y="2.2" width="9" height="2" rx="0.8"
+            fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+    </g>
+
+    <path d="M47 75 L73 75 L70 71.5 L50 71.5 Z"
+          fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+    <rect x="58.2" y="36.2" width="3.6" height="35.3" rx="1"
+          fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+
+    <rect x="34" y="42" width="52" height="3.2" rx="1.2"
+          fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+    <circle cx="60" cy="43.6" r="2.6"
+            fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.7" />
+
+    <line x1="36.5" y1="45.2" x2="30.5" y2="62.5" stroke="url(#sifn-fig)" stroke-width="1.25" />
+    <line x1="36.5" y1="45.2" x2="42.5" y2="62.5" stroke="url(#sifn-fig)" stroke-width="1.25" />
+    <path d="M29 62.5 C31.5 67.5, 41.5 67.5, 44 62.5 Z"
+          fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+
+    <line x1="83.5" y1="45.2" x2="77.5" y2="62.5" stroke="url(#sifn-fig)" stroke-width="1.25" />
+    <line x1="83.5" y1="45.2" x2="89.5" y2="62.5" stroke="url(#sifn-fig)" stroke-width="1.25" />
+    <path d="M76 62.5 C78.5 67.5, 88.5 67.5, 91 62.5 Z"
+          fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+
+    <g transform="translate(60, 82.5)">
+      <circle cx="-11" cy="0" r="4.3" fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+      <circle cx="-11" cy="0" r="2.4" stroke="#805A14" stroke-width="0.65" />
+
+      <circle cx="0" cy="0" r="4.3" fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+      <circle cx="0" cy="0" r="2.4" stroke="#805A14" stroke-width="0.65" />
+
+      <circle cx="11" cy="0" r="4.3" fill="url(#sifn-fig)" stroke="#735112" stroke-width="0.6" />
+      <circle cx="11" cy="0" r="2.4" stroke="#805A14" stroke-width="0.65" />
+    </g>
+  </g>
+</svg>

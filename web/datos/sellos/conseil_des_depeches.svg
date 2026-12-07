@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <linearGradient id="scdp-rim" x1="18%" y1="12%" x2="84%" y2="88%">
+      <stop offset="0%" stop-color="#2F7E53" />
+      <stop offset="50%" stop-color="#1D5B3A" />
+      <stop offset="100%" stop-color="#0D2E1C" />
+    </linearGradient>
+    <linearGradient id="scdp-field" x1="22%" y1="16%" x2="78%" y2="86%">
+      <stop offset="0%" stop-color="#103421" />
+      <stop offset="100%" stop-color="#123B25" />
+    </linearGradient>
+    <linearGradient id="scdp-fig" x1="20%" y1="12%" x2="80%" y2="88%">
+      <stop offset="0%" stop-color="#F7D78B" />
+      <stop offset="52%" stop-color="#E6B85C" />
+      <stop offset="100%" stop-color="#9C7221" />
+    </linearGradient>
+    <filter id="scdp-relief" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0.6" dy="1.1" stdDeviation="0.7" flood-color="#081D12" flood-opacity="0.75" />
+    </filter>
+  </defs>
+  <!-- Sello circular de lacre orgánico sobre lienzo 100% transparente -->
+  <path d="M60 6.5
+           C72.2 6.3, 84.1 10.4, 93.8 17.5
+           C103.2 24.4, 110.8 35.3, 113.0 47.0
+           C115.1 58.2, 113.8 70.6, 108.5 81.1
+           C103.2 91.5, 94.3 100.7, 83.8 106.2
+           C73.4 111.7, 60.8 114.2, 49.2 112.6
+           C37.6 111.0, 26.2 105.7, 18.1 97.3
+           C10.1 89.0, 6.4 76.9, 6.1 65.2
+           C5.8 53.2, 8.8 40.7, 15.5 30.6
+           C22.1 20.6, 32.5 12.8, 43.9 9.2
+           C49.1 7.5, 54.6 6.6, 60 6.5 Z"
+        fill="url(#scdp-rim)" stroke="#0D2E1C" stroke-width="0.9" />
+  <path d="M21 31 C29.5 18, 44.5 11, 61 10.7 C71.5 10.5, 81.5 13.6, 89.5 19.2"
+        stroke="#2F7E53" stroke-width="1.3" stroke-linecap="round" opacity="0.85" />
+
+  <!-- Campo hundido -->
+  <circle cx="60" cy="60" r="43.5" fill="url(#scdp-field)" stroke="#081D12" stroke-width="1.4" />
+  <circle cx="60" cy="60" r="42.2" stroke="#2F7E53" stroke-width="0.6" opacity="0.55" />
+
+  <!-- Anillo interior punteado (grènetis) -->
+  <g fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.45">
+    <circle cx="98.5" cy="60.0" r="1.25" /><circle cx="97.8" cy="67.5" r="1.25" /><circle cx="95.6" cy="74.7" r="1.25" /><circle cx="92.0" cy="81.4" r="1.25" /><circle cx="87.2" cy="87.2" r="1.25" /><circle cx="81.4" cy="92.0" r="1.25" /><circle cx="74.7" cy="95.6" r="1.25" /><circle cx="67.5" cy="97.8" r="1.25" /><circle cx="60.0" cy="98.5" r="1.25" /><circle cx="52.5" cy="97.8" r="1.25" /><circle cx="45.3" cy="95.6" r="1.25" /><circle cx="38.6" cy="92.0" r="1.25" /><circle cx="32.8" cy="87.2" r="1.25" /><circle cx="28.0" cy="81.4" r="1.25" /><circle cx="24.4" cy="74.7" r="1.25" /><circle cx="22.2" cy="67.5" r="1.25" /><circle cx="21.5" cy="60.0" r="1.25" /><circle cx="22.2" cy="52.5" r="1.25" /><circle cx="24.4" cy="45.3" r="1.25" /><circle cx="28.0" cy="38.6" r="1.25" /><circle cx="32.8" cy="32.8" r="1.25" /><circle cx="38.6" cy="28.0" r="1.25" /><circle cx="45.3" cy="24.4" r="1.25" /><circle cx="52.5" cy="22.2" r="1.25" /><circle cx="60.0" cy="21.5" r="1.25" /><circle cx="67.5" cy="22.2" r="1.25" /><circle cx="74.7" cy="24.4" r="1.25" /><circle cx="81.4" cy="28.0" r="1.25" /><circle cx="87.2" cy="32.8" r="1.25" /><circle cx="92.0" cy="38.6" r="1.25" /><circle cx="95.6" cy="45.3" r="1.25" /><circle cx="97.8" cy="52.5" r="1.25" />
+  </g>
+  <circle cx="60" cy="60" r="35.2" stroke="#081D12" stroke-width="0.9" />
+  <circle cx="60" cy="60" r="34.4" stroke="#2F7E53" stroke-width="0.5" opacity="0.45" />
+
+  <g filter="url(#scdp-relief)" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(60, 42)">
+      <path d="M-8 -4 C-3 -10, 3 -10, 8 -4" stroke="url(#scdp-fig)" stroke-width="1.3" />
+      <circle cx="0" cy="-8.5" r="1.6" fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.6" />
+      <circle cx="0" cy="1" r="6.8" stroke="#9C7221" stroke-width="3.2" />
+      <circle cx="0" cy="1" r="6.8" stroke="url(#scdp-fig)" stroke-width="2.0" />
+      <path d="M-6.8 1 L-16.5 1 L-18 -1 L-18 3 L-16.5 1"
+            fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.7" />
+      <path d="M6.8 1 L15.5 1 L19 -3.2 L19 5.2 L15.5 1 Z"
+            fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.75" />
+    </g>
+
+    <g transform="translate(60, 68)">
+      <rect x="-21" y="-12" width="42" height="24" rx="2.4"
+            fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.75" />
+      <path d="M-20.5 -11.5 L0 2.5 L20.5 -11.5 Z"
+            fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.75" />
+      <rect x="-13" y="-12.2" width="3.4" height="24.4" rx="0.8"
+            fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.7" />
+      <rect x="9.6" y="-12.2" width="3.4" height="24.4" rx="0.8"
+            fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.7" />
+      <circle cx="0" cy="3" r="3.4" fill="url(#scdp-fig)" stroke="#9C7221" stroke-width="0.75" />
+      <path d="M-1.5 6 L-3.8 10.5 M1.5 6 L3.8 10.5" stroke="url(#scdp-fig)" stroke-width="1.5" />
+    </g>
+  </g>
+</svg>

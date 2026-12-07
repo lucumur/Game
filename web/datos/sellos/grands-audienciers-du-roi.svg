@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <radialGradient id="sgar-wax" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#2F7553" />
+      <stop offset="55%" stop-color="#1E4D36" />
+      <stop offset="100%" stop-color="#0E261A" />
+    </radialGradient>
+    <linearGradient id="sgar-field" x1="20%" y1="15%" x2="85%" y2="88%">
+      <stop offset="0%" stop-color="#102B1E" />
+      <stop offset="100%" stop-color="#133524" />
+    </linearGradient>
+    <linearGradient id="sgar-fig" x1="25%" y1="15%" x2="80%" y2="88%">
+      <stop offset="0%" stop-color="#F7D78B" />
+      <stop offset="52%" stop-color="#E6B85C" />
+      <stop offset="100%" stop-color="#9C7221" />
+    </linearGradient>
+    <filter id="sgar-drop" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#0A0807" flood-opacity="0.34" />
+    </filter>
+    <filter id="sgar-relief" x="-10%" y="-10%" width="120%" height="124%">
+      <feDropShadow dx="0.8" dy="1.3" stdDeviation="0.85" flood-color="#090706" flood-opacity="0.52" />
+    </filter>
+  </defs>
+  <g filter="url(#sgar-drop)">
+    <path d="M60 4.5
+             C73 4.2, 85 8.8, 94.5 16.5
+             C104.2 24.5, 111.5 35.8, 114.2 48.5
+             C116.8 60.8, 114.5 74.2, 108.2 85.5
+             C101.8 97.2, 91.2 106.5, 78.8 111.2
+             C66.2 115.8, 52.2 115.8, 39.8 111.2
+             C27.2 106.5, 16.8 97.2, 10.5 85.2
+             C4.2 73.5, 2.8 59.5, 5.8 46.8
+             C8.8 34.2, 16.2 22.8, 26.5 15.2
+             C36.2 8.2, 47.8 4.8, 60 4.5 Z"
+          fill="url(#sgar-wax)" />
+    <path d="M60 7.2
+             C72.2 7, 83.8 11.2, 92.8 18.6
+             C102 26.2, 108.8 37, 111.4 49
+             C113.8 60.6, 111.6 73.2, 105.6 84
+             C99.5 95, 89.4 103.8, 77.6 108.2
+             C65.6 112.6, 52.4 112.6, 40.6 108.2
+             C28.8 103.8, 18.8 95, 12.8 83.6
+             C6.8 72.5, 5.5 59.2, 8.4 47.2
+             C11.2 35.2, 18.2 24.4, 28 17.2
+             C37.2 10.6, 48.2 7.4, 60 7.2 Z"
+          stroke="#2F7553" stroke-width="1.35" stroke-opacity="0.72" />
+    <circle cx="60" cy="60" r="44.5" fill="#081910" />
+    <circle cx="60" cy="60" r="42.8" fill="url(#sgar-field)" stroke="#2F7553" stroke-width="0.9" stroke-opacity="0.55" />
+    <circle cx="60" cy="60" r="39.2" stroke="url(#sgar-fig)" stroke-width="1.7" stroke-dasharray="1.35 2.75" stroke-linecap="round" />
+    <circle cx="60" cy="60" r="36.4" stroke="url(#sgar-fig)" stroke-width="0.65" stroke-opacity="0.7" />
+  </g>
+
+  <g filter="url(#sgar-relief)" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(60, 32)">
+      <path d="M0 -6.5 L0 -3 M-1.5 -5 L1.5 -5" stroke="url(#sgar-fig)" stroke-width="1.4" />
+      <path d="M-9.5 4 C-9.5 -1.5, -4 -3, 0 -3 C4 -3, 9.5 -1.5, 9.5 4"
+            stroke="url(#sgar-fig)" stroke-width="1.5" />
+      <path d="M-4.5 4 C-4.5 -1, -2 -2.8, 0 -3 C2 -2.8, 4.5 -1, 4.5 4"
+            stroke="url(#sgar-fig)" stroke-width="1.2" />
+      <rect x="-10.5" y="3.5" width="21" height="3.2" rx="1"
+            fill="url(#sgar-fig)" stroke="#735112" stroke-width="0.65" />
+    </g>
+
+    <rect x="37" y="42" width="46" height="25" rx="2"
+          fill="url(#sgar-fig)" stroke="#735112" stroke-width="0.6" />
+    <rect x="35" y="65.5" width="50" height="3" rx="1"
+          fill="url(#sgar-fig)" stroke="#735112" stroke-width="0.7" />
+    <rect x="58.2" y="68.5" width="3.6" height="15.5" rx="0.9"
+          fill="url(#sgar-fig)" stroke="#735112" stroke-width="0.7" />
+    <path d="M48 87.5 L72 87.5 L69.5 84 L50.5 84 Z"
+          fill="url(#sgar-fig)" stroke="#735112" stroke-width="0.6" />
+
+    <rect x="41.5" y="45" width="37" height="18.5" rx="1"
+          fill="url(#sgar-fig)" stroke="#805A14" stroke-width="0.9" />
+    <line x1="45.5" y1="49.5" x2="74.5" y2="49.5" stroke="#805A14" stroke-width="0.8" />
+    <line x1="45.5" y1="53.5" x2="74.5" y2="53.5" stroke="#805A14" stroke-width="0.8" />
+    <line x1="45.5" y1="57.5" x2="66" y2="57.5" stroke="#805A14" stroke-width="0.8" />
+
+    <line x1="60" y1="68.5" x2="60" y2="74.5" stroke="url(#sgar-fig)" stroke-width="1.6" />
+    <circle cx="60" cy="78" r="4.8"
+            fill="url(#sgar-fig)" stroke="#735112" stroke-width="0.6" />
+    <circle cx="60" cy="78" r="2.7" stroke="#805A14" stroke-width="0.7" />
+  </g>
+</svg>

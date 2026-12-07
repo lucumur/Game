@@ -13,9 +13,21 @@
   "ramas": [
     {
       "id": "consejos",
-      "nombre": "Consejos",
+      "nombre": "Mesa de Gobierno",
       "subtitulo": "Gobierno central, Secretarías de Estado, Consejos del Rey y alta administración.",
       "raiz_id": "gab-1"
+    },
+    {
+      "id": "finanzas",
+      "nombre": "Finanzas",
+      "subtitulo": "Contrôle général des finances, Tesoro Real, Intendentes y Gran Finanza (1722)",
+      "raiz_id": "gab-finanzas"
+    },
+    {
+      "id": "exterior",
+      "nombre": "Exterior",
+      "subtitulo": "Secrétairerie d'État des Affaires étrangères, Conseil d'en haut y red diplomática europea (1722)",
+      "raiz_id": "gab-exterior"
     },
     {
       "id": "justicia",
@@ -55,11 +67,31 @@
       "nota": "Cúspide política de la monarquía francesa en junio de 1722: soberanía regia, autoridad de Regencia, dirección ministerial y guarda del Sello Real.",
       "importancia": "El Conseil d'en haut —órgano supremo del Estado donde Luis XIV decidía la paz, la guerra y las altas cuestiones políticas con unos pocos ministros de Estado— fue sustituido formalmente durante la minoría de edad (1715–1723) por el Conseil de Régence, aunque en la práctica de junio de 1722 las decisiones clave se concentran en estas cinco figuras: el Rey menor cuya consagración se prepara, el Regente que ejerce el poder soberano, el Primer Ministro que centraliza los despachos desde agosto, el Canciller inamovible exiliado y el Guardasellos que ejecuta la ley real.",
       "hitos": [
-        {"fecha": "15 jun. 1722", "titulo": "Regreso a Versalles", "detalle": "Luis XV y la corte retornan al palacio tras la etapa parisina de la Regencia."},
-        {"fecha": "23 ago. 1722", "titulo": "Dubois, Primer Ministro", "detalle": "Guillaume Dubois restablece el cargo de Principal ministre d'État."},
-        {"fecha": "25 oct. 1722", "titulo": "Consagración en Reims", "detalle": "El joven rey recibe la unción real con la Santa Ampolla."},
-        {"fecha": "16 feb. 1723", "titulo": "Mayoría de Luis XV", "detalle": "Termina legalmente la Regencia de Felipe II de Orleans."},
-        {"fecha": "Ago.–Dic. 1723", "titulo": "Doble relevo", "detalle": "Fallecen Dubois (10 ago.) y Orleans (2 dic.); Monsieur le Duc toma el poder."}
+        {
+          "fecha": "15 jun. 1722",
+          "titulo": "Regreso a Versalles",
+          "detalle": "Luis XV y la corte retornan al palacio tras la etapa parisina de la Regencia."
+        },
+        {
+          "fecha": "23 ago. 1722",
+          "titulo": "Dubois, Primer Ministro",
+          "detalle": "Guillaume Dubois restablece el cargo de Principal ministre d'État."
+        },
+        {
+          "fecha": "25 oct. 1722",
+          "titulo": "Consagración en Reims",
+          "detalle": "El joven rey recibe la unción real con la Santa Ampolla."
+        },
+        {
+          "fecha": "16 feb. 1723",
+          "titulo": "Mayoría de Luis XV",
+          "detalle": "Termina legalmente la Regencia de Felipe II de Orleans."
+        },
+        {
+          "fecha": "Ago.–Dic. 1723",
+          "titulo": "Doble relevo",
+          "detalle": "Fallecen Dubois (10 ago.) y Orleans (2 dic.); Monsieur le Duc toma el poder."
+        }
       ],
       "asientos": [
         {
@@ -259,7 +291,7 @@
             "Cuando conserva los sellos: examen, sellado y promulgación jurídica de toda carta patente o edicto real (en 1722 esta función ejecutiva está delegada en el Guardasellos)."
           ],
           "relevo": "Oficio vitalicio e inamovible: el Rey no puede destituir al Canciller ni nombrar sucesor mientras viva. Si cae en desgracia (como d'Aguesseau en febrero de 1722), es exiliado de la corte y se le retiran los sellos, pero conserva título, honores y rango de por vida.",
-          "subgabinete_id": "gab-1a",
+          "subgabinete_id": null,
           "enlace_gabinete_id": "gab-2",
           "enlace_mapa": null,
           "titular_id": "p141",
@@ -312,7 +344,7 @@
             "Dirección efectiva de la Grande Chancellerie, licencias de librería e imprenta y despacho judicial en el Consejo."
           ],
           "relevo": "Comisión revocable ad nutum en cualquier momento por orden del Rey (al exigir la devolución de las cajas del Sello). Puede reunirse de nuevo en la persona del Canciller titular sin esperar vacante.",
-          "subgabinete_id": "gab-1a",
+          "subgabinete_id": null,
           "enlace_gabinete_id": "gab-2",
           "enlace_mapa": null,
           "titular_id": "p25",
@@ -348,6 +380,708 @@
       ]
     },
     {
+      "id": "gab-regencia",
+      "codigo": "1.R",
+      "rama": "consejos",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Consejo de Regencia",
+      "nombre_fr": "Conseil de Régence",
+      "preside": "Felipe II de Orleans (Regente)",
+      "nota": "Órgano supremo de la minoría de edad (1715–1723): reúne príncipes de la sangre, pares, mariscales y ministros de Estado.",
+      "importancia": "Instituido en 1715 como consejo colegiado de la Regencia, en junio de 1722 atraviesa una crisis abierta por la querella de precedencia del cardenal Dubois: varios pares y mariscales (Villars, Noailles, Tallard) han sido apartados o exiliados, mientras el poder efectivo se concentra en el Regente y Dubois.",
+      "asientos": [
+        {
+          "id": "cr-orleans",
+          "num": 1,
+          "nombre": "Regente de Francia",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "fin_prox",
+          "estado_txt": "Preside · Cesa 16/02/1723",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Preside el Conseil de Régence en nombre del Rey menor y retiene la decisión real frente a las facciones.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p03",
+          "titular_nombre": "Felipe II de Orleans",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "nota": "Regente de Francia (preside)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-conde",
+          "num": 2,
+          "nombre": "Jefe del Consejo de Regencia",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Primer Príncipe de la Sangre",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Ejerce la jefatura honorífica del Consejo de Regencia tras la educación regia y disputa la precedencia política.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p12",
+          "titular_nombre": "Luis Enrique de Borbón",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p12",
+              "nombre": "Luis Enrique de Borbón",
+              "nota": "Jefe del Consejo de Regencia",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-dubois",
+          "num": 3,
+          "nombre": "Cardenal y Ministro de Estado",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Motor político · Precedencia",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Su exigencia de precedencia como cardenal frente a duques y mariscales provoca la retirada de las facciones militares en 1722.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p07",
+          "titular_nombre": "Guillaume Dubois",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "nota": "Miembro y motor político",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-saintsimon",
+          "num": 4,
+          "nombre": "Par y Consejero de Regencia",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Embajador recién regresado",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Par de Francia defensor de la alta aristocracia; en 1722 regresa de su embajada extraordinaria en Madrid.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p22",
+          "titular_nombre": "Duque de Saint-Simon",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p22",
+              "nombre": "Duque de Saint-Simon",
+              "nota": "Miembro del Consejo de Regencia",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-saintaignan",
+          "num": 5,
+          "nombre": "Par y Consejero de Regencia",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Ex embajador en Madrid",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Duque y par leal al equilibrio de corte; interviene en cuestiones protocolarias y diplomáticas.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p55",
+          "titular_nombre": "Duque de Saint-Aignan",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p55",
+              "nombre": "Duque de Saint-Aignan",
+              "nota": "Miembro del Consejo de Regencia",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-huxelles",
+          "num": 6,
+          "nombre": "Mariscal de Francia",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Consejero (1718–1723)",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Veterano militar y antiguo presidente del Consejo de Exteriores durante la Polisinodia.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p159",
+          "titular_nombre": "Mariscal d'Huxelles",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p159",
+              "nombre": "Mariscal d'Huxelles",
+              "nota": "Miembro del Consejo de Regencia (1718–1723)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-torcy",
+          "num": 7,
+          "nombre": "Ministro de Estado",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Desplazado de Postas (1721)",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Antiguo secretario de Exteriores de Luis XIV; conserva rango de ministro aunque apartado del poder efectivo por Dubois.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p161",
+          "titular_nombre": "Marqués de Torcy",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p161",
+              "nombre": "Marqués de Torcy",
+              "nota": "Ministro de Estado en el Consejo de Regencia; desplazado de Exteriores y Postas en 1721",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-villars",
+          "num": 8,
+          "nombre": "Mariscal de Francia",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "exilio",
+          "estado_txt": "Apartado desde feb. 1722",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Mariscal vencedor de Denain; apartado de las deliberaciones desde febrero de 1722 por rechazar la precedencia de Dubois.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p23",
+          "titular_nombre": "Mariscal de Villars",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p23",
+              "nombre": "Mariscal de Villars",
+              "nota": "Apartado desde febrero de 1722",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-tallard",
+          "num": 9,
+          "nombre": "Mariscal de Francia",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "exilio",
+          "estado_txt": "Apartado · Querella Dubois",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Mariscal y antiguo embajador; se retira junto a los pares y mariscales por el conflicto de precedencia de 1722.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p160",
+          "titular_nombre": "Mariscal de Tallard",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p160",
+              "nombre": "Mariscal de Tallard",
+              "nota": "Miembro desde 1717; apartado en 1722 por la querella de precedencia de Dubois",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-noailles",
+          "num": 10,
+          "nombre": "Par y Ex Presidente de Finanzas",
+          "nombre_fr": "Conseil de Régence",
+          "naturaleza": "colegiado",
+          "estado": "exilio",
+          "estado_txt": "Exiliado en mayo de 1722",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Antiguo jefe del Consejo de Finanzas; apartado en febrero y desterrado en mayo de 1722 por su oposición abierta a Dubois.",
+          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p24",
+          "titular_nombre": "Duque de Noailles",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p24",
+              "nombre": "Duque de Noailles",
+              "nota": "Apartado desde febrero de 1722; exiliado en mayo",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        }
+      ]
+    },
+    {
+      "id": "gab-1a",
+      "codigo": "1.A",
+      "rama": "consejos",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Mesa Contigua: Conseil d'État y Gran Cancillería",
+      "nombre_fr": "Conseil d'État privé & Grande Chancellerie",
+      "preside": "Canciller / Guardasellos y Decano del Consejo de Estado",
+      "nota": "Prepara edictos, examina recursos de casación y sella en cera las cartas patentes del Reino bajo la dirección del Canciller y el Guardasellos.",
+      "importancia": "Reúne en un solo plano los dos niveles administrativos que antes quedaban separados: la mesa de despacho jurídico (Decano, Secretario del Sello y los 4 Escribanos Jefes por cuartel) y el amplio cuerpo de Consejeros de Estado, Maîtres des requêtes y oficiales de la Gran Cancillería que sostienen el trabajo legal diario de la Monarquía.",
+      "congreso": {
+        "titulo": "Hemiciclo del Conseil d'État y Gran Cancillería",
+        "subtitulo": "148 puntos esquemáticos (Secrétaires du Roi a escala 1:10 → ~240 plazas) · pulsa cualquier sector para abrir su ficha",
+        "etiqueta_centro": "ESCAÑOS (1:10 SEC.)",
+        "sectores": [
+          {
+            "id": "maitres",
+            "nombre": "Maîtres des requêtes de l'Hôtel",
+            "escanos": 80,
+            "etiqueta": "80 plazas",
+            "color": "#5c9ce6",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-maitres-requetes"
+          },
+          {
+            "id": "ord",
+            "nombre": "Conseillers d'État ordinaires",
+            "escanos": 24,
+            "etiqueta": "24 plazas",
+            "color": "#e6c267",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-ordinarios"
+          },
+          {
+            "id": "sem",
+            "nombre": "Conseillers d'État par semestre",
+            "escanos": 12,
+            "etiqueta": "12 plazas (2 sem.)",
+            "color": "#a78be0",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-semestrales"
+          },
+          {
+            "id": "aud",
+            "nombre": "Grands audienciers de France",
+            "escanos": 4,
+            "etiqueta": "4 (por cuartel)",
+            "color": "#76b888",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-audienciers"
+          },
+          {
+            "id": "ctrl",
+            "nombre": "Grands contrôleurs de la Chancellerie",
+            "escanos": 4,
+            "etiqueta": "4 (por cuartel)",
+            "color": "#d98245",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-controleurs"
+          },
+          {
+            "id": "sec",
+            "nombre": "Grands secrétaires du Roi",
+            "escanos": 24,
+            "etiqueta": "~240 plazas (1:10)",
+            "color": "#c85268",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-secretaires"
+          }
+        ]
+      },
+      "asientos": [
+        {
+          "id": "c1a-decano",
+          "num": 1,
+          "nombre": "Decano de los Consejeros de Estado",
+          "nombre_fr": "Doyen du Conseil d'État",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Preside las salas técnicas",
+          "plazas": "1 decano (el consejero más antiguo)",
+          "resumen": "Encabeza el cuerpo de Consejeros de Estado que redactan informes, ordenan el orden de los debates y presiden las comisiones ordinarias.",
+          "oficio": "El Consejero de Estado más antiguo en orden de recepción ejerce el decanato, dirige las comisiones preparatorias de edictos y preside el Consejo Privado en ausencia del Canciller y del Guardasellos.",
+          "poderes": [
+            "Presidir comisiones jurídicas y de contencioso administrativo del Consejo",
+            "Distribuir expedientes junto al Canciller o Guardasellos entre consejeros ordinarios y semestrales"
+          ],
+          "relevo": "Por antigüedad estricta entre los Conseillers d'État ordinaires (vitalicio mientras conserva el rango).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Por verificar (Almanach royal 1722)",
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
+        },
+        {
+          "id": "c1a-sec-sello",
+          "num": 2,
+          "nombre": "Secretario del Sello",
+          "nombre_fr": "Secrétaire du Sceau",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "Expedición del Gran Sello",
+          "plazas": "Oficial mayor de la mesa del sello",
+          "resumen": "Prepara, refrenda y coordina ante el Guardasellos los despachos, provisiones de oficios y cartas patentes listas para sellar.",
+          "oficio": "Oficial de enlace entre la mesa técnica del Guardasellos y el Colegio de la Gran Cancillería durante las audiencias del Sello.",
+          "poderes": [
+            "Ordenar las minutas de cartas patentes, remisiones y privilegios antes de la ceremonia del Sceau",
+            "Refrendar actas expedidas por la Grande Chancellerie"
+          ],
+          "relevo": "Provisión vinculada al entorno de confianza del Guardasellos o Canciller y al cuerpo de Secrétaires du Roi.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Oficial de la Grande Chancellerie (1722)",
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "sello": "datos/sellos/grands-secretaires-du-roi.svg"
+        },
+        {
+          "id": "c1a-escribano",
+          "num": 3,
+          "nombre": "Escribanos Jefes del Consejo Privado",
+          "nombre_fr": "4 Greffiers en chef du Conseil des parties",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "4 titulares · rotación por cuartel",
+          "plazas": "4 oficios venales (1 por trimestre)",
+          "resumen": "Cuatro escribanos en jefe alternos que registran, redactan y custodian los fallos del Consejo Privado en casación y conflictos de jurisdicción.",
+          "oficio": "Cuerpo de cuatro escribanos mayores en servicio por cuartel (enero, abril, julio y octubre). Autentican todos los arrêts del Conseil d'État privé.",
+          "poderes": [
+            "Dar fe y redactar las minutas oficiales de los fallos del Consejo Privado",
+            "Custodiar los registros de casación y entregar copias ejecutorias"
+          ],
+          "relevo": "Cuatro oficios venales patrimoniales ejercidos por turnos trimestrales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "4 titulares por cuartel (Ene · Abr · Jul · Oct)",
+          "tipo_asiento": "colectivo",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Enero",
+              "nota": "Servicio de enero–marzo (nombre exacto en Almanach royal 1722 por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            },
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Abril",
+              "nota": "Servicio de abril–junio (turno activo en junio de 1722; nombre por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            },
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Julio",
+              "nota": "Servicio de julio–septiembre (nombre por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            },
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Octubre",
+              "nota": "Servicio de octubre–diciembre (nombre por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            }
+          ],
+          "escalafon": "4 Greffiers en chef del Consejo Privado (rotación trimestral por cuartel)",
+          "sello": "datos/sellos/greffier-du-conseil-des-parties.svg"
+        },
+        {
+          "id": "c1a-maitres-requetes",
+          "num": 4,
+          "nombre": "Maestres de Súplicas de la Casa",
+          "nombre_fr": "Maîtres des requêtes de l'Hôtel",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "80 plazas en servicio por cuartel",
+          "plazas": "80 oficios venales (rotación por cuartel)",
+          "resumen": "Cuerpo jurídico de élite; instruyen súplicas, actúan como relatores de pie ante el Consejo y forman la cantera directa de los intendentes.",
+          "oficio": "Magistrados jóvenes de alta toga que presentan los expedientes en el Conseil privé y reciben comisiones de intendencia provincial.",
+          "poderes": [
+            "Relatar todas las causas de casación y súplicas elevadas al Consejo del Rey",
+            "Suministrar los futuros Intendentes provinciales y de Finanzas"
+          ],
+          "relevo": "Oficios venales muy costosos (~100.000–150.000 libras) con rotación trimestral en las sesiones.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-4b",
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "80 Maîtres des requêtes de l'Hôtel (servicio rotatorio por cuartel)",
+          "sello": "datos/sellos/maitres-des-requetes-de-lhotel.svg"
+        },
+        {
+          "id": "c1a-ordinarios",
+          "num": 5,
+          "nombre": "Consejeros de Estado ordinarios",
+          "nombre_fr": "Conseillers d'État ordinaires",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "24 plazas anuales (Toga, Espada, Iglesia)",
+          "plazas": "24 plazas permanentes todo el año",
+          "resumen": "Asisten todo el año a las sesiones del Consejo y dirigen las comisiones permanentes de legislación y contencioso.",
+          "oficio": "Núcleo estable del Conseil d'État fijado tras el reglamento de 1673 (toga mayoritaria junto a consejeros de Iglesia y de Espada).",
+          "poderes": [
+            "Votar con asiento fijo en el Conseil privé y presidir juntas de hacienda, comercio y justicia",
+            "Redactar las grandes ordenanzas y reglamentos del Reino"
+          ],
+          "relevo": "Comisión vitalicia otorgada por el Rey entre antiguos intendentes o consejeros semestrales veteranos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "24 Conseillers d'État ordinaires en servicio anual permanente",
+          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
+        },
+        {
+          "id": "c1a-semestrales",
+          "num": 6,
+          "nombre": "Consejeros de Estado semestrales",
+          "nombre_fr": "Conseillers d'État par semestre",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "12 plazas en 2 turnos semestrales",
+          "plazas": "12 consejeros (6 por semestre)",
+          "resumen": "Sirven seis meses al año en las salas ordinarias y ponencias del Consejo, antes de ascender por antigüedad a ordinarios.",
+          "oficio": "Creado por el reglamento del 3 de enero de 1673 para ampliar el cuerpo del Consejo alternando en semestres de enero y julio.",
+          "poderes": [
+            "Participar con voz y voto en el Conseil des parties durante su semestre de servicio",
+            "Cubrir las vacantes en la lista de ordinarios por antigüedad"
+          ],
+          "relevo": "Por nombramiento regio entre antiguos maîtres des requêtes o intendentes retirados.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "12 Conseillers d'État par semestre (dos turnos de 6 meses)",
+          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
+        },
+        {
+          "id": "c1a-audienciers",
+          "num": 7,
+          "nombre": "Grandes Audiencieros de Francia",
+          "nombre_fr": "Grands audienciers de France",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "4 oficios (1 por cuartel)",
+          "plazas": "4 Grands audienciers por cuartel",
+          "resumen": "Primeros oficiales de la Grande Chancellerie: reciben las cartas reales, examinan las peticiones y presentan los documentos al Gran Sello.",
+          "oficio": "Encargados en servicio trimestral (cuartel) de clasificar y leer ante el Canciller o Guardasellos las provisiones, edictos y gracias antes del sellado.",
+          "poderes": [
+            "Presentar al Gran Sello todas las cartas patentes y provisiones de oficios",
+            "Llevar los registros de audiencia y percepción de tasas del Sello"
+          ],
+          "relevo": "Cuatro oficios venales alternos de rango superior en la Grande Chancellerie.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "4 Grands audienciers de France en rotación trimestral",
+          "sello": "datos/sellos/grands-audienciers-du-roi.svg"
+        },
+        {
+          "id": "c1a-controleurs",
+          "num": 8,
+          "nombre": "Grandes Interventores de la Cancillería",
+          "nombre_fr": "Grands contrôleurs de la Grande Chancellerie",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "4 oficios (1 por cuartel)",
+          "plazas": "4 Grands contrôleurs por cuartel",
+          "resumen": "Verifican las cuentas de derechos del Sello, supervisan informaciones de vida y costumbres y aplican la contramarca (contre-sceau).",
+          "oficio": "Oficiales alternos que fiscalizan la regularidad de cada despacho sellado y las tasas ingresadas en la Audiencia de Cancillería.",
+          "poderes": [
+            "Controlar el registro de cartas patentes y tasas del Sceau",
+            "Asistir al Guardasellos en la verificación jurídica previa al sellado"
+          ],
+          "relevo": "Cuatro oficios venales alternos por cuartel.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "4 Grands contrôleurs de l'audience de France (por cuartel)",
+          "sello": "datos/sellos/grands-controleurs-du-roi.svg"
+        },
+        {
+          "id": "c1a-secretaires",
+          "num": 9,
+          "nombre": "Grandes Secretarios del Rey",
+          "nombre_fr": "Grands secrétaires du Roi, maison, couronne de France",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "~240–300 oficios · nobleza inmediata",
+          "plazas": "Colegio de ~240–300 plazas (escala 1:10 en hemiciclo)",
+          "resumen": "Prestigioso colegio encargado de redactar, firmar y despachar las actas de cancillería; su compra otorga nobleza transmisible (savonnette à vilain).",
+          "oficio": "La compañía más codiciada por financieros y grandes burgueses: redacta formalmente cartas reales y confiere privilegios nobiliarios y exención fiscal de por vida tras veinte años o fallecimiento en el cargo.",
+          "poderes": [
+            "Redactar y firmar al pie todas las cartas patentes presentadas en la Grande Chancellerie",
+            "Transmitir nobleza hereditaria tras 20 años de ejercicio o muerte en oficio"
+          ],
+          "relevo": "Oficios venales comprados en el mercado de cargos (cotizados entre financieros y mercaderes enriquecidos).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Colegio de ~240–300 Conseillers-secrétaires du Roi",
+          "sello": "datos/sellos/grands-secretaires-du-roi.svg"
+        }
+      ]
+    },
+    {
       "id": "gab-1-despachos",
       "codigo": "1.II",
       "rama": "consejos",
@@ -366,8 +1100,8 @@
           "naturaleza": "comision",
           "plazas": "1 asiento",
           "resumen": "Dirección efectiva de la hacienda real, deuda pública, recaudación e intendencias provinciales.",
-          "subgabinete_id": "gab-1b",
-          "enlace_gabinete_id": "gab-4b",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-finanzas",
           "enlace_mapa": null,
           "titular_id": "p26",
           "titular_nombre": "Charles Gaspard Dodun",
@@ -381,7 +1115,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/controleur_general_finances.svg"
         },
         {
           "id": "c-sec-exteriores",
@@ -391,8 +1126,8 @@
           "naturaleza": "comision",
           "plazas": "1 asiento",
           "resumen": "Política exterior, tratados, cifras diplomáticas y red de embajadas e informantes en Europa.",
-          "subgabinete_id": "gab-1c",
-          "enlace_gabinete_id": null,
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-exterior",
           "enlace_mapa": null,
           "titular_id": "p07",
           "titular_nombre": "Guillaume Dubois",
@@ -406,7 +1141,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/secretaire_affaires_etrangeres.svg"
         },
         {
           "id": "c-sec-guerra",
@@ -431,7 +1167,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/secretaire_de_la_guerre.svg"
         },
         {
           "id": "c-sec-marina",
@@ -456,7 +1193,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/secretaire_de_la_marine.svg"
         },
         {
           "id": "c-sec-maison",
@@ -488,7 +1226,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/secretaire_maison_du_roi.svg"
         },
         {
           "id": "c-consejos-rey",
@@ -535,183 +1274,330 @@
       ]
     },
     {
-      "id": "gab-1a",
-      "codigo": "1.A",
-      "rama": "consejos",
-      "nivel": 2,
-      "padre_id": "gab-1",
-      "nombre": "Despacho del Canciller y Consejo Privado",
-      "preside": "Canciller de Francia / Guardasellos",
-      "nota": "Prepara edictos, sella cartas patentes y coordina el trabajo jurídico del Consejo del Rey.",
+      "id": "gab-finanzas",
+      "codigo": "F",
+      "rama": "finanzas",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Mesa de Finanzas",
+      "nombre_fr": "Contrôle général des finances",
+      "preside": "Charles Gaspard Dodun (Contrôleur général des finances)",
+      "nota": "Dirección de la hacienda real, el Tesoro, el comercio y la liquidación posterior al Sistema de Law en junio de 1722.",
+      "importancia": "En junio de 1722, tras el colapso del Sistema de Law y la comisión del Visa, la hacienda real vuelve a centralizarse bajo el Contrôleur général des finances (Dodun, nombrado en abril) y los seis Intendants des finances restablecidos en marzo. Mientras esta mesa dirige el presupuesto, los impuestos y el comercio desde Versalles y París, el cobro efectivo y el crédito recaen sobre el vasto cuerpo de arrendadores, receptores y tesoreros.",
+      "congreso": {
+        "titulo": "Cuerpo de Recaudación y Gran Finanza",
+        "subtitulo": "Hemiciclo esquemático de los cuerpos numerosos de recaudación fiscal y crédito (pulsa un sector para abrir su ficha completa)",
+        "sectores": [
+          {
+            "id": "fermiers",
+            "nombre": "Arrendadores Generales (Ferme générale)",
+            "escanos": 40,
+            "color": "#e6c267",
+            "gab_id": "gab-1b1",
+            "asiento_id": "c1b1-fermiers"
+          },
+          {
+            "id": "receveurs",
+            "nombre": "Receptores Generales (Receveurs généraux)",
+            "escanos": 60,
+            "color": "#5c9ce6",
+            "gab_id": "gab-1b1",
+            "asiento_id": "c1b1-receveurs"
+          },
+          {
+            "id": "monedas",
+            "nombre": "Monedas y Tesoreros del Extraordinario",
+            "escanos": 16,
+            "color": "#c85268",
+            "gab_id": "gab-1b1",
+            "asiento_id": "c1b1-monedas"
+          }
+        ],
+        "financieros": [
+          "p99",
+          "p101",
+          "p136",
+          "p137",
+          "p138",
+          "p139"
+        ]
+      },
       "asientos": [
         {
-          "id": "c1a-decano",
+          "id": "cf-controleur",
           "num": 1,
-          "nombre": "Decano de los Consejeros de Estado",
-          "nombre_fr": "Doyen du Conseil d'État",
+          "nombre": "Interventor General de Finanzas",
+          "nombre_fr": "Contrôleur général des finances",
           "naturaleza": "comision",
-          "plazas": "1 decano",
-          "resumen": "Encabeza el cuerpo de Consejeros de Estado que redactan informes y presiden las comisiones del Consejo.",
-          "subgabinete_id": "gab-1a1",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "c1a-maitres-requetes",
-          "num": 2,
-          "nombre": "Maestres de Súplicas en servicio",
-          "nombre_fr": "Maîtres des requêtes de l'Hôtel",
-          "naturaleza": "oficio_venal",
-          "plazas": "Cuerpo rotatorio (80–88 plazas)",
-          "resumen": "Cuerpo jurídico de élite; actúan como relatores en el Consejo y constituyen la cantera directa de los intendentes.",
+          "estado": "ejercicio",
+          "estado_txt": "En ejercicio desde abr. 1722",
+          "sello": "datos/sellos/controleur_general_finances.svg",
+          "plazas": "1 comisión suprema",
+          "resumen": "Jefe efectivo de toda la hacienda real: presupuesto, impuestos directos e indirectos, deuda pública, Tesoro y correspondencia con los intendentes.",
+          "oficio": "Comisión revocable que reemplazó de hecho a la antigua Superintendencia de Finanzas (suprimida en 1661). Dirige la contabilidad del Estado, negocia los arriendos de la Ferme générale y presenta el estado de ingresos y gastos en el Conseil royal des finances.",
+          "profesiograma": "Magistrado de finanzas proveniente de las Enquêtes del Parlamento de París; nombrado en abril de 1722 por respaldo de Felipe II de Orleans y los hermanos Pâris.",
+          "poderes": [
+            "Dirigir el Tesoro Real y visar todo libramiento extraordinario",
+            "Negociar el bail de la Ferme générale y los anticipos de los financieros",
+            "Supervisar a los 6 Intendants des finances, al comercio y a los intendentes provinciales en materia fiscal",
+            "Formar parte del Conseil royal des finances y del Conseil royal de commerce"
+          ],
+          "relevo": "Comisión ad nutum revocable en cualquier momento por el Regente (o el Rey al alcanzar la mayoría); suele sucederle otro magistrado hacendístico o antiguo intendente.",
+          "siguientes_candidatos": [
+            {
+              "id": null,
+              "nombre": "Michel Robert Le Peletier des Forts",
+              "confianza": "probable",
+              "nota": "Antiguo comisario de finanzas bajo la Regencia; acabaría sucediendo a Dodun en 1726.",
+              "fuente": "Historia institucional / Michel Antoine"
+            },
+            {
+              "id": null,
+              "nombre": "Henri François de Paule Lefèvre d'Ormesson",
+              "confianza": "probable",
+              "nota": "Decano técnico entre los Intendants des finances restablecidos en 1722.",
+              "fuente": "Almanach royal 1722"
+            }
+          ],
           "subgabinete_id": null,
           "enlace_gabinete_id": "gab-4b",
           "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "~80–88 Maîtres des requêtes de l'Hôtel en servicio por cuartel"
+          "titular_id": "p26",
+          "titular_nombre": "Charles Gaspard Dodun",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p26",
+              "nombre": "Charles Gaspard Dodun",
+              "nota": "Contrôleur général desde el 21/04/1722 (sucediendo a Félix Le Peletier de La Houssaye)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
         },
         {
-          "id": "c1a-sello",
-          "num": 3,
-          "nombre": "Secretario del Sello y Oficiales de la Cancillería",
-          "nombre_fr": "Grands audienciers / Secrétaires du Roi",
-          "naturaleza": "oficio_venal",
-          "plazas": "Colegio de la Gran Cancillería",
-          "resumen": "Redacción, expedición y sellado en cera de letras patentes, provisiones de oficios y gracias reales.",
+          "id": "cf-int-1",
+          "num": 2,
+          "nombre": "Intendente de Finanzas I",
+          "nombre_fr": "Intendant des finances",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Restablecido en mar. 1722",
+          "plazas": "1 de 6 departamentos",
+          "resumen": "Encargado de ramos fiscales específicos, dominios y correspondencia directa con las generalidades asignadas.",
+          "oficio": "Uno de los seis puestos de Intendant des finances restablecidos en marzo de 1722 tras la experiencia de la Polisinodia. Actúa como brazo técnico permanente del Contrôleur général.",
+          "poderes": [
+            "Instruir expedientes fiscales, arriendos y exenciones de su departamento",
+            "Corresponder directamente con los intendentes de provincias y cámaras de cuentas",
+            "Informar en el Conseil royal des finances y ante el Contrôleur général"
+          ],
+          "relevo": "Oficio restablecido con rango de gran comisario técnico; puede conservarse durante décadas o servir de antesala al cargo de Contrôleur général.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Colegio de la Gran Cancillería: Grands audienciers, Contrôleurs y Secrétaires du Roi"
+          "titular_nombre": "Louis Fagon",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Louis Fagon",
+              "nota": "Restablecido en marzo de 1722 (ejerce hasta 1744)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / Françoise Bayard"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/intendants-des-finances.svg"
         },
         {
-          "id": "c1a-escribano",
+          "id": "cf-int-2",
+          "num": 3,
+          "nombre": "Intendente de Finanzas II",
+          "nombre_fr": "Intendant des finances",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Restablecido en mar. 1722",
+          "plazas": "1 de 6 departamentos",
+          "resumen": "Supervisa tributos directos, contencioso hacendístico y reparto de la talla por generalidades.",
+          "oficio": "Comisario superior de hacienda encargado del control de imposiciones directas, estados del Rey y relaciones con las Cours des aides.",
+          "poderes": [
+            "Preparar los brevets de la taille y revisar las cuentas de receptores generales",
+            "Dictaminar sobre apelaciones fiscales elevadas al Consejo"
+          ],
+          "relevo": "Puesto altamente estable dentro de las dinastías de toga hacendística (los Ormesson conservarán la plaza por generaciones).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Henri François de Paule Lefèvre d'Ormesson",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Henri François de Paule Lefèvre d'Ormesson",
+              "nota": "Restablecido en marzo de 1722 (ejerce 1722–1756)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / Françoise Bayard"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/intendants-des-finances.svg"
+        },
+        {
+          "id": "cf-int-3",
           "num": 4,
-          "nombre": "Escribano Jefe del Consejo Privado",
-          "nombre_fr": "Greffier du Conseil des parties",
-          "naturaleza": "oficio_venal",
-          "plazas": "Oficio rotatorio por cuartel",
-          "resumen": "Registro y custodia de los fallos del Consejo Privado en casación y conflictos de jurisdicción.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "4 Greffiers en chef del Consejo Privado (rotación por cuartel)"
-        }
-      ]
-    },
-    {
-      "id": "gab-1a1",
-      "codigo": "1.A.1",
-      "rama": "consejos",
-      "nivel": 3,
-      "padre_id": "gab-1a",
-      "nombre": "Cuerpo de Consejeros de Estado",
-      "preside": "Canciller de Francia / Decano del Consejo",
-      "nota": "Comprende magistrados de toga, miembros de espada y prelados de la Iglesia.",
-      "asientos": [
-        {
-          "id": "c1a1-ordinarios",
-          "num": 1,
-          "nombre": "Consejeros de Estado ordinarios",
-          "nombre_fr": "Conseillers d'État ordinaires",
+          "nombre": "Intendente de Finanzas III",
+          "nombre_fr": "Intendant des finances",
           "naturaleza": "comision",
-          "plazas": "~18–24 plazas (Toga, Espada e Iglesia)",
-          "resumen": "Asisten todo el año a las sesiones del Consejo y dirigen las comisiones permanentes de legislación y contencioso.",
+          "estado": "ejercicio",
+          "estado_txt": "Restablecido en mar. 1722",
+          "plazas": "1 de 6 departamentos",
+          "resumen": "Administra departamentos técnicos de ayudas, gabelas, aduanas o rentas reales.",
+          "oficio": "Uno de los seis magistrados técnicos que distribuyen por materias especializadas la carga administrativa del Contrôle général.",
+          "poderes": [
+            "Vigilar la ejecución de los arriendos de impuestos indirectos en su ramo",
+            "Despachar expedientes con los Premiers commis des finances"
+          ],
+          "relevo": "Permanencia larga en el cuerpo de maîtres des requêtes y consejeros de Estado.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "~18–24 Conseillers d'État ordinaires (Toga, Espada e Iglesia)"
+          "titular_nombre": "Jean-Baptiste de Gaumont",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Jean-Baptiste de Gaumont",
+              "nota": "Restablecido en marzo de 1722 (ejerce 1722–1735)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / Françoise Bayard"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/intendants-des-finances.svg"
         },
         {
-          "id": "c1a1-semestrales",
-          "num": 2,
-          "nombre": "Consejeros de Estado semestrales",
-          "nombre_fr": "Conseillers d'État par semestre",
+          "id": "cf-int-4",
+          "num": 5,
+          "nombre": "Intendente de Finanzas IV",
+          "nombre_fr": "Intendant des finances",
           "naturaleza": "comision",
-          "plazas": "2 turnos semestrales",
-          "resumen": "Sirven seis meses al año en las salas ordinarias y ponencias del Consejo.",
+          "estado": "ejercicio",
+          "estado_txt": "Restablecido en mar. 1722",
+          "plazas": "1 de 6 departamentos",
+          "resumen": "Gestiona ramos territoriales, aguas y bosques y supervisión de tesorerías provinciales.",
+          "oficio": "Intendente de departamento dentro del equipo colegiado que asiste al Contrôleur général en la gestión diaria del Reino.",
+          "poderes": [
+            "Controlar los ingresos de aguas y bosques y derechos dominiales",
+            "Coordinar cobros y remesas con los intendentes de provincias"
+          ],
+          "relevo": "Nombramiento regio entre magistrados de hacienda experimentados (Taschereau de Baudry ejercerá hasta 1755).",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "2 turnos semestrales de Conseillers d'État"
-        }
-      ]
-    },
-    {
-      "id": "gab-1b",
-      "codigo": "1.B",
-      "rama": "consejos",
-      "nivel": 2,
-      "padre_id": "gab-1-despachos",
-      "nombre": "Despacho del Interventor General de Finanzas",
-      "preside": "Interventor General de Finanzas",
-      "nota": "Coordina el tesoro, los impuestos directos e indirectos, el comercio y los intendentes en las generalidades.",
-      "asientos": [
-        {
-          "id": "c1b-int-finanzas",
-          "num": 1,
-          "nombre": "Intendentes de Finanzas",
-          "nombre_fr": "Intendants des finances",
-          "naturaleza": "comision",
-          "plazas": "Cuerpo restablecido en 1722",
-          "resumen": "Altos comisarios técnicos que reparten por ramos la correspondencia fiscal con las generalidades.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "6 plazas de Intendants des finances restablecidas en 1722"
+          "titular_nombre": "Gabriel Taschereau de Baudry",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Gabriel Taschereau de Baudry",
+              "nota": "Restablecido en marzo de 1722 (ejerce 1722–1755)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / Françoise Bayard"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/intendants-des-finances.svg"
         },
         {
-          "id": "c1b-int-comercio",
-          "num": 2,
-          "nombre": "Intendentes de Comercio",
-          "nombre_fr": "Intendants du commerce",
+          "id": "cf-int-5",
+          "num": 6,
+          "nombre": "Intendente de Finanzas V",
+          "nombre_fr": "Intendant des finances",
           "naturaleza": "comision",
-          "plazas": "Comisarios por departamento",
-          "resumen": "Supervisan manufacturas, gremios, aduanas interiores y compañías comerciales.",
+          "estado": "ejercicio",
+          "estado_txt": "Restablecido en mar. 1722",
+          "plazas": "1 de 6 departamentos",
+          "resumen": "Encargado de ramos financieros, rentas vitalicias y liquidaciones posteriores al Sistema de Law.",
+          "oficio": "Magistrado del cuerpo de los seis Intendants des finances con voz técnica en el Consejo y despacho directo con el Contrôleur général.",
+          "poderes": [
+            "Supervisar deuda pública, rentas del Hôtel de Ville y liquidaciones",
+            "Coordinar despachos de su departamento con los ministros de Estado"
+          ],
+          "relevo": "Continuidad prolongada (Le Peletier de La Houssaye de Signy ejerce hasta 1748).",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Cuerpo de Intendants du commerce por departamento"
+          "titular_nombre": "Félix Claude Le Peletier de La Houssaye de Signy",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Félix Claude Le Peletier de La Houssaye de Signy",
+              "nota": "Restablecido en marzo de 1722 (ejerce 1722–1748)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / Françoise Bayard"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/intendants-des-finances.svg"
         },
         {
-          "id": "c1b-tesoro",
-          "num": 3,
+          "id": "cf-int-6",
+          "num": 7,
+          "nombre": "Intendente de Finanzas VI",
+          "nombre_fr": "Intendant des finances",
+          "naturaleza": "comision",
+          "estado": "vacante_prox",
+          "estado_txt": "Sucesor de Dodun · por verificar",
+          "plazas": "1 de 6 departamentos",
+          "resumen": "Sexta intendencia de finanzas: asignada a Charles Gaspard Dodun en marzo de 1722 antes de su ascenso a Contrôleur général en abril.",
+          "oficio": "Sexta plaza del colegio restablecido en marzo de 1722. Tras el nombramiento de Dodun como Contrôleur général el 21 de abril de 1722, el reparto o reemplazo exacto de su departamento queda por verificar.",
+          "poderes": [
+            "Despacho departamental dentro del colegio de los seis Intendants des finances",
+            "Asistencia técnica en materias de hacienda y comercio"
+          ],
+          "relevo": "Designación por provisión real tras el ascenso del titular anterior.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Plaza en relevo tras ascenso de Dodun (abr. 1722)",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Por verificar (tras ascenso de Dodun en abr. 1722)",
+              "nota": "Dodun ocupó esta plaza en marzo de 1722 antes de ascender a Contrôleur général el 21/04/1722",
+              "confianza": "dudoso",
+              "fuente": "Historiografía administrativa (por precisar sucesor exacto en jun. 1722)"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/intendants-des-finances.svg"
+        },
+        {
+          "id": "cf-tesoro",
+          "num": 8,
           "nombre": "Guardas del Tesoro Real",
           "nombre_fr": "Gardes du Trésor royal",
           "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "2 plazas alternas · 1722",
           "plazas": "2 oficiales alternos",
-          "resumen": "Custodian la caja central del Tesoro Real y pagan los libramientos (incluso acquits de comptant).",
+          "resumen": "Custodian la caja central del Tesoro Real y pagan los libramientos (incluso los reservadísimos acquits de comptant).",
+          "oficio": "Oficiales contables supremos encargados de centralizar los ingresos recibidos de los receptores y arrendadores y librar pagos por orden del Rey y del Contrôleur général.",
+          "poderes": [
+            "Custodiar los fondos líquidos y cajas del Trésor royal",
+            "Efectuar pagos militares, diplomáticos y secretos mediante acquits de comptant",
+            "Articular la liquidez de la Corona con los banqueros de la corte"
+          ],
+          "relevo": "Oficio venal de altísimo coste ejercido en alternancia anual/semestral por dos titulares; en 1722 la red de los hermanos Pâris domina ambas plazas.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
@@ -729,38 +1615,30 @@
             {
               "id": "p135",
               "nombre": "Jean Pâris de Monmartel",
-              "nota": "Sucesor / ejercicio desde fines de 1722–1723",
+              "nota": "Guarda del Tesoro Real / ejercicio alterno y sucesión 1722–1723",
               "confianza": "probable",
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/gardes-du-tresor-royal.svg"
         },
         {
-          "id": "c1b-recaudacion",
-          "num": 4,
-          "nombre": "Cuerpo de Recaudación y Gran Finanza",
-          "nombre_fr": "Ferme générale et Recettes générales",
-          "naturaleza": "contrato",
-          "plazas": "3 cuerpos financieros",
-          "resumen": "Agrupa a los arrendadores de impuestos indirectos y a los receptores de impuestos directos.",
-          "subgabinete_id": "gab-1b1",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "3 cuerpos: Ferme générale, 60 Receveurs généraux y Tesoreros extraordinarios"
-        },
-        {
-          "id": "c1b-commis",
-          "num": 5,
-          "nombre": "Primeros Oficiales de Finanzas",
-          "nombre_fr": "Premiers commis des finances",
+          "id": "cf-int-comercio",
+          "num": 9,
+          "nombre": "Intendentes de Comercio",
+          "nombre_fr": "Intendants du commerce",
           "naturaleza": "comision",
-          "plazas": "Jefes de oficina",
-          "resumen": "Memoria técnica y administrativa permanente del Control General.",
+          "estado": "ejercicio",
+          "estado_txt": "4 comisarios por departamento",
+          "plazas": "4 plazas (jun. 1722)",
+          "resumen": "Supervisan manufacturas reales, gremios, aduanas interiores, balanza mercantil y compañías comerciales.",
+          "oficio": "Cuerpo técnico restablecido en 1722 bajo el Contrôle général para examinar los expedientes de industria, comercio interior y marítimo antes del Consejo de Comercio.",
+          "poderes": [
+            "Inspeccionar manufacturas, privilegios gremiales y aranceles interiores",
+            "Informar en el Conseil royal de commerce sobre compañías privilegiadas y ferias"
+          ],
+          "relevo": "Comisarios nombrados entre maîtres des requêtes y expertos mercantiles.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
@@ -768,18 +1646,84 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Premiers commis permanentes de las oficinas del Control General"
+          "escalafon": "4 plazas de Intendants du commerce repartidas por departamentos geográficos y ramos"
+        },
+        {
+          "id": "cf-commis",
+          "num": 10,
+          "nombre": "Primeros Oficiales de Finanzas",
+          "nombre_fr": "Premiers commis des finances",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Oficinas del Contrôle général",
+          "plazas": "Jefes permanentes de oficina",
+          "resumen": "Memoria técnica y administrativa permanente del Control General: redactan estados, registros y correspondencia cotidiana.",
+          "oficio": "Burócratas profesionales altamente especializados que dirigen las mesas de trabajo del Contrôle général cuando cambian los ministros.",
+          "poderes": [
+            "Mantener registros de recaudación, deudas y estados anuales del Rey",
+            "Preparar la firma diaria y los expedientes de los Intendants des finances"
+          ],
+          "relevo": "Carrera administrativa por mérito y continuidad dentro de las oficinas del ministerio.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Premiers commis permanentes de las oficinas del Contrôle général"
+        },
+        {
+          "id": "cf-conseil-finanzas",
+          "num": 11,
+          "nombre": "Consejo Real de Finanzas",
+          "nombre_fr": "Conseil royal des finances",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Presupuesto, talla y arriendos",
+          "sello": "datos/sellos/conseil_royal_des_finances.svg",
+          "plazas": "Jefe del Consejo, Contrôleur général e intendentes",
+          "resumen": "Fija la cuantía anual de la talla, aprueba arriendos generales y supervisa en pleno el presupuesto del Reino.",
+          "oficio": "Órgano colegiado superior que formaliza las decisiones hacendísticas del Estado (brevet de la taille, contratos de la Ferme générale y estados del Tesoro).",
+          "poderes": [
+            "Fijar el monto anual de la taille y aprobar los arriendos generales de impuestos indirectos",
+            "Refrendar el estado de ingresos y gastos presentado por el Contrôleur général"
+          ],
+          "relevo": "Presidido formalmente por el Rey (o el Regente), con el Jefe del Consejo de Finanzas, el Contrôleur général y consejeros comisarios.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p26",
+          "titular_nombre": "Charles Gaspard Dodun · Luis Enrique de Borbón",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p26",
+              "nombre": "Charles Gaspard Dodun",
+              "nota": "Interventor General de Finanzas",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p12",
+              "nombre": "Luis Enrique de Borbón",
+              "nota": "Jefe del Consejo de Finanzas",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
         }
       ]
     },
     {
       "id": "gab-1b1",
-      "codigo": "1.B.1",
-      "rama": "consejos",
-      "nivel": 3,
-      "padre_id": "gab-1b",
+      "codigo": "F.1",
+      "rama": "finanzas",
+      "nivel": 2,
+      "padre_id": "gab-finanzas",
       "nombre": "Gran Finanza y Arrendamientos",
-      "preside": "Interventor General de Finanzas",
+      "preside": "Charles Gaspard Dodun (Contrôleur général des finances)",
       "nota": "Los financieros adelantan efectivo a la Corona a cambio de recaudar tributos.",
       "asientos": [
         {
@@ -797,7 +1741,16 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "~40 Fermiers généraux (arrendadores de impuestos indirectos)"
+          "escalafon": "~40 Fermiers généraux (arrendadores de impuestos indirectos)",
+          "estado": "ejercicio",
+          "estado_txt": "~40 arrendadores · Ferme générale",
+          "oficio": "Consorcio financiero de alrededor de cuarenta capitalistas que adelantan un canon fijo a la Corona a cambio del monopolio de recaudación de impuestos indirectos.",
+          "poderes": [
+            "Recaudar gabelas de la sal, ayudas, tabacos y derechos de aduana interior",
+            "Adelantar efectivo inmediato al Tesoro Real en cada renovación del arriendo"
+          ],
+          "relevo": "Renovación contractual periódica (bail de la Ferme); ingreso por participación de capital y aval ministerial.",
+          "sello": "datos/sellos/ferme-generale-des-finances.svg"
         },
         {
           "id": "c1b1-receveurs",
@@ -814,7 +1767,16 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "2 Receveurs généraux alternos por cada una de las ~20 generalidades de élections"
+          "escalafon": "2 Receveurs généraux alternos por cada una de las ~20 generalidades de élections",
+          "estado": "ejercicio",
+          "estado_txt": "~40–60 oficios alternos · élections",
+          "oficio": "Titulares de oficios venales de finanzas que reciben en las generalidades de Pays d'élections la talla, la capitación y el décimo de los recaudadores particulares.",
+          "poderes": [
+            "Centralizar las remesas fiscales directas de las generalidades de élections",
+            "Librar anticipos mensuales sobre ingresos futuros (rescriptions) al Tesoro Real"
+          ],
+          "relevo": "Oficios venales ejercidos en alternancia (dos por generalidad; en torno a 40 titulares en 20 generalidades de élections y hasta ~60 contando cargos adjuntos/comunes en la Monarquía).",
+          "sello": "datos/sellos/receveurs-generaux-des-finances.svg"
         },
         {
           "id": "c1b1-monedas",
@@ -831,150 +1793,364 @@
           "titular_nombre": null,
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Directores de Casas de Moneda y Tesoreros del Extraordinario"
+          "escalafon": "Directores de Casas de Moneda y Tesoreros del Extraordinario",
+          "estado": "ejercicio",
+          "estado_txt": "Casas de Moneda y Extraordinario",
+          "oficio": "Conjunto de directores de cecas reales y tesoreros especiales de Guerra, Marina y Casa del Rey encargados de acuñación y pagos de campaña.",
+          "poderes": [
+            "Acuñar especie metálica y supervisar fundiciones en las cecas del Reino",
+            "Pagar haberes militares y suministros de guarniciones mediante el Extraordinaire des Guerres"
+          ],
+          "relevo": "Oficios venales de alta solvencia sometidos a verificación contable de las Chambres des comptes."
         }
       ]
     },
     {
-      "id": "gab-1c",
-      "codigo": "1.C",
-      "rama": "consejos",
-      "nivel": 2,
-      "padre_id": "gab-1-despachos",
-      "nombre": "Secretaría de Asuntos Exteriores",
-      "preside": "Secretario de Estado de Asuntos Exteriores",
-      "nota": "Incluye la correspondencia cifrada, la red diplomática en Europa y agentes reservados.",
+      "id": "gab-exterior",
+      "codigo": "E",
+      "rama": "exterior",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Mesa de Exteriores",
+      "nombre_fr": "Secrétairerie d'État des Affaires étrangères",
+      "preside": "Guillaume Dubois (Secretario de Estado de Asuntos Exteriores)",
+      "nota": "Dirección de la diplomacia francesa, los tratados de la Cuádruple Alianza, el Congreso de Cambrai, la cifra y la red de embajadas y agentes en Europa (junio de 1722).",
+      "importancia": "En junio de 1722, la política exterior gira en torno al cardenal Guillaume Dubois y al Regente: consolidan la entente con Gran Bretaña, preparan el Congreso de Cambrai y sellan la reconciliación dinástica con España mediante los dobles compromisos matrimoniales, apoyados en el Conseil d'en haut y en una red permanente de embajadores, enviados, secretarios y cónsules.",
+      "congreso": {
+        "titulo": "Hemiciclo del Cuerpo Diplomático y Consular",
+        "subtitulo": "Distribución esquemática (~110 plazas probables en Europa y Levante) · pulsa un sector para abrir su ficha",
+        "etiqueta_centro": "PLAZAS EXTERIOR",
+        "etiqueta_banca": "Cuerpo diplomático extranjero acreditado en Versalles y París (1722)",
+        "sectores": [
+          {
+            "id": "emb",
+            "nombre": "Ambassadeurs",
+            "escanos": 10,
+            "etiqueta": "~10 cortes principales",
+            "color": "#e6c267",
+            "gab_id": "gab-exterior",
+            "asiento_id": "ce-embajadores"
+          },
+          {
+            "id": "env",
+            "nombre": "Envoyés extraordinaires et Résidents",
+            "escanos": 18,
+            "etiqueta": "~18 cortes secundarias",
+            "color": "#5c9ce6",
+            "gab_id": "gab-exterior",
+            "asiento_id": "ce-enviados"
+          },
+          {
+            "id": "chg",
+            "nombre": "Chargés d'affaires",
+            "escanos": 12,
+            "etiqueta": "~12 interinos",
+            "color": "#a78be0",
+            "gab_id": "gab-exterior",
+            "asiento_id": "ce-encargados"
+          },
+          {
+            "id": "sec",
+            "nombre": "Secrétaires d'ambassade",
+            "escanos": 24,
+            "etiqueta": "~24 secretarios",
+            "color": "#76b888",
+            "gab_id": "gab-exterior",
+            "asiento_id": "ce-secretarios"
+          },
+          {
+            "id": "con",
+            "nombre": "Consuls de nation (puertos)",
+            "escanos": 30,
+            "etiqueta": "~30 puertos y Levante",
+            "color": "#d98245",
+            "gab_id": "gab-exterior",
+            "asiento_id": "ce-consules"
+          },
+          {
+            "id": "agt",
+            "nombre": "Agents secrets et correspondants",
+            "escanos": 16,
+            "etiqueta": "~16 comisiones reservadas",
+            "color": "#c85268",
+            "gab_id": "gab-exterior",
+            "asiento_id": "ce-agentes"
+          }
+        ],
+        "financieros": [
+          "p39",
+          "p104",
+          "p106",
+          "p107",
+          "p129",
+          "p130",
+          "p131",
+          "p132",
+          "p134"
+        ]
+      },
       "asientos": [
         {
-          "id": "c1c-commis",
+          "id": "ce-secretario",
           "num": 1,
+          "nombre": "Secretario de Estado de Asuntos Exteriores",
+          "nombre_fr": "Secrétaire d'État des Affaires étrangères",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Desde sept. 1718 · Primer Ministro ago. 1722",
+          "sello": "datos/sellos/secretaire_affaires_etrangeres.svg",
+          "plazas": "1 Secretaría de Estado",
+          "resumen": "Dirige la diplomacia europea, el Congreso de Cambrai, las alianzas, la cifra secreta y las instrucciones a embajadores y residentes.",
+          "oficio": "Una de las cuatro Secretarías de Estado ejecutivas de la Monarquía. Centraliza la correspondencia con todas las cortes extranjeras y los subsidios diplomáticos.",
+          "profesiograma": "Antiguo preceptor del Regente, promovido a arzobispo de Cambrai (1720) y cardenal (1721); acumula en agosto de 1722 el cargo de Principal ministre d'État.",
+          "poderes": [
+            "Redactar las instrucciones secretas a embajadores y plenipotenciarios en Cambrai",
+            "Recibir a los enviados extranjeros en Versalles y París",
+            "Mandar sobre el gabinete de cifras y agentes reservados"
+          ],
+          "relevo": "Comisión ad nutum por voluntad soberana; al morir Dubois en agosto de 1723 le sucederá Charles-Jean-Baptiste Fleuriau de Morville.",
+          "siguientes_candidatos": [
+            {
+              "id": "p142",
+              "nombre": "Charles-Jean-Baptiste Fleuriau de Morville",
+              "confianza": "confirmado",
+              "nota": "Actual Secretario de Marina; asumirá Exteriores en agosto de 1723 tras la muerte de Dubois.",
+              "fuente": "Base de personajes / Almanach royal"
+            }
+          ],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p07",
+          "titular_nombre": "Guillaume Dubois",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "nota": "Secretario de Asuntos Exteriores (desde sept. 1718)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "ce-en-haut",
+          "num": 2,
+          "nombre": "Consejo de Estado / Conseil d'en haut",
+          "nombre_fr": "Conseil d'en haut",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Deliberación secreta de paz y guerra",
+          "sello": "datos/sellos/conseil_d_en_haut.svg",
+          "plazas": "Ministres d'État convocados por el Regente",
+          "resumen": "Delibera en secreto sobre guerra, paz, alianzas y política exterior.",
+          "oficio": "Órgano supremo restringido donde se resuelven las grandes líneas diplomáticas y tratados secretos entre el Regente y su principal ministro de Estado.",
+          "poderes": [
+            "Decidir tratados de alianza, declaraciones de guerra y negociaciones de paz",
+            "Aprobar las instrucciones reservadas enviadas a los plenipotenciarios en Cambrai"
+          ],
+          "relevo": "Acceso reservado exclusivamente a quienes poseen patente de Ministre d'État.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-1",
+          "enlace_mapa": null,
+          "titular_id": "p03",
+          "titular_nombre": "Felipe II de Orleans · Guillaume Dubois",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "nota": "Regente de Francia",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "nota": "Ministro de Estado y Exteriores",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "ce-commis",
+          "num": 3,
           "nombre": "Primeros Oficiales de Exteriores",
           "nombre_fr": "Premiers commis des Affaires étrangères",
           "naturaleza": "comision",
-          "plazas": "Jefes de oficina y cifras",
-          "resumen": "Redactan despachos, custodian tratados y manejan las cifras secretas.",
+          "estado": "ejercicio",
+          "estado_txt": "Oficinas, tratados y cifras",
+          "plazas": "Jefes de oficina y gabinete de cifras",
+          "resumen": "Redactan despachos cifrados, custodian tratados originales y aseguran la memoria diplomática de la Secretaría.",
+          "oficio": "Altos burócratas permanentes especializados por áreas geográficas y cifra secreta en Versalles y París.",
+          "poderes": [
+            "Descifrar correspondencias reservadas y conservar el Depósito de Tratados",
+            "Redactar las minutas ordinarias para embajadas y legaciones"
+          ],
+          "relevo": "Carrera técnica interna promovida por mérito y confidencialidad probada.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
+          "titular_nombre": "Premiers commis de Asuntos Exteriores (en ejercicio 1722)",
           "tipo_asiento": "colectivo",
           "titulares": [],
           "escalafon": "Premiers commis de Asuntos Exteriores y gabinete de cifras"
         },
         {
-          "id": "c1c-embajadores",
-          "num": 2,
+          "id": "ce-embajadores",
+          "num": 4,
           "nombre": "Embajadores Ordinarios y Extraordinarios",
           "nombre_fr": "Ambassadeurs",
           "naturaleza": "comision",
-          "plazas": "Cortes principales (Londres, Viena, Madrid, Roma…)",
-          "resumen": "Representan personalmente al Rey en las principales potencias; gozan de inmunidad y rango superior.",
-          "subgabinete_id": "gab-1c1",
+          "estado": "ejercicio",
+          "estado_txt": "Cortes mayores (Londres, Viena, Madrid…)",
+          "sello": "datos/sellos/secretaire_affaires_etrangeres.svg",
+          "plazas": "~10 cortes principales (probable)",
+          "resumen": "Representan personalmente al Rey en las potencias europeas mayores; gozan de inmunidad, pompa y precedencia.",
+          "oficio": "Misiones diplomáticas de máximo rango ante reyes, el Emperador, el Papa, Venecia o Provincias Unidas.",
+          "poderes": [
+            "Negociar tratados en nombre personal del Rey y encabezar la legación",
+            "Supervisar enviados, secretarios y cónsules en su jurisdicción"
+          ],
+          "relevo": "Comisión revocable; suele recaer en alta nobleza militar o prelados de confianza.",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
+          "titular_nombre": "Embajadores franceses en cortes principales (1722)",
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Embajadores franceses ordinarios y extraordinarios ante potencias europeas"
+          "escalafon": "~10 Ambassadeurs ordinaires y extraordinaires"
         },
         {
-          "id": "c1c-enviados",
-          "num": 3,
+          "id": "ce-enviados",
+          "num": 5,
           "nombre": "Enviados Extraordinarios y Residentes",
           "nombre_fr": "Envoyés extraordinaires et Résidents",
           "naturaleza": "comision",
-          "plazas": "Cortes secundarias y estados alemanes/italianos",
-          "resumen": "Agentes diplomáticos acreditados sin el aparato ceremonial de embajador.",
+          "estado": "ejercicio",
+          "estado_txt": "Cortes alemanas, italianas y nórdicas",
+          "plazas": "~18 puestos diplomáticos (probable)",
+          "resumen": "Agentes acreditados ante príncipes electores, estados italianos y cortes menores sin el aparato ceremonial de embajador.",
+          "oficio": "Escalón ágil y económico de representación permanente en el Sacro Imperio, Italia, Suiza y el Báltico.",
+          "poderes": [
+            "Mantener presencia diplomática continua y observar movimientos militares",
+            "Negociar subsidios y alianzas con príncipes territoriales"
+          ],
+          "relevo": "Comisión de carrera diplomática o nobleza de toga/espada.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
+          "titular_nombre": "Envoyés extraordinaires et Résidents (1722)",
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Enviados extraordinarios y Residentes en cortes menores"
+          "escalafon": "~18 Envoyés extraordinaires et Résidents en Europa"
         },
         {
-          "id": "c1c-agentes",
-          "num": 4,
-          "nombre": "Agentes secretos e informantes de corte",
+          "id": "ce-agentes",
+          "num": 6,
+          "nombre": "Agentes secretos y corresponsales",
           "nombre_fr": "Agents secrets et correspondants",
           "naturaleza": "comision",
-          "plazas": "Comisiones reservadas",
-          "resumen": "Recogen inteligencia política y vigilan correspondencias extranjeras.",
+          "estado": "ejercicio",
+          "estado_txt": "Comisiones reservadas y cifra",
+          "plazas": "~16 agentes y corresponsales (probable)",
+          "resumen": "Recogen inteligencia política, vigilan a emigrados jacobitas y mantienen canales secretos paralelos para el ministro y el Regente.",
+          "oficio": "Red reservada pagada con fondos secretos del Tesoro (acquits de comptant) bajo dirección directa de Dubois.",
+          "poderes": [
+            "Interceptar o verificar correspondencias en puertos y rutas postales",
+            "Transmitir avisos confidenciales fuera de la vía oficial de embajada"
+          ],
+          "relevo": "Reclutamiento discreto y revocable sin rango oficial publicado.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
+          "titular_nombre": "Red reservada de Exteriores (1722)",
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Corresponsales secretos y agentes reservados de Exteriores"
-        }
-      ]
-    },
-    {
-      "id": "gab-1c1",
-      "codigo": "1.C.1",
-      "rama": "consejos",
-      "nivel": 3,
-      "padre_id": "gab-1c",
-      "nombre": "Personal de Embajada",
-      "preside": "Embajador del Rey en la corte extranjera",
-      "nota": "Cuadro técnico y sucesorio de cada legación.",
-      "asientos": [
+          "escalafon": "~16 corresponsales y agentes secretos"
+        },
         {
-          "id": "c1c1-encargados",
-          "num": 1,
+          "id": "ce-encargados",
+          "num": 7,
           "nombre": "Encargados de Negocios",
           "nombre_fr": "Chargés d'affaires",
           "naturaleza": "comision",
-          "plazas": "Según legación",
-          "resumen": "Sostienen el despacho diplomático cuando el embajador está ausente o aún no ha sido nombrado.",
+          "estado": "ejercicio",
+          "estado_txt": "Interinos en legaciones sin titular",
+          "plazas": "~12 plazas según vacantes (probable)",
+          "resumen": "Sostienen el despacho diplomático cotidiano cuando el embajador está ausente, en licencia o pendiente de nombramiento.",
+          "oficio": "Encargados interinos que garantizan la continuidad del despacho y los correos de una legación.",
+          "poderes": [
+            "Remitir despachos semanales cifrados al Secretario de Estado",
+            "Atender asuntos urgentes hasta la llegada del embajador titular"
+          ],
+          "relevo": "Suelen ser los primeros secretarios de embajada promovidos interinamente.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
+          "titular_nombre": "Chargés d'affaires por legación",
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "1 Chargé d'affaires interino por legación sin embajador"
+          "escalafon": "~12 Chargés d'affaires en servicio interino"
         },
         {
-          "id": "c1c1-secretarios",
-          "num": 2,
+          "id": "ce-secretarios",
+          "num": 8,
           "nombre": "Secretarios de Embajada",
           "nombre_fr": "Secrétaires d'ambassade",
           "naturaleza": "comision",
-          "plazas": "1–2 por embajada",
-          "resumen": "Cifrado, correspondencia reservada, archivo y enlace con correos diplomáticos.",
+          "estado": "ejercicio",
+          "estado_txt": "Cifra, archivo y correos (1–2 por sede)",
+          "plazas": "~24 plazas en Europa (probable)",
+          "resumen": "Cifran la correspondencia reservada, organizan el archivo de cada embajada y enlazan con los correos diplomáticos.",
+          "oficio": "Personal profesional de apoyo técnico adscrito a cada embajada o misión extraordinaria (como Cambrai).",
+          "poderes": [
+            "Cifrar y descifrar los despachos oficiales del embajador",
+            "Custodiar el archivo y los sellos de la legación"
+          ],
+          "relevo": "Designados con visto bueno ministerial como paso previo a Chargé d'affaires o Résident.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
+          "titular_nombre": "Secrétaires d'ambassade en ejercicio",
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "1–2 Secretarios de embajada por corte acreditada"
+          "escalafon": "~24 Secrétaires d'ambassade acreditados"
         },
         {
-          "id": "c1c1-consules",
-          "num": 3,
-          "nombre": "Cónsules de Nación",
-          "nombre_fr": "Consuls",
+          "id": "ce-consules",
+          "num": 9,
+          "nombre": "Cónsules de Nación en puertos extranjeros",
+          "nombre_fr": "Consuls de nation",
           "naturaleza": "comision",
-          "plazas": "Puertos extranjeros (coordinados con Marina)",
-          "resumen": "Protegen mercaderes franceses y remiten avisos comerciales y navales.",
+          "estado": "ejercicio",
+          "estado_txt": "Puertos europeos y Échelles du Levant",
+          "plazas": "~30 consulados (probable · adscritos a Marina)",
+          "resumen": "Protegen mercaderes franceses en puertos extranjeros, ejercen jurisdicción consular y remiten avisos comerciales y navales.",
+          "oficio": "En 1722 los cónsules (especialmente en las Échelles du Levant y Mediterráneo) dependen administrativamente de la Secretaría de Marina, aunque informan de novedades políticas y navales a Exteriores.",
+          "poderes": [
+            "Representar y juzgar disputas de la nación francesa de mercaderes en puertos extranjeros",
+            "Remitir avisos de armamentos, comercio y epidemias (peste de Marsella) a Marina y Exteriores"
+          ],
+          "relevo": "Nombramiento regio por comisión vinculada a Marina y cámaras de comercio.",
           "subgabinete_id": null,
           "enlace_gabinete_id": "gab-1e",
           "enlace_mapa": null,
           "titular_id": null,
-          "titular_nombre": null,
+          "titular_nombre": "Consuls de nation (coordinados con Marina)",
           "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": "Cónsules de Nación en puertos extranjeros y Levante"
+          "escalafon": "~30 Consuls de nation en puertos extranjeros y Levante"
         }
       ]
     },
@@ -1219,7 +2395,7 @@
           "plazas": "Órgano supremo de la minoría (1715–1723)",
           "resumen": "Reúne príncipes de la sangre, pares y ministros; en 1722 su peso político real cede ante el Regente y Dubois.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": null,
+          "enlace_gabinete_id": "gab-regencia",
           "enlace_mapa": null,
           "titular_id": "p03",
           "titular_nombre": "Felipe II de Orleans",
@@ -1296,7 +2472,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
         },
         {
           "id": "c1g-en-haut",
@@ -1307,7 +2484,7 @@
           "plazas": "Ministres d'État convocados por el Rey/Regente",
           "resumen": "Delibera en secreto sobre guerra, paz, alianzas y política exterior.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": null,
+          "enlace_gabinete_id": "gab-exterior",
           "enlace_mapa": null,
           "titular_id": "p03",
           "titular_nombre": "Felipe II de Orleans",
@@ -1328,7 +2505,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_d_en_haut.svg"
         },
         {
           "id": "c1g-despachos",
@@ -1395,7 +2573,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg"
         },
         {
           "id": "c1g-finanzas",
@@ -1406,7 +2585,7 @@
           "plazas": "Jefe del Consejo, Contrôleur général e intendentes",
           "resumen": "Fija la cuantía de la talla, aprueba arriendos generales y supervisa el presupuesto del reino.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": null,
+          "enlace_gabinete_id": "gab-finanzas",
           "enlace_mapa": null,
           "titular_id": "p26",
           "titular_nombre": "Charles Gaspard Dodun",
@@ -1427,7 +2606,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_royal_des_finances.svg"
         },
         {
           "id": "c1g-comercio",
@@ -1459,7 +2639,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_royal_de_commerce.svg"
         },
         {
           "id": "c1g-conciencia",
@@ -1500,7 +2681,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_conscience.svg"
         },
         {
           "id": "c1g-privado",
@@ -1525,7 +2707,8 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_prive.svg"
         }
       ]
     },
@@ -3538,7 +4721,7 @@
           "plazas": "30 intendencias reales",
           "resumen": "Columna vertebral administrativa de la monarquía en impuestos, policía, obras, milicias y tutela local.",
           "subgabinete_id": "gab-4b",
-          "enlace_gabinete_id": "gab-1b",
+          "enlace_gabinete_id": "gab-finanzas",
           "enlace_mapa": {
             "capa": "intendencias"
           },
