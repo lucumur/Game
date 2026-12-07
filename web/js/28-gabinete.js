@@ -238,21 +238,23 @@ function gabMesaConsejoEl(sec){
     const av=el("span",{class:"gab-silla-av"},
       src?el("img",{class:"pt",src,alt:"Retrato de "+tnom}):(typeof bust==="function"?bust():"")
     );
+    const sub=a.subgabinete_id?GAB_BY_ID[a.subgabinete_id]:null;
+    const subN=sub?(sub.asientos||[]).length:0;
+    const esPreside=a.id==="c-rey"||a.id==="c-regente";
     return {
       pos,
-      node:el("button",{
-        type:"button",
+      node:el("div",{
+        role:"button",
+        tabindex:"0",
         class:"gab-silla",
         "data-pos":pos,
         "data-estado":a.estado||"",
         "data-nat":a.naturaleza||"",
         "aria-label":`${a.nombre} (${tnom})`,
-        onclick:()=>openFichaAsiento(sec.id,a.id)
+        onclick:()=>openFichaAsiento(sec.id,a.id),
+        onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaAsiento(sec.id,a.id)}}
       },
-        el("div",{class:"gab-silla-media"},
-          av,
-          el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
-        ),
+        el("div",{class:"gab-silla-media"},av),
         el("div",{class:"gab-silla-info"},
           el("div",{class:"gab-silla-top"},
             el("span",{class:"gab-silla-num"},"#"+a.num),
@@ -260,27 +262,39 @@ function gabMesaConsejoEl(sec){
           ),
           a.nombre_fr?el("span",{class:"gab-silla-fr"},a.nombre_fr):null,
           el("span",{class:"gab-silla-tit"},tnom),
-          a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null
+          a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null,
+          a.resumen?el("p",{class:"gab-silla-desc"},a.resumen):null,
+          sub?el("button",{type:"button",class:"btn sm gab-btn-sub gab-silla-sub",onclick:e=>{e.stopPropagation();abrirGabinete(sub.id)}},`▸ Abrir gabinete (${subN})`):null
+        ),
+        el("div",{class:"gab-silla-right"},
+          esPreside?el("span",{class:"gab-preside-pill"},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),"Preside"):null,
+          el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
         )
       )
     };
   }).sort((x,y)=>(ordenPos[x.pos]??9)-(ordenPos[y.pos]??9)).map(x=>x.node);
 
-  return el("div",{class:"gab-mesa-wrap","aria-label":"Mesa del Conseil d'en haut (1722)"},
-    el("div",{class:"gab-mesa-head"},
-      el("span",{class:"label"},"Cabinet du Conseil · Versalles, 1722"),
-      el("span",{class:"note"},"Pulsa cualquier asiento para abrir su ficha completa")
-    ),
-    el("div",{class:"gab-mesa-stage"},
-      el("div",{class:"gab-mesa-tapis","aria-hidden":"true"},
-        el("div",{class:"gab-mesa-tapis-in"},
-          el("span",{class:"gab-mesa-lis"},"⚜"),
-          el("strong",{class:"gab-mesa-tit"},"Conseil d'en haut"),
-          el("span",{class:"gab-mesa-sub"},"Mesa del Consejo · 1722")
-        )
+  return el("div",{class:"gab-mesa-block"},
+    el("div",{class:"gab-mesa-wrap","aria-label":"Mesa del Conseil d'en haut (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Cabinet du Conseil · Versalles, 1722"),
+        el("span",{class:"note"},"Pulsa cualquier asiento para abrir su ficha completa")
       ),
-      ...sillas
-    )
+      el("div",{class:"gab-mesa-stage"},
+        el("div",{class:"gab-mesa-tapis","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚜"),
+            el("strong",{class:"gab-mesa-tit"},"Conseil d'en haut"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Mesa del Consejo · 1722")
+          )
+        ),
+        ...sillas
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
   );
 }
 
@@ -301,8 +315,8 @@ function cabeceraGabineteEl(gab,padre,conSubir=true){
     el("h2",{},gab.nombre),
     gab.nombre_fr?el("p",{class:"gab-head-fr"},el("em",{},gab.nombre_fr)):null,
     el("p",{class:"gab-preside"},el("span",{class:"label"},"Preside: "),gab.preside||"—"),
-    gab.nota?el("p",{class:"note"},gab.nota):null,
-    gab.importancia?el("div",{class:"gab-importancia"},
+    gab.id!=="gab-1"&&gab.nota?el("p",{class:"note"},gab.nota):null,
+    gab.id!=="gab-1"&&gab.importancia?el("div",{class:"gab-importancia"},
       el("span",{class:"label"},"Importancia en 1722"),
       el("p",{},gab.importancia)
     ):null
@@ -407,14 +421,13 @@ function drawGabinete(){
   if(gab.id===rama.raiz_id&&seccionesN1.length>1){
     if(head)head.hidden=true;
     seccionesN1.forEach(sec=>{
-      const gridCls="gab-grid"+((sec.asientos||[]).length===5?" gab-grid-5":"");
-      const grid=el("div",{class:gridCls});
-      (sec.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(sec,a)));
+      const esMesa=sec.id==="gab-1";
+      const grid=esMesa?null:el("div",{class:"gab-grid"+((sec.asientos||[]).length===5?" gab-grid-5":"")});
+      if(grid)(sec.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(sec,a)));
       seats.append(
         el("section",{class:"gab-sec"},
           el("div",{class:"gab-head"},cabeceraGabineteEl(sec,null,false)),
-          gabMesaConsejoEl(sec),
-          grid,
+          esMesa?gabMesaConsejoEl(sec):grid,
           gabTimelineEl(sec.hitos)
         )
       );
@@ -423,14 +436,17 @@ function drawGabinete(){
     return;
   }
 
-  /* 3. Cabecera del gabinete abierto + rejilla única */
+  /* 3. Cabecera del gabinete abierto + rejilla única (o mesa en gab-1) */
   const padre=gab.padre_id?GAB_BY_ID[gab.padre_id]:null;
   if(head)head.append(cabeceraGabineteEl(gab,padre,true));
   const mesa=gabMesaConsejoEl(gab);
-  if(mesa)seats.append(mesa);
-  const grid=el("div",{class:"gab-grid"+((gab.asientos||[]).length===5?" gab-grid-5":"")});
-  (gab.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(gab,a)));
-  seats.append(grid);
+  if(mesa){
+    seats.append(mesa);
+  } else {
+    const grid=el("div",{class:"gab-grid"+((gab.asientos||[]).length===5?" gab-grid-5":"")});
+    (gab.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(gab,a)));
+    seats.append(grid);
+  }
   const tl=gabTimelineEl(gab.hitos);
   if(tl)seats.append(tl);
 
