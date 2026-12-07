@@ -298,7 +298,7 @@
           ],
           "relevo": "Oficio vitalicio e inamovible: el Rey no puede destituir al Canciller ni nombrar sucesor mientras viva. Si cae en desgracia (como d'Aguesseau en febrero de 1722), es exiliado de la corte y se le retiran los sellos, pero conserva título, honores y rango de por vida.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-2",
+          "enlace_gabinete_id": "gab-1a",
           "enlace_mapa": null,
           "titular_id": "p141",
           "titular_nombre": "Henri François d'Aguesseau",
@@ -351,7 +351,7 @@
           ],
           "relevo": "Comisión revocable ad nutum en cualquier momento por orden del Rey (al exigir la devolución de las cajas del Sello). Puede reunirse de nuevo en la persona del Canciller titular sin esperar vacante.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-2",
+          "enlace_gabinete_id": "gab-1a",
           "enlace_mapa": null,
           "titular_id": "p25",
           "titular_nombre": "Joseph Fleuriau d'Armenonville",
@@ -746,344 +746,6 @@
           ],
           "escalafon": null,
           "sello": "datos/sellos/conseil_de_regence.svg"
-        }
-      ]
-    },
-    {
-      "id": "gab-1a",
-      "codigo": "1.A",
-      "rama": "consejos",
-      "nivel": 1,
-      "padre_id": null,
-      "nombre": "Mesa Contigua: Conseil d'État y Gran Cancillería",
-      "nombre_fr": "Conseil d'État privé & Grande Chancellerie",
-      "preside": "Canciller / Guardasellos y Decano del Consejo de Estado",
-      "nota": "Prepara edictos, examina recursos de casación y sella en cera las cartas patentes del Reino bajo la dirección del Canciller y el Guardasellos.",
-      "importancia": "Reúne en un solo plano los dos niveles administrativos que antes quedaban separados: la mesa de despacho jurídico (Decano, Secretario del Sello y los 4 Escribanos Jefes por cuartel) y el amplio cuerpo de Consejeros de Estado, Maîtres des requêtes y oficiales de la Gran Cancillería que sostienen el trabajo legal diario de la Monarquía.",
-      "congreso": {
-        "titulo": "Hemiciclo del Conseil d'État y Gran Cancillería",
-        "subtitulo": "148 puntos esquemáticos (Secrétaires du Roi a escala 1:10 → ~240 plazas) · pulsa cualquier sector para abrir su ficha",
-        "etiqueta_centro": "ESCAÑOS (1:10 SEC.)",
-        "sectores": [
-          {
-            "id": "maitres",
-            "nombre": "Maîtres des requêtes de l'Hôtel",
-            "escanos": 80,
-            "etiqueta": "80 plazas",
-            "color": "#5c9ce6",
-            "gab_id": "gab-1a",
-            "asiento_id": "c1a-maitres-requetes"
-          },
-          {
-            "id": "ord",
-            "nombre": "Conseillers d'État ordinaires",
-            "escanos": 24,
-            "etiqueta": "24 plazas",
-            "color": "#e6c267",
-            "gab_id": "gab-1a",
-            "asiento_id": "c1a-ordinarios"
-          },
-          {
-            "id": "sem",
-            "nombre": "Conseillers d'État par semestre",
-            "escanos": 12,
-            "etiqueta": "12 plazas (2 sem.)",
-            "color": "#a78be0",
-            "gab_id": "gab-1a",
-            "asiento_id": "c1a-semestrales"
-          },
-          {
-            "id": "aud",
-            "nombre": "Grands audienciers de France",
-            "escanos": 4,
-            "etiqueta": "4 (por cuartel)",
-            "color": "#76b888",
-            "gab_id": "gab-1a",
-            "asiento_id": "c1a-audienciers"
-          },
-          {
-            "id": "ctrl",
-            "nombre": "Grands contrôleurs de la Chancellerie",
-            "escanos": 4,
-            "etiqueta": "4 (por cuartel)",
-            "color": "#d98245",
-            "gab_id": "gab-1a",
-            "asiento_id": "c1a-controleurs"
-          },
-          {
-            "id": "sec",
-            "nombre": "Grands secrétaires du Roi",
-            "escanos": 24,
-            "etiqueta": "~240 plazas (1:10)",
-            "color": "#c85268",
-            "gab_id": "gab-1a",
-            "asiento_id": "c1a-secretaires"
-          }
-        ]
-      },
-      "asientos": [
-        {
-          "id": "c1a-decano",
-          "num": 1,
-          "nombre": "Decano de los Consejeros de Estado",
-          "nombre_fr": "Doyen du Conseil d'État",
-          "naturaleza": "comision",
-          "estado": "ejercicio",
-          "estado_txt": "Preside las salas técnicas",
-          "plazas": "1 decano (el consejero más antiguo)",
-          "resumen": "Encabeza el cuerpo de Consejeros de Estado que redactan informes, ordenan el orden de los debates y presiden las comisiones ordinarias.",
-          "oficio": "El Consejero de Estado más antiguo en orden de recepción ejerce el decanato, dirige las comisiones preparatorias de edictos y preside el Consejo Privado en ausencia del Canciller y del Guardasellos.",
-          "poderes": [
-            "Presidir comisiones jurídicas y de contencioso administrativo del Consejo",
-            "Distribuir expedientes junto al Canciller o Guardasellos entre consejeros ordinarios y semestrales"
-          ],
-          "relevo": "Por antigüedad estricta entre los Conseillers d'État ordinaires (vitalicio mientras conserva el rango).",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": "Por verificar (Almanach royal 1722)",
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null,
-          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
-        },
-        {
-          "id": "c1a-sec-sello",
-          "num": 2,
-          "nombre": "Secretario del Sello",
-          "nombre_fr": "Secrétaire du Sceau",
-          "naturaleza": "oficio_venal",
-          "estado": "ejercicio",
-          "estado_txt": "Expedición del Gran Sello",
-          "plazas": "Oficial mayor de la mesa del sello",
-          "resumen": "Prepara, refrenda y coordina ante el Guardasellos los despachos, provisiones de oficios y cartas patentes listas para sellar.",
-          "oficio": "Oficial de enlace entre la mesa técnica del Guardasellos y el Colegio de la Gran Cancillería durante las audiencias del Sello.",
-          "poderes": [
-            "Ordenar las minutas de cartas patentes, remisiones y privilegios antes de la ceremonia del Sceau",
-            "Refrendar actas expedidas por la Grande Chancellerie"
-          ],
-          "relevo": "Provisión vinculada al entorno de confianza del Guardasellos o Canciller y al cuerpo de Secrétaires du Roi.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": "Oficial de la Grande Chancellerie (1722)",
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null,
-          "sello": "datos/sellos/grands-secretaires-du-roi.svg"
-        },
-        {
-          "id": "c1a-escribano",
-          "num": 3,
-          "nombre": "Escribanos Jefes del Consejo Privado",
-          "nombre_fr": "4 Greffiers en chef du Conseil des parties",
-          "naturaleza": "oficio_venal",
-          "estado": "ejercicio",
-          "estado_txt": "4 titulares · rotación por cuartel",
-          "plazas": "4 oficios venales (1 por trimestre)",
-          "resumen": "Cuatro escribanos en jefe alternos que registran, redactan y custodian los fallos del Consejo Privado en casación y conflictos de jurisdicción.",
-          "oficio": "Cuerpo de cuatro escribanos mayores en servicio por cuartel (enero, abril, julio y octubre). Autentican todos los arrêts del Conseil d'État privé.",
-          "poderes": [
-            "Dar fe y redactar las minutas oficiales de los fallos del Consejo Privado",
-            "Custodiar los registros de casación y entregar copias ejecutorias"
-          ],
-          "relevo": "Cuatro oficios venales patrimoniales ejercidos por turnos trimestrales.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": "4 titulares por cuartel (Ene · Abr · Jul · Oct)",
-          "tipo_asiento": "colectivo",
-          "titulares": [
-            {
-              "id": null,
-              "nombre": "Greffier en chef · Cuartel de Enero",
-              "nota": "Servicio de enero–marzo (nombre exacto en Almanach royal 1722 por verificar)",
-              "confianza": "confirmado",
-              "fuente": "Almanach royal 1722 / estructura por cuarteles"
-            },
-            {
-              "id": null,
-              "nombre": "Greffier en chef · Cuartel de Abril",
-              "nota": "Servicio de abril–junio (turno activo en junio de 1722; nombre por verificar)",
-              "confianza": "confirmado",
-              "fuente": "Almanach royal 1722 / estructura por cuarteles"
-            },
-            {
-              "id": null,
-              "nombre": "Greffier en chef · Cuartel de Julio",
-              "nota": "Servicio de julio–septiembre (nombre por verificar)",
-              "confianza": "confirmado",
-              "fuente": "Almanach royal 1722 / estructura por cuarteles"
-            },
-            {
-              "id": null,
-              "nombre": "Greffier en chef · Cuartel de Octubre",
-              "nota": "Servicio de octubre–diciembre (nombre por verificar)",
-              "confianza": "confirmado",
-              "fuente": "Almanach royal 1722 / estructura por cuarteles"
-            }
-          ],
-          "escalafon": "4 Greffiers en chef del Consejo Privado (rotación trimestral por cuartel)",
-          "sello": "datos/sellos/greffier-du-conseil-des-parties.svg"
-        },
-        {
-          "id": "c1a-maitres-requetes",
-          "num": 4,
-          "nombre": "Maestres de Súplicas de la Casa",
-          "nombre_fr": "Maîtres des requêtes de l'Hôtel",
-          "naturaleza": "oficio_venal",
-          "estado": "ejercicio",
-          "estado_txt": "80 plazas en servicio por cuartel",
-          "plazas": "80 oficios venales (rotación por cuartel)",
-          "resumen": "Cuerpo jurídico de élite; instruyen súplicas, actúan como relatores de pie ante el Consejo y forman la cantera directa de los intendentes.",
-          "oficio": "Magistrados jóvenes de alta toga que presentan los expedientes en el Conseil privé y reciben comisiones de intendencia provincial.",
-          "poderes": [
-            "Relatar todas las causas de casación y súplicas elevadas al Consejo del Rey",
-            "Suministrar los futuros Intendentes provinciales y de Finanzas"
-          ],
-          "relevo": "Oficios venales muy costosos (~100.000–150.000 libras) con rotación trimestral en las sesiones.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-4b",
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "80 Maîtres des requêtes de l'Hôtel (servicio rotatorio por cuartel)",
-          "sello": "datos/sellos/maitres-des-requetes-de-lhotel.svg"
-        },
-        {
-          "id": "c1a-ordinarios",
-          "num": 5,
-          "nombre": "Consejeros de Estado ordinarios",
-          "nombre_fr": "Conseillers d'État ordinaires",
-          "naturaleza": "comision",
-          "estado": "ejercicio",
-          "estado_txt": "24 plazas anuales (Toga, Espada, Iglesia)",
-          "plazas": "24 plazas permanentes todo el año",
-          "resumen": "Asisten todo el año a las sesiones del Consejo y dirigen las comisiones permanentes de legislación y contencioso.",
-          "oficio": "Núcleo estable del Conseil d'État fijado tras el reglamento de 1673 (toga mayoritaria junto a consejeros de Iglesia y de Espada).",
-          "poderes": [
-            "Votar con asiento fijo en el Conseil privé y presidir juntas de hacienda, comercio y justicia",
-            "Redactar las grandes ordenanzas y reglamentos del Reino"
-          ],
-          "relevo": "Comisión vitalicia otorgada por el Rey entre antiguos intendentes o consejeros semestrales veteranos.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "24 Conseillers d'État ordinaires en servicio anual permanente",
-          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
-        },
-        {
-          "id": "c1a-semestrales",
-          "num": 6,
-          "nombre": "Consejeros de Estado semestrales",
-          "nombre_fr": "Conseillers d'État par semestre",
-          "naturaleza": "comision",
-          "estado": "ejercicio",
-          "estado_txt": "12 plazas en 2 turnos semestrales",
-          "plazas": "12 consejeros (6 por semestre)",
-          "resumen": "Sirven seis meses al año en las salas ordinarias y ponencias del Consejo, antes de ascender por antigüedad a ordinarios.",
-          "oficio": "Creado por el reglamento del 3 de enero de 1673 para ampliar el cuerpo del Consejo alternando en semestres de enero y julio.",
-          "poderes": [
-            "Participar con voz y voto en el Conseil des parties durante su semestre de servicio",
-            "Cubrir las vacantes en la lista de ordinarios por antigüedad"
-          ],
-          "relevo": "Por nombramiento regio entre antiguos maîtres des requêtes o intendentes retirados.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "12 Conseillers d'État par semestre (dos turnos de 6 meses)",
-          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
-        },
-        {
-          "id": "c1a-audienciers",
-          "num": 7,
-          "nombre": "Grandes Audiencieros de Francia",
-          "nombre_fr": "Grands audienciers de France",
-          "naturaleza": "oficio_venal",
-          "estado": "ejercicio",
-          "estado_txt": "4 oficios (1 por cuartel)",
-          "plazas": "4 Grands audienciers por cuartel",
-          "resumen": "Primeros oficiales de la Grande Chancellerie: reciben las cartas reales, examinan las peticiones y presentan los documentos al Gran Sello.",
-          "oficio": "Encargados en servicio trimestral (cuartel) de clasificar y leer ante el Canciller o Guardasellos las provisiones, edictos y gracias antes del sellado.",
-          "poderes": [
-            "Presentar al Gran Sello todas las cartas patentes y provisiones de oficios",
-            "Llevar los registros de audiencia y percepción de tasas del Sello"
-          ],
-          "relevo": "Cuatro oficios venales alternos de rango superior en la Grande Chancellerie.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "4 Grands audienciers de France en rotación trimestral",
-          "sello": "datos/sellos/grands-audienciers-du-roi.svg"
-        },
-        {
-          "id": "c1a-controleurs",
-          "num": 8,
-          "nombre": "Grandes Interventores de la Cancillería",
-          "nombre_fr": "Grands contrôleurs de la Grande Chancellerie",
-          "naturaleza": "oficio_venal",
-          "estado": "ejercicio",
-          "estado_txt": "4 oficios (1 por cuartel)",
-          "plazas": "4 Grands contrôleurs por cuartel",
-          "resumen": "Verifican las cuentas de derechos del Sello, supervisan informaciones de vida y costumbres y aplican la contramarca (contre-sceau).",
-          "oficio": "Oficiales alternos que fiscalizan la regularidad de cada despacho sellado y las tasas ingresadas en la Audiencia de Cancillería.",
-          "poderes": [
-            "Controlar el registro de cartas patentes y tasas del Sceau",
-            "Asistir al Guardasellos en la verificación jurídica previa al sellado"
-          ],
-          "relevo": "Cuatro oficios venales alternos por cuartel.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "4 Grands contrôleurs de l'audience de France (por cuartel)",
-          "sello": "datos/sellos/grands-controleurs-du-roi.svg"
-        },
-        {
-          "id": "c1a-secretaires",
-          "num": 9,
-          "nombre": "Grandes Secretarios del Rey",
-          "nombre_fr": "Grands secrétaires du Roi, maison, couronne de France",
-          "naturaleza": "oficio_venal",
-          "estado": "ejercicio",
-          "estado_txt": "~240–300 oficios · nobleza inmediata",
-          "plazas": "Colegio de ~240–300 plazas (escala 1:10 en hemiciclo)",
-          "resumen": "Prestigioso colegio encargado de redactar, firmar y despachar las actas de cancillería; su compra otorga nobleza transmisible (savonnette à vilain).",
-          "oficio": "La compañía más codiciada por financieros y grandes burgueses: redacta formalmente cartas reales y confiere privilegios nobiliarios y exención fiscal de por vida tras veinte años o fallecimiento en el cargo.",
-          "poderes": [
-            "Redactar y firmar al pie todas las cartas patentes presentadas en la Grande Chancellerie",
-            "Transmitir nobleza hereditaria tras 20 años de ejercicio o muerte en oficio"
-          ],
-          "relevo": "Oficios venales comprados en el mercado de cargos (cotizados entre financieros y mercaderes enriquecidos).",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Colegio de ~240–300 Conseillers-secrétaires du Roi",
-          "sello": "datos/sellos/grands-secretaires-du-roi.svg"
         }
       ]
     },
@@ -2621,7 +2283,7 @@
           "naturaleza": "oficio_venal",
           "plazas": "1.ª Corte Soberana y Corte de los Pares",
           "resumen": "Cubre cerca de un tercio del reino, registra las leyes reales y juzga a los Pares de Francia.",
-          "subgabinete_id": null,
+          "subgabinete_id": "gab-2a",
           "enlace_gabinete_id": null,
           "enlace_mapa": {
             "capa": "parlamentos"
@@ -2650,7 +2312,7 @@
           "naturaleza": "oficio_venal",
           "plazas": "14 cortes territoriales",
           "resumen": "Cortes supremas de apelación y registro de edictos en las provincias fuera de la jurisdicción de París.",
-          "subgabinete_id": null,
+          "subgabinete_id": "gab-2b",
           "enlace_gabinete_id": null,
           "enlace_mapa": {
             "capa": "parlamentos"
@@ -2688,7 +2350,7 @@
           ],
           "escalafon": null,
           "estado": "ejercicio",
-          "estado_txt": "Cuentas reales · subgabinete 2.C"
+          "estado_txt": "Cuentas reales · subgabinete 2.E"
         },
         {
           "id": "j-aides-monnaies",
@@ -2726,15 +2388,494 @@
           "titulares": [],
           "escalafon": "4 escalones: Châtelet de París → ~100 Présidiaux → ~400 Bailliages/Sénéchaussées → Prévôtés",
           "estado": "ejercicio",
-          "estado_txt": "Justicia ordinaria · subgabinete 2.D"
+          "estado_txt": "Justicia ordinaria · subgabinete 2.F"
         }
       ],
       "nombre_fr": "Cours souveraines & Justice du Royaume",
       "importancia": "En junio de 1722, la cúspide judicial del Reino se articula entre el Parlamento de París, los trece parlamentos y consejos soberanos provinciales, el Gran Consejo (jurisdicción itinerante del Rey), las cortes especializadas de Cuentas, Ayudas y Monedas, y la base ordinaria de Châtelet, Presidiales y Bailías."
     },
     {
-      "id": "gab-2a",
+      "id": "gab-1a",
       "codigo": "2.A",
+      "rama": "justicia",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Consejo Privado o de las Partes",
+      "nombre_fr": "Conseil d'État privé, dit Conseil des parties",
+      "preside": "El Canciller de oficio; en 1722, el Guardasellos Fleuriau d'Armenonville (d'Aguesseau, exiliado en Fresnes)",
+      "nota": "Sección judicial del Consejo del Rey: casa sentencias de las cortes soberanas, dirime conflictos de jurisdicción (règlements de juges), juzga avocaciones y contrariétés d'arrêts.",
+      "importancia": "Es el Consejo del Rey actuando como tribunal: el sillón del Rey queda vacío a la cabecera, el Guardasellos preside a su derecha, los consejeros de Estado juzgan sentados y los maîtres des requêtes relatan de pie. Por encima de los Parlamentos en casación, es el lugar donde una familia puede deshacer un fallo adverso o donde el Gobierno retira una causa a una corte hostil.",
+      "congreso": {
+        "titulo": "Hemiciclo del Consejo de las Partes",
+        "subtitulo": "Consejeros de Estado y maîtres des requêtes · pulsa cualquier sector para abrir su ficha",
+        "etiqueta_centro": "PLAZAS (1722)",
+        "sectores": [
+          {
+            "id": "ord",
+            "nombre": "Conseillers d'État ordinaires",
+            "escanos": 18,
+            "etiqueta": "18 plazas (probable)",
+            "color": "#e6c267",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-ordinarios"
+          },
+          {
+            "id": "sem",
+            "nombre": "Conseillers d'État par semestre",
+            "escanos": 12,
+            "etiqueta": "12 plazas (2 sem.)",
+            "color": "#a78be0",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-semestrales"
+          },
+          {
+            "id": "maitres",
+            "nombre": "Maîtres des requêtes de l'Hôtel",
+            "escanos": 80,
+            "etiqueta": "80 plazas",
+            "color": "#5c9ce6",
+            "gab_id": "gab-1a",
+            "asiento_id": "c1a-maitres-requetes"
+          }
+        ]
+      },
+      "asientos": [
+        {
+          "id": "cp-fauteuil-rey",
+          "num": 1,
+          "nombre": "Sillón del Rey (vacío)",
+          "nombre_fr": "Fauteuil du Roi",
+          "naturaleza": "soberania",
+          "estado": "ejercicio",
+          "estado_txt": "Presencia simbólica · sillón vacío",
+          "insignia": "👑",
+          "sello": "datos/sellos/roi-france-navarre.svg",
+          "plazas": "1 sillón a la cabecera, siempre vacío",
+          "resumen": "El Rey no asiste: su sillón vacío preside la mesa y los arrêts se dictan en su nombre, como si estuviera presente.",
+          "oficio": "Ficción jurídica de la presencia real: el Consejo de las Partes es el Consejo del Rey y juzga con la autoridad del soberano aunque este no se siente. El Canciller (o el Guardasellos) ocupa el sitio a la derecha del sillón.",
+          "poderes": [
+            "Toda decisión del Consejo es un arrêt du Conseil d'État du Roi, dictado en nombre del Rey",
+            "Nadie ocupa el sillón: sentarse en él o darle la espalda sería una falta grave de etiqueta"
+          ],
+          "relevo": "No aplica: representa al Rey reinante.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-1",
+          "enlace_mapa": null,
+          "titular_id": "p01",
+          "titular_nombre": "Luis XV (presente por ficción)",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p01",
+              "nombre": "Luis XV",
+              "nota": "No asiste en persona; el sillón vacío representa su presencia",
+              "confianza": "confirmado",
+              "fuente": "Estructura del Conseil du roi (M. Antoine, Le Conseil du roi sous le règne de Louis XV, 1970)"
+            }
+          ],
+          "siguientes_candidatos": [],
+          "escalafon": null
+        },
+        {
+          "id": "cp-presidente",
+          "num": 2,
+          "nombre": "Presidente del Consejo (Guardasellos)",
+          "nombre_fr": "Garde des sceaux, président du Conseil des parties",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Preside desde el 28 feb. 1722",
+          "insignia": "🔏",
+          "sello": "datos/sellos/garde-des-sceaux.svg",
+          "plazas": "1 (de oficio el Canciller; en su defecto el Guardasellos)",
+          "resumen": "Preside sentado a la derecha del sillón del Rey. En 1722 lo hace Armenonville, porque el Canciller d'Aguesseau perdió los sellos y está exiliado en Fresnes.",
+          "oficio": "El Canciller de Francia preside de oficio el Conseil des parties. Cuando el Rey le retira los sellos, la presidencia efectiva pasa al Guardasellos, que distribuye los expedientes entre los relatores y recoge los votos.",
+          "poderes": [
+            "Abrir la sesión, dar la palabra al maître des requêtes relator y recoger los votos de los consejeros",
+            "Distribuir los expedientes de casación, règlements de juges y avocaciones",
+            "Firmar y hacer sellar los arrêts resultantes"
+          ],
+          "relevo": "Sigue al titular de los sellos: si el Rey los devuelve al Canciller o los confía a otro, cambia el presidente.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-1",
+          "enlace_mapa": null,
+          "titular_id": "p25",
+          "titular_nombre": "Joseph Fleuriau d'Armenonville",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "nota": "Guardasellos desde el 28 de febrero de 1722; preside en lugar del Canciller",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "siguientes_candidatos": [
+            {
+              "id": "p141",
+              "nombre": "Henri François d'Aguesseau",
+              "nota": "Canciller titular y presidente de oficio; exiliado en Fresnes, no asiste. Vuelve a la corte en 1727, pero los sellos van a Chauvelin; solo los recupera en 1737.",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Saint-Simon"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "c1a-decano",
+          "num": 3,
+          "nombre": "Decano de los Consejeros de Estado",
+          "nombre_fr": "Doyen du Conseil d'État",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Nombre de 1722 por verificar",
+          "plazas": "1 decano (el consejero más antiguo)",
+          "resumen": "El consejero de Estado más antiguo. Encabeza el banco de los consejeros y preside las comisiones del Consejo; el Consejo de las Partes lo preside el Canciller o el Guardasellos.",
+          "oficio": "El Consejero de Estado más antiguo en orden de recepción ejerce el decanato: ocupa el primer lugar en el banco de los consejeros y preside las comisiones preparatorias.",
+          "poderes": [
+            "Presidir comisiones jurídicas y de contencioso administrativo del Consejo",
+            "Distribuir expedientes junto al Canciller o Guardasellos entre consejeros ordinarios y semestrales"
+          ],
+          "relevo": "Por antigüedad estricta entre los Conseillers d'État ordinaires (vitalicio mientras conserva el rango).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Por verificar (Almanach royal 1722)",
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
+        },
+        {
+          "id": "c1a-ordinarios",
+          "num": 4,
+          "nombre": "Consejeros de Estado ordinarios",
+          "nombre_fr": "Conseillers d'État ordinaires",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "18 plazas: toga, Iglesia y Espada (probable)",
+          "plazas": "18 ordinarios: 12 de toga, 3 de Iglesia y 3 de Espada (reglamento de 1673; probable, verificar en Almanach royal 1722)",
+          "resumen": "Juzgan sentados, en sillones de cuero negro, y votan los arrêts del Consejo de las Partes durante todo el año.",
+          "oficio": "Núcleo estable del Conseil d'État según el reglamento de 1673, que fija 30 consejeros de Estado (24 de toga, 3 de Iglesia y 3 de Espada); los de toga se reparten entre ordinarios y semestrales.",
+          "poderes": [
+            "Votar con asiento fijo en el Conseil privé y presidir juntas de hacienda, comercio y justicia",
+            "Redactar las grandes ordenanzas y reglamentos del Reino"
+          ],
+          "relevo": "Comisión vitalicia otorgada por el Rey entre antiguos intendentes o consejeros semestrales veteranos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "18 Conseillers d'État ordinaires (12 de toga, 3 de Iglesia, 3 de Espada; probable)",
+          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
+        },
+        {
+          "id": "c1a-semestrales",
+          "num": 5,
+          "nombre": "Consejeros de Estado semestrales",
+          "nombre_fr": "Conseillers d'État par semestre",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "12 de toga en dos semestres (probable)",
+          "plazas": "12 consejeros de toga que sirven por semestres (probable)",
+          "resumen": "Consejeros de toga que sirven medio año en el Consejo; ascienden a ordinarios por antigüedad.",
+          "oficio": "Creado por el reglamento del 3 de enero de 1673 para ampliar el cuerpo del Consejo alternando en semestres de enero y julio.",
+          "poderes": [
+            "Participar con voz y voto en el Conseil des parties durante su semestre de servicio",
+            "Cubrir las vacantes en la lista de ordinarios por antigüedad"
+          ],
+          "relevo": "Por nombramiento regio entre antiguos maîtres des requêtes o intendentes retirados.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "12 Conseillers d'État de toga par semestre (probable)",
+          "sello": "datos/sellos/doyen-du-conseil-detat.svg"
+        },
+        {
+          "id": "c1a-maitres-requetes",
+          "num": 6,
+          "nombre": "Maestres de Súplicas de la Casa",
+          "nombre_fr": "Maîtres des requêtes de l'Hôtel",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "80 plazas en servicio por cuartel",
+          "plazas": "80 oficios venales (rotación por cuartel)",
+          "resumen": "Relatores del Consejo: exponen de pie cada causa ante los consejeros sentados. Son la cantera de los intendentes.",
+          "oficio": "Magistrados jóvenes de alta toga que instruyen los expedientes y los relatan de pie en el Conseil des parties; el Rey saca de ellos a los intendentes de provincia y de finanzas.",
+          "poderes": [
+            "Relatar todas las causas de casación y súplicas elevadas al Consejo del Rey",
+            "Suministrar los futuros Intendentes provinciales y de Finanzas"
+          ],
+          "relevo": "Oficios venales muy costosos (~100.000–150.000 libras) con rotación trimestral en las sesiones.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-4b",
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "80 Maîtres des requêtes de l'Hôtel (servicio rotatorio por cuartel)",
+          "sello": "datos/sellos/maitres-des-requetes-de-lhotel.svg"
+        },
+        {
+          "id": "c1a-escribano",
+          "num": 7,
+          "nombre": "Escribanos Jefes del Consejo Privado",
+          "nombre_fr": "4 Greffiers en chef du Conseil des parties",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "4 titulares · rotación por cuartel",
+          "plazas": "4 oficios venales (1 por trimestre)",
+          "resumen": "Cuatro escribanos en jefe alternos que registran, redactan y custodian los fallos del Consejo Privado en casación y conflictos de jurisdicción.",
+          "oficio": "Cuerpo de cuatro escribanos mayores en servicio por cuartel (enero, abril, julio y octubre). Autentican todos los arrêts del Conseil d'État privé.",
+          "poderes": [
+            "Dar fe y redactar las minutas oficiales de los fallos del Consejo Privado",
+            "Custodiar los registros de casación y entregar copias ejecutorias"
+          ],
+          "relevo": "Cuatro oficios venales patrimoniales ejercidos por turnos trimestrales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "4 titulares por cuartel (Ene · Abr · Jul · Oct)",
+          "tipo_asiento": "colectivo",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Enero",
+              "nota": "Servicio de enero–marzo (nombre exacto en Almanach royal 1722 por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            },
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Abril",
+              "nota": "Servicio de abril–junio (turno activo en junio de 1722; nombre por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            },
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Julio",
+              "nota": "Servicio de julio–septiembre (nombre por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            },
+            {
+              "id": null,
+              "nombre": "Greffier en chef · Cuartel de Octubre",
+              "nota": "Servicio de octubre–diciembre (nombre por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722 / estructura por cuarteles"
+            }
+          ],
+          "escalafon": "4 Greffiers en chef del Consejo Privado (rotación trimestral por cuartel)",
+          "sello": "datos/sellos/greffier-du-conseil-des-parties.svg"
+        },
+        {
+          "id": "cp-avocats",
+          "num": 8,
+          "nombre": "Abogados en los Consejos del Rey",
+          "nombre_fr": "Avocats aux Conseils du Roi",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "Monopolio de los escritos ante el Consejo",
+          "insignia": "📜",
+          "sello": "datos/sellos/maitres-des-requetes-de-lhotel.svg",
+          "plazas": "Número en 1722 por verificar (Almanach royal); en 1738 el cuerpo se refunde en 70 oficios",
+          "resumen": "Redactan y firman las demandas y memorias de las partes ante el Consejo. Sin uno de ellos no se puede pedir la casación de una sentencia.",
+          "oficio": "Oficiales ministeriales que representan a las partes en el procedimiento escrito del Conseil des parties: presentan la demanda en casación o en règlement de juges y responden a la parte contraria.",
+          "poderes": [
+            "Introducir las demandas de casación, règlements de juges y avocaciones",
+            "Conocer los expedientes antes que los jueces: saber quién pleitea contra quién"
+          ],
+          "relevo": "Oficios venales y transmisibles.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Cuerpo de avocats aux Conseils (cifra de 1722 pendiente; 70 oficios desde 1738 — probable)"
+        }
+      ],
+      "hitos": [
+        {
+          "fecha": "28 feb. 1722",
+          "titulo": "Los sellos cambian de manos",
+          "detalle": "D'Aguesseau entrega los sellos y parte al exilio en Fresnes; Fleuriau d'Armenonville, guardasellos, preside el Consejo."
+        },
+        {
+          "fecha": "15 jun. 1722",
+          "titulo": "El Consejo sigue a la corte",
+          "detalle": "Con el regreso del Rey a Versalles, el Consejo del Rey y sus secciones vuelven al palacio."
+        }
+      ]
+    },
+    {
+      "id": "gab-2-canc",
+      "codigo": "2.B",
+      "rama": "justicia",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Gran Cancillería de Francia",
+      "nombre_fr": "Grande Chancellerie de France",
+      "preside": "El Canciller de oficio; en 1722, el Guardasellos Fleuriau d'Armenonville (audiencia del Sello)",
+      "nota": "Oficina del Gran Sello: examina, controla, registra y sella las cartas patentes, provisiones de oficios, gracias y edictos del Reino.",
+      "importancia": "Institución distinta del Consejo Privado aunque dependa del mismo jefe: el Consejo juzga, la Cancillería sella. En 1722 el Guardasellos celebra la audiencia del Sello en lugar del Canciller exiliado, y los oficios de secrétaire du Roi siguen siendo la vía más rápida de ennoblecimiento para financieros.",
+      "asientos": [
+        {
+          "id": "c1a-sec-sello",
+          "num": 1,
+          "nombre": "Secretario del Sello",
+          "nombre_fr": "Secrétaire du Sceau",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "Expedición del Gran Sello",
+          "plazas": "Oficial mayor de la mesa del sello",
+          "resumen": "Prepara, refrenda y coordina ante el Guardasellos los despachos, provisiones de oficios y cartas patentes listas para sellar.",
+          "oficio": "Oficial de enlace entre la mesa técnica del Guardasellos y el Colegio de la Gran Cancillería durante las audiencias del Sello.",
+          "poderes": [
+            "Ordenar las minutas de cartas patentes, remisiones y privilegios antes de la ceremonia del Sceau",
+            "Refrendar actas expedidas por la Grande Chancellerie"
+          ],
+          "relevo": "Provisión vinculada al entorno de confianza del Guardasellos o Canciller y al cuerpo de Secrétaires du Roi.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Oficial de la Grande Chancellerie (1722)",
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "sello": "datos/sellos/grands-secretaires-du-roi.svg"
+        },
+        {
+          "id": "c1a-audienciers",
+          "num": 2,
+          "nombre": "Grandes Audiencieros de Francia",
+          "nombre_fr": "Grands audienciers de France",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "4 oficios (1 por cuartel)",
+          "plazas": "4 Grands audienciers por cuartel",
+          "resumen": "Primeros oficiales de la Grande Chancellerie: reciben las cartas reales, examinan las peticiones y presentan los documentos al Gran Sello.",
+          "oficio": "Encargados en servicio trimestral (cuartel) de clasificar y leer ante el Canciller o Guardasellos las provisiones, edictos y gracias antes del sellado.",
+          "poderes": [
+            "Presentar al Gran Sello todas las cartas patentes y provisiones de oficios",
+            "Llevar los registros de audiencia y percepción de tasas del Sello"
+          ],
+          "relevo": "Cuatro oficios venales alternos de rango superior en la Grande Chancellerie.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "4 Grands audienciers de France en rotación trimestral",
+          "sello": "datos/sellos/grands-audienciers-du-roi.svg"
+        },
+        {
+          "id": "c1a-controleurs",
+          "num": 3,
+          "nombre": "Grandes Interventores de la Cancillería",
+          "nombre_fr": "Grands contrôleurs de la Grande Chancellerie",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "4 oficios (1 por cuartel)",
+          "plazas": "4 Grands contrôleurs por cuartel",
+          "resumen": "Verifican las cuentas de derechos del Sello, supervisan informaciones de vida y costumbres y aplican la contramarca (contre-sceau).",
+          "oficio": "Oficiales alternos que fiscalizan la regularidad de cada despacho sellado y las tasas ingresadas en la Audiencia de Cancillería.",
+          "poderes": [
+            "Controlar el registro de cartas patentes y tasas del Sceau",
+            "Asistir al Guardasellos en la verificación jurídica previa al sellado"
+          ],
+          "relevo": "Cuatro oficios venales alternos por cuartel.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "4 Grands contrôleurs de l'audience de France (por cuartel)",
+          "sello": "datos/sellos/grands-controleurs-du-roi.svg"
+        },
+        {
+          "id": "c1a-secretaires",
+          "num": 4,
+          "nombre": "Grandes Secretarios del Rey",
+          "nombre_fr": "Grands secrétaires du Roi, maison, couronne de France",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "~240–300 oficios · nobleza inmediata",
+          "plazas": "Colegio de ~240–300 plazas (escala 1:10 en hemiciclo)",
+          "resumen": "Prestigioso colegio encargado de redactar, firmar y despachar las actas de cancillería; su compra otorga nobleza transmisible (savonnette à vilain).",
+          "oficio": "La compañía más codiciada por financieros y grandes burgueses: redacta formalmente cartas reales y confiere privilegios nobiliarios y exención fiscal de por vida tras veinte años o fallecimiento en el cargo.",
+          "poderes": [
+            "Redactar y firmar al pie todas las cartas patentes presentadas en la Grande Chancellerie",
+            "Transmitir nobleza hereditaria tras 20 años de ejercicio o muerte en oficio"
+          ],
+          "relevo": "Oficios venales comprados en el mercado de cargos (cotizados entre financieros y mercaderes enriquecidos).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Colegio de ~240–300 Conseillers-secrétaires du Roi",
+          "sello": "datos/sellos/grands-secretaires-du-roi.svg"
+        }
+      ],
+      "congreso": {
+        "titulo": "Hemiciclo de la Gran Cancillería",
+        "subtitulo": "Oficiales del Sello (Secrétaires du Roi a escala 1:10) · pulsa cualquier sector para abrir su ficha",
+        "etiqueta_centro": "OFICIOS (1:10 SEC.)",
+        "sectores": [
+          {
+            "id": "aud",
+            "nombre": "Grands audienciers de France",
+            "escanos": 4,
+            "etiqueta": "4 (por cuartel)",
+            "color": "#76b888",
+            "gab_id": "gab-2-canc",
+            "asiento_id": "c1a-audienciers"
+          },
+          {
+            "id": "ctrl",
+            "nombre": "Grands contrôleurs de la Chancellerie",
+            "escanos": 4,
+            "etiqueta": "4 (por cuartel)",
+            "color": "#d98245",
+            "gab_id": "gab-2-canc",
+            "asiento_id": "c1a-controleurs"
+          },
+          {
+            "id": "sec",
+            "nombre": "Grands secrétaires du Roi",
+            "escanos": 24,
+            "etiqueta": "~240 plazas (1:10)",
+            "color": "#c85268",
+            "gab_id": "gab-2-canc",
+            "asiento_id": "c1a-secretaires"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gab-2a",
+      "codigo": "2.C",
       "rama": "justicia",
       "nivel": 1,
       "padre_id": null,
@@ -2962,7 +3103,7 @@
     },
     {
       "id": "gab-2b",
-      "codigo": "2.B",
+      "codigo": "2.D",
       "rama": "justicia",
       "nivel": 1,
       "padre_id": null,
@@ -3535,7 +3676,7 @@
     },
     {
       "id": "gab-2c",
-      "codigo": "2.C",
+      "codigo": "2.E",
       "rama": "justicia",
       "nivel": 2,
       "padre_id": "gab-2",
@@ -3606,7 +3747,7 @@
     },
     {
       "id": "gab-2d",
-      "codigo": "2.D",
+      "codigo": "2.F",
       "rama": "justicia",
       "nivel": 2,
       "padre_id": "gab-2",
