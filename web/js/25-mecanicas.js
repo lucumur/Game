@@ -2,13 +2,6 @@
    Resumen legible de REGLAS.md. Si algo difiere, manda REGLAS.md.
    Cada bloque lleva su estado: Canónico · Provisional · Abierto. */
 let mecanicasDrawn=false;
-const MEC_EJES=[
-  ["Lucidez","amplitud con que lee la intriga","Naïf","Crédule","Moyen","Avisé","Lucide"],
-  ["Moral","trato a los demás","Juste","Droit","Accommodant","Retors","Pervers"],
-  ["Audacia","","Prudent","Mesuré","Pondéré","Hardi","Audacieux"],
-  ["Discreción","","Secret","Discret","Réservé","Causeur","Bavard"],
-  ["Ego","solidez ante el desaire","Quebradizo","Susceptible","Firme","Flexible","Maleable"]
-];
 const MEC_FUENTES=[
   ["rango","precedencia"],["linaje","sangre antigua"],["saber","competencia en su terreno"],["fortuna",""],
   ["belleza","gracia, juventud"],["virilidad","fuerza, aguante, «el más hombre»"],["ingenio","esprit; el ridículo"],
@@ -67,23 +60,6 @@ function drawMecanicas(){
   if(mecanicasDrawn)return;
   const b=$("#mecanicas-body"); if(!b)return; b.innerHTML="";
   b.append(
-    mecCard("Principios: dos capas de información","Canónico",
-      mecLista([
-        [el("b",{},"Verdad"),": ejes reales, fuentes del ego, secretos, motivaciones, rencores. Solo la usa el narrador para que cada personaje actúe con coherencia (carpeta narrador/)."],
-        [el("b",{},"Creencias del jugador"),": observaciones con origen y fiabilidad; pueden ser incompletas o falsas (carpeta jugador/)."],
-        "Ninguna herramienta del juego opera sobre la verdad: sin filtros ni rankings por rasgo, sin indicadores de deriva.",
-        "El narrador no filtra la verdad: solo narra lo que el personaje del jugador podría percibir.",
-        "La base es la autoridad: si la narración contradice la base, gana la base. Un objeto, personaje o hecho solo existe si está en la base."
-      ])),
-    mecCard("Cinco ejes de carácter","Canónico",
-      el("p",{class:"note"},"En pantalla se muestran con palabras; el valor numérico (−2 a +2) vive solo en la base."),
-      mecTabla(["Eje","−2","−1","0","+1","+2"],MEC_EJES.map(e=>[e[1]?e[0]+" ("+e[1]+")":e[0],...e.slice(2)])),
-      mecLista([
-        "Lucidez decide cuánto y con qué fidelidad percibe el personaje. Baja lucidez produce creencias erróneas sin aviso.",
-        "Moral Pervers: aparenta bondad y hace el movimiento sucio si nadie lo ve (depende de la regla de testigos).",
-        "Deriva: actuar contra el propio eje no está prohibido; lo mueve un grado hacia el acto cometido. La deriva de los personajes no jugadores es invisible.",
-        "Religiosidad y costumbres (devoto/libertino) no son eje: son afiliación del trasfondo. Un devoto puede ser Pervers (Tartufo); un libertino puede ser Juste."
-      ])),
     mecCard("Ego","Canónico",
       el("p",{},"Cada personaje tiene 1–2 fuentes principales. ",el("b",{},"Un desaire solo hiere si toca una fuente."),
         " Las fuentes de cada personaje son verdad: el jugador solo las infiere por observación."),
