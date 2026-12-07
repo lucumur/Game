@@ -2104,7 +2104,7 @@
   {
    "id": "marie-victoire-gondrin",
    "nombre": "Marie-Victoire de Noailles, marquesa de Gondrin",
-   "titulo": "Marquesa de Gondrin",
+   "titulo": "Marquesa viuda de Gondrin",
    "rama": "Noailles / Pardaillan de Gondrin",
    "casa_id": "noailles",
    "casa_materna_id": "bournonville",
@@ -2121,7 +2121,7 @@
   {
    "id": "duchesse-de-noailles",
    "nombre": "Françoise-Charlotte d'Aubigné, duquesa de Noailles",
-   "titulo": "Duquesa de Noailles, par de Francia",
+   "titulo": "Duquesa de Noailles, señora de Maintenon",
    "rama": "Aubigné / Noailles",
    "casa_id": "aubigne",
    "casa_materna_id": "pietre",
@@ -2138,7 +2138,7 @@
   {
    "id": "duchesse-de-villars",
    "nombre": "Duquesa de Villars",
-   "titulo": "Duquesa de Villars, par de Francia",
+   "titulo": "Duquesa de Villars",
    "rama": "Rocque de Varengeville / Villars",
    "casa_id": "rocque-varengeville",
    "casa_materna_id": "courtin",
@@ -2155,7 +2155,7 @@
   {
    "id": "comtesse-de-verrue",
    "nombre": "Condesa de Verrue",
-   "titulo": "Condesa de Verrue",
+   "titulo": "Condesa viuda de Verrue",
    "rama": "Albert de Luynes / Scaglia di Verrua",
    "casa_id": "albert-luynes",
    "casa_materna_id": "rohan-guemene",
@@ -2172,7 +2172,7 @@
   {
    "id": "mlle-de-launay",
    "nombre": "Mademoiselle de Launay",
-   "titulo": "— (fut. baronesa de Staal-Delaunay en 1735)",
+   "titulo": "Sin título nobiliario en 1722",
    "rama": "Cordier de Launay",
    "casa_id": "cordier-launay",
    "casa_materna_id": "delaunay",
@@ -2223,7 +2223,7 @@
   {
    "id": "vasili-dolgorukov",
    "nombre": "Príncipe Vasili Lúkich Dolgorúkov",
-   "titulo": "Príncipe ruso (título de servicio en Moscovia)",
+   "titulo": "Príncipe ruso",
    "rama": "Dolgorúkov",
    "casa_id": "dolgorukov",
    "casa_materna_id": null,
@@ -2257,7 +2257,7 @@
   {
    "id": "niklas-peter-gedda",
    "nombre": "Niklas Peter von Gedda",
-   "titulo": "Noble sueco (ennoblecido 1719; barón en 1730)",
+   "titulo": "Noble sueco (ennoblecido en 1719)",
    "rama": "Gedda",
    "casa_id": "gedda",
    "casa_materna_id": null,
@@ -2274,7 +2274,7 @@
   {
    "id": "luis-da-cunha",
    "nombre": "Dom Luís da Cunha",
-   "titulo": "Fidalgo portugués; comendador",
+   "titulo": "Fidalgo portugués, comendador de la Orden de Cristo",
    "rama": "Cunha",
    "casa_id": "cunha",
    "casa_materna_id": "vilhena",
@@ -2291,7 +2291,7 @@
   {
    "id": "jean-paris-monmartel",
    "nombre": "Jean Pâris de Monmartel",
-   "titulo": "Secretario del Rey (cargo ennoblecedor); futuro marqués de Brunoy",
+   "titulo": "Señor de Brunoy (adquirido en 1722)",
    "rama": "Pâris",
    "casa_id": "paris",
    "casa_materna_id": "trenonay",
@@ -2325,7 +2325,7 @@
   {
    "id": "antoine-crozat",
    "nombre": "Antoine Crozat (Marqués du Châtel)",
-   "titulo": "Marqués du Châtel (tierras adquiridas en Bretaña)",
+   "titulo": "Marqués du Châtel",
    "rama": "Crozat",
    "casa_id": "crozat",
    "casa_materna_id": "saporta",
@@ -2342,7 +2342,7 @@
   {
    "id": "francois-castanier",
    "nombre": "François Castanier",
-   "titulo": "Ennoblecido por cargo financiero",
+   "titulo": "Título nobiliario por verificar",
    "rama": "Castanier",
    "casa_id": "castanier",
    "casa_materna_id": "raynaud",
@@ -2359,7 +2359,7 @@
   {
    "id": "charles-savalette",
    "nombre": "Charles Savalette",
-   "titulo": "Ennoblecido por oficio financiero",
+   "titulo": "Señor de Magnanville",
    "rama": "Savalette",
    "casa_id": "savalette",
    "casa_materna_id": "bonneau",
@@ -2494,8 +2494,8 @@
   },
   {
    "id": "francois-franquetot-coigny",
-   "nombre": "François de Franquetot, conde de Coigny",
-   "titulo": "Conde de Coigny",
+   "nombre": "François de Franquetot, marqués de Coigny",
+   "titulo": "Marqués de Coigny y barón de Nogent-sur-le-Loir",
    "rama": "Franquetot de Coigny",
    "casa_id": "franquetot-coigny",
    "casa_materna_id": null,
@@ -2512,7 +2512,7 @@
   {
    "id": "claude-bidal-asfeld",
    "nombre": "Claude François Bidal, marqués d'Asfeld",
-   "titulo": "Marqués d'Asfeld",
+   "titulo": "Marqués d'Asfeld (título de Castilla)",
    "rama": "Bidal d'Asfeld",
    "casa_id": "bidal-asfeld",
    "casa_materna_id": null,
@@ -2529,7 +2529,7 @@
   {
    "id": "jean-philippe-dorleans",
    "nombre": "Jean-Philippe d'Orléans, Chevalier d'Orléans",
-   "titulo": "Chevalier d'Orléans · Gran Prior de Francia (Malta)",
+   "titulo": "Hijo legitimado del duque de Orleans, caballero de Malta",
    "rama": "Orleans (bastardía)",
    "casa_id": "borbon-orleans",
    "casa_materna_id": null,
@@ -2562,8 +2562,8 @@
   },
   {
    "id": "francois-potier-gesvres",
-   "nombre": "François-Bernard Potier, Duque de Gesvres",
-   "titulo": "II Duque de Tresmes / Gesvres y Par de Francia",
+   "nombre": "François-Bernard Potier, duque de Tresmes",
+   "titulo": "Duque de Tresmes (tratamiento cortesano)",
    "rama": "Potier de Gesvres",
    "casa_id": "potier-gesvres",
    "casa_materna_id": null,
@@ -2580,7 +2580,7 @@
   {
    "id": "louis-sanguin-livry",
    "nombre": "Louis Sanguin, marqués de Livry",
-   "titulo": "Marqués de Livry",
+   "titulo": "Marqués de Livry; señor du Génitoy",
    "rama": "Sanguin de Livry",
    "casa_id": "sanguin-livry",
    "casa_materna_id": null,
@@ -2597,7 +2597,7 @@
   {
    "id": "jacques-louis-beringhen",
    "nombre": "Jacques-Louis de Beringhen",
-   "titulo": "Marqués de Beringhen · Conde de Châteauneuf",
+   "titulo": "Marqués de Châteauneuf, llamado marqués de Beringhen, y conde du Plessis-Bertrand",
    "rama": "Beringhen",
    "casa_id": "beringhen",
    "casa_materna_id": null,
@@ -2614,7 +2614,7 @@
   {
    "id": "thomas-dreux-breze",
    "nombre": "Thomas Dreux-Brézé, marqués de Brézé",
-   "titulo": "Marqués de Brézé",
+   "titulo": "Marqués de Brézé; barón de Berrye",
    "rama": "Dreux-Brézé",
    "casa_id": "dreux-breze",
    "casa_materna_id": null,
@@ -2631,7 +2631,7 @@
   {
    "id": "louis-bouchet-sourches",
    "nombre": "Louis du Bouchet, marqués de Sourches",
-   "titulo": "Marqués de Sourches",
+   "titulo": "Marqués de Sourches y de Bellay, conde de Montsoreau",
    "rama": "Du Bouchet de Sourches",
    "casa_id": "bouchet-sourches",
    "casa_materna_id": null,
@@ -2665,7 +2665,7 @@
   {
    "id": "philippe-montboissier-canillac",
    "nombre": "Philippe-Claude de Montboissier-Canillac",
-   "titulo": "Marqués de Canillac",
+   "titulo": "Señor de Montboissier, llamado marqués de Montboissier",
    "rama": "Montboissier-Canillac",
    "casa_id": "montboissier-canillac",
    "casa_materna_id": null,
@@ -2673,16 +2673,16 @@
    "nacimiento": "1673",
    "edad_jun_1722": 49,
    "parentesco": "",
-   "situacion_1722": "Capitaine-lieutenant des Mousquetaires noirs (1716–1729)",
+   "situacion_1722": "Primer subteniente de la 2.ª compañía de Mosqueteros (Negros)",
    "presencia_versalles": "frecuenta",
    "verificacion": "por verificar",
-   "notas": "Oficial general al mando de la 2.ª compañía de Mosqueteros de la Guardia (Negros) desde 1716 [confirmado en cargo; año 1673 probable]",
+   "notas": "Primer subteniente desde noviembre de 1718; se convirtió en capitán-teniente de la 2.ª compañía en abril de 1729 [confirmado].",
    "historico": true
   },
   {
    "id": "jacques-louis-rouvroy-ruffec",
    "nombre": "Jacques-Louis de Rouvroy de Saint-Simon",
-   "titulo": "Duque de Ruffec / Vidame de Chartres",
+   "titulo": "Vidame de Chartres",
    "rama": "Rouvroy de Saint-Simon",
    "casa_id": "rouvroy-saint-simon",
    "casa_materna_id": null,
@@ -2699,7 +2699,7 @@
   {
    "id": "nicolas-chalon-du-ble-huxelles",
    "nombre": "Nicolas Chalon du Blé, mariscal d'Huxelles",
-   "titulo": "Marqués d'Huxelles; Mariscal de Francia",
+   "titulo": "Marqués d'Huxelles (Uxelles) y mariscal de Francia",
    "rama": "Chalon du Blé d'Huxelles",
    "casa_id": "chalon-du-ble",
    "casa_materna_id": null,
@@ -2716,7 +2716,7 @@
   {
    "id": "camille-dhostun-tallard",
    "nombre": "Camille d'Hostun, duque y mariscal de Tallard",
-   "titulo": "Duque de Hostun, Par y Mariscal de Francia",
+   "titulo": "Duque y par de Hostun, conde de Tallard y mariscal de Francia",
    "rama": "Hostun de Tallard",
    "casa_id": "hostun-tallard",
    "casa_materna_id": null,
@@ -2733,7 +2733,7 @@
   {
    "id": "jean-baptiste-colbert-torcy",
    "nombre": "Jean-Baptiste Colbert, marqués de Torcy",
-   "titulo": "Marqués de Torcy",
+   "titulo": "Marqués de Torcy y de Sablé",
    "rama": "Colbert",
    "casa_id": "colbert",
    "casa_materna_id": null,

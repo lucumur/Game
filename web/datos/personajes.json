@@ -13593,7 +13593,7 @@
     "casa": "Noailles / Pardaillan de Gondrin",
     "estatus_familia": "Alta nobleza ducal (Noailles)",
     "titulo": "Marquesa viuda de Gondrin",
-    "titulo_nob": "Marquesa de Gondrin",
+    "titulo_nob": "Marquesa viuda de Gondrin",
     "puesto": "Dama de la corte; entorno discreto del conde de Toulouse",
     "cargo": "Sin cargo oficial en junio de 1722",
     "padre": "Anne-Jules de Noailles, mariscal duque de Noailles",
@@ -13649,17 +13649,17 @@
       },
       {
         "fecha": "1707–1723",
-        "texto": "Marquesa de Gondrin",
-        "estado": "vigente",
-        "nota": "Madame de Gondrin tras casar en 1707 con Louis de Pardaillan de Gondrin (†1712)",
-        "conf": "confirmado"
+        "texto": "Madame de Gondrin",
+        "nota": "Marquesa por su primer matrimonio. Viuda desde 1712. Fuente: Prosocour.",
+        "conf": "confirmado",
+        "estado": "vigente"
       },
       {
         "fecha": "1723–1766",
-        "texto": "Condesa de Toulouse",
-        "estado": "futura",
-        "nota": "Por su matrimonio secreto de febrero de 1723 con Luis Alejandro de Borbón, conde de Toulouse",
-        "conf": "confirmado"
+        "texto": "la comtesse de Toulouse",
+        "nota": "Tratamiento adquirido con su segundo matrimonio. Fuente: Prosocour.",
+        "conf": "confirmado",
+        "estado": "futura"
       }
     ],
     "casa_id": "noailles",
@@ -13673,7 +13673,7 @@
     "nombre": "Françoise-Charlotte d'Aubigné, duquesa de Noailles",
     "nombre_nac": "Françoise Amable Charlotte d'Aubigné",
     "apodos": [
-      "Madame la Duchesse de Noailles"
+      "Madame la duchesse de Noailles"
     ],
     "anio": 1684,
     "edad": "38",
@@ -13681,8 +13681,8 @@
     "muerte": "06/10/1739",
     "casa": "Aubigné / Noailles",
     "estatus_familia": "Duques y pares; sobrina heredera de Madame de Maintenon",
-    "titulo": "Duquesa de Noailles",
-    "titulo_nob": "Duquesa de Noailles, par de Francia",
+    "titulo": "Duquesa de Noailles, señora de Maintenon",
+    "titulo_nob": "Duquesa de Noailles, señora de Maintenon",
     "puesto": "Sin cargo en corte tras la desgracia de su marido",
     "cargo": "Cabeza patrimonial del Hôtel de Noailles y señorío de Maintenon",
     "padre": "Charles d'Aubigné, conde d'Aubigné (hermano de Mme de Maintenon)",
@@ -13707,7 +13707,6 @@
     "rango": 78,
     "sexo": "F",
     "rangos": [
-      "pair",
       "epee"
     ],
     "favor": 1,
@@ -13725,7 +13724,6 @@
     ],
     "simbolos": [
       "duque",
-      "par",
       "dama-corte",
       "dama-alianza",
       "parisino"
@@ -13740,17 +13738,17 @@
       },
       {
         "fecha": "1698–1708",
-        "texto": "Condesa d'Ayen",
-        "estado": "anterior",
-        "nota": "Título tras su boda con Adrien-Maurice de Noailles (31/03/1698) hasta la muerte de su suegro",
-        "conf": "confirmado"
+        "texto": "la comtesse d'Ayen",
+        "nota": "Título usado tras su matrimonio con Adrien-Maurice de Noailles. Fuente: Inventario de Maintenon.",
+        "conf": "confirmado",
+        "estado": "anterior"
       },
       {
-        "fecha": "1708–1739",
-        "texto": "Duquesa de Noailles",
-        "estado": "vigente",
-        "nota": "Desde que Adrien-Maurice heredó el ducado de Noailles en 1708",
-        "conf": "confirmado"
+        "fecha": "Desde 1708",
+        "texto": "Madame la duchesse de Noailles",
+        "nota": "Duquesa por matrimonio. Heredó el dominio de Maintenon de su tía en 1719. Fuente: Inventario de Maintenon.",
+        "conf": "confirmado",
+        "estado": "vigente"
       }
     ],
     "casa_id": "aubigne",
@@ -13764,8 +13762,8 @@
     "nombre": "Duquesa de Villars",
     "nombre_nac": "Jeanne-Angélique Rocque de Varengeville",
     "apodos": [
-      "Madame la Maréchale de Villars",
-      "Madame la Duchesse de Villars"
+      "Madame la maréchale de Villars",
+      "Madame la duchesse de Villars"
     ],
     "anio": 1682,
     "edad": "39–40",
@@ -13774,7 +13772,7 @@
     "casa": "Rocque de Varengeville / Villars",
     "estatus_familia": "Nobleza parlamentaria de Normandía enlazada a paría mariscal",
     "titulo": "Duquesa de Villars",
-    "titulo_nob": "Duquesa de Villars, par de Francia",
+    "titulo_nob": "Duquesa de Villars",
     "puesto": "Anfitriona en París, Versalles y Vaux-le-Vicomte (luego dama de honor de la Reina desde 1725)",
     "cargo": "Sin cargo oficial de corte en junio de 1722",
     "padre": "Jacques Rocque de Varengeville",
@@ -13799,7 +13797,6 @@
     "rango": 78,
     "sexo": "F",
     "rangos": [
-      "pair",
       "epee"
     ],
     "favor": 2,
@@ -13817,25 +13814,31 @@
     ],
     "simbolos": [
       "duque",
-      "par",
       "dama-corte",
       "figura-corte",
       "parisino"
     ],
     "apelaciones": [
       {
-        "fecha": "1682–1702",
+        "fecha": "Hasta 1702",
         "texto": "Mademoiselle de Varengeville",
-        "estado": "anterior",
-        "nota": "Nombre de soltera",
-        "conf": "confirmado"
+        "nota": "Tratamiento de soltera. Fuente: CRCV.",
+        "conf": "confirmado",
+        "estado": "anterior"
       },
       {
-        "fecha": "1702–1763",
-        "texto": "Duquesa de Villars",
-        "estado": "vigente",
-        "nota": "Casada con Claude-Louis-Hector de Villars (01/02/1702), duque y par desde 1705/1709",
-        "conf": "confirmado"
+        "fecha": "Desde 1702",
+        "texto": "Madame la maréchale de Villars",
+        "nota": "Esposa del mariscal de Villars. Fuente: CRCV.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Desde 1705",
+        "texto": "Madame la duchesse de Villars",
+        "nota": "Tratamiento derivado del ducado de su marido. Fuente: CRCV.",
+        "conf": "confirmado",
+        "estado": "vigente"
       }
     ],
     "casa_id": "rocque-varengeville",
@@ -13849,8 +13852,7 @@
     "nombre": "Condesa de Verrue",
     "nombre_nac": "Jeanne-Baptiste d'Albert de Luynes",
     "apodos": [
-      "Madame de Verrue",
-      "la Dame de Volupté"
+      "Madame de Verrue"
     ],
     "anio": 1670,
     "edad": "52",
@@ -13858,8 +13860,8 @@
     "muerte": "18/11/1736, París",
     "casa": "Albert de Luynes / Scaglia di Verrua",
     "estatus_familia": "Alta nobleza ducal (Luynes / Rohan-Montbazon)",
-    "titulo": "Condesa de Verrue (Verrua)",
-    "titulo_nob": "Condesa de Verrue",
+    "titulo": "Condesa viuda de Verrue",
+    "titulo_nob": "Condesa viuda de Verrue",
     "puesto": "Gran coleccionista, mecenas y anfitriona en París",
     "cargo": "Sin cargo oficial en 1722",
     "padre": "Louis-Charles d'Albert, II duque de Luynes",
@@ -13914,11 +13916,18 @@
         "conf": "confirmado"
       },
       {
-        "fecha": "1683–1736",
-        "texto": "Condesa de Verrue",
-        "estado": "vigente",
-        "nota": "Madame de Verrue tras casar en 1683 con Giuseppe Ignazio Scaglia, conde de Verrua (†1704)",
-        "conf": "confirmado"
+        "fecha": "Desde 1683",
+        "texto": "Madame de Verrue",
+        "nota": "Condesa por matrimonio con Giuseppe Ignazio Scaglia. Viuda en 1722. Fuente: Alexandre Dumas y Notice BnF.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Siglo XIX",
+        "texto": "la Dame de volupté",
+        "nota": "Sobrenombre literario difundido por Alexandre Dumas en el siglo XIX. Fuente: Alexandre Dumas y Notice BnF.",
+        "conf": "confirmado",
+        "estado": "futura"
       }
     ],
     "casa_id": "albert-luynes",
@@ -13941,7 +13950,7 @@
     "casa": "Cordier de Launay",
     "estatus_familia": "Burguesía intelectual; educación conventual selecta",
     "titulo": "Sin título nobiliario en 1722",
-    "titulo_nob": "— (fut. baronesa de Staal-Delaunay en 1735)",
+    "titulo_nob": "Sin título nobiliario en 1722",
     "puesto": "Camarera de confianza, lectora y secretaria en Sceaux",
     "cargo": "Secretaria y confidente de la duquesa del Maine (p19)",
     "padre": "Claude Cordier (pintor emigrado a Inglaterra)",
@@ -13989,18 +13998,18 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1684–1735",
+        "fecha": "Hasta 1735",
         "texto": "Mademoiselle de Launay",
-        "estado": "vigente",
-        "nota": "Nombre literario y de servicio en Sceaux",
-        "conf": "confirmado"
+        "nota": "Usaba el apellido materno; en 1722 servía a la duquesa del Maine. Fuente: BnF.",
+        "conf": "confirmado",
+        "estado": "vigente"
       },
       {
         "fecha": "1735–1750",
-        "texto": "Baronesa de Staal-Delaunay",
-        "estado": "futura",
-        "nota": "Tras su matrimonio en 1735 con el oficial suizo Jacques de Staal",
-        "conf": "confirmado"
+        "texto": "Madame de Staal",
+        "nota": "Baronesa por su matrimonio con Jacques de Staal. Fuente: BnF.",
+        "conf": "confirmado",
+        "estado": "futura"
       }
     ],
     "casa_id": "cordier-launay",
@@ -14014,8 +14023,7 @@
     "nombre": "Conde de Vernon",
     "nombre_nac": "Carlo Emanuele Balbis di Vernone",
     "apodos": [
-      "Monsieur de Vernon",
-      "Comte de Vernon"
+      "le comte de Vernon"
     ],
     "anio": 1668,
     "edad": "c. 54",
@@ -14072,11 +14080,11 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1719–1722",
-        "texto": "Conde de Vernon (Ambassadeur de Sardaigne)",
-        "estado": "vigente",
-        "nota": "Nombre afrancesado empleado en los despachos de la corte de Francia [probable]",
-        "conf": "probable"
+        "fecha": "1722",
+        "texto": "le comte de Vernon",
+        "nota": "Forma afrancesada de conte di Vernone. La fecha exacta del fin de su misión queda por verificar. Fuente: Andrea Merlotti y Archivo de Turín.",
+        "conf": "probable",
+        "estado": "vigente"
       }
     ],
     "casa_id": "balbis-vernone",
@@ -14146,11 +14154,11 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1722–1723",
-        "texto": "Nicolò Foscarini, embajador de Venecia",
-        "estado": "vigente",
-        "nota": "Patricio veneciano acreditado ante Luis XV (1722–1723)",
-        "conf": "confirmado"
+        "fecha": "Desde julio de 1722",
+        "texto": "Monsieur l'ambassadeur de Venise",
+        "nota": "Tratamiento por su misión. El archivo veneciano registra sus despachos como embajador extraordinario junto con Lorenzo Tiepolo desde julio de 1722. Fuente: Archivo de Venecia.",
+        "conf": "probable",
+        "estado": "vigente"
       }
     ],
     "casa_id": "foscarini",
@@ -14164,7 +14172,7 @@
     "nombre": "Príncipe Vasili Lúkich Dolgorúkov",
     "nombre_nac": "Vasili Lukich Dolgorukov",
     "apodos": [
-      "Prince Dolgorouki"
+      "le prince Dolgorouki"
     ],
     "anio": 1672,
     "edad": "49–50",
@@ -14172,8 +14180,8 @@
     "muerte": "19/11/1739, Nóvgorod",
     "casa": "Dolgorúkov",
     "estatus_familia": "Alta aristocracia boyarda y principesca de Rusia (Kniaz)",
-    "titulo": "Príncipe (Kniaz) Dolgorúkov",
-    "titulo_nob": "Príncipe ruso (título de servicio en Moscovia)",
+    "titulo": "Príncipe ruso",
+    "titulo_nob": "Príncipe ruso",
     "puesto": "Ministro plenipotenciario / embajador extraordinario de Pedro el Grande en Francia (1720–1722)",
     "cargo": "Representante de Rusia ante el Regente y el cardenal Dubois",
     "padre": "Príncipe Luká Fiódorovich Dolgorúkov",
@@ -14220,11 +14228,11 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1720–1722",
-        "texto": "Príncipe Dolgorouki",
-        "estado": "vigente",
-        "nota": "Forma habitual de corte en París para Vasili Lúkich Dolgorúkov",
-        "conf": "confirmado"
+        "fecha": "1721–1722",
+        "texto": "le prince Dolgorouki",
+        "nota": "Forma francesa del nombre del príncipe Vasili Lúkich Dolgorúkov, enviado ruso acreditado en París. Fuente: Registro de servicios.",
+        "conf": "confirmado",
+        "estado": "vigente"
       }
     ],
     "casa_id": "dolgorukov",
@@ -14293,18 +14301,18 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1721–1737",
+        "fecha": "1722–1737",
         "texto": "Monsieur de Chambrier",
-        "estado": "vigente",
-        "nota": "Enviado y ministro de Prusia en París",
-        "conf": "confirmado"
+        "nota": "Tratamiento del ministro prusiano en Francia. Fuente: DHS.",
+        "conf": "probable",
+        "estado": "vigente"
       },
       {
         "fecha": "1737–1751",
-        "texto": "Baron de Chambrier",
-        "estado": "futura",
-        "nota": "Elevado a barón por Federico Guillermo I de Prusia en 1737",
-        "conf": "confirmado"
+        "texto": "le baron de Chambrier",
+        "nota": "Título de barón otorgado por Federico Guillermo I de Prusia en 1737. Fuente: DHS.",
+        "conf": "confirmado",
+        "estado": "futura"
       }
     ],
     "casa_id": "chambrier",
@@ -14326,8 +14334,8 @@
     "muerte": "1758",
     "casa": "Gedda",
     "estatus_familia": "Nobleza de servicio sueca (ennoblecido en 1719)",
-    "titulo": "Residente de Suecia en París (futuro barón von Gedda)",
-    "titulo_nob": "Noble sueco (ennoblecido 1719; barón en 1730)",
+    "titulo": "Noble sueco (ennoblecido en 1719)",
+    "titulo_nob": "Noble sueco (ennoblecido en 1719)",
     "puesto": "Residente y ministro de Suecia en Francia (desde mayo de 1721)",
     "cargo": "Representante de Suecia ante la corte de París/Versalles",
     "padre": "Por verificar",
@@ -14373,18 +14381,18 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1721–1730",
+        "fecha": "1722",
         "texto": "Monsieur de Gedda",
-        "estado": "vigente",
-        "nota": "Residente y luego enviado de Suecia en París",
-        "conf": "confirmado"
+        "nota": "El apellido nobiliario sueco era von Gedda. Fuente: Riddarhuset.",
+        "conf": "probable",
+        "estado": "vigente"
       },
       {
-        "fecha": "1730–1758",
-        "texto": "Baron von Gedda",
-        "estado": "futura",
-        "nota": "Elevado al rango de barón (Friherre) en 1730",
-        "conf": "confirmado"
+        "fecha": "Desde 1727",
+        "texto": "le baron de Gedda",
+        "nota": "Luis XV lo hizo barón francés en 1727. Recibió la dignidad sueca de friherre en 1730. Fuente: Riddarhuset.",
+        "conf": "confirmado",
+        "estado": "futura"
       }
     ],
     "casa_id": "gedda",
@@ -14406,8 +14414,8 @@
     "muerte": "09/10/1749, París",
     "casa": "Cunha",
     "estatus_familia": "Nobleza portuguesa (fidalgo letrado)",
-    "titulo": "Comendador de la Orden de Cristo y embajador de Portugal",
-    "titulo_nob": "Fidalgo portugués; comendador",
+    "titulo": "Fidalgo portugués, comendador de la Orden de Cristo",
+    "titulo_nob": "Fidalgo portugués, comendador de la Orden de Cristo",
     "puesto": "Embajador extraordinario de Juan V de Portugal en Francia y plenipotenciario para Cambrai",
     "cargo": "Diplomático de Portugal entre París y el congreso de Cambrai",
     "padre": "António Álvares da Cunha",
@@ -14454,11 +14462,11 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1696–1749",
+        "fecha": "1722",
         "texto": "Dom Luís da Cunha",
-        "estado": "vigente",
-        "nota": "Embajador portugués en Londres, La Haya, Madrid y París",
-        "conf": "confirmado"
+        "nota": "Tratamiento portugués. Recibió la encomienda de Santa Maria de Almendra en 1710, con carta de 1711. Fuente: Expediente de la Orden de Cristo.",
+        "conf": "confirmado",
+        "estado": "vigente"
       }
     ],
     "casa_id": "cunha",
@@ -14472,8 +14480,7 @@
     "nombre": "Jean Pâris de Monmartel",
     "nombre_nac": "Jean Pâris",
     "apodos": [
-      "Monsieur de Monmartel",
-      "Monmartel"
+      "Monsieur de Monmartel"
     ],
     "anio": 1690,
     "edad": "31",
@@ -14481,8 +14488,8 @@
     "muerte": "10/09/1766, Brunoy",
     "casa": "Pâris",
     "estatus_familia": "Burguesía financiera del Delfinado",
-    "titulo": "Señor de Monmartel",
-    "titulo_nob": "Secretario del Rey (cargo ennoblecedor); futuro marqués de Brunoy",
+    "titulo": "Señor de Brunoy (adquirido en 1722)",
+    "titulo_nob": "Señor de Brunoy (adquirido en 1722)",
     "puesto": "Financiero del Estado, banquero de la corte y socio de los hermanos Pâris",
     "cargo": "Socio de la operación del Visa y financiero real (luego Guarda del Tesoro Real desde fines de 1722/1723)",
     "padre": "Jean Pâris (posadero de Moirans)",
@@ -14535,11 +14542,18 @@
         "conf": "confirmado"
       },
       {
-        "fecha": "c. 1715–1766",
+        "fecha": "1722",
         "texto": "Monsieur de Monmartel",
-        "estado": "vigente",
-        "nota": "Toma el nombre de la tierra de Monmartel (también escrito Montmartel)",
-        "conf": "confirmado"
+        "nota": "Monmartel es el nombre por el que se conoce al financiero. En 1722 compró el señorío de Brunoy. Fuente: Historia de Brunoy y Municipio de Brunoy.",
+        "conf": "probable",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Desde 1757",
+        "texto": "le marquis de Brunoy",
+        "nota": "El señorío de Brunoy fue erigido en marquesado en 1757. Fuente: Historia de Brunoy y Municipio de Brunoy.",
+        "conf": "confirmado",
+        "estado": "futura"
       }
     ],
     "casa_id": "paris",
@@ -14616,11 +14630,11 @@
         "conf": "confirmado"
       },
       {
-        "fecha": "c. 1708–1744",
-        "texto": "Pâris de La Montagne",
-        "estado": "vigente",
-        "nota": "Conocido en finanzas como Monsieur de La Montagne",
-        "conf": "confirmado"
+        "fecha": "1722",
+        "texto": "Monsieur de La Montagne",
+        "nota": "La Montagne procede de su rama materna. Se le conoce también como señor de Moirans y Serpaize; queda por precisar la fecha de cada señorío. Fuente: Les frères Pâris.",
+        "conf": "probable",
+        "estado": "vigente"
       }
     ],
     "casa_id": "paris",
@@ -14635,7 +14649,7 @@
     "nombre_nac": "Antoine Crozat",
     "apodos": [
       "Crozat le Riche",
-      "Marqués du Châtel"
+      "le marquis du Châtel"
     ],
     "anio": 1655,
     "edad": "67",
@@ -14644,7 +14658,7 @@
     "casa": "Crozat",
     "estatus_familia": "Burguesía tolosana ennoblecida",
     "titulo": "Marqués du Châtel",
-    "titulo_nob": "Marqués du Châtel (tierras adquiridas en Bretaña)",
+    "titulo_nob": "Marqués du Châtel",
     "puesto": "Gran financiero de Francia (antiguo concesionario de Luisiana; futuro fermier général en 1726)",
     "cargo": "Financiero de la corte y gran tesorero de la Orden del Espíritu Santo",
     "padre": "Antoine Crozat (mercader capitoul de Toulouse)",
@@ -14698,11 +14712,18 @@
         "conf": "confirmado"
       },
       {
-        "fecha": "1714–1738",
-        "texto": "Marqués du Châtel (Crozat le Riche)",
-        "estado": "vigente",
-        "nota": "Desde la adquisición del marquesado du Châtel; llamado Crozat le Riche en París",
-        "conf": "confirmado"
+        "fecha": "1722",
+        "texto": "Crozat le Riche",
+        "nota": "Sobrenombre tradicional que lo distingue de su hermano Pierre Crozat. Fuente: Livre commode.",
+        "conf": "probable",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "En 1722",
+        "texto": "le marquis du Châtel",
+        "nota": "La venta del señorío data de 1714. Las fuentes discrepan sobre la cronología del primer uso del título. Fuente: Livre commode.",
+        "conf": "confirmado",
+        "estado": "vigente"
       }
     ],
     "casa_id": "crozat",
@@ -14724,8 +14745,8 @@
     "muerte": "15/10/1759, París",
     "casa": "Castanier",
     "estatus_familia": "Burguesía manufacturera y financiera de Languedoc",
-    "titulo": "Banquero en París (futuro director de la Compañía de las Indias en 1723)",
-    "titulo_nob": "Ennoblecido por cargo financiero",
+    "titulo": "Título nobiliario por verificar",
+    "titulo_nob": "Título nobiliario por verificar",
     "puesto": "Banquero y financiero en París ligado al comercio de Languedoc y las Indias",
     "cargo": "Financiero en París (nombrado director de la Compañía de las Indias en 1723)",
     "padre": "Guillaume III Castanier (mercader pañero en Carcassonne)",
@@ -14770,11 +14791,11 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1676–1759",
+        "fecha": "1722",
         "texto": "Monsieur Castanier",
-        "estado": "vigente",
-        "nota": "Banquero originario de Carcassonne y futuro director de la Compañía de las Indias (1723)",
-        "conf": "confirmado"
+        "nota": "El conde de Clermont y barón de Couffoulens documentado en esta generación es su hermano Guillaume IV. Fuente: Ministerio de Cultura de Francia.",
+        "conf": "probable",
+        "estado": "vigente"
       }
     ],
     "casa_id": "castanier",
@@ -14797,7 +14818,7 @@
     "casa": "Savalette",
     "estatus_familia": "Notariado y burguesía financiera de París",
     "titulo": "Señor de Magnanville",
-    "titulo_nob": "Ennoblecido por oficio financiero",
+    "titulo_nob": "Señor de Magnanville",
     "puesto": "Director de la Compañía de las Indias (desde 1719) y financiero en París (futuro fermier général desde 1724)",
     "cargo": "Director de la Compañía de las Indias (1719) y financiero",
     "padre": "Pierre Savalette (notario en el Châtelet de París)",
@@ -14842,11 +14863,11 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1683–1756",
-        "texto": "Charles Savalette (Monsieur Savalette)",
-        "estado": "vigente",
-        "nota": "Director de la Compañía de las Indias (1719) y futuro señor de Magnanville",
-        "conf": "confirmado"
+        "fecha": "1722",
+        "texto": "Monsieur Savalette",
+        "nota": "El señorío de Magnanville se documenta desde su adquisición en 1720. Un contrato de 1724 ya lo llama écuyer y señor de Magnanville. Fuente: Buchelay.",
+        "conf": "probable",
+        "estado": "vigente"
       }
     ],
     "casa_id": "savalette",
@@ -14915,11 +14936,11 @@
     ],
     "apelaciones": [
       {
-        "fecha": "1707–1755",
-        "texto": "Isaac Thellusson",
-        "estado": "vigente",
-        "nota": "Banquero ginebrino en París, de la banca protestante europea",
-        "conf": "confirmado"
+        "fecha": "1722",
+        "texto": "Monsieur Thellusson",
+        "nota": "Banquero y ciudadano de Ginebra. Queda por fechar el reconocimiento prusiano de nobleza. Fuente: DHS.",
+        "conf": "probable",
+        "estado": "vigente"
       }
     ],
     "casa_id": "thellusson",
@@ -14958,6 +14979,26 @@
       "noble-toga",
       "ministro",
       "ile-de-france"
+    ],
+    "apodos": [
+      "Monsieur le chancelier",
+      "le chancelier d'Aguesseau"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "Monsieur le chancelier",
+        "nota": "Tratamiento usado cuando se le reclamaron los sellos en 1722. Su señorío era Fresnes. Fuente: BnF y Relato de la entrega de los sellos.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1722",
+        "texto": "le chancelier d'Aguesseau",
+        "nota": "Forma por la que se identifica al magistrado. Fuente: BnF y Relato de la entrega de los sellos.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
     ]
   },
   {
@@ -14988,12 +15029,25 @@
       "orden-san-luis",
       "noble-toga",
       "ministro",
-      "parisino"
+      "parisino",
+      "marques-conde"
     ],
     "escritorio_id": "charles-fleuriau-morville",
     "casa_id": "fleuriau",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "apodos": [
+      "le comte de Morville"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722–1732",
+        "texto": "le comte de Morville",
+        "nota": "Tratamiento documentado en su correspondencia y en su recepción en la Académie française. Fuente: Académie française y British Library.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p143",
@@ -15028,7 +15082,19 @@
     "escritorio_id": "marc-pierre-dargenson",
     "casa_id": "voyer-dargenson",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "apodos": [
+      "le comte d'Argenson"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le comte d'Argenson",
+        "nota": "Marc-Pierre, hermano menor de René-Louis, marqués d’Argenson. Fuente: Face aux Colbert.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p144",
@@ -15062,6 +15128,26 @@
       "noble-toga",
       "parlamentario",
       "parisino"
+    ],
+    "apodos": [
+      "Monsieur Joly de Fleury",
+      "Monsieur le procureur général"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "Monsieur Joly de Fleury",
+        "nota": "Forma de tratamiento por apellido del señor de Fleury. Fuente: BnF.",
+        "conf": "probable",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1717–1746",
+        "texto": "Monsieur le procureur général",
+        "nota": "Tratamiento por su cargo en el Parlamento de París. Fuente: BnF.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
     ]
   },
   {
@@ -15095,7 +15181,28 @@
     "simbolos": [
       "noble-toga",
       "parlamentario",
-      "parisino"
+      "parisino",
+      "marques-conde"
+    ],
+    "apodos": [
+      "le marquis de Goussainville",
+      "Monsieur de Nicolaÿ"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le marquis de Goussainville",
+        "nota": "El catálogo de Rigaud documenta el título al identificar su encargo de retrato de 1713. Fuente: Catálogo de Rigaud y Genealogía Nicolay.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1722",
+        "texto": "Monsieur de Nicolaÿ",
+        "nota": "Forma de tratamiento por apellido del primer presidente de la Cámara de Cuentas. Fuente: Catálogo de Rigaud y Genealogía Nicolay.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
     ]
   },
   {
@@ -15130,12 +15237,24 @@
       "noble-toga",
       "marques-conde",
       "parisino"
+    ],
+    "apodos": [
+      "le marquis de Châteauneuf"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le marquis de Châteauneuf",
+        "nota": "Título usado para Pierre-Antoine de Castagnères en la correspondencia diplomática. Fuente: SHD.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
     ]
   },
   {
     "id": "p147",
     "orden": 147,
-    "nombre": "François de Franquetot, conde de Coigny",
+    "nombre": "François de Franquetot, marqués de Coigny",
     "nombre_nac": "François de Franquetot de Coigny",
     "sexo": "M",
     "anio": 1670,
@@ -15143,7 +15262,7 @@
     "nacimiento": "16/03/1670, Coigny",
     "muerte": "18/12/1759, París",
     "casa": "Franquetot de Coigny",
-    "titulo_nob": "Conde de Coigny",
+    "titulo_nob": "Marqués de Coigny y barón de Nogent-sur-le-Loir",
     "cargo": "Coronel General de Dragones",
     "puesto": "Coronel General de Dragones (1704–1734) y teniente general",
     "faccion": "Cortesanos",
@@ -15166,7 +15285,26 @@
     "escritorio_id": "francois-franquetot-coigny",
     "casa_id": "franquetot-coigny",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "apodos": [
+      "le marquis de Coigny"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le marquis de Coigny",
+        "nota": "Moréri y el Service historique de la Défense usan este título para François. Su hijo Jean-Antoine-François aparece como conde desde 1704. Fuente: Moréri y SHD y Horowski A293.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Desde 1747",
+        "texto": "le duc de Coigny",
+        "nota": "Dignidad ducal posterior. Fuente: Moréri y SHD y Horowski A293.",
+        "conf": "confirmado",
+        "estado": "futura"
+      }
+    ]
   },
   {
     "id": "p148",
@@ -15179,7 +15317,7 @@
     "nacimiento": "02/07/1667, París",
     "muerte": "07/03/1743, París",
     "casa": "Bidal d'Asfeld",
-    "titulo_nob": "Marqués d'Asfeld",
+    "titulo_nob": "Marqués d'Asfeld (título de Castilla)",
     "cargo": "Director General de las Fortificaciones de Francia",
     "puesto": "Directeur général des fortifications (1715–1743) y teniente general",
     "faccion": "Regencia",
@@ -15203,7 +15341,27 @@
     "escritorio_id": "claude-bidal-asfeld",
     "casa_id": "bidal-asfeld",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "apodos": [
+      "le marquis d'Asfeld",
+      "Monsieur d'Hasfeld"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "Desde 1715",
+        "texto": "le marquis d'Asfeld",
+        "nota": "Felipe V le concedió el título en Castilla el 3 de agosto de 1715. El marquesado francés de Asfeld se erigió en 1730. Fuente: La Chesnaye-Desbois y Marquesado francés.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1722",
+        "texto": "Monsieur d'Hasfeld",
+        "nota": "Grafía usada por Saint-Simon en su lista de caballeros del Toisón de Oro. Fuente: La Chesnaye-Desbois y Marquesado francés.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p149",
@@ -15216,7 +15374,7 @@
     "nacimiento": "28/08/1702, Chilly-Mazarin",
     "muerte": "16/06/1748, París",
     "casa": "Orleans (bastardía)",
-    "titulo_nob": "Chevalier d'Orléans · Gran Prior de Francia (Malta)",
+    "titulo_nob": "Hijo legitimado del duque de Orleans, caballero de Malta",
     "cargo": "General de las Galeras de Francia",
     "puesto": "Général des galères (desde 1716) e hijo legitimado del Regente",
     "faccion": "Orleans",
@@ -15240,6 +15398,26 @@
       "militar",
       "parisino",
       "orden-malta"
+    ],
+    "apodos": [
+      "le chevalier d'Orléans",
+      "Monsieur le Grand Prieur"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le chevalier d'Orléans",
+        "nota": "Sobrenombre documentado del hijo legitimado del Regente. Fuente: Retrato inscrito.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Desde 1719",
+        "texto": "Monsieur le Grand Prieur",
+        "nota": "Tratamiento por su cargo de gran prior de Francia de la Orden de Malta. Fuente: Retrato inscrito.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
     ]
   },
   {
@@ -15281,12 +15459,31 @@
     "escritorio_id": "louis-daumont",
     "casa_id": "aumont",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "apodos": [
+      "le duc d'Aumont"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1669–1704",
+        "texto": "le marquis de Villequier",
+        "nota": "Tratamiento anterior a su sucesión al ducado. Fuente: CRCV y Royal Society.",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "1704–1723",
+        "texto": "le duc d'Aumont",
+        "nota": "Sucedió a su padre en marzo de 1704. Louis-Marie, su hijo, llevaba en 1722 el tratamiento de duque de Villequier. Fuente: CRCV y Royal Society.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p151",
     "orden": 151,
-    "nombre": "François-Bernard Potier, Duque de Gesvres",
+    "nombre": "François-Bernard Potier, duque de Tresmes",
     "nombre_nac": "François-Bernard Potier de Tresmes",
     "sexo": "M",
     "anio": 1655,
@@ -15294,7 +15491,7 @@
     "nacimiento": "15/07/1655, París",
     "muerte": "12/04/1739, París",
     "casa": "Potier de Gesvres",
-    "titulo_nob": "II Duque de Tresmes / Gesvres y Par de Francia",
+    "titulo_nob": "Duque de Tresmes (tratamiento cortesano)",
     "cargo": "Primer Gentilhombre de la Cámara del Rey · Gobernador de París",
     "puesto": "Uno de los 4 Premiers Gentilshommes de la Chambre y Gobernador de París",
     "faccion": "Casa del Rey",
@@ -15305,7 +15502,6 @@
     ],
     "estatus": "verificado",
     "rangos": [
-      "pair",
       "epee",
       "service"
     ],
@@ -15316,11 +15512,29 @@
     "casa_alianza_id": null,
     "simbolos": [
       "duque",
-      "par",
       "noble-espada",
       "casa-rey",
       "gobernador",
       "versalles"
+    ],
+    "apodos": [
+      "le duc de Tresmes"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1669–1703",
+        "texto": "le marquis de Gesvres",
+        "nota": "Llevó el marquesado antes de recibir el título ducal. Fuente: CRCV y Horowski A35–A36.",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "Desde 1703",
+        "texto": "le duc de Tresmes",
+        "nota": "Tratamiento del padre. Su hijo François-Joachim-Bernard recibió el ducado-paría en abril de 1722 y fue conocido como duque de Gesvres. El título secundario de Fontenay-Mareuil requiere confirmar a quién correspondía en 1722. Fuente: CRCV y Horowski A35–A36.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
     ]
   },
   {
@@ -15334,7 +15548,7 @@
     "nacimiento": "1648 (fecha exacta por verificar)",
     "muerte": "06/11/1723, Livry",
     "casa": "Sanguin de Livry",
-    "titulo_nob": "Marqués de Livry",
+    "titulo_nob": "Marqués de Livry; señor du Génitoy",
     "cargo": "Primer Maestre de Hotel del Rey",
     "puesto": "Premier Maître d'hôtel du Roi (La Bouche)",
     "faccion": "Casa del Rey",
@@ -15357,6 +15571,32 @@
       "marques-conde",
       "casa-rey",
       "versalles"
+    ],
+    "apodos": [
+      "le marquis de Livry"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "Antes del marquesado",
+        "texto": "le sieur Sanguin",
+        "nota": "Forma anterior que recoge la prosopografía de los oficiales de la corte. Fuente: Horowski y Livry Participatif.",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "1722",
+        "texto": "le marquis de Livry",
+        "nota": "Primer maestre de hotel del rey y señor du Génitoy. Fuente: Horowski y Livry Participatif.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Reinado de Luis XIV",
+        "texto": "Rocquencourt",
+        "nota": "Sobrenombre atribuido a Luis XIV por una historia local. Fuente: Horowski y Livry Participatif.",
+        "conf": "probable",
+        "estado": "anterior"
+      }
     ]
   },
   {
@@ -15370,7 +15610,7 @@
     "nacimiento": "20/10/1651, París",
     "muerte": "01/05/1723, París",
     "casa": "Beringhen",
-    "titulo_nob": "Marqués de Beringhen · Conde de Châteauneuf",
+    "titulo_nob": "Marqués de Châteauneuf, llamado marqués de Beringhen, y conde du Plessis-Bertrand",
     "cargo": "Primer Caballerizo del Rey (Monsieur le Premier)",
     "puesto": "Premier Écuyer de France (Petite Écurie) y miembro de la Academia de Inscripciones",
     "faccion": "Casa del Rey",
@@ -15390,12 +15630,33 @@
       "noble-espada",
       "casa-rey",
       "salon-letras",
-      "versalles"
+      "versalles",
+      "marques-conde"
     ],
     "escritorio_id": "jacques-louis-beringhen",
     "casa_id": "beringhen",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "apodos": [
+      "Monsieur le Premier",
+      "le marquis de Beringhen"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1692–1723",
+        "texto": "Monsieur le Premier",
+        "nota": "Tratamiento vinculado al cargo de primer caballerizo de la Petite Écurie. Fuente: Acta de 1704 y Horowski A94.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1722",
+        "texto": "le marquis de Beringhen",
+        "nota": "Nombre de uso. Las patentes de 1696 lo llamaban conde de Châteauneuf y del Plessis-Bertrand. La tierra de Châteauneuf fue erigida en marquesado en 1702. Fuente: Acta de 1704 y Horowski A94.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p154",
@@ -15408,7 +15669,7 @@
     "nacimiento": "1677 (fecha exacta por verificar)",
     "muerte": "07/05/1749",
     "casa": "Dreux-Brézé",
-    "titulo_nob": "Marqués de Brézé",
+    "titulo_nob": "Marqués de Brézé; barón de Berrye",
     "cargo": "Gran Maestro de Ceremonias de Francia",
     "puesto": "Grand Maître des Cérémonies (1701–1749)",
     "faccion": "Casa del Rey",
@@ -15431,6 +15692,18 @@
       "marques-conde",
       "casa-rey",
       "versalles"
+    ],
+    "apodos": [
+      "le marquis de Brézé"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le marquis de Brézé",
+        "nota": "Título usado por el gran maestro de ceremonias, también barón de Berrye. Fuente: La Chesnaye-Desbois.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
     ]
   },
   {
@@ -15444,7 +15717,7 @@
     "nacimiento": "1666 (fecha exacta por verificar)",
     "muerte": "04/05/1746",
     "casa": "Du Bouchet de Sourches",
-    "titulo_nob": "Marqués de Sourches",
+    "titulo_nob": "Marqués de Sourches y de Bellay, conde de Montsoreau",
     "cargo": "Gran Preboste de Francia / del Hôtel",
     "puesto": "Grand Prévôt de l'Hôtel (1714–1746)",
     "faccion": "Casa del Rey",
@@ -15467,6 +15740,25 @@
       "marques-conde",
       "casa-rey",
       "versalles"
+    ],
+    "apodos": [
+      "le marquis de Sourches"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "Antes de 1716",
+        "texto": "le comte de Montsoreau",
+        "nota": "Tratamiento de uso anterior a 1716. El condado también figura entre sus títulos después de la sucesión. Fuente: Catálogo de Rigaud y Genealogía de los Sourches.",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "1716–1746",
+        "texto": "le marquis de Sourches",
+        "nota": "En 1716 sucedió a su padre como marqués de Sourches y gran preboste de Francia. Fuente: Catálogo de Rigaud y Genealogía de los Sourches.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
     ]
   },
   {
@@ -15505,7 +15797,19 @@
     "escritorio_id": "joseph-montesquiou-dartagnan",
     "casa_id": "montesquiou",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "apodos": [
+      "le comte d'Artagnan"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le comte d'Artagnan",
+        "nota": "Tratamiento de Joseph de Montesquiou, capitán-teniente de la primera compañía de mosqueteros. Fuente: Certificado firmado en 1722 y Horowski A194.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p157",
@@ -15518,9 +15822,9 @@
     "nacimiento": "c. 1673 (por verificar)",
     "muerte": "1765 (fecha exacta por verificar)",
     "casa": "Montboissier-Canillac",
-    "titulo_nob": "Marqués de Canillac",
-    "cargo": "Capitán-Teniente de la 2.ª Compañía de Mosqueteros (Negros)",
-    "puesto": "Capitaine-lieutenant des Mousquetaires noirs (1716–1729)",
+    "titulo_nob": "Señor de Montboissier, llamado marqués de Montboissier",
+    "cargo": "Primer subteniente de la 2.ª compañía de Mosqueteros (Negros)",
+    "puesto": "Primer subteniente de la 2.ª compañía de Mosqueteros (Negros)",
     "faccion": "Casa del Rey",
     "presencia_versalles": "frecuenta",
     "residencia": [
@@ -15531,7 +15835,7 @@
       "epee",
       "service"
     ],
-    "hitos": "Oficial general al mando de la 2.ª compañía de Mosqueteros de la Guardia (Negros) desde 1716 [confirmado en cargo; año 1673 probable]",
+    "hitos": "Primer subteniente desde noviembre de 1718; se convirtió en capitán-teniente de la 2.ª compañía en abril de 1729 [confirmado].",
     "escritorio_id": "philippe-montboissier-canillac",
     "casa_id": "montboissier-canillac",
     "casa_materna_id": null,
@@ -15541,6 +15845,24 @@
       "militar",
       "casa-rey",
       "parisino"
+    ],
+    "apodos": [
+      "Monsieur de Montboissier"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "Monsieur de Montboissier",
+        "nota": "Registrado como señor de Montboissier en 1722. Jean de Montboissier, conde de Canillac, era entonces el capitán-teniente. Fuente: Noms féodaux y Horowski A202–A203.",
+        "conf": "probable",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Fecha inicial por verificar",
+        "texto": "le marquis de Montboissier",
+        "nota": "Denominación que le atribuye su ficha prosopográfica. Queda por precisar el primer uso del marquesado. Fuente: Noms féodaux y Horowski A202–A203.",
+        "conf": "dudoso"
+      }
     ]
   },
   {
@@ -15560,7 +15882,7 @@
     "casa_alianza_id": null,
     "padre": "Louis de Rouvroy, duque de Saint-Simon (p22)",
     "madre": "Marie-Gabrielle de Durfort de Lorges",
-    "titulo_nob": "Duque de Ruffec / Vidame de Chartres",
+    "titulo_nob": "Vidame de Chartres",
     "cargo": "Coronel de caballería; Caballero del Toisón de Oro",
     "puesto": "Mestre de camp de cavalerie",
     "faccion": "Orleans / Saint-Simon",
@@ -15573,14 +15895,32 @@
       "epee"
     ],
     "simbolos": [
-      "duque",
       "toison-oro",
       "noble-espada",
       "militar",
       "cortesano",
       "parisino"
     ],
-    "hitos": "Hijo mayor del duque de Saint-Simon; nombrado caballero de la Orden del Toisón de Oro por Felipe V en febrero de 1722 tras la embajada de su padre en Madrid [confirmado]."
+    "hitos": "Hijo mayor del duque de Saint-Simon; nombrado caballero de la Orden del Toisón de Oro por Felipe V en febrero de 1722 tras la embajada de su padre en Madrid [confirmado].",
+    "apodos": [
+      "le vidame de Chartres"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "le vidame de Chartres",
+        "nota": "Tratamiento del primogénito del duque de Saint-Simon, documentado durante el viaje a España y a su regreso. Fuente: Le Mercure y Mathieu Marais y Cronología de la paría y Sucesión de Saint-Simon.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "Anunciado en 1722",
+        "texto": "le duc de Ruffec",
+        "nota": "En abril y mayo de 1722 se anunció que usaría este nombre ducal tras la cesión de la paría paterna. La cronología de la paría sitúa la sucesión en 1723. Fuente: Le Mercure y Mathieu Marais y Cronología de la paría y Sucesión de Saint-Simon.",
+        "conf": "confirmado",
+        "estado": "futura"
+      }
+    ]
   },
   {
     "id": "p159",
@@ -15597,7 +15937,7 @@
     "casa_id": "chalon-du-ble",
     "casa_materna_id": null,
     "casa_alianza_id": null,
-    "titulo_nob": "Marqués d'Huxelles; Mariscal de Francia",
+    "titulo_nob": "Marqués d'Huxelles (Uxelles) y mariscal de Francia",
     "cargo": "Consejero del Consejo de Regencia; Mariscal de Francia; Gobernador de Alsacia",
     "puesto": "Conseiller au Conseil de Régence (1718–1723)",
     "faccion": "Regencia / Antigua Corte",
@@ -15619,7 +15959,27 @@
       "parisino",
       "vieille-cour"
     ],
-    "hitos": "Caballero del Espíritu Santo desde 1688; mariscal de Francia (1703); presidente del Consejo de Asuntos Exteriores (1715–1718) y miembro del Consejo de Regencia en 1722; portó la mano de justicia en el sacre de Luis XV en octubre de 1722 [confirmado]."
+    "hitos": "Caballero del Espíritu Santo desde 1688; mariscal de Francia (1703); presidente del Consejo de Asuntos Exteriores (1715–1718) y miembro del Consejo de Regencia en 1722; portó la mano de justicia en el sacre de Luis XV en octubre de 1722 [confirmado].",
+    "apodos": [
+      "le maréchal d'Huxelles",
+      "le marquis d'Uxelles"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "Desde 1703",
+        "texto": "le maréchal d'Huxelles",
+        "nota": "Tratamiento por su dignidad militar. Se documenta también la grafía d’Uxelles. Fuente: BnF.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1722",
+        "texto": "le marquis d'Uxelles",
+        "nota": "Forma recogida en la autoridad de la BnF. Fuente: BnF.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p160",
@@ -15636,7 +15996,7 @@
     "casa_id": "hostun-tallard",
     "casa_materna_id": null,
     "casa_alianza_id": null,
-    "titulo_nob": "Duque de Hostun, Par y Mariscal de Francia",
+    "titulo_nob": "Duque y par de Hostun, conde de Tallard y mariscal de Francia",
     "cargo": "Mariscal de Francia; miembro del Consejo de Regencia (apartado en 1722)",
     "puesto": "Maréchal de France; Conseiller de Régence (1717–1722)",
     "faccion": "Antigua Corte",
@@ -15659,7 +16019,27 @@
       "parisino",
       "vieille-cour"
     ],
-    "hitos": "Caballero del Espíritu Santo desde 1705; mariscal de Francia (1703) y duque-par (1712/1715); miembro del Consejo de Regencia desde 1717, apartado en 1722 por oponerse al Regente y a Dubois; ministro de Estado en 1726 [confirmado]."
+    "hitos": "Caballero del Espíritu Santo desde 1705; mariscal de Francia (1703) y duque-par (1712/1715); miembro del Consejo de Regencia desde 1717, apartado en 1722 por oponerse al Regente y a Dubois; ministro de Estado en 1726 [confirmado].",
+    "apodos": [
+      "le maréchal de Tallard",
+      "le duc de Tallard"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "Desde 1703",
+        "texto": "le maréchal de Tallard",
+        "nota": "Tratamiento militar derivado del nombre de su condado. Fuente: Archivo de Isère y British Library y Tratamiento ducal.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1722",
+        "texto": "le duc de Tallard",
+        "nota": "Forma de uso del ducado de Hostun. Fuente: Archivo de Isère y British Library y Tratamiento ducal.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   },
   {
     "id": "p161",
@@ -15676,7 +16056,7 @@
     "casa_id": "colbert",
     "casa_materna_id": null,
     "casa_alianza_id": null,
-    "titulo_nob": "Marqués de Torcy",
+    "titulo_nob": "Marqués de Torcy y de Sablé",
     "cargo": "Ministro de Estado en el Consejo de Regencia; ex Secretario de Estado de Asuntos Exteriores",
     "puesto": "Ministre d'État au Conseil de Régence (1715–1723)",
     "faccion": "Antigua Corte / Colbert",
@@ -15696,6 +16076,26 @@
       "parisino",
       "vieille-cour"
     ],
-    "hitos": "Sobrino del gran Colbert; ex canciller de la Orden del Espíritu Santo (1701–1716, con cordón azul conservado); desplazado de Exteriores y Postas por Dubois (1721), conserva su asiento en el Consejo de Regencia en 1722 [confirmado]."
+    "hitos": "Sobrino del gran Colbert; ex canciller de la Orden del Espíritu Santo (1701–1716, con cordón azul conservado); desplazado de Exteriores y Postas por Dubois (1721), conserva su asiento en el Consejo de Regencia en 1722 [confirmado].",
+    "apodos": [
+      "Monsieur de Torcy",
+      "le marquis de Torcy"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1722",
+        "texto": "Monsieur de Torcy",
+        "nota": "Forma de tratamiento recogida por la BnF. Fuente: Inscripción de 1711 y BnF.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1722",
+        "texto": "le marquis de Torcy",
+        "nota": "La estampa grabada por Dossier en 1711 documenta Torcy, Sablé y Bois-Dauphin. Fuente: Inscripción de 1711 y BnF.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ]
   }
 ]
