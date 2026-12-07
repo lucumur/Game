@@ -970,3 +970,44 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
   .gab-salon.grand-chambre{grid-column:1 / -1}
 }
 
+/* Religión: Consejo de Conciencia, Oratorio/Limosneros, Mapa de Diócesis + Listado */
+.gab-silla-media.triple{width:auto;height:auto;display:flex;align-items:center}
+.gab-silla-media.triple .gab-silla-av{width:46px;height:46px;box-shadow:0 0 0 2px var(--paper)}
+.gab-silla-media.triple .gab-silla-av+.gab-silla-av{margin-left:-12px}
+.gab-mesa-rel{background:radial-gradient(ellipse at 50% 45%,rgba(104,45,120,.26),rgba(11,21,42,.92) 72%),var(--paper)}
+.gab-mesa-tapis-rel{background:radial-gradient(ellipse at 50% 40%,#431d47,#260e29 72%,#140818)}
+.gab-rel-cab-stage,.gab-rel-ora-stage,.gab-rel-col-izq,.gab-rel-col-der{display:grid;gap:10px}
+@media(min-width:960px){
+  .gab-rel-cab-stage{grid-template-columns:minmax(275px,1.2fr) minmax(210px,.9fr) minmax(275px,1.2fr);grid-template-areas:"cabecera cabecera cabecera" "izq tapis der";gap:14px 16px;align-items:stretch}
+  .gab-rel-cab-stage>.gab-silla[data-pos="cabecera"]{grid-area:cabecera;justify-self:center;width:100%;max-width:600px}
+  .gab-rel-cab-stage>.gab-silla[data-pos="izq"]{grid-area:izq}
+  .gab-rel-cab-stage>.gab-mesa-tapis-rel{order:0;grid-area:tapis;align-self:stretch;min-height:190px;border-radius:999px / 44px;padding:14px}
+  .gab-rel-cab-stage>.gab-silla[data-pos="der"]{grid-area:der}
+
+  .gab-rel-ora-stage{grid-template-columns:minmax(275px,1.2fr) minmax(210px,.9fr) minmax(275px,1.2fr);grid-template-areas:"izq tapis der";gap:14px 16px;align-items:stretch}
+  .gab-rel-col-izq{grid-area:izq;gap:12px;align-content:stretch}
+  .gab-rel-col-der{grid-area:der;gap:12px;align-content:stretch}
+  .gab-rel-ora-stage>.gab-mesa-tapis-rel{order:0;grid-area:tapis;align-self:stretch;min-height:220px;border-radius:999px / 48px;padding:14px}
+}
+.gab-dioc-wrap{background:radial-gradient(ellipse at 30% 20%,rgba(104,45,120,.14),transparent 65%),var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:grid;gap:12px}
+.gab-dioc-leg{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;font-size:.78rem;color:var(--muted)}
+.gab-dioc-leg-item{display:inline-flex;align-items:center;gap:5px}
+.gab-dioc-dot{width:9px;height:9px;border-radius:50%;flex:none;border:1px solid rgba(255,255,255,.35)}
+.gab-dioc-split{display:grid;gap:12px;align-items:start}
+@media(min-width:960px){
+  .gab-dioc-split{grid-template-columns:minmax(0,1.45fr) minmax(280px,1fr)}
+}
+.gab-dioc-map-col{background:rgba(8,14,26,.65);border:1px solid var(--line);border-radius:var(--r);padding:8px}
+.gab-dioc-canvas{display:block;width:100%;height:auto;cursor:pointer}
+.gab-dioc-list-col{display:grid;gap:8px;min-width:0}
+.gab-dioc-q{width:100%}
+.gab-dioc-list{display:grid;gap:6px;max-height:520px;overflow-y:auto;padding-right:4px}
+.gab-dioc-item{display:flex;align-items:center;gap:9px;padding:7px 9px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.gab-dioc-item:hover,.gab-dioc-item:focus-visible{border-color:var(--gilt);background:var(--chip)}
+.gab-dioc-item.cur{border-color:var(--gilt);background:rgba(104,45,120,.32)}
+.gab-dioc-sede{width:28px;height:32px;object-fit:contain;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+.gab-dioc-meta{display:grid;gap:2px;min-width:0}
+.gab-dioc-top{display:flex;align-items:center;gap:6px}
+.gab-dioc-nom{font-size:.84rem;line-height:1.2;color:var(--ink)}
+.gab-dioc-sub{font-size:.74rem;color:var(--muted);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+

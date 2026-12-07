@@ -36,6 +36,12 @@
       "raiz_id": "gab-2"
     },
     {
+      "id": "religion",
+      "nombre": "Religión",
+      "subtitulo": "Conseil de conscience, Maison ecclésiastique, Capilla Real y las 36 Diócesis del Reino (1722)",
+      "raiz_id": "gab-religion"
+    },
+    {
       "id": "ejercito",
       "nombre": "Ejército",
       "subtitulo": "Armas de Tierra y Marina Real (la Maison Militaire du Roi figura en Maison 5.C).",
@@ -2517,7 +2523,7 @@
           "plazas": "Prelados y ministros designados",
           "resumen": "Asesora sobre el nombramiento de obispos, abades y el conflicto de la bula Unigenitus.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": null,
+          "enlace_gabinete_id": "gab-religion",
           "enlace_mapa": {
             "capa": "diocesis"
           },
@@ -3683,6 +3689,362 @@
           "tipo_asiento": "colectivo",
           "titulares": [],
           "escalafon": "Prévôtés reales y miles de justicias señoriales (alta, media y baja)"
+        }
+      ]
+    },
+    {
+      "id": "gab-religion",
+      "codigo": "R",
+      "rama": "religion",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Religión, Capilla Real y Clero de Francia",
+      "nombre_fr": "Conseil de conscience, Maison ecclésiastique & Église de France",
+      "preside": "Gran Limosnero de Francia (Cardenal de Rohan) y Confesor del Rey (Padre de Linières)",
+      "nota": "Gobierno de los beneficios eclesiásticos, controversia de la bula Unigenitus, servicio litúrgico del Rey y mapa de las 18 provincias metropolitanas.",
+      "importancia": "En junio de 1722, el clero galicano vive dividido por la bula Unigenitus entre aceptantes ultramontanos (Bissy, Dubois, Rohan) y apelantes galicanos (encabezados por el Cardenal de Noailles en París). Desde el Consejo de Conciencia y la Casa Eclesiástica del Rey se controlan los nombramientos episcopales, las abadías comendatarias, la Capilla Real y su célebre Música.",
+      "congreso": {
+        "titulo": "Hemiciclo de la Capilla Real y Música Sacra",
+        "subtitulo": "Servicio litúrgico y musical de la Chapelle Royale de Versalles (80 plazas esquemáticas · pulsa un sector o el podio para abrir su ficha)",
+        "etiqueta_centro": "CHAPELLE ROYALE",
+        "centro_asiento": {
+          "gab_id": "gab-religion",
+          "asiento_id": "rel-musica",
+          "titulo": "Música de la Capilla Real",
+          "subtitulo": "Lalande y Couperin · Chapelle Royale"
+        },
+        "sectores": [
+          {
+            "id": "cap",
+            "nombre": "Capellanes y Clérigos de la Capilla",
+            "escanos": 32,
+            "etiqueta": "~32 por cuarteles",
+            "color": "#e6c267",
+            "gab_id": "gab-religion",
+            "asiento_id": "rel-capellanes-capilla"
+          },
+          {
+            "id": "mus",
+            "nombre": "Música de la Capilla Real (cantores, maestros y organistas)",
+            "escanos": 48,
+            "etiqueta": "~48 plazas musicales",
+            "color": "#a78be0",
+            "gab_id": "gab-religion",
+            "asiento_id": "rel-musica"
+          }
+        ]
+      },
+      "asientos": [
+        {
+          "id": "rel-conciencia",
+          "num": 1,
+          "nombre": "Consejo de Conciencia",
+          "nombre_fr": "Conseil de conscience",
+          "naturaleza": "colegiado",
+          "plazas": "Prelados y ministros designados",
+          "resumen": "Asesora sobre el nombramiento de obispos, abades y el conflicto de la bula Unigenitus.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": {
+            "capa": "diocesis"
+          },
+          "titular_id": "p75",
+          "titular_nombre": "Cardenal de Bissy",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p75",
+              "nombre": "Cardenal de Bissy",
+              "nota": "Miembro del Consejo de Conciencia",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p08",
+              "nombre": "André-Hercule de Fleury",
+              "nota": "Consejo de Conciencia",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p32",
+              "nombre": "Cardenal de Rohan",
+              "nota": "Gran Limosnero",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_conscience.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Beneficios eclesiásticos y Unigenitus",
+          "oficio": "Consejo supremo encargado de proponer al Rey (y al Regente) los nombramientos de obispados, abadías comendatarias y prioratos, además de dirigir la política frente a la bula Unigenitus.",
+          "poderes": [
+            "Proponer prelados para las 18 metrópolis y más de 100 diócesis del Reino",
+            "Administrar la hoja de beneficios (feuille des bénéfices) y vigilar al clero apelante"
+          ],
+          "relevo": "Comisión colegiada por designación regia; el preceptor Fleury cobrará peso decisivo al extinguirse la Regencia."
+        },
+        {
+          "id": "rel-gran-limosnero",
+          "num": 2,
+          "nombre": "Gran Limosnero de Francia",
+          "nombre_fr": "Grand Aumônier de France",
+          "naturaleza": "gran_oficio",
+          "estado": "ejercicio",
+          "estado_txt": "Preside la Maison ecclésiastique · p32",
+          "plazas": "1 gran oficial de la Corona",
+          "resumen": "Jefe supremo de la Casa Eclesiástica del Rey; administra los sacramentos al monarca, recibe su juramento y preside las limosnas reales.",
+          "oficio": "Gran Oficial de la Corona y cabeza de toda la Maison ecclésiastique de Versalles. Custodia la feuille des bénéfices en las ceremonias de corte.",
+          "poderes": [
+            "Presidir la Capilla Real, bautizos, matrimonios y exequias reales",
+            "Supervisar la Casa Eclesiástica, los hospitales reales de los Quinze-Vingts y limosnas del Rey"
+          ],
+          "relevo": "Gran oficio de la Corona de carácter vitalicio, habitualmente unido al capelo cardenalicio.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": {
+            "capa": "diocesis"
+          },
+          "titular_id": "p32",
+          "titular_nombre": "Armand Gaston de Rohan",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p32",
+              "nombre": "Armand Gaston de Rohan",
+              "nota": "Gran Limosnero de Francia (desde 1713) y Obispo de Estrasburgo",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "rel-confesor",
+          "num": 3,
+          "nombre": "Confesor del Rey",
+          "nombre_fr": "Confesseur du Roi",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Nombrado en 1722 · Jesuita",
+          "plazas": "1 cargo de conciencia regia",
+          "resumen": "Dirige la conciencia espiritual de Luis XV y comparte con el Gran Limosnero la presidencia moral de la Casa Eclesiástica y el reparto de beneficios.",
+          "oficio": "Tradicionalmente confiado a la Compañía de Jesús; nombrado el Padre Claude de Linières en marzo de 1722 tras vencer la resistencia jansenista del Cardenal de Noailles.",
+          "poderes": [
+            "Confesar al Rey y asistir en su preparación espiritual rumbo al Sacre de Reims",
+            "Influir de manera directa en el Conseil de conscience y las abadías del Reino"
+          ],
+          "relevo": "Nombramiento directo por confianza real y del Regente.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p44",
+          "titular_nombre": "Padre de Linières",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p44",
+              "nombre": "Padre de Linières",
+              "nota": "Confesor del Rey (nombrado en 1722)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null
+        },
+        {
+          "id": "rel-primer-limosnero",
+          "num": 4,
+          "nombre": "Primer Limosnero del Rey",
+          "nombre_fr": "Premier Aumônier du Roi",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "Suple al Gran Limosnero · por verificar",
+          "plazas": "1 segundo dignatario eclesiástico",
+          "resumen": "Suplente inmediato del Gran Limosnero en la Capilla Real y en la mesa regia cuando aquel está ausente.",
+          "oficio": "Segundo cargo de la Maison ecclésiastique; recibe los juramentos de fidelidad de los limosneros y oficiales de capilla en ausencia del Gran Limosnero.",
+          "poderes": [
+            "Sustituir al Gran Limosnero en misas solemnes y comidas reales",
+            "Coordinar los turnos trimestrales de los ocho Aumôniers du Roi"
+          ],
+          "relevo": "Oficio de corte conferido a un obispo o abad de alta cuna (titular de 1722 por verificar).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Por verificar (Almanach royal 1722)",
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null
+        },
+        {
+          "id": "rel-8-limosneros",
+          "num": 5,
+          "nombre": "Los 8 Limosneros del Rey",
+          "nombre_fr": "Aumôniers du Roi par quartier (8 plazas)",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "8 plazas · 2 por cuartel trimestral",
+          "plazas": "8 limosneros ordinarios (2 por trimestre)",
+          "resumen": "Ocho eclesiásticos nobles que sirven dos por trimestre junto al Rey, bendicen el cubierto diario y asisten al Grand Couvert.",
+          "oficio": "Cuerpo de ocho limosneros divididos en cuatro cuarteles (Enero, Abril, Julio y Octubre), cantera habitual del episcopado francés.",
+          "poderes": [
+            "Asistir diariamente al lever, misa y comidas del Rey",
+            "Repartir limosnas ordinarias y custodiar el libro de horas en el servicio diario"
+          ],
+          "relevo": "Oficios venales de corte ejercidos por rotación trimestral (nombres individuales 1722 por verificar).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "8 limosneros en 4 cuarteles (2 por trimestre)",
+          "tipo_asiento": "colectivo",
+          "titulares": [
+            {
+              "id": null,
+              "nombre": "Cuartel de Enero (2 Aumôniers)",
+              "nota": "Turno enero–marzo (por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722"
+            },
+            {
+              "id": null,
+              "nombre": "Cuartel de Abril (2 Aumôniers)",
+              "nota": "Turno activo en junio de 1722 (por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722"
+            },
+            {
+              "id": null,
+              "nombre": "Cuartel de Julio (2 Aumôniers)",
+              "nota": "Turno julio–septiembre (por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722"
+            },
+            {
+              "id": null,
+              "nombre": "Cuartel de Octubre (2 Aumôniers)",
+              "nota": "Turno octubre–diciembre (por verificar)",
+              "confianza": "confirmado",
+              "fuente": "Almanach royal 1722"
+            }
+          ],
+          "escalafon": "8 Aumôniers du Roi servidos por cuartel (2 por trimestre)"
+        },
+        {
+          "id": "rel-maestre-oratorio",
+          "num": 6,
+          "nombre": "Maestro del Oratorio",
+          "nombre_fr": "Maître de l'Oratoire",
+          "naturaleza": "oficio_venal",
+          "plazas": "1 Maestre del Oratorio",
+          "resumen": "Dirige las misas rezadas cotidianas y devociones privadas del Rey en los gabinetes interiores.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Misas rezadas privadas del Rey",
+          "oficio": "Jefe del Oratorio real (separado de la gran Capilla pública); asiste al Rey en sus devociones íntimas y vísperas privadas.",
+          "poderes": [
+            "Presidir las ceremonias religiosas privadas en el oratorio del Rey",
+            "Supervisar a los Capellanes del Oratorio"
+          ],
+          "relevo": "Oficio mayor de la Casa Eclesiástica."
+        },
+        {
+          "id": "rel-capellanes-oratorio",
+          "num": 7,
+          "nombre": "Capellanes del Oratorio",
+          "nombre_fr": "Chapelains de l'Oratoire du Roi",
+          "naturaleza": "oficio_venal",
+          "estado": "ejercicio",
+          "estado_txt": "Servicio diario del Oratorio",
+          "plazas": "Capellanes y clérigos del Oratorio por cuartel",
+          "resumen": "Celebran las misas bajas cotidianas y custodian los vasos y libros litúrgicos del Oratorio interior del Rey.",
+          "oficio": "Cuerpo subordinado al Maestre del Oratorio que garantiza los oficios privados cuando el Rey no asiste a la gran Capilla.",
+          "poderes": [
+            "Oficiar las misas privadas del monarca y acompañar sus desplazamientos fuera de Versalles"
+          ],
+          "relevo": "Oficios de corte ejercidos por cuarteles trimestrales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": "Chapelains de l'Oratoire (servicio por cuartel)",
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Chapelains et clercs de l'Oratoire por cuartel"
+        },
+        {
+          "id": "rel-capellanes-capilla",
+          "num": 8,
+          "nombre": "Capellanes y Clérigos de la Capilla",
+          "nombre_fr": "Chapelains et Clercs de chapelle",
+          "naturaleza": "oficio_venal",
+          "plazas": "Servicio por cuarteles",
+          "resumen": "Custodian ornamentos, vasos sagrados y ofician las misas ordinarias en la Capilla.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Capellanes y clérigos de servicio por cuartel trimestral",
+          "estado": "ejercicio",
+          "estado_txt": "Servicio por cuarteles en la Capilla",
+          "oficio": "Ocho capellanes y ocho clérigos de capilla divididos por cuarteles para mantener el culto diario de la Chapelle Royale de Versalles.",
+          "poderes": [
+            "Oficiar misas ordinarias en la Capilla Real",
+            "Custodiar reliquias, cálices y ornamentos litúrgicos reales"
+          ],
+          "relevo": "Oficios por cuartel trimestral bajo autoridad del Gran Limosnero."
+        },
+        {
+          "id": "rel-musica",
+          "num": 9,
+          "nombre": "Música de la Capilla Real",
+          "nombre_fr": "Musique de la Chapelle Royale",
+          "naturaleza": "oficio_venal",
+          "plazas": "Maestros de música, organistas por cuartel, cantores",
+          "resumen": "Composición e interpretación de grandes motetes y música sacra diaria ante el Rey.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p37",
+          "titular_nombre": "Michel-Richard de Lalande",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p37",
+              "nombre": "Michel-Richard de Lalande",
+              "nota": "Superintendente de música de la Capilla y Cámara",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p38",
+              "nombre": "François Couperin",
+              "nota": "Organista de la Capilla Real",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Lalande y Couperin · Chapelle Royale",
+          "oficio": "Conjunto de élite formado por cuatro sous-maîtres por cuartel, cuatro organistas por cuartel (incluido François Couperin) y decenas de cantores e instrumentistas dirigidos por Lalande.",
+          "poderes": [
+            "Componer y dirigir los grandes motetes diarios ante el Rey",
+            "Asegurar la música sacra en la consagración de Reims y grandes fiestas litúrgicas"
+          ],
+          "relevo": "Servicio por cuarteles trimestrales con plazas vitalicias o en supervivencia."
         }
       ]
     },
@@ -5478,8 +5840,8 @@
           "naturaleza": "gran_oficio",
           "plazas": "1 Gran Oficio (Casa Eclesiástica)",
           "resumen": "Jefe espiritual de la corte; oficia en bautizos, matrimonios reales y supervisa la Capilla Real.",
-          "subgabinete_id": "gab-5a",
-          "enlace_gabinete_id": null,
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-religion",
           "enlace_mapa": null,
           "titular_id": "p32",
           "titular_nombre": "Cardenal Armand Gaston de Rohan",
@@ -5791,101 +6153,6 @@
               "id": "p157",
               "nombre": "Marqués de Canillac",
               "nota": "Mosqueteros Negros",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-5a",
-      "codigo": "5.A",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "Casa Eclesiástica",
-      "preside": "Gran Limosnero de Francia",
-      "nota": "Servicio litúrgico, limosnas reales y música sacra de la Capilla Real de Versalles.",
-      "asientos": [
-        {
-          "id": "m5a-primer-lim",
-          "num": 1,
-          "nombre": "Primer Limosnero y Limosneros por cuartel",
-          "nombre_fr": "Premier Aumônier et Aumôniers par quartier",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 Primer Limosnero + 8 limosneros",
-          "resumen": "Suplen al Gran Limosnero, asisten a las comidas reales para bendecir la mesa y reparten limosnas.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5a-oratorio",
-          "num": 2,
-          "nombre": "Maestro del Oratorio",
-          "nombre_fr": "Maître de l'Oratoire",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 asiento + capellanes de oratorio",
-          "resumen": "Dirige las misas rezadas cotidianas y devociones privadas del Rey.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5a-capellanes",
-          "num": 3,
-          "nombre": "Capellanes y Clérigos de la Capilla",
-          "nombre_fr": "Chapelains et Clercs de chapelle",
-          "naturaleza": "oficio_venal",
-          "plazas": "Servicio por cuarteles",
-          "resumen": "Custodian ornamentos, vasos sagrados y ofician las misas ordinarias en la Capilla.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Capellanes y clérigos de servicio por cuartel trimestral"
-        },
-        {
-          "id": "m5a-musica",
-          "num": 4,
-          "nombre": "Música de la Capilla Real",
-          "nombre_fr": "Musique de la Chapelle Royale",
-          "naturaleza": "oficio_venal",
-          "plazas": "Maestros de música, organistas por cuartel, cantores",
-          "resumen": "Composición e interpretación de grandes motetes y música sacra diaria ante el Rey.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p37",
-          "titular_nombre": "Michel-Richard de Lalande",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p37",
-              "nombre": "Michel-Richard de Lalande",
-              "nota": "Superintendente de música de la Capilla y Cámara",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p38",
-              "nombre": "François Couperin",
-              "nota": "Organista de la Capilla Real",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
             }

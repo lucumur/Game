@@ -220,7 +220,7 @@ function gabTimelineEl(hitos){
 function gabSillaMesaEl(secId,a,opts={}){
   const tits=Array.isArray(a.titulares)?a.titulares:[];
   const maxAv=opts.maxAv||2;
-  const noms=tits.length?(tits.length<=2?tits.map(t=>t.nombre).join(" · "):(a.titular_nombre||`${tits.length} titulares`)):(a.titular_nombre||a.escalafon||"Por verificar (1722)");
+  const noms=tits.length?(tits.length<=3?tits.map(t=>t.nombre).join(" · "):(a.titular_nombre||`${tits.length} titulares`)):(a.titular_nombre||a.escalafon||"Por verificar (1722)");
   const avList=(tits.length?tits.slice(0,maxAv):[{id:a.titular_id,nombre:noms}]).map(t=>{
     const tid=t?.id||null;
     const tnom=t?.nombre||noms;
@@ -230,7 +230,7 @@ function gabSillaMesaEl(secId,a,opts={}){
       src?el("img",{class:"pt",src,alt:"Retrato de "+tnom}):(typeof bust==="function"?bust():"")
     );
   });
-  const mediaCls="gab-silla-media"+(avList.length>=4?" cuadruple":avList.length>1?" doble":"");
+  const mediaCls="gab-silla-media"+(avList.length>=4?" cuadruple":avList.length===3?" triple":avList.length>1?" doble":"");
   const sub=a.subgabinete_id?GAB_BY_ID[a.subgabinete_id]:null;
   const subN=sub?(sub.asientos||[]).length:0;
   const attrs={
@@ -780,7 +780,146 @@ function gabPoliciaParisEl(sec){
   );
 }
 
-const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h"]);
+function gabMapaDiocesisPanelEl(){
+  if(typeof DIOCESIS_LIST==="undefined"||!Array.isArray(DIOCESIS_LIST))return null;
+  const canvas=el("canvas",{class:"gab-dioc-canvas",role:"img","aria-label":"Mapa de Francia de las 36 Diócesis (1722)"});
+  const listEl=el("div",{class:"gab-dioc-list"});
+  const qInp=el("input",{type:"search",class:"gab-dioc-q",placeholder:"Filtrar diócesis, prelado o metrópoli…","aria-label":"Filtrar diócesis"});
+  let ctrl=null;
+  const btnMap=new Map();
+
+  const marcar=id=>{
+    btnMap.forEach((btn,k)=>btn.classList.toggle("cur",k===id));
+  };
+
+  const renderLista=()=>{
+    const norm=s=>typeof normTxt==="function"?normTxt(s):String(s||"").toLowerCase();
+    const q=norm(qInp.value).trim();
+    listEl.innerHTML="";
+    btnMap.clear();
+    const items=DIOCESIS_LIST.filter(d=>!q||norm([d.n,d.corto,d.titular,d.cargo,d.provinciaEcl||"",d.sufraganeas||""].join(" ")).includes(q));
+    items.forEach(d=>{
+      const part=typeof DIOCESIS_PARTIDOS!=="undefined"?DIOCESIS_PARTIDOS[d.partido]:null;
+      const dotCol=part?.color?`rgb(${part.color.join(",")})`:"#dbb65e";
+      const slug=d.id.replace(/^dioc-/,"");
+      const escImg=el("img",{class:"gab-dioc-sede",src:`datos/sedes/${slug}.svg`,alt:""});
+      escImg.onerror=()=>{escImg.onerror=null;escImg.src="datos/sedes/pendiente.svg";};
+      const btn=el("button",{
+        type:"button",
+        class:"gab-dioc-item"+(typeof selDioc!=="undefined"&&selDioc===d.id?" cur":""),
+        onclick:()=>{
+          marcar(d.id);
+          if(ctrl)ctrl.redraw(d.id);
+          if(typeof openFichaDiocesisLateral==="function")openFichaDiocesisLateral(d.id);
+        }
+      },
+        escImg,
+        el("div",{class:"gab-dioc-meta"},
+          el("div",{class:"gab-dioc-top"},
+            el("span",{class:"gab-dioc-dot",style:`background:${dotCol}`,title:part?.n||""}),
+            el("strong",{class:"gab-dioc-nom"},d.n)
+          ),
+          el("span",{class:"gab-dioc-sub"},`${d.metropoli?"Metrópoli":"Sufragánea"} · ${d.titular||"Por verificar"}`)
+        )
+      );
+      btnMap.set(d.id,btn);
+      listEl.append(btn);
+    });
+    if(!items.length)listEl.append(el("p",{class:"note"},"Ninguna diócesis coincide con el filtro."));
+  };
+
+  qInp.addEventListener("input",renderLista);
+  renderLista();
+
+  if(typeof mountMapaDiocesisEmbebido==="function"){
+    mountMapaDiocesisEmbebido(canvas,d=>{
+      marcar(d.id);
+      const b=btnMap.get(d.id);
+      if(b)b.scrollIntoView({block:"nearest",behavior:"smooth"});
+      if(typeof openFichaDiocesisLateral==="function")openFichaDiocesisLateral(d.id);
+    }).then(c=>{ctrl=c;}).catch(()=>{});
+  }
+
+  const leg=typeof DIOCESIS_PARTIDOS!=="undefined"?el("div",{class:"gab-dioc-leg"},
+    ...Object.values(DIOCESIS_PARTIDOS).map(p=>el("span",{class:"gab-dioc-leg-item"},
+      el("span",{class:"gab-dioc-dot",style:`background:rgb(${p.color.join(",")})`,"aria-hidden":"true"}),
+      el("span",{},p.n.split(" (")[0])
+    ))
+  ):null;
+
+  return el("div",{class:"gab-dioc-wrap"},
+    el("div",{class:"gab-mesa-head"},
+      el("div",{},
+        el("span",{class:"label"},`Mapa de Francia de Diócesis · ${DIOCESIS_LIST.length} Sedes (1722)`),
+        leg
+      ),
+      el("button",{type:"button",class:"btn sm",onclick:()=>irMapaDesdeGabinete("diocesis")},"Abrir mapa completo →")
+    ),
+    el("div",{class:"gab-dioc-split"},
+      el("div",{class:"gab-dioc-map-col"},canvas),
+      el("div",{class:"gab-dioc-list-col"},qInp,listEl)
+    )
+  );
+}
+
+function gabMesaReligionEl(sec){
+  if(!sec||sec.id!=="gab-religion"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const mk=(id,pos,preside=false,extra={})=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside,...extra}):null;
+
+  const conciencia=mk("rel-conciencia","cabecera",false,{maxAv:3});
+  const granLim=mk("rel-gran-limosnero","izq",true);
+  const confesor=mk("rel-confesor","der",true);
+
+  const oraIzq=[mk("rel-primer-limosnero","izq-1"),mk("rel-8-limosneros","izq-2",false,{maxAv:4})].filter(Boolean);
+  const oraDer=[mk("rel-maestre-oratorio","der-1"),mk("rel-capellanes-oratorio","der-2")].filter(Boolean);
+
+  return el("div",{class:"gab-mesa-block gab-mesa-rel-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-rel","aria-label":"Consejo de Conciencia y Cabecera de la Maison Ecclésiastique (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Conseil de conscience & Presidencia de la Maison Ecclésiastique · 1722"),
+        el("span",{class:"note"},"Pulsa cualquier silla o bloque para abrir su ficha completa")
+      ),
+      el("div",{class:"gab-rel-cab-stage"},
+        conciencia,
+        granLim,
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-rel","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"✚"),
+            el("strong",{class:"gab-mesa-tit"},"Maison Ecclésiastique"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Iglesia de Francia · 1722")
+          )
+        ),
+        confesor
+      )
+    ),
+    el("div",{class:"gab-mesa-wrap gab-mesa-rel","aria-label":"Mesa del Oratorio y Limosneros del Rey (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Mesa del Oratorio y Limosneros · Servicio Litúrgico del Rey"),
+        el("span",{class:"note"},"9 Limosneros (Primer Limosnero + 8 por cuartel), Maestre y Capellanes del Oratorio")
+      ),
+      el("div",{class:"gab-rel-ora-stage"},
+        el("div",{class:"gab-rel-col-izq"},...oraIzq),
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-rel","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚜"),
+            el("strong",{class:"gab-mesa-tit"},"Oratorio y Limosneros"),
+            el("span",{class:"gab-mesa-sub"},"Culto diario y limosnas · 1722")
+          )
+        ),
+        el("div",{class:"gab-rel-col-der"},...oraDer)
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null,
+    gabCongresoEl(sec.congreso),
+    gabMapaDiocesisPanelEl()
+  );
+}
+
+const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h","gab-religion"]);
 
 function gabMesaVisualEl(sec){
   return gabMesaConsejoEl(sec)
@@ -792,7 +931,8 @@ function gabMesaVisualEl(sec){
     ||gabMesaJusticiaEl(sec)
     ||gabMesaParlamentoParisEl(sec)
     ||gabMesaParlamentosProvEl(sec)
-    ||gabPoliciaParisEl(sec);
+    ||gabPoliciaParisEl(sec)
+    ||gabMesaReligionEl(sec);
 }
 
 function cabeceraGabineteEl(gab,padre,conSubir=true){

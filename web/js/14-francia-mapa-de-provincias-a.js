@@ -2000,6 +2000,64 @@ function escudoFranciaActs(tipo,id){
   row.append(msgEl);
   return row;
 }
+function buildDiocesisInfoEl(diocId){
+  const d=DIOCESIS_LIST.find(x=>x.id===diocId)||DIOCESIS_LIST[0];
+  const part=DIOCESIS_PARTIDOS[d.partido];
+  const armas=ARMAS_SEDES[d.id];
+  const denominacion=armas?.denominacion||"Armas de la sede";
+  const escudo=imagenesSedes[d.id]||imagenesSedes["dioc-pendiente"];
+  const extraRef=d.refPid?{pid:d.refPid,label:d.refLabel}:null;
+  const titular=liderCard(d.pid,d.titular,d.cargo,extraRef);
+  const armasPersonales=d.escudoId||d.id;
+  if(ESCUDOS_DB.src[armasPersonales] && !["dioc-cambrai","dioc-senez","dioc-frejus"].includes(armasPersonales)){
+    titular.querySelector(".lider-body").append(
+      el("div",{class:"note"},"Armas del titular o de su casa"),
+      renderEscudoSVG(d.emblema,"diocesis",armasPersonales)
+    );
+  }
+  const wrap=el("div",{class:"fr-info-wrap"},
+    el("div",{class:"emblema-header"},
+      escudo?renderSedeConCapelo(d,escudo.src,imagenesSedes[d.id]?denominacion+" · "+d.corto:"Marcador genérico de diócesis"):null,
+      el("div",{class:"emblema-meta"},
+        el("div",{style:"display:flex;flex-wrap:wrap;gap:6px"},
+          el("span",{class:"tag"},part?part.n:"Diócesis del Reino"),
+          el("span",{class:"tag"},d.metropoli?"🏛 Sede Metropolitana (Arzobispado)":"Diócesis sufragánea"),
+          d.parSacre?el("span",{class:"tag ej"},"Par Eclesiástico del Sacre"):(d.par?el("span",{class:"tag ej"},"Par Eclesiástico de Francia"):null)
+        ),
+        d.metropoli&&d.sufraganeas?el("div",{class:"note"},el("b",{},"Diócesis sufragáneas: "),d.sufraganeas):null,
+        !d.metropoli&&d.provinciaEcl?el("div",{class:"note"},el("b",{},"Metrópoli eclesiástica: "),d.provinciaEcl):null,
+        armas?el("div",{class:"note blason-txt"},
+          el("b",{},denominacion+" · "+CONF_LABELS[armas.conf]+". "),armas.blason," ",
+          el("a",{href:armas.fuente,target:"_blank",rel:"noopener"},"Fuente heráldica"),
+          armas.autor?el("span",{}," · SVG de ",el("a",{href:armas.original||armas.fuente,target:"_blank",rel:"noopener"},armas.autor)," · ",el("a",{href:armas.licencia,target:"_blank",rel:"noopener"},"Licencia")):null
+        ):el("div",{class:"note blason-txt"},"Armas de la sede pendientes de identificación.")
+      )
+    ),
+    escudoFranciaActs("sedes",d.id.replace(/^dioc-/,"")),
+    titular,
+    el("span",{class:"label"},"Rentas y beneficios eclesiásticos"),
+    el("p",{},d.rentas),
+    el("span",{class:"label"},"Alineamiento ante la Bula Unigenitus y el Sacre de Reims"),
+    el("p",{class:"note"},d.nota),
+    confFuenteBox(d.conf, d.fuente)
+  );
+  return {d, wrap};
+}
+function openFichaDiocesisLateral(diocId,reset=false){
+  const run=()=>{
+    const f=$("#ficha"); if(!f)return; f.innerHTML="";
+    const {d,wrap:dWrap}=buildDiocesisInfoEl(diocId);
+    f.append(
+      typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
+      el("span",{class:"label"},"Mapa 3 · Diócesis de Francia (1722)"),
+      el("h2",{},d.n),
+      dWrap
+    );
+    f.hidden=false; f.querySelector(".x")?.focus();
+  };
+  if(typeof fichaIr==="function")fichaIr(run,reset);
+  else run();
+}
 function showFranciaSelection(){
   const wrap=el("div",{class:"fr-info-wrap"});
   if(capaFrancia==="ducados"){
@@ -2045,47 +2103,9 @@ function showFranciaSelection(){
     );
     mapInfo(p.n, "Mapa 2 · Los 13 Parlamentos y Consejos Soberanos de Francia (con sus emblemas históricos y Primeros Presidentes).", wrap);
   } else if(capaFrancia==="diocesis"){
-    const d=DIOCESIS_LIST.find(x=>x.id===selDioc)||DIOCESIS_LIST[0];
-    const part=DIOCESIS_PARTIDOS[d.partido];
-    const armas=ARMAS_SEDES[d.id];
-    const denominacion=armas?.denominacion||"Armas de la sede";
-    const escudo=imagenesSedes[d.id]||imagenesSedes["dioc-pendiente"];
-    const extraRef=d.refPid?{pid:d.refPid,label:d.refLabel}:null;
-    const titular=liderCard(d.pid,d.titular,d.cargo,extraRef);
-    const armasPersonales=d.escudoId||d.id;
-    if(ESCUDOS_DB.src[armasPersonales] && !["dioc-cambrai","dioc-senez","dioc-frejus"].includes(armasPersonales)){
-      titular.querySelector(".lider-body").append(
-        el("div",{class:"note"},"Armas del titular o de su casa"),
-        renderEscudoSVG(d.emblema,"diocesis",armasPersonales)
-      );
-    }
-    wrap.append(
-      el("div",{class:"emblema-header"},
-        escudo?renderSedeConCapelo(d,escudo.src,imagenesSedes[d.id]?denominacion+" · "+d.corto:"Marcador genérico de diócesis"):null,
-        el("div",{class:"emblema-meta"},
-          el("div",{style:"display:flex;flex-wrap:wrap;gap:6px"},
-            el("span",{class:"tag"},part?part.n:"Diócesis del Reino"),
-            el("span",{class:"tag"},d.metropoli?"🏛 Sede Metropolitana (Arzobispado)":"Diócesis sufragánea"),
-            d.parSacre?el("span",{class:"tag ej"},"Par Eclesiástico del Sacre"):(d.par?el("span",{class:"tag ej"},"Par Eclesiástico de Francia"):null)
-          ),
-          d.metropoli&&d.sufraganeas?el("div",{class:"note"},el("b",{},"Diócesis sufragáneas: "),d.sufraganeas):null,
-          !d.metropoli&&d.provinciaEcl?el("div",{class:"note"},el("b",{},"Metrópoli eclesiástica: "),d.provinciaEcl):null,
-          armas?el("div",{class:"note blason-txt"},
-            el("b",{},denominacion+" · "+CONF_LABELS[armas.conf]+". "),armas.blason," ",
-            el("a",{href:armas.fuente,target:"_blank",rel:"noopener"},"Fuente heráldica"),
-            armas.autor?el("span",{}," · SVG de ",el("a",{href:armas.original||armas.fuente,target:"_blank",rel:"noopener"},armas.autor)," · ",el("a",{href:armas.licencia,target:"_blank",rel:"noopener"},"Licencia")):null
-          ):el("div",{class:"note blason-txt"},"Armas de la sede pendientes de identificación.")
-        )
-      ),
-      escudoFranciaActs("sedes",d.id.replace(/^dioc-/,"")),
-      titular,
-      el("span",{class:"label"},"Rentas y beneficios eclesiásticos"),
-      el("p",{},d.rentas),
-      el("span",{class:"label"},"Alineamiento ante la Bula Unigenitus y el Sacre de Reims"),
-      el("p",{class:"note"},d.nota),
-      confFuenteBox(d.conf, d.fuente)
-    );
-    mapInfo(d.n, "Mapa 3 · Las 18 Provincias Metropolitanas y Obispados clave de Francia (junio de 1722).", wrap);
+    const {d,wrap:dWrap}=buildDiocesisInfoEl(selDioc);
+    mapInfo(d.n, "Mapa 3 · Las 18 Provincias Metropolitanas y Obispados clave de Francia (junio de 1722).", dWrap);
+    return;
   } else if(capaFrancia==="apanajes"){
     const ap=APANAJES_LIST.find(x=>x.id===selApanaje)||APANAJES_LIST[0];
     wrap.append(
@@ -2276,4 +2296,35 @@ async function drawProvinces(box,isCurrent){
 
   renderProvinces(canvas);
   showFranciaSelection();
+}
+
+async function mountMapaDiocesisEmbebido(canvas,onPick){
+  await loadProvinces();
+  if(!canvas||!provState)return null;
+  const {w,h}=provState;
+  canvas.width=w; canvas.height=h;
+  const redraw=(idOpt)=>{
+    if(idOpt)selDioc=idOpt;
+    const prev=capaFrancia;
+    capaFrancia="diocesis";
+    try{renderProvinces(canvas)}finally{capaFrancia=prev}
+  };
+  canvas.addEventListener("click",e=>{
+    if(!provState)return;
+    const rect=canvas.getBoundingClientRect();
+    const x=Math.floor((e.clientX-rect.left)*w/rect.width), y=Math.floor((e.clientY-rect.top)*h/rect.height);
+    const idx=y*w+x;
+    let best=-1, bestD=(26*FR_K)*(26*FR_K);
+    provState.diocPts.forEach((pt,k)=>{
+      const dx=x-pt.fx, dy=y-pt.fy, d2=dx*dx+dy*dy;
+      if(d2<bestD){bestD=d2;best=k}
+    });
+    if(best<0&&provState.diocIds[idx]>=0)best=provState.diocIds[idx];
+    if(best>=0){
+      const d=DIOCESIS_LIST[best];
+      if(d){redraw(d.id);if(typeof onPick==="function")onPick(d);}
+    }
+  });
+  redraw();
+  return {redraw};
 }
