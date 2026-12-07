@@ -37,9 +37,11 @@ function modoCarasUI(){
 const libroDe=id=>LIBRO&&LIBRO.find(c=>c.escritorio_id===id);
 function refrescarFichaCasa(){if(typeof fichaActual==="function"&&fichaActual&&!$("#ficha").hidden)fichaActual();else if(curFichaL&&!$("#ficha").hidden)openFichaL(curFichaL)}
 function retratoEl(c){const s=RETR[c.id];if(!s)return bust();const i=el("img",{class:"pt",alt:"Retrato de "+(c.nombre_nac||c.nombre)});i.src=s;return i}
-function plateFaceEl(c,conEscudo=true){
-  const esc=(conEscudo&&typeof Heraldica!=="undefined"&&c.casa_id)?Heraldica.escudoEl(c.casa_id,{size:28,rol:"Casa paterna",cls:"esc-pat esc-sobre"}):null;
-  return el("div",{class:"plate-face"},retratoEl(c),esc);
+function plateFaceEl(c,conEscudo=true,conMaterno=false){
+  const hasH=conEscudo&&typeof Heraldica!=="undefined";
+  const escPat=(hasH&&c.casa_id)?Heraldica.escudoEl(c.casa_id,{size:28,rol:"Casa paterna",cls:"esc-pat esc-sobre"}):null;
+  const escMat=(hasH&&conMaterno&&c.casa_materna_id)?Heraldica.escudoEl(c.casa_materna_id,{size:24,rol:"Casa materna",cls:"esc-mat esc-sobre-inf"}):null;
+  return el("div",{class:"plate-face"},retratoEl(c),escPat,escMat);
 }
 function drawFaces(){
   modoCarasUI();
@@ -106,7 +108,7 @@ function drawFacesLibro(){
   const renderCard=c=>{
     const valOrd=ord&&typeof ORD_VAL!=="undefined"&&ORD_VAL[ord]?el("span",{class:"cval"},ORD_VAL[ord](c)):null;
     return el("button",{class:"plate"+(c.presencia_versalles==="ausente"?" away":""),onclick:()=>openFichaL(c)},
-      plateFaceEl(c,!par),nombreLibroCardEl(c),el("span",{class:"tt"},c.titulo_nob||c.titulo||""),el("span",{class:"tt"},c.puesto||c.cargo||""),valOrd,simbolosEl(c));
+      plateFaceEl(c,!par,true),nombreLibroCardEl(c),el("span",{class:"tt"},c.titulo_nob||c.titulo||""),el("span",{class:"tt"},c.puesto||c.cargo||""),valOrd,simbolosEl(c));
   };
   if(ord){
     const box=el("div",{class:"plates"}); list.forEach(c=>box.append(renderCard(c))); b.append(box);
@@ -119,6 +121,22 @@ function drawFacesLibro(){
     }
   }
   if(!list.length)b.append(el("p",{class:"note"},"Nadie coincide con la búsqueda."));
+}
+function fichaEscudosFotoEl(c){
+  if(typeof Heraldica==="undefined"||!c.casa_id)return null;
+  const wrap=el("div",{class:"ficha-escudos"}), par=esPartida();
+  const addItem=(rol,cid,cls)=>{
+    const cas=cid?Heraldica.get(cid):null;
+    const nom=cas?cas.nombre:"Por verificar";
+    const tag=cas&&!par?"button":"div";
+    const attrs=cas&&!par
+      ?{type:"button",class:"ficha-esc-item",title:rol+": "+nom,onclick:()=>openFichaCasa(cid)}
+      :{class:"ficha-esc-item static",title:rol+": "+nom};
+    wrap.append(el(tag,attrs,Heraldica.escudoEl(cid,{size:42,rol,cls}),el("span",{class:"ficha-esc-nom"},nom)));
+  };
+  addItem("Casa paterna",c.casa_id,"esc-pat");
+  addItem("Casa materna",c.casa_materna_id,"esc-mat");
+  return wrap;
 }
 function fichaCasasEl(c){
   if(typeof Heraldica==="undefined"||!c.casa_id)return null;
@@ -143,7 +161,8 @@ function renderFichaLBody(c){
   f.append(
     typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
     el("span",{class:"label"},par?"Persona conocida":"Libro de caras"),
-    retratoEl(c)
+    retratoEl(c),
+    fichaEscudosFotoEl(c)||""
   );
   if(OWNER&&(db||GH_OK)&&!par){
     const msg=el("span",{class:"note","aria-live":"polite"}), inp=el("input",{type:"file",accept:"image/*",hidden:""});
@@ -165,8 +184,7 @@ function renderFichaLBody(c){
     const dl=el("dl",{});
     [["Rango",(c.rangos||[]).length?rangosEl(c.rangos):""],["Título",c.titulo_nob||c.titulo],["Puesto",c.puesto||c.cargo],["Nació",c.nacimiento],["Edad",c.edad?c.edad+" años":""],["Casa",!c.casa_id?c.casa:""],["Cónyuge",c.conyuge],["Facción",c.faccion],["Presencia",PRES[c.presencia_versalles]||""],["Dónde vive",c.ubicacion],["Con el rey",c.relacion_rey]]
       .forEach(([k,v])=>{if(v&&v!=="—")dl.append(el("dt",{},k),el("dd",{},v instanceof Node?v:String(v)))});
-    const fcEl=fichaCasasEl(c);
-    f.append(fcEl||"",simbolosEl(c,"simbolos-row ficha-sims"),el("div",{class:"rule"}),dl);
+    f.append(simbolosEl(c,"simbolos-row ficha-sims"),el("div",{class:"rule"}),dl);
     if(c.escritorio_id&&LINAJE.padres)f.append(el("span",{class:"label"},"Familia"),familyBlock(c.escritorio_id));
     f.append(el("span",{class:"label"},"Lo que sabes"),el("p",{class:"note"},"Todavía no has observado nada de esta persona."),
       el("label",{class:"label",for:"nota-"+key},"Tus notas"),ta);

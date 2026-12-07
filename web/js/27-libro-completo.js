@@ -534,10 +534,12 @@ function renderFichaPersonaje5Tabs(c,container){
       dlPair(dl,"Facción",c.faccion);
       dlPair(dl,"Con el rey",c.relacion_rey);
       dlPair(dl,"Datos",c.estatus);
+      if(c.casa_alianza_id&&typeof Heraldica!=="undefined"){
+        const cas=Heraldica.get(c.casa_alianza_id);
+        if(cas)dlPair(dl,"Alianza marital",el("button",{type:"button",class:"btn sm",onclick:()=>openFichaCasa(c.casa_alianza_id)},cas.nombre));
+      }
       if(dl.childElementCount)body.append(dl);
-      const fcEl=fichaCasasEl(c);
-      if(fcEl)body.append(el("span",{class:"label"},"Casas y heráldica"),fcEl);
-      else if(c.casa)body.append(el("span",{class:"label"},"Casa"),el("p",{},c.casa));
+      if(!c.casa_id&&c.casa)body.append(el("span",{class:"label"},"Casa"),el("p",{},c.casa));
       if(typeof titulosDePersonaje==="function"){
         const ts=titulosDePersonaje(c);
         if(ts.length)body.append(el("span",{class:"label"},"Títulos que porta"),el("div",{class:"jer-subs"},...ts.map(ti=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTitulo(ti.id)},ti.nombre))));

@@ -505,6 +505,12 @@ button.kin:hover{border-color:var(--gilt)}
 .casa-chip-meta{display:grid;gap:1px;min-width:0}
 .casa-chip-rol{font:10px var(--f-mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--gilt)}
 .casa-chip-nom{font-size:12px;font-weight:600;line-height:1.2;color:var(--ink);overflow-wrap:anywhere}
+.ficha-escudos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 4px}
+.ficha-esc-item{display:grid;justify-items:center;align-content:start;gap:5px;padding:7px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);text-align:center;color:var(--ink)}
+button.ficha-esc-item{cursor:pointer;transition:border-color .15s,background .15s}
+button.ficha-esc-item:hover,button.ficha-esc-item:focus-visible{border-color:var(--gilt);background:var(--chip)}
+.ficha-esc-nom{font-size:12px;font-weight:500;line-height:1.2;color:var(--ink);overflow-wrap:anywhere}
+.ficha-esc-item.static .ficha-esc-nom{color:var(--muted)}
 
 /* ---------- Portada, Mundo y Partida ---------- */
 #portada{max-width:860px;margin-inline:auto;padding-block:48px 40px;display:grid;gap:28px}
@@ -675,6 +681,7 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .plate-face img.pt{width:100%;height:100%;border:0;border-radius:0;object-fit:cover;object-position:center top;display:block}
 .plate-face>svg{width:72%;height:72%}
 .plate-face .esc-sobre{position:absolute;top:6px;left:6px;z-index:1;pointer-events:none;filter:drop-shadow(0 1px 2px rgb(0 0 0 / .45))}
+.plate-face .esc-sobre-inf{position:absolute;bottom:6px;left:6px;z-index:1;pointer-events:none;filter:drop-shadow(0 1px 2px rgb(0 0 0 / .45))}
 .casa-grid{grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:14px}
 .casa-card{padding:12px;gap:10px;align-content:start}
 .casa-open{grid-template-columns:1fr;justify-items:center;text-align:center;gap:10px}
