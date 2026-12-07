@@ -1011,3 +1011,64 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-dioc-nom{font-size:.84rem;line-height:1.2;color:var(--ink)}
 .gab-dioc-sub{font-size:.74rem;color:var(--muted);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
+/* Maison du Roi: Mini organigrama horizontal + 6 mesas + Seguridad Interior/Exterior */
+.gab-mesa-maison{background:radial-gradient(ellipse at 50% 45%,rgba(194,142,46,.18),rgba(11,21,42,.92) 72%),var(--paper)}
+.gab-mesa-tapis-maison{background:radial-gradient(ellipse at 50% 40%,#3f2e12,#221809 72%,#130d05)}
+.gab-maison-org{background:radial-gradient(ellipse at 50% 0%,rgba(219,182,94,.14),transparent 65%),var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:grid;gap:12px}
+.gab-morg-wrap{display:grid;justify-items:center;gap:0}
+.gab-morg-root{padding:8px 18px;border:1.5px solid rgba(219,182,94,.75);border-radius:999px;background:linear-gradient(180deg,rgba(219,182,94,.2),rgba(17,29,56,.95));font-family:var(--f-display);font-size:.92rem;color:var(--gilt);letter-spacing:.03em;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.gab-morg-stem{width:2px;height:14px;background:rgba(219,182,94,.55)}
+.gab-morg-row{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%}
+.gab-morg-node{position:relative;display:grid;justify-items:center;gap:3px;padding:10px 8px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--ink);cursor:pointer;text-align:center;transition:border-color .15s,transform .15s,background .15s}
+.gab-morg-node:hover,.gab-morg-node:focus-visible{border-color:var(--gilt);background:var(--chip);transform:translateY(-2px)}
+.gab-morg-ico{font-size:1.05rem;line-height:1}
+.gab-morg-tit{font-size:.86rem;line-height:1.15;color:var(--ink)}
+.gab-morg-sub{font-size:.71rem;line-height:1.2;color:var(--muted)}
+@media(min-width:640px){
+  .gab-morg-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:1020px){
+  .gab-morg-row{grid-template-columns:repeat(6,minmax(0,1fr));padding-top:12px}
+  .gab-morg-row::before{content:"";position:absolute;top:0;left:calc(100% / 12);right:calc(100% / 12);height:2px;background:rgba(219,182,94,.45)}
+  .gab-morg-node::before{content:"";position:absolute;top:-13px;left:50%;width:2px;height:12px;margin-left:-1px;background:rgba(219,182,94,.45)}
+}
+@keyframes gabMesaFlashAnim{
+  0%{box-shadow:0 0 0 2px var(--gilt),0 0 24px rgba(219,182,94,.55)}
+  100%{box-shadow:none}
+}
+.gab-mesa-flash{animation:gabMesaFlashAnim 1.2s ease-out}
+
+.gab-maison-rel-stage,.gab-maison-6-stage,.gab-maison-cab-stage,.gab-maison-col-izq,.gab-maison-col-der{display:grid;gap:10px}
+@media(min-width:960px){
+  .gab-maison-rel-stage{grid-template-columns:minmax(275px,1.15fr) minmax(195px,.85fr) minmax(275px,1.15fr);grid-template-areas:"izq tapis der";gap:14px 16px;align-items:stretch}
+  .gab-maison-rel-stage>.gab-silla[data-pos="izq"]{grid-area:izq}
+  .gab-maison-rel-stage>.gab-mesa-tapis-rel{order:0;grid-area:tapis;align-self:stretch;min-height:165px;border-radius:999px / 44px;padding:14px}
+  .gab-maison-rel-stage>.gab-silla[data-pos="der"]{grid-area:der}
+
+  .gab-maison-6-stage{grid-template-columns:minmax(275px,1.25fr) minmax(205px,.9fr) minmax(275px,1.25fr);grid-template-areas:"top top top" "izq tapis der";gap:12px 16px;align-items:stretch}
+  .gab-maison-6-stage>.gab-ej-top{grid-area:top}
+  .gab-maison-6-stage>.gab-ej-col-izq{grid-area:izq}
+  .gab-maison-6-stage>.gab-ej-col-der{grid-area:der}
+  .gab-maison-6-stage>.gab-mesa-tapis-maison{order:0;grid-area:tapis;align-self:stretch;min-height:220px;border-radius:999px / 48px;padding:14px}
+
+  .gab-maison-cab-stage{grid-template-columns:minmax(275px,1.25fr) minmax(205px,.9fr) minmax(275px,1.25fr);grid-template-areas:"cabecera cabecera cabecera" "izq tapis der";gap:12px 16px;align-items:stretch}
+  .gab-maison-cab-stage>.gab-silla[data-pos="cabecera"]{grid-area:cabecera;justify-self:center;width:100%;max-width:560px}
+  .gab-maison-col-izq{grid-area:izq;gap:10px;align-content:stretch}
+  .gab-maison-col-der{grid-area:der;gap:10px;align-content:stretch}
+  .gab-maison-cab-stage>.gab-mesa-tapis-maison{order:0;grid-area:tapis;align-self:stretch;min-height:260px;border-radius:999px / 54px;padding:14px}
+}
+
+.gab-mesa-seg{background:radial-gradient(ellipse at 50% 45%,rgba(128,44,44,.22),rgba(11,21,42,.93) 72%),var(--paper)}
+.gab-mesa-tapis-seg{background:linear-gradient(90deg,#4a1822 0%,#211c33 50%,#192d4d 100%);border-radius:16px}
+.gab-seg-stage,.gab-seg-col-izq,.gab-seg-col-der{display:grid;gap:10px;align-content:start}
+.gab-seg-col-lbl{display:block;padding:6px 10px;border-radius:var(--r);font-family:var(--f-display);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;text-align:center;border:1px solid var(--line)}
+.gab-seg-col-lbl.interior{background:rgba(148,46,56,.2);border-color:rgba(219,182,94,.45);color:var(--gilt)}
+.gab-seg-col-lbl.exterior{background:rgba(46,84,138,.22);border-color:rgba(130,174,230,.45);color:#9cc2f5}
+@media(min-width:960px){
+  .gab-seg-stage{grid-template-columns:minmax(275px,1.25fr) minmax(175px,.72fr) minmax(275px,1.25fr);grid-template-areas:"izq tapis der";gap:12px 16px;align-items:stretch}
+  .gab-seg-col-izq{grid-area:izq}
+  .gab-seg-col-der{grid-area:der}
+  .gab-seg-stage>.gab-mesa-tapis-seg{order:0;grid-area:tapis;align-self:stretch;min-height:360px;border-radius:16px;padding:16px 12px}
+}
+
+

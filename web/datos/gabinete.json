@@ -56,7 +56,7 @@
     {
       "id": "maison",
       "nombre": "Maison",
-      "subtitulo": "Maison du Roi (Eclesiástica, Civil y Militar) y gobernación particular de Versalles.",
+      "subtitulo": "Organigrama y 6 mesas de la Casa del Rey: Religión, Recepción, Caballería, Arquitectura, Educación y Seguridad.",
       "raiz_id": "gab-5"
     }
   ],
@@ -1892,7 +1892,7 @@
           "plazas": "Supervisión presupuestaria",
           "resumen": "Coordina finanzas, brevets y nombramientos con los oficios de la Maison y Versalles.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-5b5",
+          "enlace_gabinete_id": "gab-5",
           "enlace_mapa": null,
           "titular_id": "p21",
           "titular_nombre": "Louis-Antoine de Pardaillan (Duque de Antin)",
@@ -4553,7 +4553,7 @@
           "plazas": "1 alto oficio",
           "resumen": "Supervisión y capitulaciones de los regimientos suizos al servicio de Francia (distinto de los Cent-Suisses de Palacio).",
           "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-5c1",
+          "enlace_gabinete_id": "gab-5",
           "enlace_mapa": null,
           "titular_id": "p18",
           "titular_nombre": "Luis Augusto de Borbón, Duque de Maine",
@@ -5969,18 +5969,18 @@
       "rama": "maison",
       "nivel": 1,
       "padre_id": null,
-      "nombre": "Mesa Directa de la Casa del Rey",
-      "preside": "Rey de Francia (supervisión administrativa del Sec. de Estado de la Casa del Rey)",
-      "nota": "Los Grandes Oficios de la Casa responden directamente ante el Rey en Versalles; cada departamento abre su propio gabinete.",
+      "nombre": "Maison du Roi · Casa del Rey",
+      "preside": "Rey de Francia (bajo supervisión administrativa del Sec. de Estado de la Casa del Rey)",
+      "nota": "Seis grandes departamentos de la corte (Religión, Recepción, Caballería, Arquitectura, Educación y Seguridad) reunidos en una sola vista sin subgabinetes.",
       "asientos": [
         {
-          "id": "m-gran-limosnero",
+          "id": "m-limosnero",
           "num": 1,
           "nombre": "Gran Limosnero de Francia",
           "nombre_fr": "Grand Aumônier de France",
           "naturaleza": "gran_oficio",
-          "plazas": "1 Gran Oficio (Casa Eclesiástica)",
-          "resumen": "Jefe espiritual de la corte; oficia en bautizos, matrimonios reales y supervisa la Capilla Real.",
+          "plazas": "1 Gran Oficio (Maison Ecclésiastique)",
+          "resumen": "Jefe espiritual de la corte; oficia en bautizos y matrimonios reales y preside la Capilla Real.",
           "subgabinete_id": null,
           "enlace_gabinete_id": "gab-religion",
           "enlace_mapa": null,
@@ -5996,7 +5996,14 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Gran Oficio · Maison Ecclésiastique",
+          "oficio": "Primer oficio de la Maison du Roi en precedencia. Custodia la Capilla Real, administra limosnas regias y jura obediencia únicamente ante el Rey.",
+          "poderes": [
+            "Presidir la Maison Ecclésiastique y la Capilla Real de Versalles",
+            "Recibir juramento de capellanes y clérigos de corte"
+          ]
         },
         {
           "id": "m-confesor",
@@ -6007,7 +6014,7 @@
           "plazas": "1 asiento directo",
           "resumen": "Dirección espiritual personal del monarca; asiento confidencial de enorme peso político y religioso.",
           "subgabinete_id": null,
-          "enlace_gabinete_id": null,
+          "enlace_gabinete_id": "gab-religion",
           "enlace_mapa": null,
           "titular_id": "p44",
           "titular_nombre": "Padre de Linières",
@@ -6021,7 +6028,10 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Designado en 1722 · Jesuita",
+          "oficio": "Confesor personal de Luis XV dentro de la Maison Ecclésiastique; participa en la orientación de la conciencia real y la hoja de beneficios."
         },
         {
           "id": "m-gran-maestre",
@@ -6031,7 +6041,7 @@
           "naturaleza": "gran_oficio",
           "plazas": "1 Gran Oficio (La Bouche)",
           "resumen": "Autoridad suprema sobre el servicio de mesa, despensas, gastos domésticos y jurisdicción de la Maison civile.",
-          "subgabinete_id": "gab-5b1",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p12",
@@ -6046,7 +6056,14 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Preside La Bouche y el Bureau du Roi",
+          "oficio": "Comanda al Primer Maestre de Hotel, los maîtres d'hôtel por cuartel y las Siete Oficinas que abastecen la mesa del Rey y de la corte.",
+          "poderes": [
+            "Presidir el Bureau du Roi y controlar los gastos domésticos de Versalles",
+            "Nombrar y recibir juramento de los oficiales de La Bouche"
+          ]
         },
         {
           "id": "m-gran-chambelan",
@@ -6055,8 +6072,8 @@
           "nombre_fr": "Grand Chambellan de France",
           "naturaleza": "gran_oficio",
           "plazas": "1 Gran Oficio (La Chambre)",
-          "resumen": "Precedencia en la Cámara del Rey y tutela ceremonial sobre los servicios íntimos del monarca.",
-          "subgabinete_id": "gab-5b2",
+          "resumen": "Precedencia en la Cámara del Rey y tutela ceremonial sobre los servicios íntimos, Guardarropa, Facultad y Música.",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p47",
@@ -6071,17 +6088,274 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Preside La Chambre del Rey",
+          "oficio": "Tiene rango en el Lever y Coucher del monarca y supervisa honoríficamente a los Primeros Gentilhombres de la Cámara, Ayudas de Cámara, Guardarropa, Facultad Real y Música.",
+          "poderes": [
+            "Entregar la camisa del Rey en ceremonias y presidir la etiqueta de Cámara",
+            "Tutela sobre la Cámara, Guardarropa, Salud y Menus-Plaisirs"
+          ]
+        },
+        {
+          "id": "m-ceremonias",
+          "num": 5,
+          "nombre": "Gran Maestro de Ceremonias",
+          "nombre_fr": "Grand Maître des Cérémonies",
+          "naturaleza": "oficio_venal",
+          "plazas": "Gran Maestro, Maestro y Ayuda de Ceremonias",
+          "resumen": "Organiza consagración, bodas, funerales, Te Deum, recepciones solemnes y dirime disputas de rango.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p154",
+          "titular_nombre": "Thomas Dreux-Brézé, marqués de Brézé",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p154",
+              "nombre": "Thomas Dreux-Brézé, marqués de Brézé",
+              "nota": "Gran Maestro de Ceremonias",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Protocolo y precedencias de corte",
+          "oficio": "Mantiene los registros ceremoniales de la Monarquía y coordina toda etiqueta solemne ante el Rey y las cortes soberanas."
+        },
+        {
+          "id": "m-introductores",
+          "num": 6,
+          "nombre": "Introductores de Embajadores",
+          "nombre_fr": "Introducteurs des Ambassadeurs",
+          "naturaleza": "oficio_venal",
+          "plazas": "2 titulares semestrales",
+          "resumen": "Acompañan a enviados y embajadores extranjeros en sus audiencias formales ante el Rey y príncipes.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "2 Introductores semestrales y Secretario de conducción de embajadores",
+          "estado": "ejercicio",
+          "estado_txt": "Etiqueta diplomática semestral",
+          "oficio": "Recogen a los embajadores en carroza real y regulan la etiqueta de entrada, saludo y audiencia en Versalles."
+        },
+        {
+          "id": "m-alojamientos",
+          "num": 7,
+          "nombre": "Gran Mariscal de Alojamientos",
+          "nombre_fr": "Grand Maréchal des Logis",
+          "naturaleza": "oficio_venal",
+          "plazas": "1 Gran Mariscal + Mariscales y Forriers",
+          "resumen": "Reparten los aposentos del palacio y marcan con tiza las puertas en Versalles y en los viajes reales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Grand Maréchal des Logis, Maréchaux des logis y Fourriers du Roi",
+          "estado": "ejercicio",
+          "estado_txt": "Reparto de cuartos y viajes reales",
+          "oficio": "Asignan las habitaciones dentro del Palacio de Versalles y en los desplazamientos de la corte (Marly, Fontainebleau, Reims)."
+        },
+        {
+          "id": "m-gran-prevot",
+          "num": 8,
+          "nombre": "Gran Preboste del Hôtel",
+          "nombre_fr": "Grand Prévôt de France et de l'Hôtel",
+          "naturaleza": "oficio_venal",
+          "plazas": "Jurisdicción y policía de la Corte",
+          "resumen": "Justicia civil y criminal sumaria dentro de las residencias reales y en un radio de diez leguas alrededor del Rey.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p155",
+          "titular_nombre": "Louis du Bouchet, marqués de Sourches",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p155",
+              "nombre": "Louis du Bouchet, marqués de Sourches",
+              "nota": "Gran Preboste de Francia y del Hôtel",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Policía y tribunal de la Corte",
+          "oficio": "Preside el tribunal de la Prévôté de l'Hôtel, fija precios de abastos para la corte y comanda la compañía armada de guardias del Preboste."
+        },
+        {
+          "id": "m-seq-bouche",
+          "num": 9,
+          "nombre": "La Bouche y las Siete Oficinas",
+          "nombre_fr": "La Bouche du Roi et Sept Offices",
+          "naturaleza": "oficio_venal",
+          "plazas": "Primer Maestre de Hotel, Maestres por cuartel, Bureau du Roi y 7 Oficinas",
+          "resumen": "Servicio doméstico completo del Gran Maestre: Primer Maestre de Hotel, dignidades de mesa, Bureau du Roi y las Siete Oficinas.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p152",
+          "titular_nombre": "Louis Sanguin, marqués de Livry",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p152",
+              "nombre": "Louis Sanguin, marqués de Livry",
+              "nota": "Primer Maestre de Hotel",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": "7 Oficinas: Gobelet, Bouche, Panneterie-commun, Échansonnerie-commun, Cuisine-commun, Fruiterie y Fourrière",
+          "estado": "ejercicio",
+          "estado_txt": "Sector hemiciclo · ~32 plazas",
+          "oficio": "Agrupa al Primer Maestre de Hotel (con bastón de mando ante las viandas del Rey), el Bureau du Roi (finanzas domésticas) y las Siete Oficinas que surten pan, vino, cocina, fruta, cera blanca y leña al palacio."
+        },
+        {
+          "id": "m-seq-camara-noble",
+          "num": 10,
+          "nombre": "Primeros Gentilhombres y Servicio Noble de la Cámara",
+          "nombre_fr": "Premiers Gentilshommes et Service noble de la Chambre",
+          "naturaleza": "oficio_venal",
+          "plazas": "4 Primeros Gentilhombres (año) + Gentilhombres ordinarios, Pajes y Teatros",
+          "resumen": "Mandan efectivamente el servicio diario de la Cámara del Rey, los pajes nobles y las representaciones reales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p41",
+          "titular_nombre": "Duque de La Trémoille",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p41",
+              "nombre": "Duque de La Trémoille",
+              "nota": "Primer Gentilhombre de la Cámara",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p57",
+              "nombre": "Duque de Mortemart",
+              "nota": "Primer Gentilhombre de la Cámara",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p150",
+              "nombre": "Duque de Aumont",
+              "nota": "Primer Gentilhombre de la Cámara",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p151",
+              "nombre": "Duque de Gesvres",
+              "nota": "Primer Gentilhombre de la Cámara",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": "Gentilhombres ordinarios de la Cámara, Pajes y Gobernadores de Teatros del Rey",
+          "estado": "ejercicio",
+          "estado_txt": "Sector hemiciclo · ~24 plazas",
+          "oficio": "Rotación anual entre cuatro casas ducales que gobiernan el servicio cotidiano de la Cámara, los espectáculos de corte y los gentilhombres ordinarios."
+        },
+        {
+          "id": "m-seq-guardarropa-intimo",
+          "num": 11,
+          "nombre": "Guardarropa y Servicio Íntimo de Aposento",
+          "nombre_fr": "Garde-Robe et Service intime de la Chambre",
+          "naturaleza": "oficio_venal",
+          "plazas": "Gran Maestre del Guardarropa, 4 Primeros Ayudas de Cámara, Ujieres y Oficios íntimos",
+          "resumen": "Vestimenta personal del monarca, custodia física de puertas interiores y acceso privado a sus gabinetes.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p58",
+          "titular_nombre": "Duque de La Rochefoucauld",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p58",
+              "nombre": "Duque de La Rochefoucauld",
+              "nota": "Gran Maestre del Guardarropa",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p115",
+              "nombre": "François-Gabriel Bachelier",
+              "nota": "Primer Ayuda de Cámara del Rey",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": "Ujieres de Cámara/Gabinete, Ayudas de Cámara por cuartel, Barberos, Portamantos, Tapiceros y Relojeros",
+          "estado": "ejercicio",
+          "estado_txt": "Sector hemiciclo · ~26 plazas",
+          "oficio": "Incluye al Guardarropa (Gran Maestre, Maestres y ayudas) y al servicio íntimo liderado por los Primeros Ayudas de Cámara (valets de chambre), quienes duermen al pie del lecho real y filtran el acceso privado."
+        },
+        {
+          "id": "m-seq-salud-musica",
+          "num": 12,
+          "nombre": "Facultad Real, Menus-Plaisirs y Música de la Cámara",
+          "nombre_fr": "Faculté royale, Menus-Plaisirs et Musique de la Chambre",
+          "naturaleza": "oficio_venal",
+          "plazas": "Primer Médico, Primer Cirujano, Médicos por cuartel y Música de Cámara",
+          "resumen": "Cuidado médico permanente del monarca, fiestas privadas de corte y música profana de los apartamentos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p35",
+          "titular_nombre": "Claude Jean-Baptiste Dodart",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p35",
+              "nombre": "Claude Jean-Baptiste Dodart",
+              "nota": "Primer Médico del Rey",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p34",
+              "nombre": "Georges Mareschal",
+              "nota": "Primer Cirujano del Rey",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p37",
+              "nombre": "Michel-Richard de Lalande",
+              "nota": "Superintendente de la Música de la Cámara",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": "Médicos, cirujanos y boticarios por cuartel; Intendentes de Menus-Plaisirs y músicos de Cámara",
+          "estado": "ejercicio",
+          "estado_txt": "Sector hemiciclo · ~18 plazas",
+          "oficio": "Reúne la Facultad Real (vigilancia diaria de la salud de Luis XV), los Menus-Plaisirs (fiestas, decorados y vestuario teatral) y la Musique de la Chambre."
         },
         {
           "id": "m-gran-caballerizo",
-          "num": 5,
+          "num": 13,
           "nombre": "Gran Caballerizo de Francia",
           "nombre_fr": "Grand Écuyer de France (Monsieur le Grand)",
           "naturaleza": "gran_oficio",
-          "plazas": "1 Gran Oficio (Écuries et Vénerie)",
-          "resumen": "Dirige las caballerizas reales, pajes, carruajes de gala, escuelas ecuestres y coordinación cinegética.",
-          "subgabinete_id": "gab-5b3",
+          "plazas": "1 Gran Oficio (Grande Écurie)",
+          "resumen": "Dirige la Grande Écurie, caballos de guerra y parada, carruajes ceremoniales, pajes nobles, correos y heraldos.",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p31",
@@ -6096,50 +6370,137 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Grande Écurie · Versalles",
+          "oficio": "Preside las Grandes Caballerizas en la Plaza de Armas frente al Palacio; supervisa pajes de alta nobleza, escuelas ecuestres y libreas reales."
         },
         {
-          "id": "m-ceremonias-preboste",
-          "num": 6,
-          "nombre": "Gran Maestro de Ceremonias y Gran Preboste",
-          "nombre_fr": "Grand Maître des Cérémonies / Grand Prévôt",
-          "naturaleza": "gran_oficio",
-          "plazas": "Altos oficios de protocolo, alojamiento y orden",
-          "resumen": "Etiqueta de corte, recepción de embajadores, reparto de aposentos y policía sumaria del recinto real.",
-          "subgabinete_id": "gab-5b4",
+          "id": "m-primer-caballerizo",
+          "num": 14,
+          "nombre": "Primer Caballerizo",
+          "nombre_fr": "Premier Écuyer de France (Monsieur le Premier)",
+          "naturaleza": "oficio_venal",
+          "plazas": "1 Primer Caballerizo + caballerizos ordinarios (Petite Écurie)",
+          "resumen": "Dirige la Petite Écurie: caballos de monta cotidianos del Rey, carrozas diarias, sillas de manos y postas.",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
-          "titular_id": "p154",
-          "titular_nombre": "Marqués de Brézé",
+          "titular_id": "p153",
+          "titular_nombre": "Jacques-Louis de Beringhen",
           "tipo_asiento": "titular",
           "titulares": [
             {
-              "id": "p154",
-              "nombre": "Marqués de Brézé",
-              "nota": "Gran Maestro de Ceremonias",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p155",
-              "nombre": "Marqués de Sourches",
-              "nota": "Gran Preboste del Hôtel",
+              "id": "p153",
+              "nombre": "Jacques-Louis de Beringhen",
+              "nota": "Primer Caballerizo (Petite Écurie)",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Petite Écurie · Versalles",
+          "oficio": "Gobierna el servicio diario de monturas y carruajes del monarca con autonomía práctica respecto al Gran Caballerizo."
         },
         {
-          "id": "m-edificios-versalles",
-          "num": 7,
-          "nombre": "Edificios del Rey y Gobernación de Versalles",
-          "nombre_fr": "Bâtiments du Roi et Gouvernement de Versailles",
+          "id": "m-gran-montero",
+          "num": 15,
+          "nombre": "Gran Montero de Francia",
+          "nombre_fr": "Grand Veneur de France",
+          "naturaleza": "oficio_venal",
+          "plazas": "Vénerie royale",
+          "resumen": "Caza mayor del ciervo y jabalí, jaurías reales, picadores y organización cinegética de la corte.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p58",
+          "titular_nombre": "Duque de La Rochefoucauld",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p58",
+              "nombre": "Duque de La Rochefoucauld",
+              "nota": "Gran Montero de Francia",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Vénerie royale",
+          "oficio": "Comanda la vénerie del Rey, actividad ceremonial y política diaria de la monarquía francesa en los bosques reales."
+        },
+        {
+          "id": "m-capitan-cazas",
+          "num": 16,
+          "nombre": "Capitán de las Cazas",
+          "nombre_fr": "Capitaines des chasses",
+          "naturaleza": "oficio_venal",
+          "plazas": "Capitanías reales de caza",
+          "resumen": "Vigilancia armada de la caza reservada al Rey, guardabosques y persecución de furtivos en los cotos reales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Capitanes de las cazas de los bosques y parques reales (Versalles, Saint-Germain, Fontainebleau)",
+          "estado": "ejercicio",
+          "estado_txt": "Policía y cotos de caza reales",
+          "oficio": "Ejercen jurisdicción y custodia sobre los bosques y llanuras de caza reservados para el Rey alrededor de las residencias reales."
+        },
+        {
+          "id": "m-gran-halconero",
+          "num": 17,
+          "nombre": "Gran Halconero de Francia",
+          "nombre_fr": "Grand Fauconnier de France",
+          "naturaleza": "oficio_venal",
+          "plazas": "Fauconnerie du Roi",
+          "resumen": "Cetrería real, halcones de caza, vuelos ceremoniales y mantenimiento de la halconería del Rey.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "estado": "por_verificar",
+          "estado_txt": "Titular por verificar en 1722",
+          "oficio": "Dirige la Fauconnerie du Roi y presenta anualmente las aves de presa al monarca."
+        },
+        {
+          "id": "m-gran-lobero",
+          "num": 18,
+          "nombre": "Gran Lobero de Francia",
+          "nombre_fr": "Grand Louvetier de France",
+          "naturaleza": "oficio_venal",
+          "plazas": "Louveterie royale",
+          "resumen": "Batidas de lobos en los bosques del dominio y organización de los oficiales de lobería del Reino.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "estado": "por_verificar",
+          "estado_txt": "Titular por verificar en 1722",
+          "oficio": "Dirige las batidas contra lobos y expide comisiones de tenientes de lobería en las provincias."
+        },
+        {
+          "id": "m-dir-edificios",
+          "num": 19,
+          "nombre": "Director General de los Edificios del Rey",
+          "nombre_fr": "Directeur général des Bâtiments du Roi",
           "naturaleza": "comision",
-          "plazas": "Dirección de obras + Gobierno del Palacio y Parque",
-          "resumen": "Obras reales, arquitectura, manufacturas y gobierno civil/militar del Palacio, parques y ciudad de Versalles.",
-          "subgabinete_id": "gab-5b5",
-          "enlace_gabinete_id": "gab-1f",
+          "plazas": "1 dirección general",
+          "resumen": "Mantiene y transforma los palacios reales, asigna alojamientos técnicos y tutela Academias y manufacturas.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p21",
           "titular_nombre": "Duque de Antin",
@@ -6151,7 +6512,96 @@
               "nota": "Director General de los Edificios del Rey",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
-            },
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Surintendance des Bâtiments · 1722",
+          "oficio": "Máxima autoridad sobre obras reales, jardines, aguas, artes, academias y manufacturas de la Corona en Versalles, París y casas reales."
+        },
+        {
+          "id": "m-primer-arquitecto",
+          "num": 20,
+          "nombre": "Primer Arquitecto del Rey",
+          "nombre_fr": "Premier Architecte du Roi",
+          "naturaleza": "oficio_venal",
+          "plazas": "1 asiento (+ Académie d'Architecture)",
+          "resumen": "Traza proyectos y dirige la estética arquitectónica de Versalles y las residencias reales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p36",
+          "titular_nombre": "Robert de Cotte",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p36",
+              "nombre": "Robert de Cotte",
+              "nota": "Primer Arquitecto del Rey",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "En ejercicio · Director de la Academia",
+          "oficio": "Autoriza planos, remodelaciones interiores para la vuelta de la corte en 1722 y preside la Academia Real de Arquitectura."
+        },
+        {
+          "id": "m-int-edificios",
+          "num": 21,
+          "nombre": "Intendentes y Contrôleurs de Bâtiments",
+          "nombre_fr": "Intendants et Contrôleurs des Bâtiments du Roi",
+          "naturaleza": "oficio_venal",
+          "plazas": "Inspectores por palacio (Versalles, Marly, París, Fontainebleau)",
+          "resumen": "Supervisan obras diarias, contratas de albañiles, presupuestos de obra y remodelación de apartamentos cortesanos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Intendentes y Contrôleurs des Bâtiments por residencia real",
+          "estado": "ejercicio",
+          "estado_txt": "Cuerpo técnico y contable de obras",
+          "oficio": "Ejecutan las órdenes del Director General y del Primer Arquitecto en cada palacio real y controlan pagos a artesanos."
+        },
+        {
+          "id": "m-academias-manuf",
+          "num": 22,
+          "nombre": "Academias Reales, Gobelinos y Savonnerie",
+          "nombre_fr": "Académies royales, Gobelins et Savonnerie",
+          "naturaleza": "comision",
+          "plazas": "Pintura, Escultura, Tapices y Espejos",
+          "resumen": "Academias reales de Pintura, Escultura y Arquitectura y manufacturas que producen tapicería, mobiliario y retratos oficiales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Academias Reales (Pintura/Escultura/Arquitectura), Manufactura de los Gobelins y la Savonnerie",
+          "estado": "ejercicio",
+          "estado_txt": "Artes y manufacturas de la Corona",
+          "oficio": "Talleres y academias bajo la tutela de los Bâtiments du Roi encargados del boato artístico de la monarquía."
+        },
+        {
+          "id": "m-gob-versalles",
+          "num": 23,
+          "nombre": "Gobernador de Versalles y Marly",
+          "nombre_fr": "Gouverneur de Versailles et Marly",
+          "naturaleza": "comision",
+          "plazas": "1 gobernador particular",
+          "resumen": "Autoridad local del dominio real, los parques cercados y el gobierno civil y militar de la ciudad de Versalles.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p114",
+          "titular_nombre": "Louis Blouin",
+          "tipo_asiento": "titular",
+          "titulares": [
             {
               "id": "p114",
               "nombre": "Louis Blouin",
@@ -6160,51 +6610,238 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Primer Ayuda de Cámara y Gobernador",
+          "oficio": "Controla el acceso al dominio de Versalles y Marly y coordina el alojamiento y orden local tras el retorno de la corte en 1722."
         },
         {
-          "id": "m-educacion",
-          "num": 8,
-          "nombre": "Educación del Rey y Casa de la Infanta (1722)",
-          "nombre_fr": "Éducation du Roi et Maison de l'Infante",
+          "id": "m-bailio-versalles",
+          "num": 24,
+          "nombre": "Bailío de Versalles",
+          "nombre_fr": "Bailli de Versailles",
+          "naturaleza": "oficio_venal",
+          "plazas": "Bailía señorial real de Versalles",
+          "resumen": "Imparte la justicia ordinaria civil y de policía urbana en el burgo y dominio de Versalles.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "estado": "por_verificar",
+          "estado_txt": "Jurisdicción señorial de Versalles",
+          "oficio": "Juez ordinario del dominio de Versalles bajo la autoridad del Gobernador e Intendente del dominio."
+        },
+        {
+          "id": "m-conserje-palacio",
+          "num": 25,
+          "nombre": "Conserje del Palacio",
+          "nombre_fr": "Concierge du Château",
+          "naturaleza": "oficio_venal",
+          "plazas": "Custodia de llaves y Garde-Meuble local",
+          "resumen": "Guarda llaves maestras, muebles, tapices y acceso práctico a las estancias vacantes o cerradas del palacio.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "por_verificar",
+          "titulares": [],
+          "escalafon": null,
+          "estado": "por_verificar",
+          "estado_txt": "Custodia interior de llaves y mobiliario",
+          "oficio": "Administra la conservación práctica de las habitaciones, inventarios locales y apertura de estancias."
+        },
+        {
+          "id": "m-gob-aguas",
+          "num": 26,
+          "nombre": "Gobernador de las Aguas",
+          "nombre_fr": "Intendant et fontainiers des Eaux",
+          "naturaleza": "oficio_venal",
+          "plazas": "Máquina de Marly, acueductos y fuentes",
+          "resumen": "Mantiene las conducciones hidráulicas, depósitos y la Máquina de Marly que alimentan las fuentes para los paseos reales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Fontainiers de la Máquina de Marly y fuentes de Versalles",
+          "estado": "ejercicio",
+          "estado_txt": "Hidráulica de Versalles y Marly",
+          "oficio": "Coordina el caudal limitado de Versalles para encender fuentes y surtidores ante las salidas del Rey."
+        },
+        {
+          "id": "m-primer-jardinero",
+          "num": 27,
+          "nombre": "Primer Jardinero",
+          "nombre_fr": "Premier Jardinier du Roi",
+          "naturaleza": "oficio_venal",
+          "plazas": "Parterres, bosquetes y Potager du Roi",
+          "resumen": "Conserva los jardines a la francesa, parterres, naranjal y huertas reales de Versalles y Trianón.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Jardineros de Versalles, Trianón y Potager du Roi",
+          "estado": "ejercicio",
+          "estado_txt": "Jardines y Naranjal del Palacio",
+          "oficio": "Supervisa el trazado geométrico de los bosquetes, invernaderos y suministro floral de los apartamentos reales."
+        },
+        {
+          "id": "m-sup-educacion",
+          "num": 28,
+          "nombre": "Superintendente de la Educación del Rey",
+          "nombre_fr": "Surintendant de l'éducation du Roi",
           "naturaleza": "comision",
-          "plazas": "Gabinete especial de la minoría",
-          "resumen": "Superintendencia, gobierno, preceptoría del joven Rey y cuidado de la Infanta-Reina prometida.",
-          "subgabinete_id": "gab-5b6",
+          "plazas": "1 asiento extraordinario",
+          "resumen": "Alta tutela política sobre el séquito educativo del joven Luis XV durante la minoría.",
+          "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p12",
-          "titular_nombre": "Luis Enrique de Borbón",
+          "titular_nombre": "Luis Enrique de Borbón, Duque de Borbón",
           "tipo_asiento": "titular",
           "titulares": [
             {
               "id": "p12",
-              "nombre": "Luis Enrique de Borbón",
-              "nota": "Superintendente de la Educación",
+              "nombre": "Luis Enrique de Borbón, Duque de Borbón",
+              "nota": "Superintendente de la Educación del Rey",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
-            },
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Casa de minoría · hasta feb. 1723",
+          "oficio": "Cargo creado por el testamento/Regencia para garantizar la supervisión de un Príncipe de la Sangre sobre la educación regia."
+        },
+        {
+          "id": "m-gob-rey",
+          "num": 29,
+          "nombre": "Gobernador del Rey",
+          "nombre_fr": "Gouverneur du Roi",
+          "naturaleza": "comision",
+          "plazas": "1 Gobernador titular",
+          "resumen": "Responde físicamente de la persona del Rey niño, sus paseos, etiqueta, armas y compañía diaria.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p09",
+          "titular_nombre": "Mariscal de Villeroy",
+          "tipo_asiento": "titular",
+          "titulares": [
             {
               "id": "p09",
               "nombre": "Mariscal de Villeroy",
-              "nota": "Gobernador del Rey (hasta ago. 1722)",
+              "nota": "Gobernador del Rey (hasta agosto de 1722)",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
             },
             {
               "id": "p10",
               "nombre": "Duque de Charost",
-              "nota": "Gobernador del Rey (desde ago. 1722)",
+              "nota": "Gobernador del Rey (desde agosto de 1722)",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
-            },
+            }
+          ],
+          "escalafon": null,
+          "estado": "relevo",
+          "estado_txt": "Relevo ago. 1722: Villeroy → Charost",
+          "oficio": "Vela por la seguridad, etiqueta caballeresca y costumbres del monarca niño; tras la caída de Villeroy en agosto de 1722 asume el duque de Charost.",
+          "relevo": "En agosto de 1722 el Regente y Dubois arrestan al mariscal de Villeroy y nombran gobernador al duque de Charost."
+        },
+        {
+          "id": "m-subgob-rey",
+          "num": 30,
+          "nombre": "Subgobernadores del Rey",
+          "nombre_fr": "Sous-gouverneurs du Roi",
+          "naturaleza": "comision",
+          "plazas": "Subgobernadores adjuntos",
+          "resumen": "Acompañan por turnos al joven monarca en ausencia del Gobernador y vigilan su educación física y corte.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Sous-gouverneurs designados en la casa educativa",
+          "estado": "ejercicio",
+          "estado_txt": "Asistencia diaria al Gobernador",
+          "oficio": "Secundan al Gobernador del Rey en la vigilancia continua de los aposentos, ejercicios y paseos de Luis XV."
+        },
+        {
+          "id": "m-preceptor-rey",
+          "num": 31,
+          "nombre": "Preceptor del Rey",
+          "nombre_fr": "Précepteur du Roi",
+          "naturaleza": "comision",
+          "plazas": "1 Preceptor titular",
+          "resumen": "Instrucción intelectual, histórica, religiosa y moral del joven Rey; acceso diario e íntimo a su confianza.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p08",
+          "titular_nombre": "André-Hercule de Fleury",
+          "tipo_asiento": "titular",
+          "titulares": [
             {
               "id": "p08",
               "nombre": "André-Hercule de Fleury",
-              "nota": "Preceptor del Rey",
+              "nota": "Preceptor del Rey (obispo de Fréjus)",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
-            },
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Confianza personal del joven Luis XV",
+          "oficio": "Dirige las lecciones diarias de Luis XV y conserva una lealtad personal decisiva que marcará el ascenso político de Fleury."
+        },
+        {
+          "id": "m-subpreceptor-lectores",
+          "num": 32,
+          "nombre": "Subpreceptor y Lectores del Rey",
+          "nombre_fr": "Sous-précepteur et Lecteurs du Roi",
+          "naturaleza": "comision",
+          "plazas": "Clérigos y eruditos designados",
+          "resumen": "Imparten las lecciones auxiliares de latín, historia, geografía, escritura y lecturas cotidianas.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Sous-précepteur y Lecteurs du Cabinet del joven Rey",
+          "estado": "ejercicio",
+          "estado_txt": "Equipo docente del preceptor",
+          "oficio": "Apoyan al obispo Fleury en los ejercicios académicos, gramática, aritmética e historia de Francia."
+        },
+        {
+          "id": "m-aya-hijos",
+          "num": 33,
+          "nombre": "Aya de los Hijos de Francia",
+          "nombre_fr": "Gouvernante des Enfants de France",
+          "naturaleza": "comision",
+          "plazas": "1 Aya titular",
+          "resumen": "Cuida en 1722 a la joven Infanta-Reina prometida (Mariana Victoria), su casa femenina y apartamentos.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p11",
+          "titular_nombre": "Duquesa de Ventadour",
+          "tipo_asiento": "titular",
+          "titulares": [
             {
               "id": "p11",
               "nombre": "Duquesa de Ventadour",
@@ -6213,18 +6850,56 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Casa de la Infanta-Reina · 1722",
+          "oficio": "Antigua aya del propio Luis XV en su infancia; en 1722 gobierna la casa de la pequeña Infanta española prometida al Rey."
         },
         {
-          "id": "m-guardia-interior",
-          "num": 9,
-          "nombre": "Capitanes de los Guardias de Corps (Guardia Interior)",
-          "nombre_fr": "Garde du dedans du Château",
+          "id": "m-subayas-hijos",
+          "num": 34,
+          "nombre": "Sub-ayas de los Hijos de Francia",
+          "nombre_fr": "Sous-gouvernantes des Enfants de France",
+          "naturaleza": "comision",
+          "plazas": "Sub-ayas en ejercicio",
+          "resumen": "Secundan a la duquesa de Ventadour en el cuidado diario, etiqueta y compañía de la Infanta-Reina.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p122",
+          "titular_nombre": "Princesa de Soubise",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p122",
+              "nombre": "Princesa de Soubise",
+              "nota": "Sub-aya / Sub-gobernanta de la Infanta",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p123",
+              "nombre": "Madame de La Lande",
+              "nota": "Sub-aya / Sub-gobernanta de la Infanta",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Asistencia femenina diaria · 1722",
+          "oficio": "Relevan en turnos diarios a la Aya de los Hijos de Francia junto a la Infanta-Reina en Versalles y el Louvre."
+        },
+        {
+          "id": "m-cap-guardias-corps",
+          "num": 35,
+          "nombre": "Capitanes de Guardias de Corps",
+          "nombre_fr": "Capitaines des Gardes du Corps du Roi",
           "naturaleza": "empleo_militar",
-          "plazas": "4 compañías + cuerpos de palacio",
-          "resumen": "Custodia física inmediata de la persona del Rey dentro de los aposentos, puertas y escaleras de Versalles.",
-          "subgabinete_id": "gab-5c1",
-          "enlace_gabinete_id": "gab-3",
+          "plazas": "4 Capitanes en cuartel (Escocesa y 3 Francesas)",
+          "resumen": "Mandan la guardia noble interior y responden directamente ante el Rey de su custodia física y escolta inmediata.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p10",
           "titular_nombre": "Duque de Charost",
@@ -6245,18 +6920,124 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Presidencia de la Guardia Interior",
+          "oficio": "Los cuatro Capitanes sirven por cuartel trimestral y caminan junto al Rey portando el bastón de mando incluso dentro de palacio."
         },
         {
-          "id": "m-guardia-exterior",
-          "num": 10,
-          "nombre": "Mando de los Cuerpos de Guardia Exterior",
-          "nombre_fr": "Garde du dehors (Maison militaire)",
+          "id": "m-guardias-corps",
+          "num": 36,
+          "nombre": "Guardias de Corps del Rey",
+          "nombre_fr": "Gardes du Corps du Roi",
           "naturaleza": "empleo_militar",
-          "plazas": "5 cuerpos de caballería e infantería de élite",
-          "resumen": "Mosqueteros, Gendarmes, Caballos Ligeros, Granaderos y regimientos de Guardias Francesas y Suizos.",
-          "subgabinete_id": "gab-5c2",
-          "enlace_gabinete_id": "gab-3",
+          "plazas": "4 compañías (Escocesa y 3 Francesas)",
+          "resumen": "Guardia noble más cercana al Rey; custodian las salas de guardia, reciben las llaves de noche y escoltan su carroza.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p10",
+          "titular_nombre": "Duque de Charost",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p10",
+              "nombre": "Duque de Charost",
+              "nota": "Capitán de compañía de Guardias de Corps",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p50",
+              "nombre": "Duque de Harcourt",
+              "nota": "Capitán de compañía de Guardias de Corps",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "4 compañías · Guardia noble íntima",
+          "oficio": "Obedecen únicamente órdenes directas del Rey y de sus capitanes; montan guardia día y noche en las antesalas reales."
+        },
+        {
+          "id": "m-cien-suizos",
+          "num": 37,
+          "nombre": "Cien Suizos de la Guardia",
+          "nombre_fr": "Cent-Suisses de la Garde du Roi",
+          "naturaleza": "empleo_militar",
+          "plazas": "Capitaine-Colonel + 100 Alabarderos",
+          "resumen": "Guardia ceremonial e interior armada con alabardas; abre paso en procesiones y custodia las escaleras reales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Compañía de los Cent-Suisses de la Garde ordinaria del cuerpo del Rey",
+          "estado": "ejercicio",
+          "estado_txt": "Alabarderos de escaleras y gala",
+          "oficio": "Guardia de infantería de gala con traje acuchillado que custodia los accesos interiores y precede al cortejo regio."
+        },
+        {
+          "id": "m-guardias-puerta",
+          "num": 38,
+          "nombre": "Guardias de la Puerta",
+          "nombre_fr": "Gardes de la Porte du Roi",
+          "naturaleza": "empleo_militar",
+          "plazas": "Capitán + 50 guardias por cuartel",
+          "resumen": "Custodian las rejas y puertas del palacio desde las 6 de la mañana hasta entregar las llaves a los Guardias de Corps de noche.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": null,
+          "titular_nombre": null,
+          "tipo_asiento": "colectivo",
+          "titulares": [],
+          "escalafon": "Compañía de 50 Gardes de la Porte du Roi",
+          "estado": "ejercicio",
+          "estado_txt": "Custodia diurna de puertas reales",
+          "oficio": "Controlan quién entra al recinto interior del Palacio durante el día antes del relevo nocturno."
+        },
+        {
+          "id": "m-guardias-prevot",
+          "num": 39,
+          "nombre": "Guardias de la Prebostía del Hôtel",
+          "nombre_fr": "Gardes de la Prévôté de l'Hôtel",
+          "naturaleza": "empleo_militar",
+          "plazas": "Compañía armada del Gran Preboste",
+          "resumen": "Brazo armado de policía interior en patios, galerías, mercados y ferias alrededor de Versalles.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p155",
+          "titular_nombre": "Marqués de Sourches",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p155",
+              "nombre": "Marqués de Sourches",
+              "nota": "Gran Preboste (mando superior de la compañía)",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Policía armada de corte y galerías",
+          "oficio": "Ejecutan órdenes de arresto, policía de incendios, control de vendedores y vigilancia de galerías del Palacio."
+        },
+        {
+          "id": "m-mando-exterior",
+          "num": 40,
+          "nombre": "Mando de Cuerpos de Guardia Exterior",
+          "nombre_fr": "Commandement de la Garde extérieure",
+          "naturaleza": "empleo_militar",
+          "plazas": "Capitanes-Lugartenientes y Coroneles de la Maison Militaire",
+          "resumen": "Colegio de mandos nobles que dirigen la caballería e infantería selecta apostada en los patios exteriores y campaña.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": "p53",
           "titular_nombre": "Duque de Gramont",
@@ -6296,1256 +7077,28 @@
               "nota": "Mosqueteros Negros",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-5b1",
-      "codigo": "5.B.1",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "La Mesa y Servicio Doméstico (La Bouche)",
-      "preside": "Gran Maestre de Francia",
-      "nota": "Organiza tanto la mesa personal del Rey como el sustento diario de cientos de cortesanos y guardias.",
-      "asientos": [
-        {
-          "id": "m5b1-maitre-hotel",
-          "num": 1,
-          "nombre": "Primer Maestre de Hotel y Maestres por cuartel",
-          "nombre_fr": "Premier Maître d'hôtel et Maîtres d'hôtel",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 ordinario + 12 por cuartel",
-          "resumen": "Portan el bastón de mando ante las viandas del Rey y vigilan la etiqueta del servicio de mesa.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p152",
-          "titular_nombre": "Louis Sanguin, marqués de Livry",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p152",
-              "nombre": "Louis Sanguin, marqués de Livry",
-              "nota": "Primer Maestre de Hotel",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b1-ceremoniales",
-          "num": 2,
-          "nombre": "Dignidades ceremoniales de Mesa",
-          "nombre_fr": "Grand Panetier, Grand Échanson, Grand Écuyer tranchant",
-          "naturaleza": "oficio_venal",
-          "plazas": "3 grandes oficios ceremoniales",
-          "resumen": "Títulos honoríficos de gran antigüedad reservados para banquetes solemnes y consagración.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "3 grandes oficios ceremoniales: Grand Panetier, Grand Échanson, Grand Écuyer tranchant"
-        },
-        {
-          "id": "m5b1-bureau",
-          "num": 3,
-          "nombre": "Oficina de Gastos y Control (Bureau du Roi)",
-          "nombre_fr": "Bureau du Roi / Contrôleurs généraux de la Maison",
-          "naturaleza": "oficio_venal",
-          "plazas": "Contrôleurs y Tesorero general",
-          "resumen": "Presupuesto, abastos, cuentas de cocina y pago de salarios domésticos de la Maison.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Bureau du Roi: Contrôleurs généraux y Tesorero general de la Casa"
-        },
-        {
-          "id": "m5b1-sept-offices",
-          "num": 4,
-          "nombre": "Las Siete Oficinas",
-          "nombre_fr": "Les Sept Offices de la Maison du Roi",
-          "naturaleza": "colegiado",
-          "plazas": "7 departamentos de servicio",
-          "resumen": "Cuerpo operativo de cocinas, bodegas, repostería, cera y leña del palacio.",
-          "subgabinete_id": "gab-5b1a",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "7 oficinas (Gobelet, Bouche, Panneterie, Échansonnerie, Cuisine, Fruiterie, Fourrière)"
-        }
-      ]
-    },
-    {
-      "id": "gab-5b1a",
-      "codigo": "5.B.1a",
-      "rama": "maison",
-      "nivel": 3,
-      "padre_id": "gab-5b1",
-      "nombre": "Las Siete Oficinas (Sept Offices)",
-      "preside": "Primer Maestre de Hotel / Bureau du Roi",
-      "nota": "Cada oficina tiene Chefs, Aides y Garçons que sirven por cuarteles trimestrales.",
-      "asientos": [
-        {
-          "id": "m5b1a-gobelet",
-          "num": 1,
-          "nombre": "Gobelet (Pan y Vino del Rey)",
-          "nombre_fr": "Gobelet du Roi",
-          "naturaleza": "oficio_venal",
-          "plazas": "Panneterie-bouche y Échansonnerie-bouche",
-          "resumen": "Prepara pan, frutas finas, vajilla de oro/plata y bebidas personales del Rey (con prueba contra veneno).",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Chefs, aides y sommeliers del Gobelet por cuartel"
-        },
-        {
-          "id": "m5b1a-bouche",
-          "num": 2,
-          "nombre": "Bouche (Cocina personal del Rey)",
-          "nombre_fr": "Cuisine-bouche",
-          "naturaleza": "oficio_venal",
-          "plazas": "Écuyers de cuisine, maîtres queux, pâtissiers",
-          "resumen": "Cocina reservada exclusivamente a los platos de Su Majestad.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Écuyers de cuisine, maîtres queux y pâtissiers de la Bouche"
-        },
-        {
-          "id": "m5b1a-panneterie",
-          "num": 3,
-          "nombre": "Panneterie-commun",
-          "nombre_fr": "Panneterie-commun",
-          "naturaleza": "oficio_venal",
-          "plazas": "Servicio de mesa común",
-          "resumen": "Pan y mantelería para las mesas del Gran Maestre, oficiales y comensales de la corte.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Oficiales y ayudas de Panneterie-commun por cuartel"
-        },
-        {
-          "id": "m5b1a-echansonnerie",
-          "num": 4,
-          "nombre": "Échansonnerie-commun",
-          "nombre_fr": "Échansonnerie-commun",
-          "naturaleza": "oficio_venal",
-          "plazas": "Bodega común",
-          "resumen": "Vinos, licores, hielo y bebidas para las mesas oficiales de la Casa.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Oficiales y sommeliers de Échansonnerie-commun por cuartel"
-        },
-        {
-          "id": "m5b1a-cuisine",
-          "num": 5,
-          "nombre": "Cuisine-commun",
-          "nombre_fr": "Cuisine-commun",
-          "naturaleza": "oficio_venal",
-          "plazas": "Grand Commun de Versalles",
-          "resumen": "Cocina general que abastece diariamente las mesas de oficiales, chambelanes y servidumbre.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Oficiales de cocina del Grand Commun por cuartel"
-        },
-        {
-          "id": "m5b1a-fruiterie",
-          "num": 6,
-          "nombre": "Fruiterie (Fruta y Cera)",
-          "nombre_fr": "Fruiterie",
-          "naturaleza": "oficio_venal",
-          "plazas": "Oficiales de cera y fruta",
-          "resumen": "Suministro de frutas frescas, bujías de cera blanca, hachones y candelabros del palacio.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Oficiales de fruta, cera blanca y luminarias por cuartel"
-        },
-        {
-          "id": "m5b1a-fourriere",
-          "num": 7,
-          "nombre": "Fourrière (Leña y Transporte)",
-          "nombre_fr": "Fourrière",
-          "naturaleza": "oficio_venal",
-          "plazas": "Oficiales de leña y bagaje",
-          "resumen": "Carbón, leña para las chimeneas del palacio, forraje y acarreo de muebles en viajes reales.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Oficiales de leña, carbón y acarreo por cuartel"
-        }
-      ]
-    },
-    {
-      "id": "gab-5b2",
-      "codigo": "5.B.2",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "La Cámara, Guardarropa, Salud y Música",
-      "preside": "Gran Chambelán de Francia",
-      "nota": "Centro neurálgico del acceso al Rey (lever, coucher, audiencias privadas, salud y fiestas).",
-      "asientos": [
-        {
-          "id": "m5b2-gentilhombres",
-          "num": 1,
-          "nombre": "Cuatro Primeros Gentilhombres de la Cámara",
-          "nombre_fr": "Premiers Gentilshommes de la Chambre",
-          "naturaleza": "oficio_venal",
-          "plazas": "4 titulares (rotación anual)",
-          "resumen": "Mandan efectivamente el servicio diario de la Cámara, dirigen los Menus-Plaisirs y los teatros reales.",
-          "subgabinete_id": "gab-5b2a",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p41",
-          "titular_nombre": "Duque de La Trémoille",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p41",
-              "nombre": "Duque de La Trémoille",
-              "nota": "Primer Gentilhombre (año en turno por verificar)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
             },
             {
-              "id": "p57",
-              "nombre": "Duque de Mortemart",
-              "nota": "Primer Gentilhombre de la Cámara",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p150",
-              "nombre": "Duque de Aumont",
-              "nota": "Primer Gentilhombre de la Cámara",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p151",
-              "nombre": "Duque de Gesvres",
-              "nota": "Primer Gentilhombre de la Cámara",
+              "id": "p18",
+              "nombre": "Duque de Maine",
+              "nota": "Coronel General de los Suizos",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Presidencia de la Guardia Exterior",
+          "oficio": "Tropas de élite de la Casa Militar que custodian el perímetro exterior de Versalles y forman la vanguardia real en campaña."
         },
         {
-          "id": "m5b2-guardarropa",
-          "num": 2,
-          "nombre": "Gran Maestre y Maestres del Guardarropa",
-          "nombre_fr": "Grand Maître et Maîtres de la Garde-robe",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 Gran Maestre + 2 Maestres",
-          "resumen": "Visten al Rey en el lever y coucher, custodian sus joyas personales y su vestuario.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p58",
-          "titular_nombre": "Duque de La Rochefoucauld",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p58",
-              "nombre": "Duque de La Rochefoucauld",
-              "nota": "Gran Maestre del Guardarropa",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b2-primeros-valets",
-          "num": 3,
-          "nombre": "Cuatro Primeros Ayudas de Cámara",
-          "nombre_fr": "Premiers Valets de Chambre",
-          "naturaleza": "oficio_venal",
-          "plazas": "4 titulares (rotación por cuartel)",
-          "resumen": "Duermen al pie de la cama del Rey, custodian llaves privadas y filtran quién entra en los Gabinetes.",
-          "subgabinete_id": "gab-5b2b",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p115",
-          "titular_nombre": "François-Gabriel Bachelier",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p115",
-              "nombre": "François-Gabriel Bachelier",
-              "nota": "Uno de los 4 Primeros Ayudas de Cámara en 1722",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b2-facultad",
-          "num": 4,
-          "nombre": "Facultad Real (Servicio de Salud)",
-          "nombre_fr": "Faculté du Roi",
-          "naturaleza": "oficio_venal",
-          "plazas": "Médicos, cirujanos y boticarios",
-          "resumen": "Acceso cotidiano e íntimo al cuerpo del Rey; emiten partes de salud observados por toda Europa.",
-          "subgabinete_id": "gab-5b2c",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p35",
-          "titular_nombre": "Claude Jean-Baptiste Dodart",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p35",
-              "nombre": "Claude Jean-Baptiste Dodart",
-              "nota": "Primer Médico del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p34",
-              "nombre": "Georges Mareschal",
-              "nota": "Primer Cirujano del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b2-menus-plaisirs",
-          "num": 5,
-          "nombre": "Intendentes de Menus-Plaisirs y Música de la Cámara",
-          "nombre_fr": "Menus-Plaisirs et Musique de la Chambre",
-          "naturaleza": "oficio_venal",
-          "plazas": "Intendentes y Superintendentes",
-          "resumen": "Organizan fiestas, bailes, óperas, consagraciones, funerales y conciertos íntimos de la corte.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p37",
-          "titular_nombre": "Michel-Richard de Lalande",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p37",
-              "nombre": "Michel-Richard de Lalande",
-              "nota": "Superintendente de la Música de la Cámara",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-5b2a",
-      "codigo": "5.B.2a",
-      "rama": "maison",
-      "nivel": 3,
-      "padre_id": "gab-5b2",
-      "nombre": "Servicio Noble de la Cámara",
-      "preside": "Primer Gentilhombre de la Cámara en año de servicio",
-      "nota": "Personal noble y artístico subordinado a los Primeros Gentilhombres.",
-      "asientos": [
-        {
-          "id": "m5b2a-gentil-ord",
-          "num": 1,
-          "nombre": "Gentilhombres ordinarios de la Cámara",
-          "nombre_fr": "Gentilshommes ordinaires",
-          "naturaleza": "oficio_venal",
-          "plazas": "24 plazas (servicio por semestre)",
-          "resumen": "Llevan mensajes reservados del Rey a provincias, parlamentos o príncipes extranjeros.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "24 Gentilshommes ordinaires de la Cámara (12 por semestre)"
-        },
-        {
-          "id": "m5b2a-pages",
-          "num": 2,
-          "nombre": "Pajes de la Cámara",
-          "nombre_fr": "Pages de la Chambre",
-          "naturaleza": "empleo_militar",
-          "plazas": "Jóvenes nobles bajo gobernador propio",
-          "resumen": "Acompañan al Rey en desplazamientos y ceremonias portando antorchas o mensajes.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Pajes de la Cámara bajo gobernador propio"
-        },
-        {
-          "id": "m5b2a-teatros",
-          "num": 3,
-          "nombre": "Gobernadores de Teatros y Comediantes del Rey",
-          "nombre_fr": "Comédiens français et italiens / Opéra",
-          "naturaleza": "comision",
-          "plazas": "Compañías privilegiadas",
-          "resumen": "Representaciones dramáticas y líricas en Versalles y París bajo tutela del Primer Gentilhombre.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Comédiens français, Comédiens italiens y Académie royale de Musique (Opéra)"
-        }
-      ]
-    },
-    {
-      "id": "gab-5b2b",
-      "codigo": "5.B.2b",
-      "rama": "maison",
-      "nivel": 3,
-      "padre_id": "gab-5b2",
-      "nombre": "Servicio Íntimo y Guardias de Aposento",
-      "preside": "Primer Ayuda de Cámara en cuartel",
-      "nota": "Oficiales burgueses o ennoblecidos cuya cercanía física al Rey vale más que muchos títulos.",
-      "asientos": [
-        {
-          "id": "m5b2b-ujieres",
-          "num": 1,
-          "nombre": "Ujieres de Cámara y del Gabinete",
-          "nombre_fr": "Huissiers de la Chambre / du Cabinet",
-          "naturaleza": "oficio_venal",
-          "plazas": "Controlan las puertas interiores",
-          "resumen": "Verifican las entradas (grandes entradas, primeras entradas, cámara) y anuncian nombres al Rey.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Huissiers de la Chambre y del Cabinet por cuartel"
-        },
-        {
-          "id": "m5b2b-valets",
-          "num": 2,
-          "nombre": "Ayudas de Cámara ordinarios",
-          "nombre_fr": "Valets de chambre du Roi",
-          "naturaleza": "oficio_venal",
-          "plazas": "32 plazas (8 por cuartel)",
-          "resumen": "Hacen la cama real, sirven en los aposentos interiores y ven todo lo que ocurre fuera de etiqueta.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "32 Valets de chambre ordinarios (8 por cuartel)"
-        },
-        {
-          "id": "m5b2b-portamantos",
-          "num": 3,
-          "nombre": "Portamantos, Portasillas y Barberos",
-          "nombre_fr": "Porte-manteaux, Porte-chaise et Barbiers",
-          "naturaleza": "oficio_venal",
-          "plazas": "Oficios domésticos de cuartel",
-          "resumen": "Llevan capa, espada o sombrero del Rey y asisten en el aseo diario.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "12 Porte-manteaux, Porte-chaise y Barberos de cuartel"
-        },
-        {
-          "id": "m5b2b-tapiceros",
-          "num": 4,
-          "nombre": "Tapiceros, Relojeros y Guardarropa menor",
-          "nombre_fr": "Tapissiers, Horlogers et Valets de garde-robe",
-          "naturaleza": "oficio_venal",
-          "plazas": "Oficios de mantenimiento y relojes",
-          "resumen": "Mueven mobiliario de aposentos, regulan relojes del Rey y cuidan prendas diarias.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Tapissiers, Horlogers y Valets de garde-robe"
-        }
-      ]
-    },
-    {
-      "id": "gab-5b2c",
-      "codigo": "5.B.2c",
-      "rama": "maison",
-      "nivel": 3,
-      "padre_id": "gab-5b2",
-      "nombre": "Facultad Real",
-      "preside": "Primer Médico del Rey",
-      "nota": "En la Francia de 1722, el Primer Cirujano (ennoblecido y presente en todo momento) rivaliza en influencia con el Primer Médico.",
-      "asientos": [
-        {
-          "id": "m5b2c-medico",
-          "num": 1,
-          "nombre": "Primer Médico del Rey",
-          "nombre_fr": "Premier Médecin du Roi",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 asiento (con brevet de retenue)",
-          "resumen": "Dirige la higiene, régimen y diagnósticos del Rey; supervisa además las aguas minerales y boticas del reino.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p35",
-          "titular_nombre": "Claude Jean-Baptiste Dodart",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p35",
-              "nombre": "Claude Jean-Baptiste Dodart",
-              "nota": "Primer Médico del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b2c-cirujano",
-          "num": 2,
-          "nombre": "Primer Cirujano del Rey",
-          "nombre_fr": "Premier Chirurgien du Roi",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 asiento (jefe de los cirujanos del reino)",
-          "resumen": "Atiende heridas, sangrías e intervenciones y preside la comunidad de cirujanos de París.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p34",
-          "titular_nombre": "Georges Mareschal",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p34",
-              "nombre": "Georges Mareschal",
-              "nota": "Primer Cirujano del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b2c-cuartel",
-          "num": 3,
-          "nombre": "Médicos, Cirujanos y Boticarios por cuartel",
-          "nombre_fr": "Médecins, Chirurgiens et Apothicaires par quartier",
-          "naturaleza": "oficio_venal",
-          "plazas": "Servicio rotatorio",
-          "resumen": "Asisten a la familia real, príncipes y servidumbre de la Maison en turno trimestral.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Médicos ordinarios, cirujanos y boticarios por cuartel"
-        }
-      ]
-    },
-    {
-      "id": "gab-5b3",
-      "codigo": "5.B.3",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "Caballerizas y Caza (Écuries et Vénerie)",
-      "preside": "Gran Caballerizo de Francia (y Primer Caballerizo en la Petite Écurie)",
-      "nota": "Grande y Petite Écurie ocupan los edificios gemelos de la Plaza de Armas frente al Palacio de Versalles.",
-      "asientos": [
-        {
-          "id": "m5b3-grande-ecurie",
-          "num": 1,
-          "nombre": "Grande Écurie",
-          "nombre_fr": "Grande Écurie du Roi",
-          "naturaleza": "gran_oficio",
-          "plazas": "Bajo el Gran Caballerizo",
-          "resumen": "Carruajes ceremoniales, caballos de guerra y parada, escuela de pajes nobles, correos y heraldos de armas.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p31",
-          "titular_nombre": "Carlos de Lorena",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p31",
-              "nombre": "Carlos de Lorena",
-              "nota": "Gran Caballerizo (Grande Écurie)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b3-petite-ecurie",
-          "num": 2,
-          "nombre": "Primer Caballerizo — Petite Écurie",
-          "nombre_fr": "Premier Écuyer (Monsieur le Premier) / Petite Écurie",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 Primer Caballerizo + caballerizos ordinarios",
-          "resumen": "Caballos de monta cotidianos del Rey, carrozas diarias, sillas de manos y postas.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p153",
-          "titular_nombre": "Jacques-Louis de Beringhen",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p153",
-              "nombre": "Jacques-Louis de Beringhen",
-              "nota": "Primer Caballerizo (Petite Écurie)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b3-veneur",
-          "num": 3,
-          "nombre": "Gran Montero y Capitán de las Cazas",
-          "nombre_fr": "Grand Veneur et Capitaines des chasses",
-          "naturaleza": "oficio_venal",
-          "plazas": "Vénerie royale y capitanías",
-          "resumen": "Caza mayor del ciervo y jabalí, jaurías reales, picadores y guardabosques de bosques reales.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p58",
-          "titular_nombre": "Duque de La Rochefoucauld",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p58",
-              "nombre": "Duque de La Rochefoucauld",
-              "nota": "Gran Montero de Francia",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b3-halcon-lobo",
-          "num": 4,
-          "nombre": "Gran Halconero y Gran Lobero",
-          "nombre_fr": "Grand Fauconnier et Grand Louvetier",
-          "naturaleza": "oficio_venal",
-          "plazas": "Fauconnerie y Louveterie",
-          "resumen": "Cetrería real y batidas de lobos en bosques del dominio.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-5b4",
-      "codigo": "5.B.4",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "Ceremonias, Alojamientos y Policía del Hôtel",
-      "preside": "Gran Maestro de Ceremonias / Gran Preboste del Hôtel",
-      "nota": "Controlan precedencias diplomáticas, asignación física de cuartos en Versalles y orden interno.",
-      "asientos": [
-        {
-          "id": "m5b4-ceremonias",
-          "num": 1,
-          "nombre": "Gran Maestro, Maestro y Ayuda de Ceremonias",
-          "nombre_fr": "Grand Maître des Cérémonies",
-          "naturaleza": "oficio_venal",
-          "plazas": "3 oficiales de etiqueta",
-          "resumen": "Organizan consagración, bodas, funerales, Te Deum, recepciones y dirimen disputas de rango.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p154",
-          "titular_nombre": "Thomas Dreux-Brézé",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p154",
-              "nombre": "Thomas Dreux-Brézé",
-              "nota": "Gran Maestro de Ceremonias",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b4-introductores",
-          "num": 2,
-          "nombre": "Introductores de Embajadores",
-          "nombre_fr": "Introducteurs des ambassadeurs",
-          "naturaleza": "oficio_venal",
-          "plazas": "2 titulares semestrales",
-          "resumen": "Acompañan a enviados y embajadores extranjeros en sus audiencias formales ante el Rey y príncipes.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5b4-alojamientos",
-          "num": 3,
-          "nombre": "Gran Mariscal de Alojamientos y Forriers",
-          "nombre_fr": "Grand Maréchal des logis et Fourriers",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 Gran Mariscal + Mariscales y Forriers",
-          "resumen": "Reparten los aposentos del palacio y marcan con tiza las puertas en los viajes reales.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5b4-preboste",
-          "num": 4,
-          "nombre": "Gran Preboste de Francia / del Hôtel",
-          "nombre_fr": "Grand Prévôt de l'Hôtel",
-          "naturaleza": "oficio_venal",
-          "plazas": "Jurisdicción y policía de la Corte",
-          "resumen": "Justicia civil/criminal sumaria dentro de las residencias reales y en un radio de diez leguas alrededor del Rey.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-5c1",
-          "enlace_mapa": null,
-          "titular_id": "p155",
-          "titular_nombre": "Louis du Bouchet, marqués de Sourches",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p155",
-              "nombre": "Louis du Bouchet, marqués de Sourches",
-              "nota": "Gran Preboste del Hôtel",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-5b5",
-      "codigo": "5.B.5",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "Edificios del Rey y Gobernación Particular de Versalles",
-      "preside": "Director General de Edificios / Gobernador de Versalles",
-      "nota": "Abarca tanto las obras reales en todo el reino como la administración territorial particular del palacio, parque y ciudad de Versalles.",
-      "asientos": [
-        {
-          "id": "m5b5-dir-edificios",
-          "num": 1,
-          "nombre": "Director General de los Edificios del Rey",
-          "nombre_fr": "Directeur général des Bâtiments du Roi, Arts, Jardins et Manufactures",
-          "naturaleza": "comision",
-          "plazas": "1 dirección general",
-          "resumen": "Mantiene y transforma los palacios reales, asigna viviendas técnicas y tutela Academias y manufacturas.",
-          "subgabinete_id": "gab-5b5a",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p21",
-          "titular_nombre": "Louis-Antoine de Pardaillan (Duque de Antin)",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p21",
-              "nombre": "Louis-Antoine de Pardaillan (Duque de Antin)",
-              "nota": "Director General de los Edificios del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b5-gob-versalles",
-          "num": 2,
-          "nombre": "Gobernador de los Palacios de Versalles y Marly",
-          "nombre_fr": "Gouverneur de Versailles et Marly",
-          "naturaleza": "comision",
-          "plazas": "1 gobernador particular (+ Capitán de Cazas del Gran Parque)",
-          "resumen": "Autoridad local del dominio real, los parques cercados y el gobierno militar/urbano de la ciudad de Versalles.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p114",
-          "titular_nombre": "Louis Blouin",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p114",
-              "nombre": "Louis Blouin",
-              "nota": "Gobernador de Versalles y Marly",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b5-bailli-versalles",
-          "num": 3,
-          "nombre": "Bailío de Versalles",
-          "nombre_fr": "Bailli de Versailles",
-          "naturaleza": "oficio_venal",
-          "plazas": "Bailía señorial real de Versalles",
-          "resumen": "Imparte la justicia ordinaria en el burgo y dominio de Versalles bajo el gobernador/intendente del dominio.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5b5-conserje",
-          "num": 4,
-          "nombre": "Conserje del Palacio",
-          "nombre_fr": "Concierge du Château",
-          "naturaleza": "oficio_venal",
-          "plazas": "Custodia de llaves y Garde-Meuble local",
-          "resumen": "Guarda llaves maestras, muebles, tapices y acceso práctico a las estancias vacantes o cerradas.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5b5-aguas-jardines",
-          "num": 5,
-          "nombre": "Gobernador de las Aguas y Primer Jardinero",
-          "nombre_fr": "Fontainiers et Jardiniers des Parcs",
-          "naturaleza": "oficio_venal",
-          "plazas": "Máquina de Marly, fuentes, invernaderos y parterres",
-          "resumen": "Hacen funcionar los juegos de agua para los paseos reales y mantienen los jardines y naranjal.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Fontainiers de la Máquina de Marly, fuentes y jardineros de Versalles"
-        }
-      ]
-    },
-    {
-      "id": "gab-5b5a",
-      "codigo": "5.B.5a",
-      "rama": "maison",
-      "nivel": 3,
-      "padre_id": "gab-5b5",
-      "nombre": "Bâtiments, Artes y Manufacturas",
-      "preside": "Director General de los Edificios del Rey",
-      "nota": "Cuadro técnico de arquitectos, inspectores de obra y talleres reales.",
-      "asientos": [
-        {
-          "id": "m5b5a-arquitecto",
-          "num": 1,
-          "nombre": "Primer Arquitecto del Rey",
-          "nombre_fr": "Premier Architecte du Roi",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 asiento (+ Académie d'Architecture)",
-          "resumen": "Traza proyectos y dirige la estética arquitectónica de Versalles y las residencias reales.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p36",
-          "titular_nombre": "Robert de Cotte",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p36",
-              "nombre": "Robert de Cotte",
-              "nota": "Primer Arquitecto del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b5a-controleurs",
-          "num": 2,
-          "nombre": "Intendentes y Contrôleurs de Edificios",
-          "nombre_fr": "Intendants et Contrôleurs des Bâtiments",
-          "naturaleza": "oficio_venal",
-          "plazas": "Inspectores por palacio (Versalles, Marly, París, Fontainebleau)",
-          "resumen": "Supervisan obras diarias, contratas de albañiles y remodelación de apartamentos cortesanos.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Intendentes y Contrôleurs des Bâtiments por residencia real"
-        },
-        {
-          "id": "m5b5a-manufacturas",
-          "num": 3,
-          "nombre": "Academias y Manufacturas Reales",
-          "nombre_fr": "Académies royales, Gobelins et Savonnerie",
-          "naturaleza": "comision",
-          "plazas": "Pintura, Escultura, Tapices y Espejos",
-          "resumen": "Talleres reales que producen mobiliario, tapicería y retratos oficiales para la Corona.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "Academias Reales (Pintura/Escultura/Arquitectura), Gobelins y Savonnerie"
-        }
-      ]
-    },
-    {
-      "id": "gab-5b6",
-      "codigo": "5.B.6",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "Educación del Rey y Casa de la Infanta (1722)",
-      "preside": "Superintendente de la Educación / Regente del Reino",
-      "nota": "Casa específica de la minoría de Luis XV en 1722; termina al declararse la mayoría de edad en febrero de 1723.",
-      "asientos": [
-        {
-          "id": "m5b6-superintendente",
-          "num": 1,
-          "nombre": "Superintendente de la Educación del Rey",
-          "nombre_fr": "Surintendant de l'éducation du Roi",
-          "naturaleza": "comision",
-          "plazas": "1 asiento extraordinario",
-          "resumen": "Alta tutela política sobre el séquito educativo del monarca niño.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p12",
-          "titular_nombre": "Luis Enrique de Borbón",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p12",
-              "nombre": "Luis Enrique de Borbón",
-              "nota": "Superintendente de la Educación del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b6-gobernador",
-          "num": 2,
-          "nombre": "Gobernador del Rey y Subgobernadores",
-          "nombre_fr": "Gouverneur du Roi et Sous-gouverneurs",
-          "naturaleza": "comision",
-          "plazas": "1 Gobernador + Subgobernadores",
-          "resumen": "Responden físicamente de la persona del Rey niño, sus paseos, etiqueta, armas y compañía diaria.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p09",
-          "titular_nombre": "Mariscal de Villeroy",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p09",
-              "nombre": "Mariscal de Villeroy",
-              "nota": "Gobernador del Rey (hasta agosto de 1722)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p10",
-              "nombre": "Duque de Charost",
-              "nota": "Gobernador del Rey (desde agosto de 1722)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b6-preceptor",
-          "num": 3,
-          "nombre": "Preceptor del Rey, Subpreceptor y Lectores",
-          "nombre_fr": "Précepteur du Roi",
-          "naturaleza": "comision",
-          "plazas": "Clérigos y eruditos designados",
-          "resumen": "Instrucción intelectual, histórica y moral del joven Rey; acceso diario e íntimo a su confianza.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p08",
-          "titular_nombre": "André-Hercule de Fleury",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p08",
-              "nombre": "André-Hercule de Fleury",
-              "nota": "Preceptor del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5b6-aya",
-          "num": 4,
-          "nombre": "Aya de los Hijos de Francia",
-          "nombre_fr": "Gouvernante des Enfants de France",
-          "naturaleza": "comision",
-          "plazas": "1 Aya + Subayas y Casa de la Infanta-Reina",
-          "resumen": "Cuida en 1722 a la joven Infanta-Reina prometida, su séquito femenino, educación y apartamentos.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p11",
-          "titular_nombre": "Duquesa de Ventadour",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p11",
-              "nombre": "Duquesa de Ventadour",
-              "nota": "Aya de los Hijos de Francia",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p122",
-              "nombre": "Princesa de Soubise",
-              "nota": "Sub-gobernanta de la Infanta",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p123",
-              "nombre": "Madame de La Lande",
-              "nota": "Sub-gobernanta de la Infanta",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-5c1",
-      "codigo": "5.C.1",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "Casa Militar: Guardia del Interior",
-      "preside": "Capitanes de Guardias de Corps en cuartel",
-      "nota": "Cuerpos armados encargados de la seguridad dentro del Palacio y alrededor inmediato de la persona real.",
-      "asientos": [
-        {
-          "id": "m5c1-gardes-corps",
-          "num": 1,
-          "nombre": "Guardias de Corps del Rey",
-          "nombre_fr": "Gardes du corps du Roi",
-          "naturaleza": "empleo_militar",
-          "plazas": "4 compañías (Escocesa y 3 Francesas): Capitanes, Lugartenientes, Enseñas, Exentos",
-          "resumen": "Guardia noble más cercana al Rey; custodian las salas de guardia, lo escoltan en carroza y no responden sino ante él.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p10",
-          "titular_nombre": "Duque de Charost",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p10",
-              "nombre": "Duque de Charost",
-              "nota": "Capitán de compañía de Guardias de Corps",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p50",
-              "nombre": "Duque de Harcourt",
-              "nota": "Capitán de compañía de Guardias de Corps",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        },
-        {
-          "id": "m5c1-cent-suisses",
-          "num": 2,
-          "nombre": "Cien Suizos de la Guardia",
-          "nombre_fr": "Cent-Suisses de la Garde",
-          "naturaleza": "empleo_militar",
-          "plazas": "Capitaine-Colonel + Alabarderos",
-          "resumen": "Guardia ceremonial e interior armada con alabardas; abre paso en procesiones y custodia escaleras reales.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5c1-porte",
-          "num": 3,
-          "nombre": "Guardias de la Puerta",
-          "nombre_fr": "Gardes de la Porte",
-          "naturaleza": "empleo_militar",
-          "plazas": "Capitán + 50 guardias por cuartel",
-          "resumen": "Custodian las rejas y puertas del palacio desde las 6 de la mañana hasta que entregan las llaves a los Guardias de Corps de noche.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
-          "titulares": [],
-          "escalafon": null
-        },
-        {
-          "id": "m5c1-prevote",
-          "num": 4,
-          "nombre": "Guardias de la Prebostía del Hôtel",
-          "nombre_fr": "Gardes de la Prévôté de l'Hôtel",
-          "naturaleza": "empleo_militar",
-          "plazas": "Compañía armada del Gran Preboste",
-          "resumen": "Brazo armado de policía interior en patios, galerías y ferias alrededor de Versalles.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-5b4",
-          "enlace_mapa": null,
-          "titular_id": "p155",
-          "titular_nombre": "Marqués de Sourches",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p155",
-              "nombre": "Marqués de Sourches",
-              "nota": "Gran Preboste (mando superior de la compañía)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-5c2",
-      "codigo": "5.C.2",
-      "rama": "maison",
-      "nivel": 2,
-      "padre_id": "gab-5",
-      "nombre": "Casa Militar: Guardia del Exterior y Tropas de Élite",
-      "preside": "Capitanes-Lugartenientes y Coroneles de la Maison Militaire",
-      "nota": "Combaten en campaña junto al Ejército de Tierra (Ejército 3), pero pertenecen administrativamente a la Casa del Rey.",
-      "asientos": [
-        {
-          "id": "m5c2-mosqueteros",
-          "num": 1,
+          "id": "m-mosqueteros",
+          "num": 41,
           "nombre": "Mosqueteros de la Guardia",
-          "nombre_fr": "Mousquetaires de la Garde (Gris y Noirs)",
+          "nombre_fr": "Mousquetaires de la Garde du Roi",
           "naturaleza": "empleo_militar",
           "plazas": "1.ª Compañía (Grises) y 2.ª (Negros)",
-          "resumen": "Cuerpo montado de élite y escuela militar habitual de la joven nobleza de corte.",
+          "resumen": "Cuerpo montado de élite y escuela militar habitual de la joven nobleza de corte en París.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
@@ -7568,16 +7121,19 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "2 compañías montadas de élite",
+          "oficio": "Combaten a caballo o a pie; alojados en el Faubourg Saint-Germain (Grises) y Saint-Antoine (Negros)."
         },
         {
-          "id": "m5c2-gendarmes",
-          "num": 2,
+          "id": "m-gendarmes",
+          "num": 42,
           "nombre": "Gendarmes de la Guardia",
-          "nombre_fr": "Gendarmes de la Garde",
+          "nombre_fr": "Gendarmes de la Garde ordinaire du Roi",
           "naturaleza": "empleo_militar",
           "plazas": "1 compañía de caballería pesada",
-          "resumen": "Escuadrón selecto de caballería pesada de la Casa Militar.",
+          "resumen": "Escuadrón selecto de caballería pesada noble de la Casa Militar.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
@@ -7593,13 +7149,16 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Caballería pesada noble",
+          "oficio": "Primer cuerpo de caballería de élite de la guardia exterior tras los Guardias de Corps."
         },
         {
-          "id": "m5c2-chevau-legers",
-          "num": 3,
+          "id": "m-caballos-ligeros",
+          "num": 43,
           "nombre": "Caballos Ligeros de la Guardia",
-          "nombre_fr": "Chevau-légers de la Garde",
+          "nombre_fr": "Chevau-légers de la Garde du Roi",
           "naturaleza": "empleo_militar",
           "plazas": "1 compañía montada",
           "resumen": "Escolta montada noble alojada en Versalles (Hôtel des Chevau-légers).",
@@ -7618,33 +7177,39 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Escolta montada en Versalles",
+          "oficio": "Cubren escoltas ordinarias a caballo en desplazamientos cercanos de la corte desde su cuartel en Versalles."
         },
         {
-          "id": "m5c2-granaderos",
-          "num": 4,
+          "id": "m-granaderos-caballo",
+          "num": 44,
           "nombre": "Granaderos a Caballo",
-          "nombre_fr": "Grenadiers à cheval de la Garde",
+          "nombre_fr": "Grenadiers à cheval de la Maison du Roi",
           "naturaleza": "empleo_militar",
-          "plazas": "1 compañía selecta",
-          "resumen": "Tropas montadas de choque veteranas agregadas a la Maison Militaire.",
+          "plazas": "1 compañía veterana selecta",
+          "resumen": "Tropas montadas de choque veteranas agregadas a la Maison Militaire (abren brecha y escoltan al Rey en campaña).",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
           "titular_id": null,
           "titular_nombre": null,
-          "tipo_asiento": "por_verificar",
+          "tipo_asiento": "colectivo",
           "titulares": [],
-          "escalafon": null
+          "escalafon": "1 compañía de élite de tropas veteranas promovidas desde los regimientos de línea",
+          "estado": "ejercicio",
+          "estado_txt": "Caballería veterana de asalto",
+          "oficio": "Único cuerpo de tropa veterana no noble integrado en la caballería de la Casa Militar del Rey."
         },
         {
-          "id": "m5c2-gardes-fr-su",
-          "num": 5,
-          "nombre": "Regimientos de Guardias Francesas y Guardias Suizos",
-          "nombre_fr": "Gardes-Françaises et Gardes-Suisses",
+          "id": "m-guardias-francesas",
+          "num": 45,
+          "nombre": "Regimiento de Guardias Francesas",
+          "nombre_fr": "Régiment des Gardes françaises",
           "naturaleza": "empleo_militar",
-          "plazas": "2 regimientos de infantería de élite",
-          "resumen": "Infantería que cubre las guardias exteriores del palacio, patios exteriores y cuarteles entre París y Versalles.",
+          "plazas": "1 regimiento de infantería de élite (30 compañías)",
+          "resumen": "Infantería de élite que cubre las guardias exteriores del palacio, patios de honor y orden militar en París y Versalles.",
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
@@ -7658,18 +7223,87 @@
               "nota": "Coronel del Regimiento de Guardias Francesas",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
-            },
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "30 compañías · Guardia exterior",
+          "oficio": "Primer regimiento de infantería francesa de guardia exterior; sus oficiales poseen rango superior sobre los regimientos de línea."
+        },
+        {
+          "id": "m-guardias-suizos",
+          "num": 46,
+          "nombre": "Regimiento de Guardias Suizos",
+          "nombre_fr": "Régiment des Gardes suisses",
+          "naturaleza": "empleo_militar",
+          "plazas": "1 regimiento suizo de élite (bajo Coronel General)",
+          "resumen": "Regimiento suizo al servicio permanente del Rey en los patios exteriores y guarniciones de la corte.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-3",
+          "enlace_mapa": null,
+          "titular_id": "p18",
+          "titular_nombre": "Duque de Maine",
+          "tipo_asiento": "titular",
+          "titulares": [
             {
               "id": "p18",
               "nombre": "Duque de Maine",
-              "nota": "Coronel General de los Suizos",
+              "nota": "Coronel General de los Suizos y Grisones",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Infantería suiza de guardia exterior",
+          "oficio": "Guarnición suiza permanente que comparte la custodia exterior de los palacios reales con las Guardias Francesas."
         }
-      ]
+      ],
+      "nombre_fr": "Maison du Roi (Eclesiástica, Civil y Militar)",
+      "importancia": "En junio de 1722 la corte regresa de París a Versalles con Luis XV aún menor de edad y la joven Infanta-Reina; cada mesa refleja la estructura real de servicio, rango y seguridad del Palacio.",
+      "congreso": {
+        "titulo": "Hemiciclo del Séquito de la Corte · La Bouche y La Cámara",
+        "subtitulo": "Servicio doméstico, noble, íntimo, médico y musical bajo el Gran Maestre y el Gran Chambelán (100 plazas esquemáticas · pulsa un sector para abrir su ficha)",
+        "etiqueta_centro": "SÉQUITO DE LA CORTE",
+        "sectores": [
+          {
+            "id": "bouche",
+            "nombre": "La Bouche y las Siete Oficinas",
+            "escanos": 32,
+            "etiqueta": "~32 · La Bouche y 7 Oficinas",
+            "color": "#d4a24c",
+            "gab_id": "gab-5",
+            "asiento_id": "m-seq-bouche"
+          },
+          {
+            "id": "noble",
+            "nombre": "Primeros Gentilhombres y Servicio Noble de la Cámara",
+            "escanos": 24,
+            "etiqueta": "~24 · Servicio Noble de la Cámara",
+            "color": "#5b8bd4",
+            "gab_id": "gab-5",
+            "asiento_id": "m-seq-camara-noble"
+          },
+          {
+            "id": "intimo",
+            "nombre": "Guardarropa y Servicio Íntimo de Aposento",
+            "escanos": 26,
+            "etiqueta": "~26 · Guardarropa y Servicio Íntimo",
+            "color": "#8b7bd4",
+            "gab_id": "gab-5",
+            "asiento_id": "m-seq-guardarropa-intimo"
+          },
+          {
+            "id": "salud",
+            "nombre": "Facultad Real, Menus-Plaisirs y Música de la Cámara",
+            "escanos": 18,
+            "etiqueta": "~18 · Facultad Real y Música",
+            "color": "#4ca68a",
+            "gab_id": "gab-5",
+            "asiento_id": "m-seq-salud-musica"
+          }
+        ]
+      }
     }
   ]
 }

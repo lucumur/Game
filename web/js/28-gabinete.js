@@ -958,7 +958,233 @@ function gabMesaReligionEl(sec){
   );
 }
 
-const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-2-canc","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h","gab-religion"]);
+function gabMesaMaisonEl(sec){
+  if(!sec||sec.id!=="gab-5"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const mk=(id,pos,preside=false,extra={})=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside,...extra}):null;
+
+  const irAMesa=targetId=>{
+    const node=document.getElementById(targetId);
+    if(!node)return;
+    node.scrollIntoView({behavior:"smooth",block:"start"});
+    node.classList.remove("gab-mesa-flash");
+    void node.offsetWidth;
+    node.classList.add("gab-mesa-flash");
+    setTimeout(()=>node.classList.remove("gab-mesa-flash"),1250);
+  };
+
+  const orgNodos=[
+    {id:"maison-religion",tit:"Religión",sub:"Limosnero · Confesor",ico:"✚"},
+    {id:"maison-recepcion",tit:"Recepción",sub:"6 cargos · Séquito",ico:"⚜"},
+    {id:"maison-caballeria",tit:"Caballería",sub:"6 cargos",ico:"🐎"},
+    {id:"maison-arquitectura",tit:"Arquitectura",sub:"9 cargos",ico:"🏛"},
+    {id:"maison-educacion",tit:"Educación",sub:"7 cargos",ico:"📜"},
+    {id:"maison-seguridad",tit:"Seguridad",sub:"Interior · Exterior",ico:"⚔"}
+  ];
+
+  const organigrama=el("div",{class:"gab-maison-org","aria-label":"Mini organigrama horizontal de la Maison du Roi"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Organigrama · Six Départements de la Maison du Roi (1722)"),
+      el("span",{class:"note"},"Pulsa una rama para saltar directamente a su mesa")
+    ),
+    el("div",{class:"gab-morg-wrap"},
+      el("div",{class:"gab-morg-root"},"⚜ Maison du Roi · Casa del Rey (1722)"),
+      el("div",{class:"gab-morg-stem","aria-hidden":"true"}),
+      el("div",{class:"gab-morg-row"},
+        ...orgNodos.map(n=>el("button",{
+          type:"button",
+          class:"gab-morg-node",
+          onclick:()=>irAMesa(n.id)
+        },
+          el("span",{class:"gab-morg-ico","aria-hidden":"true"},n.ico),
+          el("strong",{class:"gab-morg-tit"},n.tit),
+          el("span",{class:"gab-morg-sub"},n.sub)
+        ))
+      )
+    )
+  );
+
+  const mesaReligion=el("div",{id:"maison-religion",class:"gab-mesa-wrap gab-mesa-rel","aria-label":"Mesa 1 · Religión de la Maison du Roi (1722)"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Mesa 1 · Religión · Presidencia de la Maison Ecclésiastique (1722)"),
+      el("button",{type:"button",class:"btn sm",onclick:()=>setGabRama("religion")},"Abrir pestaña Religión →")
+    ),
+    el("div",{class:"gab-maison-rel-stage"},
+      mk("m-limosnero","izq",true),
+      el("div",{class:"gab-mesa-tapis gab-mesa-tapis-rel","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"✚"),
+          el("strong",{class:"gab-mesa-tit"},"Religión en la Corte"),
+          el("span",{class:"gab-mesa-sub"},"Limosnero y Confesor · 1722")
+        )
+      ),
+      mk("m-confesor","der",true)
+    )
+  );
+
+  const mesaRecepcion=el("div",{id:"maison-recepcion",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 2 · Recepción, Cámara y Ceremonial (1722)"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Mesa 2 · Recepción · Maestre, Chambelán, Ceremonias y Hôtel (1722)"),
+      el("span",{class:"note"},"6 grandes cargos en mesa · Hemiciclo del Séquito de la Corte debajo")
+    ),
+    el("div",{class:"gab-maison-6-stage"},
+      el("div",{class:"gab-ej-top"},
+        mk("m-gran-maestre","top-1",true),
+        mk("m-gran-chambelan","top-2",true)
+      ),
+      el("div",{class:"gab-ej-col-izq"},
+        mk("m-ceremonias","izq-1"),
+        mk("m-introductores","izq-2")
+      ),
+      el("div",{class:"gab-mesa-tapis gab-mesa-tapis-maison","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"⚜"),
+          el("strong",{class:"gab-mesa-tit"},"Mesa de Recepción"),
+          el("span",{class:"gab-mesa-sub"},"La Bouche, Cámara y Protocolo · 1722")
+        )
+      ),
+      el("div",{class:"gab-ej-col-der"},
+        mk("m-alojamientos","der-1"),
+        mk("m-gran-prevot","der-2")
+      )
+    )
+  );
+
+  const mesaCaballeria=el("div",{id:"maison-caballeria",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 3 · Caballerizas y Caza (1722)"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Mesa 3 · Caballería · Écuries et Vénerie du Roi (1722)"),
+      el("span",{class:"note"},"6 grandes oficios ecuestres y cinegéticos")
+    ),
+    el("div",{class:"gab-maison-6-stage"},
+      el("div",{class:"gab-ej-top"},
+        mk("m-gran-caballerizo","top-1",true),
+        mk("m-primer-caballerizo","top-2")
+      ),
+      el("div",{class:"gab-ej-col-izq"},
+        mk("m-gran-montero","izq-1"),
+        mk("m-capitan-cazas","izq-2")
+      ),
+      el("div",{class:"gab-mesa-tapis gab-mesa-tapis-maison","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"🐎"),
+          el("strong",{class:"gab-mesa-tit"},"Caballerizas y Caza"),
+          el("span",{class:"gab-mesa-sub"},"Écuries, Vénerie y Cetrería · 1722")
+        )
+      ),
+      el("div",{class:"gab-ej-col-der"},
+        mk("m-gran-halconero","der-1"),
+        mk("m-gran-lobero","der-2")
+      )
+    )
+  );
+
+  const mesaArquitectura=el("div",{id:"maison-arquitectura",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 4 · Arquitectura, Bâtiments y Versalles (1722)"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Mesa 4 · Arquitectura · Bâtiments du Roi y Gobierno de Versalles (1722)"),
+      el("span",{class:"note"},"9 cargos de obras reales, academias y custodia del dominio")
+    ),
+    el("div",{class:"gab-maison-cab-stage"},
+      mk("m-dir-edificios","cabecera",true),
+      el("div",{class:"gab-maison-col-izq"},
+        mk("m-primer-arquitecto","izq-1"),
+        mk("m-int-edificios","izq-2"),
+        mk("m-academias-manuf","izq-3"),
+        mk("m-gob-versalles","izq-4")
+      ),
+      el("div",{class:"gab-mesa-tapis gab-mesa-tapis-maison","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"🏛"),
+          el("strong",{class:"gab-mesa-tit"},"Edificios y Versalles"),
+          el("span",{class:"gab-mesa-sub"},"Bâtiments, Artes y Parque · 1722")
+        )
+      ),
+      el("div",{class:"gab-maison-col-der"},
+        mk("m-bailio-versalles","der-1"),
+        mk("m-conserje-palacio","der-2"),
+        mk("m-gob-aguas","der-3"),
+        mk("m-primer-jardinero","der-4")
+      )
+    )
+  );
+
+  const mesaEducacion=el("div",{id:"maison-educacion",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 5 · Educación del Rey e Hijos de Francia (1722)"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Mesa 5 · Educación · Minoría de Luis XV y Casa de la Infanta (1722)"),
+      el("span",{class:"note"},"7 asientos educativos y de tutela de la persona regia")
+    ),
+    el("div",{class:"gab-maison-cab-stage"},
+      mk("m-sup-educacion","cabecera",true),
+      el("div",{class:"gab-maison-col-izq"},
+        mk("m-gob-rey","izq-1"),
+        mk("m-subgob-rey","izq-2"),
+        mk("m-preceptor-rey","izq-3")
+      ),
+      el("div",{class:"gab-mesa-tapis gab-mesa-tapis-maison","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"📜"),
+          el("strong",{class:"gab-mesa-tit"},"Educación Real"),
+          el("span",{class:"gab-mesa-sub"},"Rey Niño e Infanta-Reina · 1722")
+        )
+      ),
+      el("div",{class:"gab-maison-col-der"},
+        mk("m-subpreceptor-lectores","der-1"),
+        mk("m-aya-hijos","der-2"),
+        mk("m-subayas-hijos","der-3")
+      )
+    )
+  );
+
+  const mesaSeguridad=el("div",{id:"maison-seguridad",class:"gab-mesa-wrap gab-mesa-seg","aria-label":"Mesa 6 · Seguridad y Casa Militar del Rey (1722)"},
+    el("div",{class:"gab-mesa-head"},
+      el("span",{class:"label"},"Mesa 6 · Seguridad · Maison Militaire du Roi (1722)"),
+      el("span",{class:"note"},"Mesa rectangular vertical: Guardia del Interior a la izquierda · Guardia del Exterior a la derecha")
+    ),
+    el("div",{class:"gab-seg-stage"},
+      el("div",{class:"gab-seg-col-izq"},
+        el("span",{class:"gab-seg-col-lbl interior"},"← Guardia del Interior"),
+        mk("m-cap-guardias-corps","izq-1",true),
+        mk("m-guardias-corps","izq-2"),
+        mk("m-cien-suizos","izq-3"),
+        mk("m-guardias-puerta","izq-4"),
+        mk("m-guardias-prevot","izq-5")
+      ),
+      el("div",{class:"gab-mesa-tapis gab-mesa-tapis-seg","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"⚔"),
+          el("strong",{class:"gab-mesa-tit"},"Maison Militaire"),
+          el("span",{class:"gab-mesa-sub"},"← Interior · Exterior →")
+        )
+      ),
+      el("div",{class:"gab-seg-col-der"},
+        el("span",{class:"gab-seg-col-lbl exterior"},"Guardia del Exterior →"),
+        mk("m-mando-exterior","der-1",true,{maxAv:4}),
+        mk("m-mosqueteros","der-2"),
+        mk("m-gendarmes","der-3"),
+        mk("m-caballos-ligeros","der-4"),
+        mk("m-granaderos-caballo","der-5"),
+        mk("m-guardias-francesas","der-6"),
+        mk("m-guardias-suizos","der-7")
+      )
+    )
+  );
+
+  return el("div",{class:"gab-mesa-block gab-mesa-maison-block"},
+    organigrama,
+    mesaReligion,
+    mesaRecepcion,
+    gabCongresoEl(sec.congreso),
+    mesaCaballeria,
+    mesaArquitectura,
+    mesaEducacion,
+    mesaSeguridad,
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
+  );
+}
+
+const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-2-canc","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h","gab-religion","gab-5"]);
 
 function gabMesaVisualEl(sec){
   return gabMesaConsejoEl(sec)
@@ -972,7 +1198,8 @@ function gabMesaVisualEl(sec){
     ||gabMesaParlamentoParisEl(sec)
     ||gabMesaParlamentosProvEl(sec)
     ||gabPoliciaParisEl(sec)
-    ||gabMesaReligionEl(sec);
+    ||gabMesaReligionEl(sec)
+    ||gabMesaMaisonEl(sec);
 }
 
 function cabeceraGabineteEl(gab,padre,conSubir=true){
