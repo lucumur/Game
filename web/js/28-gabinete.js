@@ -492,29 +492,29 @@ function gabMesaFinanzasEl(sec){
 }
 
 function gabMesaCancilleriaEl(sec){
-  if(!sec||sec.id!=="gab-1a"||!Array.isArray(sec.asientos))return null;
+  if(!sec||sec.id!=="gab-2-canc"||!Array.isArray(sec.asientos))return null;
   const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
-  const decano=byId["c1a-decano"]?gabSillaMesaEl(sec.id,byId["c1a-decano"],{pos:"izq",preside:true}):null;
-  const secSello=byId["c1a-sec-sello"]?gabSillaMesaEl(sec.id,byId["c1a-sec-sello"],{pos:"der"}):null;
-  const greffiers=byId["c1a-escribano"]?gabSillaMesaEl(sec.id,byId["c1a-escribano"],{pos:"base",maxAv:4}):null;
+  const secSello=byId["c1a-sec-sello"]?gabSillaMesaEl(sec.id,byId["c1a-sec-sello"],{pos:"izq"}):null;
+  const audienciers=byId["c1a-audienciers"]?gabSillaMesaEl(sec.id,byId["c1a-audienciers"],{pos:"der"}):null;
+  const controleurs=byId["c1a-controleurs"]?gabSillaMesaEl(sec.id,byId["c1a-controleurs"],{pos:"base"}):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-canc-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-canc","aria-label":"Mesa Contigua de Cancillería y Consejo de Estado (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-canc","aria-label":"Mesa del Sello de la Gran Cancillería (1722)"},
       el("div",{class:"gab-mesa-head"},
-        el("span",{class:"label"},"Conseil d'État privé & Grande Chancellerie · Mesa Contigua, 1722"),
+        el("span",{class:"label"},"Grande Chancellerie · Audience du Sceau, 1722"),
         el("span",{class:"note"},"Pulsa cualquier silla o sector del hemiciclo para abrir su ficha completa")
       ),
       el("div",{class:"gab-canc-stage"},
-        decano,
+        secSello,
         el("div",{class:"gab-mesa-tapis gab-mesa-tapis-canc","aria-hidden":"true"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚖"),
-            el("strong",{class:"gab-mesa-tit"},"Conseil d'État & Chancellerie"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Despacho Jurídico · 1722")
+            el("strong",{class:"gab-mesa-tit"},"Grande Chancellerie"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Audiencia del Sello · 1722")
           )
         ),
-        secSello,
-        greffiers
+        audienciers,
+        controleurs
       )
     ),
     sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
@@ -522,6 +522,45 @@ function gabMesaCancilleriaEl(sec){
       el("p",{},sec.importancia)
     ):null,
     gabCongresoEl(sec.congreso)
+  );
+}
+
+/* Consejo Privado o de las Partes (2.A): sillón vacío del Rey a la cabecera, el Guardasellos a su derecha,
+   consejeros sentados y maîtres des requêtes relatando de pie. Los asientos que no caben en la mesa ni en el
+   hemiciclo se muestran debajo como tarjetas. */
+function gabMesaConsejoPrivadoEl(sec){
+  if(!sec||sec.id!=="gab-1a"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const posDe={"cp-fauteuil-rey":"cabecera","cp-presidente":"izq-sup","c1a-decano":"der-sup","c1a-maitres-requetes":"izq-inf","c1a-escribano":"der-inf"};
+  const sillas=Object.entries(posDe).filter(([id])=>byId[id]).map(([id,pos])=>
+    gabSillaMesaEl(sec.id,byId[id],{pos,preside:id==="cp-presidente",maxAv:id==="c1a-escribano"?4:2}));
+  const enCongreso=new Set((sec.congreso?.sectores||[]).map(s=>s.asiento_id));
+  const resto=sec.asientos.filter(a=>!posDe[a.id]&&!enCongreso.has(a.id));
+  const grid=resto.length?el("div",{class:"gab-grid"},...resto.map(a=>tarjetaAsientoEl(sec,a))):null;
+
+  return el("div",{class:"gab-mesa-block gab-mesa-cp-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa del Consejo Privado o de las Partes (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Conseil des parties · Versalles, 1722"),
+        el("span",{class:"note"},"Pulsa cualquier asiento o sector del hemiciclo para abrir su ficha completa")
+      ),
+      el("div",{class:"gab-mesa-stage"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚖"),
+            el("strong",{class:"gab-mesa-tit"},"Conseil des parties"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Consejo Privado · 1722")
+          )
+        ),
+        ...sillas
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null,
+    gabCongresoEl(sec.congreso),
+    grid
   );
 }
 
@@ -919,11 +958,12 @@ function gabMesaReligionEl(sec){
   );
 }
 
-const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h","gab-religion"]);
+const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-2-canc","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h","gab-religion"]);
 
 function gabMesaVisualEl(sec){
   return gabMesaConsejoEl(sec)
     ||gabMesaRegenciaEl(sec)
+    ||gabMesaConsejoPrivadoEl(sec)
     ||gabMesaCancilleriaEl(sec)
     ||gabMesaFinanzasEl(sec)
     ||gabMesaExteriorEl(sec)
