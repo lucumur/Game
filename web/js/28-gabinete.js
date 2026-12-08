@@ -412,7 +412,7 @@ function gabEstamentoDeAsiento(a){
 function gabRegenciaComposicionEl(){
   const reg=GAB_BY_ID["gab-regencia"];
   if(!reg||!Array.isArray(reg.asientos)||!reg.asientos.length)return null;
-  const EST=[["sangre","Sangre real"],["clero","Cardenales"],["par","Duques y pares"],["mariscal","Mariscales"],["ministro","Ministros de Estado"]];
+  const EST=[["sangre","Sangre real"],["clero","Cardenales"],["par","Duques y pares"],["mariscal","Mariscales"],["ministro","Ministros y secretario"]];
   const grupos=[
     {k:"dentro",tit:"En sesión",as:reg.asientos.filter(a=>a.estado!=="exilio")},
     {k:"fuera",tit:"Apartados o desterrados",as:reg.asientos.filter(a=>a.estado==="exilio")}
@@ -436,7 +436,7 @@ function gabRegenciaComposicionEl(){
       el("span",{class:"gab-rel-ley"},...EST.map(([k,v])=>el("span",{class:"gab-rel-ley-it"},el("span",{class:"gab-comp-sw","data-est":k,"aria-hidden":"true"}),v)))
     ),
     ...grupos.filter(g=>g.as.length).map(fila),
-    el("p",{class:"note"},`Calculado sobre los ${total} asientos de la mesa 1.R. Los apartados por la querella de precedencia de febrero de 1722 figuran fuera. Faltan Rohan y Villeroy (pendiente).`)
+    el("p",{class:"note"},`Calculado sobre los ${total} asientos de la mesa 1.R. Fuera figuran los que se retiraron por la querella de precedencia de 1722 y Villeroy, arrestado en agosto. La Vrillière se cuenta como secretario del consejo.`)
   );
 }
 function openFichaMesa(gabId,reset=false){
@@ -723,9 +723,10 @@ function gabMesaRegenciaEl(sec){
   const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
 
   const cab=mk("cr-orleans","cabecera",true);
-  const izq=["cr-conde","cr-dubois","cr-saintsimon","cr-saintaignan"].map((id,i)=>mk(id,"izq-"+(i+1))).filter(Boolean);
-  const der=["cr-huxelles","cr-torcy","cr-villars","cr-tallard"].map((id,i)=>mk(id,"der-"+(i+1))).filter(Boolean);
-  const base=mk("cr-noailles","base");
+  const izq=["cr-conde","cr-dubois","cr-rohan","cr-saintsimon","cr-saintaignan"].map((id,i)=>mk(id,"izq-"+(i+1))).filter(Boolean);
+  const der=["cr-huxelles","cr-torcy","cr-villars","cr-tallard","cr-villeroy"].map((id,i)=>mk(id,"der-"+(i+1))).filter(Boolean);
+  const baseSillas=["cr-noailles","cr-lavrilliere"].map(id=>mk(id,"base-fila")).filter(Boolean);
+  const base=baseSillas.length?el("div",{class:"gab-mesa-base"},...baseSillas):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-reg-block"},
     el("div",{class:"gab-mesa-wrap gab-mesa-reg","data-piso":"parquet-versailles","aria-label":"Mesa del Consejo de Regencia (1722)"},
@@ -1316,9 +1317,9 @@ function gabMesaSecretariasEl(sec){
   const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-secs-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-secs","data-piso":"marqueterie-dore","aria-label":"Mesa de las Cinco Secretarías y Finanzas con el Regente (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-secs","data-piso":"marqueterie-dore","aria-label":"Mesa de las Secretarías de Estado y Finanzas con el Regente (1722)"},
       el("div",{class:"gab-mesa-head"},
-        el("span",{class:"label"},"Despacho Ejecutivo · Regente, Finanzas y Cuatro Secretarías de Estado (1722)"),
+        el("span",{class:"label"},"Despacho del Regente · Finanzas y cuatro Secretarías de Estado (1722)"),
         el("span",{class:"note"},"Pulsa cualquier silla para abrir su ficha o ir a su departamento")
       ),
       el("div",{class:"gab-secs-stage"},
@@ -1330,7 +1331,7 @@ function gabMesaSecretariasEl(sec){
         el("div",{class:"gab-mesa-tapis gab-mesa-tapis-secs"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚜"),
-            el("strong",{class:"gab-mesa-tit"},"Cinco Secretarías y Finanzas"),
+            el("strong",{class:"gab-mesa-tit"},"Secretarías y Finanzas"),
             sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Despacho Ejecutivo · 1722"),
             gabTapisImpEl(sec)
           )
@@ -1339,7 +1340,7 @@ function gabMesaSecretariasEl(sec){
           mk("c-sec-guerra","der-1"),
           mk("c-sec-marina","der-2")
         ),
-        mk("c-sec-maison","base")
+        el("div",{class:"gab-mesa-base"},mk("c-sec-maison","base-fila"),mk("c-sec-lavrilliere","base-fila"))
       )
     )
   );

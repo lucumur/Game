@@ -1168,3 +1168,5 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-ficha-tipo{display:inline-block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:0 6px;border-radius:999px;border:1px solid var(--line);color:var(--gilt)}
 .gab-ficha-tipo[data-tipo="mito"]{color:#f3bcc6;border-color:rgba(200,82,104,.72)}
 @media(max-width:640px){.gab-rel-row{grid-template-columns:70px 1fr}.gab-comp-row{grid-template-columns:1fr}}
+.gab-mesa-base{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+@media(min-width:960px){.gab-reg-stage>.gab-mesa-base,.gab-secs-stage>.gab-mesa-base{grid-area:base}}
