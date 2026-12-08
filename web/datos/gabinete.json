@@ -50,14 +50,20 @@
     {
       "id": "provincias",
       "nombre": "Provincias",
-      "subtitulo": "Gobiernos militares, Intendencias y cuerpos municipales en cadenas estrictamente separadas.",
-      "raiz_id": "gab-4"
+      "subtitulo": "Consejo de Despachos, Gobernadores militares, Intendentes de Generalidad y cuerpos municipales del Reino.",
+      "raiz_id": "gab-despachos"
     },
     {
       "id": "maison",
       "nombre": "Maison",
       "subtitulo": "Organigrama y 6 mesas de la Casa del Rey: Religión, Recepción, Caballería, Arquitectura, Educación y Seguridad.",
       "raiz_id": "gab-5"
+    },
+    {
+      "id": "comercio",
+      "nombre": "Comercio",
+      "subtitulo": "Consejo Real de Comercio, manufacturas, aranceles y navegación mercantil (1722).",
+      "raiz_id": "gab-comercio"
     }
   ],
   "gabinetes": [
@@ -755,14 +761,42 @@
       "rama": "consejos",
       "nivel": 1,
       "padre_id": null,
-      "nombre": "Secretarías de Estado, Finanzas y Consejos",
-      "nombre_fr": "Secrétariats d'État, Finances et Conseils du Roi",
-      "preside": "El Regente y los Secretarios de Estado",
-      "nota": "Despachos ejecutivos y consejos colegiados que ejecutan las decisiones del Conseil d'en haut.",
+      "nombre": "Mesa de las Cinco Secretarías y Finanzas",
+      "nombre_fr": "Secrétaires d'État et Contrôleur général · Despacho con el Regente",
+      "preside": "Regente del Reino (Felipe II de Orleans)",
+      "nota": "Despacho directo del Regente con el Interventor General de Finanzas y los cuatro Secretarios de Estado (Exteriores, Guerra, Marina y Casa del Rey).",
       "asientos": [
         {
-          "id": "c-controleur-general",
+          "id": "c-desp-regente",
           "num": 1,
+          "nombre": "Regente del Reino",
+          "nombre_fr": "Régent du Royaume",
+          "naturaleza": "comision",
+          "plazas": "1 asiento (presidencia del despacho)",
+          "resumen": "Coordina a los cinco grandes departamentos ejecutivos (Finanzas, Exteriores, Guerra, Marina y Casa del Rey).",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-regencia",
+          "enlace_mapa": null,
+          "titular_id": "p03",
+          "titular_nombre": "Felipe II de Orleans",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "nota": "Preside el despacho con los jefes de secretaría y finanzas",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "estado": "ejercicio",
+          "estado_txt": "Preside el despacho ejecutivo · 1722",
+          "oficio": "Recibe en audiencia particular y despacho continuo (travail avec le Régent) a los cuatro Secretarios de Estado y al Interventor General de Finanzas para expedir decretos, órdenes y despachos del Reino."
+        },
+        {
+          "id": "c-controleur-general",
+          "num": 2,
           "nombre": "Interventor General de Finanzas",
           "nombre_fr": "Contrôleur général des finances",
           "naturaleza": "comision",
@@ -788,7 +822,7 @@
         },
         {
           "id": "c-sec-exteriores",
-          "num": 2,
+          "num": 3,
           "nombre": "Secretario de Estado de Asuntos Exteriores",
           "nombre_fr": "Secrétaire d'État des Affaires étrangères",
           "naturaleza": "comision",
@@ -814,7 +848,7 @@
         },
         {
           "id": "c-sec-guerra",
-          "num": 3,
+          "num": 4,
           "nombre": "Secretario de Estado de la Guerra",
           "nombre_fr": "Secrétaire d'État de la Guerre",
           "naturaleza": "comision",
@@ -840,7 +874,7 @@
         },
         {
           "id": "c-sec-marina",
-          "num": 4,
+          "num": 5,
           "nombre": "Secretario de Estado de la Marina",
           "nombre_fr": "Secrétaire d'État de la Marine",
           "naturaleza": "comision",
@@ -866,7 +900,7 @@
         },
         {
           "id": "c-sec-maison",
-          "num": 5,
+          "num": 6,
           "nombre": "Secretario de Estado de la Casa del Rey",
           "nombre_fr": "Secrétaire d'État de la Maison du Roi",
           "naturaleza": "comision",
@@ -896,50 +930,9 @@
           ],
           "escalafon": null,
           "sello": "datos/sellos/secretaire_maison_du_roi.svg"
-        },
-        {
-          "id": "c-consejos-rey",
-          "num": 6,
-          "nombre": "Cuerpo de Consejos del Rey",
-          "nombre_fr": "Conseils du Roi",
-          "naturaleza": "colegiado",
-          "plazas": "7 consejos",
-          "resumen": "Órganos colegiados donde el Rey y el Regente deliberan sobre guerra, interior, finanzas, comercio, beneficios y casación.",
-          "subgabinete_id": "gab-1g",
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": null,
-          "titular_nombre": null,
-          "tipo_asiento": "colectivo",
-          "titulares": [],
-          "escalafon": "7 consejos colegiados del Rey (Regencia, En haut, Despachos, Finanzas, Comercio, Conciencia, Privado)"
-        },
-        {
-          "id": "c-policia-paris",
-          "num": 7,
-          "nombre": "Teniente General de Policía de París",
-          "nombre_fr": "Lieutenant général de police de Paris",
-          "naturaleza": "oficio_venal",
-          "plazas": "1 asiento (comisión clave)",
-          "resumen": "Despacha directamente con el Regente y la Casa del Rey sobre orden público, abastos, imprenta y vigilancia urbana en París.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-1h",
-          "enlace_mapa": null,
-          "titular_id": "p143",
-          "titular_nombre": "Marc-Pierre de Voyer de Paulmy, conde d'Argenson",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p143",
-              "nombre": "Marc-Pierre de Voyer de Paulmy, conde d'Argenson",
-              "nota": "Desde abril de 1722",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null
         }
-      ]
+      ],
+      "importancia": "Concentra el mando ejecutivo cotidiano de la Monarquía en junio de 1722: cuatro Secretarías de Estado y el Control General de Finanzas rinden cuentas directamente al Regente."
     },
     {
       "id": "gab-finanzas",
@@ -1907,342 +1900,6 @@
             }
           ],
           "escalafon": null
-        }
-      ]
-    },
-    {
-      "id": "gab-1g",
-      "codigo": "1.G",
-      "rama": "consejos",
-      "nivel": 2,
-      "padre_id": "gab-1-despachos",
-      "nombre": "Consejos del Rey",
-      "preside": "Rey de Francia / Regente del Reino (y Canciller en el Consejo Privado)",
-      "nota": "En teoría un solo Conseil du Roi, dividido en formaciones especializadas según la materia.",
-      "asientos": [
-        {
-          "id": "c1g-regencia",
-          "num": 1,
-          "nombre": "Consejo de Regencia",
-          "nombre_fr": "Conseil de Régence",
-          "naturaleza": "colegiado",
-          "plazas": "Órgano supremo de la minoría (1715–1723)",
-          "resumen": "Reúne príncipes de la sangre, pares y ministros; en 1722 su peso político real cede ante el Regente y Dubois.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-regencia",
-          "enlace_mapa": null,
-          "titular_id": "p03",
-          "titular_nombre": "Felipe II de Orleans",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p03",
-              "nombre": "Felipe II de Orleans",
-              "nota": "Regente de Francia (preside)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p12",
-              "nombre": "Luis Enrique de Borbón",
-              "nota": "Jefe del Consejo de Regencia",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p07",
-              "nombre": "Guillaume Dubois",
-              "nota": "Miembro y motor político",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p22",
-              "nombre": "Duque de Saint-Simon",
-              "nota": "Miembro del Consejo de Regencia",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p55",
-              "nombre": "Duque de Saint-Aignan",
-              "nota": "Miembro del Consejo de Regencia",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p23",
-              "nombre": "Mariscal de Villars",
-              "nota": "Apartado desde febrero de 1722",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p24",
-              "nombre": "Duque de Noailles",
-              "nota": "Apartado desde febrero de 1722; exiliado en mayo",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p159",
-              "nombre": "Mariscal d'Huxelles",
-              "nota": "Miembro del Consejo de Regencia (1718–1723)",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p160",
-              "nombre": "Mariscal de Tallard",
-              "nota": "Miembro desde 1717; apartado en 1722 por la querella de precedencia de Dubois",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p161",
-              "nombre": "Marqués de Torcy",
-              "nota": "Ministro de Estado en el Consejo de Regencia; desplazado de Exteriores y Postas en 1721",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null,
-          "sello": "datos/sellos/conseil_de_regence.svg"
-        },
-        {
-          "id": "c1g-en-haut",
-          "num": 2,
-          "nombre": "Consejo de Estado / Conseil d'en haut",
-          "nombre_fr": "Conseil d'en haut",
-          "naturaleza": "colegiado",
-          "plazas": "Ministres d'État convocados por el Rey/Regente",
-          "resumen": "Delibera en secreto sobre guerra, paz, alianzas y política exterior.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-exterior",
-          "enlace_mapa": null,
-          "titular_id": "p03",
-          "titular_nombre": "Felipe II de Orleans",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p03",
-              "nombre": "Felipe II de Orleans",
-              "nota": "Regente",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p07",
-              "nombre": "Guillaume Dubois",
-              "nota": "Ministro de Estado y Exteriores",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null,
-          "sello": "datos/sellos/conseil_d_en_haut.svg"
-        },
-        {
-          "id": "c1g-despachos",
-          "num": 3,
-          "nombre": "Consejo de Despachos",
-          "nombre_fr": "Conseil des dépêches",
-          "naturaleza": "colegiado",
-          "plazas": "Secretarios de Estado y altos consejeros",
-          "resumen": "Resuelve informes provinciales, conflictos municipales, clero y orden interior.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p03",
-          "titular_nombre": "Felipe II de Orleans",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p03",
-              "nombre": "Felipe II de Orleans",
-              "nota": "Preside",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p25",
-              "nombre": "Armenonville",
-              "nota": "Guardasellos",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p07",
-              "nombre": "Guillaume Dubois",
-              "nota": "Exteriores",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p27",
-              "nombre": "Claude Le Blanc",
-              "nota": "Guerra",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p142",
-              "nombre": "Fleuriau de Morville",
-              "nota": "Marina",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p28",
-              "nombre": "Maurepas",
-              "nota": "Casa del Rey",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p29",
-              "nombre": "La Vrillière",
-              "nota": "Secretario de Estado",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null,
-          "sello": "datos/sellos/conseil_des_depeches.svg"
-        },
-        {
-          "id": "c1g-finanzas",
-          "num": 4,
-          "nombre": "Consejo Real de Finanzas",
-          "nombre_fr": "Conseil royal des finances",
-          "naturaleza": "colegiado",
-          "plazas": "Jefe del Consejo, Contrôleur général e intendentes",
-          "resumen": "Fija la cuantía de la talla, aprueba arriendos generales y supervisa el presupuesto del reino.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-finanzas",
-          "enlace_mapa": null,
-          "titular_id": "p26",
-          "titular_nombre": "Charles Gaspard Dodun",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p26",
-              "nombre": "Charles Gaspard Dodun",
-              "nota": "Interventor General de Finanzas",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p12",
-              "nombre": "Luis Enrique de Borbón",
-              "nota": "Jefe del Consejo",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null,
-          "sello": "datos/sellos/conseil_royal_des_finances.svg"
-        },
-        {
-          "id": "c1g-comercio",
-          "num": 5,
-          "nombre": "Consejo Real de Comercio",
-          "nombre_fr": "Conseil royal de commerce",
-          "naturaleza": "colegiado",
-          "plazas": "Ministros, intendentes y diputados de plazas mercantiles",
-          "resumen": "Regula manufacturas, aranceles y navegación mercantil.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": null,
-          "enlace_mapa": null,
-          "titular_id": "p26",
-          "titular_nombre": "Charles Gaspard Dodun",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p26",
-              "nombre": "Charles Gaspard Dodun",
-              "nota": "Finanzas",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p142",
-              "nombre": "Fleuriau de Morville",
-              "nota": "Marina y Comercio",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null,
-          "sello": "datos/sellos/conseil_royal_de_commerce.svg"
-        },
-        {
-          "id": "c1g-conciencia",
-          "num": 6,
-          "nombre": "Consejo de Conciencia",
-          "nombre_fr": "Conseil de conscience",
-          "naturaleza": "colegiado",
-          "plazas": "Prelados y ministros designados",
-          "resumen": "Asesora sobre el nombramiento de obispos, abades y el conflicto de la bula Unigenitus.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-religion",
-          "enlace_mapa": {
-            "capa": "diocesis"
-          },
-          "titular_id": "p75",
-          "titular_nombre": "Cardenal de Bissy",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p75",
-              "nombre": "Cardenal de Bissy",
-              "nota": "Miembro del Consejo de Conciencia",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p08",
-              "nombre": "André-Hercule de Fleury",
-              "nota": "Consejo de Conciencia",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p32",
-              "nombre": "Cardenal de Rohan",
-              "nota": "Gran Limosnero",
-              "confianza": "probable",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null,
-          "sello": "datos/sellos/conseil_de_conscience.svg"
-        },
-        {
-          "id": "c1g-privado",
-          "num": 7,
-          "nombre": "Consejo Privado / de las Partes",
-          "nombre_fr": "Conseil privé / des parties",
-          "naturaleza": "colegiado",
-          "plazas": "Presidido por el Canciller + Consejeros de Estado",
-          "resumen": "Tribunal supremo de casación y dirimente de competencias entre cortes soberanas.",
-          "subgabinete_id": null,
-          "enlace_gabinete_id": "gab-1a",
-          "enlace_mapa": null,
-          "titular_id": "p25",
-          "titular_nombre": "Joseph Fleuriau d'Armenonville",
-          "tipo_asiento": "titular",
-          "titulares": [
-            {
-              "id": "p25",
-              "nombre": "Joseph Fleuriau d'Armenonville",
-              "nota": "Preside en ausencia del Canciller",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            }
-          ],
-          "escalafon": null,
-          "sello": "datos/sellos/conseil_prive.svg"
         }
       ]
     },
@@ -5560,6 +5217,217 @@
       ]
     },
     {
+      "id": "gab-despachos",
+      "codigo": "4.0",
+      "rama": "provincias",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Consejo de Despachos",
+      "nombre_fr": "Conseil des dépêches",
+      "preside": "Regente del Reino (Felipe II de Orleans)",
+      "nota": "Resuelve informes de intendentes y gobernadores provinciales, conflictos municipales, asuntos del clero y orden interior del Reino.",
+      "importancia": "Puente administrativo entre la corte de Versalles y las 30 generalidades y 32 gobiernos militares: aquí llegan las cartas y despachos de las provincias.",
+      "asientos": [
+        {
+          "id": "cd-orleans",
+          "num": 1,
+          "nombre": "Regente del Reino",
+          "nombre_fr": "Régent du Royaume",
+          "naturaleza": "comision",
+          "plazas": "1 presidencia",
+          "resumen": "Preside el Consejo de Despachos y decide la resolución ejecutiva de los expedientes provinciales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-regencia",
+          "enlace_mapa": null,
+          "titular_id": "p03",
+          "titular_nombre": "Felipe II de Orleans",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "nota": "Preside",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Preside el Consejo de Despachos",
+          "oficio": "Dirige las sesiones del Conseil des dépêches donde se despachan las cartas de gobernadores, intendentes, parlamentos provinciales y municipios."
+        },
+        {
+          "id": "cd-armenonville",
+          "num": 2,
+          "nombre": "Guardasellos de Francia",
+          "nombre_fr": "Garde des Sceaux de France",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Aporta el criterio jurídico y refrenda las resoluciones del Consejo de Despachos sobre tribunales y privilegios provinciales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-2-canc",
+          "enlace_mapa": null,
+          "titular_id": "p25",
+          "titular_nombre": "Armenonville",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p25",
+              "nombre": "Armenonville",
+              "nota": "Guardasellos",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Custodia del Sello en Despachos"
+        },
+        {
+          "id": "cd-dubois",
+          "num": 3,
+          "nombre": "Secretario de Estado de Asuntos Exteriores",
+          "nombre_fr": "Secrétaire d'État des Affaires étrangères",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Coordina las repercusiones diplomáticas y fronterizas en los despachos provinciales.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-exterior",
+          "enlace_mapa": null,
+          "titular_id": "p07",
+          "titular_nombre": "Guillaume Dubois",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "nota": "Exteriores",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Exteriores · Ministro de Estado"
+        },
+        {
+          "id": "cd-leblanc",
+          "num": 4,
+          "nombre": "Secretario de Estado de la Guerra",
+          "nombre_fr": "Secrétaire d'État de la Guerre",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Despacha los asuntos de sus provincias fronterizas, guarniciones, etapas y orden militar.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-3",
+          "enlace_mapa": null,
+          "titular_id": "p27",
+          "titular_nombre": "Claude Le Blanc",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p27",
+              "nombre": "Claude Le Blanc",
+              "nota": "Guerra",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Guerra y provincias fronterizas"
+        },
+        {
+          "id": "cd-morville",
+          "num": 5,
+          "nombre": "Secretario de Estado de la Marina",
+          "nombre_fr": "Secrétaire d'État de la Marine",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Informa sobre intendencias marítimas, costas, puertos y comercio colonial.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-3",
+          "enlace_mapa": null,
+          "titular_id": "p142",
+          "titular_nombre": "Fleuriau de Morville",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p142",
+              "nombre": "Fleuriau de Morville",
+              "nota": "Marina",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Marina, puertos y costas"
+        },
+        {
+          "id": "cd-maurepas",
+          "num": 6,
+          "nombre": "Secretario de Estado de la Casa del Rey",
+          "nombre_fr": "Secrétaire d'État de la Maison du Roi",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Lleva el departamento de París, Clero y la mayoría de las grandes provincias del interior ante el Consejo.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-5",
+          "enlace_mapa": null,
+          "titular_id": "p28",
+          "titular_nombre": "Maurepas",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p28",
+              "nombre": "Maurepas",
+              "nota": "Casa del Rey",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Departamento de provincias y Clero"
+        },
+        {
+          "id": "cd-lavrilliere",
+          "num": 7,
+          "nombre": "Secretario de Estado de la Casa del Rey (adjunto)",
+          "nombre_fr": "Secrétaire d'État",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Participa en el reparto de despachos provinciales, asuntos reformados (RPR) y provincias asignadas a su departamento.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-5",
+          "enlace_mapa": null,
+          "titular_id": "p29",
+          "titular_nombre": "La Vrillière",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p29",
+              "nombre": "La Vrillière",
+              "nota": "Secretario de Estado",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_des_depeches.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Secretario de Estado de provincias"
+        }
+      ]
+    },
+    {
       "id": "gab-4",
       "codigo": "4",
       "rama": "provincias",
@@ -7304,6 +7172,60 @@
           }
         ]
       }
+    },
+    {
+      "id": "gab-comercio",
+      "codigo": "6",
+      "rama": "comercio",
+      "nivel": 1,
+      "padre_id": null,
+      "nombre": "Consejo Real de Comercio",
+      "nombre_fr": "Conseil royal de commerce",
+      "preside": "Interventor General de Finanzas y Secretario de Estado de la Marina",
+      "nota": "Órgano colegiado superior que regula manufacturas, aranceles, navegación mercantil y relaciones con las plazas comerciales del Reino.",
+      "importancia": "Restablecido y reordenado tras la crisis del sistema de Law, coordina a ministros, intendentes de comercio y diputados de las grandes plazas mercantiles.",
+      "asientos": [
+        {
+          "id": "com-conseil",
+          "num": 1,
+          "nombre": "Consejo Real de Comercio",
+          "nombre_fr": "Conseil royal de commerce",
+          "naturaleza": "colegiado",
+          "plazas": "Ministros, intendentes y diputados de plazas mercantiles",
+          "resumen": "Regula manufacturas, aranceles, navegación mercantil y fomento del comercio interior y marítimo.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-finanzas",
+          "enlace_mapa": null,
+          "titular_id": "p26",
+          "titular_nombre": "Charles Gaspard Dodun",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p26",
+              "nombre": "Charles Gaspard Dodun",
+              "nota": "Finanzas",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            },
+            {
+              "id": "p142",
+              "nombre": "Fleuriau de Morville",
+              "nota": "Marina y Comercio",
+              "confianza": "probable",
+              "fuente": "Base de personajes / Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_royal_de_commerce.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Manufacturas, aranceles y navegación",
+          "oficio": "Delibera sobre reglamentos de manufacturas, ferias, aduanas, compañías mercantiles y consultas elevadas por los Intendentes de Comercio.",
+          "poderes": [
+            "Dictar reglamentos sobre producción manufacturera, ferias y tasas portuarias",
+            "Coordinar a los Intendentes de Comercio con los diputados de París, Lyon, Marsella, Burdeos, Nantes y Ruán"
+          ]
+        }
+      ]
     }
   ]
 }

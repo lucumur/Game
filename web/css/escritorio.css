@@ -1071,4 +1071,26 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
   .gab-seg-stage>.gab-mesa-tapis-seg{order:0;grid-area:tapis;align-self:stretch;min-height:360px;border-radius:16px;padding:16px 12px}
 }
 
+/* Secretarías (Mesa de Gobierno), Consejo de Despachos (Provincias) y Comercio */
+.gab-mesa-secs{background:radial-gradient(ellipse at 50% 45%,rgba(28,68,128,.24),rgba(11,21,42,.92) 72%),var(--paper)}
+.gab-mesa-tapis-secs{background:radial-gradient(ellipse at 50% 40%,#1e3a66,#10213d 72%,#091326)}
+.gab-secs-stage,.gab-secs-col-izq,.gab-secs-col-der,.gab-com-stage{display:grid;gap:10px}
+@media(min-width:960px){
+  .gab-secs-stage{grid-template-columns:minmax(275px,1.2fr) minmax(205px,.9fr) minmax(275px,1.2fr);grid-template-areas:"cabecera cabecera cabecera" "izq tapis der" "base base base";gap:14px 16px;align-items:stretch}
+  .gab-secs-stage>.gab-silla[data-pos="cabecera"]{grid-area:cabecera;justify-self:center;width:100%;max-width:520px}
+  .gab-secs-col-izq{grid-area:izq;gap:12px;align-content:stretch}
+  .gab-secs-col-der{grid-area:der;gap:12px;align-content:stretch}
+  .gab-secs-stage>.gab-mesa-tapis-secs{order:0;grid-area:tapis;align-self:stretch;min-height:220px;border-radius:999px / 48px;padding:14px}
+  .gab-secs-stage>.gab-silla[data-pos="base"]{grid-area:base;justify-self:center;width:100%;max-width:520px}
+  .gab-maison-cab-stage>.gab-mesa-tapis-prov{order:0;grid-area:tapis;align-self:stretch;min-height:260px;border-radius:999px / 54px;padding:14px}
+}
+.gab-mesa-prov{background:radial-gradient(ellipse at 50% 45%,rgba(54,116,86,.22),rgba(11,21,42,.92) 72%),var(--paper)}
+.gab-mesa-tapis-prov{background:radial-gradient(ellipse at 50% 40%,#1f4d3a,#112d22 72%,#091913)}
+.gab-mesa-com{background:radial-gradient(ellipse at 50% 45%,rgba(34,112,126,.24),rgba(11,21,42,.92) 72%),var(--paper)}
+.gab-mesa-tapis-com{background:radial-gradient(ellipse at 50% 40%,#1a4d5c,#0e2d38 72%,#081920)}
+.gab-com-stage{justify-items:center}
+.gab-com-stage>.gab-silla[data-pos="cabecera"]{width:100%;max-width:620px}
+.gab-com-stage>.gab-mesa-tapis-com{width:100%;max-width:560px;min-height:145px;border-radius:999px / 48px;padding:16px}
+
+
 

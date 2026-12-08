@@ -1184,11 +1184,118 @@ function gabMesaMaisonEl(sec){
   );
 }
 
-const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-2-canc","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h","gab-religion","gab-5"]);
+function gabMesaSecretariasEl(sec){
+  if(!sec||sec.id!=="gab-1-despachos"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
+
+  return el("div",{class:"gab-mesa-block gab-mesa-secs-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-secs","aria-label":"Mesa de las Cinco Secretarías y Finanzas con el Regente (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Despacho Ejecutivo · Regente, Finanzas y Cuatro Secretarías de Estado (1722)"),
+        el("span",{class:"note"},"Pulsa cualquier silla para abrir su ficha o ir a su departamento")
+      ),
+      el("div",{class:"gab-secs-stage"},
+        mk("c-desp-regente","cabecera",true),
+        el("div",{class:"gab-secs-col-izq"},
+          mk("c-controleur-general","izq-1"),
+          mk("c-sec-exteriores","izq-2")
+        ),
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-secs","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚜"),
+            el("strong",{class:"gab-mesa-tit"},"Cinco Secretarías y Finanzas"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Despacho Ejecutivo · 1722")
+          )
+        ),
+        el("div",{class:"gab-secs-col-der"},
+          mk("c-sec-guerra","der-1"),
+          mk("c-sec-marina","der-2")
+        ),
+        mk("c-sec-maison","base")
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
+  );
+}
+
+function gabMesaDespachosEl(sec){
+  if(!sec||sec.id!=="gab-despachos"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
+
+  return el("div",{class:"gab-mesa-block gab-mesa-prov-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-prov","aria-label":"Mesa del Consejo de Despachos (Conseil des dépêches, 1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Conseil des dépêches · Despacho de Provincias y Reino Interior (1722)"),
+        el("span",{class:"note"},"Pulsa cualquier silla para abrir su ficha completa")
+      ),
+      el("div",{class:"gab-maison-cab-stage"},
+        mk("cd-orleans","cabecera",true),
+        el("div",{class:"gab-maison-col-izq"},
+          mk("cd-armenonville","izq-1"),
+          mk("cd-dubois","izq-2"),
+          mk("cd-leblanc","izq-3")
+        ),
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-prov","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"📜"),
+            el("strong",{class:"gab-mesa-tit"},"Consejo de Despachos"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Provincias y Reino · 1722")
+          )
+        ),
+        el("div",{class:"gab-maison-col-der"},
+          mk("cd-morville","der-1"),
+          mk("cd-maurepas","der-2"),
+          mk("cd-lavrilliere","der-3")
+        )
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
+  );
+}
+
+function gabMesaComercioEl(sec){
+  if(!sec||sec.id!=="gab-comercio"||!Array.isArray(sec.asientos))return null;
+  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
+  const consejo=byId["com-conseil"]?gabSillaMesaEl(sec.id,byId["com-conseil"],{pos:"cabecera",preside:true}):null;
+
+  return el("div",{class:"gab-mesa-block gab-mesa-com-block"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-com","aria-label":"Mesa del Consejo Real de Comercio (1722)"},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Conseil royal de commerce · Manufacturas, Aranceles y Navegación (1722)"),
+        el("span",{class:"note"},"Sección inicial · pulsa para abrir la ficha completa del Consejo")
+      ),
+      el("div",{class:"gab-com-stage"},
+        consejo,
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-com","aria-hidden":"true"},
+          el("div",{class:"gab-mesa-tapis-in"},
+            el("span",{class:"gab-mesa-lis"},"⚓"),
+            el("strong",{class:"gab-mesa-tit"},"Consejo Real de Comercio"),
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Comercio del Reino · 1722")
+          )
+        )
+      )
+    ),
+    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
+      el("span",{class:"label"},"Importancia en 1722"),
+      el("p",{},sec.importancia)
+    ):null
+  );
+}
+
+const GAB_MESA_IDS=new Set(["gab-1","gab-regencia","gab-1a","gab-1-despachos","gab-2-canc","gab-finanzas","gab-exterior","gab-3","gab-2","gab-2a","gab-2b","gab-1h","gab-religion","gab-despachos","gab-5","gab-comercio"]);
 
 function gabMesaVisualEl(sec){
   return gabMesaConsejoEl(sec)
     ||gabMesaRegenciaEl(sec)
+    ||gabMesaSecretariasEl(sec)
     ||gabMesaConsejoPrivadoEl(sec)
     ||gabMesaCancilleriaEl(sec)
     ||gabMesaFinanzasEl(sec)
@@ -1199,7 +1306,9 @@ function gabMesaVisualEl(sec){
     ||gabMesaParlamentosProvEl(sec)
     ||gabPoliciaParisEl(sec)
     ||gabMesaReligionEl(sec)
-    ||gabMesaMaisonEl(sec);
+    ||gabMesaDespachosEl(sec)
+    ||gabMesaMaisonEl(sec)
+    ||gabMesaComercioEl(sec);
 }
 
 function cabeceraGabineteEl(gab,padre,conSubir=true){
