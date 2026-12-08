@@ -778,8 +778,8 @@
         "pendientes": [
           "Fecha exacta del nombramiento de Dubois como primer ministro: 22 o 23 de agosto de 1722.",
           "Ritmo de reuniones del Consejo de Regencia en 1722.",
-          "Consejo de Regencia: faltan el cardenal de Rohan (entra en feb. 1722) y el mariscal de Villeroy (arrestado el 13/8/1722).",
-          "Composición del Consejo de Arriba restablecido en febrero de 1723."
+          "Composición del Consejo de Arriba restablecido en febrero de 1723.",
+          "Consejo de Regencia: presencia del conde de Toulouse en 1722."
         ],
         "fuentes": [
           "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (1970)",
@@ -806,13 +806,13 @@
           "id": "cr-orleans",
           "num": 1,
           "nombre": "Regente de Francia",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Régent du royaume",
           "naturaleza": "colegiado",
           "estado": "fin_prox",
           "estado_txt": "Preside · Cesa 16/02/1723",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Preside el Conseil de Régence en nombre del Rey menor y retiene la decisión real frente a las facciones.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Preside el Consejo de Regencia y le somete los asuntos mayores en nombre del Rey menor. Desde 1718 decide lo esencial con Dubois antes de la sesión (interpretación, Saint-Simon).",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
@@ -841,18 +841,18 @@
           "id": "cr-conde",
           "num": 2,
           "nombre": "Jefe del Consejo de Regencia",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Chef du Conseil de Régence",
           "naturaleza": "colegiado",
           "estado": "ejercicio",
-          "estado_txt": "Primer Príncipe de la Sangre",
+          "estado_txt": "Jefe del Consejo · Superint. de la educación",
           "plazas": "1 de 10 consejeros de Regencia",
-          "resumen": "Ejerce la jefatura honorífica del Consejo de Regencia tras la educación regia y disputa la precedencia política.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "resumen": "Jefe del Consejo de Regencia y superintendente de la educación del Rey; príncipe de la sangre de la rama Condé y rival de los Orleans.",
+          "oficio": "Jefe del Consejo de Regencia desde 1715, primer asiento tras el Regente. Desde agosto de 1718, tras la caída del duque de Maine, es también superintendente de la educación del Rey.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento de rango de un príncipe de la sangre mayor de edad; en la práctica no revocable. Se extingue con la Regencia.",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -876,18 +876,18 @@
           "id": "cr-dubois",
           "num": 3,
           "nombre": "Cardenal y Ministro de Estado",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Cardinal, ministre d'État",
           "naturaleza": "colegiado",
           "estado": "ejercicio",
           "estado_txt": "Motor político · Precedencia",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Su exigencia de precedencia como cardenal frente a duques y mariscales provoca la retirada de las facciones militares en 1722.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Cardenal desde julio de 1721. Entra en el Consejo de Regencia en febrero de 1722 y, como cardenal, reclama preceder a duques, pares y mariscales.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -911,18 +911,18 @@
           "id": "cr-saintsimon",
           "num": 4,
           "nombre": "Par y Consejero de Regencia",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Duc et pair",
           "naturaleza": "colegiado",
           "estado": "ejercicio",
           "estado_txt": "Embajador recién regresado",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Par de Francia defensor de la alta aristocracia; en 1722 regresa de su embajada extraordinaria en Madrid.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Duque y par, consejero de Regencia desde 1715 y defensor de la dignidad ducal frente a legitimados y cardenales. Vuelve en 1722 de su embajada extraordinaria en Madrid (matrimonios españoles).",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -946,18 +946,18 @@
           "id": "cr-saintaignan",
           "num": 5,
           "nombre": "Par y Consejero de Regencia",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Duc et pair",
           "naturaleza": "colegiado",
           "estado": "ejercicio",
           "estado_txt": "Ex embajador en Madrid",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Duque y par leal al equilibrio de corte; interviene en cuestiones protocolarias y diplomáticas.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Duque y par, embajador en Madrid al inicio de la Regencia; consejero de Regencia.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -981,18 +981,18 @@
           "id": "cr-huxelles",
           "num": 6,
           "nombre": "Mariscal de Francia",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Maréchal de France",
           "naturaleza": "colegiado",
           "estado": "ejercicio",
           "estado_txt": "Consejero (1718–1723)",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Veterano militar y antiguo presidente del Consejo de Exteriores durante la Polisinodia.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Mariscal de Francia. Presidió el Consejo de Asuntos Exteriores de la polisinodia (1715–1718) antes de pasar al Consejo de Regencia.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -1016,18 +1016,18 @@
           "id": "cr-torcy",
           "num": 7,
           "nombre": "Ministro de Estado",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Ministre d'État",
           "naturaleza": "colegiado",
           "estado": "ejercicio",
           "estado_txt": "Desplazado de Postas (1721)",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Antiguo secretario de Exteriores de Luis XIV; conserva rango de ministro aunque apartado del poder efectivo por Dubois.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Último secretario de Estado de Exteriores de Luis XIV (1696–1715). En la Regencia conserva asiento de ministro y la superintendencia de Postas hasta 1721, cuando Dubois se la quita.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -1051,18 +1051,18 @@
           "id": "cr-villars",
           "num": 8,
           "nombre": "Mariscal de Francia",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Maréchal de France",
           "naturaleza": "colegiado",
           "estado": "exilio",
           "estado_txt": "Apartado desde feb. 1722",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Mariscal vencedor de Denain; apartado de las deliberaciones desde febrero de 1722 por rechazar la precedencia de Dubois.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Mariscal de Francia, vencedor de Denain (1712). Abandona el consejo el 22/02/1722 en protesta por la precedencia de los cardenales.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -1074,9 +1074,9 @@
             {
               "id": "p23",
               "nombre": "Mariscal de Villars",
-              "nota": "Apartado desde febrero de 1722",
+              "nota": "Abandona el consejo el 22/02/1722 en protesta por la precedencia de los cardenales",
               "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
+              "fuente": "Base de personajes (p23)"
             }
           ],
           "escalafon": null,
@@ -1086,18 +1086,18 @@
           "id": "cr-tallard",
           "num": 9,
           "nombre": "Mariscal de Francia",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Maréchal de France",
           "naturaleza": "colegiado",
           "estado": "exilio",
           "estado_txt": "Apartado · Querella Dubois",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Mariscal y antiguo embajador; se retira junto a los pares y mariscales por el conflicto de precedencia de 1722.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Mariscal de Francia y antiguo embajador en Londres. Se retira en 1722 por la querella de precedencia de los cardenales.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -1121,18 +1121,18 @@
           "id": "cr-noailles",
           "num": 10,
           "nombre": "Par y Ex Presidente de Finanzas",
-          "nombre_fr": "Conseil de Régence",
+          "nombre_fr": "Duc et pair",
           "naturaleza": "colegiado",
           "estado": "exilio",
           "estado_txt": "Exiliado en mayo de 1722",
           "plazas": "1 de 10 consejeros de Regencia",
           "resumen": "Antiguo jefe del Consejo de Finanzas; apartado en febrero y desterrado en mayo de 1722 por su oposición abierta a Dubois.",
-          "oficio": "Vocal con asiento y voto deliberativo en el Conseil de Régence (1715–1723), órgano supremo formal durante la minoría de Luis XV.",
+          "oficio": "Duque y par. Presidió el Consejo de Finanzas de la polisinodia (1715–1718). Apartado en febrero de 1722 por su oposición a Dubois y desterrado en mayo.",
           "poderes": [
             "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
             "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
           ],
-          "relevo": "Cuerpo extraordinario vigente hasta la mayoría del Rey (16/02/1723); en 1722 su peso político se ve desplazado por las reuniones privadas del Regente y Dubois.",
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
           "siguientes_candidatos": [],
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
@@ -1151,6 +1151,148 @@
           ],
           "escalafon": null,
           "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-rohan",
+          "num": 11,
+          "nombre": "Cardenal y Gran Limosnero",
+          "nombre_fr": "Cardinal de Rohan, grand aumônier de France",
+          "naturaleza": "colegiado",
+          "estado": "ejercicio",
+          "estado_txt": "Entra con Dubois · feb. 1722",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Cardenal y Gran Limosnero de Francia; su entrada junto a Dubois en febrero de 1722 da a los cardenales la precedencia y provoca la retirada de varios consejeros.",
+          "oficio": "Príncipe-obispo de Estrasburgo y cardenal (1712). Entra en el Consejo de Regencia en febrero de 1722 al mismo tiempo que Dubois.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p32",
+          "titular_nombre": "Armand Gaston de Rohan",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p32",
+              "nombre": "Armand Gaston de Rohan",
+              "nota": "Entra en el Consejo de Regencia en febrero de 1722",
+              "confianza": "probable",
+              "fuente": "Saint-Simon, Mémoires; por verificar fecha exacta"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-villeroy",
+          "num": 12,
+          "nombre": "Mariscal y Gobernador del Rey",
+          "nombre_fr": "Maréchal de France, gouverneur du Roi",
+          "naturaleza": "colegiado",
+          "estado": "exilio",
+          "estado_txt": "Arrestado 13/08/1722 · Lyon",
+          "plazas": "1 de 10 consejeros de Regencia",
+          "resumen": "Gobernador del Rey niño y consejero de Regencia; arrestado en Versalles en agosto de 1722 y desterrado a Lyon tras enfrentarse al Regente.",
+          "oficio": "Mariscal de Francia, compañero de juventud de Luis XIV y gobernador de Luis XV por su testamento. Consejero de Regencia hasta su arresto.",
+          "poderes": [
+            "Asistir y votar en las sesiones plenarias del Conseil de Régence sobre asuntos mayores del Reino",
+            "Refrendar o debatir edictos, guerras y tratados sometidos por el Regente"
+          ],
+          "relevo": "Asiento por designación del Regente, sin oficio ni patente: se pierde dejando de ser convocado. El cuerpo entero se extingue con la mayoría del Rey (16/02/1723).",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p09",
+          "titular_nombre": "François de Neufville",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p09",
+              "nombre": "François de Neufville",
+              "nota": "Arrestado y desterrado a Lyon el 10–13/08/1722",
+              "confianza": "confirmado",
+              "fuente": "Base de personajes (p09)"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        },
+        {
+          "id": "cr-lavrilliere",
+          "num": 13,
+          "nombre": "Secretario del Consejo de Regencia",
+          "nombre_fr": "Secrétaire d'État, secrétaire du Conseil de Régence",
+          "naturaleza": "comision",
+          "estado": "ejercicio",
+          "estado_txt": "Lleva el registro del consejo",
+          "plazas": "1 secretario",
+          "resumen": "Secretario de Estado que redacta y custodia las deliberaciones del Consejo de Regencia.",
+          "oficio": "Secretario de Estado desde 1700 (asuntos de la religión reformada y provincias de su departamento); en la Regencia actúa como secretario del consejo.",
+          "poderes": [
+            "Redactar y custodiar el registro de las deliberaciones",
+            "Expedir las decisiones del consejo a los departamentos"
+          ],
+          "relevo": "Comisión revocable; ligada a su cargo de secretario de Estado.",
+          "siguientes_candidatos": [],
+          "subgabinete_id": null,
+          "enlace_gabinete_id": null,
+          "enlace_mapa": null,
+          "titular_id": "p29",
+          "titular_nombre": "Louis Phélypeaux (La Vrillière)",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p29",
+              "nombre": "Louis Phélypeaux (La Vrillière)",
+              "nota": "Secretario del Consejo de Regencia",
+              "confianza": "probable",
+              "fuente": "Por verificar en el Almanach royal 1722"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/conseil_de_regence.svg"
+        }
+      ],
+      "hitos": [
+        {
+          "fecha": "2 sept. 1715",
+          "titulo": "Nace el Consejo de Regencia",
+          "detalle": "El Parlamento anula el testamento de Luis XIV y da a Orleans la regencia plena."
+        },
+        {
+          "fecha": "26 ago. 1718",
+          "titulo": "Caída de los legitimados",
+          "detalle": "Lit de justice: Maine pierde la educación del Rey, que pasa a Monsieur le Duc."
+        },
+        {
+          "fecha": "24 sept. 1718",
+          "titulo": "Fin de la polisinodia",
+          "detalle": "Se suprimen los consejos particulares, salvo el de Marina; vuelven los secretarios de Estado."
+        },
+        {
+          "fecha": "Feb. 1722",
+          "titulo": "Entran los cardenales",
+          "detalle": "Dubois y Rohan toman asiento con precedencia; Villars abandona el consejo el 22/02 y otros le siguen."
+        },
+        {
+          "fecha": "28 feb. 1722",
+          "titulo": "Destierro del Canciller",
+          "detalle": "D'Aguesseau a Fresnes; Armenonville recibe los sellos."
+        },
+        {
+          "fecha": "13 ago. 1722",
+          "titulo": "Arresto de Villeroy",
+          "detalle": "El gobernador del Rey es desterrado a Lyon."
+        },
+        {
+          "fecha": "16 feb. 1723",
+          "titulo": "Fin de la Regencia",
+          "detalle": "Mayoría del Rey; vuelve el Consejo de Estado."
         }
       ]
     },
@@ -1160,10 +1302,10 @@
       "rama": "consejos",
       "nivel": 1,
       "padre_id": null,
-      "nombre": "Mesa de las Cinco Secretarías y Finanzas",
-      "nombre_fr": "Secrétaires d'État et Contrôleur général · Despacho con el Regente",
+      "nombre": "Mesa de las Secretarías de Estado y Finanzas",
+      "nombre_fr": "Travail du Régent · secrétaires d'État et contrôleur général",
       "preside": "Regente del Reino (Felipe II de Orleans)",
-      "nota": "Despacho directo del Regente con el Interventor General de Finanzas y los cuatro Secretarios de Estado (Exteriores, Guerra, Marina y Casa del Rey).",
+      "nota": "Despacho ejecutivo del Regente con el Interventor General y los cuatro secretarios de Estado. Licencia creativa: se pinta como mesa, pero cada ministro despachaba a solas con su legajo.",
       "asientos": [
         {
           "id": "c-desp-regente",
@@ -1190,7 +1332,7 @@
           ],
           "escalafon": null,
           "estado": "ejercicio",
-          "estado_txt": "Preside el despacho ejecutivo · 1722",
+          "estado_txt": "Recibe a cada ministro por separado",
           "oficio": "Recibe en audiencia particular y despacho continuo (travail avec le Régent) a los cuatro Secretarios de Estado y al Interventor General de Finanzas para expedir decretos, órdenes y despachos del Reino."
         },
         {
@@ -1217,7 +1359,9 @@
             }
           ],
           "escalafon": null,
-          "sello": "datos/sellos/controleur_general_finances.svg"
+          "sello": "datos/sellos/controleur_general_finances.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Desde abr. 1722"
         },
         {
           "id": "c-sec-exteriores",
@@ -1243,7 +1387,9 @@
             }
           ],
           "escalafon": null,
-          "sello": "datos/sellos/secretaire_affaires_etrangeres.svg"
+          "sello": "datos/sellos/secretaire_affaires_etrangeres.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Desde sept. 1718 · Primer ministro ago. 1722"
         },
         {
           "id": "c-sec-guerra",
@@ -1269,7 +1415,9 @@
             }
           ],
           "escalafon": null,
-          "sello": "datos/sellos/secretaire_de_la_guerre.svg"
+          "sello": "datos/sellos/secretaire_de_la_guerre.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Desde sept. 1718 · cae en jul. 1723"
         },
         {
           "id": "c-sec-marina",
@@ -1289,13 +1437,15 @@
             {
               "id": "p142",
               "nombre": "Charles-Jean-Baptiste Fleuriau de Morville",
-              "nota": "Desde marzo de 1722",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
+              "nota": "Secretario de Estado de Marina desde el 28/02/1722 (sucede a su padre, Armenonville). El Consejo de Marina, presidido por el conde de Toulouse, sigue llevando los asuntos navales hasta la mayoría del Rey (1723).",
+              "confianza": "probable",
+              "fuente": "Lista de secretarios de Marina; Dubois, carta del 23/03/1723 sobre el fin del Consejo de Marina"
             }
           ],
           "escalafon": null,
-          "sello": "datos/sellos/secretaire_de_la_marine.svg"
+          "sello": "datos/sellos/secretaire_de_la_marine.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Desde 28/02/1722 · Consejo de Marina hasta 1723"
         },
         {
           "id": "c-sec-maison",
@@ -1315,23 +1465,80 @@
             {
               "id": "p28",
               "nombre": "Jean-Frédéric Phélypeaux (Maurepas)",
-              "nota": "Secretario de Estado de la Casa del Rey",
-              "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
-            },
-            {
-              "id": "p29",
-              "nombre": "Louis Phélypeaux (La Vrillière)",
-              "nota": "Secretario de Estado (asuntos generales y RPR)",
-              "confianza": "confirmado",
+              "nota": "Supervivencia del cargo en 1715 (con 14 años); ejerce desde 1718",
+              "confianza": "probable",
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
           "escalafon": null,
-          "sello": "datos/sellos/secretaire_maison_du_roi.svg"
+          "sello": "datos/sellos/secretaire_maison_du_roi.svg",
+          "estado": "ejercicio",
+          "estado_txt": "En ejercicio desde 1718"
+        },
+        {
+          "id": "c-sec-lavrilliere",
+          "num": 7,
+          "nombre": "Secretario de Estado (religión reformada y provincias)",
+          "nombre_fr": "Secrétaire d'État (affaires de la R.P.R.)",
+          "naturaleza": "comision",
+          "plazas": "1 asiento",
+          "resumen": "Cuarta secretaría de Estado: asuntos de los protestantes (la «religión pretendida reformada») y correspondencia con las provincias de su departamento.",
+          "subgabinete_id": null,
+          "enlace_gabinete_id": "gab-4",
+          "enlace_mapa": null,
+          "titular_id": "p29",
+          "titular_nombre": "Louis Phélypeaux (La Vrillière)",
+          "tipo_asiento": "titular",
+          "titulares": [
+            {
+              "id": "p29",
+              "nombre": "Louis Phélypeaux (La Vrillière)",
+              "nota": "Secretario de Estado desde 1700; separado aquí de la Casa del Rey, que es otra secretaría",
+              "confianza": "probable",
+              "fuente": "Base de personajes (p29)"
+            }
+          ],
+          "escalafon": null,
+          "sello": "datos/sellos/secretaire_de_la_guerre.svg",
+          "estado": "ejercicio",
+          "estado_txt": "Desde 1700 · secretario del Consejo de Regencia",
+          "oficio": "Secretaría de Estado sin departamento ministerial propio, heredada en la familia Phélypeaux: asuntos de la RPR y un reparto de provincias.",
+          "poderes": [
+            "Expedir órdenes y correspondencia para las provincias de su departamento",
+            "Asuntos de los protestantes (nuevos conversos, bienes de religionarios)"
+          ],
+          "relevo": "Oficio de secretario de Estado: se compra con agrément del Rey y puede transmitirse por supervivencia.",
+          "siguientes_candidatos": []
         }
       ],
-      "importancia": "Concentra el mando ejecutivo cotidiano de la Monarquía en junio de 1722: cuatro Secretarías de Estado y el Control General de Finanzas rinden cuentas directamente al Regente."
+      "importancia": "Concentra el mando ejecutivo cotidiano de la Monarquía en junio de 1722: cuatro Secretarías de Estado y el Control General de Finanzas rinden cuentas directamente al Regente.",
+      "hitos": [
+        {
+          "fecha": "24 sept. 1718",
+          "titulo": "Vuelven los secretarios",
+          "detalle": "Fin de la polisinodia: Dubois a Exteriores, Le Blanc a Guerra."
+        },
+        {
+          "fecha": "28 feb. 1722",
+          "titulo": "Morville, Marina",
+          "detalle": "Sucede a Armenonville, que pasa a guardasellos."
+        },
+        {
+          "fecha": "Abr. 1722",
+          "titulo": "Dodun, Interventor General",
+          "detalle": "Sustituye a Le Peletier de La Houssaye."
+        },
+        {
+          "fecha": "1 jul. 1723",
+          "titulo": "Caída de Le Blanc",
+          "detalle": "Destituido de la Guerra."
+        },
+        {
+          "fecha": "16 ago. 1723",
+          "titulo": "Relevo tras Dubois",
+          "detalle": "Morville pasa a Exteriores y Maurepas a Marina."
+        }
+      ]
     },
     {
       "id": "gab-finanzas",
@@ -5799,8 +6006,8 @@
         {
           "id": "cd-lavrilliere",
           "num": 7,
-          "nombre": "Secretario de Estado de la Casa del Rey (adjunto)",
-          "nombre_fr": "Secrétaire d'État",
+          "nombre": "Secretario de Estado (religión reformada y provincias)",
+          "nombre_fr": "Secrétaire d'État (affaires de la R.P.R.)",
           "naturaleza": "comision",
           "plazas": "1 asiento",
           "resumen": "Participa en el reparto de despachos provinciales, asuntos reformados (RPR) y provincias asignadas a su departamento.",
