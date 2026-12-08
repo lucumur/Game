@@ -1432,8 +1432,8 @@ function gabMesaVisualEl(sec){
 function cabeceraGabineteEl(gab,padre,conSubir=true){
   const counts=contarDescendientes(gab.id);
   const subCount=(gab.asientos||[]).filter(a=>a.subgabinete_id).length;
-  const boxAttrs={class:"gab-head-box gab-banner"};
-  if(gab.banner)boxAttrs.style=`background-image:linear-gradient(180deg,rgba(11,21,42,.72),rgba(11,21,42,.92)),url('${gab.banner}')`;
+  const boxAttrs={class:"gab-head-box gab-banner"+(gab.banner?" con-img":"")};
+  if(gab.banner)boxAttrs.style=`background-image:linear-gradient(90deg,rgba(11,21,42,.88) 0%,rgba(11,21,42,.66) 46%,rgba(11,21,42,.18) 100%),url('${gab.banner}')`;
   return el("div",boxAttrs,
     el("div",{class:"gab-head-top"},
       el("div",{class:"gab-head-tags"},

@@ -788,7 +788,8 @@
           "Jean-Christian Petitfils, Le Régent",
           "Saint-Simon, Mémoires; Mathieu Marais, Journal"
         ]
-      }
+      },
+      "banner": "datos/banners/mesa-gobierno-supremo.jpg"
     },
     {
       "id": "gab-regencia",
@@ -1294,7 +1295,8 @@
           "titulo": "Fin de la Regencia",
           "detalle": "Mayoría del Rey; vuelve el Consejo de Estado."
         }
-      ]
+      ],
+      "banner": "datos/banners/consejo-regencia.jpg"
     },
     {
       "id": "gab-1-despachos",
@@ -1538,7 +1540,8 @@
           "titulo": "Relevo tras Dubois",
           "detalle": "Morville pasa a Exteriores y Maurepas a Marina."
         }
-      ]
+      ],
+      "banner": "datos/banners/despacho-secretarias.jpg"
     },
     {
       "id": "gab-finanzas",
