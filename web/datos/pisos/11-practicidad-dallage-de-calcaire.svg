@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" fill="#9c9588" />
+  <g stroke="#857e72" stroke-width="1.5">
+    <rect x="1" y="1" width="118" height="58" fill="#d9d2c5" />
+    <rect x="121" y="1" width="118" height="58" fill="#cfc7b8" />
+    <rect x="1" y="61" width="58" height="58" fill="#cfc7b8" />
+    <rect x="61" y="61" width="118" height="58" fill="#ded7ca" />
+    <rect x="181" y="61" width="58" height="58" fill="#d4ccbe" />
+    <rect x="1" y="121" width="118" height="58" fill="#d4ccbe" />
+    <rect x="121" y="121" width="118" height="58" fill="#dbd4c7" />
+    <rect x="1" y="181" width="58" height="58" fill="#dbd4c7" />
+    <rect x="61" y="181" width="118" height="58" fill="#ccc4b5" />
+    <rect x="181" y="181" width="58" height="58" fill="#d9d2c5" />
+  </g>
+  <g fill="#a8a092" opacity="0.35">
+    <circle cx="42" cy="28" r="1.4" />
+    <circle cx="165" cy="36" r="1.8" />
+    <circle cx="110" cy="88" r="1.5" />
+    <circle cx="78" cy="148" r="1.6" />
+    <circle cx="195" cy="152" r="1.2" />
+    <circle cx="132" cy="212" r="1.7" />
+  </g>
+</svg>

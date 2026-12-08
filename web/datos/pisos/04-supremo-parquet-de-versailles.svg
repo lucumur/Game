@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <clipPath id="clip-interior-versailles">
+      <rect x="28" y="28" width="184" height="184" />
+    </clipPath>
+    <pattern id="veta-ambar" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 0,12 Q 24,10 48,13 M 0,34 Q 24,37 48,33" fill="none" stroke="#855320" stroke-width="0.7" opacity="0.3" />
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="#b87b35" />
+  <g stroke="#543311" stroke-width="1.8" stroke-linejoin="round">
+    <polygon points="0,0 240,0 212,28 28,28" fill="#c68941" />
+    <polygon points="240,0 240,240 212,212 212,28" fill="#ab6f2b" />
+    <polygon points="240,240 0,240 28,212 212,212" fill="#c68941" />
+    <polygon points="0,240 0,0 28,28 28,212" fill="#ab6f2b" />
+  </g>
+  <g clip-path="url(#clip-interior-versailles)">
+    <g transform="translate(120,120) rotate(45) scale(0.92)">
+      <g fill="#cf934a" stroke="#543311" stroke-width="1.6">
+        <rect x="-120" y="-120" width="240" height="240" fill="#cf934a" />
+        <rect x="-108" y="-108" width="46" height="46" fill="#d99f57" />
+        <rect x="-48" y="-48" width="46" height="46" fill="#d99f57" />
+        <rect x="12" y="12" width="46" height="46" fill="#d99f57" />
+        <rect x="72" y="72" width="46" height="46" fill="#d99f57" />
+        <rect x="12" y="-108" width="46" height="46" fill="#c2833b" />
+        <rect x="-108" y="12" width="46" height="46" fill="#c2833b" />
+        <rect x="-48" y="72" width="46" height="46" fill="#c2833b" />
+        <rect x="72" y="-48" width="46" height="46" fill="#c2833b" />
+      </g>
+      <g stroke="#543311" stroke-width="1.7">
+        <rect x="-130" y="-62" width="260" height="14" fill="#bd7f38" />
+        <rect x="-130" y="-2" width="260" height="14" fill="#bd7f38" />
+        <rect x="-130" y="58" width="260" height="14" fill="#bd7f38" />
+        <rect x="-62" y="-130" width="14" height="260" fill="#c98c44" />
+        <rect x="-2" y="-130" width="14" height="260" fill="#c98c44" />
+        <rect x="58" y="-130" width="14" height="260" fill="#c98c44" />
+        <rect x="-62" y="-62" width="14" height="14" fill="#bd7f38" />
+        <rect x="58" y="-62" width="14" height="14" fill="#bd7f38" />
+        <rect x="-2" y="-2" width="14" height="14" fill="#bd7f38" />
+        <rect x="-62" y="58" width="14" height="14" fill="#bd7f38" />
+        <rect x="58" y="58" width="14" height="14" fill="#bd7f38" />
+      </g>
+    </g>
+  </g>
+  <rect x="28" y="28" width="184" height="184" fill="none" stroke="#543311" stroke-width="2" />
+  <rect width="240" height="240" fill="url(#veta-ambar)" />
+</svg>

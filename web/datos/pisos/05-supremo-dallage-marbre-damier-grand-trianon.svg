@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <g id="vetas-blancas" stroke="#c8c6bf" stroke-width="0.9" fill="none" opacity="0.65">
+      <path d="M -25,-10 Q -5,-15 15,-4 T 35,12" />
+      <path d="M -20,18 Q 2,10 24,22" />
+    </g>
+    <g id="vetas-negras" stroke="#52565c" stroke-width="0.9" fill="none" opacity="0.55">
+      <path d="M -28,-5 Q -4,4 22,-12" />
+      <path d="M -15,20 Q 8,14 28,25" />
+    </g>
+  </defs>
+  <rect width="240" height="240" fill="#8b8b88" />
+  <g fill="#f2efe9" stroke="#7c7b77" stroke-width="1">
+    <polygon points="120,0 180,60 120,120 60,60" />
+    <polygon points="120,120 180,180 120,240 60,180" />
+    <polygon points="0,0 60,60 0,120" />
+    <polygon points="0,120 60,180 0,240" />
+    <polygon points="240,0 240,120 180,60" />
+    <polygon points="240,120 240,240 180,180" />
+  </g>
+  <g fill="#232528" stroke="#7c7b77" stroke-width="1">
+    <polygon points="60,60 120,120 60,180 0,120" />
+    <polygon points="180,60 240,120 180,180 120,120" />
+    <polygon points="0,0 120,0 60,60" />
+    <polygon points="120,0 240,0 180,60" />
+    <polygon points="60,180 120,240 0,240" />
+    <polygon points="180,180 240,240 120,240" />
+  </g>
+  <use href="#vetas-blancas" transform="translate(120,60)" />
+  <use href="#vetas-blancas" transform="translate(120,180)" />
+  <use href="#vetas-negras" transform="translate(60,120)" />
+  <use href="#vetas-negras" transform="translate(180,120)" />
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <pattern id="tomettes-hex" width="48" height="80" patternUnits="userSpaceOnUse">
+      <rect width="48" height="80" fill="#8f6b56" />
+      <polygon points="24,21.5 46.5,33 46.5,47 24,58.5 1.5,47 1.5,33" fill="#b85437" stroke="#853a24" stroke-width="0.9" />
+      <polygon points="24,-18.5 46.5,-7 46.5,7 24,18.5 1.5,7 1.5,-7" fill="#c76444" stroke="#853a24" stroke-width="0.9" />
+      <polygon points="24,61.5 46.5,73 46.5,87 24,98.5 1.5,87 1.5,73" fill="#c76444" stroke="#853a24" stroke-width="0.9" />
+      <polygon points="0,1.5 22.5,13 22.5,27 0,38.5 -22.5,27 -22.5,13" fill="#cf724e" stroke="#853a24" stroke-width="0.9" />
+      <polygon points="48,1.5 70.5,13 70.5,27 48,38.5 25.5,27 25.5,13" fill="#cf724e" stroke="#853a24" stroke-width="0.9" />
+      <polygon points="0,41.5 22.5,53 22.5,67 0,78.5 -22.5,67 -22.5,53" fill="#a8492e" stroke="#853a24" stroke-width="0.9" />
+      <polygon points="48,41.5 70.5,53 70.5,67 48,78.5 25.5,67 25.5,53" fill="#a8492e" stroke="#853a24" stroke-width="0.9" />
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="url(#tomettes-hex)" />
+</svg>

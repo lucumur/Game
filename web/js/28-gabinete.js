@@ -264,6 +264,14 @@ function gabSillaMesaEl(secId,a,opts={}){
   );
 }
 
+function gabTapisImpEl(sec){
+  if(!sec||!sec.importancia)return null;
+  return el("div",{class:"gab-tapis-imp"},
+    el("span",{class:"gab-tapis-imp-lbl"},"Importancia en 1722"),
+    el("p",{},sec.importancia)
+  );
+}
+
 function gabMesaConsejoEl(sec){
   if(!sec||sec.id!=="gab-1"||!Array.isArray(sec.asientos)||sec.asientos.length<5)return null;
   const posDe={
@@ -282,7 +290,7 @@ function gabMesaConsejoEl(sec){
   }).sort((x,y)=>(ordenPos[x.pos]??9)-(ordenPos[y.pos]??9)).map(x=>x.node);
 
   return el("div",{class:"gab-mesa-block"},
-    el("div",{class:"gab-mesa-wrap","aria-label":"Mesa de Gobierno Supremo: el Rey en sus consejos (1722)"},
+    el("div",{class:"gab-mesa-wrap","data-piso":"parquet-versailles","aria-label":"Mesa de Gobierno Supremo: el Rey en sus consejos (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Cúspide de la soberanía · Versalles, 1722"),
         el("span",{class:"note"},"Pulsa un asiento para su ficha, o el tapete para la ficha de la mesa")
@@ -296,16 +304,13 @@ function gabMesaConsejoEl(sec){
             el("strong",{class:"gab-mesa-tit"},"El Rey en sus consejos"),
             el("span",{class:"gab-mesa-sub"},sec.nombre_fr||"Le Roi en ses conseils"),
             sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):null,
+            gabTapisImpEl(sec),
             el("span",{class:"gab-mesa-sub gab-mesa-abrir"},"▸ Ficha de la mesa")
           )
         ),
         ...sillas
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     gabConsejosHubEl(sec),
     gabRelevosEl(sec.relevos),
     gabRegenciaComposicionEl()
@@ -621,7 +626,7 @@ function gabMesaFinanzasEl(sec){
   const base=[mk("cf-conseil-finanzas","base-0"),mk("cf-tesoro","base-1"),mk("cf-int-comercio","base-2"),mk("cf-commis","base-3")].filter(Boolean);
 
   return el("div",{class:"gab-mesa-block gab-mesa-fin-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-fin","aria-label":"Mesa de Finanzas (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-fin","data-piso":"chantilly","aria-label":"Mesa de Finanzas (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Contrôle général des finances · Versalles y París, 1722"),
         el("span",{class:"note"},"Pulsa cualquier silla o bloque del hemiciclo para abrir su ficha completa")
@@ -629,21 +634,18 @@ function gabMesaFinanzasEl(sec){
       el("div",{class:"gab-fin-stage"},
         cab,
         el("div",{class:"gab-fin-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-fin","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-fin"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚖"),
             el("strong",{class:"gab-mesa-tit"},"Mesa de Finanzas"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Contrôle général · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Contrôle général · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-fin-col-der"},...der),
         el("div",{class:"gab-fin-base"},...base)
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     gabCongresoEl(sec.congreso)
   );
 }
@@ -656,28 +658,25 @@ function gabMesaCancilleriaEl(sec){
   const controleurs=byId["c1a-controleurs"]?gabSillaMesaEl(sec.id,byId["c1a-controleurs"],{pos:"base"}):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-canc-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-canc","aria-label":"Mesa del Sello de la Gran Cancillería (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-canc","data-piso":"damero-marmol","aria-label":"Mesa del Sello de la Gran Cancillería (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Grande Chancellerie · Audience du Sceau, 1722"),
         el("span",{class:"note"},"Pulsa cualquier silla o sector del hemiciclo para abrir su ficha completa")
       ),
       el("div",{class:"gab-canc-stage"},
         secSello,
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-canc","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-canc"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚖"),
             el("strong",{class:"gab-mesa-tit"},"Grande Chancellerie"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Audiencia del Sello · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Audiencia del Sello · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         audienciers,
         controleurs
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     gabCongresoEl(sec.congreso)
   );
 }
@@ -696,26 +695,23 @@ function gabMesaConsejoPrivadoEl(sec){
   const grid=resto.length?el("div",{class:"gab-grid"},...resto.map(a=>tarjetaAsientoEl(sec,a))):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-cp-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa del Consejo Privado o de las Partes (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","data-piso":"damero-marmol","aria-label":"Mesa del Consejo Privado o de las Partes (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Conseil des parties · Versalles, 1722"),
         el("span",{class:"note"},"Pulsa cualquier asiento o sector del hemiciclo para abrir su ficha completa")
       ),
       el("div",{class:"gab-mesa-stage"},
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚖"),
             el("strong",{class:"gab-mesa-tit"},"Conseil des parties"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Consejo Privado · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Consejo Privado · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         ...sillas
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     gabCongresoEl(sec.congreso),
     grid
   );
@@ -732,7 +728,7 @@ function gabMesaRegenciaEl(sec){
   const base=mk("cr-noailles","base");
 
   return el("div",{class:"gab-mesa-block gab-mesa-reg-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-reg","aria-label":"Mesa del Consejo de Regencia (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-reg","data-piso":"parquet-versailles","aria-label":"Mesa del Consejo de Regencia (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Conseil de Régence · Versalles y Tullerías, 1722"),
         el("span",{class:"note"},"Pulsa cualquier consejero para abrir su ficha completa")
@@ -740,21 +736,18 @@ function gabMesaRegenciaEl(sec){
       el("div",{class:"gab-reg-stage"},
         cab,
         el("div",{class:"gab-reg-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-reg","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-reg"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚜"),
             el("strong",{class:"gab-mesa-tit"},"Conseil de Régence"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Consejo de Regencia · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Consejo de Regencia · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-reg-col-der"},...der),
         base
       )
-    ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
+    )
   );
 }
 
@@ -769,7 +762,7 @@ function gabMesaExteriorEl(sec){
   const base=mk("ce-agentes","base");
 
   return el("div",{class:"gab-mesa-block gab-mesa-ext-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-ext","aria-label":"Mesa de Exteriores (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-ext","data-piso":"marqueterie-dore","aria-label":"Mesa de Exteriores (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Secrétairerie d'État des Affaires étrangères · 1722"),
         el("span",{class:"note"},"Pulsa cualquier puesto o sector diplomático para abrir su ficha completa")
@@ -777,21 +770,18 @@ function gabMesaExteriorEl(sec){
       el("div",{class:"gab-ext-stage"},
         cab,
         el("div",{class:"gab-ext-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-ext","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-ext"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚜"),
             el("strong",{class:"gab-mesa-tit"},"Affaires étrangères"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Diplomacia · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Diplomacia · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-ext-col-der"},...der),
         base
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     gabCongresoEl(sec.congreso)
   );
 }
@@ -808,7 +798,7 @@ function gabMesaEjercitoEl(sec){
     .map(id=>byId[id]).filter(Boolean).map(a=>tarjetaAsientoEl(sec,a));
 
   return el("div",{class:"gab-mesa-block gab-mesa-ej-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-ej","aria-label":"Mesa Principal del Alto Mando de Ejército y Marina (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-ej","data-piso":"calcaire","aria-label":"Mesa Principal del Alto Mando de Ejército y Marina (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Alto Mando de Armas y Marina · Versalles, 1722"),
         el("span",{class:"note"},"Pulsa cualquier silla o sector de los hemiciclos para abrir su ficha completa")
@@ -816,20 +806,17 @@ function gabMesaEjercitoEl(sec){
       el("div",{class:"gab-ej-stage"},
         el("div",{class:"gab-ej-top"},...top),
         el("div",{class:"gab-ej-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-ej","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-ej"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚔"),
             el("strong",{class:"gab-mesa-tit"},"Armées & Marine"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Mando Militar · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Mando Militar · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-ej-col-der"},...der)
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     gabCongresoEl(sec.congreso),
     gabCongresoEl(sec.congreso_2),
     extras.length?el("div",{class:"gab-ej-extras"},
@@ -849,7 +836,7 @@ function gabMesaJusticiaEl(sec){
   const der=[mk("j-aides-monnaies","der-1"),mk("j-chatelet-ordinaria","der-2")].filter(Boolean);
 
   return el("div",{class:"gab-mesa-block gab-mesa-jus-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa de la Cúspide Judicial del Reino (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","data-piso":"damero-marmol","aria-label":"Mesa de la Cúspide Judicial del Reino (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Cours souveraines & Justice du Royaume · 1722"),
         el("span",{class:"note"},"Pulsa cualquier corte o tribunal para abrir su ficha completa")
@@ -857,20 +844,17 @@ function gabMesaJusticiaEl(sec){
       el("div",{class:"gab-ej-stage"},
         el("div",{class:"gab-ej-top"},...top),
         el("div",{class:"gab-ej-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚖"),
             el("strong",{class:"gab-mesa-tit"},"Cúspide Judicial"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Justicia del Reino · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Justicia del Reino · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-ej-col-der"},...der)
       )
-    ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
+    )
   );
 }
 
@@ -887,7 +871,7 @@ function gabMesaParlamentoParisEl(sec){
   const salones=salIds.map(id=>byId[id]).filter(Boolean);
 
   return el("div",{class:"gab-mesa-block gab-mesa-parl-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa Directiva del Parlamento de París (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","data-piso":"damero-marmol","aria-label":"Mesa Directiva del Parlamento de París (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Parlement de Paris · Mesa Directiva, Palais de la Cité (1722)"),
         el("span",{class:"note"},"Pulsa cualquier silla o sala del Palacio para abrir su ficha completa")
@@ -895,21 +879,18 @@ function gabMesaParlamentoParisEl(sec){
       el("div",{class:"gab-parl-stage"},
         cab,
         izq,
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚖"),
             el("strong",{class:"gab-mesa-tit"},"Parlement de Paris"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Palais de la Cité · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Palais de la Cité · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         der,
         base
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     salones.length?el("div",{class:"gab-salones-wrap","aria-label":"Plano arquitectónico de las Salas del Parlamento de París"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Plano Arquitectónico · Salas del Palais de la Cité"),
@@ -941,39 +922,33 @@ function gabMesaParlamentosProvEl(sec){
   const der=sec.asientos.slice(half).map((a,i)=>gabSillaMesaEl(sec.id,a,{pos:"der-"+(i+1)}));
 
   return el("div",{class:"gab-mesa-block gab-mesa-prov-parl-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-jus","aria-label":"Mesa de los 14 Parlamentos Provinciales y Consejos Soberanos (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-jus","data-piso":"damero-marmol","aria-label":"Mesa de los 14 Parlamentos Provinciales y Consejos Soberanos (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Parlements provinciaux & Conseils souverains · 14 Cortes (1722)"),
         el("span",{class:"note"},"Pulsa cualquier parlamento para abrir la ficha de su corte y Primer Presidente")
       ),
       el("div",{class:"gab-prov-parl-stage"},
         el("div",{class:"gab-prov-parl-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-jus"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚖"),
             el("strong",{class:"gab-mesa-tit"},"14 Cortes Soberanas"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Parlamentos Provinciales · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Parlamentos Provinciales · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-prov-parl-col-der"},...der)
       )
-    ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
+    )
   );
 }
 
 function gabPoliciaParisEl(sec){
   if(!sec||sec.id!=="gab-1h"||!sec.congreso)return null;
-  return el("div",{class:"gab-mesa-block gab-mesa-pol-block"},
-    gabCongresoEl(sec.congreso),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
-  );
+  const cong=gabCongresoEl(sec.congreso);
+  const imp=gabTapisImpEl(sec);
+  if(cong&&imp)cong.append(imp);
+  return el("div",{class:"gab-mesa-block gab-mesa-pol-block"},cong);
 }
 
 function gabMapaDiocesisPanelEl(){
@@ -1071,7 +1046,7 @@ function gabMesaReligionEl(sec){
   const oraDer=[mk("rel-maestre-oratorio","der-1"),mk("rel-capellanes-oratorio","der-2")].filter(Boolean);
 
   return el("div",{class:"gab-mesa-block gab-mesa-rel-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-rel","aria-label":"Consejo de Conciencia y Cabecera de la Maison Ecclésiastique (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-rel","data-piso":"chapelle-royale","aria-label":"Consejo de Conciencia y Cabecera de la Maison Ecclésiastique (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Conseil de conscience & Presidencia de la Maison Ecclésiastique · 1722"),
         el("span",{class:"note"},"Pulsa cualquier silla o bloque para abrir su ficha completa")
@@ -1079,17 +1054,18 @@ function gabMesaReligionEl(sec){
       el("div",{class:"gab-rel-cab-stage"},
         conciencia,
         granLim,
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-rel","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-rel"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"✚"),
             el("strong",{class:"gab-mesa-tit"},"Maison Ecclésiastique"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Iglesia de Francia · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Iglesia de Francia · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         confesor
       )
     ),
-    el("div",{class:"gab-mesa-wrap gab-mesa-rel","aria-label":"Mesa del Oratorio y Limosneros del Rey (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-rel","data-piso":"chapelle-royale","aria-label":"Mesa del Oratorio y Limosneros del Rey (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Mesa del Oratorio y Limosneros · Servicio Litúrgico del Rey"),
         el("span",{class:"note"},"9 Limosneros (Primer Limosnero + 8 por cuartel), Maestre y Capellanes del Oratorio")
@@ -1106,10 +1082,6 @@ function gabMesaReligionEl(sec){
         el("div",{class:"gab-rel-col-der"},...oraDer)
       )
     ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null,
     gabCongresoEl(sec.congreso),
     gabMapaDiocesisPanelEl()
   );
@@ -1158,10 +1130,11 @@ function gabMesaMaisonEl(sec){
           el("span",{class:"gab-morg-sub"},n.sub)
         ))
       )
-    )
+    ),
+    gabTapisImpEl(sec)
   );
 
-  const mesaReligion=el("div",{id:"maison-religion",class:"gab-mesa-wrap gab-mesa-rel","aria-label":"Mesa 1 · Religión de la Maison du Roi (1722)"},
+  const mesaReligion=el("div",{id:"maison-religion",class:"gab-mesa-wrap gab-mesa-rel","data-piso":"chapelle-royale","aria-label":"Mesa 1 · Religión de la Maison du Roi (1722)"},
     el("div",{class:"gab-mesa-head"},
       el("span",{class:"label"},"Mesa 1 · Religión · Presidencia de la Maison Ecclésiastique (1722)"),
       el("button",{type:"button",class:"btn sm",onclick:()=>setGabRama("religion")},"Abrir pestaña Religión →")
@@ -1179,7 +1152,7 @@ function gabMesaMaisonEl(sec){
     )
   );
 
-  const mesaRecepcion=el("div",{id:"maison-recepcion",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 2 · Recepción, Cámara y Ceremonial (1722)"},
+  const mesaRecepcion=el("div",{id:"maison-recepcion",class:"gab-mesa-wrap gab-mesa-maison","data-piso":"parquet-versailles","aria-label":"Mesa 2 · Recepción, Cámara y Ceremonial (1722)"},
     el("div",{class:"gab-mesa-head"},
       el("span",{class:"label"},"Mesa 2 · Recepción · Maestre, Chambelán, Ceremonias y Hôtel (1722)"),
       el("span",{class:"note"},"6 grandes cargos en mesa · Hemiciclo del Séquito de la Corte debajo")
@@ -1207,7 +1180,7 @@ function gabMesaMaisonEl(sec){
     )
   );
 
-  const mesaCaballeria=el("div",{id:"maison-caballeria",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 3 · Caballerizas y Caza (1722)"},
+  const mesaCaballeria=el("div",{id:"maison-caballeria",class:"gab-mesa-wrap gab-mesa-maison","data-piso":"gres","aria-label":"Mesa 3 · Caballerizas y Caza (1722)"},
     el("div",{class:"gab-mesa-head"},
       el("span",{class:"label"},"Mesa 3 · Caballería · Écuries et Vénerie du Roi (1722)"),
       el("span",{class:"note"},"6 grandes oficios ecuestres y cinegéticos")
@@ -1235,7 +1208,7 @@ function gabMesaMaisonEl(sec){
     )
   );
 
-  const mesaArquitectura=el("div",{id:"maison-arquitectura",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 4 · Arquitectura, Bâtiments y Versalles (1722)"},
+  const mesaArquitectura=el("div",{id:"maison-arquitectura",class:"gab-mesa-wrap gab-mesa-maison","data-piso":"faience-lisieux","aria-label":"Mesa 4 · Arquitectura, Bâtiments y Versalles (1722)"},
     el("div",{class:"gab-mesa-head"},
       el("span",{class:"label"},"Mesa 4 · Arquitectura · Bâtiments du Roi y Gobierno de Versalles (1722)"),
       el("span",{class:"note"},"9 cargos de obras reales, academias y custodia del dominio")
@@ -1264,7 +1237,7 @@ function gabMesaMaisonEl(sec){
     )
   );
 
-  const mesaEducacion=el("div",{id:"maison-educacion",class:"gab-mesa-wrap gab-mesa-maison","aria-label":"Mesa 5 · Educación del Rey e Hijos de Francia (1722)"},
+  const mesaEducacion=el("div",{id:"maison-educacion",class:"gab-mesa-wrap gab-mesa-maison","data-piso":"espiga","aria-label":"Mesa 5 · Educación del Rey e Hijos de Francia (1722)"},
     el("div",{class:"gab-mesa-head"},
       el("span",{class:"label"},"Mesa 5 · Educación · Minoría de Luis XV y Casa de la Infanta (1722)"),
       el("span",{class:"note"},"7 asientos educativos y de tutela de la persona regia")
@@ -1291,7 +1264,7 @@ function gabMesaMaisonEl(sec){
     )
   );
 
-  const mesaSeguridad=el("div",{id:"maison-seguridad",class:"gab-mesa-wrap gab-mesa-seg","aria-label":"Mesa 6 · Seguridad y Casa Militar del Rey (1722)"},
+  const mesaSeguridad=el("div",{id:"maison-seguridad",class:"gab-mesa-wrap gab-mesa-seg","data-piso":"calcaire","aria-label":"Mesa 6 · Seguridad y Casa Militar del Rey (1722)"},
     el("div",{class:"gab-mesa-head"},
       el("span",{class:"label"},"Mesa 6 · Seguridad · Maison Militaire du Roi (1722)"),
       el("span",{class:"note"},"Mesa rectangular vertical: Guardia del Interior a la izquierda · Guardia del Exterior a la derecha")
@@ -1333,11 +1306,7 @@ function gabMesaMaisonEl(sec){
     mesaCaballeria,
     mesaArquitectura,
     mesaEducacion,
-    mesaSeguridad,
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
+    mesaSeguridad
   );
 }
 
@@ -1347,7 +1316,7 @@ function gabMesaSecretariasEl(sec){
   const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-secs-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-secs","aria-label":"Mesa de las Cinco Secretarías y Finanzas con el Regente (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-secs","data-piso":"marqueterie-dore","aria-label":"Mesa de las Cinco Secretarías y Finanzas con el Regente (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Despacho Ejecutivo · Regente, Finanzas y Cuatro Secretarías de Estado (1722)"),
         el("span",{class:"note"},"Pulsa cualquier silla para abrir su ficha o ir a su departamento")
@@ -1358,11 +1327,12 @@ function gabMesaSecretariasEl(sec){
           mk("c-controleur-general","izq-1"),
           mk("c-sec-exteriores","izq-2")
         ),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-secs","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-secs"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚜"),
             el("strong",{class:"gab-mesa-tit"},"Cinco Secretarías y Finanzas"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Despacho Ejecutivo · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Despacho Ejecutivo · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-secs-col-der"},
@@ -1371,11 +1341,7 @@ function gabMesaSecretariasEl(sec){
         ),
         mk("c-sec-maison","base")
       )
-    ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
+    )
   );
 }
 
@@ -1385,7 +1351,7 @@ function gabMesaDespachosEl(sec){
   const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-prov-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-prov","aria-label":"Mesa del Consejo de Despachos (Conseil des dépêches, 1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-prov","data-piso":"espiga","aria-label":"Mesa del Consejo de Despachos (Conseil des dépêches, 1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Conseil des dépêches · Despacho de Provincias y Reino Interior (1722)"),
         el("span",{class:"note"},"Pulsa cualquier silla para abrir su ficha completa")
@@ -1397,11 +1363,12 @@ function gabMesaDespachosEl(sec){
           mk("cd-dubois","izq-2"),
           mk("cd-leblanc","izq-3")
         ),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-prov","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-prov"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"📜"),
             el("strong",{class:"gab-mesa-tit"},"Consejo de Despachos"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Provincias y Reino · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Provincias y Reino · 1722"),
+            gabTapisImpEl(sec)
           )
         ),
         el("div",{class:"gab-maison-col-der"},
@@ -1410,11 +1377,7 @@ function gabMesaDespachosEl(sec){
           mk("cd-lavrilliere","der-3")
         )
       )
-    ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
+    )
   );
 }
 
@@ -1424,26 +1387,23 @@ function gabMesaComercioEl(sec){
   const consejo=byId["com-conseil"]?gabSillaMesaEl(sec.id,byId["com-conseil"],{pos:"cabecera",preside:true}):null;
 
   return el("div",{class:"gab-mesa-block gab-mesa-com-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-com","aria-label":"Mesa del Consejo Real de Comercio (1722)"},
+    el("div",{class:"gab-mesa-wrap gab-mesa-com","data-piso":"larges-lames","aria-label":"Mesa del Consejo Real de Comercio (1722)"},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Conseil royal de commerce · Manufacturas, Aranceles y Navegación (1722)"),
         el("span",{class:"note"},"Sección inicial · pulsa para abrir la ficha completa del Consejo")
       ),
       el("div",{class:"gab-com-stage"},
         consejo,
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-com","aria-hidden":"true"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-com"},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚓"),
             el("strong",{class:"gab-mesa-tit"},"Consejo Real de Comercio"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Comercio del Reino · 1722")
+            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Comercio del Reino · 1722"),
+            gabTapisImpEl(sec)
           )
         )
       )
-    ),
-    sec.importancia?el("div",{class:"gab-importancia gab-mesa-imp"},
-      el("span",{class:"label"},"Importancia en 1722"),
-      el("p",{},sec.importancia)
-    ):null
+    )
   );
 }
 

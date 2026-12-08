@@ -793,7 +793,8 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 
 /* Opción 4 · Fase 2: Mesa del Consejo (Conseil d'en haut) y Mini-organigrama plegable */
 .gab-mesa-block{display:grid;gap:10px}
-.gab-mesa-wrap{background:radial-gradient(ellipse at 50% 45%,rgba(27,76,54,.24),rgba(11,21,42,.92) 72%),var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:grid;gap:12px}
+.gab-mesa-wrap{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,rgba(27,76,54,.24),rgba(11,21,42,.92) 72%),var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:grid;gap:12px}
+.gab-mesa-wrap>*{position:relative;z-index:1}
 .gab-mesa-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
 .gab-mesa-stage{display:grid;gap:10px}
 .gab-mesa-tapis{order:-1;min-height:130px;border-radius:28px;background:radial-gradient(ellipse at 50% 40%,#245c44,#143929 72%,#0c2419);border:3px solid #9d7a32;box-shadow:inset 0 0 0 4px rgba(219,182,94,.28),0 12px 28px rgba(0,0,0,.55);display:grid;place-items:center;padding:12px;text-align:center}
@@ -801,7 +802,11 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-mesa-lis{font-size:1.7rem;line-height:1;color:var(--gilt)}
 .gab-mesa-tit{font-family:var(--f-display);font-size:1.12rem;font-weight:500;color:#f4ecda}
 .gab-mesa-sub{font-size:.76rem;color:rgba(219,182,94,.85);letter-spacing:.06em;text-transform:uppercase}
-.gab-mesa-nota{font-size:.8rem;line-height:1.38;color:#f4ecda;margin:2px 0 0;max-width:28ch}
+.gab-mesa-nota{font-size:.8rem;line-height:1.38;color:#f4ecda;margin:2px 0 0;max-width:32ch}
+.gab-tapis-imp{margin-top:8px;padding-top:8px;border-top:1px solid rgba(219,182,94,.38);display:grid;gap:4px;max-width:34ch;text-align:center}
+.gab-tapis-imp-lbl{font-family:var(--f-display);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gilt)}
+.gab-tapis-imp p{margin:0;font-size:.77rem;line-height:1.38;color:rgba(244,236,218,.92)}
+.gab-maison-org .gab-tapis-imp,.gab-cong-wrap .gab-tapis-imp{max-width:none;text-align:left;background:rgba(11,21,42,.55);padding:8px 12px;border:1px solid rgba(219,182,94,.28);border-left:2px solid var(--gilt);border-radius:var(--r)}
 .gab-silla{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 12px;align-items:center;text-align:left;padding:10px 12px;border-radius:var(--r);border:1px solid var(--line);border-left:3px solid var(--nat-col,var(--gilt));background:rgba(11,21,42,.88);color:var(--ink);cursor:pointer;transition:transform .15s,border-color .15s,background .15s,opacity .15s}
 .gab-silla:hover,.gab-silla:focus-visible{transform:translateY(-2px);border-color:var(--gilt);background:var(--chip);opacity:1}
 .gab-silla[data-nat="soberania"]{--nat-col:#e6c267}
@@ -1091,6 +1096,22 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-com-stage{justify-items:center}
 .gab-com-stage>.gab-silla[data-pos="cabecera"]{width:100%;max-width:620px}
 .gab-com-stage>.gab-mesa-tapis-com{width:100%;max-width:560px;min-height:145px;border-radius:999px / 48px;padding:16px}
+
+/* Suelos históricos de Versalles (mosaicos SVG 240x240 continuos bajo cada sala) */
+.gab-mesa-wrap[data-piso]::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-repeat:repeat;background-size:140px 140px;opacity:.30;filter:brightness(.78) saturate(.88);-webkit-mask-image:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.95) 55%,rgba(0,0,0,.45) 100%);mask-image:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.95) 55%,rgba(0,0,0,.45) 100%)}
+.gab-mesa-wrap[data-piso="marqueterie-dore"]::before{background-image:url("../datos/pisos/01-rococo-parquet-marqueterie-florale-cabinet-dore.svg");opacity:.34}
+.gab-mesa-wrap[data-piso="chantilly"]::before{background-image:url("../datos/pisos/02-rococo-parquet-compartiments-droits-chantilly.svg");opacity:.30}
+.gab-mesa-wrap[data-piso="faience-lisieux"]::before{background-image:url("../datos/pisos/03-rococo-paves-faience-lisieux.svg");opacity:.24}
+.gab-mesa-wrap[data-piso="parquet-versailles"]::before{background-image:url("../datos/pisos/04-supremo-parquet-de-versailles.svg");opacity:.32}
+.gab-mesa-wrap[data-piso="damero-marmol"]::before{background-image:url("../datos/pisos/05-supremo-dallage-marbre-damier-grand-trianon.svg");opacity:.26}
+.gab-mesa-wrap[data-piso="chapelle-royale"]::before{background-image:url("../datos/pisos/06-supremo-pavage-marbres-polychromes-chapelle-royale.svg");opacity:.28}
+.gab-mesa-wrap[data-piso="espiga"]::before{background-image:url("../datos/pisos/07-general-parquet-point-de-hongrie.svg");opacity:.30}
+.gab-mesa-wrap[data-piso="larges-lames"]::before{background-image:url("../datos/pisos/08-general-plancher-larges-lames.svg");opacity:.32}
+.gab-mesa-wrap[data-piso="octogones-terre-cuite"]::before{background-image:url("../datos/pisos/09-general-dallage-terre-cuite-octogones-tomettes-vertes.svg");opacity:.28}
+.gab-mesa-wrap[data-piso="tomettes-hex"]::before{background-image:url("../datos/pisos/10-practicidad-tomettes-hexagonales-terre-cuite.svg");opacity:.28}
+.gab-mesa-wrap[data-piso="calcaire"]::before{background-image:url("../datos/pisos/11-practicidad-dallage-de-calcaire.svg");opacity:.26}
+.gab-mesa-wrap[data-piso="gres"]::before{background-image:url("../datos/pisos/12-practicidad-pavage-de-gres.svg");opacity:.28}
+
 
 
 

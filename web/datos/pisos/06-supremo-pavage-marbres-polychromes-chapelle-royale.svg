@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <g id="follaje-marmol">
+      <path d="M 120,44 C 110,44 102,36 96,28 C 105,30 112,35 117,40 C 115,32 117,24 120,20 C 123,24 125,32 123,40 C 128,35 135,30 144,28 C 138,36 130,44 120,44 Z" fill="#3a634b" stroke="#26282a" stroke-width="1" />
+      <circle cx="120" cy="34" r="2.5" fill="#9c423b" />
+    </g>
+  </defs>
+  <rect width="240" height="240" fill="#2c2e30" />
+  <rect x="12" y="12" width="216" height="216" fill="#963d36" stroke="#1e2022" stroke-width="1.2" />
+  <rect x="20" y="20" width="200" height="200" fill="#efeae0" stroke="#2c2e30" stroke-width="1.5" />
+  <g fill="#3a634b" stroke="#2c2e30" stroke-width="1.2">
+    <polygon points="20,20 56,20 20,56" />
+    <polygon points="220,20 220,56 184,20" />
+    <polygon points="220,220 184,220 220,184" />
+    <polygon points="20,220 20,184 56,220" />
+  </g>
+  <use href="#follaje-marmol" />
+  <use href="#follaje-marmol" transform="rotate(90 120 120)" />
+  <use href="#follaje-marmol" transform="rotate(180 120 120)" />
+  <use href="#follaje-marmol" transform="rotate(270 120 120)" />
+  <polygon points="120,46 194,120 120,194 46,120" fill="#3a634b" stroke="#2c2e30" stroke-width="1.5" />
+  <polygon points="120,54 186,120 120,186 54,120" fill="#efeae0" stroke="#2c2e30" stroke-width="1.2" />
+  <circle cx="120" cy="120" r="44" fill="#963d36" stroke="#2c2e30" stroke-width="1.5" />
+  <circle cx="120" cy="120" r="36" fill="#efeae0" stroke="#2c2e30" stroke-width="1.2" />
+  <g stroke="#2c2e30" stroke-width="1">
+    <polygon points="120,86 127,113 154,120 127,127 120,154 113,127 86,120 113,113" fill="#3a634b" />
+    <polygon points="98,98 120,111 142,98 129,120 142,142 120,129 98,142 111,120" fill="#963d36" />
+    <circle cx="120" cy="120" r="10" fill="#2c2e30" />
+    <circle cx="120" cy="120" r="4.5" fill="#d4a44c" />
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" fill="#4f351b" />
+  <g stroke="#4f351b" stroke-width="1.8">
+    <rect x="0" y="0" width="44" height="150" fill="#b8844c" />
+    <rect x="0" y="150" width="44" height="90" fill="#ad7942" />
+    <rect x="44" y="0" width="58" height="70" fill="#a8743e" />
+    <rect x="44" y="70" width="58" height="170" fill="#be8b52" />
+    <rect x="102" y="0" width="38" height="200" fill="#b37e46" />
+    <rect x="102" y="200" width="38" height="40" fill="#c49056" />
+    <rect x="140" y="0" width="54" height="115" fill="#c28e54" />
+    <rect x="140" y="115" width="54" height="125" fill="#ab7740" />
+    <rect x="194" y="0" width="46" height="175" fill="#b07b43" />
+    <rect x="194" y="175" width="46" height="65" fill="#ba864d" />
+  </g>
+  <g fill="none" stroke="#754f27" stroke-width="0.9" opacity="0.45">
+    <path d="M 12,0 C 15,60 9,120 14,180 L 12,240" />
+    <path d="M 28,0 C 24,80 31,160 27,240" />
+    <path d="M 65,0 C 69,75 61,150 66,240" />
+    <path d="M 84,0 C 80,90 87,170 83,240" />
+    <path d="M 118,0 C 122,80 115,160 120,240" />
+    <path d="M 162,0 C 157,70 166,150 161,240" />
+    <path d="M 178,0 C 182,85 174,165 179,240" />
+    <path d="M 215,0 C 211,75 219,155 214,240" />
+    <ellipse cx="73" cy="132" rx="3" ry="6" fill="#754f27" opacity="0.5" />
+    <ellipse cx="168" cy="54" rx="2.5" ry="5" fill="#754f27" opacity="0.5" />
+    <ellipse cx="22" cy="195" rx="2.5" ry="5" fill="#754f27" opacity="0.5" />
+  </g>
+</svg>
