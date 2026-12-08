@@ -26,7 +26,7 @@
     {
       "id": "exterior",
       "nombre": "Exterior",
-      "subtitulo": "Secrétairerie d'État des Affaires étrangères, Conseil d'en haut y red diplomática europea (1722)",
+      "subtitulo": "Secrétairerie d'État des Affaires étrangères, despacho del Regente con Dubois y red diplomática europea (1722)",
       "raiz_id": "gab-exterior"
     },
     {
@@ -74,10 +74,10 @@
       "nivel": 1,
       "padre_id": null,
       "nombre": "Mesa de Gobierno Supremo",
-      "nombre_fr": "Conseil d'en haut",
+      "nombre_fr": "Le Roi en ses conseils",
       "preside": "Luis XV (Rey menor) y Felipe II de Orleans (Regente)",
-      "nota": "Cúspide política de la monarquía francesa en junio de 1722: soberanía regia, autoridad de Regencia, dirección ministerial y guarda del Sello Real.",
-      "importancia": "El Conseil d'en haut —órgano supremo del Estado donde Luis XIV decidía la paz, la guerra y las altas cuestiones políticas con unos pocos ministros de Estado— fue sustituido formalmente durante la minoría de edad (1715–1723) por el Conseil de Régence, aunque en la práctica de junio de 1722 las decisiones clave se concentran en estas cinco figuras: el Rey menor cuya consagración se prepara, el Regente que ejerce el poder soberano, el Primer Ministro que centraliza los despachos desde agosto, el Canciller inamovible exiliado y el Guardasellos que ejecuta la ley real.",
+      "nota": "Cúspide de la soberanía en junio de 1722: el Rey menor, el Regente, la dirección ministerial y el Sello. No es un consejo: es el punto del que salen todos.",
+      "importancia": "Bajo Luis XIV el gobierno supremo se ejercía en el Consejo de Arriba (Conseil d'en haut), con tres a cinco ministros de Estado llamados por el rey. Durante la minoría (1715–1723) ese consejo queda suspendido y lo sustituye el Consejo de Regencia; se restablece con la mayoría del rey, el 16 de febrero de 1723. En junio de 1722 la soberanía se reparte entre estas cinco figuras y se ejerce a través de los consejos enlazados abajo, aunque lo decisivo se trata a puerta cerrada entre el Regente y Dubois.",
       "hitos": [
         {
           "fecha": "15 jun. 1722",
@@ -389,7 +389,406 @@
           ],
           "escalafon": null
         }
-      ]
+      ],
+      "consejos": [
+        {
+          "id": "cons-en-haut",
+          "nombre": "Consejo de Arriba o de Estado",
+          "nombre_fr": "Conseil d'en haut",
+          "gabinete_id": null,
+          "asiento_id": null,
+          "estado": "suspendido",
+          "estado_txt": "Suspendido 1715 · vuelve 16/02/1723",
+          "preside": "El Rey en persona",
+          "miembros": "Ministros de Estado llamados por el Rey (3–5 bajo Luis XIV)",
+          "asuntos": "Paz, guerra, alianzas y grandes negocios del Estado",
+          "ritmo": "Bajo Luis XIV: domingo y miércoles, más jueves alternos",
+          "ritmo_conf": "probable",
+          "confianza": "confirmado",
+          "fuente": "M. Antoine, Le Conseil du roi sous Louis XV; B. Barbiche, Les institutions de la monarchie française"
+        },
+        {
+          "id": "cons-regencia",
+          "nombre": "Consejo de Regencia",
+          "nombre_fr": "Conseil de Régence",
+          "gabinete_id": "gab-regencia",
+          "asiento_id": null,
+          "estado": "activo",
+          "estado_txt": "Activo 1715–1723 · en crisis",
+          "preside": "El Regente",
+          "miembros": "Príncipes de la sangre, pares, mariscales, ministros y prelados",
+          "asuntos": "Sustituto formal del Consejo de Arriba durante la minoría: edictos mayores, tratados, guerra",
+          "ritmo": "Por verificar para 1722",
+          "ritmo_conf": "dudoso",
+          "confianza": "confirmado",
+          "fuente": "A. Dupilet, La Régence absolue (2011); Saint-Simon, Mémoires"
+        },
+        {
+          "id": "cons-travail",
+          "nombre": "Despacho del Regente con los secretarios",
+          "nombre_fr": "Travail du Régent",
+          "gabinete_id": "gab-1-despachos",
+          "asiento_id": null,
+          "estado": "activo",
+          "estado_txt": "Donde se decide de verdad",
+          "preside": "El Regente",
+          "miembros": "Cada secretario de Estado o el Interventor General, a solas con su legajo",
+          "asuntos": "Todo asunto ejecutivo antes de llegar a un consejo",
+          "ritmo": "Diario, según el ministro",
+          "ritmo_conf": "probable",
+          "confianza": "probable",
+          "fuente": "M. Antoine, Le Conseil du roi sous Louis XV"
+        },
+        {
+          "id": "cons-despachos",
+          "nombre": "Consejo de Despachos",
+          "nombre_fr": "Conseil des dépêches",
+          "gabinete_id": "gab-despachos",
+          "asiento_id": null,
+          "estado": "activo",
+          "estado_txt": "Interior y provincias",
+          "preside": "El Regente",
+          "miembros": "Guardasellos y secretarios de Estado",
+          "asuntos": "Correspondencia con gobernadores e intendentes, orden público, asuntos de las provincias",
+          "ritmo": "Bajo Luis XIV: lunes alternos",
+          "ritmo_conf": "probable",
+          "confianza": "confirmado",
+          "fuente": "B. Barbiche, Les institutions de la monarchie française"
+        },
+        {
+          "id": "cons-finanzas",
+          "nombre": "Consejo Real de Finanzas",
+          "nombre_fr": "Conseil royal des finances",
+          "gabinete_id": "gab-finanzas",
+          "asiento_id": "cf-conseil-finanzas",
+          "estado": "activo",
+          "estado_txt": "Presupuesto, talla y arriendos",
+          "preside": "El Regente",
+          "miembros": "Interventor General, intendentes de finanzas, consejeros",
+          "asuntos": "Reparto de la talla, arriendos generales, presupuesto",
+          "ritmo": "Bajo Luis XIV: martes y sábado",
+          "ritmo_conf": "probable",
+          "confianza": "confirmado",
+          "fuente": "B. Barbiche, Les institutions de la monarchie française (creado en 1661 tras la caída de Fouquet)"
+        },
+        {
+          "id": "cons-comercio",
+          "nombre": "Consejo Real de Comercio",
+          "nombre_fr": "Conseil royal de commerce",
+          "gabinete_id": "gab-comercio",
+          "asiento_id": null,
+          "estado": "activo",
+          "estado_txt": "Manufacturas y navegación",
+          "preside": "Interventor General y secretario de Marina",
+          "miembros": "Intendentes de comercio y diputados de las plazas mercantiles",
+          "asuntos": "Aranceles, manufacturas, compañías y navegación mercantil",
+          "ritmo": "Por verificar",
+          "ritmo_conf": "dudoso",
+          "confianza": "probable",
+          "fuente": "Base del juego (rama Comercio)"
+        },
+        {
+          "id": "cons-conciencia",
+          "nombre": "Consejo de Conciencia",
+          "nombre_fr": "Conseil de conscience",
+          "gabinete_id": "gab-religion",
+          "asiento_id": "rel-conciencia",
+          "estado": "activo",
+          "estado_txt": "Beneficios y Unigenitus",
+          "preside": "El Regente",
+          "miembros": "Prelados y el confesor del Rey",
+          "asuntos": "Obispados, abadías comendatarias, disciplina del clero",
+          "ritmo": "Por verificar",
+          "ritmo_conf": "dudoso",
+          "confianza": "probable",
+          "fuente": "Base del juego (rama Religión)"
+        },
+        {
+          "id": "cons-privado",
+          "nombre": "Consejo Privado o de las Partes",
+          "nombre_fr": "Conseil privé ou des parties",
+          "gabinete_id": "gab-1a",
+          "asiento_id": null,
+          "estado": "activo",
+          "estado_txt": "Justicia del Rey",
+          "preside": "El Canciller (en 1722, el Guardasellos)",
+          "miembros": "Consejeros de Estado y maestres de súplicas",
+          "asuntos": "Casación, conflictos de jurisdicción, avocaciones",
+          "ritmo": "Por verificar",
+          "ritmo_conf": "dudoso",
+          "confianza": "confirmado",
+          "fuente": "B. Barbiche, Les institutions de la monarchie française"
+        }
+      ],
+      "relevos": {
+        "titulo": "Quién ocupa la cúspide (1715–1727)",
+        "desde": "1715-09",
+        "hasta": "1727-12",
+        "marca": "1722-06",
+        "marca_txt": "Partida · jun. 1722",
+        "filas": [
+          {
+            "asiento_id": "c-rey",
+            "etiqueta": "Rey",
+            "tramos": [
+              {
+                "nombre": "Luis XV (menor)",
+                "id": "p01",
+                "desde": "1715-09",
+                "hasta": "1723-02",
+                "tipo": "ejercicio",
+                "confianza": "confirmado",
+                "nota": "Rey desde el 1/9/1715; mayoría el 16/2/1723"
+              },
+              {
+                "nombre": "Luis XV (mayor)",
+                "id": "p01",
+                "desde": "1723-02",
+                "hasta": "1727-12",
+                "tipo": "ejercicio",
+                "confianza": "confirmado"
+              }
+            ]
+          },
+          {
+            "asiento_id": "c-regente",
+            "etiqueta": "Regente",
+            "tramos": [
+              {
+                "nombre": "Felipe II de Orleans",
+                "id": "p03",
+                "desde": "1715-09",
+                "hasta": "1723-02",
+                "tipo": "ejercicio",
+                "confianza": "confirmado",
+                "nota": "2/9/1715 – 16/2/1723"
+              }
+            ]
+          },
+          {
+            "asiento_id": "c-primer-ministro",
+            "etiqueta": "Primer ministro",
+            "tramos": [
+              {
+                "nombre": "Vacante desde 1661",
+                "id": null,
+                "desde": "1715-09",
+                "hasta": "1722-08",
+                "tipo": "vacante",
+                "confianza": "confirmado"
+              },
+              {
+                "nombre": "Dubois",
+                "id": "p07",
+                "desde": "1722-08",
+                "hasta": "1723-08",
+                "tipo": "ejercicio",
+                "confianza": "confirmado",
+                "nota": "Nombrado el 22 o 23/8/1722 (fecha por verificar); muere el 10/8/1723"
+              },
+              {
+                "nombre": "Orleans",
+                "id": "p03",
+                "desde": "1723-08",
+                "hasta": "1723-12",
+                "tipo": "ejercicio",
+                "confianza": "confirmado",
+                "nota": "Muere el 2/12/1723"
+              },
+              {
+                "nombre": "Monsieur le Duc",
+                "id": "p12",
+                "desde": "1723-12",
+                "hasta": "1726-06",
+                "tipo": "ejercicio",
+                "confianza": "confirmado",
+                "nota": "Destituido el 11/6/1726"
+              },
+              {
+                "nombre": "Fleury gobierna sin el título",
+                "id": "p08",
+                "desde": "1726-06",
+                "hasta": "1727-12",
+                "tipo": "vacante",
+                "confianza": "confirmado",
+                "nota": "Ministro de Estado; rehúsa el título de primer ministro"
+              }
+            ]
+          },
+          {
+            "asiento_id": "c-canciller",
+            "etiqueta": "Canciller",
+            "tramos": [
+              {
+                "nombre": "Voysin",
+                "id": null,
+                "desde": "1715-09",
+                "hasta": "1717-02",
+                "tipo": "ejercicio",
+                "confianza": "confirmado",
+                "nota": "Muere el 2/2/1717"
+              },
+              {
+                "nombre": "d'Aguesseau",
+                "id": "p141",
+                "desde": "1717-02",
+                "hasta": "1718-01",
+                "tipo": "ejercicio",
+                "confianza": "confirmado"
+              },
+              {
+                "nombre": "d'Aguesseau · exilio",
+                "id": "p141",
+                "desde": "1718-01",
+                "hasta": "1720-06",
+                "tipo": "exilio",
+                "confianza": "confirmado",
+                "nota": "Primer destierro a Fresnes (oposición al Sistema de Law)"
+              },
+              {
+                "nombre": "d'Aguesseau",
+                "id": "p141",
+                "desde": "1720-06",
+                "hasta": "1722-02",
+                "tipo": "ejercicio",
+                "confianza": "confirmado"
+              },
+              {
+                "nombre": "d'Aguesseau · exilio",
+                "id": "p141",
+                "desde": "1722-02",
+                "hasta": "1727-08",
+                "tipo": "exilio",
+                "confianza": "confirmado",
+                "nota": "Segundo destierro a Fresnes (28/2/1722); vuelve en ago. 1727 sin los sellos"
+              },
+              {
+                "nombre": "d'Aguesseau sin sellos",
+                "id": "p141",
+                "desde": "1727-08",
+                "hasta": "1727-12",
+                "tipo": "ejercicio",
+                "confianza": "confirmado"
+              }
+            ]
+          },
+          {
+            "asiento_id": "c-guardasellos",
+            "etiqueta": "Guardasellos",
+            "tramos": [
+              {
+                "nombre": "Sellos en el Canciller",
+                "id": null,
+                "desde": "1715-09",
+                "hasta": "1718-01",
+                "tipo": "vacante",
+                "confianza": "confirmado"
+              },
+              {
+                "nombre": "d'Argenson",
+                "id": null,
+                "desde": "1718-01",
+                "hasta": "1720-06",
+                "tipo": "ejercicio",
+                "confianza": "confirmado"
+              },
+              {
+                "nombre": "Sellos en el Canciller",
+                "id": null,
+                "desde": "1720-06",
+                "hasta": "1722-02",
+                "tipo": "vacante",
+                "confianza": "confirmado"
+              },
+              {
+                "nombre": "Armenonville",
+                "id": "p25",
+                "desde": "1722-02",
+                "hasta": "1727-08",
+                "tipo": "ejercicio",
+                "confianza": "confirmado"
+              },
+              {
+                "nombre": "Chauvelin",
+                "id": null,
+                "desde": "1727-08",
+                "hasta": "1727-12",
+                "tipo": "ejercicio",
+                "confianza": "confirmado"
+              }
+            ]
+          }
+        ]
+      },
+      "ficha_mesa": {
+        "titulo": "El Rey en sus consejos",
+        "subtitulo": "Le Roi en ses conseils · Versalles, junio de 1722",
+        "contexto": [
+          "Bajo Luis XIV, el Consejo de Arriba (Conseil d'en haut), así llamado porque se reunía en el piso alto, junto a la cámara del rey, era el único lugar donde se trataban la paz, la guerra y los grandes negocios del Estado. No tenía miembros de oficio: quien era llamado a él pasaba a ser ministro de Estado.",
+          "En septiembre de 1715 el Parlamento de París anuló el testamento de Luis XIV a petición de Felipe de Orleans, que obtuvo la regencia plena. El Consejo de Arriba quedó suspendido; en su lugar se creó el Consejo de Regencia y, por debajo, los consejos de la polisinodia (Polysynodie), suprimidos en septiembre de 1718.",
+          "En junio de 1722, con la corte de vuelta en Versalles desde el día 15, la mesa grande de la Regencia todavía se reúne, pero se ha vaciado: la entrada de los cardenales Dubois y Rohan en febrero provocó la retirada de duques y mariscales que no aceptaban cederles el paso, y el canciller d'Aguesseau fue desterrado. Lo decisivo se trata a solas entre el Regente y Dubois."
+        ],
+        "contexto_conf": [
+          "establecido",
+          "establecido",
+          "establecido en lo esencial; quiénes se retiraron y la última frase (Saint-Simon) son interpretación"
+        ],
+        "datos_clave": [
+          {
+            "texto": "Ser ministro de Estado no era un oficio ni una comisión con patente: bastaba que el rey lo mandara llamar al consejo. Dejar de ser convocado equivalía a salir, pero se conservaba el título.",
+            "confianza": "confirmado"
+          },
+          {
+            "texto": "El ministro de Estado cobraba una pensión de unas 20.000 libras anuales.",
+            "confianza": "probable"
+          },
+          {
+            "texto": "El Canciller y el Guardasellos no tenían asiento de oficio en el Consejo de Arriba; presidían la justicia del Rey (Consejo Privado) y validaban sus actos con el Sello.",
+            "confianza": "confirmado"
+          },
+          {
+            "texto": "El cargo de primer ministro (principal ministre) estaba vacante desde la muerte de Mazarino (1661); Luis XIV gobernó sin él y Dubois lo recupera en agosto de 1722.",
+            "confianza": "confirmado"
+          },
+          {
+            "texto": "El Consejo de Arriba se restablece el 16 de febrero de 1723, con la mayoría del rey.",
+            "confianza": "confirmado"
+          }
+        ],
+        "debates": [
+          {
+            "texto": "La polisinodia como experimento aristocrático: dar a la alta nobleza el gobierno que Luis XIV había confiado a ministros de toga. Su fracaso en 1718 es casi unánime en la historiografía; su lectura (ensayo serio o concesión táctica del Regente) se discute.",
+            "tipo": "debatido"
+          },
+          {
+            "texto": "Dubois: el «arribista» de Saint-Simon frente al diplomático eficaz de la alianza inglesa y la paz con España que rehabilitan los estudios recientes.",
+            "tipo": "debatido"
+          },
+          {
+            "texto": "«El Estado soy yo» (L'État c'est moi) no está documentado en boca de Luis XIV.",
+            "tipo": "mito"
+          }
+        ],
+        "uso_juego": [
+          "Ambición jugable: «ser llamado al consejo». El jugador no puede pedirlo; solo hacerse necesario a quien despacha con el Regente.",
+          "Quien tiene despacho a solas (travail) filtra peticiones: es el destino natural de cartas y memoriales del jugador.",
+          "La precedencia en la mesa (cardenales frente a duques y mariscales) es fuente de desaire para el ego de rango.",
+          "Hitos que el jugador vive: regreso a Versalles (15/6/1722), arresto de Villeroy (13/8/1722), Dubois primer ministro (ago. 1722), consagración en Reims (25/10/1722), mayoría (16/2/1723)."
+        ],
+        "pendientes": [
+          "Fecha exacta del nombramiento de Dubois como primer ministro: 22 o 23 de agosto de 1722.",
+          "Ritmo de reuniones del Consejo de Regencia en 1722.",
+          "Consejo de Regencia: faltan el cardenal de Rohan (entra en feb. 1722) y el mariscal de Villeroy (arrestado el 13/8/1722).",
+          "Composición del Consejo de Arriba restablecido en febrero de 1723."
+        ],
+        "fuentes": [
+          "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (1970)",
+          "Bernard Barbiche, Les institutions de la monarchie française à l'époque moderne",
+          "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+          "Jean-Christian Petitfils, Le Régent",
+          "Saint-Simon, Mémoires; Mathieu Marais, Journal"
+        ]
+      }
     },
     {
       "id": "gab-regencia",
@@ -1599,20 +1998,20 @@
         {
           "id": "ce-en-haut",
           "num": 2,
-          "nombre": "Consejo de Estado / Conseil d'en haut",
+          "nombre": "Consejo de Arriba (suspendido en la Regencia)",
           "nombre_fr": "Conseil d'en haut",
           "naturaleza": "colegiado",
-          "estado": "ejercicio",
-          "estado_txt": "Deliberación secreta de paz y guerra",
+          "estado": "suspendido",
+          "estado_txt": "Suspendido 1715 · vuelve 16/02/1723",
           "sello": "datos/sellos/conseil_d_en_haut.svg",
-          "plazas": "Ministres d'État convocados por el Regente",
-          "resumen": "Delibera en secreto sobre guerra, paz, alianzas y política exterior.",
-          "oficio": "Órgano supremo restringido donde se resuelven las grandes líneas diplomáticas y tratados secretos entre el Regente y su principal ministro de Estado.",
+          "plazas": "Ministros de Estado llamados por el Rey",
+          "resumen": "Bajo Luis XIV decidía paz, guerra y alianzas. En 1722 no se reúne: la política exterior se despacha entre el Regente y Dubois y pasa por el Consejo de Regencia.",
+          "oficio": "Consejo supremo de Luis XIV, suspendido durante la minoría (1715–1723) y sustituido por el Consejo de Regencia. Ver la Mesa de Gobierno Supremo.",
           "poderes": [
             "Decidir tratados de alianza, declaraciones de guerra y negociaciones de paz",
             "Aprobar las instrucciones reservadas enviadas a los plenipotenciarios en Cambrai"
           ],
-          "relevo": "Acceso reservado exclusivamente a quienes poseen patente de Ministre d'État.",
+          "relevo": "No había patente: era ministro de Estado quien el Rey mandaba llamar al consejo. Dejar de ser convocado equivalía a salir, conservando el título.",
           "subgabinete_id": null,
           "enlace_gabinete_id": "gab-1",
           "enlace_mapa": null,
