@@ -59,10 +59,9 @@ function abrirGabinete(gabId){
 }
 
 function gabConfBadge(conf){
-  if(conf==="confirmado")return el("span",{class:"conf-ok",title:"Confirmado (1722)","aria-label":"Confirmado"},"✅");
-  if(!conf)return null;
-  const lbl=conf==="probable"?"Probable":conf==="dudoso"?"Dudoso":conf;
-  return el("span",{class:"tag"},lbl);
+  /* En pantalla solo se marca lo histórico verificado; probable/dudoso/licencia viven en los datos sin etiqueta. */
+  if(conf!=="confirmado"&&conf!=="establecido")return null;
+  return el("span",{class:"conf-ok",title:"Histórico verificado","aria-label":"Histórico verificado"},"✅");
 }
 
 function gabRetratoEl(id,nombre,grande=false){
@@ -320,7 +319,7 @@ function gabMesaConsejoEl(sec){
 
 /* ---------- Mesa de Gobierno Supremo: tablero de trabajo (roles, vínculos, conflictos, temas) ---------- */
 const GAB_CONF_ETQ={establecido:"establecido",confirmado:"confirmado",probable:"probable",dudoso:"dudoso",licencia:"licencia creativa"};
-function gabConfEtq(c){return c?el("span",{class:"gab-tab-conf","data-conf":c},GAB_CONF_ETQ[c]||c):null;}
+function gabConfEtq(c){return gabConfBadge(c);}
 function gabTableroEl(sec){
   const t=sec?.tablero; if(!t)return null;
   const blk=(tit,...nodes)=>el("div",{class:"gab-tab-blk"},el("span",{class:"label"},tit),...nodes);
@@ -350,7 +349,6 @@ function gabTableroEl(sec){
     vinc?blk("Vínculos que se observan",vinc):null,
     conf?blk("Conflictos",conf):null,
     temas?blk("Temas en la mesa (1722)",temas):null,
-    t.licencia?el("p",{class:"note gab-tab-lic"},t.licencia):null
   );
 }
 
@@ -409,7 +407,7 @@ function gabRelevosEl(rel){
     el("div",{class:"gab-rel-track"},
       ...f.tramos.map(t=>{
         const l=pct(t.desde), w=Math.max(.6,pct(t.hasta)-l);
-        const tip=`${f.etiqueta}: ${t.nombre} · ${t.desde} → ${t.hasta}${t.nota?" · "+t.nota:""} (${GAB_CONF_TXT[t.confianza]||t.confianza||"—"})`;
+        const tip=`${f.etiqueta}: ${t.nombre} · ${t.desde} → ${t.hasta}${t.nota?" · "+t.nota:""}${(t.confianza==="confirmado")?" · histórico":""}`;
         const attrs={class:"gab-rel-bar","data-tipo":t.tipo||"ejercicio",style:`left:${l}%;width:${w}%`,title:tip,"aria-label":tip,tabindex:"0"};
         const abrir=t.id?gabAbrirPersona(t.id):null;
         if(abrir){attrs.role="button";attrs.onclick=abrir;attrs.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();abrir()}};}
@@ -421,10 +419,10 @@ function gabRelevosEl(rel){
   const eje=el("div",{class:"gab-rel-row gab-rel-eje"},el("span",{class:"gab-rel-lab"}),
     el("div",{class:"gab-rel-track"},...anios.map(y=>el("span",{class:"gab-rel-anio",style:`left:${pct(`${y}-01`)}%`},String(y)))));
   const tabla=el("details",{class:"gab-rel-tabla"},el("summary",{},"Ver como tabla"),
-    el("table",{},el("thead",{},el("tr",{},...["Asiento","Titular","Desde","Hasta","Situación","Confianza"].map(h=>el("th",{},h)))),
+    el("table",{},el("thead",{},el("tr",{},...["Asiento","Titular","Desde","Hasta","Situación","Histórico"].map(h=>el("th",{},h)))),
       el("tbody",{},...rel.filas.flatMap(f=>f.tramos.map(t=>el("tr",{},
         el("td",{},f.etiqueta),el("td",{},t.nombre),el("td",{},t.desde),el("td",{},t.hasta),
-        el("td",{},TIPO[t.tipo]||t.tipo||""),el("td",{},GAB_CONF_TXT[t.confianza]||t.confianza||"")))))));
+        el("td",{},TIPO[t.tipo]||t.tipo||""),el("td",{},gabConfBadge(t.confianza))))))));
   return el("div",{class:"gab-rel"},
     el("div",{class:"gab-hub-head"},
       el("span",{class:"label"},rel.titulo||"Relevos"),
@@ -480,15 +478,13 @@ function openFichaMesa(gabId,reset=false){
   if(!g||!fm)return;
   const run=()=>{
     const f=$("#ficha"); if(!f)return; f.innerHTML="";
-    const CONF={establecido:"Establecido",debatido:"Debatido",mito:"Mito o anécdota apócrifa"};
     const blk=(tit,...nodes)=>el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},tit),...nodes);
     const sec=[];
-    if(Array.isArray(fm.contexto))sec.push(blk("Contexto",...fm.contexto.map((t,i)=>el("p",{},t,fm.contexto_conf?.[i]?el("span",{class:"gab-ficha-conf"},` [${fm.contexto_conf[i]}]`):null))));
+    if(Array.isArray(fm.contexto))sec.push(blk("Contexto",...fm.contexto.map((t,i)=>el("p",{},t," ",gabConfBadge(fm.contexto_conf?.[i])))));
     if(Array.isArray(fm.datos_clave))sec.push(blk("Datos clave",el("ul",{class:"gab-poderes-list"},...fm.datos_clave.map(d=>el("li",{},d.texto," ",gabConfBadge(d.confianza))))));
     if(Array.isArray(g.hitos)&&g.hitos.length)sec.push(blk("Cronología",el("ul",{class:"gab-poderes-list"},...g.hitos.map(h=>el("li",{},el("strong",{},h.fecha+" · "),h.titulo,h.detalle?el("span",{class:"note"}," "+h.detalle):null)))));
     if(Array.isArray(g.asientos))sec.push(blk("Personajes",el("div",{class:"jer-subs"},...g.asientos.map(a=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaAsiento(g.id,a.id)},`#${a.num} ${a.titular_nombre||a.nombre}`)))));
-    if(Array.isArray(fm.debates))sec.push(blk("Debates historiográficos",el("ul",{class:"gab-poderes-list"},...fm.debates.map(d=>el("li",{},el("span",{class:"gab-ficha-tipo","data-tipo":d.tipo},CONF[d.tipo]||d.tipo)," ",d.texto)))));
-    if(Array.isArray(fm.pendientes)&&fm.pendientes.length)sec.push(blk("Pendiente de verificar",el("ul",{class:"gab-poderes-list"},...fm.pendientes.map(t=>el("li",{},t)))));
+    if(Array.isArray(fm.debates))sec.push(blk("Debates historiográficos",el("ul",{class:"gab-poderes-list"},...fm.debates.map(d=>el("li",{},d.texto," ",gabConfBadge(d.tipo))))));
     f.append(
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
       el("span",{class:"label"},`Mesa ${g.codigo} · ${g.nombre}`),
