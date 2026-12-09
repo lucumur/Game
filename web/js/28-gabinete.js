@@ -311,12 +311,49 @@ function gabMesaConsejoEl(sec){
         ...sillas
       )
     ),
+    gabTableroEl(sec),
     gabConsejosHubEl(sec),
     gabRelevosEl(sec.relevos),
     gabRegenciaComposicionEl()
   );
 }
 
+
+/* ---------- Mesa de Gobierno Supremo: tablero de trabajo (roles, vínculos, conflictos, temas) ---------- */
+const GAB_CONF_ETQ={establecido:"establecido",confirmado:"confirmado",probable:"probable",dudoso:"dudoso",licencia:"licencia creativa"};
+function gabConfEtq(c){return c?el("span",{class:"gab-tab-conf","data-conf":c},GAB_CONF_ETQ[c]||c):null;}
+function gabTableroEl(sec){
+  const t=sec?.tablero; if(!t)return null;
+  const blk=(tit,...nodes)=>el("div",{class:"gab-tab-blk"},el("span",{class:"label"},tit),...nodes);
+  const roles=Array.isArray(t.roles)?el("div",{class:"gab-hub-grid"},...t.roles.map(r=>{
+    const a=(sec.asientos||[]).find(x=>x.id===r.asiento_id);
+    const ir=a?()=>openFichaAsiento(sec.id,a.id):null;
+    const attrs={class:"gab-hub-card gab-tab-rol"};
+    if(ir)Object.assign(attrs,{role:"button",tabindex:"0",onclick:ir,onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();ir()}}});
+    return el("div",attrs,
+      el("div",{class:"gab-hub-top"},el("strong",{class:"gab-hub-nom"},r.persona),gabConfEtq(r.conf)),
+      el("span",{class:"gab-tab-papel"},r.papel),
+      el("p",{class:"gab-silla-desc"},r.detalle||""));
+  })):null;
+  const vinc=Array.isArray(t.vinculos)?el("ul",{class:"gab-tab-list"},...t.vinculos.map(v=>el("li",{},
+    el("strong",{},`${v.de} → ${v.a}`)," ",el("span",{class:"gab-tab-tipo"},v.tipo)," ",gabConfEtq(v.conf),
+    el("p",{class:"gab-silla-desc"},v.detalle||"")))):null;
+  const conf=Array.isArray(t.conflictos)?el("div",{class:"gab-hub-grid"},...t.conflictos.map(c=>el("div",{class:"gab-hub-card gab-tab-conflicto"},
+    el("span",{class:"gab-tl-fecha"},c.fecha||""),
+    el("div",{class:"gab-hub-top"},el("strong",{class:"gab-hub-nom"},c.titulo),gabConfEtq(c.conf)),
+    el("p",{class:"gab-silla-desc"},c.detalle||"")))):null;
+  const temas=Array.isArray(t.temas)?el("ul",{class:"gab-tab-list"},...t.temas.map(m=>el("li",{},
+    el("strong",{},m.tema)," ",gabConfEtq(m.conf),el("p",{class:"gab-silla-desc"},m.detalle||"")))):null;
+  return el("div",{class:"gab-hub gab-tablero"},
+    el("div",{class:"gab-hub-head"},el("span",{class:"label"},t.titulo||"Tablero de trabajo")),
+    t.nota?el("p",{class:"gab-tab-nota"},t.nota):null,
+    roles?blk("Papeles en el despacho",roles):null,
+    vinc?blk("Vínculos que se observan",vinc):null,
+    conf?blk("Conflictos",conf):null,
+    temas?blk("Temas en la mesa (1722)",temas):null,
+    t.licencia?el("p",{class:"note gab-tab-lic"},t.licencia):null
+  );
+}
 
 /* ---------- Mesa de Gobierno Supremo: consejos enlazados, relevos y composición ---------- */
 const GAB_CONF_TXT={confirmado:"confirmado",probable:"probable",dudoso:"dudoso"};
