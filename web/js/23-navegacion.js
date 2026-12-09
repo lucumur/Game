@@ -27,7 +27,9 @@ function go(v,replaceHash=false){
     else drawFaces();
   }
   if(v==="diario")drawBook(); if(v==="planes")drawPlans(); if(v==="bio")drawBio(); if(v==="rel")drawRel();
+  if(v!=="gabinete"&&typeof gabAutoFichaVista!=="undefined")gabAutoFichaVista=null;
   if(v==="glosario")drawGlossaryMundo(); if(v==="mecanicas")drawMecanicas(); if(v==="titulos")drawTitulos(); if(v==="gabinete"&&typeof drawGabinete==="function")drawGabinete();
+  if(typeof window.syncFichaIdle==="function")window.syncFichaIdle();
   try{
     const h="#"+appMode+"/"+v;
     if(location.hash!==h){

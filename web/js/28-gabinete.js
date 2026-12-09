@@ -1,6 +1,8 @@
 /* ---------- Gabinete (sección Mundo): estructura compartimental por niveles ---------- */
 let GAB_DATA=null, GAB_BY_ID={}, GAB_RAMA_BY_ID={};
 let gabRamaActual="consejos", gabActualPorRama={}, gabInit=false;
+const gabModoTablero=Object.create(null);
+let gabAutoFichaVista=null;
 
 function natLabel(k){
   return GAB_DATA?.naturalezas?.[k]||k||"Sin especificar";
@@ -243,23 +245,54 @@ function gabSillaMesaEl(secId,a,opts={}){
     onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaAsiento(secId,a.id)}}
   };
   if(opts.pos)attrs["data-pos"]=opts.pos;
-  return el("div",attrs,
-    el("div",{class:mediaCls},...avList),
-    el("div",{class:"gab-silla-info"},
-      el("div",{class:"gab-silla-top"},
-        el("span",{class:"gab-silla-num"},"#"+a.num),
-        el("strong",{class:"gab-silla-nom"},a.nombre)
+  const tab=opts.tablero;
+  const bodyNodes=[
+    a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null,
+    a.resumen?el("p",{class:"gab-silla-desc"},a.resumen):null,
+    tab?.rol?el("div",{class:"gab-silla-rol"},
+      el("div",{class:"gab-hub-top"},
+        el("span",{class:"gab-tab-papel"},tab.rol.papel),
+        gabConfEtq(tab.rol.conf)
       ),
-      a.nombre_fr?el("span",{class:"gab-silla-fr"},a.nombre_fr):null,
-      el("span",{class:"gab-silla-tit"},noms),
-      a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null,
-      a.resumen?el("p",{class:"gab-silla-desc"},a.resumen):null,
-      sub?el("button",{type:"button",class:"btn sm gab-btn-sub gab-silla-sub",onclick:e=>{e.stopPropagation();abrirGabinete(sub.id)}},`▸ Abrir gabinete (${subN})`):null
+      tab.rol.detalle?el("p",{class:"gab-silla-desc"},tab.rol.detalle):null
+    ):(tab&&a.estado==="exilio"?el("div",{class:"gab-silla-rol ausente"},
+      el("span",{class:"gab-tab-papel"},"Ausente del despacho"),
+      a.estado_txt?el("p",{class:"gab-silla-desc"},a.estado_txt):null
+    ):null),
+    tab&&(tab.salientes.length||tab.entrantes.length)?el("div",{class:"gab-silla-vincs"},
+      ...tab.salientes.map(v=>el("button",{
+        type:"button",
+        class:"gab-vinc-chip",
+        title:v.detalle||"",
+        onclick:e=>{e.stopPropagation();openFichaTableroItem(tab.sec,"vinculo",v)}
+      },`→ ${v.a} · ${v.tipo}`)),
+      ...tab.entrantes.map(v=>el("button",{
+        type:"button",
+        class:"gab-vinc-chip entrante",
+        title:v.detalle||"",
+        onclick:e=>{e.stopPropagation();openFichaTableroItem(tab.sec,"vinculo",v)}
+      },`← ${v.de} · ${v.tipo}`))
+    ):null,
+    sub?el("button",{type:"button",class:"btn sm gab-btn-sub gab-silla-sub",onclick:e=>{e.stopPropagation();abrirGabinete(sub.id)}},`▸ Abrir gabinete (${subN})`):null
+  ].filter(Boolean);
+
+  return el("div",attrs,
+    el("div",{class:"gab-silla-head"},
+      el("div",{class:mediaCls},...avList),
+      el("div",{class:"gab-silla-id"},
+        el("div",{class:"gab-silla-top"},
+          el("span",{class:"gab-silla-num"},"#"+a.num),
+          el("strong",{class:"gab-silla-nom"},a.nombre)
+        ),
+        a.nombre_fr?el("span",{class:"gab-silla-fr"},a.nombre_fr):null,
+        el("span",{class:"gab-silla-tit"},noms)
+      ),
+      el("div",{class:"gab-silla-right"},
+        opts.preside?el("span",{class:"gab-preside-pill"},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),"Preside"):null,
+        el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
+      )
     ),
-    el("div",{class:"gab-silla-right"},
-      opts.preside?el("span",{class:"gab-preside-pill"},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),"Preside"):null,
-      el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
-    )
+    bodyNodes.length?el("div",{class:"gab-silla-body"},...bodyNodes):null
   );
 }
 
@@ -269,6 +302,73 @@ function gabTapisImpEl(sec){
     el("span",{class:"gab-tapis-imp-lbl"},"Importancia en 1722"),
     el("p",{},sec.importancia)
   );
+}
+
+const GAB_CONF_ETQ={establecido:"establecido",confirmado:"confirmado",probable:"probable",dudoso:"dudoso",licencia:"licencia creativa"};
+function gabConfEtq(c){return typeof gabConfBadge==="function"?gabConfBadge(c):(c?el("span",{class:"gab-tab-conf","data-conf":c},GAB_CONF_ETQ[c]||c):null);}
+
+function gabNormStr(s){
+  return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+}
+
+function gabTableroDataParaAsiento(sec,a){
+  const t=sec?.tablero;
+  if(!t)return {rol:null,salientes:[],entrantes:[]};
+  const rol=(t.roles||[]).find(r=>r.asiento_id===a.id)||null;
+  const hay=gabNormStr([a.titular_nombre,rol?.persona,...(a.titulares||[]).map(x=>x.nombre)].filter(Boolean).join(" "));
+  const match=nom=>{
+    const n=gabNormStr(nom);
+    return Boolean(n&&hay.includes(n));
+  };
+  const salientes=(t.vinculos||[]).filter(v=>match(v.de));
+  const entrantes=(t.vinculos||[]).filter(v=>match(v.a));
+  return {rol,salientes,entrantes};
+}
+
+function openFichaTableroItem(sec,tipo,item,reset=false){
+  if(!sec||!item)return;
+  const run=()=>{
+    const f=$("#ficha"); if(!f)return; f.innerHTML="";
+    const t=sec.tablero||{};
+    const tipoLbl=tipo==="conflicto"?`Conflicto · ${sec.nombre}`:tipo==="tema"?`Tema en la mesa (1722) · ${sec.nombre}`:`Vínculo en el despacho · ${sec.nombre}`;
+    const titulo=tipo==="conflicto"?item.titulo:tipo==="tema"?item.tema:`${item.de} → ${item.a}`;
+    const normMatch=nom=>{
+      const n=gabNormStr(nom);
+      if(!n)return null;
+      const as=(sec.asientos||[]).find(a=>{
+        const r=(t.roles||[]).find(x=>x.asiento_id===a.id);
+        return gabNormStr([a.titular_nombre,r?.persona].filter(Boolean).join(" ")).includes(n);
+      });
+      return as||null;
+    };
+    const btns=[];
+    if(tipo==="vinculo"){
+      [item.de,item.a].forEach(nom=>{
+        const as=normMatch(nom);
+        if(as)btns.push(el("button",{type:"button",class:"btn sm",onclick:()=>openFichaAsiento(sec.id,as.id)},`Asiento: ${as.titular_nombre||as.nombre}`));
+      });
+    }
+    if(sec.ficha_mesa){
+      btns.push(el("button",{type:"button",class:"btn sm",onclick:()=>openFichaMesa(sec.id)},`▸ Ficha de la mesa: ${sec.nombre}`));
+    }
+    const metaNodes=[];
+    if(item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},item.fecha));
+    if(item.tipo)metaNodes.push(el("span",{class:"gab-tab-tipo"},item.tipo));
+    if(item.conf)metaNodes.push(gabConfEtq(item.conf));
+
+    f.append(
+      typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
+      el("span",{class:"label"},tipoLbl),
+      el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
+      metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
+      el("div",{class:"rule"}),
+      item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
+      item.conf==="licencia"&&t.licencia?el("div",{class:"gab-importancia"},el("span",{class:"label"},"Nota metodológica"),el("p",{},t.licencia)):null,
+      btns.length?el("div",{class:"jer-subs"},...btns):null
+    );
+    f.hidden=false; f.querySelector(".x")?.focus();
+  };
+  if(typeof fichaIr==="function")fichaIr(run,reset); else run();
 }
 
 function gabMesaConsejoEl(sec){
@@ -282,77 +382,105 @@ function gabMesaConsejoEl(sec){
   };
   const fallbackPos=["cabecera","izq-sup","der-sup","izq-inf","der-inf"];
   const ordenPos={"cabecera":0,"izq-sup":1,"der-sup":2,"izq-inf":3,"der-inf":4};
+  const tieneTablero=Boolean(sec.tablero);
+  const esTablero=Boolean(tieneTablero&&gabModoTablero[sec.id]);
+
   const sillas=sec.asientos.map((a,idx)=>{
     const pos=posDe[a.id]||fallbackPos[idx]||"der-inf";
     const esPreside=a.id==="c-rey"||a.id==="c-regente";
-    return {pos,node:gabSillaMesaEl(sec.id,a,{pos,preside:esPreside})};
+    const tabData=esTablero?{sec,...gabTableroDataParaAsiento(sec,a)}:null;
+    return {pos,node:gabSillaMesaEl(sec.id,a,{pos,preside:esPreside,tablero:tabData})};
   }).sort((x,y)=>(ordenPos[x.pos]??9)-(ordenPos[y.pos]??9)).map(x=>x.node);
 
-  return el("div",{class:"gab-mesa-block"},
-    el("div",{class:"gab-mesa-wrap","data-piso":"parquet-versailles","aria-label":"Mesa de Gobierno Supremo: el Rey en sus consejos (1722)"},
+  const blk=el("div",{class:"gab-mesa-block"});
+  const cambiarModo=val=>{
+    if(Boolean(gabModoTablero[sec.id])===val)return;
+    gabModoTablero[sec.id]=val;
+    const nuevo=gabMesaConsejoEl(sec);
+    if(nuevo&&blk.parentNode)blk.replaceWith(nuevo);
+  };
+
+  const toggleEl=tieneTablero?el("div",{class:"gab-modo-toggle",role:"group","aria-label":"Modo de visualización del salón"},
+    el("button",{type:"button",class:"gab-modo-btn"+(!esTablero?" cur":""),"aria-pressed":String(!esTablero),onclick:()=>cambiarModo(false)},"Sala"),
+    el("button",{type:"button",class:"gab-modo-btn"+(esTablero?" cur":""),"aria-pressed":String(esTablero),onclick:()=>cambiarModo(true)},"Tablero de trabajo")
+  ):null;
+
+  const t=sec.tablero||{};
+  const tapisEl=esTablero
+    ?el("div",{class:"gab-mesa-tapis gab-mesa-tapis-tablero"},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("div",{class:"gab-tapis-bar"},
+            el("div",{class:"gab-tapis-bar-tit"},
+              el("span",{class:"gab-mesa-lis"},"⚜"),
+              el("strong",{class:"gab-mesa-tit"},"Tablero de trabajo")
+            ),
+            sec.ficha_mesa?el("button",{type:"button",class:"btn sm",onclick:()=>openFichaMesa(sec.id)},"▸ Ficha de la mesa"):null
+          ),
+          t.nota?el("p",{class:"gab-tab-tapis-nota"},t.nota):null,
+          Array.isArray(t.conflictos)&&t.conflictos.length?el("div",{class:"gab-tapis-sec"},
+            el("span",{class:"gab-tapis-imp-lbl"},`Conflictos (${t.conflictos.length} · pulsa para detalle)`),
+            el("div",{class:"gab-tapis-list"},
+              ...t.conflictos.map(c=>el("button",{
+                type:"button",
+                class:"gab-tab-item conflicto",
+                onclick:()=>openFichaTableroItem(sec,"conflicto",c)
+              },
+                c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
+                el("strong",{class:"gab-tab-item-tit"},c.titulo),
+                gabConfEtq(c.conf)
+              ))
+            )
+          ):null,
+          Array.isArray(t.temas)&&t.temas.length?el("div",{class:"gab-tapis-sec"},
+            el("span",{class:"gab-tapis-imp-lbl"},`Temas en la mesa · 1722 (${t.temas.length})`),
+            el("div",{class:"gab-tapis-list"},
+              ...t.temas.map(m=>el("button",{
+                type:"button",
+                class:"gab-tab-item tema",
+                onclick:()=>openFichaTableroItem(sec,"tema",m)
+              },
+                el("strong",{class:"gab-tab-item-tit"},m.tema),
+                gabConfEtq(m.conf)
+              ))
+            )
+          ):null,
+          t.licencia?el("p",{class:"gab-tab-tapis-lic"},t.licencia):null
+        )
+      )
+    :el("div",{class:"gab-mesa-tapis gab-mesa-tapis-btn",role:"button",tabindex:"0","aria-label":"Abrir la ficha de la mesa",
+        onclick:()=>openFichaMesa(sec.id),
+        onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaMesa(sec.id)}}},
+        el("div",{class:"gab-mesa-tapis-in"},
+          el("span",{class:"gab-mesa-lis"},"⚜"),
+          el("strong",{class:"gab-mesa-tit"},"El Rey en sus consejos"),
+          el("span",{class:"gab-mesa-sub"},sec.nombre_fr||"Le Roi en ses conseils"),
+          sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):null,
+          gabTapisImpEl(sec),
+          el("span",{class:"gab-mesa-sub gab-mesa-abrir"},"▸ Ficha de la mesa")
+        )
+      );
+
+  blk.append(
+    el("div",{class:"gab-mesa-wrap"+(esTablero?" modo-tablero":""),"data-piso":"parquet-versailles","aria-label":"Mesa de Gobierno Supremo: el Rey en sus consejos (1722)"},
       el("div",{class:"gab-mesa-head"},
-        el("span",{class:"label"},"Cúspide de la soberanía · Versalles, 1722"),
-        el("span",{class:"note"},"Pulsa un asiento para su ficha, o el tapete para la ficha de la mesa")
-      ),
-      el("div",{class:"gab-mesa-stage"},
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-btn",role:"button",tabindex:"0","aria-label":"Abrir la ficha de la mesa",
-          onclick:()=>openFichaMesa(sec.id),
-          onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaMesa(sec.id)}}},
-          el("div",{class:"gab-mesa-tapis-in"},
-            el("span",{class:"gab-mesa-lis"},"⚜"),
-            el("strong",{class:"gab-mesa-tit"},"El Rey en sus consejos"),
-            el("span",{class:"gab-mesa-sub"},sec.nombre_fr||"Le Roi en ses conseils"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):null,
-            gabTapisImpEl(sec),
-            el("span",{class:"gab-mesa-sub gab-mesa-abrir"},"▸ Ficha de la mesa")
-          )
+        el("div",{class:"gab-mesa-head-txt"},
+          el("span",{class:"label"},"Cúspide de la soberanía · Versalles, 1722"),
+          el("span",{class:"note"},esTablero?"Pulsa un rol, vínculo, conflicto o tema para abrirlo en la barra lateral":"Pulsa un asiento para su ficha, el tapete para la mesa, o cambia a Tablero")
         ),
+        toggleEl
+      ),
+      el("div",{class:"gab-mesa-stage"+(esTablero?" modo-tablero":"")},
+        tapisEl,
         ...sillas
       )
     ),
-    gabTableroEl(sec),
     gabConsejosHubEl(sec),
     gabRelevosEl(sec.relevos)
   );
+  return blk;
 }
 
-
-/* ---------- Mesa de Gobierno Supremo: tablero de trabajo (roles, vínculos, conflictos, temas) ---------- */
-const GAB_CONF_ETQ={establecido:"establecido",confirmado:"confirmado",probable:"probable",dudoso:"dudoso",licencia:"licencia creativa"};
-function gabConfEtq(c){return gabConfBadge(c);}
-function gabTableroEl(sec){
-  const t=sec?.tablero; if(!t)return null;
-  const blk=(tit,...nodes)=>el("div",{class:"gab-tab-blk"},el("span",{class:"label"},tit),...nodes);
-  const roles=Array.isArray(t.roles)?el("div",{class:"gab-hub-grid"},...t.roles.map(r=>{
-    const a=(sec.asientos||[]).find(x=>x.id===r.asiento_id);
-    const ir=a?()=>openFichaAsiento(sec.id,a.id):null;
-    const attrs={class:"gab-hub-card gab-tab-rol"};
-    if(ir)Object.assign(attrs,{role:"button",tabindex:"0",onclick:ir,onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();ir()}}});
-    return el("div",attrs,
-      el("div",{class:"gab-hub-top"},el("strong",{class:"gab-hub-nom"},r.persona),gabConfEtq(r.conf)),
-      el("span",{class:"gab-tab-papel"},r.papel),
-      el("p",{class:"gab-silla-desc"},r.detalle||""));
-  })):null;
-  const vinc=Array.isArray(t.vinculos)?el("ul",{class:"gab-tab-list"},...t.vinculos.map(v=>el("li",{},
-    el("strong",{},`${v.de} → ${v.a}`)," ",el("span",{class:"gab-tab-tipo"},v.tipo)," ",gabConfEtq(v.conf),
-    el("p",{class:"gab-silla-desc"},v.detalle||"")))):null;
-  const conf=Array.isArray(t.conflictos)?el("div",{class:"gab-hub-grid"},...t.conflictos.map(c=>el("div",{class:"gab-hub-card gab-tab-conflicto"},
-    el("span",{class:"gab-tl-fecha"},c.fecha||""),
-    el("div",{class:"gab-hub-top"},el("strong",{class:"gab-hub-nom"},c.titulo),gabConfEtq(c.conf)),
-    el("p",{class:"gab-silla-desc"},c.detalle||"")))):null;
-  const temas=Array.isArray(t.temas)?el("ul",{class:"gab-tab-list"},...t.temas.map(m=>el("li",{},
-    el("strong",{},m.tema)," ",gabConfEtq(m.conf),el("p",{class:"gab-silla-desc"},m.detalle||"")))):null;
-  return el("div",{class:"gab-hub gab-tablero"},
-    el("div",{class:"gab-hub-head"},el("span",{class:"label"},t.titulo||"Tablero de trabajo")),
-    t.nota?el("p",{class:"gab-tab-nota"},t.nota):null,
-    roles?blk("Papeles en el despacho",roles):null,
-    vinc?blk("Vínculos que se observan",vinc):null,
-    conf?blk("Conflictos",conf):null,
-    temas?blk("Temas en la mesa (1722)",temas):null,
-  );
-}
-
-/* ---------- Mesa de Gobierno Supremo: consejos enlazados, relevos y composición ---------- */
+/* ---------- Mesa de Gobierno Supremo: consejos enlazados y relevos ---------- */
 const GAB_CONF_TXT={confirmado:"confirmado",probable:"probable",dudoso:"dudoso"};
 function gabIrA(gabId,asientoId){
   if(asientoId){abrirGabinete(gabId);setTimeout(()=>openFichaAsiento(gabId,asientoId,true),0);}
@@ -473,7 +601,7 @@ function gabRegenciaComposicionEl(){
     el("p",{class:"note"},`Calculado sobre los ${total} asientos de la mesa 1.R. Fuera figuran los que se retiraron por la querella de precedencia de 1722 y Villeroy, arrestado en agosto. La Vrillière se cuenta como secretario del consejo.`)
   );
 }
-function openFichaMesa(gabId,reset=false){
+function openFichaMesa(gabId,reset=false,opts={}){
   const g=GAB_BY_ID[gabId]; const fm=g?.ficha_mesa;
   if(!g||!fm)return;
   const run=()=>{
@@ -494,7 +622,7 @@ function openFichaMesa(gabId,reset=false){
       ...sec,
       Array.isArray(fm.fuentes)&&fm.fuentes.length?el("span",{class:"note"},"Fuentes: "+fm.fuentes.join(" · ")):null
     );
-    f.hidden=false; f.querySelector(".x")?.focus();
+    f.hidden=false; if(!opts.noFocus)f.querySelector(".x")?.focus();
   };
   if(typeof fichaIr==="function")fichaIr(run,reset); else run();
 }
@@ -1590,6 +1718,17 @@ function drawGabinete(){
 
   /* 2. Si estamos en la raíz de la rama y hay múltiples secciones de nivel 1, mostrarlas en bloques */
   const seccionesN1=(GAB_DATA.gabinetes||[]).filter(g=>g.rama===rama.id&&g.nivel===1);
+  const autoAbrirMesa=()=>{
+    const esDesktop=typeof window!=="undefined"&&window.matchMedia("(min-width: 1120px)").matches;
+    const enGab=typeof current!=="undefined"&&current==="gabinete";
+    if(esDesktop&&enGab&&gabAutoFichaVista!==rama.id){
+      gabAutoFichaVista=rama.id;
+      const target=gab?.ficha_mesa?gab:seccionesN1.find(s=>s.ficha_mesa);
+      if(target&&$("#ficha")?.hidden)openFichaMesa(target.id,true,{noFocus:true});
+    }
+    if(typeof window.syncFichaIdle==="function")window.syncFichaIdle();
+  };
+
   if(gab.id===rama.raiz_id&&seccionesN1.length>1){
     if(head)head.hidden=true;
     seccionesN1.forEach(sec=>{
@@ -1605,6 +1744,7 @@ function drawGabinete(){
       );
     });
     drawIndiceRama(rama,gab.id);
+    autoAbrirMesa();
     return;
   }
 
@@ -1624,6 +1764,7 @@ function drawGabinete(){
 
   /* 4. Índice plegable de la rama */
   drawIndiceRama(rama,gab.id);
+  autoAbrirMesa();
 }
 
 function openFichaAsiento(gabId,asientoId,reset=false){
