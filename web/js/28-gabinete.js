@@ -362,7 +362,6 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
       el("div",{class:"rule"}),
       item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
-      item.conf==="licencia"&&t.licencia?el("div",{class:"gab-importancia"},el("span",{class:"label"},"Nota metodológica"),el("p",{},t.licencia)):null,
       btns.length?el("div",{class:"jer-subs"},...btns):null
     );
     f.hidden=false; f.querySelector(".x")?.focus();
