@@ -871,69 +871,677 @@
             "fecha": "1715–1723",
             "titulo": "Suspensión del Consejo de Arriba",
             "detalle": "La minoría deja sin consejo a los ministros de Estado de Luis XIV; los grandes del reinado anterior (Torcy, Villeroy) pierden el acceso a la decisión.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1715-09-02",
+              "antecedentes": "Luis XIV gobernó cincuenta años con el Consejo de Arriba: tres a cinco ministros de Estado, casi todos de toga, y ningún príncipe ni prelado. Su testamento (1714) preveía para la minoría un Consejo de Regencia de composición fijada, que decidiría por mayoría, con Orleans como simple presidente y el duque de Maine a cargo de la educación del Rey y de su Casa militar.",
+              "en_la_corte": "Los duques y pares celebran el fin del «despotismo ministerial» de los secretarios de Estado burgueses y esperan gobernar por fin, como soñaba el círculo del difunto duque de Borgoña.",
+              "en_el_despacho": "Orleans necesita al Parlamento para romper el testamento y a la alta nobleza para gobernar sin los hombres de Luis XIV. Al Parlamento le devuelve el derecho de amonestación antes del registro; a los grandes, los consejos.",
+              "discusion": "Si respetar el testamento y aceptar una regencia en minoría, o anularlo; y qué hacer con los ministros del reinado anterior.",
+              "opciones": [
+                {
+                  "opcion": "Aceptar el testamento: regencia vigilada, Maine con la persona del Rey y la guardia.",
+                  "quien": "Maine y los fieles de Madame de Maintenon"
+                },
+                {
+                  "opcion": "Anularlo y seguir gobernando con los ministros de Luis XIV.",
+                  "quien": "La vieja administración (Torcy, Voysin)"
+                },
+                {
+                  "opcion": "Anularlo y sustituir a los ministros por consejos de grandes señores.",
+                  "quien": "Orleans, Saint-Simon, el círculo de Borgoña"
+                }
+              ],
+              "decision": "El 2 de septiembre de 1715 el Parlamento concede a Orleans la regencia plena. El Consejo de Arriba queda suspendido; se crean el Consejo de Regencia y siete consejos particulares: la polisinodia.",
+              "implicados": [
+                {
+                  "nombre": "Felipe II de Orleans",
+                  "id": "p03",
+                  "postura": "Impulsa la anulación"
+                },
+                {
+                  "nombre": "Duque de Maine",
+                  "id": "p18",
+                  "postura": "Pierde el mando que le daba el testamento"
+                },
+                {
+                  "nombre": "Saint-Simon",
+                  "id": "p22",
+                  "postura": "Inspira el gobierno por consejos"
+                },
+                {
+                  "nombre": "Torcy",
+                  "id": "p161",
+                  "postura": "Ministro de Luis XIV, pierde el despacho y conserva el asiento"
+                },
+                {
+                  "nombre": "Villeroy",
+                  "id": "p09",
+                  "postura": "Conserva el cargo de gobernador del Rey"
+                }
+              ],
+              "consecuencias": [
+                {
+                  "texto": "El Parlamento recupera las amonestaciones y las usará contra el Regente hasta el lit de justice de agosto de 1718.",
+                  "fecha_iso": "1715-09-15"
+                },
+                {
+                  "texto": "La polisinodia se suprime el 24 de septiembre de 1718 (salvo Marina) y vuelven los secretarios de Estado.",
+                  "fecha_iso": "1718-09-24"
+                },
+                {
+                  "texto": "Sin Consejo de Arriba, el gobierno real pasa al despacho del Regente con Dubois.",
+                  "fecha_iso": "1722-02-01"
+                },
+                {
+                  "texto": "Con la mayoría del Rey, el 16 de febrero de 1723, se restablece el Consejo de Estado.",
+                  "fecha_iso": "1723-02-16"
+                }
+              ]
+            }
           },
           {
             "fecha": "Feb. 1722",
             "titulo": "Querella de precedencia",
             "detalle": "Dubois y Rohan entran en el Consejo de Regencia como cardenales por encima de duques y mariscales; Villars, Noailles y Antin se retiran el 22/02.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-02-22",
+              "antecedentes": "Dubois es cardenal desde julio de 1721. Luis XIV no admitió a ningún prelado en su consejo tras Mazarino; los cardenales reclamaban preceder a todos salvo a los príncipes de la sangre, y los duques y pares nunca lo aceptaron.",
+              "en_la_corte": "Que el hijo de un boticario de Brive se siente por encima de los pares del reino es una afrenta: los duques hablan de la dignidad de la paría ultrajada.",
+              "en_el_despacho": "El Regente quiere dar a Dubois peso en el consejo antes de hacerle primer ministro. Que entre a la vez el cardenal de Rohan, príncipe y Gran Limosnero, hace que la precedencia parezca una regla y no un favor.",
+              "discusion": "Si Dubois entra en el Consejo de Regencia, con qué rango, y si se puede gobernar sin los duques y mariscales que amenazan con irse.",
+              "opciones": [
+                {
+                  "opcion": "Dubois entra sin precedencia de cardenal.",
+                  "quien": "Los duques y pares"
+                },
+                {
+                  "opcion": "Dubois entra con precedencia y se asume la retirada de los ofendidos.",
+                  "quien": "Dubois"
+                },
+                {
+                  "opcion": "Dubois no entra y sigue gobernando desde el despacho privado.",
+                  "quien": "Prudentes del entorno del Regente"
+                }
+              ],
+              "decision": "En febrero de 1722 Dubois y Rohan toman asiento con precedencia. El 22 de febrero Villars, Noailles y Antin abandonan el consejo.",
+              "implicados": [
+                {
+                  "nombre": "Guillaume Dubois",
+                  "id": "p07",
+                  "postura": "Exige la precedencia"
+                },
+                {
+                  "nombre": "Cardenal de Rohan",
+                  "id": "p32",
+                  "postura": "Entra con él"
+                },
+                {
+                  "nombre": "Felipe II de Orleans",
+                  "id": "p03",
+                  "postura": "Decide a favor de Dubois"
+                },
+                {
+                  "nombre": "Villars",
+                  "id": "p23",
+                  "postura": "Se retira en protesta"
+                },
+                {
+                  "nombre": "Duque de Noailles",
+                  "id": "p24",
+                  "postura": "Se retira; será desterrado"
+                },
+                {
+                  "nombre": "Duque de Antin",
+                  "id": "p21",
+                  "postura": "Se retira"
+                },
+                {
+                  "nombre": "D'Aguesseau",
+                  "id": "p141",
+                  "postura": "Se opone desde la Cancillería"
+                }
+              ],
+              "consecuencias": [
+                {
+                  "texto": "El consejo queda sin sus críticos: lo que llega a la mesa ya no encuentra oposición.",
+                  "fecha_iso": "1722-02-22"
+                },
+                {
+                  "texto": "El canciller d'Aguesseau es desterrado seis días después.",
+                  "fecha_iso": "1722-02-28"
+                },
+                {
+                  "texto": "Noailles es desterrado a sus tierras en mayo.",
+                  "fecha_iso": "1722-05-15"
+                },
+                {
+                  "texto": "Sin rivales en la mesa, Dubois es nombrado primer ministro en agosto.",
+                  "fecha_iso": "1722-08-22"
+                }
+              ]
+            }
           },
           {
             "fecha": "28 feb. 1722",
             "titulo": "Destierro de d'Aguesseau",
             "detalle": "El Canciller, contrario a Dubois y a la precedencia de los cardenales, es enviado a Fresnes; los sellos pasan a Armenonville.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-02-28",
+              "antecedentes": "Canciller desde 1717 y gran figura de la toga. Ya fue desterrado a Fresnes en 1718 por oponerse al Sistema de Law, y el Regente le devolvió los sellos en junio de 1720, en plena quiebra, para calmar al Parlamento.",
+              "en_la_corte": "Se dice que cae por solidaridad con los duques en la querella de los cardenales.",
+              "en_el_despacho": "Es el último contrapeso de toga a Dubois en el consejo, y tras la quiebra de Law el Regente ya no le necesita ante el Parlamento.",
+              "discusion": "Cómo apartar a un Canciller que no se puede destituir: el cargo es vitalicio e inamovible.",
+              "opciones": [
+                {
+                  "opcion": "Mantenerle y soportar su oposición.",
+                  "quien": "El Parlamento y la toga"
+                },
+                {
+                  "opcion": "Retirarle los sellos y dejarle en la corte.",
+                  "quien": "Una salida intermedia"
+                },
+                {
+                  "opcion": "Retirarle los sellos y alejarle a sus tierras.",
+                  "quien": "Dubois"
+                }
+              ],
+              "decision": "El 28 de febrero de 1722 los sellos pasan a Armenonville y d'Aguesseau parte a Fresnes. Conserva el título de Canciller.",
+              "implicados": [
+                {
+                  "nombre": "D'Aguesseau",
+                  "id": "p141",
+                  "postura": "Desterrado"
+                },
+                {
+                  "nombre": "Armenonville",
+                  "id": "p25",
+                  "postura": "Beneficiado: recibe los sellos"
+                },
+                {
+                  "nombre": "Morville",
+                  "id": "p142",
+                  "postura": "Su hijo; pasa a la Marina el mismo día"
+                },
+                {
+                  "nombre": "Guillaume Dubois",
+                  "id": "p07",
+                  "postura": "Se libra de un opositor"
+                },
+                {
+                  "nombre": "Joly de Fleury",
+                  "id": "p144",
+                  "postura": "Aliado togado en el Parlamento"
+                }
+              ],
+              "consecuencias": [
+                {
+                  "texto": "El Sello queda en manos dóciles: lo que decide el despacho se oficializa sin fricción.",
+                  "fecha_iso": "1722-02-28"
+                },
+                {
+                  "texto": "La casa Fleuriau asciende: el padre guarda los sellos y el hijo lleva la Marina.",
+                  "fecha_iso": "1722-02-28"
+                },
+                {
+                  "texto": "D'Aguesseau vuelve en 1727, pero los sellos pasan a Chauvelin; no los recupera hasta 1737.",
+                  "fecha_iso": "1727-08-15"
+                }
+              ]
+            }
           },
           {
             "fecha": "13 ago. 1722",
             "titulo": "Caída de Villeroy",
             "detalle": "El gobernador del Rey, hostil a Dubois y celoso de su acceso al niño, es arrestado en Versalles y enviado a Lyon; le sustituye Charost.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-08-13",
+              "antecedentes": "Gobernador del Rey por testamento de Luis XIV, de quien fue amigo de juventud. Desde 1715 se niega a dejar al Rey a solas con el Regente: la sombra de las muertes de la familia real en 1711–1712 alimenta los rumores de envenenamiento contra Orleans.",
+              "en_la_corte": "Villeroy se presenta como guardián del Rey frente a un Regente sospechoso; se burla de Dubois y no oculta su desprecio.",
+              "en_el_despacho": "Mientras Villeroy vigile, el Regente no puede preparar al Rey para gobernar ni Dubois acercarse a él. Y Villeroy rechaza cualquier reconciliación con Dubois.",
+              "discusion": "Si se le puede tolerar hasta la mayoría del Rey en febrero de 1723, o si hay que apartarle antes.",
+              "opciones": [
+                {
+                  "opcion": "Tolerarle hasta la mayoría.",
+                  "quien": "Los prudentes, por miedo al dolor del Rey"
+                },
+                {
+                  "opcion": "Negociar un retiro honroso.",
+                  "quien": "Intermediarios de la corte"
+                },
+                {
+                  "opcion": "Esperar un incidente y arrestarle.",
+                  "quien": "Dubois"
+                }
+              ],
+              "decision": "El 10 de agosto Villeroy impide al Regente hablar a solas con el Rey. El 13 es arrestado en Versalles y enviado a sus tierras y luego a Lyon. Charost le sustituye como gobernador.",
+              "implicados": [
+                {
+                  "nombre": "Villeroy",
+                  "id": "p09",
+                  "postura": "Arrestado"
+                },
+                {
+                  "nombre": "Felipe II de Orleans",
+                  "id": "p03",
+                  "postura": "Ordena el arresto"
+                },
+                {
+                  "nombre": "Guillaume Dubois",
+                  "id": "p07",
+                  "postura": "Lo prepara"
+                },
+                {
+                  "nombre": "Luis XV",
+                  "id": "p01",
+                  "postura": "Pierde a su gobernador; lo siente"
+                },
+                {
+                  "nombre": "Fleury",
+                  "id": "p08",
+                  "postura": "Ligado a Villeroy por promesa"
+                },
+                {
+                  "nombre": "Charost",
+                  "id": "p10",
+                  "postura": "Nuevo gobernador"
+                }
+              ],
+              "consecuencias": [
+                {
+                  "texto": "Fleury se marcha y vuelve: su ascendiente sobre el Rey queda probado.",
+                  "fecha_iso": "1722-08-14"
+                },
+                {
+                  "texto": "Sin Villeroy, Dubois es nombrado primer ministro días después.",
+                  "fecha_iso": "1722-08-22"
+                }
+              ]
+            }
           },
           {
             "fecha": "Ago. 1722",
             "titulo": "Fleury amenaza con irse",
             "detalle": "El preceptor se retira tras el arresto de Villeroy y vuelve a petición del Rey: primera prueba de su ascendiente sobre Luis XV.",
-            "conf": "probable"
+            "conf": "probable",
+            "expediente": {
+              "fecha_iso": "1722-08-14",
+              "antecedentes": "Preceptor del Rey desde 1715 por testamento de Luis XIV. Había prometido a Villeroy que, si el gobernador caía, él también se iría.",
+              "en_la_corte": "Al desaparecer Fleury, la corte cree que ha caído con Villeroy.",
+              "en_el_despacho": "El Regente teme la reacción del Rey: Fleury es la persona en quien más confía el niño.",
+              "discusion": "Si dejar marchar al preceptor, sustituirle o hacerle volver.",
+              "opciones": [
+                {
+                  "opcion": "Dejarle ir.",
+                  "quien": "Los que temen su influencia"
+                },
+                {
+                  "opcion": "Buscarle y pedirle que vuelva.",
+                  "quien": "El Regente, ante el desconsuelo del Rey"
+                },
+                {
+                  "opcion": "Nombrar a otro preceptor.",
+                  "quien": "Nadie con peso lo propone"
+                }
+              ],
+              "decision": "El Rey se desconsuela; el Regente manda buscar a Fleury, que vuelve en pocos días.",
+              "implicados": [
+                {
+                  "nombre": "Fleury",
+                  "id": "p08",
+                  "postura": "Se retira y vuelve"
+                },
+                {
+                  "nombre": "Luis XV",
+                  "id": "p01",
+                  "postura": "Exige su vuelta"
+                },
+                {
+                  "nombre": "Felipe II de Orleans",
+                  "id": "p03",
+                  "postura": "Cede"
+                },
+                {
+                  "nombre": "Villeroy",
+                  "id": "p09",
+                  "postura": "Causa de la promesa"
+                }
+              ],
+              "consecuencias": [
+                {
+                  "texto": "Fleury se vuelve intocable a ojos del Rey.",
+                  "fecha_iso": "1722-08-20"
+                },
+                {
+                  "texto": "Es la base de su poder futuro: en 1726 gobernará Francia sin título de primer ministro.",
+                  "fecha_iso": "1726-06-11"
+                }
+              ]
+            }
           },
           {
             "fecha": "1722",
             "titulo": "La bula Unigenitus",
             "detalle": "Aceptantes (Rohan, Bissy, Dubois) frente a apelantes (el cardenal de Noailles, el Parlamento): Dubois necesita Roma para su capelo y su autoridad.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1720-12-04",
+              "antecedentes": "La bula de Clemente XI (1713) condenó 101 proposiciones de Quesnel. Luis XIV la impuso; tras su muerte, el cardenal de Noailles, arzobispo de París, y varios obispos apelaron a un futuro concilio (1717).",
+              "en_la_corte": "Jansenistas y galicanos frente a «constitucionarios»: cada nombramiento de obispo se lee en clave de la bula.",
+              "en_el_despacho": "Dubois necesita a Roma para su capelo y para su autoridad: le conviene apagar la querella sin humillar al arzobispo de París.",
+              "discusion": "Cómo imponer la paz religiosa sin romper con Roma ni con el Parlamento galicano.",
+              "opciones": [
+                {
+                  "opcion": "Imponer la bula por la fuerza.",
+                  "quien": "Bissy, Rohan y los aceptantes"
+                },
+                {
+                  "opcion": "Dejar hacer a los apelantes.",
+                  "quien": "El cardenal de Noailles, el Parlamento"
+                },
+                {
+                  "opcion": "Un acomodo con explicaciones que salven la cara a Noailles.",
+                  "quien": "Dubois y el Regente"
+                }
+              ],
+              "decision": "Se impone el acomodo de 1720: una declaración real que el Parlamento, desterrado en Pontoise, acaba registrando a fines de año. Noailles acepta con reservas.",
+              "implicados": [
+                {
+                  "nombre": "Cardenal de Noailles",
+                  "id": "p73",
+                  "postura": "Apelante; acepta con reservas"
+                },
+                {
+                  "nombre": "Cardenal de Bissy",
+                  "id": "p75",
+                  "postura": "Aceptante intransigente"
+                },
+                {
+                  "nombre": "Cardenal de Rohan",
+                  "id": "p32",
+                  "postura": "Aceptante"
+                },
+                {
+                  "nombre": "Guillaume Dubois",
+                  "id": "p07",
+                  "postura": "Busca el acomodo"
+                },
+                {
+                  "nombre": "Joly de Fleury",
+                  "id": "p144",
+                  "postura": "Galicano en el Parlamento"
+                }
+              ],
+              "consecuencias": [
+                {
+                  "texto": "Dubois recibe el capelo en julio de 1721.",
+                  "fecha_iso": "1721-07-16"
+                },
+                {
+                  "texto": "La querella sigue latente: en 1722 divide los nombramientos del Consejo de Conciencia.",
+                  "fecha_iso": "1722-01-01"
+                }
+              ]
+            }
           }
         ],
         "temas": [
           {
             "tema": "Exteriores",
             "detalle": "Alianza inglesa, preparación del Congreso de Cambrai y reconciliación con España por los matrimonios (la Infanta llega a París el 2/03/1722).",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1721-03-27",
+              "situacion": "Tras la guerra contra España (1719–1720), Francia sostiene a la vez la alianza con Inglaterra y la reconciliación con Madrid: tratado de 1721 y doble compromiso matrimonial. Luis de Asturias se casa con Mademoiselle de Montpensier, hija del Regente, en enero de 1722, y la Infanta Mariana Victoria llega a París el 2 de marzo para ser criada como futura reina. Queda pendiente el Congreso de Cambrai, que debe arreglar las disputas de España con el Emperador.",
+              "en_la_corte": "La corte festeja a la pequeña Infanta, de cuatro años, y se pregunta cuándo dará el Rey un heredero con una prometida tan niña.",
+              "en_el_despacho": "Dubois sostiene el equilibrio: Londres garantiza la sucesión de Orleans si el Rey muriera; Madrid, la paz en el sur. No puede perder ninguna de las dos.",
+              "posturas": [
+                {
+                  "quien": "Dubois",
+                  "id": "p07",
+                  "postura": "Alianza inglesa como eje; España, aliada pero vigilada"
+                },
+                {
+                  "quien": "Felipe V",
+                  "id": "p40",
+                  "postura": "Quiere los ducados italianos para los hijos de Isabel de Farnesio"
+                },
+                {
+                  "quien": "Luke Schaub",
+                  "id": "p39",
+                  "postura": "Inglaterra vigila Gibraltar y el comercio de Indias"
+                },
+                {
+                  "quien": "Torcy",
+                  "id": "p161",
+                  "postura": "Escuela de Luis XIV: desconfía de Londres"
+                }
+              ],
+              "opciones": [
+                "Mantener el doble juego Londres–Madrid y llegar a Cambrai como mediador.",
+                "Inclinarse por España y la familia borbónica, a costa de Inglaterra.",
+                "Inclinarse por Inglaterra y el Emperador, a costa de España."
+              ],
+              "proximo_paso": "Fijar las instrucciones de los plenipotenciarios para Cambrai.",
+              "hitos": [
+                {
+                  "fecha_iso": "1722-01-20",
+                  "texto": "Boda de Luis de Asturias con Mademoiselle de Montpensier en Lerma."
+                },
+                {
+                  "fecha_iso": "1722-03-02",
+                  "texto": "La Infanta Mariana Victoria llega a París."
+                }
+              ]
+            }
           },
           {
             "tema": "Consagración",
             "detalle": "Preparativos de Reims (25/10/1722): ceremonial, pares que oficiarán y gastos.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-06-15",
+              "situacion": "El Rey debe ser consagrado en Reims antes de su mayoría. Hay que fijar la fecha, el ceremonial y quién ocupa cada papel: los seis pares laicos medievales, cuyas casas se han extinguido, serán representados por príncipes de la sangre, y el arzobispo de Reims oficia la unción.",
+              "en_la_corte": "Cada casa calcula qué papel le toca en la ceremonia: un sitio en Reims es una prueba pública de rango.",
+              "en_el_despacho": "La consagración debe mostrar a un Rey legítimo y a un Regente leal antes de la mayoría. También cuesta dinero en plena liquidación de Law.",
+              "posturas": [
+                {
+                  "quien": "Felipe II de Orleans",
+                  "id": "p03",
+                  "postura": "Representa a uno de los pares laicos; quiere una ceremonia impecable"
+                },
+                {
+                  "quien": "Arzobispo de Reims",
+                  "id": "p74",
+                  "postura": "Oficia la unción"
+                },
+                {
+                  "quien": "Duque de Bouillon",
+                  "id": null,
+                  "postura": "Gran Chambelán: le toca calzar al Rey"
+                },
+                {
+                  "quien": "Los duques y pares",
+                  "id": null,
+                  "postura": "Vigilan su precedencia frente a príncipes y legitimados"
+                }
+              ],
+              "opciones": [
+                "Ceremonia completa en Reims antes de la mayoría.",
+                "Retrasarla hasta después de febrero de 1723.",
+                "Ceremonia reducida por motivos de gasto."
+              ],
+              "proximo_paso": "Fijar la fecha y la lista de oficiantes.",
+              "hitos": [
+                {
+                  "fecha_iso": "1722-10-25",
+                  "texto": "Consagración de Luis XV en Reims."
+                }
+              ]
+            }
           },
           {
             "tema": "Finanzas tras Law",
             "detalle": "Liquidación del Visa, vuelta del Interventor General (Dodun, abril) y de los intendentes de finanzas.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1721-01-26",
+              "situacion": "La quiebra del Sistema de Law (1720) deja papel moneda sin valor y deudas por todas partes. La comisión del Visa, dirigida por los hermanos Pâris, revisa los títulos para reducirlos. En abril de 1722 vuelve el Interventor General con Dodun, y en marzo los intendentes de finanzas.",
+              "en_la_corte": "Unos se arruinaron con el papel y otros se hicieron de oro: los nuevos ricos del Sistema son blanco de burlas y de envidia.",
+              "en_el_despacho": "El Visa permite reducir la deuda del Estado castigando a los especuladores; cuanto más se recorta, más enemigos se hacen entre los acreedores.",
+              "posturas": [
+                {
+                  "quien": "Pâris-Duverney",
+                  "id": "p99",
+                  "postura": "Rigor contable: recortar la deuda título por título"
+                },
+                {
+                  "quien": "Dodun",
+                  "id": "p26",
+                  "postura": "Volver a la hacienda ordinaria de Luis XIV"
+                },
+                {
+                  "quien": "John Law",
+                  "id": "p103",
+                  "postura": "En el exilio; sus partidarios defienden el crédito"
+                }
+              ],
+              "opciones": [
+                "Reconocer todas las deudas y pagar con nuevos impuestos.",
+                "Reducirlas por revisión (el Visa) y gravar a los enriquecidos.",
+                "Una bancarrota parcial abierta."
+              ],
+              "proximo_paso": "Cerrar el Visa y fijar las nuevas rentas.",
+              "hitos": [
+                {
+                  "fecha_iso": "1722-04-21",
+                  "texto": "Dodun, Interventor General."
+                }
+              ]
+            }
           },
           {
             "tema": "Religión",
             "detalle": "Unigenitus y nombramientos episcopales del Consejo de Conciencia.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-01-01",
+              "situacion": "El Consejo de Conciencia reparte obispados y abadías en plena querella de la bula Unigenitus. En 1722 cambian el confesor del Rey, ahora el jesuita Linières, y la sede de Reims, que debe consagrar al Rey.",
+              "en_la_corte": "Cada nombramiento se lee como victoria de los aceptantes o de los apelantes.",
+              "en_el_despacho": "Los beneficios eclesiásticos son moneda política: con ellos se paga lealtad y se gana a Roma.",
+              "posturas": [
+                {
+                  "quien": "Cardenal de Bissy",
+                  "id": "p75",
+                  "postura": "Solo obispos aceptantes"
+                },
+                {
+                  "quien": "Cardenal de Noailles",
+                  "id": "p73",
+                  "postura": "Defiende a los apelantes de su diócesis"
+                },
+                {
+                  "quien": "Cardenal de Rohan",
+                  "id": "p32",
+                  "postura": "Gran Limosnero; aceptante con peso en la Capilla"
+                },
+                {
+                  "quien": "Padre de Linières",
+                  "id": "p44",
+                  "postura": "Nuevo confesor del Rey"
+                }
+              ],
+              "opciones": [
+                "Nombrar solo a aceptantes.",
+                "Equilibrar entre las dos facciones.",
+                "Usar los beneficios para premiar lealtades al Regente, sin mirar la bula."
+              ],
+              "proximo_paso": "Proveer las sedes vacantes antes de la consagración.",
+              "hitos": []
+            }
           },
           {
             "tema": "La persona del Rey",
             "detalle": "Gobernador, preceptor y casa del Rey: el relevo de Villeroy por Charost.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-06-15",
+              "situacion": "Con doce años, el Rey vive rodeado de quienes le nombró el testamento: Villeroy como gobernador y Fleury como preceptor. Monsieur le Duc es superintendente de su educación desde 1718. Está prometido a una Infanta de cuatro años y su mayoría llega en febrero de 1723.",
+              "en_la_corte": "Quien está cerca del Rey en 1722 estará cerca del poder en 1723: todos miden su acceso al niño.",
+              "en_el_despacho": "El Regente necesita preparar al Rey para gobernar y ganarse su confianza antes de la mayoría; Villeroy es el obstáculo.",
+              "posturas": [
+                {
+                  "quien": "Villeroy",
+                  "id": "p09",
+                  "postura": "No deja al Rey a solas con el Regente"
+                },
+                {
+                  "quien": "Fleury",
+                  "id": "p08",
+                  "postura": "Gana la confianza del niño sin hacer ruido"
+                },
+                {
+                  "quien": "Monsieur le Duc",
+                  "id": "p12",
+                  "postura": "Superintendente de la educación; quiere su parte"
+                },
+                {
+                  "quien": "Felipe II de Orleans",
+                  "id": "p03",
+                  "postura": "Quiere despachar con el Rey a solas"
+                }
+              ],
+              "opciones": [
+                "Mantener la casa del Rey tal como la dejó el testamento.",
+                "Sustituir al gobernador antes de la mayoría.",
+                "Esperar a febrero de 1723 y reorganizarlo todo entonces."
+              ],
+              "proximo_paso": "Decidir qué se hace con Villeroy.",
+              "hitos": [
+                {
+                  "fecha_iso": "1722-08-13",
+                  "texto": "Arresto de Villeroy; Charost, nuevo gobernador."
+                }
+              ]
+            }
           },
           {
             "tema": "Provenza",
             "detalle": "Final de la peste de Marsella (1720–1722) y levantamiento de los cordones sanitarios.",
-            "conf": "probable"
+            "conf": "probable",
+            "expediente": {
+              "fecha_iso": "1720-05-25",
+              "situacion": "La peste llegó a Marsella en mayo de 1720 con el navío Grand-Saint-Antoine y mató a buena parte de la ciudad y de la Provenza. Un cordón sanitario, con un muro de piedra en el Vaucluse, aísla la región. En 1722 la epidemia se apaga, con un rebrote en Marsella en primavera.",
+              "en_la_corte": "Se cuentan los muertos por decenas de miles y se celebra al obispo Belsunce, que no abandonó la ciudad.",
+              "en_el_despacho": "Mientras dure el cordón, el comercio de Marsella con Levante está parado y la provincia no paga impuestos.",
+              "posturas": [
+                {
+                  "quien": "Obispo de Belsunce",
+                  "id": "p80",
+                  "postura": "Pide socorro para Marsella"
+                },
+                {
+                  "quien": "Villars",
+                  "id": "p23",
+                  "postura": "Gobernador de Provenza"
+                },
+                {
+                  "quien": "Los comerciantes de Marsella",
+                  "id": null,
+                  "postura": "Quieren reabrir el puerto cuanto antes"
+                }
+              ],
+              "opciones": [
+                "Mantener el cordón hasta que no quede un caso.",
+                "Levantarlo por etapas para reanimar el comercio.",
+                "Reabrir el puerto de inmediato."
+              ],
+              "proximo_paso": "Fijar cuándo y cómo se levantan los cordones.",
+              "hitos": []
+            }
           }
         ]
       }
