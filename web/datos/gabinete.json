@@ -801,7 +801,7 @@
       "nombre_fr": "Conseil de Régence",
       "preside": "Felipe II de Orleans (Regente)",
       "nota": "Órgano supremo de la minoría de edad (1715–1723): reúne príncipes de la sangre, pares, mariscales y ministros de Estado.",
-      "importancia": "Instituido en 1715 como consejo colegiado de la Regencia, en junio de 1722 atraviesa una crisis abierta por la querella de precedencia del cardenal Dubois: varios pares y mariscales (Villars, Noailles, Tallard) han sido apartados o exiliados, mientras el poder efectivo se concentra en el Regente y Dubois.",
+      "importancia": "Creado en 1715 para gobernar durante la minoría, en junio de 1722 el Consejo de Regencia está partido: la entrada de los cardenales Dubois y Rohan en febrero, con precedencia sobre duques y mariscales, ha vaciado medio consejo. Villars, Tallard y Noailles se han retirado o han sido desterrados, y en agosto caerá Villeroy. Lo decisivo se trata fuera, entre el Regente y Dubois.",
       "asientos": [
         {
           "id": "cr-orleans",
@@ -1296,7 +1296,201 @@
           "detalle": "Mayoría del Rey; vuelve el Consejo de Estado."
         }
       ],
-      "banner": "datos/banners/consejo-regencia.jpg"
+      "banner": "datos/banners/consejo-regencia.jpg",
+      "movimientos": {
+        "titulo": "1722, mes a mes: quién entra y quién sale",
+        "anio": 1722,
+        "eventos": [
+          {
+            "mes": 2,
+            "persona": "Dubois",
+            "asiento_id": "cr-dubois",
+            "tipo": "entra",
+            "detalle": "Entra con precedencia de cardenal",
+            "confianza": "probable"
+          },
+          {
+            "mes": 2,
+            "persona": "Rohan",
+            "asiento_id": "cr-rohan",
+            "tipo": "entra",
+            "detalle": "Entra con Dubois",
+            "confianza": "probable"
+          },
+          {
+            "mes": 2,
+            "persona": "Villars",
+            "asiento_id": "cr-villars",
+            "tipo": "sale",
+            "detalle": "Abandona el consejo el 22/02 en protesta",
+            "confianza": "confirmado"
+          },
+          {
+            "mes": 2,
+            "persona": "Noailles",
+            "asiento_id": "cr-noailles",
+            "tipo": "sale",
+            "detalle": "Apartado por su oposición a Dubois",
+            "confianza": "probable"
+          },
+          {
+            "mes": 2,
+            "persona": "Tallard",
+            "asiento_id": "cr-tallard",
+            "tipo": "sale",
+            "detalle": "Se retira por la querella de precedencia (mes por verificar)",
+            "confianza": "dudoso"
+          },
+          {
+            "mes": 2,
+            "persona": "D'Aguesseau",
+            "asiento_id": null,
+            "tipo": "destierro",
+            "detalle": "El Canciller, desterrado a Fresnes el 28/02",
+            "confianza": "confirmado"
+          },
+          {
+            "mes": 5,
+            "persona": "Noailles",
+            "asiento_id": "cr-noailles",
+            "tipo": "destierro",
+            "detalle": "Desterrado de la corte",
+            "confianza": "probable"
+          },
+          {
+            "mes": 6,
+            "persona": "La corte",
+            "asiento_id": null,
+            "tipo": "hito",
+            "detalle": "Regreso a Versalles el 15/06",
+            "confianza": "confirmado"
+          },
+          {
+            "mes": 8,
+            "persona": "Villeroy",
+            "asiento_id": "cr-villeroy",
+            "tipo": "destierro",
+            "detalle": "Arrestado el 13/08 y enviado a Lyon",
+            "confianza": "confirmado"
+          },
+          {
+            "mes": 8,
+            "persona": "Dubois",
+            "asiento_id": "cr-dubois",
+            "tipo": "hito",
+            "detalle": "Primer ministro (22 o 23/08)",
+            "confianza": "confirmado"
+          },
+          {
+            "mes": 10,
+            "persona": "El Rey",
+            "asiento_id": null,
+            "tipo": "hito",
+            "detalle": "Consagración en Reims el 25/10",
+            "confianza": "confirmado"
+          }
+        ]
+      },
+      "precedencia": {
+        "titulo": "Orden de asiento y la querella de 1722",
+        "nota": "Escalones de rango en la mesa. El conflicto de 1722 está en el salto marcado: los cardenales reclaman preceder a duques y pares; estos lo niegan y dejan de asistir.",
+        "escalones": [
+          {
+            "est": "sangre",
+            "titulo": "Regente y príncipes de la sangre",
+            "conf": "establecido"
+          },
+          {
+            "est": "clero",
+            "titulo": "Cardenales",
+            "conf": "establecido",
+            "disputa": "Precedencia reclamada desde feb. 1722, rechazada por duques, pares y mariscales"
+          },
+          {
+            "est": "par",
+            "titulo": "Duques y pares",
+            "conf": "establecido"
+          },
+          {
+            "est": "mariscal",
+            "titulo": "Mariscales de Francia",
+            "conf": "probable"
+          },
+          {
+            "est": "ministro",
+            "titulo": "Ministros de Estado y secretario",
+            "conf": "probable"
+          }
+        ]
+      },
+      "ficha_mesa": {
+        "titulo": "Consejo de Regencia",
+        "subtitulo": "Conseil de Régence · 1715–1723",
+        "contexto": [
+          "Por su testamento, Luis XIV había previsto un Consejo de Regencia que decidiera por mayoría, con Orleans como mero presidente y el duque de Maine a cargo de la persona del Rey. El 2 de septiembre de 1715 el Parlamento de París anuló esas cláusulas: Orleans obtuvo la regencia plena y la facultad de componer el consejo a su gusto.",
+          "El Consejo de Regencia ocupó el lugar del Consejo de Arriba y coronó la polisinodia, cuyos consejos particulares le sometían los asuntos. Suprimidos estos en septiembre de 1718, siguió siendo el órgano supremo formal, pero el gobierno efectivo pasó a los despachos del Regente con sus secretarios de Estado.",
+          "En febrero de 1722 Orleans dio entrada a los cardenales Dubois y Rohan. Como cardenales reclamaron preceder a duques, pares y mariscales; varios consejeros se negaron a sentarse por debajo de ellos y dejaron de asistir. En junio, de vuelta la corte en Versalles, el consejo sigue reuniéndose, pero ya no decide."
+        ],
+        "contexto_conf": [
+          "establecido",
+          "establecido; la última frase es la lectura más común",
+          "establecido; la última frase es interpretación (Saint-Simon)"
+        ],
+        "datos_clave": [
+          {
+            "texto": "El Regente decidía quién se sentaba: no había plazas fijas ni patentes, y dejar de ser convocado equivalía a salir.",
+            "confianza": "probable"
+          },
+          {
+            "texto": "Monsieur le Duc es jefe del consejo desde 1715 y, desde agosto de 1718, superintendente de la educación del Rey en lugar de Maine.",
+            "confianza": "confirmado"
+          },
+          {
+            "texto": "La Vrillière, secretario de Estado, lleva el registro de las deliberaciones.",
+            "confianza": "probable"
+          },
+          {
+            "texto": "Mientras el Rey vivió en París (1715–1722) el consejo se reunió en las Tullerías; desde junio de 1722, en Versalles.",
+            "confianza": "probable"
+          },
+          {
+            "texto": "El cuerpo se extingue con la mayoría del Rey, el 16 de febrero de 1723.",
+            "confianza": "confirmado"
+          }
+        ],
+        "debates": [
+          {
+            "texto": "Reparto real del poder o instrumento del Regente: la tradición lo presenta como concesión a la alta nobleza pronto vaciada; la historiografía reciente (Dupilet, La Régence absolue) lo lee como pieza del poder personal de Orleans.",
+            "tipo": "debatido"
+          },
+          {
+            "texto": "Saint-Simon es la fuente narrativa principal de muchas sesiones y escribe como parte en la querella ducal: sus retratos de Dubois deben leerse con esa cautela.",
+            "tipo": "establecido"
+          },
+          {
+            "texto": "La imagen de un Regente que gobernaba desde sus cenas libertinas del Palais-Royal procede sobre todo de libelos y memorias hostiles; su jornada de despacho con los ministros está documentada.",
+            "tipo": "mito"
+          }
+        ],
+        "uso_juego": [
+          "La precedencia es fuente de desaire para el ego de rango: sentar a un duque por debajo de un cardenal lo hiere, y su reacción depende de sus ejes (REGLAS §2.3).",
+          "Dejar de asistir es un acto político visible: lo ven testigos y se vuelve rumor (REGLAS §6).",
+          "Un asiento vacío es información: el jugador puede deducir una caída antes de que se anuncie.",
+          "Hitos jugables: retirada de Villars (22/02), destierro de d'Aguesseau (28/02), arresto de Villeroy en Versalles (13/08), fin del consejo (16/02/1723)."
+        ],
+        "pendientes": [
+          "Fecha exacta de entrada de Dubois y Rohan (febrero de 1722).",
+          "Mes de la retirada de Tallard.",
+          "Presencia del conde de Toulouse en 1722.",
+          "Frecuencia de las sesiones en 1722."
+        ],
+        "fuentes": [
+          "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+          "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (1970)",
+          "Jean-Christian Petitfils, Le Régent",
+          "Saint-Simon, Mémoires; Mathieu Marais, Journal; Jean Buvat, Journal de la Régence"
+        ]
+      }
     },
     {
       "id": "gab-1-despachos",
