@@ -246,8 +246,9 @@ function gabSillaMesaEl(secId,a,opts={}){
   };
   if(opts.pos)attrs["data-pos"]=opts.pos;
   const tab=opts.tablero;
+  const cap=opts.preside?{texto:"Preside",tono:"verde"}:(opts.capsula||a.capsula||null);
   const bodyNodes=[
-    a.estado_txt?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null,
+    (!a.capsula&&!opts.capsula&&a.estado_txt)?el("span",{class:"gab-estado","data-estado":a.estado||""},a.estado_txt):null,
     a.resumen?el("p",{class:"gab-silla-desc"},a.resumen):null,
     tab?.rol?el("div",{class:"gab-silla-rol"},
       el("div",{class:"gab-hub-top"},
@@ -257,7 +258,7 @@ function gabSillaMesaEl(secId,a,opts={}){
       tab.rol.detalle?el("p",{class:"gab-silla-desc"},tab.rol.detalle):null
     ):(tab&&a.estado==="exilio"?el("div",{class:"gab-silla-rol ausente"},
       el("span",{class:"gab-tab-papel"},"Ausente del despacho"),
-      a.estado_txt?el("p",{class:"gab-silla-desc"},a.estado_txt):null
+      el("p",{class:"gab-silla-desc"},"En Fresnes desde feb. 1722")
     ):null),
     tab&&(tab.salientes.length||tab.entrantes.length)?el("div",{class:"gab-silla-vincs"},
       ...tab.salientes.map(v=>el("button",{
@@ -277,20 +278,18 @@ function gabSillaMesaEl(secId,a,opts={}){
   ].filter(Boolean);
 
   return el("div",attrs,
+    el("div",{class:"gab-silla-bar"},
+      el("span",{class:"gab-silla-num"},"#"+a.num),
+      cap?el("span",{class:`gab-preside-pill ${cap.tono||"verde"}`},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),cap.texto):null
+    ),
     el("div",{class:"gab-silla-head"},
       el("div",{class:mediaCls},...avList),
       el("div",{class:"gab-silla-id"},
-        el("div",{class:"gab-silla-top"},
-          el("span",{class:"gab-silla-num"},"#"+a.num),
-          el("strong",{class:"gab-silla-nom"},a.nombre)
-        ),
+        el("strong",{class:"gab-silla-nom"},a.nombre),
         a.nombre_fr?el("span",{class:"gab-silla-fr"},a.nombre_fr):null,
         el("span",{class:"gab-silla-tit"},noms)
       ),
-      el("div",{class:"gab-silla-right"},
-        opts.preside?el("span",{class:"gab-preside-pill"},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),"Preside"):null,
-        el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
-      )
+      el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
     ),
     bodyNodes.length?el("div",{class:"gab-silla-body"},...bodyNodes):null
   );

@@ -234,7 +234,7 @@
           "insignia": "📜",
           "sello": "datos/sellos/principal-ministre.svg",
           "plazas": "1 asiento (extraordinario)",
-          "resumen": "Cargo no permanente que concentra el despacho político superior ante el Rey y coordina a los Secretarios de Estado (reintroducido en agosto de 1722).",
+          "resumen": "Cargo no permanente que concentra el despacho político superior ante el Rey y coordina a los Secretarios de Estado.",
           "oficio": "Comisión política excepcional (vacante desde la muerte de Mazarino en 1661 hasta su restablecimiento el 23 de agosto de 1722 para el cardenal Dubois) que sitúa a un ministro por encima de todos los despachos.",
           "profesiograma": "Ministro de plena confianza del soberano o del Regente; en 1722 requiere autoridad sobre las redes diplomáticas, control del Consejo de Conciencia y, en el caso de Dubois, la púrpura cardenalicia para preceder en el Consejo a los pares y mariscales.",
           "poderes": [
@@ -281,7 +281,11 @@
               "fuente": "Base de personajes / Saint-Simon"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "capsula": {
+            "texto": "Entrada ago. 1722",
+            "tono": "azul"
+          }
         },
         {
           "id": "c-canciller",
@@ -290,11 +294,11 @@
           "nombre_fr": "Chancelier de France",
           "naturaleza": "gran_oficio",
           "estado": "exilio",
-          "estado_txt": "En desgracia · Exiliado en Fresnes",
+          "estado_txt": "En desgracia · Fresnes desde feb. 1722",
           "insignia": "⚖",
           "sello": "datos/sellos/chancelier-france.svg",
           "plazas": "1 titular vitalicio",
-          "resumen": "Primer magistrado del Reino y Gran Oficial inamovible de la Corona; titular de la justicia superior aunque exiliado en Fresnes desde febrero de 1722.",
+          "resumen": "Primer magistrado del Reino y Gran Oficial inamovible de la Corona; titular de la justicia superior (en Fresnes desde feb. 1722).",
           "oficio": "El más alto Gran Oficio civil de la Corona, cabeza suprema de la magistratura, de los parlamentos y de la legislación real. Es el único gran oficial que nunca viste luto por el Rey, pues encarna la continuidad perpetua de la justicia.",
           "profesiograma": "Magistrado de la más alta nobleza de toga, formado como consejero, abogado o procurador general del Parlamento de París y maestre de súplicas antes de presidir el Consejo Privado.",
           "poderes": [
@@ -334,7 +338,11 @@
               "fuente": "Base de personajes"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "capsula": {
+            "texto": "Exiliado",
+            "tono": "rojo"
+          }
         },
         {
           "id": "c-guardasellos",
@@ -347,7 +355,7 @@
           "insignia": "🔏",
           "sello": "datos/sellos/garde-des-sceaux.svg",
           "plazas": "1 asiento (comisión)",
-          "resumen": "Custodio efectivo del Gran Sello Real en ejercicio desde febrero de 1722 ante el exilio del Canciller d'Aguesseau.",
+          "resumen": "Custodio efectivo del Gran Sello Real ante la desgracia del Canciller d'Aguesseau.",
           "oficio": "Comisión extraordinaria creada cuando el Rey retira los sellos a un Canciller en desgracia o desea suplirle. Ejerce en la práctica la firma y validación jurídica diaria de la monarquía en Versalles.",
           "profesiograma": "Antiguo maestre de súplicas, intendente o secretario de Estado leal al Regente y a Dubois, con dominio de la cancillería real y disposición a refrendar medidas impopulares ante el Parlamento.",
           "poderes": [
@@ -387,7 +395,11 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "capsula": {
+            "texto": "Entrada feb. 1722",
+            "tono": "azul"
+          }
         }
       ],
       "consejos": [

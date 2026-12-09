@@ -815,7 +815,7 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-tapis-imp-lbl{font-family:var(--f-display);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gilt)}
 .gab-tapis-imp p{margin:0;font-size:.77rem;line-height:1.38;color:rgba(244,236,218,.92)}
 .gab-maison-org .gab-tapis-imp,.gab-cong-wrap .gab-tapis-imp{max-width:none;text-align:left;background:rgba(11,21,42,.55);padding:8px 12px;border:1px solid rgba(219,182,94,.28);border-left:2px solid var(--gilt);border-radius:var(--r)}
-.gab-silla{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start;text-align:left;padding:10px 12px;border-radius:var(--r);border:1px solid var(--line);border-left:3px solid var(--nat-col,var(--gilt));background:rgba(11,21,42,.88);color:var(--ink);cursor:pointer;transition:transform .15s,border-color .15s,background .15s,opacity .15s}
+.gab-silla{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-content:start;text-align:left;padding:10px 12px;border-radius:var(--r);border:1px solid var(--line);border-left:3px solid var(--nat-col,var(--gilt));background:rgba(11,21,42,.88);color:var(--ink);cursor:pointer;transition:transform .15s,border-color .15s,background .15s,opacity .15s}
 .gab-silla:hover,.gab-silla:focus-visible{transform:translateY(-2px);border-color:var(--gilt);background:var(--chip);opacity:1}
 .gab-silla[data-nat="soberania"]{--nat-col:#e6c267}
 .gab-silla[data-nat="gran_oficio"]{--nat-col:#c85268}
@@ -828,14 +828,15 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-silla[data-estado="exilio"]{border-style:dashed;border-color:rgba(200,82,104,.75);opacity:.88}
 .gab-silla[data-estado="vacante_prox"]{border-style:dashed;border-color:rgba(148,163,184,.55)}
 .gab-silla[data-estado="exilio"] .gab-silla-av,.gab-silla[data-estado="vacante_prox"] .gab-silla-av{filter:grayscale(.35)}
+.gab-silla-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:20px}
 .gab-silla-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 10px;align-items:center}
 .gab-silla-id{display:grid;gap:2px;min-width:0;align-content:center}
 .gab-silla-body{display:grid;gap:6px;min-width:0;padding-top:6px;border-top:1px solid rgba(219,182,94,.16)}
-.gab-silla-media{position:relative;width:56px;height:56px;flex-shrink:0}
+.gab-silla-media{position:relative;width:52px;height:52px;flex-shrink:0}
 .gab-silla-media.doble{width:auto;height:auto;display:flex;align-items:center}
-.gab-silla-media.doble .gab-silla-av{width:44px;height:44px;box-shadow:0 0 0 2px var(--paper)}
+.gab-silla-media.doble .gab-silla-av{width:42px;height:42px;box-shadow:0 0 0 2px var(--paper)}
 .gab-silla-media.doble .gab-silla-av+.gab-silla-av{margin-left:-12px}
-.gab-silla-av{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;overflow:hidden;border:1.5px solid var(--gilt);background:var(--panel)}
+.gab-silla-av{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;overflow:hidden;border:1.5px solid var(--gilt);background:var(--panel)}
 .gab-silla-av img.pt{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
 .gab-silla-av svg{width:72%;height:72%}
 .gab-silla-top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
@@ -848,6 +849,10 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-silla-right{display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-start;gap:4px;min-width:0}
 .gab-preside-pill{display:inline-flex;align-items:center;gap:5px;padding:2px 7px;border-radius:999px;border:1px solid rgba(74,222,128,.5);background:rgba(22,101,52,.35);color:#bbf7d0;font-size:.69rem;font-weight:500;letter-spacing:.03em;white-space:nowrap}
 .gab-preside-dot{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 6px rgba(74,222,128,.8);flex:none}
+.gab-preside-pill.rojo{border-color:rgba(248,113,113,.55);background:rgba(127,29,29,.42);color:#fecaca}
+.gab-preside-pill.rojo .gab-preside-dot{background:#f87171;box-shadow:0 0 6px rgba(248,113,113,.85)}
+.gab-preside-pill.azul{border-color:rgba(96,165,250,.55);background:rgba(30,58,138,.44);color:#bfdbfe}
+.gab-preside-pill.azul .gab-preside-dot{background:#60a5fa;box-shadow:0 0 6px rgba(96,165,250,.85)}
 .gab-silla-sello{width:34px;height:34px;display:grid;place-items:center}
 .gab-silla-sello .gab-sello-img{width:34px;height:34px}
 @media(min-width:960px){
@@ -989,7 +994,7 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 
 /* Religión: Consejo de Conciencia, Oratorio/Limosneros, Mapa de Diócesis + Listado */
 .gab-silla-media.triple{width:auto;height:auto;display:flex;align-items:center}
-.gab-silla-media.triple .gab-silla-av{width:40px;height:40px;box-shadow:0 0 0 2px var(--paper)}
+.gab-silla-media.triple .gab-silla-av{width:38px;height:38px;box-shadow:0 0 0 2px var(--paper)}
 .gab-silla-media.triple .gab-silla-av+.gab-silla-av{margin-left:-12px}
 .gab-mesa-rel{background:radial-gradient(ellipse at 50% 45%,rgba(104,45,120,.26),rgba(11,21,42,.92) 72%),var(--paper)}
 .gab-mesa-tapis-rel{background:radial-gradient(ellipse at 50% 40%,#431d47,#260e29 72%,#140818)}
