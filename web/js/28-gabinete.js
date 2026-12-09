@@ -324,6 +324,37 @@ function gabTableroDataParaAsiento(sec,a){
   return {rol,salientes,entrantes};
 }
 
+/* Expedientes del tablero: se muestran solo hasta la fecha de la partida (hoy). Lo posterior queda abierto. */
+function gabHoyIso(){return (typeof hoy!=="undefined"&&hoy&&typeof iso==="function")?iso(hoy):"1722-06-15";}
+function gabExpedienteNodes(x){
+  if(!x)return [];
+  const H=gabHoyIso();
+  const abierto=Boolean(x.fecha_iso&&x.fecha_iso>H);
+  const blk=(tit,...nodes)=>el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},tit),...nodes);
+  const p=t=>t?el("p",{},t):null;
+  const persona=(nombre,id,extra)=>{
+    const ab=id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(id):null;
+    const nom=ab?el("button",{type:"button",class:"btn sm link-ficha",onclick:ab},nombre):el("strong",{},nombre);
+    return el("li",{},nom,extra?el("span",{class:"note"}," · "+extra):null);
+  };
+  const out=[el("div",{class:"rule"}),el("span",{class:"label gab-exp-tit"},abierto?"Expediente abierto · sin resolver":"Expediente")];
+  if(x.antecedentes)out.push(blk("Antecedentes",p(x.antecedentes)));
+  if(x.situacion)out.push(blk("Situación",p(x.situacion)));
+  if(x.en_la_corte)out.push(blk("Lo que se dice en la corte",p(x.en_la_corte)));
+  if(x.en_el_despacho)out.push(blk("Lo que pesa en el despacho",p(x.en_el_despacho)));
+  if(x.discusion)out.push(blk("Qué se discute",p(x.discusion)));
+  if(Array.isArray(x.posturas)&&x.posturas.length)out.push(blk("Posturas",el("ul",{class:"gab-poderes-list"},...x.posturas.map(o=>persona(o.quien,o.id,o.postura)))));
+  if(Array.isArray(x.opciones)&&x.opciones.length)out.push(blk("Opciones sobre la mesa",el("ol",{class:"gab-poderes-list"},...x.opciones.map(o=>typeof o==="string"?el("li",{},o):el("li",{},o.opcion,o.quien?el("span",{class:"note"}," · "+o.quien):null)))));
+  if(x.decision&&!abierto)out.push(blk("Qué se decidió",p(x.decision)));
+  if(x.proximo_paso)out.push(blk("Próximo paso",p(x.proximo_paso)));
+  if(Array.isArray(x.implicados)&&x.implicados.length)out.push(blk("Implicados",el("ul",{class:"gab-poderes-list"},...x.implicados.map(o=>persona(o.nombre,o.id,abierto?null:o.postura)))));
+  const cons=(Array.isArray(x.consecuencias)?x.consecuencias:[]).filter(c=>!abierto&&(!c.fecha_iso||c.fecha_iso<=H));
+  if(cons.length)out.push(blk("Consecuencias",el("ul",{class:"gab-poderes-list"},...cons.map(c=>el("li",{},c.texto)))));
+  const hit=(Array.isArray(x.hitos)?x.hitos:[]).filter(h=>h.fecha_iso&&h.fecha_iso<=H);
+  if(hit.length)out.push(blk("Hechos recientes",el("ul",{class:"gab-poderes-list"},...hit.map(h=>el("li",{},h.texto)))));
+  return out;
+}
+
 function openFichaTableroItem(sec,tipo,item,reset=false){
   if(!sec||!item)return;
   const run=()=>{
@@ -362,6 +393,7 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
       el("div",{class:"rule"}),
       item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
+      ...gabExpedienteNodes(item.expediente),
       btns.length?el("div",{class:"jer-subs"},...btns):null
     );
     f.hidden=false; f.querySelector(".x")?.focus();
