@@ -1173,21 +1173,3 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 @media(max-width:640px){.gab-rel-row{grid-template-columns:70px 1fr}.gab-comp-row{grid-template-columns:1fr}}
 .gab-mesa-base{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 @media(min-width:960px){.gab-reg-stage>.gab-mesa-base,.gab-secs-stage>.gab-mesa-base{grid-area:base}}
-/* Consejo de Regencia: movimientos de 1722 y precedencia */
-.gab-mov-track{border-bottom:1px dotted rgba(180,188,208,.25)}
-.gab-mov-pt{position:absolute;top:50%;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;line-height:1;background:var(--paper);border:2px solid currentColor;cursor:default}
-.gab-mov-pt[role=button]{cursor:pointer}
-.gab-mov-pt:hover,.gab-mov-pt:focus-visible{outline:2px solid var(--gilt);outline-offset:1px;z-index:2}
-.gab-mov-pt[data-tipo="entra"]{color:#7fd39a}
-.gab-mov-pt[data-tipo="sale"]{color:#f0a0b0}
-.gab-mov-pt[data-tipo="destierro"]{color:#f0a0b0;background:rgba(138,34,54,.45)}
-.gab-mov-pt[data-tipo="hito"]{color:var(--gilt)}
-.gab-mov-pt[data-conf="dudoso"]{border-style:dashed}
-.gab-mov-sw{position:static;transform:none;width:16px;height:16px;font-size:.6rem}
-.gab-prec-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;counter-reset:prec}
-.gab-prec-item{counter-increment:prec;border:1px solid var(--line);border-radius:var(--r);padding:7px 10px;display:grid;gap:5px;background:var(--chip)}
-.gab-prec-item.disputa{border-color:rgba(200,82,104,.75);border-style:dashed;background:rgba(138,34,54,.22)}
-.gab-prec-head{display:flex;align-items:center;gap:8px;font-size:.86rem}
-.gab-prec-head::before{content:counter(prec);font-family:var(--f-display);color:var(--gilt);min-width:1.2em}
-.gab-prec-disputa{margin:0;font-size:.78rem;color:#f3bcc6}
-.gab-prec-btn[data-estado="exilio"]{text-decoration:line-through;opacity:.75}
