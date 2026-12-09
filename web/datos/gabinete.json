@@ -789,7 +789,142 @@
           "Saint-Simon, Mémoires; Mathieu Marais, Journal"
         ]
       },
-      "banner": "datos/banners/mesa-gobierno-supremo.jpg"
+      "banner": "datos/banners/mesa-gobierno-supremo.jpg",
+      "tablero": {
+        "titulo": "Tablero de trabajo · el despacho del Regente con el Rey",
+        "nota": "Lo que ocurre de verdad bajo esta mesa: el Regente despacha con Dubois mientras el Rey, a punto de alcanzar la mayoría, aprende el oficio; Armenonville da forma legal a lo decidido.",
+        "licencia": "Licencia creativa: el trío Regente–Dubois–Rey como «pequeño consejo» es una construcción del juego a partir de hechos establecidos (el despacho Regente–Dubois y la asistencia del Rey a los consejos para instruirse). Las sesiones concretas no están documentadas.",
+        "roles": [
+          {
+            "asiento_id": "c-regente",
+            "persona": "Felipe II de Orleans",
+            "papel": "Tutor político",
+            "detalle": "Despacha los asuntos de Estado y se los explica al Rey con deferencia de súbdito: le prepara para gobernar en febrero de 1723.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "c-rey",
+            "persona": "Luis XV",
+            "papel": "Aprendiz",
+            "detalle": "Con doce años escucha, pregunta poco y aprende el oficio de rey; sus respuestas en público son breves.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "c-primer-ministro",
+            "persona": "Guillaume Dubois",
+            "papel": "Coordinador delegado",
+            "detalle": "Lleva Exteriores, filtra los despachos y prepara cada decisión antes de que llegue al Regente; desde agosto, primer ministro.",
+            "conf": "confirmado"
+          },
+          {
+            "asiento_id": "c-guardasellos",
+            "persona": "Armenonville",
+            "papel": "El que oficializa",
+            "detalle": "Sella edictos, declaraciones y cartas patentes: sin su sello, lo decidido no es ley.",
+            "conf": "confirmado"
+          }
+        ],
+        "vinculos": [
+          {
+            "de": "Orleans",
+            "a": "Luis XV",
+            "tipo": "confianza",
+            "detalle": "Trato de respeto y paciencia; el Rey le corresponde con afecto, que se notará en su pesar a la muerte del Regente (dic. 1723).",
+            "conf": "probable"
+          },
+          {
+            "de": "Luis XV",
+            "a": "Orleans",
+            "tipo": "lealtad",
+            "detalle": "El Rey no tiene motivo de queja contra quien le gobierna con deferencia; la lealtad crece con cada despacho.",
+            "conf": "licencia"
+          },
+          {
+            "de": "Dubois",
+            "a": "Orleans",
+            "tipo": "dependencia",
+            "detalle": "Antiguo preceptor del Regente, le debe todo: su poder no sobrevive sin él. Puede maniobrar a su costa en lo menor, nunca romper.",
+            "conf": "licencia"
+          },
+          {
+            "de": "Armenonville",
+            "a": "Dubois",
+            "tipo": "servicio",
+            "detalle": "Recibió los sellos al caer d'Aguesseau, en la órbita de Dubois; su hijo Morville le sigue en el ascenso.",
+            "conf": "probable"
+          }
+        ],
+        "conflictos": [
+          {
+            "fecha": "1715–1723",
+            "titulo": "Suspensión del Consejo de Arriba",
+            "detalle": "La minoría deja sin consejo a los ministros de Estado de Luis XIV; los grandes del reinado anterior (Torcy, Villeroy) pierden el acceso a la decisión.",
+            "conf": "establecido"
+          },
+          {
+            "fecha": "Feb. 1722",
+            "titulo": "Querella de precedencia",
+            "detalle": "Dubois y Rohan entran en el Consejo de Regencia como cardenales por encima de duques y mariscales; Villars, Noailles y Antin se retiran el 22/02.",
+            "conf": "establecido"
+          },
+          {
+            "fecha": "28 feb. 1722",
+            "titulo": "Destierro de d'Aguesseau",
+            "detalle": "El Canciller, contrario a Dubois y a la precedencia de los cardenales, es enviado a Fresnes; los sellos pasan a Armenonville.",
+            "conf": "establecido"
+          },
+          {
+            "fecha": "13 ago. 1722",
+            "titulo": "Caída de Villeroy",
+            "detalle": "El gobernador del Rey, hostil a Dubois y celoso de su acceso al niño, es arrestado en Versalles y enviado a Lyon; le sustituye Charost.",
+            "conf": "establecido"
+          },
+          {
+            "fecha": "Ago. 1722",
+            "titulo": "Fleury amenaza con irse",
+            "detalle": "El preceptor se retira tras el arresto de Villeroy y vuelve a petición del Rey: primera prueba de su ascendiente sobre Luis XV.",
+            "conf": "probable"
+          },
+          {
+            "fecha": "1722",
+            "titulo": "La bula Unigenitus",
+            "detalle": "Aceptantes (Rohan, Bissy, Dubois) frente a apelantes (el cardenal de Noailles, el Parlamento): Dubois necesita Roma para su capelo y su autoridad.",
+            "conf": "establecido"
+          }
+        ],
+        "temas": [
+          {
+            "tema": "Exteriores",
+            "detalle": "Alianza inglesa, preparación del Congreso de Cambrai y reconciliación con España por los matrimonios (la Infanta llega a París el 2/03/1722).",
+            "conf": "establecido"
+          },
+          {
+            "tema": "Consagración",
+            "detalle": "Preparativos de Reims (25/10/1722): ceremonial, pares que oficiarán y gastos.",
+            "conf": "establecido"
+          },
+          {
+            "tema": "Finanzas tras Law",
+            "detalle": "Liquidación del Visa, vuelta del Interventor General (Dodun, abril) y de los intendentes de finanzas.",
+            "conf": "establecido"
+          },
+          {
+            "tema": "Religión",
+            "detalle": "Unigenitus y nombramientos episcopales del Consejo de Conciencia.",
+            "conf": "establecido"
+          },
+          {
+            "tema": "La persona del Rey",
+            "detalle": "Gobernador, preceptor y casa del Rey: el relevo de Villeroy por Charost.",
+            "conf": "establecido"
+          },
+          {
+            "tema": "Provenza",
+            "detalle": "Final de la peste de Marsella (1720–1722) y levantamiento de los cordones sanitarios.",
+            "conf": "probable"
+          }
+        ]
+      }
     },
     {
       "id": "gab-regencia",

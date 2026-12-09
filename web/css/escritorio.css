@@ -1173,3 +1173,15 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 @media(max-width:640px){.gab-rel-row{grid-template-columns:70px 1fr}.gab-comp-row{grid-template-columns:1fr}}
 .gab-mesa-base{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 @media(min-width:960px){.gab-reg-stage>.gab-mesa-base,.gab-secs-stage>.gab-mesa-base{grid-area:base}}
+/* Mesa de Gobierno Supremo: tablero de trabajo */
+.gab-tablero{border-color:rgba(219,182,94,.45)}
+.gab-tab-nota{margin:0;font-size:.86rem;line-height:1.4}
+.gab-tab-blk{display:grid;gap:6px}
+.gab-tab-papel{font-family:var(--f-display);color:var(--gilt);font-size:.8rem;letter-spacing:.04em}
+.gab-tab-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.gab-tab-list>li{border-left:2px solid rgba(219,182,94,.45);padding:2px 0 2px 9px;font-size:.84rem}
+.gab-tab-tipo{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.gab-tab-conf{display:inline-block;font-size:.66rem;padding:0 6px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.gab-tab-conf[data-conf="licencia"]{border-style:dashed;color:#f3dca0;border-color:rgba(219,182,94,.6)}
+.gab-tab-conflicto{border-left:3px solid rgba(200,82,104,.75)}
+.gab-tab-lic{font-style:italic}
