@@ -737,21 +737,89 @@ function gabMesaRegenciaEl(sec){
       el("div",{class:"gab-reg-stage"},
         cab,
         el("div",{class:"gab-reg-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-reg"},
+        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-reg gab-mesa-tapis-btn",...gabTapisBtnAttrs(sec)},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚜"),
             el("strong",{class:"gab-mesa-tit"},"Conseil de Régence"),
             sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Consejo de Regencia · 1722"),
-            gabTapisImpEl(sec)
+            gabTapisImpEl(sec),
+            sec.ficha_mesa?el("span",{class:"gab-mesa-sub gab-mesa-abrir"},"▸ Ficha de la mesa"):null
           )
         ),
         el("div",{class:"gab-reg-col-der"},...der),
         base
       )
-    )
+    ),
+    gabMovimientosEl(sec),
+    gabPrecedenciaEl(sec),
+    gabRegenciaComposicionEl()
   );
 }
 
+
+/* ---------- Consejo de Regencia: ficha de mesa, movimientos de 1722 y precedencia ---------- */
+function gabTapisBtnAttrs(sec){
+  if(!sec?.ficha_mesa)return {"aria-hidden":"true"};
+  return {role:"button",tabindex:"0","aria-label":"Abrir la ficha de la mesa",
+    onclick:()=>openFichaMesa(sec.id),
+    onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaMesa(sec.id)}}};
+}
+const GAB_MESES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+function gabMovimientosEl(sec){
+  const mv=sec?.movimientos; const evs=Array.isArray(mv?.eventos)?mv.eventos:[];
+  if(!evs.length)return null;
+  const TIPO={entra:["▲","Entra"],sale:["▼","Se retira"],destierro:["✕","Desterrado o arrestado"],hito:["◆","Hito"]};
+  const personas=[...new Set(evs.map(e=>e.persona))];
+  const pct=m=>((m-.5)/12)*100;
+  const filas=personas.map(nom=>el("div",{class:"gab-rel-row"},
+    el("span",{class:"gab-rel-lab"},nom),
+    el("div",{class:"gab-rel-track gab-mov-track"},
+      ...evs.filter(e=>e.persona===nom).map((e,k)=>{
+        const [ico,lab]=TIPO[e.tipo]||["•",e.tipo];
+        const tip=`${GAB_MESES[e.mes-1]}. ${mv.anio||""} · ${nom}: ${e.detalle||lab} (${GAB_CONF_TXT[e.confianza]||e.confianza||"—"})`;
+        const attrs={class:"gab-mov-pt","data-tipo":e.tipo,"data-conf":e.confianza||"",style:`left:${pct(e.mes)}%`,title:tip,"aria-label":tip,tabindex:"0"};
+        if(e.asiento_id){attrs.role="button";attrs.onclick=()=>openFichaAsiento(sec.id,e.asiento_id);}
+        return el("span",attrs,ico);
+      })
+    )
+  ));
+  const eje=el("div",{class:"gab-rel-row gab-rel-eje"},el("span",{class:"gab-rel-lab"}),
+    el("div",{class:"gab-rel-track"},...GAB_MESES.map((m,k)=>el("span",{class:"gab-rel-anio",style:`left:${pct(k+1)}%`},m))));
+  const tabla=el("details",{class:"gab-rel-tabla"},el("summary",{},"Ver como tabla"),
+    el("table",{},el("thead",{},el("tr",{},...["Mes","Persona","Qué ocurre","Confianza"].map(h=>el("th",{},h)))),
+      el("tbody",{},...evs.map(e=>el("tr",{},el("td",{},GAB_MESES[e.mes-1]),el("td",{},e.persona),el("td",{},e.detalle||""),el("td",{},GAB_CONF_TXT[e.confianza]||e.confianza||""))))));
+  return el("div",{class:"gab-rel"},
+    el("div",{class:"gab-hub-head"},
+      el("span",{class:"label"},mv.titulo||"Movimientos"),
+      el("span",{class:"gab-rel-ley"},...Object.entries(TIPO).map(([k,[ico,v]])=>el("span",{class:"gab-rel-ley-it"},el("span",{class:"gab-mov-pt gab-mov-sw","data-tipo":k,"aria-hidden":"true"},ico),v)),
+        el("span",{class:"gab-rel-ley-it"},el("span",{class:"gab-mov-pt gab-mov-sw","data-tipo":"sale","data-conf":"dudoso","aria-hidden":"true"},"▼"),"Fecha dudosa"))
+    ),
+    el("div",{class:"gab-rel-plot"},...filas,eje),
+    tabla
+  );
+}
+function gabPrecedenciaEl(sec){
+  const pr=sec?.precedencia; const esc=Array.isArray(pr?.escalones)?pr.escalones:[];
+  if(!esc.length||!Array.isArray(sec.asientos))return null;
+  const CONF={establecido:"establecido",probable:"probable",dudoso:"dudoso"};
+  return el("div",{class:"gab-rel gab-prec"},
+    el("div",{class:"gab-hub-head"},el("span",{class:"label"},pr.titulo||"Precedencia")),
+    pr.nota?el("p",{class:"note"},pr.nota):null,
+    el("ol",{class:"gab-prec-list"},...esc.map(e=>{
+      const as=sec.asientos.filter(a=>gabEstamentoDeAsiento(a)===e.est);
+      return el("li",{class:"gab-prec-item"+(e.disputa?" disputa":"")},
+        el("div",{class:"gab-prec-head"},
+          el("span",{class:"gab-comp-sw","data-est":e.est,"aria-hidden":"true"}),
+          el("strong",{},e.titulo),
+          e.conf?el("span",{class:"gab-ficha-conf"},`[${CONF[e.conf]||e.conf}]`):null
+        ),
+        e.disputa?el("p",{class:"gab-prec-disputa"},"⚔ ",e.disputa):null,
+        el("div",{class:"jer-subs"},...as.map(a=>el("button",{type:"button",class:"btn sm gab-prec-btn","data-estado":a.estado||"",
+          title:a.estado_txt||"",onclick:()=>openFichaAsiento(sec.id,a.id)},a.titular_nombre||a.nombre)))
+      );
+    }))
+  );
+}
 function gabMesaExteriorEl(sec){
   if(!sec||sec.id!=="gab-exterior"||!Array.isArray(sec.asientos))return null;
   const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
