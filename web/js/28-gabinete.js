@@ -313,8 +313,7 @@ function gabMesaConsejoEl(sec){
     ),
     gabTableroEl(sec),
     gabConsejosHubEl(sec),
-    gabRelevosEl(sec.relevos),
-    gabRegenciaComposicionEl()
+    gabRelevosEl(sec.relevos)
   );
 }
 
