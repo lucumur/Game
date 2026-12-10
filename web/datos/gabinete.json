@@ -1100,72 +1100,200 @@
                   "texto": "Con la mayoría del Rey, el 16 de febrero de 1723, se restablece el Consejo de Estado.",
                   "fecha_iso": "1723-02-16"
                 }
-              ]
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre la sesión del Parlamento del 2 de septiembre de 1715",
+                "resumen": "Saint-Simon cuenta que el Regente anunció ante el Parlamento que gobernaría con consejos según los planes del difunto duque de Borgoña, y presenta el proyecto como suyo, preparado con Orleans en los años anteriores.",
+                "sesgo": "Es un testigo interesado: se atribuye la paternidad de la Polysynodie y escribe décadas después, con resentimiento hacia los ministros de toga.",
+                "conf": "probable",
+                "verificar_literal": true
+              }
             }
           },
           {
+            "id": "conf-precedencia-cardenales",
             "fecha": "Feb. 1722",
             "titulo": "Querella de precedencia",
+            "decision_corta": "Dubois entra con precedencia; los duques y mariscales se retiran",
+            "decision_fecha_iso": "1722-02-22",
             "detalle": "Dubois y Rohan entran en el Consejo de Regencia como cardenales por encima de duques y mariscales; Villars, Noailles y Antin se retiran el 22/02.",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1722-02-22",
-              "antecedentes": "Dubois es cardenal desde julio de 1721. Luis XIV no admitió a ningún prelado en su consejo tras Mazarino; los cardenales reclamaban preceder a todos salvo a los príncipes de la sangre, y los duques y pares nunca lo aceptaron.",
-              "en_la_corte": "Que el hijo de un boticario de Brive se siente por encima de los pares del reino es una afrenta: los duques hablan de la dignidad de la paría ultrajada.",
-              "en_el_despacho": "El Regente quiere dar a Dubois peso en el consejo antes de hacerle primer ministro. Que entre a la vez el cardenal de Rohan, príncipe y Gran Limosnero, hace que la precedencia parezca una regla y no un favor.",
-              "discusion": "Si Dubois entra en el Consejo de Regencia, con qué rango, y si se puede gobernar sin los duques y mariscales que amenazan con irse.",
+              "fecha_iso": "1722-02-10",
+              "membrete": "París, Palais-Royal, febrero de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el cardenal Dubois pide asiento en el Consejo de Regencia y se le debe dar con el rango de su púrpura. Es cardenal desde julio pasado y los cardenales reclaman preceder a todos salvo a los príncipes de la sangre. El difunto rey, después de Mazarino, no admitió a ningún prelado en su consejo, y los duques y pares nunca han aceptado esa precedencia.",
+                  "El cardenal de Rohan, príncipe y Gran Limosnero, entraría al mismo tiempo. Con dos cardenales en lugar de uno, la precedencia se ve como una regla y no como un favor, pero los duques lo saben tan bien como nosotros. En las antecámaras se repite que el hijo de un boticario de Brive se sentará por encima de los pares del reino.",
+                  "El mariscal de Villars, el duque de Noailles y el duque d'Antin han dejado entender que, si se sienta por encima de ellos, no volverán al consejo. El canciller toma partido por ellos. Vuestra Alteza tiene que decidir si se puede gobernar sin estos hombres o si se puede gobernar con ellos."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "Los cardenales",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    },
+                    {
+                      "nombre": "Cardenal de Rohan",
+                      "id": "p32"
+                    }
+                  ],
+                  "quiere": "Asiento con la precedencia de la púrpura, como en Roma y en las demás cortes católicas.",
+                  "teme": "Entrar por la puerta trasera, como simple ministro, y que el rango se discuta cada vez.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "Los duques y mariscales",
+                  "miembros": [
+                    {
+                      "nombre": "Villars",
+                      "id": "p23"
+                    },
+                    {
+                      "nombre": "Duque de Noailles",
+                      "id": "p24"
+                    },
+                    {
+                      "nombre": "Duque d'Antin",
+                      "id": "p21"
+                    },
+                    {
+                      "nombre": "Saint-Simon",
+                      "id": "p22"
+                    }
+                  ],
+                  "quiere": "Que la dignidad de par no quede por debajo de un prelado de cuna oscura.",
+                  "teme": "Que su retirada no le importe a nadie.",
+                  "nota": "Saint-Simon, aunque es amigo del Regente, también está con ellos.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "La toga",
+                  "miembros": [
+                    {
+                      "nombre": "Canciller d'Aguesseau",
+                      "id": "p141"
+                    }
+                  ],
+                  "quiere": "Que el canciller conserve su lugar y que el consejo no se convierta en el despacho de un favorito.",
+                  "teme": "Que el sello quede subordinado a Dubois.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Los que callan",
+                  "miembros": [
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "id": "p12"
+                    },
+                    {
+                      "nombre": "Armenonville",
+                      "id": "p25"
+                    }
+                  ],
+                  "quiere": "Conservar su lugar sea cual sea el desenlace.",
+                  "teme": "Elegir el bando perdedor.",
+                  "conf": "licencia"
+                }
+              ],
+              "pregunta": "¿Con qué rango entra Dubois en el consejo?",
               "opciones": [
                 {
-                  "opcion": "Dubois entra sin precedencia de cardenal.",
-                  "quien": "Los duques y pares"
+                  "id": "a",
+                  "opcion": "Que entre sin precedencia de cardenal",
+                  "resumen": "Dubois se sienta por su antigüedad de ministro y deja a un lado la púrpura.",
+                  "quien": "Los duques y pares",
+                  "consecuencias": [
+                    {
+                      "texto": "Los duques se quedan; Villars y Noailles siguen en la mesa.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Dubois queda humillado ante Roma y ante la corte: un cardenal que cede el paso.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Rohan no entra: un príncipe de la Iglesia no acepta sentarse por debajo de su rango.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Dubois entra con precedencia y se asume la retirada de los ofendidos.",
-                  "quien": "Dubois"
+                  "id": "b",
+                  "opcion": "Que entre con precedencia, aunque se vayan los ofendidos",
+                  "resumen": "Dubois y Rohan se sientan por encima de duques y mariscales.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Villars, Noailles y Antin dejan de asistir al consejo.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "El consejo queda sin sus críticos: lo que llega a la mesa ya no encuentra oposición.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "El canciller queda solo frente a Dubois.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "historica": true
                 },
                 {
-                  "opcion": "Dubois no entra y sigue gobernando desde el despacho privado.",
-                  "quien": "Prudentes del entorno del Regente"
+                  "id": "c",
+                  "opcion": "Que no entre y siga gobernando desde el despacho",
+                  "resumen": "Sin asiento en el consejo; Dubois sigue trabajando a solas con Vuestra Alteza.",
+                  "quien": "Los prudentes del entorno del Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "No hay querella: los duques se dan por satisfechos.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Dubois gobierna igual, pero sin título visible, y la corte lo sabe.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Se retrasa el camino hacia el cargo de primer ministro.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Aplazar la entrada hasta la mayoría del Rey",
+                  "resumen": "Esperar a febrero de 1723, cuando el consejo cambie de forma.",
+                  "quien": "Los conciliadores",
+                  "consecuencias": [
+                    {
+                      "texto": "Un año de calma en el consejo.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Dubois lo vive como una desautorización y lo dice.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La cuestión de la precedencia queda pendiente para el nuevo consejo del Rey.",
+                      "conf": "licencia"
+                    }
+                  ]
                 }
               ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre la entrada de los cardenales en el Consejo de Regencia (1722)",
+                "resumen": "Saint-Simon presenta la retirada de los duques y mariscales como una defensa de la dignidad de la paría y describe la entrada de Dubois como el triunfo de un advenedizo.",
+                "sesgo": "Es hostil a Dubois y parte en la querella: es duque y par.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
               "decision": "En febrero de 1722 Dubois y Rohan toman asiento con precedencia. El 22 de febrero Villars, Noailles y Antin abandonan el consejo.",
-              "implicados": [
-                {
-                  "nombre": "Guillaume Dubois",
-                  "id": "p07",
-                  "postura": "Exige la precedencia"
-                },
-                {
-                  "nombre": "Cardenal de Rohan",
-                  "id": "p32",
-                  "postura": "Entra con él"
-                },
-                {
-                  "nombre": "Felipe II de Orleans",
-                  "id": "p03",
-                  "postura": "Decide a favor de Dubois"
-                },
-                {
-                  "nombre": "Villars",
-                  "id": "p23",
-                  "postura": "Se retira en protesta"
-                },
-                {
-                  "nombre": "Duque de Noailles",
-                  "id": "p24",
-                  "postura": "Se retira; será desterrado"
-                },
-                {
-                  "nombre": "Duque de Antin",
-                  "id": "p21",
-                  "postura": "Se retira"
-                },
-                {
-                  "nombre": "D'Aguesseau",
-                  "id": "p141",
-                  "postura": "Se opone desde la Cancillería"
-                }
-              ],
               "consecuencias": [
                 {
                   "texto": "El consejo queda sin sus críticos: lo que llega a la mesa ya no encuentra oposición.",
@@ -1187,58 +1315,156 @@
             }
           },
           {
+            "id": "conf-destierro-aguesseau",
             "fecha": "28 feb. 1722",
             "titulo": "Destierro de d'Aguesseau",
+            "decision_corta": "Sellos a Armenonville; d'Aguesseau desterrado a Fresnes",
+            "decision_fecha_iso": "1722-02-28",
             "detalle": "El Canciller, contrario a Dubois y a la precedencia de los cardenales, es enviado a Fresnes; los sellos pasan a Armenonville.",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1722-02-28",
-              "antecedentes": "Canciller desde 1717 y gran figura de la toga. Ya fue desterrado a Fresnes en 1718 por oponerse al Sistema de Law, y el Regente le devolvió los sellos en junio de 1720, en plena quiebra, para calmar al Parlamento.",
-              "en_la_corte": "Se dice que cae por solidaridad con los duques en la querella de los cardenales.",
-              "en_el_despacho": "Es el último contrapeso de toga a Dubois en el consejo, y tras la quiebra de Law el Regente ya no le necesita ante el Parlamento.",
-              "discusion": "Cómo apartar a un Canciller que no se puede destituir: el cargo es vitalicio e inamovible.",
+              "fecha_iso": "1722-02-27",
+              "membrete": "París, Palais-Royal, 27 de febrero de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el canciller d'Aguesseau se niega a ceder el paso a los cardenales y lo dice en voz alta. Es la mayor figura de la toga y el último contrapeso de toga a Dubois que queda en el consejo. Fue desterrado a Fresnes en 1718 por oponerse al Sistema y Vuestra Alteza le devolvió los sellos en junio de 1720, en plena quiebra, para calmar al Parlamento.",
+                  "Hoy esa necesidad ya no existe. Pero un canciller no se puede destituir: el cargo es vitalicio e inamovible. Lo único que se puede hacer es quitarle los sellos y nombrar un guardasellos.",
+                  "El señor d'Armenonville está dispuesto, acepta la precedencia de los cardenales y su hijo, el señor de Morville, es del círculo del cardenal. Hay que decidir esta noche, antes de que el Parlamento convierta al canciller en mártir."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El canciller y la toga",
+                  "miembros": [
+                    {
+                      "nombre": "D'Aguesseau",
+                      "id": "p141"
+                    },
+                    {
+                      "nombre": "Joly de Fleury, procurador general",
+                      "id": "p144"
+                    }
+                  ],
+                  "quiere": "Que el sello no se subordine a un ministro favorito.",
+                  "teme": "Un segundo destierro, esta vez sin regreso.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Un sello dócil que oficialice lo que se decide sin discutirlo.",
+                  "teme": "Un canciller que convierta cada edicto en una batalla.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "La casa Fleuriau",
+                  "miembros": [
+                    {
+                      "nombre": "Armenonville",
+                      "id": "p25"
+                    },
+                    {
+                      "nombre": "Morville",
+                      "id": "p142"
+                    }
+                  ],
+                  "quiere": "Los sellos para el padre y una secretaría para el hijo.",
+                  "teme": "Que el Regente se eche atrás en el último momento.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Qué se hace con el canciller?",
               "opciones": [
                 {
-                  "opcion": "Mantenerle y soportar su oposición.",
-                  "quien": "El Parlamento y la toga"
+                  "id": "a",
+                  "opcion": "Mantenerlo y soportar su oposición",
+                  "resumen": "Conserva los sellos y el asiento.",
+                  "quien": "El Parlamento y la toga",
+                  "consecuencias": [
+                    {
+                      "texto": "Cada edicto tropieza con el sello.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El Parlamento lo ve como su protector dentro del consejo.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Dubois lo toma como una derrota personal.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Retirarle los sellos y dejarle en la corte.",
-                  "quien": "Una salida intermedia"
+                  "id": "b",
+                  "opcion": "Quitarle los sellos y dejarlo en la corte",
+                  "resumen": "Armenonville guarda los sellos; d'Aguesseau sigue siendo canciller y se queda en París.",
+                  "quien": "Una salida intermedia",
+                  "consecuencias": [
+                    {
+                      "texto": "Un canciller sin sellos en París es el centro de toda la oposición de toga.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Armenonville sella bajo la mirada del titular.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Retirarle los sellos y alejarle a sus tierras.",
-                  "quien": "Dubois"
+                  "id": "c",
+                  "opcion": "Quitarle los sellos y alejarlo a sus tierras",
+                  "resumen": "Los sellos pasan a Armenonville y d'Aguesseau se va a Fresnes.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Los sellos pasan a Armenonville, que es guardasellos y no canciller.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "D'Aguesseau parte a Fresnes y conserva el título de canciller.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Morville pasa a la Marina el mismo día.",
+                      "conf": "establecido"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "d",
+                  "opcion": "Negociar su retiro con honores",
+                  "resumen": "Una pensión, una dignidad y una salida que él mismo pida.",
+                  "quien": "Los conciliadores",
+                  "consecuencias": [
+                    {
+                      "texto": "D'Aguesseau se niega: el cargo es vitalicio y lo sabe.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Se pierden semanas y la querella sigue abierta.",
+                      "conf": "licencia"
+                    }
+                  ]
                 }
               ],
+              "pieza": {
+                "fuente": "Journal de Mathieu Marais (abogado del Parlamento de París), febrero-marzo de 1722",
+                "resumen": "Marais registra el destierro como un golpe contra la toga y recoge los rumores del Palacio de Justicia sobre el papel de Dubois.",
+                "sesgo": "Es parlamentario y simpatiza con d'Aguesseau; recoge rumores de París.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
               "decision": "El 28 de febrero de 1722 los sellos pasan a Armenonville y d'Aguesseau parte a Fresnes. Conserva el título de Canciller.",
-              "implicados": [
-                {
-                  "nombre": "D'Aguesseau",
-                  "id": "p141",
-                  "postura": "Desterrado"
-                },
-                {
-                  "nombre": "Armenonville",
-                  "id": "p25",
-                  "postura": "Beneficiado: recibe los sellos"
-                },
-                {
-                  "nombre": "Morville",
-                  "id": "p142",
-                  "postura": "Su hijo; pasa a la Marina el mismo día"
-                },
-                {
-                  "nombre": "Guillaume Dubois",
-                  "id": "p07",
-                  "postura": "Se libra de un opositor"
-                },
-                {
-                  "nombre": "Joly de Fleury",
-                  "id": "p144",
-                  "postura": "Aliado togado en el Parlamento"
-                }
-              ],
               "consecuencias": [
                 {
                   "texto": "El Sello queda en manos dóciles: lo que decide el despacho se oficializa sin fricción.",
@@ -1256,63 +1482,174 @@
             }
           },
           {
+            "id": "conf-caida-villeroy",
             "fecha": "13 ago. 1722",
             "titulo": "Caída de Villeroy",
+            "decision_corta": "Arresto en Versalles y destierro a Lyon",
+            "decision_fecha_iso": "1722-08-13",
+            "titulo_previo": "El gobernador del Rey",
+            "fecha_previa": "1722",
+            "previo": {
+              "membrete": "Versalles, verano de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el mariscal de Villeroy sigue sin dejar al Rey a solas con Vuestra Alteza ni un momento. Lo hace a la vista de todos, como si el Rey necesitara un guardián frente a su tío.",
+                  "La corte lo comenta, el cardenal lo soporta mal y el mariscal no oculta su desprecio por él. Con la mayoría del Rey a siete meses, lo que hoy es una molestia puede convertirse en un obstáculo."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              }
+            },
             "detalle": "El gobernador del Rey, hostil a Dubois y celoso de su acceso al niño, es arrestado en Versalles y enviado a Lyon; le sustituye Charost.",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1722-08-13",
-              "antecedentes": "Gobernador del Rey por testamento de Luis XIV, de quien fue amigo de juventud. Desde 1715 se niega a dejar al Rey a solas con el Regente: la sombra de las muertes de la familia real en 1711–1712 alimenta los rumores de envenenamiento contra Orleans.",
-              "en_la_corte": "Villeroy se presenta como guardián del Rey frente a un Regente sospechoso; se burla de Dubois y no oculta su desprecio.",
-              "en_el_despacho": "Mientras Villeroy vigile, el Regente no puede preparar al Rey para gobernar ni Dubois acercarse a él. Y Villeroy rechaza cualquier reconciliación con Dubois.",
-              "discusion": "Si se le puede tolerar hasta la mayoría del Rey en febrero de 1723, o si hay que apartarle antes.",
+              "fecha_iso": "1722-08-10",
+              "membrete": "Versalles, 10 de agosto de 1722, por la noche",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: esta tarde el mariscal de Villeroy ha vuelto a impedir que Vuestra Alteza hablara a solas con el Rey, delante de testigos y con palabras que toda la corte repite ya. Es gobernador del Rey por voluntad del difunto rey, de quien fue amigo de juventud, y desde 1715 trata a Vuestra Alteza como a un sospechoso.",
+                  "La sombra de las muertes de 1711 y 1712 todavía le sirve. Mientras él vigile, Vuestra Alteza no podrá preparar al Rey para gobernar y el cardenal no podrá acercarse a él. Ha rechazado todas las propuestas de reconciliación con el cardenal.",
+                  "Faltan seis meses para la mayoría del Rey. El Rey le tiene cariño y el obispo de Fréjus le ha prometido que, si el mariscal cae, él también se irá. Hay que decidir si se le aguanta hasta febrero o si este es el incidente que se esperaba."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El gobernador",
+                  "miembros": [
+                    {
+                      "nombre": "Villeroy",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Llegar a la mayoría del Rey como su guardián y su consejero.",
+                  "teme": "Quedarse a solas con el Rey y el Regente: sin testigos, no tiene peso.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Acceso al Rey antes de la mayoría y el cargo de primer ministro.",
+                  "teme": "Un Rey educado en la desconfianza hacia su tío y su ministro.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El preceptor",
+                  "miembros": [
+                    {
+                      "nombre": "Fleury, obispo de Fréjus",
+                      "id": "p08"
+                    }
+                  ],
+                  "quiere": "Conservar su lugar junto al Rey sin enemistarse con nadie.",
+                  "teme": "Que la promesa hecha a Villeroy le obligue a marcharse.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El Rey",
+                  "miembros": [
+                    {
+                      "nombre": "Luis XV",
+                      "id": "p01"
+                    }
+                  ],
+                  "quiere": "A las personas que conoce desde niño.",
+                  "teme": "Que se las quiten sin avisarle.",
+                  "conf": "licencia"
+                }
+              ],
+              "pregunta": "¿Qué se hace con el mariscal?",
               "opciones": [
                 {
-                  "opcion": "Tolerarle hasta la mayoría.",
-                  "quien": "Los prudentes, por miedo al dolor del Rey"
+                  "id": "a",
+                  "opcion": "Aguantarle hasta la mayoría",
+                  "resumen": "Seis meses más de vigilancia, sin escándalo.",
+                  "quien": "Los prudentes, que temen el dolor del Rey",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey conserva a su gobernador.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El cardenal sigue sin llegar al Rey y no puede ser primer ministro antes de febrero.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Villeroy se crece: lo que ha tolerado una vez lo tolera siempre.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Negociar un retiro honroso.",
-                  "quien": "Intermediarios de la corte"
+                  "id": "b",
+                  "opcion": "Negociar un retiro honroso",
+                  "resumen": "Una salida pedida por él mismo, con honores, a cambio de dejar el cargo.",
+                  "quien": "Intermediarios de la corte",
+                  "consecuencias": [
+                    {
+                      "texto": "Villeroy se niega: su cargo viene del testamento.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La negociación se sabe y le da todavía más fuerza.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Esperar un incidente y arrestarle.",
-                  "quien": "Dubois"
+                  "id": "c",
+                  "opcion": "Arrestarle con este incidente",
+                  "resumen": "Detenerlo en Versalles y alejarlo de la corte.",
+                  "quien": "El cardenal Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Villeroy es arrestado en Versalles y enviado a sus tierras y luego a Lyon.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "El duque de Charost le sustituye como gobernador.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "El Rey llora a su gobernador, y el obispo de Fréjus desaparece.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "d",
+                  "opcion": "Pedirle al Rey que elija",
+                  "resumen": "Dejar que el niño diga si quiere conservar a su gobernador.",
+                  "quien": "Nadie con peso lo propone",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey, con doce años, elige a Villeroy y a Fleury.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El Regente queda desautorizado delante de toda la corte.",
+                      "conf": "licencia"
+                    }
+                  ]
                 }
               ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre el arresto del mariscal de Villeroy (agosto de 1722)",
+                "resumen": "Saint-Simon describe con detalle la preparación y el arresto, y pinta a Villeroy como un cortesano vanidoso y vacío.",
+                "sesgo": "Participa en los preparativos y desprecia a Villeroy.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
               "decision": "El 10 de agosto Villeroy impide al Regente hablar a solas con el Rey. El 13 es arrestado en Versalles y enviado a sus tierras y luego a Lyon. Charost le sustituye como gobernador.",
-              "implicados": [
-                {
-                  "nombre": "Villeroy",
-                  "id": "p09",
-                  "postura": "Arrestado"
-                },
-                {
-                  "nombre": "Felipe II de Orleans",
-                  "id": "p03",
-                  "postura": "Ordena el arresto"
-                },
-                {
-                  "nombre": "Guillaume Dubois",
-                  "id": "p07",
-                  "postura": "Lo prepara"
-                },
-                {
-                  "nombre": "Luis XV",
-                  "id": "p01",
-                  "postura": "Pierde a su gobernador; lo siente"
-                },
-                {
-                  "nombre": "Fleury",
-                  "id": "p08",
-                  "postura": "Ligado a Villeroy por promesa"
-                },
-                {
-                  "nombre": "Charost",
-                  "id": "p10",
-                  "postura": "Nuevo gobernador"
-                }
-              ],
               "consecuencias": [
                 {
                   "texto": "Fleury se marcha y vuelve: su ascendiente sobre el Rey queda probado.",
@@ -1326,53 +1663,142 @@
             }
           },
           {
+            "id": "conf-fleury-se-va",
             "fecha": "Ago. 1722",
             "titulo": "Fleury amenaza con irse",
+            "decision_corta": "El Regente le hace volver",
+            "decision_fecha_iso": "1722-08-16",
+            "titulo_previo": "El preceptor del Rey",
+            "fecha_previa": "1722",
+            "previo": {
+              "membrete": "Versalles, verano de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el obispo de Fréjus no pide nada, no intriga y no se deja ver en las antecámaras. Pero es la persona a la que el Rey escucha.",
+                  "Conviene saber qué le une al mariscal de Villeroy y hasta dónde llega lo que le une."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              }
+            },
             "detalle": "El preceptor se retira tras el arresto de Villeroy y vuelve a petición del Rey: primera prueba de su ascendiente sobre Luis XV.",
             "conf": "probable",
             "expediente": {
               "fecha_iso": "1722-08-14",
-              "antecedentes": "Preceptor del Rey desde 1715 por testamento de Luis XIV. Había prometido a Villeroy que, si el gobernador caía, él también se iría.",
-              "en_la_corte": "Al desaparecer Fleury, la corte cree que ha caído con Villeroy.",
-              "en_el_despacho": "El Regente teme la reacción del Rey: Fleury es la persona en quien más confía el niño.",
-              "discusion": "Si dejar marchar al preceptor, sustituirle o hacerle volver.",
+              "membrete": "Versalles, 14 de agosto de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el obispo de Fréjus ha desaparecido esta mañana sin despedirse. Había prometido al mariscal de Villeroy que, si el gobernador caía, él también se iría, y ha cumplido su palabra. La corte cree que ha caído con el mariscal.",
+                  "El Rey está desconsolado. Ha perdido a su gobernador ayer y hoy a su preceptor, que lo es desde 1715 por voluntad del difunto rey, y pregunta por él.",
+                  "Fleury no tiene partido ni cargo en el consejo, pero el niño que gobernará dentro de seis meses no confía en nadie más. Hay que decidir hoy si se le deja ir."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El preceptor",
+                  "miembros": [
+                    {
+                      "nombre": "Fleury",
+                      "id": "p08"
+                    }
+                  ],
+                  "quiere": "Que se le pida volver: así su regreso no es un favor que debe.",
+                  "teme": "Que le tomen la palabra.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El Rey",
+                  "miembros": [
+                    {
+                      "nombre": "Luis XV",
+                      "id": "p01"
+                    }
+                  ],
+                  "quiere": "Que vuelva su preceptor.",
+                  "teme": "Quedarse solo entre desconocidos.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Un Rey tranquilo y sin rencor antes de la mayoría.",
+                  "teme": "Un preceptor que guarde la memoria de Villeroy.",
+                  "conf": "licencia"
+                }
+              ],
+              "pregunta": "¿Se deja ir al preceptor?",
               "opciones": [
                 {
-                  "opcion": "Dejarle ir.",
-                  "quien": "Los que temen su influencia"
+                  "id": "a",
+                  "opcion": "Dejarle ir",
+                  "resumen": "Se le toma la palabra.",
+                  "quien": "Quienes temen su influencia",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey culpa al Regente de las dos pérdidas.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Fleury se convierte en el ausente que todos echan de menos.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Buscarle y pedirle que vuelva.",
-                  "quien": "El Regente, ante el desconsuelo del Rey"
+                  "id": "b",
+                  "opcion": "Buscarle y pedirle que vuelva",
+                  "resumen": "El Regente manda buscarlo.",
+                  "quien": "El Regente, ante el desconsuelo del Rey",
+                  "consecuencias": [
+                    {
+                      "texto": "Fleury vuelve en pocos días.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "El Rey ha visto que su voluntad puede más que la del Regente.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Fleury vuelve sin deber nada a nadie.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "historica": true
                 },
                 {
-                  "opcion": "Nombrar a otro preceptor.",
-                  "quien": "Nadie con peso lo propone"
+                  "id": "c",
+                  "opcion": "Nombrar a otro preceptor",
+                  "resumen": "Sustituirle enseguida por un prelado de confianza.",
+                  "quien": "Nadie con peso lo propone",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey rechaza al nuevo preceptor.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Fleury queda libre y resentido.",
+                      "conf": "licencia"
+                    }
+                  ]
                 }
               ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre la marcha de Fleury a Baville tras el arresto de Villeroy",
+                "resumen": "Saint-Simon cuenta la retirada de Fleury a Baville, el desconsuelo del Rey y el regreso del preceptor cuando le mandan buscar.",
+                "sesgo": "Escribe después de que Fleury llegara al poder, al que nunca quiso.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
               "decision": "El Rey se desconsuela; el Regente manda buscar a Fleury, que vuelve en pocos días.",
-              "implicados": [
-                {
-                  "nombre": "Fleury",
-                  "id": "p08",
-                  "postura": "Se retira y vuelve"
-                },
-                {
-                  "nombre": "Luis XV",
-                  "id": "p01",
-                  "postura": "Exige su vuelta"
-                },
-                {
-                  "nombre": "Felipe II de Orleans",
-                  "id": "p03",
-                  "postura": "Cede"
-                },
-                {
-                  "nombre": "Villeroy",
-                  "id": "p09",
-                  "postura": "Causa de la promesa"
-                }
-              ],
               "consecuencias": [
                 {
                   "texto": "Fleury se vuelve intocable a ojos del Rey.",
@@ -1386,58 +1812,159 @@
             }
           },
           {
+            "id": "conf-unigenitus",
             "fecha": "1722",
             "titulo": "La bula Unigenitus",
+            "decision_corta": "Acomodo: declaración real de agosto de 1720",
+            "decision_fecha_iso": "1720-12-04",
             "detalle": "Aceptantes (Rohan, Bissy, Dubois) frente a apelantes (el cardenal de Noailles, el Parlamento): Dubois necesita Roma para su capelo y su autoridad.",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1720-12-04",
-              "antecedentes": "La bula de Clemente XI (1713) condenó 101 proposiciones de Quesnel. Luis XIV la impuso; tras su muerte, el cardenal de Noailles, arzobispo de París, y varios obispos apelaron a un futuro concilio (1717).",
-              "en_la_corte": "Jansenistas y galicanos frente a «constitucionarios»: cada nombramiento de obispo se lee en clave de la bula.",
-              "en_el_despacho": "Dubois necesita a Roma para su capelo y para su autoridad: le conviene apagar la querella sin humillar al arzobispo de París.",
-              "discusion": "Cómo imponer la paz religiosa sin romper con Roma ni con el Parlamento galicano.",
+              "fecha_iso": "1720-07-15",
+              "membrete": "París, Palais-Royal, julio de 1720",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: la bula de Clemente XI (1713) condenó ciento una proposiciones del padre Quesnel. El difunto rey la impuso. Después de su muerte, el cardenal de Noailles, arzobispo de París, y varios obispos apelaron a un futuro concilio (1717). Desde entonces cada nombramiento de obispo se lee en clave de la bula.",
+                  "El Parlamento, desterrado a Pontoise desde este mes, es galicano y no registrará nada que parezca obedecer a Roma. Roma, por su parte, no olvida que el arzobispo de Cambrai espera el capelo.",
+                  "Hay un texto de acomodo: unas explicaciones que salvan la cara al cardenal de Noailles y que una declaración real convertiría en ley. Falta decidir si se impone, si se deja hacer o si se busca ese término medio."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "Los aceptantes",
+                  "miembros": [
+                    {
+                      "nombre": "Cardenal de Bissy",
+                      "id": "p75"
+                    },
+                    {
+                      "nombre": "Cardenal de Rohan",
+                      "id": "p32"
+                    }
+                  ],
+                  "quiere": "La bula sin condiciones, como ley de la Iglesia y del reino.",
+                  "teme": "Que las explicaciones vacíen la bula.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "Los apelantes",
+                  "miembros": [
+                    {
+                      "nombre": "Cardenal de Noailles",
+                      "id": "p73"
+                    }
+                  ],
+                  "quiere": "Un concilio, o al menos unas explicaciones que salven la doctrina de la gracia.",
+                  "teme": "Tener que someterse sin condiciones.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "El Parlamento galicano",
+                  "miembros": [
+                    {
+                      "nombre": "Joly de Fleury, procurador general",
+                      "id": "p144"
+                    }
+                  ],
+                  "quiere": "Que ninguna decisión romana tenga fuerza en Francia sin su registro.",
+                  "teme": "Que la Corona se pliegue ante Roma.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "El arzobispo de Cambrai",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "La paz religiosa y el capelo.",
+                  "teme": "Que Roma le haga pagar la querella.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Cómo se termina con la querella?",
               "opciones": [
                 {
-                  "opcion": "Imponer la bula por la fuerza.",
-                  "quien": "Bissy, Rohan y los aceptantes"
+                  "id": "a",
+                  "opcion": "Imponer la bula por la fuerza",
+                  "resumen": "Registro forzado y sanciones contra los apelantes.",
+                  "quien": "Bissy, Rohan y los aceptantes",
+                  "consecuencias": [
+                    {
+                      "texto": "El Parlamento se resiste y hace falta un lit de justice.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El cardenal de Noailles se convierte en mártir en París.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Dejar hacer a los apelantes.",
-                  "quien": "El cardenal de Noailles, el Parlamento"
+                  "id": "b",
+                  "opcion": "Dejar hacer a los apelantes",
+                  "resumen": "No hacer nada y que el tiempo apague la querella.",
+                  "quien": "El cardenal de Noailles y el Parlamento",
+                  "consecuencias": [
+                    {
+                      "texto": "Roma se enfría: el capelo se aleja.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Los obispos aceptantes acusan al Regente de jansenismo.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Un acomodo con explicaciones que salven la cara a Noailles.",
-                  "quien": "Dubois y el Regente"
+                  "id": "c",
+                  "opcion": "Acomodo con explicaciones",
+                  "resumen": "Las explicaciones salvan la cara a Noailles y una declaración real las convierte en ley.",
+                  "quien": "Dubois y el Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "Declaración real de agosto de 1720 sobre el acomodo.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "El Parlamento, desterrado en Pontoise, acaba registrándola en diciembre.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Noailles acepta con reservas.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "d",
+                  "opcion": "Llevarlo a un concilio nacional",
+                  "resumen": "Dejar que los obispos de Francia decidan.",
+                  "quien": "Algunos galicanos",
+                  "consecuencias": [
+                    {
+                      "texto": "Roma lo considera un cisma en ciernes.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El clero se divide abiertamente.",
+                      "conf": "licencia"
+                    }
+                  ]
                 }
               ],
+              "pieza": {
+                "fuente": "Clemente XI, bula Unigenitus Dei Filius (8 de septiembre de 1713)",
+                "resumen": "La bula condena ciento una proposiciones de las Réflexions morales de Pasquier Quesnel, entre ellas varias sobre la gracia y la lectura de la Escritura por los laicos.",
+                "sesgo": "Es un documento oficial de Roma y parte en la querella.",
+                "conf": "establecido"
+              },
               "decision": "Se impone el acomodo de 1720: una declaración real que el Parlamento, desterrado en Pontoise, acaba registrando a fines de año. Noailles acepta con reservas.",
-              "implicados": [
-                {
-                  "nombre": "Cardenal de Noailles",
-                  "id": "p73",
-                  "postura": "Apelante; acepta con reservas"
-                },
-                {
-                  "nombre": "Cardenal de Bissy",
-                  "id": "p75",
-                  "postura": "Aceptante intransigente"
-                },
-                {
-                  "nombre": "Cardenal de Rohan",
-                  "id": "p32",
-                  "postura": "Aceptante"
-                },
-                {
-                  "nombre": "Guillaume Dubois",
-                  "id": "p07",
-                  "postura": "Busca el acomodo"
-                },
-                {
-                  "nombre": "Joly de Fleury",
-                  "id": "p144",
-                  "postura": "Galicano en el Parlamento"
-                }
-              ],
               "consecuencias": [
                 {
                   "texto": "Dubois recibe el capelo en julio de 1721.",
