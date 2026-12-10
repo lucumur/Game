@@ -1126,12 +1126,25 @@
                 "parrafos": [
                   "Monseñor: el cardenal Dubois pide asiento en el Consejo de Regencia y se le debe dar con el rango de su púrpura. Es cardenal desde julio pasado y los cardenales reclaman preceder a todos salvo a los príncipes de la sangre. El difunto rey, después de Mazarino, no admitió a ningún prelado en su consejo, y los duques y pares nunca han aceptado esa precedencia.",
                   "El cardenal de Rohan, príncipe y Gran Limosnero, entraría al mismo tiempo. Con dos cardenales en lugar de uno, la precedencia se ve como una regla y no como un favor, pero los duques lo saben tan bien como nosotros. En las antecámaras se repite que el hijo de un boticario de Brive se sentará por encima de los pares del reino.",
-                  "El mariscal de Villars, el duque de Noailles y el duque d'Antin han dejado entender que, si se sienta por encima de ellos, no volverán al consejo. El canciller toma partido por ellos. Vuestra Alteza tiene que decidir si se puede gobernar sin estos hombres o si se puede gobernar con ellos."
+                  "El mariscal de Villars, el duque de Noailles y el duque d'Antin han dejado entender que, si se sienta por encima de ellos, no volverán al consejo. El canciller toma partido por ellos. Me permito decir a Vuestra Alteza lo que nadie dirá en voz alta: si se van por una cuestión de rango, se irán con honor y sin que Vuestra Alteza los haya despedido. Un consejo sin ellos discute menos. El cardenal tiene sus propios fines, pero ninguno estorba a los de Vuestra Alteza."
                 ],
                 "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
                 "conf": "licencia"
               },
               "bandos": [
+                {
+                  "nombre": "El Regente",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe II de Orleans",
+                      "id": "p03"
+                    }
+                  ],
+                  "quiere": "Un consejo que ratifique sin discutir lo que se decide en su despacho.",
+                  "teme": "Tener que despedir él mismo a los grandes: la ruptura debe parecer decisión de ellos.",
+                  "nota": "Dubois maniobra para sí, pero sus fines no estorban a los del Regente.",
+                  "conf": "probable"
+                },
                 {
                   "nombre": "Los cardenales",
                   "miembros": [
@@ -1186,7 +1199,7 @@
                   "conf": "probable"
                 },
                 {
-                  "nombre": "Los que callan",
+                  "nombre": "Los que se quedan",
                   "miembros": [
                     {
                       "nombre": "Monsieur le Duc",
@@ -1197,9 +1210,10 @@
                       "id": "p25"
                     }
                   ],
-                  "quiere": "Conservar su lugar sea cual sea el desenlace.",
-                  "teme": "Elegir el bando perdedor.",
-                  "conf": "licencia"
+                  "quiere": "Conservar su asiento y su parte en el despacho.",
+                  "teme": "Que una palabra de más los ponga en la lista de los que se van.",
+                  "conf": "probable",
+                  "nota": "Monsieur le Duc no pierde nada: los príncipes de la sangre preceden a los cardenales. Armenonville acepta la precedencia. Se quedan, y para quedarse callan."
                 }
               ],
               "pregunta": "¿Con qué rango entra Dubois en el consejo?",
@@ -1235,7 +1249,15 @@
                       "conf": "establecido"
                     },
                     {
-                      "texto": "El consejo queda sin sus críticos: lo que llega a la mesa ya no encuentra oposición.",
+                      "texto": "La retirada parece cosa suya: Vuestra Alteza se libra de las voces discordantes sin haber despedido a nadie.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Los asuntos se deciden en el despacho de Vuestra Alteza con el cardenal; el consejo lee, vota y registra.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Monsieur le Duc y Armenonville se quedan, y callan para conservar el asiento.",
                       "conf": "probable"
                     },
                     {
