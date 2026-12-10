@@ -355,6 +355,75 @@ function gabExpedienteNodes(x){
   return out;
 }
 
+/* Expediente contemporáneo: se lee en su fecha, con la decisión todavía en duda.
+   Carta en presente, fichas de bandos y opciones seleccionables con sus consecuencias inmediatas. */
+const gabExpEleccion={};
+function gabDecisionVisible(item){
+  return Boolean(item&&item.decision_corta&&(!item.decision_fecha_iso||item.decision_fecha_iso<=gabHoyIso()));
+}
+function gabExpContemporaneoNodes(item){
+  const x=item.expediente, H=gabHoyIso(), key=item.id||item.titulo;
+  const blk=(tit,...nodes)=>el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},tit),...nodes);
+  const persona=(m)=>{
+    const ab=m.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(m.id):null;
+    return ab?el("button",{type:"button",class:"btn sm link-ficha",onclick:ab},m.nombre):el("strong",{},m.nombre);
+  };
+  const out=[];
+  const c=x.carta;
+  if(c){
+    out.push(el("div",{class:"gab-exp-carta"},
+      x.membrete?el("p",{class:"gab-exp-membrete"},x.membrete):null,
+      c.destinatario?el("p",{class:"gab-exp-dest"},c.destinatario):null,
+      ...(c.parrafos||[]).map(t=>el("p",{},t)),
+      c.firma?el("p",{class:"gab-exp-firma"},c.firma):null
+    ));
+  }
+  if(Array.isArray(x.bandos)&&x.bandos.length){
+    out.push(blk("Los partidos",el("div",{class:"gab-exp-bandos"},...x.bandos.map(b=>el("div",{class:"gab-exp-bando"},
+      el("div",{class:"gab-hub-top"},el("strong",{},b.nombre),gabConfEtq(b.conf)),
+      Array.isArray(b.miembros)&&b.miembros.length?el("div",{class:"gab-exp-miembros"},...b.miembros.map(persona)):null,
+      b.quiere?el("p",{},el("span",{class:"gab-exp-k"},"Quiere: "),b.quiere):null,
+      b.teme?el("p",{},el("span",{class:"gab-exp-k"},"Teme: "),b.teme):null,
+      b.nota?el("p",{class:"note"},b.nota):null
+    )))));
+  }
+  if(Array.isArray(x.opciones)&&x.opciones.length){
+    const zona=el("div",{class:"gab-exp-opciones",role:"group","aria-label":x.pregunta||"Opciones"});
+    const pintar=()=>{
+      const sel=gabExpEleccion[key];
+      zona.innerHTML="";
+      x.opciones.forEach((o,i)=>{
+        const on=sel===o.id;
+        const letra=String.fromCharCode(65+i);
+        zona.append(el("button",{type:"button",class:"gab-exp-op"+(on?" cur":""),"aria-pressed":String(on),
+          onclick:()=>{gabExpEleccion[key]=on?null:o.id;pintar();}},
+          el("span",{class:"gab-exp-op-letra"},letra),
+          el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null)
+        ));
+        if(on){
+          const cons=(o.consecuencias||[]).map(k=>typeof k==="string"?{texto:k}:k);
+          zona.append(el("div",{class:"gab-exp-cons"},
+            el("span",{class:"label"},"Consecuencias inmediatas"),
+            el("ul",{class:"gab-poderes-list"},...cons.map(k=>el("li",{},k.texto," ",gabConfEtq(k.conf)))),
+            (o.historica&&gabDecisionVisible(item))?el("p",{class:"gab-exp-hist"},"⚜ Fue el camino que se tomó."):null
+          ));
+        }
+      });
+    };
+    pintar();
+    out.push(blk(x.pregunta||"Opciones sobre la mesa",zona));
+  }
+  const pasado=(Array.isArray(x.consecuencias)?x.consecuencias:[]).filter(k=>!k.fecha_iso||k.fecha_iso<=H);
+  if(gabDecisionVisible(item)&&(x.decision||pasado.length)){
+    out.push(el("details",{class:"gab-exp-despues"},
+      el("summary",{},"Lo que vino después"),
+      x.decision?el("p",{},x.decision):null,
+      pasado.length?el("ul",{class:"gab-poderes-list"},...pasado.map(k=>el("li",{},k.texto))):null
+    ));
+  }
+  return [el("div",{class:"rule"}),...out];
+}
+
 function openFichaTableroItem(sec,tipo,item,reset=false){
   if(!sec||!item)return;
   const run=()=>{
@@ -382,7 +451,9 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
       btns.push(el("button",{type:"button",class:"btn sm",onclick:()=>openFichaMesa(sec.id)},`▸ Ficha de la mesa: ${sec.nombre}`));
     }
     const metaNodes=[];
-    if(item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},item.fecha));
+    const contemporaneo=Boolean(tipo==="conflicto"&&item.expediente&&(item.expediente.carta||item.expediente.bandos));
+    if(contemporaneo&&item.expediente.membrete)metaNodes.push(el("span",{class:"gab-tl-fecha"},"Expediente · "+item.expediente.membrete.split(",").slice(0,2).join(",")));
+    else if(item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},item.fecha));
     if(item.tipo)metaNodes.push(el("span",{class:"gab-tab-tipo"},item.tipo));
     if(item.conf)metaNodes.push(gabConfEtq(item.conf));
 
@@ -390,10 +461,13 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
       el("span",{class:"label"},tipoLbl),
       el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
+      (tipo==="conflicto"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
-      el("div",{class:"rule"}),
-      item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
-      ...gabExpedienteNodes(item.expediente),
+      ...(contemporaneo?gabExpContemporaneoNodes(item):[
+        el("div",{class:"rule"}),
+        item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
+        ...gabExpedienteNodes(item.expediente)
+      ]),
       btns.length?el("div",{class:"jer-subs"},...btns):null
     );
     f.hidden=false; f.querySelector(".x")?.focus();
@@ -456,7 +530,7 @@ function gabMesaConsejoEl(sec){
                 onclick:()=>openFichaTableroItem(sec,"conflicto",c)
               },
                 c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
-                el("strong",{class:"gab-tab-item-tit"},c.titulo),
+                el("span",{class:"gab-tab-item-tit"},el("strong",{},c.titulo),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
                 gabConfEtq(c.conf)
               ))
             )
