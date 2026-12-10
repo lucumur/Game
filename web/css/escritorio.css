@@ -1236,11 +1236,11 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-tab-item-tit strong{font-weight:500}
 .gab-tab-item-dec{font-size:.7rem;font-style:italic;color:rgba(219,182,94,.9)}
 .gab-exp-decision{margin:-6px 0 0;font-style:italic;color:var(--gilt);font-size:.92rem}
-.gab-exp-carta{background:var(--sheet);color:var(--sheet-ink);border-radius:var(--r);padding:12px 14px;display:grid;gap:8px;box-shadow:inset 0 0 0 1px rgba(91,98,112,.25),0 2px 8px rgb(0 0 0 / .35)}
+.gab-exp-carta{background:#e9d8b4 radial-gradient(ellipse at center,rgba(255,246,222,.55) 0%,rgba(233,216,180,0) 60%,rgba(140,98,48,.28) 100%);color:#4a2f17;border-radius:var(--r);padding:14px 16px;display:grid;gap:8px;font-family:Georgia,"Times New Roman",serif;box-shadow:inset 0 0 22px rgba(120,80,35,.35),inset 0 0 0 1px rgba(120,80,35,.35),0 2px 8px rgb(0 0 0 / .4)}
 .gab-exp-carta p{margin:0;font-size:.88rem;line-height:1.45}
-.gab-exp-membrete{text-align:right;font-style:italic;color:var(--sheet-muted)}
+.gab-exp-membrete{text-align:right;font-style:italic;color:#7a5530}
 .gab-exp-dest{font-weight:600}
-.gab-exp-firma{font-family:var(--f-hand);font-size:1.05rem!important;text-align:right;color:var(--sheet-muted)}
+.gab-exp-firma{font-family:var(--f-hand);font-size:1.1rem!important;text-align:right;color:#5c3a1c}
 .gab-exp-bandos{display:grid;gap:6px}
 .gab-exp-bando{background:var(--chip);border:1px solid var(--line);border-radius:var(--r);padding:7px 10px;display:grid;gap:4px}
 .gab-exp-bando p{margin:0;font-size:.84rem;line-height:1.38}
