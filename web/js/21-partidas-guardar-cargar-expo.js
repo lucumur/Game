@@ -1,5 +1,5 @@
 /* ---------- Partidas: guardar, cargar, exportar ---------- */
-const KEYS=["vg_retrato","vg_epoca","vg_player","vg_docs","vg_notas","vg_guess","vg_planes","vg_diario","vg_glosario","vg_fecha","vg_conocidos","vg_lugares"];
+const KEYS=["vg_retrato","vg_epoca","vg_player","vg_docs","vg_notas","vg_guess","vg_planes","vg_diario","vg_glosario","vg_fecha","vg_conocidos","vg_lugares","vg_expedientes"];
 let db=null, downloads=null, sesion=store.get("vg_sesion",null);
 const ready=(async()=>{try{if(window.claude?.use){[db,downloads]=await Promise.all([claude.use("db").catch(()=>null),claude.use("downloads").catch(()=>null)])}}catch(e){}})();
 ready.then(()=>{if(!db)return;
