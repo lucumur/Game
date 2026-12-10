@@ -868,58 +868,221 @@
         ],
         "conflictos": [
           {
+            "id": "conf-destino-en-haut",
             "fecha": "1715–1723",
-            "titulo": "Suspensión del Consejo de Arriba",
+            "titulo": "Destino del Conseil d'en Haut",
+            "titulo_fr": "Conseil d'en Haut",
+            "decision_corta": "Suspensión, pero gobierno mediante la Polysynodie",
+            "decision_fecha_iso": "1715-09-02",
             "detalle": "La minoría deja sin consejo a los ministros de Estado de Luis XIV; los grandes del reinado anterior (Torcy, Villeroy) pierden el acceso a la decisión.",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1715-09-02",
-              "antecedentes": "Luis XIV gobernó cincuenta años con el Consejo de Arriba: tres a cinco ministros de Estado, casi todos de toga, y ningún príncipe ni prelado. Su testamento (1714) preveía para la minoría un Consejo de Regencia de composición fijada, que decidiría por mayoría, con Orleans como simple presidente y el duque de Maine a cargo de la educación del Rey y de su Casa militar.",
-              "en_la_corte": "Los duques y pares celebran el fin del «despotismo ministerial» de los secretarios de Estado burgueses y esperan gobernar por fin, como soñaba el círculo del difunto duque de Borgoña.",
-              "en_el_despacho": "Orleans necesita al Parlamento para romper el testamento y a la alta nobleza para gobernar sin los hombres de Luis XIV. Al Parlamento le devuelve el derecho de amonestación antes del registro; a los grandes, los consejos.",
-              "discusion": "Si respetar el testamento y aceptar una regencia en minoría, o anularlo; y qué hacer con los ministros del reinado anterior.",
+              "fecha_iso": "1715-09-01",
+              "membrete": "Versalles, 1 de septiembre de 1715, a las once de la noche",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans",
+                "parrafos": [
+                  "Monseñor: el Rey ha muerto esta mañana a las ocho y cuarto. El Delfín, que desde esta mañana es Luis XV, tiene cinco años y duerme en sus habitaciones bajo la vigilancia de la duquesa de Ventadour. Mañana a primera hora Vuestra Alteza Real irá al Palacio de Justicia, donde el Parlamento abrirá el testamento que el difunto rey depositó allí en agosto del año pasado.",
+                  "Lo que contiene el testamento ya no es un secreto en ninguna antecámara. Habrá un Consejo de Regencia con los nombres que fijó el difunto rey, y en él los asuntos se decidirán por mayoría de votos. Vuestra Alteza lo presidirá, pero no podrá decidir por sí sola. Por los codicilos de abril y agosto, el duque de Maine tendrá la custodia de la persona del Rey y el mando de su Casa militar, y el mariscal de Villeroy será su gobernador. Madame de Maintenon se retiró a Saint-Cyr el 30 de agosto, pero su gente se queda en los despachos.",
+                  "Falta resolver la cuestión que ya nadie disimula: qué será del Consejo de Arriba. Los ministros de Estado del difunto rey, Torcy, Voysin y Desmaretz, siguen teniendo los papeles, las cifras y las claves de las cifras. Los duques le recuerdan a Vuestra Alteza los proyectos del difunto duque de Borgoña y piden gobernar por fin. Los señores del Parlamento esperan que se les pague el servicio que van a prestar mañana.",
+                  "Me permito poner a la vista de Vuestra Alteza los partidos y los caminos que hay. Esta noche todavía se puede elegir. Mañana a mediodía ya no se podrá."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "Los legitimados y la vieja corte",
+                  "miembros": [
+                    {
+                      "nombre": "Duque de Maine",
+                      "id": "p18"
+                    },
+                    {
+                      "nombre": "Mariscal de Villeroy",
+                      "id": "p09"
+                    },
+                    {
+                      "nombre": "Conde de Toulouse",
+                      "id": "p20"
+                    }
+                  ],
+                  "quiere": "Que se cumpla el testamento al pie de la letra: la persona del Rey, la guardia y la mayoría en el consejo.",
+                  "teme": "Que el Parlamento rompa el testamento y que se ponga en duda el rango de príncipe de la sangre que el difunto rey concedió a los legitimados (1714).",
+                  "nota": "Toulouse es más moderado que su hermano y no busca el enfrentamiento.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Los ministros del difunto rey",
+                  "miembros": [
+                    {
+                      "nombre": "Torcy",
+                      "id": "p161"
+                    },
+                    {
+                      "nombre": "Canciller Voysin"
+                    },
+                    {
+                      "nombre": "Desmaretz, interventor general"
+                    }
+                  ],
+                  "quiere": "Que siga el Consejo de Arriba y el despacho por secretarías: continuidad, secreto y oficio.",
+                  "teme": "Que los grandes señores les quiten los asuntos y los dejen como simples secretarios de unos consejos.",
+                  "nota": "Voysin debe su carrera a Madame de Maintenon.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Los duques y el círculo de Borgoña",
+                  "miembros": [
+                    {
+                      "nombre": "Saint-Simon",
+                      "id": "p22"
+                    },
+                    {
+                      "nombre": "Duque de Noailles",
+                      "id": "p24"
+                    }
+                  ],
+                  "quiere": "Gobernar mediante consejos de grandes señores, como proponían las Tables de Chaulnes (1711), y terminar con el «despotismo de los secretarios de Estado».",
+                  "teme": "Que el Regente siga gobernando con los mismos hombres de toga y que el Parlamento les dispute el rango (el asunto del bonete).",
+                  "nota": "Noailles está casado con la sobrina de Madame de Maintenon y aun así apuesta por Orleans.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "El Parlamento de París",
+                  "miembros": [
+                    {
+                      "nombre": "Primer presidente de Mesmes",
+                      "id": "p60"
+                    },
+                    {
+                      "nombre": "D'Aguesseau, procurador general",
+                      "id": "p141"
+                    }
+                  ],
+                  "quiere": "Recuperar el derecho de amonestación antes del registro, que Luis XIV le quitó en 1673.",
+                  "teme": "Que se le use mañana y se le olvide pasado mañana.",
+                  "nota": "De Mesmes trata con los dos bandos a la vez.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El entorno de Vuestra Alteza",
+                  "miembros": [
+                    {
+                      "nombre": "Abate Dubois",
+                      "id": "p07"
+                    },
+                    {
+                      "nombre": "Marqués de Canillac",
+                      "id": "p157"
+                    }
+                  ],
+                  "quiere": "La regencia plena, con voto decisivo y libertad para elegir a los consejeros.",
+                  "teme": "Un consejo con la mayoría en contra y una guardia que no le obedece.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Qué se hace con el Consejo de Arriba?",
               "opciones": [
                 {
-                  "opcion": "Aceptar el testamento: regencia vigilada, Maine con la persona del Rey y la guardia.",
-                  "quien": "Maine y los fieles de Madame de Maintenon"
+                  "id": "a",
+                  "opcion": "Respetar el testamento",
+                  "resumen": "Consejo de Regencia por mayoría con los nombres del difunto rey; el Consejo de Arriba queda absorbido en él.",
+                  "quien": "Maine, Villeroy y la vieja corte",
+                  "consecuencias": [
+                    {
+                      "texto": "Vuestra Alteza preside un consejo en el que la mayoría es de los hombres del difunto rey y pierde las votaciones que importan.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "El duque de Maine manda la guardia y custodia al Rey: la fuerza no obedece al Regente.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "El Parlamento registra sin pedir nada a cambio y no recupera las amonestaciones.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Los duques se sienten traicionados. Saint-Simon se retira a La Ferté-Vidame.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Anularlo y seguir gobernando con los ministros de Luis XIV.",
-                  "quien": "La vieja administración (Torcy, Voysin)"
+                  "id": "b",
+                  "opcion": "Anular el testamento y conservar el Consejo de Arriba",
+                  "resumen": "Regencia plena, pero se gobierna con Torcy, Voysin y Desmaretz como antes.",
+                  "quien": "Los ministros del difunto rey",
+                  "consecuencias": [
+                    {
+                      "texto": "Los despachos siguen su curso sin interrupción y Torcy conserva Exteriores.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Desmaretz sigue al frente de las finanzas, con una deuda de guerra que nadie sabe cómo pagar.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Los duques, que esperaban gobernar, se quedan sin nada y empiezan a murmurar.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Maine conserva aliados dentro del consejo a través de Voysin.",
+                      "conf": "licencia"
+                    }
+                  ]
                 },
                 {
-                  "opcion": "Anularlo y sustituir a los ministros por consejos de grandes señores.",
-                  "quien": "Orleans, Saint-Simon, el círculo de Borgoña"
+                  "id": "c",
+                  "opcion": "Suspenderlo y gobernar mediante consejos",
+                  "resumen": "Regencia plena; el Consejo de Arriba queda en suspenso y en su lugar se crean un Consejo de Regencia y consejos particulares presididos por grandes señores: la Polysynodie.",
+                  "quien": "Orleans, Saint-Simon, los duques",
+                  "historica": true,
+                  "consecuencias": [
+                    {
+                      "texto": "La declaración del 15 de septiembre de 1715 crea el Consejo de Regencia y los consejos de Conciencia, Asuntos Extranjeros, Guerra, Marina, Finanzas e Interior (el de Comercio llega a finales de año).",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Los presidentes son el cardenal de Noailles, Huxelles, Villars, Toulouse, el duque de Noailles (bajo Villeroy como jefe) y d'Antin.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Los secretarios de Estado quedan reducidos a secretarios de los consejos. Desmaretz cae y Pontchartrain tiene que ceder el cargo a su hijo Maurepas.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "El Parlamento recupera el derecho de amonestación antes del registro.",
+                      "conf": "establecido"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Suspenderlo y gobernar desde el despacho del Regente",
+                  "resumen": "Regencia plena; sin consejo de ministros, Vuestra Alteza despacha a solas con los secretarios de Estado.",
+                  "quien": "El entorno de Vuestra Alteza",
+                  "consecuencias": [
+                    {
+                      "texto": "Las decisiones salen rápido y en secreto, pero recaen todas sobre Vuestra Alteza.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Los duques pasan a la oposición y algunos empiezan a frecuentar Sceaux, la corte de la duquesa de Maine.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Se habla de un nuevo Mazarino a la sombra del Regente, y el nombre que circula es el del abate Dubois.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El Parlamento cobra igualmente las amonestaciones y vigila cada edicto.",
+                      "conf": "licencia"
+                    }
+                  ]
                 }
               ],
               "decision": "El 2 de septiembre de 1715 el Parlamento concede a Orleans la regencia plena. El Consejo de Arriba queda suspendido; se crean el Consejo de Regencia y siete consejos particulares: la polisinodia.",
-              "implicados": [
-                {
-                  "nombre": "Felipe II de Orleans",
-                  "id": "p03",
-                  "postura": "Impulsa la anulación"
-                },
-                {
-                  "nombre": "Duque de Maine",
-                  "id": "p18",
-                  "postura": "Pierde el mando que le daba el testamento"
-                },
-                {
-                  "nombre": "Saint-Simon",
-                  "id": "p22",
-                  "postura": "Inspira el gobierno por consejos"
-                },
-                {
-                  "nombre": "Torcy",
-                  "id": "p161",
-                  "postura": "Ministro de Luis XIV, pierde el despacho y conserva el asiento"
-                },
-                {
-                  "nombre": "Villeroy",
-                  "id": "p09",
-                  "postura": "Conserva el cargo de gobernador del Rey"
-                }
-              ],
               "consecuencias": [
                 {
                   "texto": "El Parlamento recupera las amonestaciones y las usará contra el Regente hasta el lit de justice de agosto de 1718.",
