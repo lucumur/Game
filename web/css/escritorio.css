@@ -1256,3 +1256,7 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-exp-hist{margin:0;font-size:.82rem;color:var(--gilt);font-style:italic}
 .gab-exp-despues summary{cursor:pointer;color:var(--muted);font-size:.85rem}
 .gab-exp-despues p{font-size:.86rem;line-height:1.4}
+.gab-exp-pieza{border:1px dashed rgba(219,182,94,.45);border-radius:var(--r);padding:6px 10px}
+.gab-exp-pieza summary{cursor:pointer;color:var(--gilt);font-size:.85rem}
+.gab-exp-pieza p{margin:6px 0 0;font-size:.85rem;line-height:1.4}
+.gab-exp-pieza-fuente{font-style:italic}

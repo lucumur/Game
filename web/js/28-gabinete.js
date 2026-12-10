@@ -357,12 +357,26 @@ function gabExpedienteNodes(x){
 
 /* Expediente contemporáneo: se lee en su fecha, con la decisión todavía en duda.
    Carta en presente, fichas de bandos y opciones seleccionables con sus consecuencias inmediatas. */
-const gabExpEleccion={};
+/* La opción elegida en cada expediente se guarda con la partida (vg_expedientes). */
+function gabExpGetEleccion(key){const o=typeof store!=="undefined"?store.get("vg_expedientes",{}):{};return (o&&o[key])||null;}
+function gabExpSetEleccion(key,val){
+  if(typeof store==="undefined")return;
+  const o={...(store.get("vg_expedientes",{})||{})};
+  if(val)o[key]=val; else delete o[key];
+  store.set("vg_expedientes",Object.keys(o).length?o:null);
+}
+/* Antes de la fecha del expediente, el conflicto se muestra con título neutro y solo lo que se sabe. */
+function gabConflictoFuturo(item){
+  return Boolean(item&&item.expediente&&item.expediente.fecha_iso&&item.expediente.fecha_iso>gabHoyIso()&&(item.titulo_previo||item.previo));
+}
+function gabConflictoTitulo(item){return gabConflictoFuturo(item)?(item.titulo_previo||item.titulo):item.titulo;}
+function gabConflictoFecha(item){return gabConflictoFuturo(item)?(item.fecha_previa||""):item.fecha;}
 function gabDecisionVisible(item){
   return Boolean(item&&item.decision_corta&&(!item.decision_fecha_iso||item.decision_fecha_iso<=gabHoyIso()));
 }
 function gabExpContemporaneoNodes(item){
-  const x=item.expediente, H=gabHoyIso(), key=item.id||item.titulo;
+  const futuro=gabConflictoFuturo(item);
+  const x=futuro?(item.previo||{}):item.expediente, H=gabHoyIso(), key=item.id||item.titulo;
   const blk=(tit,...nodes)=>el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},tit),...nodes);
   const persona=(m)=>{
     const ab=m.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(m.id):null;
@@ -390,13 +404,13 @@ function gabExpContemporaneoNodes(item){
   if(Array.isArray(x.opciones)&&x.opciones.length){
     const zona=el("div",{class:"gab-exp-opciones",role:"group","aria-label":x.pregunta||"Opciones"});
     const pintar=()=>{
-      const sel=gabExpEleccion[key];
+      const sel=gabExpGetEleccion(key);
       zona.innerHTML="";
       x.opciones.forEach((o,i)=>{
         const on=sel===o.id;
         const letra=String.fromCharCode(65+i);
         zona.append(el("button",{type:"button",class:"gab-exp-op"+(on?" cur":""),"aria-pressed":String(on),
-          onclick:()=>{gabExpEleccion[key]=on?null:o.id;pintar();}},
+          onclick:()=>{gabExpSetEleccion(key,on?null:o.id);pintar();}},
           el("span",{class:"gab-exp-op-letra"},letra),
           el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null)
         ));
@@ -413,7 +427,16 @@ function gabExpContemporaneoNodes(item){
     pintar();
     out.push(blk(x.pregunta||"Opciones sobre la mesa",zona));
   }
-  const pasado=(Array.isArray(x.consecuencias)?x.consecuencias:[]).filter(k=>!k.fecha_iso||k.fecha_iso<=H);
+  if(x.pieza&&!futuro){
+    const pz=x.pieza;
+    out.push(el("details",{class:"gab-exp-pieza"},
+      el("summary",{},"Pieza adjunta"),
+      el("p",{class:"gab-exp-pieza-fuente"},pz.fuente," ",gabConfEtq(pz.conf)),
+      pz.resumen?el("p",{},pz.resumen):null,
+      pz.sesgo?el("p",{class:"note"},el("span",{class:"gab-exp-k"},"Sesgo de la fuente: "),pz.sesgo):null
+    ));
+  }
+  const pasado=futuro?[]:(Array.isArray(x.consecuencias)?x.consecuencias:[]).filter(k=>!k.fecha_iso||k.fecha_iso<=H);
   if(gabDecisionVisible(item)&&(x.decision||pasado.length)){
     out.push(el("details",{class:"gab-exp-despues"},
       el("summary",{},"Lo que vino después"),
@@ -430,7 +453,7 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
     const f=$("#ficha"); if(!f)return; f.innerHTML="";
     const t=sec.tablero||{};
     const tipoLbl=tipo==="conflicto"?`Conflicto · ${sec.nombre}`:tipo==="tema"?`Tema en la mesa (1722) · ${sec.nombre}`:`Vínculo en el despacho · ${sec.nombre}`;
-    const titulo=tipo==="conflicto"?item.titulo:tipo==="tema"?item.tema:`${item.de} → ${item.a}`;
+    const titulo=tipo==="conflicto"?gabConflictoTitulo(item):tipo==="tema"?item.tema:`${item.de} → ${item.a}`;
     const normMatch=nom=>{
       const n=gabNormStr(nom);
       if(!n)return null;
@@ -452,10 +475,11 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
     }
     const metaNodes=[];
     const contemporaneo=Boolean(tipo==="conflicto"&&item.expediente&&(item.expediente.carta||item.expediente.bandos));
-    if(contemporaneo&&item.expediente.membrete)metaNodes.push(el("span",{class:"gab-tl-fecha"},"Expediente · "+item.expediente.membrete.split(",").slice(0,2).join(",")));
-    else if(item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},item.fecha));
+    const expVis=contemporaneo&&gabConflictoFuturo(item)?(item.previo||{}):item.expediente;
+    if(contemporaneo&&expVis&&expVis.membrete)metaNodes.push(el("span",{class:"gab-tl-fecha"},"Expediente · "+expVis.membrete.split(",").slice(0,2).join(",")));
+    else if(tipo==="conflicto"?gabConflictoFecha(item):item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},tipo==="conflicto"?gabConflictoFecha(item):item.fecha));
     if(item.tipo)metaNodes.push(el("span",{class:"gab-tab-tipo"},item.tipo));
-    if(item.conf)metaNodes.push(gabConfEtq(item.conf));
+    if(item.conf&&!(tipo==="conflicto"&&gabConflictoFuturo(item)))metaNodes.push(gabConfEtq(item.conf));
 
     f.append(
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
@@ -529,9 +553,9 @@ function gabMesaConsejoEl(sec){
                 class:"gab-tab-item conflicto",
                 onclick:()=>openFichaTableroItem(sec,"conflicto",c)
               },
-                c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
-                el("span",{class:"gab-tab-item-tit"},el("strong",{},c.titulo),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
-                gabConfEtq(c.conf)
+                gabConflictoFecha(c)?el("span",{class:"gab-tab-item-fecha"},gabConflictoFecha(c)):null,
+                el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
+                gabConflictoFuturo(c)?null:gabConfEtq(c.conf)
               ))
             )
           ):null,
