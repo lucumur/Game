@@ -87,22 +87,27 @@
         {
           "fecha": "23 ago. 1722",
           "titulo": "Dubois, Primer Ministro",
-          "detalle": "Guillaume Dubois restablece el cargo de Principal ministre d'État."
+          "detalle": "Guillaume Dubois restablece el cargo de Principal ministre d'État.",
+          "fecha_iso": "1722-08-22"
         },
         {
           "fecha": "25 oct. 1722",
           "titulo": "Consagración en Reims",
-          "detalle": "El joven rey recibe la unción real con la Santa Ampolla."
+          "detalle": "El joven rey recibe la unción real con la Santa Ampolla.",
+          "fecha_iso": "1722-10-25"
         },
         {
           "fecha": "16 feb. 1723",
           "titulo": "Mayoría de Luis XV",
-          "detalle": "Termina legalmente la Regencia de Felipe II de Orleans."
+          "detalle": "Termina legalmente la Regencia de Felipe II de Orleans.",
+          "fecha_iso": "1723-02-16",
+          "previsto": true
         },
         {
           "fecha": "Ago.–Dic. 1723",
           "titulo": "Doble relevo",
-          "detalle": "Fallecen Dubois (10 ago.) y Orleans (2 dic.); Monsieur le Duc toma el poder."
+          "detalle": "Fallecen Dubois (10 ago.) y Orleans (2 dic.); Monsieur le Duc toma el poder.",
+          "fecha_iso": "1723-08-10"
         }
       ],
       "asientos": [
@@ -139,7 +144,9 @@
               "nombre": "Luis XV",
               "nota": "Regresa a Versalles el 15/06/1722; consagración en Reims el 25/10/1722; mayoría el 16/02/1723",
               "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
+              "fuente": "Base de personajes / Almanach royal 1722",
+              "nota_desde": "1722-10-25",
+              "nota_previa": "Regresa a Versalles el 15/06/1722; mayoría el 16/02/1723"
             }
           ],
           "siguientes_candidatos": [
@@ -255,7 +262,9 @@
               "nombre": "Guillaume Dubois",
               "nota": "Vacante en junio de 1722; nombrado el 23/08/1722",
               "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
+              "fuente": "Base de personajes / Almanach royal 1722",
+              "nota_desde": "1722-08-22",
+              "nota_previa": "Cardenal y secretario de Estado de Exteriores; despacha a diario con el Regente"
             }
           ],
           "siguientes_candidatos": [
@@ -285,7 +294,10 @@
           "capsula": {
             "texto": "Entrada ago. 1722",
             "tono": "azul"
-          }
+          },
+          "estado_desde": "1722-08-22",
+          "estado_txt_previo": "Vacante desde 1661",
+          "oficio_previo": "Comisión política excepcional, vacante desde la muerte de Mazarino en 1661, que situaría a su titular por encima de los secretarios de Estado."
         },
         {
           "id": "c-canciller",
@@ -2508,7 +2520,7 @@
       "nombre_fr": "Conseil de Régence",
       "preside": "Felipe II de Orleans (Regente)",
       "nota": "Órgano supremo de la minoría de edad (1715–1723): reúne príncipes de la sangre, pares, mariscales y ministros de Estado.",
-      "importancia": "Creado en 1715 para gobernar durante la minoría, en junio de 1722 el Consejo de Regencia está partido: la entrada de los cardenales Dubois y Rohan en febrero, con precedencia sobre duques y mariscales, ha vaciado medio consejo. Villars, Tallard y Noailles se han retirado o han sido desterrados, y en agosto caerá Villeroy. Lo decisivo se trata fuera, entre el Regente y Dubois.",
+      "importancia": "Creado en 1715 para gobernar durante la minoría, en junio de 1722 el Consejo de Regencia está partido: la entrada de los cardenales Dubois y Rohan en febrero, con precedencia sobre duques y mariscales, ha vaciado medio consejo. Villars, Tallard y Noailles se han retirado o han sido desterrados. Lo decisivo se trata fuera, entre el Regente y Dubois.",
       "asientos": [
         {
           "id": "cr-orleans",
@@ -2924,11 +2936,17 @@
               "nombre": "François de Neufville",
               "nota": "Arrestado y desterrado a Lyon el 10–13/08/1722",
               "confianza": "confirmado",
-              "fuente": "Base de personajes (p09)"
+              "fuente": "Base de personajes (p09)",
+              "nota_desde": "1722-08-10",
+              "nota_previa": "Gobernador del Rey y consejero de Regencia"
             }
           ],
           "escalafon": null,
-          "sello": "datos/sellos/conseil_de_regence.svg"
+          "sello": "datos/sellos/conseil_de_regence.svg",
+          "estado_desde": "1722-08-13",
+          "estado_previo": "ejercicio",
+          "estado_txt_previo": "Gobernador del Rey · en sesión",
+          "resumen_previo": "Gobernador del Rey niño y consejero de Regencia; vigila cada encuentro del Rey con el Regente."
         },
         {
           "id": "cr-lavrilliere",
@@ -2995,12 +3013,15 @@
         {
           "fecha": "13 ago. 1722",
           "titulo": "Arresto de Villeroy",
-          "detalle": "El gobernador del Rey es desterrado a Lyon."
+          "detalle": "El gobernador del Rey es desterrado a Lyon.",
+          "fecha_iso": "1722-08-13"
         },
         {
           "fecha": "16 feb. 1723",
           "titulo": "Fin de la Regencia",
-          "detalle": "Mayoría del Rey; vuelve el Consejo de Estado."
+          "detalle": "Mayoría del Rey; vuelve el Consejo de Estado.",
+          "fecha_iso": "1723-02-16",
+          "previsto": true
         }
       ],
       "banner": "datos/banners/consejo-regencia.jpg",
@@ -4003,7 +4024,9 @@
           "escalafon": null,
           "sello": "datos/sellos/secretaire_affaires_etrangeres.svg",
           "estado": "ejercicio",
-          "estado_txt": "Desde sept. 1718 · Primer ministro ago. 1722"
+          "estado_txt": "Desde sept. 1718 · Primer ministro ago. 1722",
+          "estado_desde": "1722-08-22",
+          "estado_txt_previo": "Desde sept. 1718"
         },
         {
           "id": "c-sec-guerra",
@@ -4031,7 +4054,9 @@
           "escalafon": null,
           "sello": "datos/sellos/secretaire_de_la_guerre.svg",
           "estado": "ejercicio",
-          "estado_txt": "Desde sept. 1718 · cae en jul. 1723"
+          "estado_txt": "Desde sept. 1718 · cae en jul. 1723",
+          "estado_desde": "1723-07-01",
+          "estado_txt_previo": "Desde sept. 1718"
         },
         {
           "id": "c-sec-marina",
@@ -4145,12 +4170,14 @@
         {
           "fecha": "1 jul. 1723",
           "titulo": "Caída de Le Blanc",
-          "detalle": "Destituido de la Guerra."
+          "detalle": "Destituido de la Guerra.",
+          "fecha_iso": "1723-07-01"
         },
         {
           "fecha": "16 ago. 1723",
           "titulo": "Relevo tras Dubois",
-          "detalle": "Morville pasa a Exteriores y Maurepas a Marina."
+          "detalle": "Morville pasa a Exteriores y Maurepas a Marina.",
+          "fecha_iso": "1723-08-16"
         }
       ],
       "banner": "datos/banners/despacho-secretarias.jpg"
@@ -4815,7 +4842,10 @@
               "fuente": "Base de personajes / Almanach royal 1722"
             }
           ],
-          "escalafon": null
+          "escalafon": null,
+          "estado_desde": "1722-08-22",
+          "estado_txt_previo": "Desde sept. 1718",
+          "relevo_previo": "Comisión ad nutum por voluntad soberana."
         },
         {
           "id": "ce-en-haut",
@@ -7212,7 +7242,9 @@
             "Refrendar despachos de oficiales generales, coroneles y gobernadores de plazas",
             "Dirigir suministros, cuarteles de invierno, etapas y las oficinas de Guerra"
           ],
-          "relevo": "Comisión revocable; Claude Le Blanc ejerce desde 1718 (será apartado en 1723 por el marqués de Breteuil)."
+          "relevo": "Comisión revocable; Claude Le Blanc ejerce desde 1718 (será apartado en 1723 por el marqués de Breteuil).",
+          "estado_desde": "1723-07-01",
+          "relevo_previo": "Comisión revocable; Claude Le Blanc ejerce desde 1718."
         },
         {
           "id": "e-sec-marina",
@@ -7246,7 +7278,9 @@
             "Administrar puertos de guerra (Brest, Tolón, Rochefort), escuadras y galeras",
             "Supervisar el Bureau des Colonies, los consulados del Levante y las compañías marítimas"
           ],
-          "relevo": "Comisión revocable; Morville asumirá además Exteriores en agosto de 1723."
+          "relevo": "Comisión revocable; Morville asumirá además Exteriores en agosto de 1723.",
+          "estado_desde": "1723-08-16",
+          "relevo_previo": "Comisión revocable."
         },
         {
           "id": "e-fortificaciones",
@@ -9832,21 +9866,29 @@
               "nombre": "Mariscal de Villeroy",
               "nota": "Gobernador del Rey (hasta agosto de 1722)",
               "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
+              "fuente": "Base de personajes / Almanach royal 1722",
+              "nota_desde": "1722-08-13",
+              "nota_previa": "Gobernador del Rey"
             },
             {
               "id": "p10",
               "nombre": "Duque de Charost",
               "nota": "Gobernador del Rey (desde agosto de 1722)",
               "confianza": "confirmado",
-              "fuente": "Base de personajes / Almanach royal 1722"
+              "fuente": "Base de personajes / Almanach royal 1722",
+              "desde_iso": "1722-08-13"
             }
           ],
           "escalafon": null,
           "estado": "relevo",
           "estado_txt": "Relevo ago. 1722: Villeroy → Charost",
           "oficio": "Vela por la seguridad, etiqueta caballeresca y costumbres del monarca niño; tras la caída de Villeroy en agosto de 1722 asume el duque de Charost.",
-          "relevo": "En agosto de 1722 el Regente y Dubois arrestan al mariscal de Villeroy y nombran gobernador al duque de Charost."
+          "relevo": "En agosto de 1722 el Regente y Dubois arrestan al mariscal de Villeroy y nombran gobernador al duque de Charost.",
+          "estado_desde": "1722-08-13",
+          "estado_previo": "ejercicio",
+          "estado_txt_previo": "En ejercicio",
+          "oficio_previo": "Vela por la seguridad, etiqueta caballeresca y costumbres del monarca niño.",
+          "relevo_previo": "Comisión del Rey; el mariscal la ejerce por el testamento de Luis XIV. Solo el Regente podría retirársela."
         },
         {
           "id": "m-subgob-rey",
