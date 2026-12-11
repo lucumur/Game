@@ -1512,16 +1512,138 @@
             "titulo_previo": "El gobernador del Rey",
             "fecha_previa": "1722",
             "previo": {
-              "membrete": "Versalles, verano de 1722",
+              "membrete": "Versalles, junio de 1722",
               "carta": {
                 "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                 "parrafos": [
-                  "Monseñor: el mariscal de Villeroy sigue sin dejar al Rey a solas con Vuestra Alteza ni un momento. Lo hace a la vista de todos, como si el Rey necesitara un guardián frente a su tío.",
-                  "La corte lo comenta, el cardenal lo soporta mal y el mariscal no oculta su desprecio por él. Con la mayoría del Rey a siete meses, lo que hoy es una molestia puede convertirse en un obstáculo."
+                  "Monseñor: la corte acaba de volver a Versalles y el mariscal de Villeroy ha traído consigo sus costumbres de las Tullerías. No deja al Rey a solas con Vuestra Alteza ni un momento, y lo hace a la vista de todos, como si el Rey necesitara un guardián frente a su tío.",
+                  "Es gobernador por voluntad del difunto rey, de quien fue amigo de juventud. La sombra de las muertes de 1711 y 1712 le sigue sirviendo. Se burla del cardenal en público y no oculta el desprecio que le tiene.",
+                  "Faltan ocho meses para la mayoría del Rey. Vuestra Alteza necesita preparar al Rey para gobernar y el cardenal necesita acercarse a él. Mientras el mariscal vigile, no podrá hacerse ninguna de las dos cosas. Hoy es una molestia; puede convertirse en un obstáculo."
                 ],
                 "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
                 "conf": "licencia"
-              }
+              },
+              "bandos": [
+                {
+                  "nombre": "El gobernador",
+                  "miembros": [
+                    {
+                      "nombre": "Villeroy",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Llegar a la mayoría como guardián del Rey y como su primer consejero.",
+                  "teme": "Perder la vigilancia: sin testigos, no tiene peso.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Acceso al Rey antes de la mayoría.",
+                  "teme": "Un Rey educado en la desconfianza hacia su tío y su ministro.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El preceptor",
+                  "miembros": [
+                    {
+                      "nombre": "Fleury, antiguo obispo de Fréjus",
+                      "id": "p08"
+                    }
+                  ],
+                  "quiere": "Conservar su lugar junto al Rey sin enemistarse con nadie.",
+                  "teme": "Tener que elegir entre el mariscal y el Regente.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El Rey",
+                  "miembros": [
+                    {
+                      "nombre": "Luis XV",
+                      "id": "p01"
+                    }
+                  ],
+                  "quiere": "A las personas que conoce desde niño.",
+                  "teme": "Que se las quiten.",
+                  "conf": "licencia"
+                }
+              ],
+              "pregunta": "¿Qué se hace con el gobernador?",
+              "opciones": [
+                {
+                  "id": "p-a",
+                  "opcion": "Tolerarle hasta la mayoría",
+                  "resumen": "Ocho meses más de vigilancia, sin escándalo.",
+                  "quien": "Los prudentes",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey conserva a su gobernador y la corte, su tema de conversación.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El cardenal sigue sin llegar al Rey.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El mariscal se crece: lo que se tolera una vez se tolera siempre.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "p-b",
+                  "opcion": "Buscar una reconciliación con el cardenal",
+                  "resumen": "Intermediarios, una visita, una cortesía pública.",
+                  "quien": "Los conciliadores",
+                  "consecuencias": [
+                    {
+                      "texto": "El mariscal recibe al enviado con frialdad y lo cuenta a todo el mundo.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El cardenal queda humillado y no lo olvida.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "p-c",
+                  "opcion": "Atraer al preceptor",
+                  "resumen": "Ganarse a Fleury para que temple al mariscal.",
+                  "quien": "Algunos del entorno del Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "Fleury escucha, promete poco y no se compromete.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El mariscal sospecha y vigila también al preceptor.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "p-d",
+                  "opcion": "Esperar a que dé un paso en falso",
+                  "resumen": "No hacer nada visible y estar preparado.",
+                  "quien": "El cardenal Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Nada cambia en apariencia.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Se preparan órdenes que nadie ha firmado todavía.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ]
             },
             "detalle": "El gobernador del Rey, hostil a Dubois y celoso de su acceso al niño, es arrestado en Versalles y enviado a Lyon; le sustituye Charost.",
             "conf": "establecido",
@@ -1693,16 +1815,134 @@
             "titulo_previo": "El preceptor del Rey",
             "fecha_previa": "1722",
             "previo": {
-              "membrete": "Versalles, verano de 1722",
+              "membrete": "Versalles, junio de 1722",
               "carta": {
                 "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                 "parrafos": [
-                  "Monseñor: el obispo de Fréjus no pide nada, no intriga y no se deja ver en las antecámaras. Pero es la persona a la que el Rey escucha.",
-                  "Conviene saber qué le une al mariscal de Villeroy y hasta dónde llega lo que le une."
+                  "Monseñor: el antiguo obispo de Fréjus no pide nada, no intriga y no se deja ver en las antecámaras. Es preceptor del Rey desde 1715 por voluntad del difunto rey, y es la persona a la que el Rey escucha.",
+                  "Debe su puesto al mismo testamento que el mariscal de Villeroy y se le ve a menudo con él. Se dice que les une algo más que la costumbre, pero nadie sabe hasta dónde llega.",
+                  "Dentro de ocho meses el Rey gobernará. Conviene saber desde ahora de qué lado estará el hombre en quien más confía."
                 ],
                 "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
                 "conf": "licencia"
-              }
+              },
+              "bandos": [
+                {
+                  "nombre": "El preceptor",
+                  "miembros": [
+                    {
+                      "nombre": "Fleury",
+                      "id": "p08"
+                    }
+                  ],
+                  "quiere": "Seguir junto al Rey sin deber nada a nadie.",
+                  "teme": "Verse obligado a tomar partido antes de tiempo.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El gobernador",
+                  "miembros": [
+                    {
+                      "nombre": "Villeroy",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Contar con el preceptor como aliado frente al Regente.",
+                  "teme": "Que Fleury se acerque al cardenal.",
+                  "conf": "licencia"
+                },
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Un preceptor neutral, o mejor aún, agradecido.",
+                  "teme": "Un preceptor que sea los ojos del mariscal.",
+                  "conf": "licencia"
+                },
+                {
+                  "nombre": "El Rey",
+                  "miembros": [
+                    {
+                      "nombre": "Luis XV",
+                      "id": "p01"
+                    }
+                  ],
+                  "quiere": "A su preceptor.",
+                  "teme": "Perderlo.",
+                  "conf": "establecido"
+                }
+              ],
+              "pregunta": "¿Qué se hace con el preceptor?",
+              "opciones": [
+                {
+                  "id": "p-a",
+                  "opcion": "Dejarle como está",
+                  "resumen": "No tocar lo que funciona.",
+                  "quien": "Los prudentes",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey sigue tranquilo.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Fleury sigue sin compromisos con nadie.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "p-b",
+                  "opcion": "Ganarle con un favor",
+                  "resumen": "Una abadía, una pensión, una dignidad.",
+                  "quien": "El cardenal Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Fleury agradece con cortesía y no cambia en nada.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La corte comenta que el preceptor está en venta, y él lo sabe.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "p-c",
+                  "opcion": "Separarle del mariscal",
+                  "resumen": "Dar a entender que su lealtad está con el Rey, no con el gobernador.",
+                  "quien": "Algunos del entorno del Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "Fleury entiende el mensaje y se vuelve todavía más discreto.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El mariscal se siente traicionado por su aliado.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "p-d",
+                  "opcion": "Buscarle un sustituto",
+                  "resumen": "Preparar un relevo antes de la mayoría.",
+                  "quien": "Nadie con peso lo propone",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey se entera y se niega.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El Regente pierde el favor del niño antes de que gobierne.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ]
             },
             "detalle": "El preceptor se retira tras el arresto de Villeroy y vuelve a petición del Rey: primera prueba de su ascendiente sobre Luis XV.",
             "conf": "probable",
