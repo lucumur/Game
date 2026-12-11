@@ -138,8 +138,13 @@ function gabSelloEl(a,grande=false){
   return el("span",{class:"gab-insignia","aria-hidden":"true"},gabInsignia(a));
 }
 
+/* En la Mesa de Gobierno solo se muestran las mesas: sin niveles, organigrama ni subgabinetes. */
+const GAB_RAMAS_SIN_NIVELES=new Set(["consejos"]);
+function gabSinNiveles(g){return !!g&&GAB_RAMAS_SIN_NIVELES.has(g.rama||g.id)}
+function gabSubDe(g,a){return a?.subgabinete_id&&!gabSinNiveles(g)?GAB_BY_ID[a.subgabinete_id]||null:null}
+
 function tarjetaAsientoEl(g,a,rutaLabel=null){
-  const sub=a.subgabinete_id?GAB_BY_ID[a.subgabinete_id]:null;
+  const sub=gabSubDe(g,a);
   const enl=a.enlace_gabinete_id?GAB_BY_ID[a.enlace_gabinete_id]:null;
   const subN=sub?(sub.asientos||[]).length:0;
   const attrs={class:"gab-card",tabindex:"0",role:"button","aria-label":a.nombre,"data-nat":a.naturaleza||""};
@@ -173,6 +178,7 @@ function tarjetaAsientoEl(g,a,rutaLabel=null){
 function drawIndiceRama(rama,gabActualId){
   const wrap=$("#gab-indice"); if(!wrap)return;
   wrap.innerHTML="";
+  if(gabSinNiveles(rama))return;
   const gabsRama=(GAB_DATA?.gabinetes||[]).filter(g=>g.rama===rama.id);
   const byIdRama=new Set(gabsRama.map(g=>g.id));
   const hijosPorPadre=Object.create(null);
@@ -232,7 +238,7 @@ function gabSillaMesaEl(secId,a,opts={}){
     );
   });
   const mediaCls="gab-silla-media"+(avList.length>=4?" cuadruple":avList.length===3?" triple":avList.length>1?" doble":"");
-  const sub=a.subgabinete_id?GAB_BY_ID[a.subgabinete_id]:null;
+  const sub=gabSubDe(GAB_BY_ID[secId],a);
   const subN=sub?(sub.asientos||[]).length:0;
   const attrs={
     role:"button",
@@ -1728,15 +1734,16 @@ function gabMesaVisualEl(sec){
 
 function cabeceraGabineteEl(gab,padre,conSubir=true){
   const counts=contarDescendientes(gab.id);
-  const subCount=(gab.asientos||[]).filter(a=>a.subgabinete_id).length;
+  const sinNiv=gabSinNiveles(gab);
+  const subCount=sinNiv?0:(gab.asientos||[]).filter(a=>a.subgabinete_id).length;
   const boxAttrs={class:"gab-head-box gab-banner"+(gab.banner?" con-img":"")};
   if(gab.banner)boxAttrs.style=`background-image:linear-gradient(90deg,rgba(11,21,42,.88) 0%,rgba(11,21,42,.66) 46%,rgba(11,21,42,.18) 100%),url('${gab.banner}')`;
   return el("div",boxAttrs,
     el("div",{class:"gab-head-top"},
       el("div",{class:"gab-head-tags"},
         el("span",{class:"tag ej"},`Sección ${gab.codigo}`),
-        el("span",{class:"tag"},`Nivel ${gab.nivel}`),
-        el("span",{class:"note"},`${counts.directos} directos`+(counts.total>counts.directos?` · ${counts.total} con subgabinetes`:"")+(subCount?` · ${subCount} con gabinete propio`:""))
+        sinNiv?null:el("span",{class:"tag"},`Nivel ${gab.nivel}`),
+        el("span",{class:"note"},`${counts.directos} directos`+(!sinNiv&&counts.total>counts.directos?` · ${counts.total} con subgabinetes`:"")+(subCount?` · ${subCount} con gabinete propio`:""))
       ),
       conSubir&&padre?el("button",{type:"button",class:"btn sm",onclick:()=>abrirGabinete(padre.id)},`↑ Subir a ${padre.codigo}. ${padre.nombre}`):null
     ),
@@ -1771,6 +1778,7 @@ function drawGabinete(){
   const rama=GAB_RAMA_BY_ID[gabRamaActual]||GAB_DATA.ramas?.[0];
   if(!rama)return;
   if(subEl)subEl.textContent=rama.subtitulo||"";
+  const btnRaiz=$("#gab-btn-raiz"); if(btnRaiz)btnRaiz.hidden=gabSinNiveles(rama);
   document.querySelectorAll("#gab-subtabs [role=tab]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.rama===rama.id)));
 
   const q=(typeof normTxt==="function"?normTxt($("#gab-q")?.value||""):($("#gab-q")?.value||"").toLowerCase()).trim();
@@ -1785,7 +1793,7 @@ function drawGabinete(){
 
   /* Si hay búsqueda o filtro por naturaleza, busca en todos los niveles de la rama actual */
   if(words.length||fnat){
-    const gabsRama=(GAB_DATA.gabinetes||[]).filter(g=>g.rama===rama.id);
+    const gabsRama=(GAB_DATA.gabinetes||[]).filter(g=>g.rama===rama.id&&(!gabSinNiveles(rama)||g.nivel===1));
     const hits=[];
     gabsRama.forEach(g=>{
       (g.asientos||[]).forEach(a=>{
@@ -1901,7 +1909,7 @@ function openFichaAsiento(gabId,asientoId,reset=false){
   if(!g||!a)return;
   const run=()=>{
     const f=$("#ficha"); if(!f)return; f.innerHTML="";
-    const sub=a.subgabinete_id?GAB_BY_ID[a.subgabinete_id]:null;
+    const sub=gabSubDe(g,a);
     const enl=a.enlace_gabinete_id?GAB_BY_ID[a.enlace_gabinete_id]:null;
     const rama=GAB_RAMA_BY_ID[g.rama];
     const ruta=rutaDeGabinete(g.id);
