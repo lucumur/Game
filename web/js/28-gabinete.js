@@ -264,7 +264,7 @@ function gabSillaMesaEl(secId,a,opts={}){
       tab.rol.detalle?el("p",{class:"gab-silla-desc"},tab.rol.detalle):null
     ):(tab&&a.estado==="exilio"?el("div",{class:"gab-silla-rol ausente"},
       el("span",{class:"gab-tab-papel"},"Ausente del despacho"),
-      el("p",{class:"gab-silla-desc"},"En Fresnes desde feb. 1722")
+      el("p",{class:"gab-silla-desc"},a.ausente_txt||(a.id==="c-canciller"?"En Fresnes desde feb. 1722":"No asiste al consejo"))
     ):null),
     tab&&(tab.salientes.length||tab.entrantes.length)?el("div",{class:"gab-silla-vincs"},
       ...tab.salientes.map(v=>el("button",{
@@ -505,43 +505,16 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
   if(typeof fichaIr==="function")fichaIr(run,reset); else run();
 }
 
-function gabMesaConsejoEl(sec){
-  if(!sec||sec.id!=="gab-1"||!Array.isArray(sec.asientos)||sec.asientos.length<5)return null;
-  const posDe={
-    "c-rey":"cabecera",
-    "c-regente":"izq-sup",
-    "c-primer-ministro":"der-sup",
-    "c-guardasellos":"izq-inf",
-    "c-canciller":"der-inf"
-  };
-  const fallbackPos=["cabecera","izq-sup","der-sup","izq-inf","der-inf"];
-  const ordenPos={"cabecera":0,"izq-sup":1,"der-sup":2,"izq-inf":3,"der-inf":4};
-  const tieneTablero=Boolean(sec.tablero);
-  const esTablero=Boolean(tieneTablero&&gabModoTablero[sec.id]);
-
-  const sillas=sec.asientos.map((a,idx)=>{
-    const pos=posDe[a.id]||fallbackPos[idx]||"der-inf";
-    const esPreside=a.id==="c-rey"||a.id==="c-regente";
-    const tabData=esTablero?{sec,...gabTableroDataParaAsiento(sec,a)}:null;
-    return {pos,node:gabSillaMesaEl(sec.id,a,{pos,preside:esPreside,tablero:tabData})};
-  }).sort((x,y)=>(ordenPos[x.pos]??9)-(ordenPos[y.pos]??9)).map(x=>x.node);
-
-  const blk=el("div",{class:"gab-mesa-block"});
-  const cambiarModo=val=>{
-    if(Boolean(gabModoTablero[sec.id])===val)return;
-    gabModoTablero[sec.id]=val;
-    const nuevo=gabMesaConsejoEl(sec);
-    if(nuevo&&blk.parentNode)blk.replaceWith(nuevo);
-  };
-
-  const toggleEl=tieneTablero?el("div",{class:"gab-modo-toggle",role:"group","aria-label":"Modo de visualización del salón"},
+/* Tablero de trabajo genérico: lo usan la Mesa de Gobierno Supremo y el Consejo de Regencia. */
+function gabTableroToggleEl(esTablero,cambiarModo){
+  return el("div",{class:"gab-modo-toggle",role:"group","aria-label":"Modo de visualización del salón"},
     el("button",{type:"button",class:"gab-modo-btn"+(!esTablero?" cur":""),"aria-pressed":String(!esTablero),onclick:()=>cambiarModo(false)},"Sala"),
     el("button",{type:"button",class:"gab-modo-btn"+(esTablero?" cur":""),"aria-pressed":String(esTablero),onclick:()=>cambiarModo(true)},"Tablero de trabajo")
-  ):null;
-
+  );
+}
+function gabTableroTapisEl(sec,extraCls=""){
   const t=sec.tablero||{};
-  const tapisEl=esTablero
-    ?el("div",{class:"gab-mesa-tapis gab-mesa-tapis-tablero"},
+  return el("div",{class:"gab-mesa-tapis gab-mesa-tapis-tablero"+(extraCls?" "+extraCls:"")},
         el("div",{class:"gab-mesa-tapis-in"},
           el("div",{class:"gab-tapis-bar"},
             el("div",{class:"gab-tapis-bar-tit"},
@@ -580,7 +553,42 @@ function gabMesaConsejoEl(sec){
           ):null,
           t.licencia?el("p",{class:"gab-tab-tapis-lic"},t.licencia):null
         )
-      )
+      );
+}
+
+function gabMesaConsejoEl(sec){
+  if(!sec||sec.id!=="gab-1"||!Array.isArray(sec.asientos)||sec.asientos.length<5)return null;
+  const posDe={
+    "c-rey":"cabecera",
+    "c-regente":"izq-sup",
+    "c-primer-ministro":"der-sup",
+    "c-guardasellos":"izq-inf",
+    "c-canciller":"der-inf"
+  };
+  const fallbackPos=["cabecera","izq-sup","der-sup","izq-inf","der-inf"];
+  const ordenPos={"cabecera":0,"izq-sup":1,"der-sup":2,"izq-inf":3,"der-inf":4};
+  const tieneTablero=Boolean(sec.tablero);
+  const esTablero=Boolean(tieneTablero&&gabModoTablero[sec.id]);
+
+  const sillas=sec.asientos.map((a,idx)=>{
+    const pos=posDe[a.id]||fallbackPos[idx]||"der-inf";
+    const esPreside=a.id==="c-rey"||a.id==="c-regente";
+    const tabData=esTablero?{sec,...gabTableroDataParaAsiento(sec,a)}:null;
+    return {pos,node:gabSillaMesaEl(sec.id,a,{pos,preside:esPreside,tablero:tabData})};
+  }).sort((x,y)=>(ordenPos[x.pos]??9)-(ordenPos[y.pos]??9)).map(x=>x.node);
+
+  const blk=el("div",{class:"gab-mesa-block"});
+  const cambiarModo=val=>{
+    if(Boolean(gabModoTablero[sec.id])===val)return;
+    gabModoTablero[sec.id]=val;
+    const nuevo=gabMesaConsejoEl(sec);
+    if(nuevo&&blk.parentNode)blk.replaceWith(nuevo);
+  };
+
+  const toggleEl=tieneTablero?gabTableroToggleEl(esTablero,cambiarModo):null;
+
+  const tapisEl=esTablero
+    ?gabTableroTapisEl(sec)
     :el("div",{class:"gab-mesa-tapis gab-mesa-tapis-btn",role:"button",tabindex:"0","aria-label":"Abrir la ficha de la mesa",
         onclick:()=>openFichaMesa(sec.id),
         onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaMesa(sec.id)}}},
@@ -1013,7 +1021,9 @@ function gabMesaConsejoPrivadoEl(sec){
 function gabMesaRegenciaEl(sec){
   if(!sec||sec.id!=="gab-regencia"||!Array.isArray(sec.asientos))return null;
   const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
-  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
+  const tieneTablero=Boolean(sec.tablero);
+  const esTablero=Boolean(tieneTablero&&gabModoTablero[sec.id]);
+  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside,tablero:esTablero?{sec,...gabTableroDataParaAsiento(sec,byId[id])}:null}):null;
 
   const cab=mk("cr-orleans","cabecera",true);
   const izq=["cr-conde","cr-dubois","cr-rohan","cr-saintsimon","cr-saintaignan"].map((id,i)=>mk(id,"izq-"+(i+1))).filter(Boolean);
@@ -1021,16 +1031,26 @@ function gabMesaRegenciaEl(sec){
   const baseSillas=["cr-noailles","cr-lavrilliere"].map(id=>mk(id,"base-fila")).filter(Boolean);
   const base=baseSillas.length?el("div",{class:"gab-mesa-base"},...baseSillas):null;
 
-  return el("div",{class:"gab-mesa-block gab-mesa-reg-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-reg","data-piso":"parquet-versailles","aria-label":"Mesa del Consejo de Regencia (1722)"},
+  const blk=el("div",{class:"gab-mesa-block gab-mesa-reg-block"});
+  const cambiarModo=val=>{
+    if(Boolean(gabModoTablero[sec.id])===val)return;
+    gabModoTablero[sec.id]=val;
+    const nuevo=gabMesaRegenciaEl(sec);
+    if(nuevo&&blk.parentNode)blk.replaceWith(nuevo);
+  };
+  blk.append(
+    el("div",{class:"gab-mesa-wrap gab-mesa-reg"+(esTablero?" modo-tablero":""),"data-piso":"parquet-versailles","aria-label":"Mesa del Consejo de Regencia (1722)"},
       el("div",{class:"gab-mesa-head"},
-        el("span",{class:"label"},"Conseil de Régence · Versalles y Tullerías, 1722"),
-        el("span",{class:"note"},"Pulsa cualquier consejero para abrir su ficha completa")
+        el("div",{class:"gab-mesa-head-txt"},
+          el("span",{class:"label"},"Conseil de Régence · Versalles y Tullerías, 1722"),
+          el("span",{class:"note"},esTablero?"Pulsa un rol, vínculo, conflicto o tema para abrirlo en la barra lateral":"Pulsa cualquier consejero para abrir su ficha completa, o cambia a Tablero")
+        ),
+        tieneTablero?gabTableroToggleEl(esTablero,cambiarModo):null
       ),
-      el("div",{class:"gab-reg-stage"},
+      el("div",{class:"gab-reg-stage"+(esTablero?" modo-tablero":"")},
         cab,
         el("div",{class:"gab-reg-col-izq"},...izq),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-reg gab-mesa-tapis-btn",...gabTapisBtnAttrs(sec)},
+        esTablero?gabTableroTapisEl(sec,"gab-mesa-tapis-reg"):el("div",{class:"gab-mesa-tapis gab-mesa-tapis-reg gab-mesa-tapis-btn",...gabTapisBtnAttrs(sec)},
           el("div",{class:"gab-mesa-tapis-in"},
             el("span",{class:"gab-mesa-lis"},"⚜"),
             el("strong",{class:"gab-mesa-tit"},"Conseil de Régence"),
@@ -1045,6 +1065,7 @@ function gabMesaRegenciaEl(sec){
     ),
     gabRegenciaComposicionEl()
   );
+  return blk;
 }
 
 
