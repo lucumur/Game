@@ -3071,6 +3071,843 @@
           "Jean-Christian Petitfils, Le Régent",
           "Saint-Simon, Mémoires; Mathieu Marais, Journal; Jean Buvat, Journal de la Régence"
         ]
+      },
+      "tablero": {
+        "titulo": "Tablero de trabajo · el Consejo de Regencia en 1722",
+        "nota": "Lo que ocurre de verdad en esta mesa: los asuntos llegan resueltos del despacho del Regente con Dubois; el consejo los lee, vota y registra. Media mesa está vacía desde la entrada de los cardenales.",
+        "licencia": "Los papeles y vínculos resumen hechos establecidos y lecturas comunes (Saint-Simon, Dupilet); las sesiones concretas de 1722 no están documentadas una a una.",
+        "roles": [
+          {
+            "asiento_id": "cr-orleans",
+            "persona": "Felipe II de Orleans",
+            "papel": "Preside lo ya decidido",
+            "detalle": "Trae al consejo lo que ha resuelto en su despacho con Dubois; escucha, deja votar y cierra.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "cr-conde",
+            "persona": "Monsieur le Duc",
+            "papel": "Jefe del consejo, en espera",
+            "detalle": "Príncipe de la sangre y superintendente de la educación del Rey desde 1718. La precedencia de los cardenales no le afecta; calla y espera su momento.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "cr-dubois",
+            "persona": "Guillaume Dubois",
+            "papel": "El que trae los asuntos",
+            "detalle": "Lleva Exteriores y prepara cada expediente antes de que llegue a la mesa. Cardenal desde 1721, se sienta por encima de duques y mariscales.",
+            "conf": "establecido"
+          },
+          {
+            "asiento_id": "cr-rohan",
+            "persona": "Cardenal de Rohan",
+            "papel": "La púrpura que hace regla",
+            "detalle": "Entró con Dubois para que la precedencia cardenalicia pareciera una regla y no un favor. Gran Limosnero; aceptante de la bula.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "cr-saintsimon",
+            "persona": "Duque de Saint-Simon",
+            "papel": "El amigo de los paseos",
+            "detalle": "Amigo del Regente desde la juventud; su consejo cuenta más en las conversaciones privadas que en la mesa.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "cr-huxelles",
+            "persona": "Mariscal d'Huxelles",
+            "papel": "El que cede",
+            "detalle": "Presidió el consejo de Asuntos Extranjeros de la polisinodia; se negó a firmar la Cuádruple Alianza en 1718 y acabó firmando.",
+            "conf": "establecido"
+          },
+          {
+            "asiento_id": "cr-torcy",
+            "persona": "Marqués de Torcy",
+            "papel": "La memoria de Luis XIV",
+            "detalle": "Fue secretario de Estado de Exteriores del difunto rey. Sigue en la mesa, con más experiencia que peso.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "cr-villeroy",
+            "persona": "Mariscal de Villeroy",
+            "papel": "El gobernador vigilante",
+            "detalle": "Gobernador del Rey por testamento de Luis XIV. Desconfía del Regente y desprecia a Dubois, y no lo oculta.",
+            "conf": "establecido"
+          },
+          {
+            "asiento_id": "cr-lavrilliere",
+            "persona": "La Vrillière",
+            "papel": "El que levanta acta",
+            "detalle": "Secretario de Estado y secretario del consejo: redacta y registra lo que se aprueba.",
+            "conf": "establecido"
+          },
+          {
+            "asiento_id": "cr-villars",
+            "persona": "Mariscal de Villars",
+            "papel": "Ausente por la precedencia",
+            "detalle": "Dejó de asistir el 22 de febrero de 1722 para no sentarse por debajo de los cardenales.",
+            "conf": "establecido"
+          },
+          {
+            "asiento_id": "cr-tallard",
+            "persona": "Mariscal de Tallard",
+            "papel": "Ausente por la precedencia",
+            "detalle": "Se retiró del consejo tras la entrada de los cardenales.",
+            "conf": "probable"
+          },
+          {
+            "asiento_id": "cr-noailles",
+            "persona": "Duque de Noailles",
+            "papel": "Ausente y desterrado",
+            "detalle": "Se retiró el 22 de febrero de 1722 y fue desterrado a sus tierras en mayo.",
+            "conf": "probable"
+          }
+        ],
+        "vinculos": [
+          {
+            "de": "Dubois",
+            "a": "Rohan",
+            "tipo": "alianza",
+            "detalle": "Entraron juntos en el consejo; los dos sostienen la bula y Roma.",
+            "conf": "probable"
+          },
+          {
+            "de": "Villeroy",
+            "a": "Dubois",
+            "tipo": "desprecio",
+            "detalle": "Se burla en público del hijo del boticario de Brive y rechaza toda reconciliación.",
+            "conf": "probable"
+          },
+          {
+            "de": "Monsieur le Duc",
+            "a": "Orleans",
+            "tipo": "espera",
+            "detalle": "Rama de Condé frente a rama de Orleans: deferencia en público, ambición propia en privado.",
+            "conf": "probable"
+          },
+          {
+            "de": "Saint-Simon",
+            "a": "Dubois",
+            "tipo": "aversión",
+            "detalle": "Le considera un advenedizo que ha pervertido al Regente; lo escribirá en sus memorias.",
+            "conf": "establecido"
+          },
+          {
+            "de": "Huxelles",
+            "a": "Dubois",
+            "tipo": "resistencia que cede",
+            "detalle": "Se opuso a su política inglesa en 1718 y terminó firmando.",
+            "conf": "establecido"
+          },
+          {
+            "de": "La Vrillière",
+            "a": "Orleans",
+            "tipo": "servicio",
+            "detalle": "Registra sin discutir lo que el Regente trae a la mesa.",
+            "conf": "probable"
+          }
+        ],
+        "conflictos": [
+          {
+            "id": "conf-reg-legitimados",
+            "fecha": "Ago. 1718",
+            "titulo": "Destino de los legitimados",
+            "decision_corta": "Maine degradado y sin la educación del Rey; Toulouse conserva su rango a título personal",
+            "decision_fecha_iso": "1718-08-26",
+            "detalle": "Los hijos legitimados de Luis XIV pierden el rango de príncipes de la sangre; Maine pierde además la superintendencia de la educación del Rey en favor de Monsieur le Duc.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1718-08-25",
+              "membrete": "París, Palais-Royal, 25 de agosto de 1718, por la noche",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: mañana se celebra el lit de justice en las Tullerías. El Parlamento ha desafiado a Vuestra Alteza todo el verano con sus amonestaciones contra el señor Law, y mañana se le obligará a registrar. Queda por decidir qué se hace, en esa misma sesión, con los príncipes legitimados.",
+                  "El duque de Maine conserva la superintendencia de la educación del Rey y el rango de príncipe de la sangre que el difunto rey le dio en 1714 y 1715. Su esposa reúne en Sceaux a todos los descontentos y se dice que mantiene correspondencia con Madrid. El conde de Toulouse, su hermano, sirve con lealtad en la Marina y en el consejo.",
+                  "Monsieur le Duc pide la educación del Rey para sí y no lo disimula. Los duques piden que los legitimados vuelvan al rango de sus pares. Hay que decidir esta noche si se golpea a los dos hermanos o solo a uno."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "Los legitimados",
+                  "miembros": [
+                    {
+                      "nombre": "Duque de Maine",
+                      "id": "p18"
+                    },
+                    {
+                      "nombre": "Conde de Toulouse",
+                      "id": "p20"
+                    }
+                  ],
+                  "quiere": "Conservar el rango que les dio el difunto rey y, Maine, la educación del Rey.",
+                  "teme": "Volver a ser simples pares.",
+                  "nota": "Toulouse no comparte las intrigas de su cuñada.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "Monsieur le Duc",
+                  "miembros": [
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "id": "p12"
+                    }
+                  ],
+                  "quiere": "La superintendencia de la educación del Rey.",
+                  "teme": "Que el Regente pacte con Maine.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "Los duques",
+                  "miembros": [
+                    {
+                      "nombre": "Saint-Simon",
+                      "id": "p22"
+                    }
+                  ],
+                  "quiere": "Que los legitimados pierdan la precedencia sobre los pares.",
+                  "teme": "Otra componenda.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "El Parlamento",
+                  "miembros": [
+                    {
+                      "nombre": "Primer presidente de Mesmes",
+                      "id": "p60"
+                    }
+                  ],
+                  "quiere": "Seguir amonestando contra el Sistema.",
+                  "teme": "Ser doblegado en el lit de justice.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Qué se hace con los legitimados?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Dejarlos como están",
+                  "resumen": "Ni rango ni educación: el lit de justice solo se ocupa del Parlamento.",
+                  "quien": "Los prudentes",
+                  "consecuencias": [
+                    {
+                      "texto": "Maine conserva la educación del Rey y Sceaux sigue conspirando.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Monsieur le Duc se siente burlado y se aleja del Regente.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Degradar a los dos hermanos",
+                  "resumen": "Maine y Toulouse vuelven al rango de sus pares; Maine pierde la educación.",
+                  "quien": "Los duques más intransigentes",
+                  "consecuencias": [
+                    {
+                      "texto": "Toulouse, que nada ha hecho, queda humillado.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La Marina pierde la confianza de su almirante.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Degradar a Maine y salvar a Toulouse",
+                  "resumen": "Ambos pierden el rango de príncipes de la sangre, pero Toulouse lo conserva a título personal; la educación del Rey pasa a Monsieur le Duc.",
+                  "quien": "El Regente, Monsieur le Duc",
+                  "consecuencias": [
+                    {
+                      "texto": "Lit de justice del 26 de agosto de 1718: el Parlamento queda doblegado y los legitimados son rebajados.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Monsieur le Duc recibe la superintendencia de la educación del Rey.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Toulouse conserva sus honores a título personal.",
+                      "conf": "establecido"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "d",
+                  "opcion": "Aplazarlo",
+                  "resumen": "Primero el Parlamento; los legitimados, más adelante.",
+                  "quien": "Los conciliadores",
+                  "consecuencias": [
+                    {
+                      "texto": "Maine gana tiempo y lo usa.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Los duques acusan al Regente de debilidad.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre el lit de justice del 26 de agosto de 1718",
+                "resumen": "Saint-Simon describe su propia alegría al ver humillados a los legitimados y al Parlamento, en una de las páginas más célebres de sus memorias.",
+                "sesgo": "Es parte interesada: duque y par, enemigo declarado de los legitimados.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "El 26 de agosto de 1718, en lit de justice, el Parlamento es obligado a registrar; los legitimados quedan reducidos al rango de su paría y la educación del Rey pasa a Monsieur le Duc. Toulouse conserva sus honores a título personal.",
+              "consecuencias": [
+                {
+                  "texto": "La duquesa de Maine sigue conspirando con Madrid: la conspiración de Cellamare se descubre en diciembre de 1718 y los Maine son arrestados.",
+                  "fecha_iso": "1718-12-29"
+                }
+              ]
+            }
+          },
+          {
+            "id": "conf-reg-huxelles",
+            "fecha": "Jul. 1718",
+            "titulo": "La firma de Huxelles",
+            "decision_corta": "Huxelles firma la Cuádruple Alianza",
+            "decision_fecha_iso": "1718-08-02",
+            "detalle": "El presidente del consejo de Asuntos Extranjeros se niega a firmar la alianza con Inglaterra y el Emperador contra España, y acaba cediendo.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1718-07-20",
+              "membrete": "París, Palais-Royal, julio de 1718",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el abate Dubois ha cerrado en Londres el tratado con Inglaterra, el Emperador y Holanda. Obliga a Felipe V a renunciar a Italia y, si se niega, nos pone en guerra contra el nieto de Luis XIV.",
+                  "El mariscal d'Huxelles, presidente del consejo de Asuntos Extranjeros, se niega a firmar. Dice que no pondrá su nombre bajo una alianza contra España. Muchos en la corte piensan como él y no lo dicen.",
+                  "El tratado garantiza a Vuestra Alteza la sucesión si el Rey muriera sin hijos. Felipe V no ha renunciado de verdad a ella. Hay que decidir qué se hace con un presidente que no firma."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El negociador",
+                  "miembros": [
+                    {
+                      "nombre": "Abate Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "La alianza inglesa como garantía de la sucesión de Orleans.",
+                  "teme": "Que París desautorice lo firmado en Londres.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "La vieja diplomacia",
+                  "miembros": [
+                    {
+                      "nombre": "Mariscal d'Huxelles",
+                      "id": "p159"
+                    },
+                    {
+                      "nombre": "Torcy",
+                      "id": "p161"
+                    }
+                  ],
+                  "quiere": "La alianza borbónica con España, como quería Luis XIV.",
+                  "teme": "Una guerra contra el nieto del difunto rey.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El partido español",
+                  "miembros": [
+                    {
+                      "nombre": "Duque de Maine",
+                      "id": "p18"
+                    }
+                  ],
+                  "quiere": "Que Felipe V conserve sus derechos y su influencia en Francia.",
+                  "teme": "Quedar aislado.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Qué se hace con Huxelles?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Relevarle de la presidencia",
+                  "resumen": "Otro firma en su lugar.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Huxelles se va con honor y se convierte en mártir del partido español.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El consejo de Asuntos Extranjeros queda descabezado.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Presionarle hasta que firme",
+                  "resumen": "El Regente le hace saber que su puesto depende de su firma.",
+                  "quien": "El Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "Huxelles firma.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "La Cuádruple Alianza se firma en Londres el 2 de agosto de 1718.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Los consejos de la polisinodia pierden autoridad: el que se resiste, cede.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "c",
+                  "opcion": "Aceptar su objeción",
+                  "resumen": "No firmar y volver a negociar con España.",
+                  "quien": "Huxelles y Torcy",
+                  "consecuencias": [
+                    {
+                      "texto": "Dubois queda desautorizado en Londres.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Inglaterra deja de garantizar la sucesión de Orleans.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Firmar sin pasar por el consejo",
+                  "resumen": "El Regente firma por su cuenta y el consejo se entera después.",
+                  "quien": "Los impacientes",
+                  "consecuencias": [
+                    {
+                      "texto": "El consejo de Asuntos Extranjeros queda vacío de sentido.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Huxelles dimite ruidosamente.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre la negativa del mariscal d'Huxelles (1718)",
+                "resumen": "Saint-Simon cuenta cómo Huxelles se negó a firmar y cómo terminó cediendo, y lo pinta como un hombre más preocupado por su puesto que por sus principios.",
+                "sesgo": "Saint-Simon desprecia a Huxelles.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "Huxelles termina firmando. La Cuádruple Alianza se firma en Londres el 2 de agosto de 1718; en enero de 1719 Francia declara la guerra a España.",
+              "consecuencias": [
+                {
+                  "texto": "Se suprime la polisinodia el 24 de septiembre de 1718; Dubois pasa a ser secretario de Estado de Exteriores.",
+                  "fecha_iso": "1718-09-24"
+                },
+                {
+                  "texto": "Guerra contra España (1719–1720), hasta la adhesión de Felipe V a la alianza.",
+                  "fecha_iso": "1720-02-17"
+                }
+              ]
+            }
+          },
+          {
+            "id": "conf-reg-matrimonios",
+            "fecha": "Sept. 1721",
+            "titulo": "Los matrimonios españoles ante el consejo",
+            "decision_corta": "El consejo aprueba lo ya negociado",
+            "decision_fecha_iso": "1721-09-30",
+            "detalle": "El doble matrimonio con España llega al Consejo de Regencia ya negociado: el Rey, con once años, solo tiene que decir sí.",
+            "conf": "probable",
+            "expediente": {
+              "fecha_iso": "1721-09-10",
+              "membrete": "París, Palais-Royal, septiembre de 1721",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el cardenal ha cerrado con Madrid el doble compromiso. El Rey se casará con la infanta Mariana Victoria, que tiene tres años, y el príncipe de Asturias con Mademoiselle de Montpensier, hija de Vuestra Alteza. Mañana hay que llevarlo al consejo y anunciárselo al Rey.",
+                  "Nadie en la mesa lo conoce todavía. El mariscal de Villeroy preguntará por qué no se consultó y alguno recordará que una prometida de tres años retrasa un delfín diez años, y que Vuestra Alteza es el heredero mientras tanto.",
+                  "El Rey tiene once años. Si duda delante del consejo, todo se sabrá en París esa misma noche."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Cerrar la reconciliación con España sin abrir debate.",
+                  "teme": "Que el Rey diga que no delante de todos.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El gobernador",
+                  "miembros": [
+                    {
+                      "nombre": "Villeroy",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Que nada se decida sobre el Rey sin él.",
+                  "teme": "Quedar como un mueble.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El Rey",
+                  "miembros": [
+                    {
+                      "nombre": "Luis XV",
+                      "id": "p01"
+                    }
+                  ],
+                  "quiere": "Que le dejen en paz.",
+                  "teme": "La ceremonia y las miradas.",
+                  "conf": "licencia"
+                },
+                {
+                  "nombre": "Los que hacen cuentas",
+                  "miembros": [
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "id": "p12"
+                    }
+                  ],
+                  "quiere": "Un Rey casado pronto y con herederos.",
+                  "teme": "Diez años con el Regente como heredero presunto.",
+                  "conf": "licencia"
+                }
+              ],
+              "pregunta": "¿Cómo se lleva al consejo?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Presentarlo cerrado",
+                  "resumen": "Se anuncia, el Rey dice sí y el consejo aprueba.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey, al final, dice sí.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "El consejo aprueba lo que ya estaba firmado.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Saint-Simon parte a Madrid como embajador extraordinario para firmar el contrato.",
+                      "conf": "establecido"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "b",
+                  "opcion": "Abrir el debate",
+                  "resumen": "Que el consejo opine antes de anunciarlo al Rey.",
+                  "quien": "Villeroy",
+                  "consecuencias": [
+                    {
+                      "texto": "Villeroy y los críticos convierten la sesión en un pleito.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Madrid se ofende por la demora.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Preparar antes al Rey",
+                  "resumen": "Que Villeroy y Fleury se lo expliquen en privado antes del consejo.",
+                  "quien": "Los prudentes",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey llega al consejo sabiendo qué tiene que decir.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Villeroy aprovecha para hacerle dudar.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre la sesión del consejo y su embajada a Madrid (1721–1722)",
+                "resumen": "Saint-Simon cuenta que el Rey, con los ojos llenos de lágrimas, tardó en responder y acabó diciendo que sí, y relata después su embajada para firmar el contrato.",
+                "sesgo": "Es parte interesada: la embajada le valió la grandeza de España para su hijo.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "El Rey da su consentimiento y el consejo aprueba. Saint-Simon firma en Madrid; el príncipe de Asturias se casa con Mademoiselle de Montpensier en Lerma (20 de enero de 1722) y la infanta llega a París el 2 de marzo de 1722.",
+              "consecuencias": [
+                {
+                  "texto": "La infanta Mariana Victoria llega a París y se instala en el Louvre.",
+                  "fecha_iso": "1722-03-02"
+                }
+              ]
+            }
+          },
+          {
+            "id": "conf-reg-sin-voces",
+            "fecha": "Jun. 1722",
+            "titulo": "Un consejo que ya no decide",
+            "decision_corta": "Sigue reuniéndose como cámara de registro hasta la mayoría",
+            "decision_fecha_iso": "1723-02-16",
+            "detalle": "Tras la retirada de duques y mariscales, el Consejo de Regencia se reúne pero ya no decide: los asuntos llegan resueltos del despacho.",
+            "conf": "probable",
+            "expediente": {
+              "fecha_iso": "1722-06-15",
+              "membrete": "Versalles, 15 de junio de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: la corte vuelve hoy a Versalles y el consejo se reunirá aquí por primera vez desde 1715. De la mesa que Vuestra Alteza formó entonces quedan la mitad de las sillas ocupadas. Villars, Tallard y Noailles no vienen desde febrero, y el duque de Noailles está en sus tierras por orden de Vuestra Alteza.",
+                  "Los que siguen sentados saben que lo que se les lee está ya decidido. El mariscal de Villeroy lo dice en voz alta; los demás lo saben y callan. La Vrillière levanta acta de unanimidades.",
+                  "Faltan ocho meses para la mayoría del Rey. Hay que decidir qué hacer hasta entonces con un consejo que existe por ley y que ya no gobierna."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Un consejo que registre sin discutir.",
+                  "teme": "Que los ausentes vuelvan.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Los que se quedan",
+                  "miembros": [
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "id": "p12"
+                    },
+                    {
+                      "nombre": "Torcy",
+                      "id": "p161"
+                    },
+                    {
+                      "nombre": "Huxelles",
+                      "id": "p159"
+                    },
+                    {
+                      "nombre": "La Vrillière",
+                      "id": "p29"
+                    }
+                  ],
+                  "quiere": "Conservar el asiento hasta la mayoría.",
+                  "teme": "Ser los siguientes en la lista de los ausentes.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El gobernador",
+                  "miembros": [
+                    {
+                      "nombre": "Villeroy",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Que el consejo sea un contrapeso, al menos a la vista del Rey.",
+                  "teme": "Que el Rey aprenda a gobernar sin consejo.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Los ausentes",
+                  "miembros": [
+                    {
+                      "nombre": "Villars",
+                      "id": "p23"
+                    },
+                    {
+                      "nombre": "Tallard",
+                      "id": "p160"
+                    },
+                    {
+                      "nombre": "Duque de Noailles",
+                      "id": "p24"
+                    }
+                  ],
+                  "quiere": "Volver sin ceder en la precedencia.",
+                  "teme": "Que nadie los eche de menos.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Qué se hace con el consejo hasta la mayoría?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Dejarlo como está",
+                  "resumen": "Se reúne, escucha lo decidido y registra.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "El consejo lee, vota y registra lo que llega del despacho.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Villeroy sigue protestando en voz alta.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "b",
+                  "opcion": "Llenar los asientos vacíos",
+                  "resumen": "Nombrar consejeros fieles en lugar de los ausentes.",
+                  "quien": "Algunos del entorno del Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "Los nuevos aceptan la precedencia sin discutir.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Los duques lo viven como una segunda afrenta.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Recuperar a los ausentes",
+                  "resumen": "Negociar un arreglo sobre la precedencia para que vuelvan.",
+                  "quien": "Los conciliadores",
+                  "consecuencias": [
+                    {
+                      "texto": "Villars vuelve con condiciones y Dubois se siente desautorizado.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La querella se reabre en cada sesión.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Dejar de convocarlo",
+                  "resumen": "Gobernar solo desde el despacho hasta febrero.",
+                  "quien": "Los impacientes",
+                  "consecuencias": [
+                    {
+                      "texto": "Se dice que el Regente gobierna como un rey sin serlo.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El Parlamento encuentra un motivo para amonestar.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre el Consejo de Regencia en 1722",
+                "resumen": "Saint-Simon describe un consejo reducido a escuchar decisiones tomadas en otra parte.",
+                "sesgo": "Es hostil a Dubois y nostálgico de los consejos de 1715, que se atribuye.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "El consejo sigue reuniéndose hasta la mayoría del Rey. El 16 de febrero de 1723 lo sustituye el Consejo de Estado.",
+              "consecuencias": [
+                {
+                  "texto": "Villeroy es arrestado el 13 de agosto de 1722 y deja otra silla vacía.",
+                  "fecha_iso": "1722-08-13"
+                },
+                {
+                  "texto": "Dubois es nombrado primer ministro el 22 de agosto de 1722.",
+                  "fecha_iso": "1722-08-22"
+                }
+              ]
+            }
+          }
+        ],
+        "temas": [
+          {
+            "tema": "La vuelta a Versalles",
+            "detalle": "La corte regresa a Versalles el 15 de junio de 1722, tras siete años en París.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-06-15",
+              "situacion": "Desde 1715 el Rey vivía en las Tullerías y el Regente gobernaba desde el Palais-Royal. La vuelta a Versalles devuelve al Rey al escenario de su bisabuelo y aleja el gobierno de París.",
+              "en_la_corte": "Se reparten de nuevo los alojamientos y cada familia mide su favor por los metros que le tocan.",
+              "en_el_despacho": "El Regente tiene que ir y venir entre Versalles y París; Dubois se instala cerca del Rey.",
+              "opciones": [
+                "Gobernar desde Versalles a tiempo completo.",
+                "Mantener el Palais-Royal como centro real del gobierno.",
+                "Repartir: consejo en Versalles, despacho en París."
+              ],
+              "proximo_paso": "Fijar dónde y cuándo se reúne el consejo en Versalles."
+            }
+          },
+          {
+            "tema": "El visa de los papeles de Law",
+            "detalle": "Verificación y reducción de los papeles del Sistema, dirigida por los hermanos Pâris (1721–1722).",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1721-01-26",
+              "situacion": "Tras la quiebra del Sistema, cada tenedor de billetes y acciones debe declararlos; una comisión decide cuánto se reconoce de cada fortuna. Las decisiones llegan al consejo como arrêts.",
+              "en_la_corte": "Los que se hicieron ricos en la rue Quincampoix temen el visa; los que lo perdieron todo esperan venganza.",
+              "en_el_despacho": "Hay que reducir la deuda sin arruinar a los que sostienen al gobierno.",
+              "opciones": [
+                "Reducir con dureza a los grandes beneficiarios.",
+                "Tratar a todos por igual.",
+                "Proteger a los fieles del Regente."
+              ],
+              "proximo_paso": "Aprobar los arrêts de liquidación del visa.",
+              "hitos": [
+                {
+                  "fecha_iso": "1721-01-26",
+                  "texto": "Se ordena el visa de los papeles del Sistema."
+                }
+              ]
+            }
+          },
+          {
+            "tema": "Preparar la mayoría",
+            "detalle": "En febrero de 1723 el Rey cumple trece años y termina la Regencia.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-06-15",
+              "situacion": "Con la mayoría, el Consejo de Regencia desaparece y el Rey elegirá su consejo. Todos se preguntan quién seguirá sentado.",
+              "en_la_corte": "Se apuesta por quién tendrá la confianza del Rey: el Regente, el gobernador o el preceptor.",
+              "en_el_despacho": "El Regente quiere seguir gobernando después de la mayoría, con otro título.",
+              "opciones": [
+                "Que el Rey restablezca los consejos de Luis XIV.",
+                "Que el Regente siga como primer ministro.",
+                "Que Dubois sea el primer ministro del nuevo reinado."
+              ],
+              "proximo_paso": "Preparar la ceremonia de la mayoría y la consagración en Reims."
+            }
+          }
+        ]
       }
     },
     {
