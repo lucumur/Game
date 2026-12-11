@@ -1758,13 +1758,20 @@ function cabeceraGabineteEl(gab,padre,conSubir=true){
   );
 }
 
+let gabQUsuario="";
 function drawGabinete(){
   if(!gabInit){
     gabInit=true;
     /* El navegador puede restaurar una búsqueda vieja al volver a la página: se arranca siempre vacía. */
     const gq=$("#gab-q"); if(gq)gq.value="";
-    window.addEventListener("pageshow",e=>{if(e.persisted&&gq&&gq.value){gq.value="";drawGabinete()}});
-    $("#gab-q")?.addEventListener("input",drawGabinete);
+    window.addEventListener("pageshow",e=>{if(e.persisted&&gq&&gq.value){gq.value="";gabQUsuario="";drawGabinete()}});
+    /* Solo vale lo que el jugador escribe con el foco en el campo; el autorrelleno del navegador
+       o de un gestor de contraseñas cambia el valor sin foco y se descarta. */
+    gq?.addEventListener("input",()=>{
+      if(document.activeElement===gq)gabQUsuario=gq.value;
+      else gq.value=gabQUsuario;
+      drawGabinete();
+    });
     $("#gab-nat")?.addEventListener("change",drawGabinete);
     $("#gab-subtabs")?.addEventListener("click",e=>{
       const b=e.target.closest("[role=tab][data-rama]");
@@ -1784,7 +1791,9 @@ function drawGabinete(){
   const btnRaiz=$("#gab-btn-raiz"); if(btnRaiz)btnRaiz.hidden=gabSinNiveles(rama);
   document.querySelectorAll("#gab-subtabs [role=tab]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.rama===rama.id)));
 
-  const q=(typeof normTxt==="function"?normTxt($("#gab-q")?.value||""):($("#gab-q")?.value||"").toLowerCase()).trim();
+  const gqEl=$("#gab-q");
+  if(gqEl&&gqEl.value!==gabQUsuario&&document.activeElement!==gqEl)gqEl.value=gabQUsuario;
+  const q=(typeof normTxt==="function"?normTxt(gabQUsuario):gabQUsuario.toLowerCase()).trim();
   const fnat=$("#gab-nat")?.value||"";
   const words=q?q.split(/\s+/):[];
   const gabId=gabActualPorRama[rama.id]||rama.raiz_id;
