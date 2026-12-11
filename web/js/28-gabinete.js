@@ -143,7 +143,31 @@ const GAB_RAMAS_SIN_NIVELES=new Set(["consejos"]);
 function gabSinNiveles(g){return !!g&&GAB_RAMAS_SIN_NIVELES.has(g.rama||g.id)}
 function gabSubDe(g,a){return a?.subgabinete_id&&!gabSinNiveles(g)?GAB_BY_ID[a.subgabinete_id]||null:null}
 
+/* Filtro por fecha de la partida: un asiento muestra su estado previo hasta estado_desde,
+   y los titulares o notas posteriores no aparecen antes de su fecha. */
+function gabHoyIsoSeguro(){return typeof gabHoyIso==="function"?gabHoyIso():"1722-06-15";}
+function gabAsientoHoy(a){
+  if(!a)return a;
+  const H=gabHoyIsoSeguro();
+  let r=a;
+  if(a.estado_desde&&a.estado_desde>H){
+    r={...a};
+    if(a.estado_previo!==undefined)r.estado=a.estado_previo;
+    if(a.capsula_previa!==undefined)r.capsula=a.capsula_previa;
+    ["estado_txt","oficio","relevo","resumen"].forEach(k=>{if(a[k+"_previo"]!==undefined)r[k]=a[k+"_previo"];});
+  }
+  if(Array.isArray(r.titulares)&&r.titulares.some(t=>(t.desde_iso&&t.desde_iso>H)||(t.nota_desde&&t.nota_desde>H))){
+    r={...r,titulares:r.titulares.filter(t=>!(t.desde_iso&&t.desde_iso>H)).map(t=>t.nota_desde&&t.nota_desde>H?{...t,nota:t.nota_previa||""}:t)};
+  }
+  return r;
+}
+function gabHitosHoy(hitos){
+  const H=gabHoyIsoSeguro();
+  return (Array.isArray(hitos)?hitos:[]).filter(h=>!h.fecha_iso||h.fecha_iso<=H||h.previsto);
+}
+
 function tarjetaAsientoEl(g,a,rutaLabel=null){
+  a=gabAsientoHoy(a);
   const sub=gabSubDe(g,a);
   const enl=a.enlace_gabinete_id?GAB_BY_ID[a.enlace_gabinete_id]:null;
   const subN=sub?(sub.asientos||[]).length:0;
@@ -210,7 +234,8 @@ function drawIndiceRama(rama,gabActualId){
 }
 
 function gabTimelineEl(hitos){
-  if(!Array.isArray(hitos)||!hitos.length)return null;
+  hitos=gabHitosHoy(hitos);
+  if(!hitos.length)return null;
   return el("div",{class:"gab-timeline"},
     el("div",{class:"gab-tl-head"},el("span",{class:"label"},"Relevos y hitos políticos (1722–1723)")),
     el("div",{class:"gab-tl-track"},
@@ -225,6 +250,7 @@ function gabTimelineEl(hitos){
 }
 
 function gabSillaMesaEl(secId,a,opts={}){
+  a=gabAsientoHoy(a);
   const tits=Array.isArray(a.titulares)?a.titulares:[];
   const maxAv=opts.maxAv||2;
   const noms=tits.length?(tits.length<=3?tits.map(t=>t.nombre).join(" · "):(a.titular_nombre||`${tits.length} titulares`)):(a.titular_nombre||a.escalafon||"Por verificar (1722)");
@@ -718,8 +744,8 @@ function gabRegenciaComposicionEl(){
   if(!reg||!Array.isArray(reg.asientos)||!reg.asientos.length)return null;
   const EST=[["sangre","Sangre real"],["clero","Cardenales"],["par","Duques y pares"],["mariscal","Mariscales"],["ministro","Ministros y secretario"]];
   const grupos=[
-    {k:"dentro",tit:"En sesión",as:reg.asientos.filter(a=>a.estado!=="exilio")},
-    {k:"fuera",tit:"Apartados o desterrados",as:reg.asientos.filter(a=>a.estado==="exilio")}
+    {k:"dentro",tit:"En sesión",as:reg.asientos.map(gabAsientoHoy).filter(a=>a.estado!=="exilio")},
+    {k:"fuera",tit:"Apartados o desterrados",as:reg.asientos.map(gabAsientoHoy).filter(a=>a.estado==="exilio")}
   ];
   const total=reg.asientos.length;
   const orden=Object.fromEntries(EST.map(([k],i)=>[k,i]));
@@ -752,7 +778,7 @@ function openFichaMesa(gabId,reset=false,opts={}){
     const sec=[];
     if(Array.isArray(fm.contexto))sec.push(blk("Contexto",...fm.contexto.map((t,i)=>el("p",{},t," ",gabConfBadge(fm.contexto_conf?.[i])))));
     if(Array.isArray(fm.datos_clave))sec.push(blk("Datos clave",el("ul",{class:"gab-poderes-list"},...fm.datos_clave.map(d=>el("li",{},d.texto," ",gabConfBadge(d.confianza))))));
-    if(Array.isArray(g.hitos)&&g.hitos.length)sec.push(blk("Cronología",el("ul",{class:"gab-poderes-list"},...g.hitos.map(h=>el("li",{},el("strong",{},h.fecha+" · "),h.titulo,h.detalle?el("span",{class:"note"}," "+h.detalle):null)))));
+    if(gabHitosHoy(g.hitos).length)sec.push(blk("Cronología",el("ul",{class:"gab-poderes-list"},...gabHitosHoy(g.hitos).map(h=>el("li",{},el("strong",{},h.fecha+" · "),h.titulo,h.detalle?el("span",{class:"note"}," "+h.detalle):null)))));
     if(Array.isArray(g.asientos))sec.push(blk("Personajes",el("div",{class:"jer-subs"},...g.asientos.map(a=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaAsiento(g.id,a.id)},`#${a.num} ${a.titular_nombre||a.nombre}`)))));
     if(Array.isArray(fm.debates))sec.push(blk("Debates historiográficos",el("ul",{class:"gab-poderes-list"},...fm.debates.map(d=>el("li",{},d.texto," ",gabConfBadge(d.tipo))))));
     f.append(
@@ -1938,7 +1964,7 @@ function drawGabinete(){
 
 function openFichaAsiento(gabId,asientoId,reset=false){
   const g=GAB_BY_ID[gabId];
-  const a=g?.asientos?.find(x=>x.id===asientoId);
+  const a=gabAsientoHoy(g?.asientos?.find(x=>x.id===asientoId));
   if(!g||!a)return;
   const run=()=>{
     const f=$("#ficha"); if(!f)return; f.innerHTML="";
