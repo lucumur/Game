@@ -817,7 +817,6 @@
       "tablero": {
         "titulo": "Tablero de trabajo · el despacho del Regente con el Rey",
         "nota": "Lo que ocurre de verdad bajo esta mesa: el Regente despacha con Dubois mientras el Rey, a punto de alcanzar la mayoría, aprende el oficio; Armenonville da forma legal a lo decidido.",
-        "licencia": "Licencia creativa: el trío Regente–Dubois–Rey como «pequeño consejo» es una construcción del juego a partir de hechos establecidos (el despacho Regente–Dubois y la asistencia del Rey a los consejos para instruirse). Las sesiones concretas no están documentadas.",
         "roles": [
           {
             "asiento_id": "c-regente",
@@ -2507,7 +2506,8 @@
               "hitos": []
             }
           }
-        ]
+        ],
+        "nota_interna": "Licencia creativa: el trío Regente–Dubois–Rey como «pequeño consejo» es una construcción del juego a partir de hechos establecidos (el despacho Regente–Dubois y la asistencia del Rey a los consejos para instruirse). Las sesiones concretas no están documentadas."
       }
     },
     {
@@ -3096,7 +3096,6 @@
       "tablero": {
         "titulo": "Tablero de trabajo · el Consejo de Regencia en 1722",
         "nota": "Lo que ocurre de verdad en esta mesa: los asuntos llegan resueltos del despacho del Regente con Dubois; el consejo los lee, vota y registra. Media mesa está vacía desde la entrada de los cardenales.",
-        "licencia": "Los papeles y vínculos resumen hechos establecidos y lecturas comunes (Saint-Simon, Dupilet); las sesiones concretas de 1722 no están documentadas una a una.",
         "roles": [
           {
             "asiento_id": "cr-orleans",
@@ -3928,7 +3927,8 @@
               "proximo_paso": "Preparar la ceremonia de la mayoría y la consagración en Reims."
             }
           }
-        ]
+        ],
+        "nota_interna": "Los papeles y vínculos resumen hechos establecidos y lecturas comunes (Saint-Simon, Dupilet); las sesiones concretas de 1722 no están documentadas una a una."
       }
     },
     {
