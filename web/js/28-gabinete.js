@@ -1761,6 +1761,9 @@ function cabeceraGabineteEl(gab,padre,conSubir=true){
 function drawGabinete(){
   if(!gabInit){
     gabInit=true;
+    /* El navegador puede restaurar una búsqueda vieja al volver a la página: se arranca siempre vacía. */
+    const gq=$("#gab-q"); if(gq)gq.value="";
+    window.addEventListener("pageshow",e=>{if(e.persisted&&gq&&gq.value){gq.value="";drawGabinete()}});
     $("#gab-q")?.addEventListener("input",drawGabinete);
     $("#gab-nat")?.addEventListener("change",drawGabinete);
     $("#gab-subtabs")?.addEventListener("click",e=>{
