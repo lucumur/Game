@@ -337,7 +337,8 @@
     },
     "cualidades_doc": [
       "constitucion",
-      "taras"
+      "taras",
+      "intelecto"
     ],
     "edad": "47",
     "educacion": "Preceptor: el abad Dubois. Ciencias, química, pintura y música; formado también en la guerra",
@@ -419,7 +420,10 @@
       "ren",
       "val",
       "pie",
-      "sen"
+      "sen",
+      "soc",
+      "cur",
+      "cst"
     ],
     "relacion_rey": "Tío segundo y regente; el rey le tiene respeto",
     "religion": "Católica (escéptico)",
@@ -480,7 +484,80 @@
     ],
     "casa_id": "borbon-orleans",
     "casa_materna_id": "wittelsbach-palatinado",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (afecto crítico)",
+        "Madame Palatine, cartas",
+        "Petitfils, Le Régent (1986)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "probable",
+          "nota": "Grueso y rubicundo hacia 1720; retratos de Santerre y Grimou"
+        },
+        "constitucion": {
+          "conf": "confirmado",
+          "nota": "Excesos de mesa y vino; apoplejías; muere de un ataque en dic. 1723"
+        },
+        "estatura": {
+          "conf": "probable",
+          "nota": "«De taille médiocre», según Saint-Simon"
+        },
+        "intelecto": {
+          "conf": "confirmado",
+          "nota": "Química, pintura, música; inteligencia admitida incluso por sus enemigos"
+        },
+        "memoria": {
+          "conf": "probable"
+        },
+        "soc": {
+          "conf": "confirmado",
+          "nota": "Cenas del Palais-Royal con sus «roués»"
+        },
+        "com": {
+          "conf": "probable",
+          "nota": "Saint-Simon le reprocha falta de voluntad, no de rivalidad"
+        },
+        "amb": {
+          "conf": "probable",
+          "nota": "Debatido: Saint-Simon lo pinta sin ambición de corona; la tesis de la ambición española es de sus enemigos"
+        },
+        "dis": {
+          "conf": "probable"
+        },
+        "cre": {
+          "conf": "probable",
+          "nota": "Se deja gobernar por Dubois (Saint-Simon)"
+        },
+        "pie": {
+          "conf": "confirmado",
+          "nota": "Incredulidad notoria; Madame Palatine"
+        },
+        "ani": {
+          "conf": "probable",
+          "nota": "Hastío y abatimiento de los últimos años (Saint-Simon, Petitfils)"
+        },
+        "cur": {
+          "conf": "confirmado",
+          "nota": "Laboratorio de química con Homberg; pintura con Coypel"
+        },
+        "cst": {
+          "conf": "confirmado",
+          "nota": "«Débonnaireté» y falta de constancia, tópico de Saint-Simon"
+        },
+        "obe": {
+          "conf": "probable"
+        },
+        "galanteria": {
+          "conf": "confirmado",
+          "nota": "Amantes y cenas de la Regencia"
+        },
+        "erudicion": {
+          "conf": "probable"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -1009,7 +1086,9 @@
     },
     "cualidades_doc": [
       "belleza",
-      "constitucion"
+      "constitucion",
+      "estatura",
+      "intelecto"
     ],
     "edad": "65",
     "educacion": "Colegio de los Doctrinarios de Brive; colegio Saint-Michel de París como becario y criado",
@@ -1076,13 +1155,17 @@
       "pru": 4,
       "ren": 4,
       "tem": 1,
-      "van": 4
+      "van": 4,
+      "soc": 3,
+      "ani": 3,
+      "cst": 4
     },
     "rasgos_doc": [
       "tem",
       "amb",
       "pie",
-      "lab"
+      "lab",
+      "com"
     ],
     "relacion_rey": "El rey lo tolera; no lo quiere",
     "religion": "Católica",
@@ -1161,7 +1244,78 @@
         "conf": "probable",
         "nota": "Arzobispo de Cambrai: nombrado 06-05-1720, consagrado 09-06-1720 (Catholic-Hierarchy). Recepción del palio no fechada."
       }
-    ]
+    ],
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (muy hostil)",
+        "Dupilet, Le cardinal Dubois (2015)",
+        "Chaussinand-Nogaret, Le cardinal Dubois (2000)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "confirmado",
+          "nota": "«Un petit homme maigre, effilé, chafouin», según Saint-Simon, hostil"
+        },
+        "constitucion": {
+          "conf": "confirmado",
+          "nota": "Enfermedad de vejiga; muere en agosto de 1723 tras una operación"
+        },
+        "estatura": {
+          "conf": "confirmado",
+          "nota": "Pequeño y delgado"
+        },
+        "intelecto": {
+          "conf": "confirmado",
+          "nota": "Artífice de la Cuádruple Alianza"
+        },
+        "memoria": {
+          "conf": "probable"
+        },
+        "soc": {
+          "conf": "probable",
+          "nota": "Ingenioso pero colérico y grosero en audiencia"
+        },
+        "com": {
+          "conf": "confirmado"
+        },
+        "amb": {
+          "conf": "confirmado",
+          "nota": "Arzobispo de Cambrai (1720), cardenal (1721), primer ministro (ago. 1722)"
+        },
+        "dis": {
+          "conf": "probable"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "probable",
+          "nota": "Fama de impío, sobre todo en Saint-Simon; Dupilet la matiza"
+        },
+        "ani": {
+          "conf": "dudoso",
+          "nota": "Arrebatos de cólera"
+        },
+        "cur": {
+          "conf": "probable"
+        },
+        "cst": {
+          "conf": "probable",
+          "nota": "Persigue su carrera durante cuarenta años"
+        },
+        "obe": {
+          "conf": "probable"
+        },
+        "galanteria": {
+          "conf": "dudoso",
+          "nota": "Libertinaje juvenil; casi todo procede de Saint-Simon"
+        },
+        "erudicion": {
+          "conf": "confirmado",
+          "nota": "Doctor en teología; preceptor del Regente; Académie française (1722)"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -1420,12 +1574,16 @@
       "soc": 5,
       "tem": 2,
       "val": 4,
-      "van": 5
+      "van": 5,
+      "pie": 3,
+      "ani": 4
     },
     "rasgos_doc": [
       "dis",
       "van",
-      "cer"
+      "cer",
+      "soc",
+      "obe"
     ],
     "relacion_rey": "Lo cuida desde 1717; el rey le tiene apego",
     "religion": "Católica",
@@ -1489,7 +1647,73 @@
     ],
     "casa_id": "neufville-villeroy",
     "casa_materna_id": "crequy",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (hostil)",
+        "Madame Palatine, cartas",
+        "Antoine, Louis XV (1989)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "probable",
+          "nota": "«Le charmant» en su juventud; anciano en 1722"
+        },
+        "constitucion": {
+          "conf": "probable"
+        },
+        "estatura": {
+          "conf": "probable"
+        },
+        "intelecto": {
+          "conf": "probable",
+          "nota": "Saint-Simon lo juzga vano y sin capacidad"
+        },
+        "memoria": {
+          "conf": "probable"
+        },
+        "soc": {
+          "conf": "confirmado"
+        },
+        "com": {
+          "conf": "probable"
+        },
+        "amb": {
+          "conf": "probable"
+        },
+        "dis": {
+          "conf": "probable",
+          "nota": "Imprudencias públicas contra el Regente"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "probable"
+        },
+        "ani": {
+          "conf": "probable",
+          "nota": "Seguridad pomposa"
+        },
+        "cur": {
+          "conf": "probable"
+        },
+        "cst": {
+          "conf": "probable"
+        },
+        "obe": {
+          "conf": "confirmado",
+          "nota": "Arrestado en ago. 1722 por desafiar al Regente"
+        },
+        "galanteria": {
+          "conf": "confirmado",
+          "nota": "Gran cortesano del reinado de Luis XIV"
+        },
+        "erudicion": {
+          "conf": "probable"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -1824,7 +2048,9 @@
       "taras": "Tuerto (accidente de caza, 1712)"
     },
     "cualidades_doc": [
-      "taras"
+      "taras",
+      "belleza",
+      "estatura"
     ],
     "edad": "29",
     "educacion": "Tutores de la casa de Condé",
@@ -1888,7 +2114,8 @@
       "sen": 4,
       "soc": 2,
       "tem": 2,
-      "van": 4
+      "van": 4,
+      "ani": 2
     },
     "rasgos_doc": [
       "amb",
@@ -1945,7 +2172,74 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (hostil)",
+        "Marais, Journal",
+        "Antoine, Louis XV (1989)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "confirmado",
+          "nota": "Tuerto desde 1712 por un accidente de caza; descrito como feo"
+        },
+        "constitucion": {
+          "conf": "probable"
+        },
+        "estatura": {
+          "conf": "confirmado",
+          "nota": "Muy alto y desgarbado"
+        },
+        "intelecto": {
+          "conf": "probable",
+          "nota": "Saint-Simon lo juzga limitado; la historiografía matiza"
+        },
+        "memoria": {
+          "conf": "probable"
+        },
+        "soc": {
+          "conf": "probable"
+        },
+        "com": {
+          "conf": "probable",
+          "nota": "Rivalidad con los Orleans y con los bastardos"
+        },
+        "amb": {
+          "conf": "confirmado",
+          "nota": "Gana millones en el Sistema de Law; quiere el primer ministerio"
+        },
+        "dis": {
+          "conf": "probable"
+        },
+        "cre": {
+          "conf": "probable",
+          "nota": "Dominado por Madame de Prie"
+        },
+        "pie": {
+          "conf": "probable"
+        },
+        "ani": {
+          "conf": "probable",
+          "nota": "Humor sombrío y brusco"
+        },
+        "cur": {
+          "conf": "probable"
+        },
+        "cst": {
+          "conf": "probable"
+        },
+        "obe": {
+          "conf": "probable"
+        },
+        "galanteria": {
+          "conf": "probable"
+        },
+        "erudicion": {
+          "conf": "probable"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -3368,7 +3662,9 @@
       "memoria": 5
     },
     "cualidades_doc": [
-      "estatura"
+      "estatura",
+      "intelecto",
+      "memoria"
     ],
     "edad": "47",
     "educacion": "Tutores en casa; mosquetero en 1691; embajador extraordinario en Madrid 1721–1722",
@@ -3433,7 +3729,8 @@
       "sen": 1,
       "soc": 2,
       "tem": 2,
-      "van": 4
+      "van": 4,
+      "amb": 4
     },
     "rasgos_doc": [
       "dis",
@@ -3441,7 +3738,10 @@
       "cer",
       "ren",
       "lea",
-      "lab"
+      "lab",
+      "pie",
+      "cur",
+      "cst"
     ],
     "relacion_rey": "Lejana",
     "religion": "Católica (jansenizante)",
@@ -3508,7 +3808,77 @@
     ],
     "casa_id": "rouvroy-saint-simon",
     "casa_materna_id": "laubespine",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (autorretrato)",
+        "Le Roy Ladurie, Saint-Simon ou le système de la Cour (1997)",
+        "Coirault, Saint-Simon"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "probable"
+        },
+        "constitucion": {
+          "conf": "probable",
+          "nota": "Vive hasta los 80 años"
+        },
+        "estatura": {
+          "conf": "confirmado",
+          "nota": "«Le petit duc»"
+        },
+        "intelecto": {
+          "conf": "confirmado"
+        },
+        "memoria": {
+          "conf": "confirmado",
+          "nota": "Redacta sus Mémoires décadas después, con gran detalle"
+        },
+        "soc": {
+          "conf": "probable"
+        },
+        "com": {
+          "conf": "probable",
+          "nota": "Combate por la precedencia ducal (bonete)"
+        },
+        "amb": {
+          "conf": "probable",
+          "nota": "Ambición de rango y de consejo más que de cargo"
+        },
+        "dis": {
+          "conf": "probable",
+          "nota": "Escribe en secreto"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "confirmado",
+          "nota": "Retiros en la Trapa con Rancé"
+        },
+        "ani": {
+          "conf": "probable"
+        },
+        "cur": {
+          "conf": "confirmado"
+        },
+        "cst": {
+          "conf": "confirmado",
+          "nota": "Fiel a Orleans desde antes de 1715"
+        },
+        "obe": {
+          "conf": "probable"
+        },
+        "galanteria": {
+          "conf": "probable",
+          "nota": "Matrimonio fiel; ajeno a las cenas del Regente"
+        },
+        "erudicion": {
+          "conf": "confirmado",
+          "nota": "Genealogía, historia y memorias"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -3540,9 +3910,12 @@
       "belleza": 3,
       "constitucion": 5,
       "intelecto": 3,
-      "memoria": 4
+      "memoria": 4,
+      "estatura": "media"
     },
-    "cualidades_doc": [],
+    "cualidades_doc": [
+      "constitucion"
+    ],
     "edad": "69",
     "educacion": "Pajes de la Gran Caballeriza; carrera militar desde joven",
     "estatus": "verificado",
@@ -3608,12 +3981,18 @@
       "sen": 4,
       "soc": 5,
       "val": 5,
-      "van": 5
+      "van": 5,
+      "cst": 3
     },
     "rasgos_doc": [
       "van",
       "val",
-      "cel"
+      "cel",
+      "soc",
+      "com",
+      "amb",
+      "dis",
+      "ani"
     ],
     "relacion_rey": "Héroe de Denain; el rey lo respeta",
     "religion": "Católica",
@@ -3686,7 +4065,74 @@
     ],
     "casa_id": "villars",
     "casa_materna_id": "gigault-bellefonds",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (hostil)",
+        "Villars, Mémoires (apologéticos)",
+        "Ziegler, Villars, le centurion de Louis XIV (1990)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "probable"
+        },
+        "constitucion": {
+          "conf": "confirmado",
+          "nota": "Herido en Malplaquet (1709); vive hasta 1734"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "probable"
+        },
+        "memoria": {
+          "conf": "probable"
+        },
+        "soc": {
+          "conf": "confirmado"
+        },
+        "com": {
+          "conf": "confirmado",
+          "nota": "Fanfarronería proverbial"
+        },
+        "amb": {
+          "conf": "confirmado"
+        },
+        "dis": {
+          "conf": "confirmado",
+          "nota": "Habla de sí mismo sin freno"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "probable"
+        },
+        "ani": {
+          "conf": "confirmado",
+          "nota": "Bravura y optimismo constantes"
+        },
+        "cur": {
+          "conf": "probable"
+        },
+        "cst": {
+          "conf": "probable"
+        },
+        "obe": {
+          "conf": "probable",
+          "nota": "Rechaza la precedencia de Dubois en feb. 1722"
+        },
+        "galanteria": {
+          "conf": "probable",
+          "nota": "Celos notorios por su joven esposa"
+        },
+        "erudicion": {
+          "conf": "probable",
+          "nota": "Académie française (1714)"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -3712,7 +4158,8 @@
       "belleza": 3,
       "constitucion": 4,
       "intelecto": 4,
-      "memoria": 4
+      "memoria": 4,
+      "estatura": "media"
     },
     "cualidades_doc": [],
     "edad": "43",
@@ -3775,11 +4222,15 @@
       "sen": 2,
       "soc": 4,
       "tem": 2,
-      "val": 4
+      "val": 4,
+      "dis": 4,
+      "pie": 3,
+      "ani": 4
     },
     "rasgos_doc": [
       "amb",
-      "ren"
+      "ren",
+      "obe"
     ],
     "relacion_rey": "Lejana",
     "religion": "Católica",
@@ -3840,7 +4291,72 @@
     ],
     "casa_id": "noailles",
     "casa_materna_id": "bournonville",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (hostil tras 1715)",
+        "Swann, Exile, Imprisonment, or Death (2017)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "probable"
+        },
+        "constitucion": {
+          "conf": "probable",
+          "nota": "Vive hasta 1766"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "probable"
+        },
+        "memoria": {
+          "conf": "probable"
+        },
+        "soc": {
+          "conf": "probable"
+        },
+        "com": {
+          "conf": "probable"
+        },
+        "amb": {
+          "conf": "confirmado",
+          "nota": "Presidente del Consejo de Finanzas (1715–1718)"
+        },
+        "dis": {
+          "conf": "probable",
+          "nota": "Saint-Simon lo acusa de doblez"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "probable",
+          "nota": "Familia devota (su tío, el cardenal); casado con la sobrina de Maintenon"
+        },
+        "ani": {
+          "conf": "probable"
+        },
+        "cur": {
+          "conf": "probable"
+        },
+        "cst": {
+          "conf": "probable",
+          "nota": "Cambia de partido según el viento, según Saint-Simon"
+        },
+        "obe": {
+          "conf": "confirmado",
+          "nota": "Exiliado en mayo de 1722 por su oposición a Dubois"
+        },
+        "galanteria": {
+          "conf": "probable"
+        },
+        "erudicion": {
+          "conf": "probable"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -4432,7 +4948,8 @@
       "belleza": 2,
       "constitucion": 3,
       "intelecto": 3,
-      "memoria": 4
+      "memoria": 4,
+      "estatura": "media"
     },
     "cualidades_doc": [],
     "edad": "49–50",
@@ -4487,9 +5004,15 @@
       "pru": 5,
       "soc": 2,
       "tem": 4,
-      "van": 2
+      "van": 2,
+      "amb": 3,
+      "pie": 3,
+      "ani": 3,
+      "cur": 3
     },
-    "rasgos_doc": [],
+    "rasgos_doc": [
+      "obe"
+    ],
     "relacion_rey": "Ninguna",
     "religion": "Católica",
     "riqueza": 5,
@@ -4543,7 +5066,70 @@
     ],
     "casa_id": "phelypeaux",
     "casa_materna_id": "fourcy",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (desdeñoso)",
+        "Almanach royal 1722",
+        "Antoine, Le Conseil du roi (1970)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "probable"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "probable"
+        },
+        "memoria": {
+          "conf": "probable",
+          "nota": "Lleva el registro del Consejo de Regencia"
+        },
+        "soc": {
+          "conf": "probable"
+        },
+        "com": {
+          "conf": "probable"
+        },
+        "amb": {
+          "conf": "dudoso"
+        },
+        "dis": {
+          "conf": "probable",
+          "nota": "Secretario del Consejo"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "dudoso"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "dudoso"
+        },
+        "cst": {
+          "conf": "probable"
+        },
+        "obe": {
+          "conf": "confirmado",
+          "nota": "Funcionario dócil del poder"
+        },
+        "galanteria": {
+          "conf": "probable"
+        },
+        "erudicion": {
+          "conf": "probable"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -4881,7 +5467,8 @@
       "belleza": 5,
       "constitucion": 4,
       "intelecto": 4,
-      "memoria": 4
+      "memoria": 4,
+      "estatura": "media"
     },
     "cualidades_doc": [
       "belleza"
@@ -4952,7 +5539,11 @@
       "sen": 4,
       "soc": 5,
       "tem": 5,
-      "van": 4
+      "van": 4,
+      "com": 3,
+      "cre": 3,
+      "cur": 4,
+      "cst": 3
     },
     "rasgos_doc": [
       "org"
@@ -5018,7 +5609,71 @@
     ],
     "casa_id": "rohan-soubise",
     "casa_materna_id": "rohan-chabot",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (hostil a los Rohan)",
+        "Bibliothèque nationale, fondo Rohan-Soubise"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "confirmado",
+          "nota": "Su belleza es un tópico de los contemporáneos"
+        },
+        "constitucion": {
+          "conf": "probable"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "probable"
+        },
+        "memoria": {
+          "conf": "probable"
+        },
+        "soc": {
+          "conf": "probable",
+          "nota": "Gran señor y anfitrión en el palacio de Rohan y en Saverne"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "probable"
+        },
+        "dis": {
+          "conf": "probable"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "probable",
+          "nota": "Defensor de la bula Unigenitus"
+        },
+        "ani": {
+          "conf": "probable"
+        },
+        "cur": {
+          "conf": "probable",
+          "nota": "Bibliófilo"
+        },
+        "cst": {
+          "conf": "dudoso"
+        },
+        "obe": {
+          "conf": "probable"
+        },
+        "galanteria": {
+          "conf": "probable"
+        },
+        "erudicion": {
+          "conf": "probable",
+          "nota": "Académie française (1703); biblioteca célebre"
+        }
+      }
+    }
   },
   {
     "aficiones": [],
@@ -7626,9 +8281,26 @@
       "devocion": 8,
       "galanteria": 5
     },
-    "rasgos": {},
+    "rasgos": {
+      "soc": 4,
+      "com": 3,
+      "amb": 3,
+      "dis": 4,
+      "cre": 3,
+      "pie": 4,
+      "ani": 3,
+      "cur": 4,
+      "cst": 4,
+      "obe": 4
+    },
     "rasgos_doc": [],
-    "cualidades": {},
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 4,
+      "estatura": "media",
+      "intelecto": 4,
+      "memoria": 3
+    },
     "cualidades_doc": [],
     "aficiones": [],
     "talentos": [],
@@ -7664,7 +8336,73 @@
     ],
     "casa_id": "beauvilliers",
     "casa_materna_id": "gere-rance",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (amigo, favorable)",
+        "Archives des Affaires étrangères, embajada de Madrid (1715–1718)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "probable",
+          "nota": "Vive hasta 1776 (91 años)"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "probable",
+          "nota": "Embajador en Madrid durante la ruptura de 1718"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "probable",
+          "nota": "Diplomático y cortesano"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "dudoso"
+        },
+        "dis": {
+          "conf": "probable",
+          "nota": "Sale de Madrid en 1718 sin comprometer el secreto de su correspondencia"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "probable",
+          "nota": "Hermano del devoto duque de Beauvilliers"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "probable",
+          "nota": "Letrado; académico más tarde"
+        },
+        "cst": {
+          "conf": "probable"
+        },
+        "obe": {
+          "conf": "probable",
+          "nota": "Servidor fiel del Regente"
+        },
+        "galanteria": {
+          "conf": "probable"
+        },
+        "erudicion": {
+          "conf": "probable"
+        }
+      }
+    }
   },
   {
     "id": "p56",
@@ -16028,7 +16766,115 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
-    ]
+    ],
+    "cualidades": {
+      "belleza": 2,
+      "constitucion": 3,
+      "estatura": "alta",
+      "intelecto": 3,
+      "memoria": 3
+    },
+    "rasgos": {
+      "soc": 2,
+      "com": 3,
+      "amb": 4,
+      "dis": 5,
+      "cre": 2,
+      "pie": 2,
+      "ani": 2,
+      "cur": 2,
+      "cst": 2,
+      "obe": 2
+    },
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 4,
+      "intriga": 6,
+      "diplomacia": 7,
+      "armas": 7,
+      "devocion": 1
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (muy hostil)",
+        "Bély, Espions et ambassadeurs au temps de Louis XIV (1990)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "probable",
+          "nota": "Corpulento y envejecido"
+        },
+        "constitucion": {
+          "conf": "probable"
+        },
+        "estatura": {
+          "conf": "probable",
+          "nota": "Saint-Simon lo describe grande y grueso"
+        },
+        "intelecto": {
+          "conf": "probable",
+          "nota": "Saint-Simon le niega la capacidad que le atribuía la corte; Utrecht lo desmiente en parte"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "probable",
+          "nota": "Vida retirada y misteriosa"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "probable",
+          "nota": "Busca la presidencia de Exteriores y se acerca a los Maine"
+        },
+        "dis": {
+          "conf": "probable",
+          "nota": "Silencio calculado, rasgo central en Saint-Simon"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "probable",
+          "nota": "Fama de epicúreo"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "dudoso"
+        },
+        "cst": {
+          "conf": "probable"
+        },
+        "obe": {
+          "conf": "probable",
+          "nota": "Se niega a firmar la Cuádruple Alianza en 1718 y acaba firmando"
+        },
+        "galanteria": {
+          "conf": "dudoso"
+        },
+        "erudicion": {
+          "conf": "dudoso"
+        },
+        "intriga": {
+          "conf": "probable"
+        },
+        "diplomacia": {
+          "conf": "confirmado",
+          "nota": "Plenipotenciario en Utrecht (1712–1713)"
+        },
+        "armas": {
+          "conf": "confirmado",
+          "nota": "Defensa de Maguncia (1689); mariscal en 1703"
+        },
+        "devocion": {
+          "conf": "probable"
+        }
+      }
+    }
   },
   {
     "id": "p160",
@@ -16088,7 +16934,114 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
-    ]
+    ],
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 3,
+      "estatura": "media",
+      "intelecto": 4,
+      "memoria": 4
+    },
+    "rasgos": {
+      "soc": 4,
+      "com": 5,
+      "amb": 5,
+      "dis": 3,
+      "cre": 2,
+      "pie": 3,
+      "ani": 3,
+      "cur": 3,
+      "cst": 3,
+      "obe": 3
+    },
+    "habilidades": {
+      "galanteria": 6,
+      "erudicion": 4,
+      "intriga": 6,
+      "diplomacia": 8,
+      "armas": 7,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (hostil)",
+        "Bély, Espions et ambassadeurs (1990)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "probable",
+          "nota": "Herido y capturado en Blenheim (1704)"
+        },
+        "estatura": {
+          "conf": "probable",
+          "nota": "Saint-Simon lo da como de talla mediocre"
+        },
+        "intelecto": {
+          "conf": "probable",
+          "nota": "Embajador en Londres y negociador de los tratados de reparto (1698–1700)"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "probable"
+        },
+        "com": {
+          "conf": "probable",
+          "nota": "Saint-Simon lo pinta roído de ambición y envidia"
+        },
+        "amb": {
+          "conf": "probable",
+          "nota": "Ídem"
+        },
+        "dis": {
+          "conf": "dudoso"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "dudoso"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "dudoso"
+        },
+        "cst": {
+          "conf": "dudoso"
+        },
+        "obe": {
+          "conf": "probable",
+          "nota": "Se aparta del consejo con los mariscales en 1722"
+        },
+        "galanteria": {
+          "conf": "probable",
+          "nota": "Cortesano agradable; éxito social en Londres"
+        },
+        "erudicion": {
+          "conf": "dudoso"
+        },
+        "intriga": {
+          "conf": "probable"
+        },
+        "diplomacia": {
+          "conf": "confirmado",
+          "nota": "Tratados de reparto con Guillermo III"
+        },
+        "armas": {
+          "conf": "confirmado",
+          "nota": "Mariscal (1703); derrotado en Blenheim"
+        },
+        "devocion": {
+          "conf": "dudoso"
+        }
+      }
+    }
   },
   {
     "id": "p161",
@@ -16145,6 +17098,123 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
-    ]
+    ],
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 3,
+      "estatura": "media",
+      "intelecto": 5,
+      "memoria": 5
+    },
+    "cualidades_doc": [
+      "intelecto"
+    ],
+    "rasgos": {
+      "soc": 3,
+      "com": 2,
+      "amb": 2,
+      "dis": 5,
+      "cre": 1,
+      "pie": 4,
+      "ani": 3,
+      "cur": 4,
+      "cst": 5,
+      "obe": 5
+    },
+    "rasgos_doc": [
+      "dis",
+      "cst",
+      "obe"
+    ],
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 7,
+      "intriga": 6,
+      "diplomacia": 9,
+      "armas": 0,
+      "devocion": 5
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (favorable)",
+        "Torcy, Journal y Mémoires",
+        "Bély, Espions et ambassadeurs (1990)"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "probable",
+          "nota": "Vive hasta 1746"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "confirmado",
+          "nota": "Secretario de Estado de Exteriores de Luis XIV (1696–1715)"
+        },
+        "memoria": {
+          "conf": "probable",
+          "nota": "Sus Mémoires y su Journal"
+        },
+        "soc": {
+          "conf": "probable"
+        },
+        "com": {
+          "conf": "probable"
+        },
+        "amb": {
+          "conf": "probable",
+          "nota": "Acepta su retiro de las Postas en 1721 sin resistencia abierta"
+        },
+        "dis": {
+          "conf": "confirmado",
+          "nota": "Superintendente de Postas y del cabinet noir"
+        },
+        "cre": {
+          "conf": "probable"
+        },
+        "pie": {
+          "conf": "probable",
+          "nota": "Casado con una Arnauld de Pomponne"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "probable",
+          "nota": "Funda la Académie politique (1712)"
+        },
+        "cst": {
+          "conf": "confirmado"
+        },
+        "obe": {
+          "conf": "confirmado",
+          "nota": "Servidor de la corona"
+        },
+        "galanteria": {
+          "conf": "probable"
+        },
+        "erudicion": {
+          "conf": "probable",
+          "nota": "Académie politique y archivo diplomático"
+        },
+        "intriga": {
+          "conf": "probable"
+        },
+        "diplomacia": {
+          "conf": "confirmado",
+          "nota": "Negociaciones de La Haya (1709) y Utrecht"
+        },
+        "armas": {
+          "conf": "probable"
+        },
+        "devocion": {
+          "conf": "probable"
+        }
+      }
+    }
   }
 ]
