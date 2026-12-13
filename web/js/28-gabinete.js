@@ -494,13 +494,52 @@ function gabExpContemporaneoNodes(item){
   return [el("div",{class:"rule"}),...out];
 }
 
+/* Cabecera y cuerpo de un conflicto o tema del tablero. Los usa la ficha del juego y la página suelta expediente.html. */
+function gabTableroItemNodes(sec,tipo,item){
+    const tipoLbl=tipo==="conflicto"?`Conflicto · ${sec.nombre}`:tipo==="tema"?`Tema en la mesa (1722) · ${sec.nombre}`:`Vínculo en el despacho · ${sec.nombre}`;
+    const titulo=tipo==="conflicto"?gabConflictoTitulo(item):tipo==="tema"?item.tema:`${item.de} → ${item.a}`;
+    const metaNodes=[];
+    const contemporaneo=Boolean(tipo==="conflicto"&&item.expediente&&(item.expediente.carta||item.expediente.bandos));
+    const expVis=contemporaneo&&gabConflictoFuturo(item)?(item.previo||{}):item.expediente;
+    if(contemporaneo&&expVis&&expVis.membrete)metaNodes.push(el("span",{class:"gab-tl-fecha"},"Expediente · "+expVis.membrete.split(",").slice(0,2).join(",")));
+    else if(tipo==="conflicto"?gabConflictoFecha(item):item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},tipo==="conflicto"?gabConflictoFecha(item):item.fecha));
+    if(item.tipo)metaNodes.push(el("span",{class:"gab-tab-tipo"},item.tipo));
+    if(item.conf&&!(tipo==="conflicto"&&gabConflictoFuturo(item)))metaNodes.push(gabConfEtq(item.conf));
+    return [
+      el("span",{class:"label"},tipoLbl),
+      el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
+      (tipo==="conflicto"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
+      metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
+      ...(contemporaneo?gabExpContemporaneoNodes(item):[
+        el("div",{class:"rule"}),
+        item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
+        ...gabExpedienteNodes(item.expediente)
+      ])
+    ];
+}
+/* Enlace público a un expediente: página suelta expediente.html, sin cargar el juego. */
+function gabEnlaceExpediente(item){
+  if(!item||!item.id)return null;
+  const q=new URLSearchParams({id:item.id});
+  if(item._mes)q.set("mes",item._mes);
+  return new URL("expediente.html?"+q.toString(),location.href).href;
+}
+function gabCopiarEnlaceBtn(item){
+  const url=gabEnlaceExpediente(item); if(!url)return null;
+  const b=el("button",{type:"button",class:"btn sm gab-copiar-enlace",title:url,onclick:async()=>{
+    let ok=false;
+    try{await navigator.clipboard.writeText(url);ok=true}catch(e){}
+    if(!ok){try{window.prompt("Copia el enlace:",url);}catch(e){}}
+    b.textContent=ok?"✓ Enlace copiado":"🔗 Copiar enlace";
+    if(ok)setTimeout(()=>{b.textContent="🔗 Copiar enlace"},2200);
+  }},"🔗 Copiar enlace");
+  return b;
+}
 function openFichaTableroItem(sec,tipo,item,reset=false){
   if(!sec||!item)return;
   const run=()=>{
     const f=$("#ficha"); if(!f)return; f.innerHTML="";
     const t=sec.tablero||{};
-    const tipoLbl=tipo==="conflicto"?`Conflicto · ${sec.nombre}`:tipo==="tema"?`Tema en la mesa (1722) · ${sec.nombre}`:`Vínculo en el despacho · ${sec.nombre}`;
-    const titulo=tipo==="conflicto"?gabConflictoTitulo(item):tipo==="tema"?item.tema:`${item.de} → ${item.a}`;
     const normMatch=nom=>{
       const n=gabNormStr(nom);
       if(!n)return null;
@@ -520,25 +559,12 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
     if(sec.ficha_mesa){
       btns.push(el("button",{type:"button",class:"btn sm",onclick:()=>openFichaMesa(sec.id)},`▸ Ficha de la mesa: ${sec.nombre}`));
     }
-    const metaNodes=[];
-    const contemporaneo=Boolean(tipo==="conflicto"&&item.expediente&&(item.expediente.carta||item.expediente.bandos));
-    const expVis=contemporaneo&&gabConflictoFuturo(item)?(item.previo||{}):item.expediente;
-    if(contemporaneo&&expVis&&expVis.membrete)metaNodes.push(el("span",{class:"gab-tl-fecha"},"Expediente · "+expVis.membrete.split(",").slice(0,2).join(",")));
-    else if(tipo==="conflicto"?gabConflictoFecha(item):item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},tipo==="conflicto"?gabConflictoFecha(item):item.fecha));
-    if(item.tipo)metaNodes.push(el("span",{class:"gab-tab-tipo"},item.tipo));
-    if(item.conf&&!(tipo==="conflicto"&&gabConflictoFuturo(item)))metaNodes.push(gabConfEtq(item.conf));
+    const cp=tipo!=="vinculo"?gabCopiarEnlaceBtn(item):null;
 
     f.append(
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
-      el("span",{class:"label"},tipoLbl),
-      el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
-      (tipo==="conflicto"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
-      metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
-      ...(contemporaneo?gabExpContemporaneoNodes(item):[
-        el("div",{class:"rule"}),
-        item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
-        ...gabExpedienteNodes(item.expediente)
-      ]),
+      ...gabTableroItemNodes(sec,tipo,item),
+      cp?el("div",{class:"gab-exp-compartir"},cp):null,
       btns.length?el("div",{class:"jer-subs"},...btns):null
     );
     f.hidden=false; f.querySelector(".x")?.focus();
@@ -659,14 +685,14 @@ function gabMesesBarEl(sec,sel,elegir){
     })
   );
 }
-function gabTemaRefItem(sec,x){
+function gabTemaRefItem(sec,x,ym=null){
   const t=sec.tablero||{};
   if(x.ref){
     const c=(t.conflictos||[]).find(k=>k.id===x.ref);
     if(c)return {tipo:"conflicto",item:c};
     const m=(t.temas||[]).find(k=>k.id===x.ref);
     /* Un mes puede traer su propio detalle y expediente del tema, escritos a esa fecha. */
-    if(m)return {tipo:"tema",item:{...m,...(x.detalle?{detalle:x.detalle}:{}),...(x.expediente?{expediente:x.expediente}:{})}};
+    if(m)return {tipo:"tema",item:{...m,...(x.detalle?{detalle:x.detalle}:{}),...(x.expediente?{expediente:x.expediente}:{}),...((ym&&(x.detalle||x.expediente))?{_mes:ym}:{})}};
     return null;
   }
   return {tipo:"tema",item:x};
@@ -698,7 +724,7 @@ function gabMesaConsejoTapisEl(sec,ym,mes){
       el("span",{class:"gab-tapis-imp-lbl"},gabMesLargo(ym)),
       mes.resumen?el("p",{class:"gab-tab-tapis-nota"},mes.resumen):null
     ));
-    const items=mes.temas.map(x=>gabTemaRefItem(sec,x)).filter(Boolean);
+    const items=mes.temas.map(x=>gabTemaRefItem(sec,x,ym)).filter(Boolean);
     if(items.length)secs.push(el("div",{class:"gab-tapis-sec"},
       el("span",{class:"gab-tapis-imp-lbl"},`Sobre la mesa (${items.length} · pulsa para detalle)`),
       el("div",{class:"gab-tapis-list"},...items.map(r=>gabTapisItemBtn(sec,r.tipo,r.item)))
