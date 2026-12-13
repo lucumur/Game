@@ -9979,7 +9979,16 @@
     ],
     "casa_id": "belsunce",
     "casa_materna_id": "caumont-lauzun",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "simbolos_fechados": [
+      {
+        "id": "palio",
+        "desde_iso": "1731-12-31",
+        "fecha": "1731",
+        "conf": "confirmado",
+        "nota": "Palio concedido por Clemente XII como privilegio personal (Provence historique, 1978)."
+      }
+    ]
   },
   {
     "id": "p81",
