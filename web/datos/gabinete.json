@@ -6589,14 +6589,289 @@
           },
           {
             "mes": "1722-01",
-            "resumen": "Intercambio de princesas en el Bidasoa y boda en Lerma de la hija del Regente con el príncipe de Asturias.",
+            "resumen": "Mes de ejecución de las bodas españolas. El consejo despacha además la peste del Gévaudan, la liquidación del Sistema, la Luisiana y la bula; en los pasillos ya se habla de que Dubois quiere sentarse a la mesa.",
             "temas": [
               {
                 "ref": "conf-intercambio-princesas",
                 "gab": "gab-1"
+              },
+              {
+                "id": "tema-reg-1722-01-casa-infanta",
+                "tema": "La casa de la Infanta",
+                "detalle": "Gobernanta, damas, oficiales y gastos de la futura reina, que llega a Francia con tres años.",
+                "conf": "probable",
+                "fecha": "Ene. 1722",
+                "fecha_iso": "1722-01-01",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "La Infanta cruza el Bidasoa como prometida del Rey y hay que ponerle casa: quién la educa, quién la sirve y con qué rango. Cada nombramiento es un favor que se reparte entre las familias de la corte.",
+                  "en_la_corte": "Las grandes casas piden puestos para sus hijas; servir a una futura reina es un capital para veinte años.",
+                  "en_el_despacho": "Los nombres los decide el Regente; el consejo aprueba el estado de gastos.",
+                  "posturas": [
+                    {
+                      "quien": "Madame de Ventadour",
+                      "id": "p11",
+                      "postura": "Gobernanta de los Hijos de Francia; la candidata natural"
+                    },
+                    {
+                      "quien": "Felipe II de Orleans",
+                      "id": "p03",
+                      "postura": "Reparte los puestos como favores"
+                    }
+                  ],
+                  "proximo_paso": "Fijar la casa antes de que la Infanta llegue a París."
+                }
+              },
+              {
+                "id": "tema-reg-1722-01-peste",
+                "tema": "La peste fuera de Marsella",
+                "detalle": "En Marsella remite, pero sigue activa en el Gévaudan y en el Condado Venaissin: cordones, cuarentenas y socorros.",
+                "conf": "probable",
+                "fecha": "Ene. 1722",
+                "fecha_iso": "1722-01-01",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "La epidemia que entró en Marsella en 1720 cede en Provenza, pero en el invierno de 1721–1722 sigue en el Gévaudan y alrededor de Aviñón, tierra pontificia. El consejo mantiene el cordón sanitario y las cuarentenas sobre el comercio de Levante.",
+                  "en_la_corte": "En París se teme que la enfermedad suba por el Ródano; cada noticia del sur se lee con miedo.",
+                  "en_el_despacho": "Levantar los cordones reactiva el comercio; mantenerlos protege el reino y arruina a Marsella.",
+                  "posturas": [
+                    {
+                      "quien": "Belsunce",
+                      "id": "p80",
+                      "postura": "Obispo de Marsella; pide socorros para su diócesis"
+                    }
+                  ],
+                  "proximo_paso": "Decidir hasta cuándo se mantienen los cordones."
+                }
+              },
+              {
+                "id": "tema-reg-1722-01-finanzas",
+                "tema": "Visa, rentas y Compañía de Indias",
+                "detalle": "La revisión de los papeles de Law sigue; las rentas se reducen y la Compañía de Indias continúa en manos de comisarios.",
+                "conf": "probable",
+                "fecha": "Ene. 1722",
+                "fecha_iso": "1722-01-01",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "Un año después de la huida de Law, el consejo aprueba las medidas de liquidación: el Visa reduce los títulos según su origen, las rentas sobre el Hôtel de Ville se recortan y la Compañía de Indias, que sostenía el Sistema, sigue intervenida por comisarios del Rey.",
+                  "en_la_corte": "Muchos consejeros tienen intereses en el papel o en la Compañía y escuchan los recortes con la cuenta en la cabeza.",
+                  "en_el_despacho": "Las cifras las traen los Pâris y el Control General; el consejo solo puede discutir el reparto del daño.",
+                  "posturas": [
+                    {
+                      "quien": "Pâris-Duverney",
+                      "id": "p99",
+                      "postura": "Recortar título por título"
+                    },
+                    {
+                      "quien": "Duque de Noailles",
+                      "id": "p24",
+                      "postura": "Antiguo presidente de Finanzas; desconfía de cualquier vuelta al crédito"
+                    }
+                  ],
+                  "proximo_paso": "Cerrar el Visa y decidir el futuro de la Compañía de Indias."
+                }
+              },
+              {
+                "id": "tema-reg-1722-01-luisiana",
+                "tema": "La Luisiana y Nueva Orleans",
+                "detalle": "La Compañía de Indias traslada la capital de la colonia a Nueva Orleans.",
+                "conf": "probable",
+                "fecha": "Ene. 1722",
+                "fecha_iso": "1722-01-01",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "Tras la quiebra del Sistema, la Luisiana es una colonia endeudada y poco poblada. A finales de 1721 se decide trasladar su capital de Biloxi a Nueva Orleans, que se ejecuta en 1722.",
+                  "en_la_corte": "Mississippi es en París sinónimo de ruina: la colonia que debía hacer ricos a los accionistas de Law.",
+                  "en_el_despacho": "Es asunto de la Compañía y de la Marina; el consejo recibe la noticia más que la decide.",
+                  "posturas": [
+                    {
+                      "quien": "Maurepas",
+                      "id": "p28",
+                      "postura": "Secretario de Estado de Marina, todavía bajo tutela"
+                    }
+                  ],
+                  "proximo_paso": "Instalar la administración en Nueva Orleans."
+                }
+              },
+              {
+                "id": "tema-reg-1722-01-unigenitus",
+                "tema": "La bula Unigenitus",
+                "detalle": "Obispos apelantes que no aceptan el acomodo de 1720; el cardenal de Noailles, en posición ambigua.",
+                "conf": "probable",
+                "fecha": "Ene. 1722",
+                "fecha_iso": "1722-01-01",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "La declaración de 1720 impuso un acomodo sobre la bula contra los jansenistas, pero varios obispos siguen apelando a un concilio general. El arzobispo de París, cardenal de Noailles, aceptó el acomodo con reservas que nadie termina de creer.",
+                  "en_la_corte": "Jansenistas y molinistas se acusan en libelos; el Parlamento se inclina por los apelantes.",
+                  "en_el_despacho": "El Regente quiere paz religiosa sin pleito con Roma ni con el Parlamento; Dubois, que espera favores de Roma, se inclina por la bula.",
+                  "posturas": [
+                    {
+                      "quien": "Cardenal de Noailles",
+                      "id": "p73",
+                      "postura": "Acepta con reservas"
+                    },
+                    {
+                      "quien": "Cardenal de Rohan",
+                      "id": "p32",
+                      "postura": "Cabeza de los obispos que aceptan la bula"
+                    },
+                    {
+                      "quien": "Soanen",
+                      "id": "p76",
+                      "postura": "Obispo de Senez; apelante irreductible"
+                    }
+                  ],
+                  "proximo_paso": "Evitar que un obispo apelante fuerce una condena pública."
+                }
+              },
+              {
+                "id": "tema-reg-1722-01-precedencia",
+                "tema": "Dubois quiere sentarse",
+                "detalle": "Rumor de pasillo: el cardenal pedirá entrar en el consejo y los duques no piensan cederle el paso.",
+                "conf": "probable",
+                "fecha": "Ene. 1722",
+                "fecha_iso": "1722-01-01",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "Dubois es cardenal desde julio de 1721 y no tiene asiento en el Consejo de Regencia. Se sabe que pedirá entrar, y que como cardenal reclamará la precedencia sobre duques, pares y mariscales.",
+                  "en_la_corte": "Los duques se preparan para no ir; los mariscales hacen cuentas de quién les seguirá.",
+                  "en_el_despacho": "Todavía no está en el orden del día: se habla en los pasillos y en los gabinetes.",
+                  "posturas": [
+                    {
+                      "quien": "Dubois",
+                      "id": "p07",
+                      "postura": "Quiere el asiento y el rango"
+                    },
+                    {
+                      "quien": "Villars",
+                      "id": "p23",
+                      "postura": "No cederá el paso a un cardenal"
+                    },
+                    {
+                      "quien": "Saint-Simon",
+                      "id": "p22",
+                      "postura": "Defiende el rango de los pares, aunque está en Madrid"
+                    }
+                  ],
+                  "proximo_paso": "Ver si el Regente lo pone en el orden del día."
+                }
+              },
+              {
+                "id": "tema-reg-1722-01-exteriores",
+                "tema": "Cambrai y Gibraltar",
+                "detalle": "El consejo se entera de la marcha de la diplomacia; decide Dubois.",
+                "conf": "probable",
+                "fecha": "Ene. 1722",
+                "fecha_iso": "1722-01-01",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "El congreso de Cambrai, que debe arreglar las disputas entre España y el Emperador, sigue sin abrirse. Madrid reclama Gibraltar a Londres y cuenta con el apoyo francés.",
+                  "en_la_corte": "La vieja escuela de Luis XIV no entiende la alianza inglesa.",
+                  "en_el_despacho": "Huxelles, que presidió el consejo de Asuntos Extranjeros, y Torcy escuchan informes que ya no redactan.",
+                  "posturas": [
+                    {
+                      "quien": "Mariscal d'Huxelles",
+                      "id": "p159",
+                      "postura": "Escucha lo que antes dirigía"
+                    },
+                    {
+                      "quien": "Torcy",
+                      "id": "p161",
+                      "postura": "Desconfía de Londres"
+                    }
+                  ],
+                  "proximo_paso": "Nombrar a los plenipotenciarios para Cambrai."
+                }
               }
             ],
-            "agentes": []
+            "agentes": [
+              {
+                "asiento_id": "cr-orleans",
+                "papel": "Preside lo ya decidido",
+                "detalle": "Trae las bodas resueltas y deja que el consejo discuta los gastos.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-conde",
+                "papel": "Jefe del consejo",
+                "detalle": "Escucha y espera; la precedencia no le afecta.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-dubois",
+                "papel": "A la puerta",
+                "detalle": "Cardenal sin asiento: prepara su entrada.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-huxelles",
+                "papel": "La vieja diplomacia",
+                "detalle": "Oye los informes de Exteriores que antes dirigía.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-torcy",
+                "papel": "La vieja diplomacia",
+                "detalle": "Desconfía de la alianza inglesa.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-villars",
+                "papel": "Guardián del rango",
+                "detalle": "Avisa de que no cederá el paso a los cardenales.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-noailles",
+                "papel": "Las finanzas de antes",
+                "detalle": "Expresidente de Finanzas; sigue los recortes del Visa.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-villeroy",
+                "papel": "Gobernador del Rey",
+                "detalle": "Asiste y vigila todo lo que toca a la persona del Rey.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-lavrilliere",
+                "papel": "El registro",
+                "detalle": "Anota las resoluciones del consejo.",
+                "conf": "probable"
+              },
+              {
+                "id": "p11",
+                "nombre": "Madame de Ventadour",
+                "papel": "Casa de la Infanta",
+                "conf": "probable"
+              },
+              {
+                "id": "p80",
+                "nombre": "Belsunce",
+                "papel": "La peste",
+                "conf": "probable"
+              },
+              {
+                "id": "p99",
+                "nombre": "Pâris-Duverney",
+                "papel": "El Visa",
+                "conf": "probable"
+              },
+              {
+                "id": "p73",
+                "nombre": "Cardenal de Noailles",
+                "papel": "La bula",
+                "conf": "probable"
+              }
+            ]
           },
           {
             "mes": "1722-02",
