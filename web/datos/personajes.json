@@ -1153,7 +1153,15 @@
     ],
     "casa_id": "dubois",
     "casa_materna_id": "joyet",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "simbolos_fechados": [
+      {
+        "id": "palio",
+        "desde_iso": "1720-06-09",
+        "conf": "probable",
+        "nota": "Arzobispo de Cambrai: nombrado 06-05-1720, consagrado 09-06-1720 (Catholic-Hierarchy). Recepción del palio no fechada."
+      }
+    ]
   },
   {
     "aficiones": [
@@ -9296,7 +9304,15 @@
     ],
     "casa_id": "noailles",
     "casa_materna_id": "boyer",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "simbolos_fechados": [
+      {
+        "id": "palio",
+        "desde_iso": "1695-09-19",
+        "conf": "probable",
+        "nota": "Arzobispo de París: confirmado 19-09-1695 (Catholic-Hierarchy). Recepción del palio no fechada."
+      }
+    ]
   },
   {
     "id": "p74",
@@ -9782,7 +9798,15 @@
     ],
     "casa_id": "neufville-villeroy",
     "casa_materna_id": "cosse-brissac",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "simbolos_fechados": [
+      {
+        "id": "palio",
+        "desde_iso": "1714-11-30",
+        "conf": "probable",
+        "nota": "Arzobispo de Lyon: confirmado 01-10-1714, consagrado 30-11-1714 (Catholic-Hierarchy). Recepción del palio no fechada."
+      }
+    ]
   },
   {
     "id": "p79",
@@ -10089,7 +10113,15 @@
     ],
     "casa_id": "voyer-dargenson",
     "casa_materna_id": "houllier-poyade",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "simbolos_fechados": [
+      {
+        "id": "palio",
+        "desde_iso": "1715-12-16",
+        "conf": "probable",
+        "nota": "Metropolitano desde Embrun (confirmado 16-12-1715); Burdeos desde 06-05-1720 (Catholic-Hierarchy). El palio es por sede: hubo de pedir uno nuevo para Burdeos."
+      }
+    ]
   },
   {
     "id": "p82",
@@ -10191,7 +10223,15 @@
     ],
     "casa_id": "beauvau",
     "casa_materna_id": "campet-saujon",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "simbolos_fechados": [
+      {
+        "id": "palio",
+        "desde_iso": "1713-07-27",
+        "conf": "probable",
+        "nota": "Metropolitano desde Toulouse (1713); Narbona: inicio 05-11-1719, fin en Toulouse 28-05-1721 (GCatholic). El palio es por sede: hubo de pedir uno nuevo para Narbona."
+      }
+    ]
   },
   {
     "id": "p83",
