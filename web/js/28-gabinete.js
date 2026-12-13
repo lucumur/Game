@@ -259,10 +259,24 @@ function gabSillaMesaEl(secId,a,opts={}){
     const tnom=t?.nombre||noms;
     const L=tid&&typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===tid||c.escritorio_id===tid):null;
     const src=typeof RETR!=="undefined"&&(L?.id||tid)?RETR[L?.id||tid]:null;
-    return el("span",{class:"gab-silla-av"},
-      src?el("img",{class:"pt",src,alt:"Retrato de "+tnom}):(typeof bust==="function"?bust():"")
-    );
+    const img=src?el("img",{class:"pt",src,alt:"Retrato de "+tnom}):(typeof bust==="function"?bust():"");
+    const ab=tid&&typeof gabAbrirPersona==="function"?gabAbrirPersona(tid):null;
+    /* Foto y nombre del titular abren su ficha de personaje sin pasar por la del asiento. */
+    return ab?el("button",{type:"button",class:"gab-silla-av gab-silla-pers",title:"Ficha de "+tnom,"aria-label":"Ficha de "+tnom,
+      onclick:e=>{e.stopPropagation();ab()},onkeydown:e=>e.stopPropagation()},img):el("span",{class:"gab-silla-av"},img);
   });
+  const nomsEl=()=>{
+    const lista=tits.length&&tits.length<=3?tits:(a.titular_id?[{id:a.titular_id,nombre:noms}]:[]);
+    if(!lista.length)return el("span",{class:"gab-silla-tit"},noms);
+    const out=el("span",{class:"gab-silla-tit"});
+    lista.forEach((t,i)=>{
+      if(i)out.append(" · ");
+      const ab=t.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(t.id):null;
+      out.append(ab?el("button",{type:"button",class:"gab-silla-nom-btn",title:"Ficha de "+t.nombre,
+        onclick:e=>{e.stopPropagation();ab()},onkeydown:e=>e.stopPropagation()},t.nombre):t.nombre);
+    });
+    return out;
+  };
   const mediaCls="gab-silla-media"+(avList.length>=4?" cuadruple":avList.length===3?" triple":avList.length>1?" doble":"");
   const sub=gabSubDe(GAB_BY_ID[secId],a);
   const subN=sub?(sub.asientos||[]).length:0;
@@ -320,7 +334,7 @@ function gabSillaMesaEl(secId,a,opts={}){
       el("div",{class:"gab-silla-id"},
         el("strong",{class:"gab-silla-nom"},a.nombre),
         a.nombre_fr?el("span",{class:"gab-silla-fr"},a.nombre_fr):null,
-        el("span",{class:"gab-silla-tit"},noms)
+        nomsEl()
       ),
       el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
     ),

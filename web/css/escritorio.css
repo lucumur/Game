@@ -1288,3 +1288,9 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-tapis-agente .gab-pers-btn{width:auto;display:inline-flex;align-items:center;gap:6px;text-align:left;font-size:.78rem;color:#f4ecda}
 .gab-tapis-agente .gab-av{width:28px;height:28px;max-width:28px;border-radius:50%}
 .gab-tapis-agente-papel{color:rgba(244,236,218,.82);font-style:italic}
+
+/* Sillas de las mesas: foto y nombre del titular abren su ficha */
+button.gab-silla-av{padding:0;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--ink);box-shadow:0 0 0 2px rgba(219,182,94,.55)}
+.gab-silla-nom-btn{padding:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer;text-align:left;text-decoration:underline dotted rgba(219,182,94,.6);text-underline-offset:3px}
+.gab-silla-nom-btn:hover,.gab-silla-nom-btn:focus-visible{color:var(--gilt);text-decoration-style:solid}
