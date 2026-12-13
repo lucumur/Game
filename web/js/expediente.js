@@ -21,7 +21,8 @@ function expBuscar(data,id,mes){
       const x=m&&(m.temas||[]).find(x=>x.ref===id||x.id===id);
       if(x){const r=gabTemaRefItem(sec,x,mes);if(r)return {sec,...r};}
     }
-    const c=(t.conflictos||[]).find(x=>x.id===id); if(c)return {sec,tipo:"conflicto",item:c};
+    /* alias: ids antiguos de un tema que pasó a conflicto, para que sus enlaces sigan sirviendo */
+    const c=(t.conflictos||[]).find(x=>x.id===id||(Array.isArray(x.alias)&&x.alias.includes(id))); if(c)return {sec,tipo:"conflicto",item:c};
     const tm=(t.temas||[]).find(x=>x.id===id); if(tm)return {sec,tipo:"tema",item:tm};
     for(const m of t.meses||[]){
       const x=(m.temas||[]).find(x=>!x.ref&&x.id===id); if(x)return {sec,tipo:"tema",item:x};
