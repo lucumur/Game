@@ -70,6 +70,7 @@ function abrirGabinete(gabId){
 
 function gabConfBadge(conf){
   /* En pantalla solo se marca lo histórico verificado; probable/dudoso/licencia viven en los datos sin etiqueta. */
+  if(conf==="licencia"||conf==="dudoso"||conf==="ficcion")return el("span",{class:"conf-fic",title:"Ficción del juego","aria-label":"Ficción del juego"},"▲");
   if(conf!=="confirmado"&&conf!=="establecido")return null;
   return el("span",{class:"conf-ok",title:"Histórico verificado","aria-label":"Histórico verificado"},"✅");
 }
@@ -442,7 +443,7 @@ function gabExpContemporaneoNodes(item){
   const c=x.carta;
   if(c){
     out.push(el("div",{class:"gab-exp-carta"},
-      x.membrete?el("p",{class:"gab-exp-membrete"},x.membrete):null,
+      x.membrete?el("p",{class:"gab-exp-membrete"},x.membrete," ",gabConfEtq(c.conf)):null,
       c.destinatario?el("p",{class:"gab-exp-dest"},c.destinatario):null,
       ...(c.parrafos||[]).map(t=>el("p",{},t)),
       c.firma?el("p",{class:"gab-exp-firma"},c.firma):null
@@ -497,9 +498,15 @@ function gabExpContemporaneoNodes(item){
     out.push(el("details",{class:"gab-exp-despues"},
       el("summary",{},"Lo que vino después"),
       x.decision?el("p",{},x.decision):null,
-      pasado.length?el("ul",{class:"gab-poderes-list"},...pasado.map(k=>el("li",{},k.texto))):null
+      pasado.length?el("ul",{class:"gab-poderes-list"},...pasado.map(k=>el("li",{},k.texto," ",gabConfEtq(k.conf)))):null
     ));
   }
+  /* Fuentes: siempre visibles; las que hablan de hechos futuros se filtran por fecha. */
+  const fu=futuro?[]:(Array.isArray(x.fuentes)?x.fuentes:[]).filter(f=>typeof f==="string"||!f.fecha_iso||f.fecha_iso<=H);
+  if(fu.length)out.push(el("details",{class:"gab-exp-fuentes"},
+    el("summary",{},"Fuentes"),
+    el("ul",{class:"gab-poderes-list"},...fu.map(f=>typeof f==="string"?el("li",{},f):el("li",{},f.url?el("a",{href:f.url,target:"_blank",rel:"noopener"},f.titulo):f.titulo,f.nota?el("span",{class:"note"}," · "+f.nota):null)))
+  ));
   return [el("div",{class:"rule"}),...out];
 }
 

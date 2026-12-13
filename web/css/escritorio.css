@@ -580,6 +580,8 @@ button.ficha-esc-item:hover,button.ficha-esc-item:focus-visible{border-color:var
 .jer-subs{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .ficha-list{margin:0;padding-left:1.1rem;display:grid;gap:3px;font-size:.94rem}
 .conf-ok{display:inline-grid;place-items:center;font-size:.92rem;line-height:1;cursor:default}
+.conf-fic{display:inline-grid;place-items:center;font-size:.8rem;line-height:1;color:#e0a526;cursor:default}
+.gab-exp-fuentes{margin-top:8px}.gab-exp-fuentes summary{cursor:pointer;color:var(--muted);font-size:.85rem}.gab-exp-fuentes li{font-size:.84rem}
 .tipo-fr{margin:-4px 0 0;color:var(--gilt);font-size:1.02rem}
 
 /* ---------- Libro de caras unificado (Casas, Símbolos, 5 pestañas en ficha) ---------- */

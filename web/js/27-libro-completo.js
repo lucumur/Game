@@ -484,6 +484,7 @@ function openFichaSimbolo(sid,reset=false){
     (data.notas_fechadas||[]).filter(n=>n&&n.texto&&(!n.desde_iso||n.desde_iso<=H)).forEach(n=>{
       const p=el("p",{},n.texto);
       if(n.conf==="confirmado")p.append(" ",el("span",{class:"conf-ok",title:"Histórico verificado","aria-label":"Histórico verificado"},"✅"));
+      else if(n.conf==="licencia")p.append(" ",el("span",{class:"conf-fic",title:"Ficción del juego","aria-label":"Ficción del juego"},"▲"));
       bloque(n.titulo||"Más adelante",p);
     });
     if(data.fuentes?.length){
