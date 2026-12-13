@@ -1296,8 +1296,9 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-silla-nom-btn:hover,.gab-silla-nom-btn:focus-visible{color:var(--gilt);text-decoration-style:solid}
 
 /* Imagen de conflictos y temas: franja en el tapete y banner en la ficha */
-.gab-tab-item.con-img{padding-top:0;overflow:hidden}
-.gab-tab-item-banner{flex:0 0 100%;height:64px;margin:0 -8px 2px;width:calc(100% + 16px);background-size:cover;background-position:center 35%;border-bottom:1px solid rgba(219,182,94,.45);box-shadow:inset 0 -18px 22px -12px rgba(8,22,16,.85)}
-.gab-exp-banner{margin:-4px -2px 2px;border:1px solid rgba(219,182,94,.55);border-radius:var(--r);overflow:hidden;aspect-ratio:16/6;background:var(--paper)}
-.gab-exp-banner img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+.gab-tab-item.con-img{min-height:128px;align-items:flex-end;align-content:flex-end;padding:10px 10px 8px;overflow:hidden;background:linear-gradient(180deg,rgba(8,22,16,0) 0%,rgba(8,22,16,.35) 40%,rgba(8,22,16,.92) 100%),var(--exp-img) center 35%/cover no-repeat,rgba(8,22,16,.58)}
+.gab-tab-item.con-img:hover,.gab-tab-item.con-img:focus-visible{background:linear-gradient(180deg,rgba(8,22,16,0) 0%,rgba(8,22,16,.25) 40%,rgba(8,22,16,.85) 100%),var(--exp-img) center 35%/cover no-repeat,rgba(24,62,45,.82)}
+.gab-tab-item.con-img .gab-tab-item-tit,.gab-tab-item.con-img .gab-tab-item-fecha{text-shadow:0 1px 4px rgba(0,0,0,.95),0 0 10px rgba(0,0,0,.8)}
+.gab-exp-banner{display:block;height:170px;border:1px solid rgba(219,182,94,.55);border-radius:var(--r);overflow:hidden;background:var(--paper);margin:0 0 4px}
+.gab-exp-banner img{width:100%;height:170px;object-fit:cover;object-position:center 35%;display:block}
 .gab-exp-img-ed{border-top:1px dashed var(--line);padding-top:8px}

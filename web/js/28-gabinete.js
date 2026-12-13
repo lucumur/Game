@@ -7,7 +7,9 @@ const gabModoTablero=Object.create(null);
 let EXP_IMG={};
 function gabSetExpImg(lista){EXP_IMG={};(Array.isArray(lista)?lista:[]).forEach(f=>{EXP_IMG[f.replace(/\.\w+$/,"")]="datos/expedientes/"+f});}
 function gabExpImg(item){return (item&&((item.id&&EXP_IMG[item.id])||item.imagen))||null;}
-function gabTabBannerEl(item){const src=gabExpImg(item);return src?el("span",{class:"gab-tab-item-banner",style:`background-image:url("${String(src).replace(/"/g,"%22")}")`,"aria-hidden":"true"}):null;}
+/* La imagen ocupa toda la carta del tapete: va como fondo del botón, con un velo para que se lea el texto. */
+function gabTabImgStyle(item){const src=gabExpImg(item);return src?`--exp-img:url("${String(src).replace(/"/g,"%22")}")`:null;}
+function gabTabBannerEl(item){return null;}
 let gabAutoFichaVista=null;
 
 function natLabel(k){
@@ -638,7 +640,7 @@ function gabTableroTapisEl(sec,extraCls=""){
             el("div",{class:"gab-tapis-list"},
               ...t.conflictos.map(c=>el("button",{
                 type:"button",
-                class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),
+                class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),
                 onclick:()=>openFichaTableroItem(sec,"conflicto",c)
               },
                 gabTabBannerEl(c),
@@ -653,7 +655,7 @@ function gabTableroTapisEl(sec,extraCls=""){
             el("div",{class:"gab-tapis-list"},
               ...t.temas.map(m=>el("button",{
                 type:"button",
-                class:"gab-tab-item tema"+(gabExpImg(m)?" con-img":""),
+                class:"gab-tab-item tema"+(gabExpImg(m)?" con-img":""),style:gabTabImgStyle(m),
                 onclick:()=>openFichaTableroItem(sec,"tema",m)
               },
                 gabTabBannerEl(m),
@@ -742,12 +744,12 @@ function gabTemaRefItem(sec,x,ym=null){
   return {tipo:"tema",item:x};
 }
 function gabTapisItemBtn(sec,tipo,c){
-  if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
+  if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
     gabTabBannerEl(c),
     gabConflictoFecha(c)?el("span",{class:"gab-tab-item-fecha"},gabConflictoFecha(c)):null,
     el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
     gabConflictoFuturo(c)?null:gabConfEtq(c.conf));
-  return el("button",{type:"button",class:"gab-tab-item tema"+(gabExpImg(c)?" con-img":""),onclick:()=>openFichaTableroItem(sec,"tema",c)},
+  return el("button",{type:"button",class:"gab-tab-item tema"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"tema",c)},
     gabTabBannerEl(c),
     c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
     el("span",{class:"gab-tab-item-tit"},el("strong",{},c.tema),c.detalle&&c.fecha?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
