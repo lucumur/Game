@@ -2555,8 +2555,20 @@
               },
               {
                 "asiento_id": "c-primer-ministro",
-                "papel": "Secretario de Estado de Exteriores",
-                "detalle": "Cardenal desde julio de 1721; negoció los matrimonios y lleva la correspondencia con Madrid y Londres.",
+                "papel": "Cargo vacante",
+                "detalle": "Nadie tiene el título desde Mazarino: el Regente gobierna en persona y Dubois despacha sin él.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-guardasellos",
+                "papel": "Unido a la Cancillería",
+                "detalle": "No hay guardasellos aparte: los sellos los tiene el canciller d'Aguesseau desde junio de 1720.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p07",
+                "nombre": "Dubois",
+                "papel": "Secretario de Estado de Exteriores; negoció las bodas españolas",
                 "conf": "confirmado"
               },
               {
@@ -2621,8 +2633,14 @@
               },
               {
                 "asiento_id": "c-primer-ministro",
-                "papel": "Cardenal en el Consejo",
-                "detalle": "Entra en el Consejo de Regencia por encima de duques y mariscales: el paso previo al primer ministerio.",
+                "papel": "Cargo vacante",
+                "detalle": "Nadie tiene el título desde Mazarino: el Regente gobierna en persona y Dubois despacha sin él.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p07",
+                "nombre": "Dubois",
+                "papel": "Entra como cardenal en el Consejo de Regencia",
                 "conf": "confirmado"
               },
               {
@@ -2703,8 +2721,14 @@
               },
               {
                 "asiento_id": "c-primer-ministro",
-                "papel": "Exteriores",
-                "detalle": "Vigila que la alianza inglesa no se resienta del acercamiento a Madrid.",
+                "papel": "Cargo vacante",
+                "detalle": "Nadie tiene el título desde Mazarino: el Regente gobierna en persona y Dubois despacha sin él.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p07",
+                "nombre": "Dubois",
+                "papel": "Secretario de Estado de Exteriores; despacha a diario con el Regente",
                 "conf": "probable"
               },
               {
@@ -2761,8 +2785,14 @@
               },
               {
                 "asiento_id": "c-primer-ministro",
-                "papel": "Coordinador",
-                "detalle": "Coloca en las finanzas a un hombre que no le hace sombra.",
+                "papel": "Cargo vacante",
+                "detalle": "Nadie tiene el título desde Mazarino: el Regente gobierna en persona y Dubois despacha sin él.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p07",
+                "nombre": "Dubois",
+                "papel": "Secretario de Estado de Exteriores; despacha a diario con el Regente",
                 "conf": "probable"
               },
               {
@@ -2811,8 +2841,14 @@
               },
               {
                 "asiento_id": "c-primer-ministro",
-                "papel": "Coordinador",
-                "detalle": "Despacha con el Regente lo que llega de Provenza y de las cortes extranjeras.",
+                "papel": "Cargo vacante",
+                "detalle": "Nadie tiene el título desde Mazarino: el Regente gobierna en persona y Dubois despacha sin él.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p07",
+                "nombre": "Dubois",
+                "papel": "Secretario de Estado de Exteriores; despacha a diario con el Regente",
                 "conf": "probable"
               },
               {
@@ -2872,8 +2908,14 @@
               },
               {
                 "asiento_id": "c-primer-ministro",
-                "papel": "Coordinador delegado",
-                "detalle": "Filtra los despachos y prepara cada decisión antes de que llegue al Regente.",
+                "papel": "Cargo vacante",
+                "detalle": "Nadie tiene el título desde Mazarino: el Regente gobierna en persona y Dubois despacha sin él.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p07",
+                "nombre": "Dubois",
+                "papel": "Secretario de Estado de Exteriores; despacha a diario con el Regente",
                 "conf": "confirmado"
               },
               {
@@ -2932,8 +2974,14 @@
               },
               {
                 "asiento_id": "c-primer-ministro",
-                "papel": "Aspirante al título",
-                "detalle": "Busca el rango de primer ministro antes de la mayoría del Rey.",
+                "papel": "Cargo vacante",
+                "detalle": "Nadie tiene el título desde Mazarino: el Regente gobierna en persona y Dubois despacha sin él.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p07",
+                "nombre": "Dubois",
+                "papel": "Busca el título de primer ministro antes de la mayoría",
                 "conf": "probable"
               },
               {
@@ -3204,7 +3252,93 @@
             "conf": "probable"
           }
         ],
-        "nota_meses": "Agenda mensual de 1722 (construcción del juego a partir de hechos fechados). Los meses posteriores a la fecha de la partida no se abren. conf por entrada; probable = encaje plausible no documentado sesión a sesión."
+        "nota_meses": "Agenda mensual de 1722 (construcción del juego a partir de hechos fechados). Los meses posteriores a la fecha de la partida no se abren. conf por entrada; probable = encaje plausible no documentado sesión a sesión.",
+        "ocupacion": {
+          "c-canciller": [
+            {
+              "desde": "1720-06-08",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p141",
+                "nombre": "Henri François d'Aguesseau"
+              },
+              "capsula": {
+                "texto": "Canciller con los sellos",
+                "tono": "verde"
+              },
+              "conf": "confirmado",
+              "nota": "Canciller desde el 2/2/1717; pierde los sellos en enero de 1718 y los recupera el 8/6/1720.",
+              "resumen": "Primer magistrado del Reino y Gran Oficial inamovible de la Corona; desde junio de 1720 tiene además los sellos."
+            },
+            {
+              "desde": "1722-02-28",
+              "estado": "exilio",
+              "titular": {
+                "id": "p141",
+                "nombre": "Henri François d'Aguesseau"
+              },
+              "capsula": {
+                "texto": "En Fresnes desde el 28 feb.",
+                "tono": "rojo"
+              },
+              "conf": "confirmado",
+              "nota": "Conserva el título de canciller, inamovible; vuelve en 1727 y no recupera los sellos hasta 1737."
+            }
+          ],
+          "c-guardasellos": [
+            {
+              "desde": "1720-06-08",
+              "estado": "vacante_prox",
+              "titular": null,
+              "vacante": "Sellos en manos del canciller",
+              "capsula": {
+                "texto": "Unido a la Cancillería",
+                "tono": "azul"
+              },
+              "conf": "confirmado",
+              "resumen": "Comisión que solo existe cuando el Rey separa los sellos del canciller. Hasta el 28 de febrero de 1722 los tiene d'Aguesseau."
+            },
+            {
+              "desde": "1722-02-28",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p25",
+                "nombre": "Joseph Fleuriau d'Armenonville"
+              },
+              "capsula": {
+                "texto": "Con los sellos desde el 28 feb.",
+                "tono": "azul"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "c-primer-ministro": [
+            {
+              "desde": "1661-03-09",
+              "estado": "vacante_prox",
+              "titular": null,
+              "vacante": "Vacante desde Mazarino (1661)",
+              "capsula": {
+                "texto": "Vacante",
+                "tono": "azul"
+              },
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1722-08-22",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p07",
+                "nombre": "Guillaume Dubois"
+              },
+              "capsula": {
+                "texto": "Primer ministro desde ago. 1722",
+                "tono": "verde"
+              },
+              "conf": "confirmado"
+            }
+          ]
+        }
       }
     },
     {

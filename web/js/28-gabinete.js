@@ -250,7 +250,7 @@ function gabTimelineEl(hitos){
 }
 
 function gabSillaMesaEl(secId,a,opts={}){
-  a=gabAsientoHoy(a);
+  if(!opts.fijo)a=gabAsientoHoy(a);
   const tits=Array.isArray(a.titulares)?a.titulares:[];
   const maxAv=opts.maxAv||2;
   const noms=tits.length?(tits.length<=3?tits.map(t=>t.nombre).join(" · "):(a.titular_nombre||`${tits.length} titulares`)):(a.titular_nombre||a.escalafon||"Por verificar (1722)");
@@ -590,6 +590,23 @@ const GAB_MESES_CORTOS=["ene.","feb.","mar.","abr.","may.","jun.","jul.","ago.",
 const GAB_MESES_LARGOS=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
 function gabMesLargo(ym){const [y,m]=String(ym).split("-").map(Number);return `${GAB_MESES_LARGOS[m-1]||ym} de ${y}`;}
 function gabMesesDe(sec){return Array.isArray(sec?.tablero?.meses)?sec.tablero.meses:[];}
+/* En el modo mundo no hay partida: los doce meses se abren completos. */
+function gabMesesLibres(){return typeof appMode!=="undefined"&&appMode!=="partida";}
+function gabMesTope(){return gabMesesLibres()?"9999-12":gabHoyIso().slice(0,7);}
+function gabFinDeMes(ym){const [y,m]=String(ym).split("-").map(Number);const d=new Date(Date.UTC(y,m,0));return d.toISOString().slice(0,10);}
+/* Fecha a la que se pinta la mesa de un mes: su último día, o hoy si la partida está en ese mes. */
+function gabMesFechaRef(ym){const f=gabFinDeMes(ym);if(gabMesesLibres())return f;const H=gabHoyIso();return f<H?f:H;}
+/* Quién ocupa cada asiento en una fecha, según tablero.ocupacion; devuelve el asiento con titular y estado de esa fecha. */
+function gabAsientoEnFecha(sec,a,f){
+  const tramos=(sec.tablero?.ocupacion||{})[a.id];
+  if(!Array.isArray(tramos)||!tramos.length)return gabAsientoHoy(a);
+  const tr=tramos.filter(x=>!x.desde||x.desde<=f).pop()||tramos[0];
+  const r={...a,estado:tr.estado||a.estado,capsula:tr.capsula||null,estado_txt:null};
+  if(tr.resumen)r.resumen=tr.resumen;
+  if(tr.titular){r.titular_id=tr.titular.id;r.titular_nombre=tr.titular.nombre;r.titulares=[{id:tr.titular.id,nombre:tr.titular.nombre}];}
+  else{r.titular_id=null;r.titular_nombre=tr.vacante||"Vacante";r.titulares=[];}
+  return r;
+}
 function gabMesPorDefecto(sec){
   const hoyYm=gabHoyIso().slice(0,7);
   return gabMesesDe(sec).some(m=>m.mes===hoyYm)?hoyYm:"todo";
@@ -600,13 +617,13 @@ function gabMesSeleccionado(sec){
   const sel=gabMesMesa[sec.id];
   const hoyYm=gabHoyIso().slice(0,7);
   if(sel==="todo")return "todo";
-  if(sel&&sel<=hoyYm&&meses.some(m=>m.mes===sel))return sel;
+  if(sel&&sel<=gabMesTope()&&meses.some(m=>m.mes===sel))return sel;
   return gabMesPorDefecto(sec);
 }
 function gabMesDatos(sec,ym){
   const m=gabMesesDe(sec).find(x=>x.mes===ym);
   if(!m)return null;
-  const H=gabHoyIso();
+  const H=gabMesesLibres()?"9999-12-31":gabHoyIso();
   const vis=x=>!x.fecha_iso||x.fecha_iso<=H;
   return {...m,temas:(m.temas||[]).filter(vis),agentes:(m.agentes||[]).filter(vis)};
 }
@@ -619,7 +636,7 @@ function gabMesesBarEl(sec,sel,elegir){
     el("button",{type:"button",class:"gab-mes-btn gab-mes-todo"+(sel==="todo"?" cur":""),"aria-pressed":String(sel==="todo"),onclick:()=>elegir("todo")},anio),
     ...meses.map(m=>{
       const [,mm]=String(m.mes).split("-").map(Number);
-      const futuro=m.mes>hoyYm;
+      const futuro=m.mes>gabMesTope();
       const on=sel===m.mes;
       return el("button",{type:"button",class:"gab-mes-btn"+(on?" cur":"")+(m.mes===hoyYm?" hoy":""),
         "aria-pressed":String(on),disabled:futuro?"":null,
@@ -716,7 +733,9 @@ function gabMesaConsejoEl(sec){
   const sillas=sec.asientos.map((a,idx)=>{
     const pos=posDe[a.id]||fallbackPos[idx]||"der-inf";
     const esPreside=a.id==="c-rey"||a.id==="c-regente";
-    const base=sec.tablero?gabTableroDataParaAsiento(sec,a):{rol:null,salientes:[],entrantes:[]};
+    if(mes)a=gabAsientoEnFecha(sec,a,gabMesFechaRef(ym));
+    /* En un mes, los vínculos siguen a quien ocupa la silla ese mes, no al titular de los roles generales. */
+    const base=sec.tablero?gabTableroDataParaAsiento(mes?{tablero:{...sec.tablero,roles:[]}}:sec,a):{rol:null,salientes:[],entrantes:[]};
     let rol=base.rol, fueraMes=false;
     if(mes){
       const ag=mes.agentes.find(x=>x.asiento_id===a.id);
@@ -724,7 +743,7 @@ function gabMesaConsejoEl(sec){
       fueraMes=!ag;
     }
     const tabData={sec,...base,rol};
-    return {pos,node:gabSillaMesaEl(sec.id,a,{pos,preside:esPreside,tablero:tabData,fueraMes})};
+    return {pos,node:gabSillaMesaEl(sec.id,a,{pos,preside:esPreside,tablero:tabData,fueraMes,fijo:Boolean(mes)})};
   }).sort((x,y)=>(ordenPos[x.pos]??9)-(ordenPos[y.pos]??9)).map(x=>x.node);
 
   const blk=el("div",{class:"gab-mesa-block"});
