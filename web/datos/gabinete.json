@@ -1309,6 +1309,184 @@
             }
           },
           {
+            "id": "conf-boda-lerma",
+            "alias": [
+              "tema-1722-01-boda-lerma"
+            ],
+            "fecha": "20 ene. 1722",
+            "titulo": "Boda en Lerma",
+            "decision_corta": "Boda sin condiciones, según el ceremonial español",
+            "decision_fecha_iso": "1722-01-20",
+            "detalle": "Luis, príncipe de Asturias, se casa con Luisa Isabel de Orleans; Saint-Simon, embajador extraordinario, está en la corte de Madrid.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-01-14",
+              "membrete": "Madrid, 14 de enero de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: Mademoiselle de Montpensier cruzó el Bidasoa el día 9 y viaja ya hacia Lerma, donde el Rey Católico ha llevado a la corte para recibirla. La boda con el príncipe de Asturias, de catorce años, está prevista para el día 20. La novia tiene doce.",
+                  "Aquí todo se mide por el ceremonial. Quién se sienta, quién se cubre delante del Rey, quién firma primero. El señor duque de Saint-Simon, embajador extraordinario de Vuestra Alteza, discute cada asiento y espera volver con honores españoles para su casa.",
+                  "Hace tres años Madrid conspiraba contra Vuestra Alteza y nuestros ejércitos cruzaban la frontera. Una hija de Vuestra Alteza en el lecho del heredero de España es la mejor garantía que puede tener la Regencia. Falta decidir si se casa sin más o si se aprovecha la ocasión para pedir algo a cambio antes del día 20."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "La casa de Orleans",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe II de Orleans",
+                      "id": "p03"
+                    },
+                    {
+                      "nombre": "Luisa Isabel de Orleans",
+                      "id": "p84"
+                    }
+                  ],
+                  "quiere": "Una hija reina de España y la paz con Felipe V.",
+                  "teme": "Que una exigencia de última hora estropee la boda.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Madrid",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe V",
+                      "id": "p40"
+                    }
+                  ],
+                  "quiere": "Una boda a la española y el apoyo de Francia en Italia para los hijos de la reina.",
+                  "teme": "Que París ponga condiciones como si Madrid fuera el que pide.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "La embajada",
+                  "miembros": [
+                    {
+                      "nombre": "Saint-Simon",
+                      "id": "p22"
+                    }
+                  ],
+                  "quiere": "Un ceremonial que honre a Francia y a su propia casa.",
+                  "teme": "Volver sin honores después de tanto gasto.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Que la boda se lea en Londres como paz en el sur y no como un bloque borbónico.",
+                  "teme": "Que la embajada prometa en Lerma lo que se negocia en Cambrai.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Se casa sin condiciones?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Casar sin condiciones, a la española",
+                  "resumen": "La boda se celebra el día 20 con todo el ceremonial de Madrid.",
+                  "quien": "El Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "La boda se celebra en Lerma el 20 de enero de 1722.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Felipe V queda satisfecho y la reconciliación se da por cerrada.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Saint-Simon vuelve con honores españoles para su casa.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "b",
+                  "opcion": "Pedir algo a cambio antes de la boda",
+                  "resumen": "Apoyo de Madrid en el Congreso de Cambrai, o que deje de reclamar Gibraltar a Londres.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Felipe V se ofende: la boda era el precio, no la ocasión de otro.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La ceremonia se retrasa días mientras van y vienen los correos.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Londres agradece el gesto.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Aplazar la vida en común",
+                  "resumen": "Se casan el 20, pero los esposos no viven juntos hasta que la novia sea mayor.",
+                  "quien": "Los prudentes",
+                  "consecuencias": [
+                    {
+                      "texto": "Madrid lo acepta por la edad de la novia.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La princesa queda en un limbo: casada y sin casa propia.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Exigir una casa francesa para la princesa",
+                  "resumen": "Que conserve damas y servidores franceses en Madrid.",
+                  "quien": "Las damas de la comitiva",
+                  "consecuencias": [
+                    {
+                      "texto": "Madrid se niega: la princesa de Asturias ha de ser española en todo.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La novia llega a su boda con la corte ya en contra.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre su embajada extraordinaria y la boda de Lerma (enero de 1722)",
+                "resumen": "Saint-Simon cuenta con todo detalle el ceremonial de la boda, los asientos y las reverencias, y los honores que obtuvo para su casa.",
+                "sesgo": "Engrandece su papel en la embajada y escribe décadas después.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "El 20 de enero de 1722 Luis, príncipe de Asturias, se casa en Lerma con Luisa Isabel de Orleans.",
+              "consecuencias": [
+                {
+                  "texto": "Felipe V abdica en su hijo en enero de 1724: Luisa Isabel es reina de España.",
+                  "fecha_iso": "1724-01-15"
+                },
+                {
+                  "texto": "Luis I muere de viruelas en agosto de 1724, a los diecisiete años.",
+                  "fecha_iso": "1724-08-31"
+                },
+                {
+                  "texto": "En 1725, devuelta la Infanta a Madrid, Luisa Isabel vuelve viuda a Francia.",
+                  "fecha_iso": "1725-03-15"
+                }
+              ]
+            }
+          },
+          {
             "id": "conf-precedencia-cardenales",
             "fecha": "Feb. 1722",
             "titulo": "Querella de precedencia",
@@ -2710,52 +2888,7 @@
                 "ref": "conf-intercambio-princesas"
               },
               {
-                "id": "tema-1722-01-boda-lerma",
-                "tema": "Boda en Lerma",
-                "detalle": "Luis, príncipe de Asturias, se casa con Luisa Isabel de Orleans; Saint-Simon, embajador extraordinario, está en la corte de Madrid.",
-                "conf": "confirmado",
-                "fecha": "20 ene. 1722",
-                "fecha_iso": "1722-01-20",
-                "expediente": {
-                  "fecha_iso": "1722-01-20",
-                  "conf": "probable",
-                  "situacion": "En Lerma, donde está la corte de Felipe V, se celebra la boda de Luis, príncipe de Asturias, de catorce años, con Luisa Isabel de Orleans. Tres años después de la conspiración de Cellamare (1718), en la que Madrid conspiró contra el Regente, y de la guerra que siguió, la hija de Orleans será reina de España.",
-                  "en_la_corte": "Saint-Simon, embajador extraordinario, escribe a París sobre cada reverencia y cada asiento. Se dice que vuelve con honores españoles para su casa.",
-                  "en_el_despacho": "La boda vale como garantía: mientras la hija del Regente esté en Madrid, Felipe V tiene menos razones para discutir la Regencia o la sucesión francesa. Dubois cuida que Londres lo lea como paz en el sur y no como un bloque borbónico.",
-                  "posturas": [
-                    {
-                      "quien": "Felipe II de Orleans",
-                      "id": "p03",
-                      "postura": "Padre de la novia; asegura su posición ante Madrid",
-                      "conf": "confirmado"
-                    },
-                    {
-                      "quien": "Felipe V",
-                      "id": "p40",
-                      "postura": "Acepta a la hija de quien combatió en 1719",
-                      "conf": "confirmado"
-                    },
-                    {
-                      "quien": "Saint-Simon",
-                      "id": "p22",
-                      "postura": "Embajador extraordinario; testigo de la ceremonia",
-                      "conf": "probable"
-                    },
-                    {
-                      "quien": "Luisa Isabel de Orleans",
-                      "id": "p84",
-                      "postura": "Novia de doce años, lejos de su familia",
-                      "conf": "confirmado"
-                    }
-                  ],
-                  "proximo_paso": "Que Saint-Simon cierre su embajada y la novia se adapte a la etiqueta española.",
-                  "hitos": [
-                    {
-                      "fecha_iso": "1722-01-20",
-                      "texto": "Boda del príncipe de Asturias con Luisa Isabel de Orleans en Lerma."
-                    }
-                  ]
-                }
+                "ref": "conf-boda-lerma"
               },
               {
                 "ref": "tema-exteriores",
