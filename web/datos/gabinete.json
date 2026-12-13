@@ -1097,19 +1097,23 @@
               "consecuencias": [
                 {
                   "texto": "El Parlamento recupera las amonestaciones y las usará contra el Regente hasta el lit de justice de agosto de 1718.",
-                  "fecha_iso": "1715-09-15"
+                  "fecha_iso": "1715-09-15",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "La polisinodia se suprime el 24 de septiembre de 1718 (salvo Marina) y vuelven los secretarios de Estado.",
-                  "fecha_iso": "1718-09-24"
+                  "fecha_iso": "1718-09-24",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Sin Consejo de Arriba, el gobierno real pasa al despacho del Regente con Dubois.",
-                  "fecha_iso": "1722-02-01"
+                  "fecha_iso": "1722-02-01",
+                  "conf": "probable"
                 },
                 {
                   "texto": "Con la mayoría del Rey, el 16 de febrero de 1723, se restablece el Consejo de Estado.",
-                  "fecha_iso": "1723-02-16"
+                  "fecha_iso": "1723-02-16",
+                  "conf": "confirmado"
                 }
               ],
               "pieza": {
@@ -1118,7 +1122,14 @@
                 "sesgo": "Es un testigo interesado: se atribuye la paternidad de la Polysynodie y escribe décadas después, con resentimiento hacia los ministros de toga.",
                 "conf": "probable",
                 "verificar_literal": true
-              }
+              },
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+                "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (1970)",
+                "Jean-Christian Petitfils, Le Régent (1986)",
+                "Déclaration du roi du 15 septembre 1715 (Isambert, Recueil général des anciennes lois françaises, t. XXI)"
+              ]
             }
           },
           {
@@ -1295,16 +1306,25 @@
               "consecuencias": [
                 {
                   "texto": "Boda del príncipe de Asturias con Luisa Isabel de Orleans en Lerma.",
-                  "fecha_iso": "1722-01-20"
+                  "fecha_iso": "1722-01-20",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "La Infanta entra en París y se instala en el Louvre.",
-                  "fecha_iso": "1722-03-02"
+                  "fecha_iso": "1722-03-02",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "En 1725 Monsieur le Duc devuelve la Infanta a España para casar al Rey con una princesa en edad de dar herederos: María Leszczyńska.",
-                  "fecha_iso": "1725-04-05"
+                  "fecha_iso": "1725-04-05",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                "Jean-Christian Petitfils, Le Régent (1986)",
+                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
               ]
             }
           },
@@ -1473,15 +1493,28 @@
               "consecuencias": [
                 {
                   "texto": "Felipe V abdica en su hijo en enero de 1724: Luisa Isabel es reina de España.",
-                  "fecha_iso": "1724-01-15"
+                  "fecha_iso": "1724-01-15",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Luis I muere de viruelas en agosto de 1724, a los diecisiete años.",
-                  "fecha_iso": "1724-08-31"
+                  "fecha_iso": "1724-08-31",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "En 1725, devuelta la Infanta a Madrid, Luisa Isabel vuelve viuda a Francia.",
-                  "fecha_iso": "1725-03-15"
+                  "fecha_iso": "1725-03-15",
+                  "conf": "confirmado"
+                }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                "Henry Kamen, Philip V of Spain (2001)",
+                {
+                  "titulo": "Wikipedia, «1724» (abdicación y muerte de Luis I)",
+                  "url": "https://en.wikipedia.org/wiki/1724",
+                  "fecha_iso": "1724-01-15"
                 }
               ]
             }
@@ -1695,20 +1728,30 @@
               "consecuencias": [
                 {
                   "texto": "El consejo queda sin sus críticos: lo que llega a la mesa ya no encuentra oposición.",
-                  "fecha_iso": "1722-02-22"
+                  "fecha_iso": "1722-02-22",
+                  "conf": "probable"
                 },
                 {
                   "texto": "El canciller d'Aguesseau es desterrado seis días después.",
-                  "fecha_iso": "1722-02-28"
+                  "fecha_iso": "1722-02-28",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Noailles es desterrado a sus tierras en mayo.",
-                  "fecha_iso": "1722-05-15"
+                  "fecha_iso": "1722-05-15",
+                  "conf": "probable"
                 },
                 {
                   "texto": "Sin rivales en la mesa, Dubois es nombrado primer ministro en agosto.",
-                  "fecha_iso": "1722-08-22"
+                  "fecha_iso": "1722-08-22",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Guy Chaussinand-Nogaret, Le cardinal Dubois (2000)",
+                "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+                "Mathieu Marais, Journal et mémoires sur la Régence et le règne de Louis XV (ed. Lescure, 1863–1868)"
               ]
             }
           },
@@ -1866,16 +1909,25 @@
               "consecuencias": [
                 {
                   "texto": "El Sello queda en manos dóciles: lo que decide el despacho se oficializa sin fricción.",
-                  "fecha_iso": "1722-02-28"
+                  "fecha_iso": "1722-02-28",
+                  "conf": "probable"
                 },
                 {
                   "texto": "La casa Fleuriau asciende: el padre guarda los sellos y el hijo lleva la Marina.",
-                  "fecha_iso": "1722-02-28"
+                  "fecha_iso": "1722-02-28",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "D'Aguesseau vuelve en 1727, pero los sellos pasan a Chauvelin; no los recupera hasta 1737.",
-                  "fecha_iso": "1727-08-15"
+                  "fecha_iso": "1727-08-15",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Mathieu Marais, Journal et mémoires sur la Régence et le règne de Louis XV (ed. Lescure, 1863–1868)",
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (1970)",
+                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
               ]
             }
           },
@@ -2173,12 +2225,21 @@
               "consecuencias": [
                 {
                   "texto": "Fleury se marcha y vuelve: su ascendiente sobre el Rey queda probado.",
-                  "fecha_iso": "1722-08-14"
+                  "fecha_iso": "1722-08-14",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Sin Villeroy, Dubois es nombrado primer ministro días después.",
-                  "fecha_iso": "1722-08-22"
+                  "fecha_iso": "1722-08-22",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Mathieu Marais, Journal et mémoires sur la Régence et le règne de Louis XV (ed. Lescure, 1863–1868)",
+                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                "Michel Antoine, Louis XV (1989)",
+                "Jean-Christian Petitfils, Le Régent (1986)"
               ]
             }
           },
@@ -2440,12 +2501,20 @@
               "consecuencias": [
                 {
                   "texto": "Fleury se vuelve intocable a ojos del Rey.",
-                  "fecha_iso": "1722-08-20"
+                  "fecha_iso": "1722-08-20",
+                  "conf": "probable"
                 },
                 {
                   "texto": "Es la base de su poder futuro: en 1726 gobernará Francia sin título de primer ministro.",
-                  "fecha_iso": "1726-06-11"
+                  "fecha_iso": "1726-06-11",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Mathieu Marais, Journal et mémoires sur la Régence et le règne de Louis XV (ed. Lescure, 1863–1868)",
+                "Michel Antoine, Louis XV (1989)",
+                "Peter R. Campbell, Power and Politics in Old Regime France, 1720–1745 (1996)"
               ]
             }
           },
@@ -2606,12 +2675,20 @@
               "consecuencias": [
                 {
                   "texto": "Dubois recibe el capelo en julio de 1721.",
-                  "fecha_iso": "1721-07-16"
+                  "fecha_iso": "1721-07-16",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "La querella sigue latente: en 1722 divide los nombramientos del Consejo de Conciencia.",
-                  "fecha_iso": "1722-01-01"
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable"
                 }
+              ],
+              "fuentes": [
+                "Clemente XI, bula Unigenitus Dei Filius (8-IX-1713)",
+                "Mathieu Marais, Journal et mémoires sur la Régence et le règne de Louis XV (ed. Lescure, 1863–1868)",
+                "Catherine Maire, De la cause de Dieu à la cause de la Nation (1998)",
+                "Jean-Christian Petitfils, Le Régent (1986)"
               ]
             }
           }
@@ -2899,7 +2976,7 @@
                   "membrete": "París, palacio de las Tullerías, 5 de enero de 1722",
                   "carta": {
                     "destinatario": "Monseñor:",
-                    "conf": "probable",
+                    "conf": "licencia",
                     "parrafos": [
                       "En cuatro días las princesas cruzan el Bidasoa y en quince la hija de Vuestra Alteza Real será princesa de Asturias. Madrid lo celebra como el fin de la guerra de 1719; Londres lo mira como el principio de algo que no le gusta.",
                       "El tratado de junio pasado nos ata a los dos reinos a la vez. Felipe V lo firmó creyendo que Gibraltar vendría detrás: tiene en la mano la carta del rey Jorge que promete llevar la restitución al Parlamento. Lord Townshend me hace saber, por el señor Schaub, que ningún ministro inglés sobreviviría a ese debate.",
@@ -2978,7 +3055,7 @@
                         },
                         {
                           "texto": "Gibraltar queda en el aire: Londres no lo lleva al Parlamento y Madrid acumula agravios.",
-                          "conf": "probable"
+                          "conf": "confirmado"
                         },
                         {
                           "texto": "El congreso de Cambrai tarda en abrirse y se pierde en ceremonial.",
@@ -3054,20 +3131,34 @@
                   "consecuencias": [
                     {
                       "texto": "El congreso de Cambrai solo se abre de verdad en enero de 1724 y no arregla nada.",
-                      "fecha_iso": "1724-01-26"
+                      "fecha_iso": "1724-01-26",
+                      "conf": "probable"
                     },
                     {
                       "texto": "En marzo de 1725 Francia devuelve a la infanta Mariana Victoria a España.",
-                      "fecha_iso": "1725-03-01"
+                      "fecha_iso": "1725-03-01",
+                      "conf": "confirmado"
                     },
                     {
                       "texto": "España firma con el Emperador los tratados de Viena (primavera de 1725).",
-                      "fecha_iso": "1725-04-30"
+                      "fecha_iso": "1725-04-30",
+                      "conf": "confirmado"
                     },
                     {
                       "texto": "Francia responde con la alianza de Hannover, junto a Inglaterra y Prusia (septiembre de 1725).",
-                      "fecha_iso": "1725-09-03"
+                      "fecha_iso": "1725-09-03",
+                      "conf": "confirmado"
                     }
+                  ],
+                  "fuentes": [
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (2000)",
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    {
+                      "titulo": "Carta de Jorge I a Felipe V sobre Gibraltar, 1-VI-1721 (British History Online)",
+                      "url": "https://prod.british-history.ac.uk/node/30863"
+                    },
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Derek McKay y H. M. Scott, The Rise of the Great Powers 1648–1815 (1983)"
                   ]
                 },
                 "decision_corta": "Doble juego: Londres y Madrid a la vez",
@@ -3082,7 +3173,7 @@
                   "membrete": "París, Control General de las Finanzas, 8 de enero de 1722",
                   "carta": {
                     "destinatario": "Monseñor:",
-                    "conf": "probable",
+                    "conf": "licencia",
                     "parrafos": [
                       "Hace un año que el señor Law salió del reino y todavía pagamos su Sistema. Los comisarios del Visa han recibido las declaraciones de medio París: billetes de banco, acciones de la Compañía, rentas convertidas, contratos de toda especie. Los señores Pâris las cotejan una a una y proponen reducirlas según su origen.",
                       "El principio es justo y la cuenta es dura. El que recibió papel en pago de una deuda vieja conserva casi todo; el que compró en la calle Quincampoix pierde mucho. Pero entre los que más pierden, o deberían perder, hay grandes nombres de la corte, y entre los que reclaman hay medio Parlamento y todas las rentas del Hôtel de Ville.",
@@ -3225,14 +3316,28 @@
                   "consecuencias": [
                     {
                       "texto": "Dodun, interventor general en lugar de La Houssaye (abril de 1722).",
-                      "fecha_iso": "1722-04-21"
+                      "fecha_iso": "1722-04-21",
+                      "conf": "confirmado"
                     },
                     {
                       "texto": "Una tasa extraordinaria grava a los enriquecidos del Sistema (otoño de 1722).",
-                      "fecha_iso": "1722-09-15"
+                      "fecha_iso": "1722-09-15",
+                      "conf": "probable"
                     },
                     {
                       "texto": "La Compañía de las Indias se rehace como compañía de comercio, sin banco (1723).",
+                      "fecha_iso": "1723-03-23",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires sur la Régence et le règne de Louis XV (ed. Lescure, 1863–1868)",
+                    "Edgar Faure, La banqueroute de Law (1977)",
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Antoin E. Murphy, John Law. Economic Theorist and Policy-Maker (1997)",
+                    {
+                      "titulo": "Wikipedia, «French Indies Company» (reorganización de marzo de 1723)",
+                      "url": "https://en.wikipedia.org/wiki/French_Indies_Company",
                       "fecha_iso": "1723-03-23"
                     }
                   ]
@@ -4913,12 +5018,19 @@
               "consecuencias": [
                 {
                   "texto": "Se suprime la polisinodia el 24 de septiembre de 1718; Dubois pasa a ser secretario de Estado de Exteriores.",
-                  "fecha_iso": "1718-09-24"
+                  "fecha_iso": "1718-09-24",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Guerra contra España (1719–1720), hasta la adhesión de Felipe V a la alianza.",
-                  "fecha_iso": "1720-02-17"
+                  "fecha_iso": "1720-02-17",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+                "Guy Chaussinand-Nogaret, Le cardinal Dubois (2000)"
               ]
             }
           },
@@ -5081,8 +5193,15 @@
               "consecuencias": [
                 {
                   "texto": "La duquesa de Maine sigue conspirando con Madrid: la conspiración de Cellamare se descubre en diciembre de 1718 y los Maine son arrestados.",
-                  "fecha_iso": "1718-12-29"
+                  "fecha_iso": "1718-12-29",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+                "Jean-Christian Petitfils, Le Régent (1986)",
+                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
               ]
             }
           },
@@ -5257,12 +5376,20 @@
               "consecuencias": [
                 {
                   "texto": "Guerra contra España (1719–1720).",
-                  "fecha_iso": "1719-01-09"
+                  "fecha_iso": "1719-01-09",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Felipe V despide a Alberoni.",
-                  "fecha_iso": "1719-12-05"
+                  "fecha_iso": "1719-12-05",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+                "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                "Jean-Christian Petitfils, Le Régent (1986)"
               ]
             }
           },
@@ -5408,12 +5535,20 @@
               "consecuencias": [
                 {
                   "texto": "Law sale de París.",
-                  "fecha_iso": "1720-12-14"
+                  "fecha_iso": "1720-12-14",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Se ordena el visa de los papeles del Sistema.",
-                  "fecha_iso": "1721-01-26"
+                  "fecha_iso": "1721-01-26",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Mathieu Marais, Journal et mémoires sur la Régence et le règne de Louis XV (ed. Lescure, 1863–1868)",
+                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                "Edgar Faure, La banqueroute de Law (1977)",
+                "Jean-Christian Petitfils, Le Régent (1986)"
               ]
             }
           },
@@ -5555,8 +5690,14 @@
               "consecuencias": [
                 {
                   "texto": "La infanta Mariana Victoria llega a París y se instala en el Louvre.",
-                  "fecha_iso": "1722-03-02"
+                  "fecha_iso": "1722-03-02",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)"
               ]
             }
           },
@@ -5730,12 +5871,19 @@
               "consecuencias": [
                 {
                   "texto": "Villeroy es arrestado el 13 de agosto de 1722 y deja otra silla vacía.",
-                  "fecha_iso": "1722-08-13"
+                  "fecha_iso": "1722-08-13",
+                  "conf": "confirmado"
                 },
                 {
                   "texto": "Dubois es nombrado primer ministro el 22 de agosto de 1722.",
-                  "fecha_iso": "1722-08-22"
+                  "fecha_iso": "1722-08-22",
+                  "conf": "confirmado"
                 }
+              ],
+              "fuentes": [
+                "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (2011)",
+                "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (1970)"
               ]
             }
           }
