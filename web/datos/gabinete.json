@@ -2260,7 +2260,7 @@
             "expediente": {
               "fecha_iso": "1721-03-27",
               "situacion": "Tras la guerra contra España (1719–1720), Francia sostiene a la vez la alianza con Inglaterra y la reconciliación con Madrid: tratado de 1721 y doble compromiso matrimonial. Luis de Asturias se casa con Mademoiselle de Montpensier, hija del Regente, en enero de 1722, y la Infanta Mariana Victoria llega a París el 2 de marzo para ser criada como futura reina. Queda pendiente el Congreso de Cambrai, que debe arreglar las disputas de España con el Emperador.",
-              "en_la_corte": "La corte festeja a la pequeña Infanta, de cuatro años, y se pregunta cuándo dará el Rey un heredero con una prometida tan niña.",
+              "en_la_corte": "La corte festeja a la pequeña Infanta, de tres años, y se pregunta cuándo dará el Rey un heredero con una prometida tan niña.",
               "en_el_despacho": "Dubois sostiene el equilibrio: Londres garantiza la sucesión de Orleans si el Rey muriera; Madrid, la paz en el sur. No puede perder ninguna de las dos.",
               "posturas": [
                 {
@@ -2524,20 +2524,183 @@
                 "detalle": "En la isla de los Faisanes, sobre el Bidasoa, Mademoiselle de Montpensier pasa a España y la Infanta Mariana Victoria a Francia.",
                 "conf": "confirmado",
                 "fecha": "9 ene. 1722",
-                "fecha_iso": "1722-01-09"
+                "fecha_iso": "1722-01-09",
+                "expediente": {
+                  "fecha_iso": "1722-01-09",
+                  "conf": "probable",
+                  "situacion": "En la isla de los Faisanes, en mitad del Bidasoa, las dos cortes se cambian las novias en un pabellón levantado sobre la frontera. Mademoiselle de Montpensier, hija del Regente, de doce años, pasa a manos españolas para casarse con el príncipe de Asturias. La Infanta Mariana Victoria, de tres años, pasa a manos francesas como prometida de Luis XV. Es la pieza visible de la reconciliación sellada en 1721 tras la guerra de 1719–1720.",
+                  "en_la_corte": "En París se cuentan los años: un rey de doce y una prometida de tres no darán un delfín antes de una década. Los enemigos del Regente murmuran que eso le conviene, porque él es el heredero si el Rey muere sin hijos.",
+                  "en_el_despacho": "Cada detalle del ceremonial es un asunto de rango: quién entrega primero, quién pisa la raya de la frontera, qué séquito acompaña a cada princesa. Un tropiezo aquí sería un agravio entre las dos ramas de la Casa de Borbón.",
+                  "posturas": [
+                    {
+                      "quien": "Felipe II de Orleans",
+                      "id": "p03",
+                      "postura": "Casa a su hija con el heredero de España y se gana a Madrid",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "quien": "Felipe V",
+                      "id": "p40",
+                      "postura": "Recupera el trato con Francia y pone a su hija en el trono francés",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "quien": "Dubois",
+                      "id": "p07",
+                      "postura": "Negoció las bodas; las quiere compatibles con la alianza inglesa",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "quien": "Príncipe de Rohan",
+                      "id": "p54",
+                      "postura": "Encargado de recibir a la Infanta por parte francesa",
+                      "conf": "probable"
+                    }
+                  ],
+                  "proximo_paso": "Llevar a la Infanta a París por etapas y preparar su casa: gobernanta, damas y aposentos.",
+                  "hitos": [
+                    {
+                      "fecha_iso": "1722-01-09",
+                      "texto": "Intercambio de las princesas en la isla de los Faisanes."
+                    }
+                  ]
+                }
               },
               {
                 "tema": "Boda en Lerma",
                 "detalle": "Luis, príncipe de Asturias, se casa con Luisa Isabel de Orleans; Saint-Simon, embajador extraordinario, está en la corte de Madrid.",
                 "conf": "confirmado",
                 "fecha": "20 ene. 1722",
-                "fecha_iso": "1722-01-20"
+                "fecha_iso": "1722-01-20",
+                "expediente": {
+                  "fecha_iso": "1722-01-20",
+                  "conf": "probable",
+                  "situacion": "En Lerma, donde está la corte de Felipe V, se celebra la boda de Luis, príncipe de Asturias, de catorce años, con Luisa Isabel de Orleans. Tres años después de la conspiración de Cellamare (1718), en la que Madrid conspiró contra el Regente, y de la guerra que siguió, la hija de Orleans será reina de España.",
+                  "en_la_corte": "Saint-Simon, embajador extraordinario, escribe a París sobre cada reverencia y cada asiento. Se dice que vuelve con honores españoles para su casa.",
+                  "en_el_despacho": "La boda vale como garantía: mientras la hija del Regente esté en Madrid, Felipe V tiene menos razones para discutir la Regencia o la sucesión francesa. Dubois cuida que Londres lo lea como paz en el sur y no como un bloque borbónico.",
+                  "posturas": [
+                    {
+                      "quien": "Felipe II de Orleans",
+                      "id": "p03",
+                      "postura": "Padre de la novia; asegura su posición ante Madrid",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "quien": "Felipe V",
+                      "id": "p40",
+                      "postura": "Acepta a la hija de quien combatió en 1719",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "quien": "Saint-Simon",
+                      "id": "p22",
+                      "postura": "Embajador extraordinario; testigo de la ceremonia",
+                      "conf": "probable"
+                    },
+                    {
+                      "quien": "Luisa Isabel de Orleans",
+                      "id": "p84",
+                      "postura": "Novia de doce años, lejos de su familia",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "proximo_paso": "Que Saint-Simon cierre su embajada y la novia se adapte a la etiqueta española.",
+                  "hitos": [
+                    {
+                      "fecha_iso": "1722-01-20",
+                      "texto": "Boda del príncipe de Asturias con Luisa Isabel de Orleans en Lerma."
+                    }
+                  ]
+                }
               },
               {
-                "ref": "tema-exteriores"
+                "ref": "tema-exteriores",
+                "detalle": "Enero de 1722: la doble boda española en marcha, la alianza inglesa intacta y el Congreso de Cambrai todavía sin abrir.",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "Francia sostiene dos alianzas que se miran con recelo. Con España, el tratado de Madrid (marzo de 1721) y el compromiso de las dos bodas ponen fin a la guerra de 1719–1720. Con Inglaterra, la alianza de 1716–1717 sigue siendo el eje: Londres reconoce la Regencia y la sucesión de Orleans. En junio de 1721 los tres reinos firmaron un acuerdo común. Queda pendiente el Congreso de Cambrai, que debe arreglar las disputas entre España y el Emperador por los ducados italianos.",
+                  "en_la_corte": "La corte celebra la boda española; los viejos ministros de Luis XIV no entienden la amistad con Inglaterra.",
+                  "en_el_despacho": "Madrid pide Gibraltar y los ducados de Parma y Toscana para los hijos de Isabel de Farnesio. Londres no cederá Gibraltar y vigila el comercio de Indias. Dubois necesita a los dos y no puede dar a ninguno todo lo que pide.",
+                  "posturas": [
+                    {
+                      "quien": "Dubois",
+                      "id": "p07",
+                      "postura": "Alianza inglesa como eje; España, aliada pero vigilada"
+                    },
+                    {
+                      "quien": "Felipe V",
+                      "id": "p40",
+                      "postura": "Quiere Gibraltar y los ducados italianos para sus hijos"
+                    },
+                    {
+                      "quien": "Luke Schaub",
+                      "id": "p39",
+                      "postura": "Representa a Inglaterra en París; vigila Gibraltar y las Indias"
+                    },
+                    {
+                      "quien": "Torcy",
+                      "id": "p161",
+                      "postura": "Escuela de Luis XIV: desconfía de Londres"
+                    }
+                  ],
+                  "opciones": [
+                    "Mantener el doble juego Londres–Madrid y llegar a Cambrai como mediador.",
+                    "Inclinarse por España y la familia borbónica, a costa de Inglaterra.",
+                    "Inclinarse por Inglaterra y el Emperador, a costa de España."
+                  ],
+                  "proximo_paso": "Recibir a la Infanta en Francia y nombrar a los plenipotenciarios para Cambrai.",
+                  "hitos": [
+                    {
+                      "fecha_iso": "1722-01-09",
+                      "texto": "Intercambio de las princesas en el Bidasoa."
+                    },
+                    {
+                      "fecha_iso": "1722-01-20",
+                      "texto": "Boda del príncipe de Asturias en Lerma."
+                    }
+                  ]
+                }
               },
               {
-                "ref": "tema-finanzas"
+                "ref": "tema-finanzas",
+                "detalle": "Enero de 1722: el Visa revisa los papeles del Sistema y La Houssaye lleva el Control General.",
+                "expediente": {
+                  "fecha_iso": "1722-01-01",
+                  "conf": "probable",
+                  "situacion": "Un año después de la huida de Law (diciembre de 1720), el Estado liquida su Sistema. La comisión del Visa, creada en enero de 1721 y llevada por los hermanos Pâris, obliga a declarar billetes, acciones y contratos para reducirlos según su origen: se respeta más al que recibió papel por una deuda antigua que al que especuló. Le Peletier de La Houssaye dirige las finanzas como Interventor General desde diciembre de 1720.",
+                  "en_la_corte": "Unos se arruinaron con el papel y otros se hicieron de oro. Los nuevos ricos del Sistema son blanco de burlas y de envidia, y todos temen la revisión de su fortuna.",
+                  "en_el_despacho": "El Visa permite reducir la deuda del Estado castigando a los especuladores, pero cada recorte crea enemigos entre los acreedores, y entre ellos hay grandes de la corte.",
+                  "posturas": [
+                    {
+                      "quien": "Pâris-Duverney",
+                      "id": "p99",
+                      "postura": "Rigor contable: recortar la deuda título por título"
+                    },
+                    {
+                      "quien": "Antoine Pâris",
+                      "id": "p100",
+                      "postura": "Con sus hermanos al frente de la operación"
+                    },
+                    {
+                      "quien": "Dodun",
+                      "id": "p26",
+                      "postura": "Volver a la hacienda ordinaria de Luis XIV"
+                    },
+                    {
+                      "quien": "John Law",
+                      "id": "p103",
+                      "postura": "En el exilio; sus partidarios defienden el crédito"
+                    }
+                  ],
+                  "opciones": [
+                    "Reconocer todas las deudas y pagar con nuevos impuestos.",
+                    "Reducirlas por revisión (el Visa) y gravar a los enriquecidos.",
+                    "Una bancarrota parcial abierta."
+                  ],
+                  "proximo_paso": "Terminar la revisión del Visa y decidir quién llevará las finanzas ordinarias.",
+                  "hitos": []
+                }
               }
             ],
             "agentes": [
