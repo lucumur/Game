@@ -2894,90 +2894,351 @@
                 "ref": "tema-exteriores",
                 "detalle": "Enero de 1722: la doble boda española en marcha, la alianza inglesa intacta y el Congreso de Cambrai todavía sin abrir.",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
+                  "fecha_iso": "1722-01-05",
                   "conf": "probable",
-                  "situacion": "Francia sostiene dos alianzas que se miran con recelo. Con España, el tratado de Madrid (marzo de 1721) y el compromiso de las dos bodas ponen fin a la guerra de 1719–1720. Con Inglaterra, la alianza de 1716–1717 sigue siendo el eje: Londres reconoce la Regencia y la sucesión de Orleans. En junio de 1721 los tres reinos firmaron un acuerdo común. Queda pendiente el Congreso de Cambrai, que debe arreglar las disputas entre España y el Emperador por los ducados italianos.",
-                  "en_la_corte": "La corte celebra la boda española; los viejos ministros de Luis XIV no entienden la amistad con Inglaterra.",
-                  "en_el_despacho": "Madrid pide Gibraltar y los ducados de Parma y Toscana para los hijos de Isabel de Farnesio. Londres no cederá Gibraltar y vigila el comercio de Indias. Dubois necesita a los dos y no puede dar a ninguno todo lo que pide.",
-                  "posturas": [
+                  "membrete": "París, palacio de las Tullerías, 5 de enero de 1722",
+                  "carta": {
+                    "destinatario": "Monseñor:",
+                    "conf": "probable",
+                    "parrafos": [
+                      "En cuatro días las princesas cruzan el Bidasoa y en quince la hija de Vuestra Alteza Real será princesa de Asturias. Madrid lo celebra como el fin de la guerra de 1719; Londres lo mira como el principio de algo que no le gusta.",
+                      "El tratado de junio pasado nos ata a los dos reinos a la vez. Felipe V lo firmó creyendo que Gibraltar vendría detrás: tiene en la mano la carta del rey Jorge que promete llevar la restitución al Parlamento. Lord Townshend me hace saber, por el señor Schaub, que ningún ministro inglés sobreviviría a ese debate.",
+                      "Madrid quiere además Parma y Toscana para el infante don Carlos, y quiere que Francia lo exija en Cambrai antes de que el Emperador dé las investiduras. Viena da largas. Si apretamos a Viena, Londres se aparta; si no apretamos, Madrid nos acusará de haberle vendido una boda.",
+                      "Os recuerdo lo que está debajo de todo esto: la alianza inglesa garantiza la renuncia de Utrecht y, con ella, los derechos de Vuestra Alteza Real a la Corona si el Rey faltara. El rey de España no ha olvidado que es nieto de Luis XIV. Os ruego me digáis qué línea debo dar a nuestros plenipotenciarios antes de que partan para Cambrai."
+                    ],
+                    "firma": "El cardenal Dubois"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Dubois",
-                      "id": "p07",
-                      "postura": "Alianza inglesa como eje; España, aliada pero vigilada"
+                      "nombre": "El despacho de Exteriores",
+                      "miembros": [
+                        {
+                          "nombre": "Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Morville",
+                          "id": "p142"
+                        }
+                      ],
+                      "quiere": "Las dos alianzas a la vez: Londres como garantía de la sucesión, Madrid como familia reconciliada.",
+                      "teme": "Que Felipe V use la boda para reabrir sus derechos a la Corona de Francia.",
+                      "conf": "confirmado"
                     },
                     {
-                      "quien": "Felipe V",
-                      "id": "p40",
-                      "postura": "Quiere Gibraltar y los ducados italianos para sus hijos"
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Gibraltar, y Parma y Toscana para don Carlos, con Francia empujando en Cambrai.",
+                      "teme": "Que París haya comprado la paz con una boda y no dé nada más.",
+                      "conf": "confirmado"
                     },
                     {
-                      "quien": "Luke Schaub",
-                      "id": "p39",
-                      "postura": "Representa a Inglaterra en París; vigila Gibraltar y las Indias"
+                      "nombre": "Londres",
+                      "miembros": [
+                        {
+                          "nombre": "Luke Schaub",
+                          "id": "p39"
+                        }
+                      ],
+                      "quiere": "Gibraltar y Menorca intactos, el comercio de Indias vigilado y la Regencia como dique contra el Pretendiente.",
+                      "teme": "Una familia borbónica unida de los Pirineos al Rin.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Torcy",
-                      "id": "p161",
-                      "postura": "Escuela de Luis XIV: desconfía de Londres"
+                      "nombre": "Los viejos de Luis XIV",
+                      "miembros": [
+                        {
+                          "nombre": "Torcy",
+                          "id": "p161"
+                        }
+                      ],
+                      "quiere": "Volver a la unión de las dos coronas borbónicas y soltar a Inglaterra.",
+                      "teme": "Que Francia sea el brazo de la política inglesa en Europa.",
+                      "nota": "Tienen voz en el Consejo de Regencia, pero no despachan.",
+                      "conf": "probable"
                     }
                   ],
+                  "pregunta": "¿Qué línea se da a los plenipotenciarios de Cambrai?",
                   "opciones": [
-                    "Mantener el doble juego Londres–Madrid y llegar a Cambrai como mediador.",
-                    "Inclinarse por España y la familia borbónica, a costa de Inglaterra.",
-                    "Inclinarse por Inglaterra y el Emperador, a costa de España."
-                  ],
-                  "proximo_paso": "Recibir a la Infanta en Francia y nombrar a los plenipotenciarios para Cambrai.",
-                  "hitos": [
                     {
-                      "fecha_iso": "1722-01-09",
-                      "texto": "Intercambio de las princesas en el Bidasoa."
+                      "id": "a",
+                      "opcion": "Mantener el doble juego",
+                      "resumen": "Seguir con Londres y con Madrid, y presentarse en Cambrai como mediador.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "La alianza inglesa sigue intacta y con ella la garantía de la sucesión de Orleans.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Gibraltar queda en el aire: Londres no lo lleva al Parlamento y Madrid acumula agravios.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El congreso de Cambrai tarda en abrirse y se pierde en ceremonial.",
+                          "conf": "confirmado"
+                        }
+                      ]
                     },
                     {
-                      "fecha_iso": "1722-01-20",
-                      "texto": "Boda del príncipe de Asturias en Lerma."
+                      "id": "b",
+                      "opcion": "Inclinarse por España",
+                      "resumen": "Apoyar en serio Gibraltar y los ducados italianos, a costa de la amistad inglesa.",
+                      "quien": "Torcy y los viejos de la corte",
+                      "consecuencias": [
+                        {
+                          "texto": "Madrid se siente correspondido y la doble boda se vuelve alianza de familia.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Londres se enfría y deja de garantizar la renuncia de Utrecht.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Felipe V gana peso como heredero posible si el Rey falta.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Inclinarse por Inglaterra y el Emperador",
+                      "resumen": "Hacer de Cambrai un arreglo de Londres y Viena y frenar las demandas españolas.",
+                      "quien": "Los ingleses",
+                      "consecuencias": [
+                        {
+                          "texto": "La sucesión de Orleans queda más guardada que nunca.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Madrid se siente engañado a las pocas semanas de la boda.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "España busca un acuerdo directo con el Emperador a espaldas de Francia.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Aplazar Cambrai",
+                      "resumen": "No dar instrucciones firmes y dejar que las bodas trabajen solas unos meses.",
+                      "quien": "El despacho, si nadie decide",
+                      "consecuencias": [
+                        {
+                          "texto": "Se gana tiempo sin romper con nadie.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Londres y Madrid leen el silencio como debilidad y negocian por su cuenta.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Memorias, sobre Dubois y la alianza inglesa",
+                    "conf": "probable",
+                    "verificar_literal": true,
+                    "resumen": "Saint-Simon presenta a Dubois como un servidor de Inglaterra, atado a Londres por ambición y por dinero, que sacrifica la unión con España a su capelo y a su carrera.",
+                    "sesgo": "Fuente hostil: Saint-Simon detesta a Dubois y defiende la amistad con Madrid, donde estuvo de embajador. La pensión inglesa no está probada."
+                  },
+                  "decision": "Dubois sostiene el doble juego: casa a las princesas, conserva a Londres y deja Gibraltar y los ducados para Cambrai.",
+                  "consecuencias": [
+                    {
+                      "texto": "El congreso de Cambrai solo se abre de verdad en enero de 1724 y no arregla nada.",
+                      "fecha_iso": "1724-01-26"
+                    },
+                    {
+                      "texto": "En marzo de 1725 Francia devuelve a la infanta Mariana Victoria a España.",
+                      "fecha_iso": "1725-03-01"
+                    },
+                    {
+                      "texto": "España firma con el Emperador los tratados de Viena (primavera de 1725).",
+                      "fecha_iso": "1725-04-30"
+                    },
+                    {
+                      "texto": "Francia responde con la alianza de Hannover, junto a Inglaterra y Prusia (septiembre de 1725).",
+                      "fecha_iso": "1725-09-03"
                     }
                   ]
-                }
+                },
+                "decision_corta": "Doble juego: Londres y Madrid a la vez",
+                "decision_fecha_iso": "1722-01-31"
               },
               {
                 "ref": "tema-finanzas",
                 "detalle": "Enero de 1722: el Visa revisa los papeles del Sistema y La Houssaye lleva el Control General.",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
+                  "fecha_iso": "1722-01-08",
                   "conf": "probable",
-                  "situacion": "Un año después de la huida de Law (diciembre de 1720), el Estado liquida su Sistema. La comisión del Visa, creada en enero de 1721 y llevada por los hermanos Pâris, obliga a declarar billetes, acciones y contratos para reducirlos según su origen: se respeta más al que recibió papel por una deuda antigua que al que especuló. Le Peletier de La Houssaye dirige las finanzas como Interventor General desde diciembre de 1720.",
-                  "en_la_corte": "Unos se arruinaron con el papel y otros se hicieron de oro. Los nuevos ricos del Sistema son blanco de burlas y de envidia, y todos temen la revisión de su fortuna.",
-                  "en_el_despacho": "El Visa permite reducir la deuda del Estado castigando a los especuladores, pero cada recorte crea enemigos entre los acreedores, y entre ellos hay grandes de la corte.",
-                  "posturas": [
+                  "membrete": "París, Control General de las Finanzas, 8 de enero de 1722",
+                  "carta": {
+                    "destinatario": "Monseñor:",
+                    "conf": "probable",
+                    "parrafos": [
+                      "Hace un año que el señor Law salió del reino y todavía pagamos su Sistema. Los comisarios del Visa han recibido las declaraciones de medio París: billetes de banco, acciones de la Compañía, rentas convertidas, contratos de toda especie. Los señores Pâris las cotejan una a una y proponen reducirlas según su origen.",
+                      "El principio es justo y la cuenta es dura. El que recibió papel en pago de una deuda vieja conserva casi todo; el que compró en la calle Quincampoix pierde mucho. Pero entre los que más pierden, o deberían perder, hay grandes nombres de la corte, y entre los que reclaman hay medio Parlamento y todas las rentas del Hôtel de Ville.",
+                      "El Tesoro no puede pagar lo que se declaró. Puedo cargar más impuestos, reducir por revisión o declarar abiertamente que el Estado no pagará una parte; las tres cosas tienen su precio. Hay además quien os propone resucitar el crédito con una nueva caja, como si nada hubiera pasado.",
+                      "Os ruego me digáis hasta dónde debe llegar el Visa y si debe tocar a los que se enriquecieron con el papel, sea cual sea su rango."
+                    ],
+                    "firma": "Le Peletier de La Houssaye, interventor general"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Pâris-Duverney",
-                      "id": "p99",
-                      "postura": "Rigor contable: recortar la deuda título por título"
+                      "nombre": "Los hermanos Pâris",
+                      "miembros": [
+                        {
+                          "nombre": "Pâris-Duverney",
+                          "id": "p99"
+                        },
+                        {
+                          "nombre": "Antoine Pâris",
+                          "id": "p100"
+                        }
+                      ],
+                      "quiere": "Reducir la deuda título por título y gravar los beneficios del agio.",
+                      "teme": "Que las excepciones de la corte vacíen la revisión.",
+                      "conf": "confirmado"
                     },
                     {
-                      "quien": "Antoine Pâris",
-                      "id": "p100",
-                      "postura": "Con sus hermanos al frente de la operación"
+                      "nombre": "Los acreedores antiguos",
+                      "miembros": [],
+                      "quiere": "Que se respeten las rentas del Hôtel de Ville y las deudas anteriores al Sistema.",
+                      "teme": "Pagar ellos la locura de los especuladores.",
+                      "nota": "Rentistas de París, oficiales y buena parte del Parlamento.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Dodun",
-                      "id": "p26",
-                      "postura": "Volver a la hacienda ordinaria de Luis XIV"
+                      "nombre": "Los enriquecidos del Sistema",
+                      "miembros": [
+                        {
+                          "nombre": "Monsieur le Duc",
+                          "id": "p12"
+                        }
+                      ],
+                      "quiere": "Que el Visa no mire de dónde salieron sus fortunas.",
+                      "teme": "Una tasa sobre los beneficios y la revisión pública de sus cuentas.",
+                      "nota": "Grandes señores que realizaron a tiempo, banqueros y nuevos ricos.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "John Law",
-                      "id": "p103",
-                      "postura": "En el exilio; sus partidarios defienden el crédito"
+                      "nombre": "La hacienda ordinaria",
+                      "miembros": [
+                        {
+                          "nombre": "Dodun",
+                          "id": "p26"
+                        }
+                      ],
+                      "quiere": "Cerrar el Sistema cuanto antes y volver a los impuestos y a los arrendadores de siempre.",
+                      "teme": "Otro experimento de crédito.",
+                      "conf": "probable"
                     }
                   ],
+                  "pregunta": "¿Hasta dónde llega el Visa?",
                   "opciones": [
-                    "Reconocer todas las deudas y pagar con nuevos impuestos.",
-                    "Reducirlas por revisión (el Visa) y gravar a los enriquecidos.",
-                    "Una bancarrota parcial abierta."
+                    {
+                      "id": "a",
+                      "opcion": "Terminar el Visa y gravar a los enriquecidos",
+                      "resumen": "Reducir la deuda según su origen y poner una tasa a los grandes beneficios del agio.",
+                      "quien": "Los hermanos Pâris",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "La deuda declarada se rebaja de forma notable y el Tesoro respira.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Los rentistas pierden menos que los especuladores, pero todos pierden algo.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Los grandes de la corte presionan para quedar fuera de la tasa.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Reconocer todas las deudas",
+                      "resumen": "Pagar lo declarado con nuevos impuestos ordinarios.",
+                      "quien": "Los acreedores antiguos",
+                      "consecuencias": [
+                        {
+                          "texto": "El crédito del Rey queda limpio ante los acreedores.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Subir la talla y las ayudas en pleno año de coronación pendiente.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Bancarrota parcial abierta",
+                      "resumen": "Declarar que el Estado no pagará una parte de la deuda del Sistema.",
+                      "quien": "Nadie lo dice en voz alta",
+                      "consecuencias": [
+                        {
+                          "texto": "Se libra al Tesoro de golpe.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El Parlamento se levanta y el crédito del Rey tarda años en volver.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Resucitar el crédito",
+                      "resumen": "Rehacer la Compañía de las Indias como gran caja y volver a emitir papel.",
+                      "quien": "Los partidarios de Law",
+                      "consecuencias": [
+                        {
+                          "texto": "Se reaviva el comercio de la Compañía.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "París entero recuerda 1720 y la confianza no aparece.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
                   ],
-                  "proximo_paso": "Terminar la revisión del Visa y decidir quién llevará las finanzas ordinarias.",
-                  "hitos": []
-                }
+                  "pieza": {
+                    "fuente": "Mathieu Marais, Diario, sobre el Visa",
+                    "conf": "probable",
+                    "verificar_literal": true,
+                    "resumen": "Marais cuenta las colas de declarantes, el miedo de los que se enriquecieron con el papel y las historias de lacayos convertidos en millonarios que ahora esconden su fortuna.",
+                    "sesgo": "Abogado del Parlamento y enemigo de Law: simpatiza con los acreedores antiguos y se burla de los nuevos ricos."
+                  },
+                  "decision": "El Visa sigue hasta el final. En abril de 1722 Dodun sustituye a La Houssaye y el Control General vuelve a la hacienda ordinaria.",
+                  "consecuencias": [
+                    {
+                      "texto": "Dodun, interventor general en lugar de La Houssaye (abril de 1722).",
+                      "fecha_iso": "1722-04-21"
+                    },
+                    {
+                      "texto": "Una tasa extraordinaria grava a los enriquecidos del Sistema (otoño de 1722).",
+                      "fecha_iso": "1722-09-15"
+                    },
+                    {
+                      "texto": "La Compañía de las Indias se rehace como compañía de comercio, sin banco (1723).",
+                      "fecha_iso": "1723-03-23"
+                    }
+                  ]
+                },
+                "decision_corta": "El Visa sigue hasta el final",
+                "decision_fecha_iso": "1722-01-31"
               }
             ],
             "agentes": [
