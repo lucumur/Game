@@ -651,7 +651,8 @@ function gabTemaRefItem(sec,x){
     const c=(t.conflictos||[]).find(k=>k.id===x.ref);
     if(c)return {tipo:"conflicto",item:c};
     const m=(t.temas||[]).find(k=>k.id===x.ref);
-    if(m)return {tipo:"tema",item:m};
+    /* Un mes puede traer su propio detalle y expediente del tema, escritos a esa fecha. */
+    if(m)return {tipo:"tema",item:{...m,...(x.detalle?{detalle:x.detalle}:{}),...(x.expediente?{expediente:x.expediente}:{})}};
     return null;
   }
   return {tipo:"tema",item:x};
