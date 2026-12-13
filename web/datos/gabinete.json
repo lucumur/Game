@@ -2253,6 +2253,7 @@
         ],
         "temas": [
           {
+            "id": "tema-exteriores",
             "tema": "Exteriores",
             "detalle": "Alianza inglesa, preparación del Congreso de Cambrai y reconciliación con España por los matrimonios (la Infanta llega a París el 2/03/1722).",
             "conf": "establecido",
@@ -2302,6 +2303,7 @@
             }
           },
           {
+            "id": "tema-consagracion",
             "tema": "Consagración",
             "detalle": "Preparativos de Reims (25/10/1722): ceremonial, pares que oficiarán y gastos.",
             "conf": "establecido",
@@ -2347,6 +2349,7 @@
             }
           },
           {
+            "id": "tema-finanzas",
             "tema": "Finanzas tras Law",
             "detalle": "Liquidación del Visa, vuelta del Interventor General (Dodun, abril) y de los intendentes de finanzas.",
             "conf": "establecido",
@@ -2387,6 +2390,7 @@
             }
           },
           {
+            "id": "tema-religion",
             "tema": "Religión",
             "detalle": "Unigenitus y nombramientos episcopales del Consejo de Conciencia.",
             "conf": "establecido",
@@ -2427,6 +2431,7 @@
             }
           },
           {
+            "id": "tema-persona-rey",
             "tema": "La persona del Rey",
             "detalle": "Gobernador, preceptor y casa del Rey: el relevo de Villeroy por Charost.",
             "conf": "establecido",
@@ -2472,6 +2477,7 @@
             }
           },
           {
+            "id": "tema-provenza",
             "tema": "Provenza",
             "detalle": "Final de la peste de Marsella (1720–1722) y levantamiento de los cordones sanitarios.",
             "conf": "probable",
@@ -2507,7 +2513,698 @@
             }
           }
         ],
-        "nota_interna": "Licencia creativa: el trío Regente–Dubois–Rey como «pequeño consejo» es una construcción del juego a partir de hechos establecidos (el despacho Regente–Dubois y la asistencia del Rey a los consejos para instruirse). Las sesiones concretas no están documentadas."
+        "nota_interna": "Licencia creativa: el trío Regente–Dubois–Rey como «pequeño consejo» es una construcción del juego a partir de hechos establecidos (el despacho Regente–Dubois y la asistencia del Rey a los consejos para instruirse). Las sesiones concretas no están documentadas.",
+        "meses": [
+          {
+            "mes": "1722-01",
+            "resumen": "La corte sigue en París, en las Tullerías. El despacho vive de la doble boda española: intercambio de princesas en el Bidasoa y boda del príncipe de Asturias con la hija del Regente.",
+            "temas": [
+              {
+                "tema": "Intercambio de princesas",
+                "detalle": "En la isla de los Faisanes, sobre el Bidasoa, Mademoiselle de Montpensier pasa a España y la Infanta Mariana Victoria a Francia.",
+                "conf": "confirmado",
+                "fecha": "9 ene. 1722",
+                "fecha_iso": "1722-01-09"
+              },
+              {
+                "tema": "Boda en Lerma",
+                "detalle": "Luis, príncipe de Asturias, se casa con Luisa Isabel de Orleans; Saint-Simon, embajador extraordinario, está en la corte de Madrid.",
+                "conf": "confirmado",
+                "fecha": "20 ene. 1722",
+                "fecha_iso": "1722-01-20"
+              },
+              {
+                "ref": "tema-exteriores"
+              },
+              {
+                "ref": "tema-finanzas"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Padre de la novia",
+                "detalle": "Casa a su hija con el heredero de Felipe V y cierra la reconciliación con Madrid.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Secretario de Estado de Exteriores",
+                "detalle": "Cardenal desde julio de 1721; negoció los matrimonios y lleva la correspondencia con Madrid y Londres.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-canciller",
+                "papel": "Canciller y guardasellos",
+                "detalle": "Todavía tiene los sellos y su asiento en el Consejo de Regencia.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p22",
+                "nombre": "Saint-Simon",
+                "papel": "Embajador extraordinario en Madrid",
+                "conf": "probable"
+              },
+              {
+                "id": "p84",
+                "nombre": "Luisa Isabel de Orleans",
+                "papel": "Novia del príncipe de Asturias",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p02",
+                "nombre": "Mariana Victoria",
+                "papel": "Infanta prometida al Rey",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p40",
+                "nombre": "Felipe V",
+                "papel": "El otro lado de la doble alianza",
+                "conf": "confirmado"
+              }
+            ],
+            "conf": "confirmado"
+          },
+          {
+            "mes": "1722-02",
+            "resumen": "Dubois y el cardenal de Rohan entran en el Consejo de Regencia con precedencia de cardenales. Duques y mariscales se retiran; el Canciller, contrario a Dubois, sale desterrado y los sellos cambian de manos.",
+            "temas": [
+              {
+                "ref": "conf-precedencia-cardenales"
+              },
+              {
+                "ref": "conf-destierro-aguesseau"
+              },
+              {
+                "ref": "tema-finanzas"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Árbitro de la precedencia",
+                "detalle": "Sostiene a los cardenales y deja marchar a los que protestan.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Cardenal en el Consejo",
+                "detalle": "Entra en el Consejo de Regencia por encima de duques y mariscales: el paso previo al primer ministerio.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-canciller",
+                "papel": "El que se opone",
+                "detalle": "Rechaza sentarse bajo los cardenales; el 28 sale hacia Fresnes.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-guardasellos",
+                "papel": "Nuevo guardasellos",
+                "detalle": "Recibe los sellos el 28 de febrero, en la órbita de Dubois.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p32",
+                "nombre": "Cardenal de Rohan",
+                "papel": "Entra en el Consejo con Dubois",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p23",
+                "nombre": "Villars",
+                "papel": "Se retira del Consejo",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p24",
+                "nombre": "Duque de Noailles",
+                "papel": "Se retira del Consejo",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p21",
+                "nombre": "Duque d'Antin",
+                "papel": "Se retira del Consejo",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p12",
+                "nombre": "Monsieur le Duc",
+                "papel": "Se queda en el Consejo",
+                "conf": "probable"
+              }
+            ],
+            "conf": "confirmado"
+          },
+          {
+            "mes": "1722-03",
+            "resumen": "La Infanta llega a París el 2 de marzo y queda al cuidado de Madame de Ventadour. Armenonville estrena los sellos; d'Aguesseau, en Fresnes, ya no despacha.",
+            "temas": [
+              {
+                "tema": "Llegada de la Infanta",
+                "detalle": "Entrada de Mariana Victoria en París; se instala en el Louvre como futura reina.",
+                "conf": "confirmado",
+                "fecha": "2 mar. 1722",
+                "fecha_iso": "1722-03-02"
+              },
+              {
+                "ref": "tema-exteriores"
+              },
+              {
+                "ref": "tema-persona-rey"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Anfitrión de la Infanta",
+                "detalle": "Recibe a la prometida del Rey y la presenta a la corte.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Exteriores",
+                "detalle": "Vigila que la alianza inglesa no se resienta del acercamiento a Madrid.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-guardasellos",
+                "papel": "El que oficializa",
+                "detalle": "Primeros edictos sellados por él.",
+                "conf": "probable"
+              },
+              {
+                "id": "p02",
+                "nombre": "Mariana Victoria",
+                "papel": "Prometida del Rey, de tres años",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p11",
+                "nombre": "Madame de Ventadour",
+                "papel": "Gobernanta de la Infanta",
+                "conf": "probable"
+              }
+            ],
+            "conf": "probable"
+          },
+          {
+            "mes": "1722-04",
+            "resumen": "Cambio en las finanzas: Dodun entra como Interventor General el 21 de abril. La liquidación del Sistema de Law sigue en el Visa.",
+            "temas": [
+              {
+                "tema": "Dodun, Interventor General",
+                "detalle": "Sustituye a Le Peletier de La Houssaye al frente del Control General.",
+                "conf": "confirmado",
+                "fecha": "21 abr. 1722",
+                "fecha_iso": "1722-04-21"
+              },
+              {
+                "ref": "tema-finanzas"
+              },
+              {
+                "ref": "tema-provenza"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "El que firma",
+                "detalle": "Acepta el relevo en las finanzas que le propone el despacho.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Coordinador",
+                "detalle": "Coloca en las finanzas a un hombre que no le hace sombra.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-guardasellos",
+                "papel": "El que oficializa",
+                "detalle": "Sella las provisiones del nuevo Interventor.",
+                "conf": "probable"
+              },
+              {
+                "id": "p26",
+                "nombre": "Dodun",
+                "papel": "Nuevo Interventor General",
+                "conf": "confirmado"
+              }
+            ],
+            "conf": "probable"
+          },
+          {
+            "mes": "1722-05",
+            "resumen": "Se prepara el regreso de la corte a Versalles. En Provenza, la peste rebrota en Marsella y obliga a mantener los cordones.",
+            "temas": [
+              {
+                "tema": "Regreso a Versalles",
+                "detalle": "Obras y amueblamiento de los aposentos del Rey y de la Infanta antes del traslado de junio.",
+                "conf": "probable"
+              },
+              {
+                "ref": "tema-provenza"
+              },
+              {
+                "ref": "tema-finanzas"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "El que decide el traslado",
+                "detalle": "Acepta dejar París: el Rey crecerá en el palacio de su bisabuelo.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Coordinador",
+                "detalle": "Despacha con el Regente lo que llega de Provenza y de las cortes extranjeras.",
+                "conf": "probable"
+              },
+              {
+                "id": "p21",
+                "nombre": "Duque d'Antin",
+                "papel": "Director de los Edificios del Rey",
+                "conf": "probable"
+              },
+              {
+                "id": "p36",
+                "nombre": "Robert de Cotte",
+                "papel": "Primer arquitecto",
+                "conf": "probable"
+              },
+              {
+                "id": "p80",
+                "nombre": "Belsunce",
+                "papel": "Obispo de Marsella",
+                "conf": "probable"
+              }
+            ],
+            "conf": "probable"
+          },
+          {
+            "mes": "1722-06",
+            "resumen": "La corte vuelve a Versalles el 15 de junio. Empiezan los preparativos de la consagración y se tensa el trato entre el gobernador del Rey y Dubois.",
+            "temas": [
+              {
+                "tema": "Regreso a Versalles",
+                "detalle": "Luis XV y la corte se instalan en el palacio tras siete años de Regencia en París.",
+                "conf": "confirmado",
+                "fecha": "15 jun. 1722",
+                "fecha_iso": "1722-06-15"
+              },
+              {
+                "ref": "tema-consagracion"
+              },
+              {
+                "ref": "tema-persona-rey"
+              },
+              {
+                "ref": "tema-exteriores"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Tutor político",
+                "detalle": "Despacha los asuntos de Estado y se los explica al Rey con deferencia de súbdito.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Coordinador delegado",
+                "detalle": "Filtra los despachos y prepara cada decisión antes de que llegue al Regente.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-guardasellos",
+                "papel": "El que oficializa",
+                "detalle": "Sella edictos, declaraciones y cartas patentes.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p09",
+                "nombre": "Villeroy",
+                "papel": "Gobernador del Rey",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p08",
+                "nombre": "Fleury",
+                "papel": "Preceptor del Rey",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p12",
+                "nombre": "Monsieur le Duc",
+                "papel": "Superintendente de la educación del Rey",
+                "conf": "confirmado"
+              }
+            ],
+            "conf": "confirmado"
+          },
+          {
+            "mes": "1722-07",
+            "resumen": "Versalles se acostumbra de nuevo a la corte. Villeroy vigila cada audiencia del Rey con Dubois; el cardenal prepara su título de primer ministro.",
+            "temas": [
+              {
+                "ref": "tema-persona-rey"
+              },
+              {
+                "ref": "tema-consagracion"
+              },
+              {
+                "ref": "tema-exteriores"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Tutor político",
+                "detalle": "Deja crecer la tensión entre el gobernador y el cardenal.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Aspirante al título",
+                "detalle": "Busca el rango de primer ministro antes de la mayoría del Rey.",
+                "conf": "probable"
+              },
+              {
+                "id": "p09",
+                "nombre": "Villeroy",
+                "papel": "Gobernador celoso de su acceso al Rey",
+                "conf": "probable"
+              },
+              {
+                "id": "p08",
+                "nombre": "Fleury",
+                "papel": "Preceptor, cerca de Villeroy",
+                "conf": "probable"
+              }
+            ],
+            "conf": "probable"
+          },
+          {
+            "mes": "1722-08",
+            "resumen": "Mes decisivo: Villeroy es arrestado y enviado a Lyon, Fleury amenaza con irse y vuelve, y Dubois recibe el título de primer ministro.",
+            "temas": [
+              {
+                "ref": "conf-caida-villeroy"
+              },
+              {
+                "ref": "conf-fleury-se-va"
+              },
+              {
+                "tema": "Dubois, primer ministro",
+                "detalle": "Se restablece el cargo de principal ministro de Estado, vacante desde Mazarino.",
+                "conf": "confirmado",
+                "fecha": "22–23 ago. 1722",
+                "fecha_iso": "1722-08-22"
+              },
+              {
+                "ref": "tema-persona-rey"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "El que pierde a su gobernador",
+                "detalle": "Pierde a Villeroy y retiene a Fleury: primera señal de su voluntad.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "El que ordena el arresto",
+                "detalle": "Aparta a Villeroy para proteger a Dubois.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Primer ministro",
+                "detalle": "Recibe el título y lleva ya todo el despacho.",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p09",
+                "nombre": "Villeroy",
+                "papel": "Arrestado y desterrado a Lyon",
+                "conf": "confirmado",
+                "fecha_iso": "1722-08-13"
+              },
+              {
+                "id": "p08",
+                "nombre": "Fleury",
+                "papel": "Se retira a Baville y vuelve",
+                "conf": "probable",
+                "fecha_iso": "1722-08-14"
+              },
+              {
+                "id": "p10",
+                "nombre": "Charost",
+                "papel": "Nuevo gobernador del Rey",
+                "conf": "confirmado",
+                "fecha_iso": "1722-08-13"
+              }
+            ],
+            "conf": "confirmado"
+          },
+          {
+            "mes": "1722-09",
+            "resumen": "Dubois gobierna con su nuevo título. El despacho prepara la consagración de Reims: ceremonial, papeles de los pares y gastos.",
+            "temas": [
+              {
+                "ref": "tema-consagracion"
+              },
+              {
+                "ref": "tema-exteriores"
+              },
+              {
+                "ref": "tema-finanzas"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Tutor político",
+                "detalle": "Cede a Dubois el despacho ordinario.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Primer ministro",
+                "detalle": "Coordina a los secretarios de Estado y prepara el viaje a Reims.",
+                "conf": "probable"
+              },
+              {
+                "id": "p74",
+                "nombre": "Arzobispo de Reims",
+                "papel": "Consagrará al Rey",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p10",
+                "nombre": "Charost",
+                "papel": "Gobernador del Rey",
+                "conf": "confirmado"
+              }
+            ],
+            "conf": "probable"
+          },
+          {
+            "mes": "1722-10",
+            "resumen": "La corte viaja a Reims. Luis XV es consagrado el 25 de octubre; los príncipes de la sangre hacen de pares laicos.",
+            "temas": [
+              {
+                "tema": "Consagración en Reims",
+                "detalle": "Unción con la Santa Ampolla, coronación y juramentos del Rey.",
+                "conf": "confirmado",
+                "fecha": "25 oct. 1722",
+                "fecha_iso": "1722-10-25"
+              },
+              {
+                "ref": "tema-consagracion"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "El consagrado",
+                "detalle": "Recibe la unción: rey por la gracia de Dios ante todos los cuerpos del reino.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Par laico",
+                "detalle": "Representa al duque de Borgoña en la ceremonia.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Primer ministro",
+                "detalle": "Ocupa su sitio de cardenal en el coro.",
+                "conf": "probable"
+              },
+              {
+                "id": "p74",
+                "nombre": "Arzobispo de Reims",
+                "papel": "Consagra al Rey",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p12",
+                "nombre": "Monsieur le Duc",
+                "papel": "Par laico",
+                "conf": "probable"
+              }
+            ],
+            "conf": "confirmado"
+          },
+          {
+            "mes": "1722-11",
+            "resumen": "Regreso de Reims con fiestas en Villers-Cotterêts, del Regente, y en Chantilly, de Monsieur le Duc. En el despacho, la mayoría del Rey ya está a la vista.",
+            "temas": [
+              {
+                "tema": "Fiestas del regreso",
+                "detalle": "El Regente y Monsieur le Duc reciben al Rey en sus castillos de camino a Versalles.",
+                "conf": "probable"
+              },
+              {
+                "ref": "tema-exteriores"
+              },
+              {
+                "ref": "tema-persona-rey"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Anfitrión",
+                "detalle": "Agasaja al Rey en Villers-Cotterêts.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Primer ministro",
+                "detalle": "Prepara el gobierno de la mayoría.",
+                "conf": "probable"
+              },
+              {
+                "id": "p12",
+                "nombre": "Monsieur le Duc",
+                "papel": "Anfitrión en Chantilly",
+                "conf": "probable"
+              }
+            ],
+            "conf": "probable"
+          },
+          {
+            "mes": "1722-12",
+            "resumen": "Muere Madame, madre del Regente, el 8 de diciembre en Saint-Cloud. El despacho prepara la mayoría de febrero de 1723 y el regreso del Conseil d'en haut.",
+            "temas": [
+              {
+                "tema": "Muerte de Madame",
+                "detalle": "Isabel Carlota del Palatinado muere en Saint-Cloud; la corte toma el luto.",
+                "conf": "confirmado",
+                "fecha": "8 dic. 1722",
+                "fecha_iso": "1722-12-08"
+              },
+              {
+                "ref": "conf-destino-en-haut"
+              },
+              {
+                "ref": "tema-religion"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "c-rey",
+                "papel": "Aprendiz",
+                "detalle": "Asiste y escucha; el oficio se le explica en el despacho con el Regente.",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "c-regente",
+                "papel": "Hijo de luto",
+                "detalle": "Pierde a su madre a dos meses de entregar la Regencia.",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "c-primer-ministro",
+                "papel": "Primer ministro",
+                "detalle": "Prepara el consejo que gobernará con el Rey mayor.",
+                "conf": "probable"
+              },
+              {
+                "id": "p05",
+                "nombre": "Madame Palatina",
+                "papel": "Muere el 8 de diciembre",
+                "conf": "confirmado",
+                "fecha_iso": "1722-12-08"
+              }
+            ],
+            "conf": "probable"
+          }
+        ],
+        "nota_meses": "Agenda mensual de 1722 (construcción del juego a partir de hechos fechados). Los meses posteriores a la fecha de la partida no se abren. conf por entrada; probable = encaje plausible no documentado sesión a sesión."
       }
     },
     {
