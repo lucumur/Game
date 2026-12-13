@@ -34,7 +34,8 @@ const GH=(()=>{
     simbolos:"símbolo ",
     escudos:"escudo de casa ",
     ducados:"escudo de ducado ",
-    sedes:"escudo de diócesis "
+    sedes:"escudo de diócesis ",
+    expedientes:"imagen de expediente "
   };
   function doc(path){const [col,id]=path.split("/");
     return {
