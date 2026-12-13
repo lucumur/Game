@@ -2710,6 +2710,7 @@
                 "ref": "conf-intercambio-princesas"
               },
               {
+                "id": "tema-1722-01-boda-lerma",
                 "tema": "Boda en Lerma",
                 "detalle": "Luis, príncipe de Asturias, se casa con Luisa Isabel de Orleans; Saint-Simon, embajador extraordinario, está en la corte de Madrid.",
                 "conf": "confirmado",
@@ -2999,6 +3000,7 @@
             "resumen": "La Infanta llega a París el 2 de marzo y queda al cuidado de Madame de Ventadour. Armenonville estrena los sellos; d'Aguesseau, en Fresnes, ya no despacha.",
             "temas": [
               {
+                "id": "tema-1722-03-llegada-infanta",
                 "tema": "Llegada de la Infanta",
                 "detalle": "Entrada de Mariana Victoria en París; se instala en el Louvre como futura reina.",
                 "conf": "confirmado",
@@ -3063,6 +3065,7 @@
             "resumen": "Cambio en las finanzas: Dodun entra como Interventor General el 21 de abril. La liquidación del Sistema de Law sigue en el Visa.",
             "temas": [
               {
+                "id": "tema-1722-04-dodun-interventor-general",
                 "tema": "Dodun, Interventor General",
                 "detalle": "Sustituye a Le Peletier de La Houssaye al frente del Control General.",
                 "conf": "confirmado",
@@ -3121,6 +3124,7 @@
             "resumen": "Se prepara el regreso de la corte a Versalles. En Provenza, la peste rebrota en Marsella y obliga a mantener los cordones.",
             "temas": [
               {
+                "id": "tema-1722-05-regreso-versalles",
                 "tema": "Regreso a Versalles",
                 "detalle": "Obras y amueblamiento de los aposentos del Rey y de la Infanta antes del traslado de junio.",
                 "conf": "probable"
@@ -3183,6 +3187,7 @@
             "resumen": "La corte vuelve a Versalles el 15 de junio. Empiezan los preparativos de la consagración y se tensa el trato entre el gobernador del Rey y Dubois.",
             "temas": [
               {
+                "id": "tema-1722-06-regreso-versalles",
                 "tema": "Regreso a Versalles",
                 "detalle": "Luis XV y la corte se instalan en el palacio tras siete años de Regencia en París.",
                 "conf": "confirmado",
@@ -3316,6 +3321,7 @@
                 "ref": "conf-fleury-se-va"
               },
               {
+                "id": "tema-1722-08-dubois-primer-ministro",
                 "tema": "Dubois, primer ministro",
                 "detalle": "Se restablece el cargo de principal ministro de Estado, vacante desde Mazarino.",
                 "conf": "confirmado",
@@ -3422,6 +3428,7 @@
             "resumen": "La corte viaja a Reims. Luis XV es consagrado el 25 de octubre; los príncipes de la sangre hacen de pares laicos.",
             "temas": [
               {
+                "id": "tema-1722-10-consagracion-reims",
                 "tema": "Consagración en Reims",
                 "detalle": "Unción con la Santa Ampolla, coronación y juramentos del Rey.",
                 "conf": "confirmado",
@@ -3471,6 +3478,7 @@
             "resumen": "Regreso de Reims con fiestas en Villers-Cotterêts, del Regente, y en Chantilly, de Monsieur le Duc. En el despacho, la mayoría del Rey ya está a la vista.",
             "temas": [
               {
+                "id": "tema-1722-11-fiestas-regreso",
                 "tema": "Fiestas del regreso",
                 "detalle": "El Regente y Monsieur le Duc reciben al Rey en sus castillos de camino a Versalles.",
                 "conf": "probable"
@@ -3515,6 +3523,7 @@
             "resumen": "Muere Madame, madre del Regente, el 8 de diciembre en Saint-Cloud. El despacho prepara la mayoría de febrero de 1723 y el regreso del Conseil d'en haut.",
             "temas": [
               {
+                "id": "tema-1722-12-muerte-madame",
                 "tema": "Muerte de Madame",
                 "detalle": "Isabel Carlota del Palatinado muere en Saint-Cloud; la corte toma el luto.",
                 "conf": "confirmado",
@@ -5008,6 +5017,7 @@
         ],
         "temas": [
           {
+            "id": "tema-reg-vuelta-versalles",
             "tema": "La vuelta a Versalles",
             "detalle": "La corte regresa a Versalles el 15 de junio de 1722, tras siete años en París.",
             "conf": "establecido",
@@ -5025,6 +5035,7 @@
             }
           },
           {
+            "id": "tema-reg-visa-papeles-law",
             "tema": "El visa de los papeles de Law",
             "detalle": "Verificación y reducción de los papeles del Sistema, dirigida por los hermanos Pâris (1721–1722).",
             "conf": "establecido",
@@ -5048,6 +5059,7 @@
             }
           },
           {
+            "id": "tema-reg-preparar-mayoria",
             "tema": "Preparar la mayoría",
             "detalle": "En febrero de 1723 el Rey cumple trece años y termina la Regencia.",
             "conf": "establecido",

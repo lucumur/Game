@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Expediente · Escritorio de Versalles</title>
+<meta name="description" content="Un expediente de la Mesa de Gobierno de Luis XV, 1722: carta, partidos, opciones y lo que vino después.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Escritorio de Versalles">
+<meta property="og:title" content="Expediente · Escritorio de Versalles, 1722">
+<meta property="og:description" content="Un expediente de la Mesa de Gobierno de Luis XV, 1722: carta, partidos, opciones y lo que vino después.">
+<meta property="og:image" content="https://lucumur.github.io/Game/web/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico?v=3" sizes="any"><link rel="icon" type="image/svg+xml" href="favicon.svg?v=3"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@700&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="css/escritorio.css?v=202612131831">
+<style>
+body{padding-block:0 48px}
+.exp-sola{max-width:780px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top,0px)) 0 0;display:grid;gap:14px}
+.exp-sola-top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.exp-sola-marca{font-family:var(--f-display);color:var(--gilt);font-size:1rem;text-decoration:none}
+.exp-hoja{background:rgba(11,21,42,.94);border:1px solid var(--line);border-radius:var(--r);padding:20px clamp(14px,4vw,28px);display:grid;gap:12px;box-shadow:0 10px 28px rgb(4 8 18 / .45)}
+.exp-hoja>*{min-width:0}
+.exp-hoja .gab-ficha-title{font-size:clamp(1.35rem,3.4vw,1.9rem)}
+.exp-hoja .gab-exp-carta p,.exp-hoja .gab-exp-bando p,.exp-hoja .gab-exp-op-txt,.exp-hoja .gab-ficha-blk p{font-size:.98rem;line-height:1.55}
+.exp-sola-pie{text-align:center}
+</style>
+</head>
+<body>
+<main class="exp-sola">
+  <div class="exp-sola-top">
+    <a class="exp-sola-marca" href="./">⚜ Escritorio de Versalles</a>
+    <span id="exp-acciones"></span>
+  </div>
+  <article id="exp-hoja" class="exp-hoja" aria-live="polite"><p class="note">Cargando el expediente…</p></article>
+  <p class="exp-sola-pie"><a class="btn sm" href="./">Abrir el juego</a></p>
+</main>
+<script src="js/expediente.js?v=202612131831"></script>
+<script src="js/28-gabinete.js?v=202612131831"></script>
+</body>
+</html>
