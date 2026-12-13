@@ -431,7 +431,8 @@ function gabDecisionVisible(item){
 }
 function gabExpContemporaneoNodes(item){
   const futuro=gabConflictoFuturo(item);
-  const x=futuro?(item.previo||{}):item.expediente, H=gabHoyIso(), key=item.id||item.titulo;
+  /* Un tema reaparece cada mes con otro expediente: la elección se guarda por tema y mes. */
+  const x=futuro?(item.previo||{}):item.expediente, H=gabHoyIso(), key=(item.id||item.titulo)+(item._mes?"@"+item._mes:"");
   const blk=(tit,...nodes)=>el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},tit),...nodes);
   const persona=(m)=>{
     const ab=m.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(m.id):null;
@@ -507,7 +508,7 @@ function gabTableroItemNodes(sec,tipo,item){
     const tipoLbl=tipo==="conflicto"?`Conflicto · ${sec.nombre}`:tipo==="tema"?`Tema en la mesa (1722) · ${sec.nombre}`:`Vínculo en el despacho · ${sec.nombre}`;
     const titulo=tipo==="conflicto"?gabConflictoTitulo(item):tipo==="tema"?item.tema:`${item.de} → ${item.a}`;
     const metaNodes=[];
-    const contemporaneo=Boolean(tipo==="conflicto"&&item.expediente&&(item.expediente.carta||item.expediente.bandos));
+    const contemporaneo=Boolean(tipo!=="vinculo"&&item.expediente&&(item.expediente.carta||item.expediente.bandos));
     const expVis=contemporaneo&&gabConflictoFuturo(item)?(item.previo||{}):item.expediente;
     if(contemporaneo&&expVis&&expVis.membrete)metaNodes.push(el("span",{class:"gab-tl-fecha"},"Expediente · "+expVis.membrete.split(",").slice(0,2).join(",")));
     else if(tipo==="conflicto"?gabConflictoFecha(item):item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},tipo==="conflicto"?gabConflictoFecha(item):item.fecha));
@@ -518,7 +519,7 @@ function gabTableroItemNodes(sec,tipo,item){
       img?el("div",{class:"gab-exp-banner"},el("img",{src:img,alt:titulo,loading:"lazy"})):null,
       el("span",{class:"label"},tipoLbl),
       el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
-      (tipo==="conflicto"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
+      (tipo!=="vinculo"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
       ...(contemporaneo?gabExpContemporaneoNodes(item):[
         el("div",{class:"rule"}),
@@ -738,7 +739,7 @@ function gabTemaRefItem(sec,x,ym=null){
     if(c)return {tipo:"conflicto",item:c};
     const m=(t.temas||[]).find(k=>k.id===x.ref);
     /* Un mes puede traer su propio detalle y expediente del tema, escritos a esa fecha. */
-    if(m)return {tipo:"tema",item:{...m,...(x.detalle?{detalle:x.detalle}:{}),...(x.expediente?{expediente:x.expediente}:{}),...((ym&&(x.detalle||x.expediente))?{_mes:ym}:{})}};
+    if(m)return {tipo:"tema",item:{...m,...(x.detalle?{detalle:x.detalle}:{}),...(x.expediente?{expediente:x.expediente}:{}),...(x.decision_corta?{decision_corta:x.decision_corta,decision_fecha_iso:x.decision_fecha_iso}:{}),...((ym&&(x.detalle||x.expediente))?{_mes:ym}:{})}};
     return null;
   }
   return {tipo:"tema",item:x};
