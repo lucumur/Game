@@ -398,7 +398,7 @@ function simIcoEl(id){
   return sp;
 }
 function simMedallasFichaEl(c){
-  const ids=c?.simbolos||[]; if(!ids.length)return null;
+  const ids=simbolosDe(c); if(!ids.length)return null;
   const w=el("div",{class:"ficha-sims-top"});
   ids.forEach(id=>{
     const s=(SIMBOLOS||[]).find(x=>x.id===id)||{id,nombre:id,desc:""};
@@ -443,7 +443,7 @@ function renderSimbolos(){
       const box=el("span",{class:"sim-box","aria-hidden":"true"},cur?el("img",{src:cur,alt:s.nombre}):simIcoEl(s.id));
       const openBtn=el("button",{type:"button",class:"sim-open",onclick:()=>openFichaSimbolo(s.id)},box,
         el("span",{class:"sim-meta"},el("b",{},s.nombre),el("code",{},"datos/simbolos/"+s.id+".png"),el("span",{class:"sim-desc"},s.desc||"")));
-      const nUsos=(LIBRO||[]).filter(c=>(c.simbolos||[]).includes(s.id)).length;
+      const nUsos=(LIBRO||[]).filter(c=>simbolosDe(c).includes(s.id)).length;
       const acts=el("div",{class:"sim-acts"},
         el("button",{type:"button",class:"btn sm",onclick:()=>{$("#f-sim").value=s.id;setPerSubVista("per")}},nUsos+" personajes"),
         el("button",{type:"button",class:"btn sm",onclick:()=>inp.click()},cur?"Cambiar imagen":"Subir imagen"));
@@ -479,12 +479,19 @@ function openFichaSimbolo(sid,reset=false){
       bloque("Color asociado",p);
     }
     bloque("Contexto",data.contexto);
+    /* Notas ligadas a una fecha: solo si la partida ya la alcanzó. */
+    const H=simHoyIso();
+    (data.notas_fechadas||[]).filter(n=>n&&n.texto&&(!n.desde_iso||n.desde_iso<=H)).forEach(n=>{
+      const p=el("p",{},n.texto);
+      if(n.conf==="confirmado")p.append(" ",el("span",{class:"conf-ok",title:"Histórico verificado","aria-label":"Histórico verificado"},"✅"));
+      bloque(n.titulo||"Más adelante",p);
+    });
     if(data.fuentes?.length){
       const ul=el("ul",{class:"ficha-list"});
       data.fuentes.forEach(({nombre,url})=>{if(/^https:\/\//i.test(url))ul.append(el("li",{},el("a",{href:url,target:"_blank",rel:"noopener noreferrer"},nombre)))});
       if(ul.childElementCount)bloque("Fuentes",ul);
     }
-    const port=(LIBRO||[]).filter(c=>(c.simbolos||[]).includes(s.id));
+    const port=(LIBRO||[]).filter(c=>simbolosDe(c).includes(s.id));
     if(!port.length)f.append(el("span",{class:"label"},"Personajes (0)"),el("p",{class:"note"},"Ninguna ficha lleva este símbolo."));
     else{
       const g=el("div",{class:"sim-personas"});

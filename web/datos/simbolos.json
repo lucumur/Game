@@ -297,6 +297,56 @@
     }
   },
   {
+    "id": "palio",
+    "nombre": "Pallium",
+    "grupo": "Dignidad",
+    "desc": "Banda de lana blanca con cruces negras que el papa concede a los arzobispos metropolitanos y, por favor especial, a algún obispo.",
+    "svg": "<path d='M5 4c1.5 3.5 4.3 5.5 7 5.5S17.5 7.5 19 4'/><path d='M12 9.5V21'/><path d='M7.5 5.5v2m-1-1h2m7-1v2m-1-1h2M12 13v2m-1-1h2m-1 3v2m-1-1h2'/>",
+    "ficha": {
+      "significado": "Insignia litúrgica que el papa concede a los arzobispos metropolitanos como signo de su potestad y de su unión con la Sede romana. A un obispo podía concederse como favor personal: entonces es solo honorífico y no le da jurisdicción ni precedencia.",
+      "motivo": "Banda estrecha de lana blanca que rodea cuello, hombros y pecho, con dos caídas, una por delante y otra por detrás. Lleva seis cruces pequeñas y alfileres de oro con piedra en las cruces del pecho, la espalda y el hombro izquierdo. Se lleva sobre la casulla.",
+      "color": {
+        "nombre": "Blanco lana y negro",
+        "muestra": "#f2ede0",
+        "texto": "La lana blanca sin teñir y las cruces oscuras distinguen el palio de cualquier estola o banda de orden."
+      },
+      "contexto": "Solo se viste en la misa pontifical, dentro de la propia diócesis o provincia y en los días que fija el Pontifical romano. Se guarda en Roma junto a la confesión de San Pedro hasta que se envía al prelado. En 1722 lo llevan los arzobispos metropolitanos del reino, como los de París, Lyon, Reims o Arlés.",
+      "notas_fechadas": [
+        {
+          "desde_iso": "1731-12-31",
+          "titulo": "Monsieur de Marseille",
+          "texto": "En 1731 el papa Clemente XII envía el palio a Henri-François-Xavier de Belsunce, obispo de Marsella, como privilegio personal por su conducta durante la peste de 1720. Belsunce lo acepta tras haber rehusado las sedes de Laon y de Burdeos.",
+          "conf": "confirmado",
+          "fuentes": [
+            {
+              "nombre": "Catholic Encyclopedia (1907) · Belsunce de Castelmoron",
+              "url": "https://www.newadvent.org/cathen/02425c.htm"
+            },
+            {
+              "nombre": "Provence historique, t. 28, fasc. 111 (1978)",
+              "url": "https://cinumedpub.mmsh.fr/Provence-historique/Pdf/PH-1978-28-111_04.pdf"
+            }
+          ]
+        }
+      ],
+      "confianza": "confirmado",
+      "confianza_detalle": {
+        "forma": "confirmado: banda de lana blanca, seis cruces y alfileres según Catholic Encyclopedia (1911), que describe la forma moderna.",
+        "color_cruces_1722": "probable: la Catholic Encyclopedia da cruces negras en la forma moderna y oscuras (a veces rojas) en la Edad Media; no se cotejó una pieza fechada hacia 1720.",
+        "arzobispos_1722": "confirmado para París, Lyon, Reims y Arlés como sedes metropolitanas.",
+        "belsunce_papa": "confirmado: Clemente XII (Catholic Encyclopedia 1907; Provence historique 1978). Clemente XII reina desde julio de 1730, así que en 1722 Belsunce no lo tiene.",
+        "belsunce_anio": "confirmado por Provence historique (1978, t. 28, fasc. 111): «honoré du pallium en 1731». Día y mes no localizados; desde_iso se fija al 31-12-1731 para no adelantarlo.",
+        "laon": "Laon en octubre de 1723 según blog que cita a Régis Bertrand (2020); Burdeos sin fecha (Catholic Encyclopedia)."
+      },
+      "fuentes": [
+        {
+          "nombre": "Catholic Encyclopedia (1911) · Pallium",
+          "url": "https://www.newadvent.org/cathen/11427a.htm"
+        }
+      ]
+    }
+  },
+  {
     "id": "clero",
     "nombre": "Clergé",
     "grupo": "Dignidad",

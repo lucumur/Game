@@ -29,8 +29,16 @@ function rangosEl(rs,inter=true){
   return s;
 }
 let SIMBOLOS=[], SIM_IMG={};
+/* Fecha de la partida (o 15-06-1722 fuera de ella) para filtrar datos futuros. */
+function simHoyIso(){return (typeof hoy!=="undefined"&&hoy&&typeof iso==="function")?iso(hoy):"1722-06-15";}
+/* Símbolos de un personaje a la fecha de la partida: c.simbolos + c.simbolos_fechados[{id,desde_iso}] ya alcanzados. */
+function simbolosDe(c){
+  const H=simHoyIso(), base=c?.simbolos||[];
+  const extra=(c?.simbolos_fechados||[]).filter(x=>x&&x.id&&(!x.desde_iso||x.desde_iso<=H)&&!base.includes(x.id)).map(x=>x.id);
+  return extra.length?base.concat(extra):base;
+}
 function simbolosEl(c,cls="simbolos-row"){
-  const ids=c?.simbolos||[]; if(!ids.length)return null;
+  const ids=simbolosDe(c); if(!ids.length)return null;
   const byId=Object.fromEntries((SIMBOLOS||[]).map(s=>[s.id,s]));
   const conNombre=/\bficha-sims\b/.test(cls);
   const row=el("div",{class:cls,"aria-label":"Símbolos"});

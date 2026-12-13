@@ -88,7 +88,7 @@ function drawFacesLibro(){
     (par||facFiltro==="Todas"||c.faccion===facFiltro)
     &&(!fp||c.presencia_versalles===fp)
     &&(!fr||resDe(c).includes(fr))
-    &&(!fs||(c.simbolos||[]).includes(fs))
+    &&(!fs||simbolosDe(c).includes(fs))
     &&(!fc||(typeof Heraldica!=="undefined"&&Heraldica.coincideCasa(c,fc)))
     &&(!q||norm([
       c.nombre,c.nombre_nac,(c.apodos||[]).join(" "),(c.apelaciones||[]).map(a=>a.texto).join(" "),
