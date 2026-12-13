@@ -6601,6 +6601,57 @@
       "nacimiento": "1711",
       "casa_id": "bouchet-sourches",
       "nota": "Hijo único de Louis du Bouchet de Sourches y futuro gran preboste"
+    },
+    "marie-isabelle-orleans": {
+      "nombre": "María Isabel de Orleans, Mademoiselle de Chartres",
+      "nacimiento": "1693",
+      "muerte": "1694",
+      "origen": "Versalles, Francia",
+      "casa_id": "borbon-orleans",
+      "nota": "Primogénita del Regente y de Françoise-Marie de Borbón (17/12/1693–17/10/1694); muere en la infancia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuente": "https://en.wikipedia.org/wiki/Philippe_II,_Duke_of_Orl%C3%A9ans"
+    },
+    "florence-pellerin": {
+      "nombre": "Florence Pellerin",
+      "nacimiento": "c. 1660",
+      "muerte": "1716",
+      "origen": "Francia",
+      "nota": "Bailarina de la Ópera; madre del abate de Saint-Albin, hijo natural del Regente",
+      "conf": "probable",
+      "fuera_de_corte": true,
+      "fuente": "https://en.wikipedia.org/wiki/Florence_Pellerin"
+    },
+    "charles-saint-albin": {
+      "nombre": "Charles de Saint-Albin, abate de Orleans",
+      "nacimiento": "1698",
+      "muerte": null,
+      "origen": "París, Francia",
+      "casa_id": "borbon-orleans",
+      "nota": "Hijo natural del Regente y de Florence Pellerin (n. 05/04/1698), legitimado en 1706. Abad de Saint-Ouen de Ruan; nombrado obispo-duque de Laon y par el 06/10/1721, consagrado el 26/04/1722",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuentes": [
+        {
+          "nombre": "Catholic-Hierarchy, Charles de Saint-Albin",
+          "url": "https://catholic-hierarchy.org/bishop/bsalbin.html"
+        },
+        {
+          "nombre": "Wikipedia (Philippe II, Duke of Orléans), descendencia",
+          "url": "https://en.wikipedia.org/wiki/Philippe_II,_Duke_of_Orl%C3%A9ans"
+        }
+      ]
+    },
+    "charlotte-desmares": {
+      "nombre": "Charlotte Desmares",
+      "nacimiento": "1682",
+      "muerte": null,
+      "origen": "Copenhague, Dinamarca",
+      "nota": "Actriz de la Comédie-Française; madre de Angélique de Froissy, hija natural del Regente",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "fuente": "https://en.wikipedia.org/wiki/Philippe_II,_Duke_of_Orl%C3%A9ans"
     }
   },
   "padres": {
@@ -6680,6 +6731,10 @@
       "felipe-v",
       "maria-luisa-saboya"
     ],
+    "marie-isabelle-orleans": [
+      "felipe-ii-orleans",
+      "francoise-marie-blois"
+    ],
     "duquesa-berry": [
       "felipe-ii-orleans",
       "francoise-marie-blois"
@@ -6687,6 +6742,10 @@
     "louise-adelaide-chelles": [
       "felipe-ii-orleans",
       "francoise-marie-blois"
+    ],
+    "charles-saint-albin": [
+      "felipe-ii-orleans",
+      "florence-pellerin"
     ],
     "charlotte-aglae": [
       "felipe-ii-orleans",
@@ -7950,7 +8009,7 @@
     ],
     "angelique-de-froissy": [
       "felipe-ii-orleans",
-      null
+      "charlotte-desmares"
     ],
     "francoise-adelaide-noailles": [
       "noailles",
@@ -9222,7 +9281,7 @@
     {
       "de": "felipe-ii-orleans",
       "a": "duchesse-de-phalaris",
-      "tipo": "Favorita (1720–1723)"
+      "tipo": "Favorita (desde c. 1720)"
     },
     {
       "de": "mariana-victoria",
@@ -9243,6 +9302,16 @@
       "de": "duchesse-du-maine",
       "a": "mlle-de-launay",
       "tipo": "Secretaria y confidente en Sceaux"
+    },
+    {
+      "de": "felipe-ii-orleans",
+      "a": "parabere",
+      "tipo": "Amante (c. 1716–1721)"
+    },
+    {
+      "de": "felipe-ii-orleans",
+      "a": "comtesse-de-sabran",
+      "tipo": "Amante (c. 1720)"
     }
   ]
 }
