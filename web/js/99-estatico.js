@@ -24,6 +24,7 @@ ready.then(async()=>{
     if(typeof renderSimFilter==="function")renderSimFilter();
     RETR={};(idx.retratos||[]).forEach(f=>{RETR[f.replace(/\.\w+$/,"")]="datos/retratos/"+f});
     ESTANCIAS={};(idx.estancias||[]).forEach(f=>{ESTANCIAS[f.replace(/\.\w+$/,"")]="datos/estancias/"+f});
+    if(typeof gabSetExpImg==="function")gabSetExpImg(idx.expedientes);
     SIM_IMG={};(idx.simbolos||[]).forEach(f=>{SIM_IMG[f.replace(/\.\w+$/,"")]="datos/simbolos/"+f});
     ESCUDOS_IMG={};(idx.escudos||[]).forEach(f=>{ESCUDOS_IMG[f.replace(/\.\w+$/,"")]="datos/escudos/"+f});
     if(typeof Heraldica!=="undefined")Heraldica.setEscudosPropios(ESCUDOS_IMG);
@@ -74,6 +75,7 @@ window.ghCambio=(col,id,d)=>{
   if(col==="ducados"){if(typeof setEscudoDucadoPropio==="function")setEscudoDucadoPropio(id,d?d.img:null)}
   if(col==="sedes"){if(typeof setEscudoSedePropio==="function")setEscudoSedePropio(id,d?d.img:null)}
   if(col==="estancias"){if(d)ESTANCIAS[id]=d.img;else delete ESTANCIAS[id]}
+  if(col==="expedientes"){if(d)EXP_IMG[id]=d.img;else delete EXP_IMG[id];try{if(!$("#game").hidden&&current==="gabinete"&&typeof drawGabinete==="function")drawGabinete()}catch(e){}}
   if(col==="ocupantes"){if(d)OCUP_DB[id]=d;else delete OCUP_DB[id]}
   if((col==="estancias"||col==="ocupantes")&&!$("#game").hidden&&!$("#map-view").hidden&&$("#map-box .zone.sel")){
     if(col==="ocupantes"&&current==="palacio")goRoom(mapSel.id);

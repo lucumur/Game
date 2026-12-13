@@ -35,6 +35,7 @@ async function expArrancar(){
   if(!id)return aviso("Este enlace no indica ningún expediente.");
   let data=null;
   try{const r=await fetch("datos/gabinete.json",{cache:"no-cache"});data=r.ok?await r.json():null;}catch(e){}
+  try{const r=await fetch("datos/indice.json",{cache:"no-cache"});if(r.ok)gabSetExpImg((await r.json()).expedientes);}catch(e){}
   if(!data)return aviso("No se pudo cargar el archivo de expedientes.");
   const hit=expBuscar(data,id,mes);
   if(!hit)return aviso("No existe ningún expediente con ese enlace.");

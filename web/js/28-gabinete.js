@@ -2,6 +2,12 @@
 let GAB_DATA=null, GAB_BY_ID={}, GAB_RAMA_BY_ID={};
 let gabRamaActual="consejos", gabActualPorRama={}, gabInit=false;
 const gabModoTablero=Object.create(null);
+/* Imágenes de conflictos y temas: web/datos/expedientes/<id>.jpg, listadas en indice.json → expedientes.
+   También vale un campo "imagen" con la ruta en el propio conflicto o tema. */
+let EXP_IMG={};
+function gabSetExpImg(lista){EXP_IMG={};(Array.isArray(lista)?lista:[]).forEach(f=>{EXP_IMG[f.replace(/\.\w+$/,"")]="datos/expedientes/"+f});}
+function gabExpImg(item){return (item&&((item.id&&EXP_IMG[item.id])||item.imagen))||null;}
+function gabTabBannerEl(item){const src=gabExpImg(item);return src?el("span",{class:"gab-tab-item-banner",style:`background-image:url("${String(src).replace(/"/g,"%22")}")`,"aria-hidden":"true"}):null;}
 let gabAutoFichaVista=null;
 
 function natLabel(k){
@@ -505,7 +511,9 @@ function gabTableroItemNodes(sec,tipo,item){
     else if(tipo==="conflicto"?gabConflictoFecha(item):item.fecha)metaNodes.push(el("span",{class:"gab-tl-fecha"},tipo==="conflicto"?gabConflictoFecha(item):item.fecha));
     if(item.tipo)metaNodes.push(el("span",{class:"gab-tab-tipo"},item.tipo));
     if(item.conf&&!(tipo==="conflicto"&&gabConflictoFuturo(item)))metaNodes.push(gabConfEtq(item.conf));
+    const img=tipo!=="vinculo"?gabExpImg(item):null;
     return [
+      img?el("div",{class:"gab-exp-banner"},el("img",{src:img,alt:titulo,loading:"lazy"})):null,
       el("span",{class:"label"},tipoLbl),
       el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
       (tipo==="conflicto"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
@@ -560,16 +568,50 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
       btns.push(el("button",{type:"button",class:"btn sm",onclick:()=>openFichaMesa(sec.id)},`▸ Ficha de la mesa: ${sec.nombre}`));
     }
     const cp=tipo!=="vinculo"?gabCopiarEnlaceBtn(item):null;
+    const ed=tipo!=="vinculo"?gabExpImgEditorEl(item,run):null;
 
     f.append(
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
       ...gabTableroItemNodes(sec,tipo,item),
       cp?el("div",{class:"gab-exp-compartir"},cp):null,
+      ed,
       btns.length?el("div",{class:"jer-subs"},...btns):null
     );
     f.hidden=false; f.querySelector(".x")?.focus();
   };
   if(typeof fichaIr==="function")fichaIr(run,reset); else run();
+}
+
+/* Subir o quitar la imagen de un conflicto o tema (solo el dueño, con llave de GitHub, en modo mundo). */
+function gabExpImgEditorEl(item,rehacer){
+  const puede=typeof OWNER!=="undefined"&&OWNER&&((typeof db!=="undefined"&&db)||(typeof GH_OK!=="undefined"&&GH_OK))&&typeof appMode!=="undefined"&&appMode!=="partida";
+  if(!puede||!item||!item.id||typeof GH==="undefined")return null;
+  const st=el("span",{class:"note"});
+  const inp=el("input",{type:"file",accept:"image/*",hidden:""});
+  inp.addEventListener("change",async()=>{
+    const f=inp.files&&inp.files[0]; if(!f)return;
+    st.textContent="Subiendo…";
+    try{
+      const img=await achicarImg(f,1600);
+      await GH.doc("expedientes/"+item.id).set({img});
+      EXP_IMG[item.id]=img; st.textContent="Imagen guardada. Tardará unos minutos en verse en otros dispositivos.";
+      if(typeof rehacer==="function")rehacer();
+    }catch(e){st.textContent="No se pudo subir: "+(e&&e.message||e);}
+  });
+  const tiene=Boolean(EXP_IMG[item.id]);
+  return el("div",{class:"gab-ficha-blk gab-exp-img-ed"},
+    el("span",{class:"label"},"Imagen del expediente (solo tú)"),
+    el("div",{class:"jer-subs"},
+      el("button",{type:"button",class:"btn sm",onclick:()=>inp.click()},tiene?"Cambiar imagen":"Subir imagen"),
+      tiene?el("button",{type:"button",class:"btn sm",onclick:async()=>{
+        st.textContent="Quitando…";
+        try{await GH.doc("expedientes/"+item.id).delete();delete EXP_IMG[item.id];st.textContent="Imagen quitada.";if(typeof rehacer==="function")rehacer();}
+        catch(e){st.textContent="No se pudo quitar: "+(e&&e.message||e);}
+      }},"Quitar imagen"):null,
+      inp
+    ),
+    st
+  );
 }
 
 /* Tablero de trabajo genérico: lo usan la Mesa de Gobierno Supremo y el Consejo de Regencia. */
@@ -596,9 +638,10 @@ function gabTableroTapisEl(sec,extraCls=""){
             el("div",{class:"gab-tapis-list"},
               ...t.conflictos.map(c=>el("button",{
                 type:"button",
-                class:"gab-tab-item conflicto",
+                class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),
                 onclick:()=>openFichaTableroItem(sec,"conflicto",c)
               },
+                gabTabBannerEl(c),
                 gabConflictoFecha(c)?el("span",{class:"gab-tab-item-fecha"},gabConflictoFecha(c)):null,
                 el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
                 gabConflictoFuturo(c)?null:gabConfEtq(c.conf)
@@ -610,9 +653,10 @@ function gabTableroTapisEl(sec,extraCls=""){
             el("div",{class:"gab-tapis-list"},
               ...t.temas.map(m=>el("button",{
                 type:"button",
-                class:"gab-tab-item tema",
+                class:"gab-tab-item tema"+(gabExpImg(m)?" con-img":""),
                 onclick:()=>openFichaTableroItem(sec,"tema",m)
               },
+                gabTabBannerEl(m),
                 el("strong",{class:"gab-tab-item-tit"},m.tema),
                 gabConfEtq(m.conf)
               ))
@@ -698,11 +742,13 @@ function gabTemaRefItem(sec,x,ym=null){
   return {tipo:"tema",item:x};
 }
 function gabTapisItemBtn(sec,tipo,c){
-  if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto",onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
+  if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
+    gabTabBannerEl(c),
     gabConflictoFecha(c)?el("span",{class:"gab-tab-item-fecha"},gabConflictoFecha(c)):null,
     el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
     gabConflictoFuturo(c)?null:gabConfEtq(c.conf));
-  return el("button",{type:"button",class:"gab-tab-item tema",onclick:()=>openFichaTableroItem(sec,"tema",c)},
+  return el("button",{type:"button",class:"gab-tab-item tema"+(gabExpImg(c)?" con-img":""),onclick:()=>openFichaTableroItem(sec,"tema",c)},
+    gabTabBannerEl(c),
     c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
     el("span",{class:"gab-tab-item-tit"},el("strong",{},c.tema),c.detalle&&c.fecha?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
     gabConfEtq(c.conf));
