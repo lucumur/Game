@@ -8,7 +8,8 @@ let EXP_IMG={};
 function gabSetExpImg(lista){EXP_IMG={};(Array.isArray(lista)?lista:[]).forEach(f=>{EXP_IMG[f.replace(/\.\w+$/,"")]="datos/expedientes/"+f});}
 function gabExpImg(item){return (item&&((item.id&&EXP_IMG[item.id])||item.imagen))||null;}
 /* La imagen ocupa toda la carta del tapete: va como fondo del botón, con un velo para que se lea el texto. */
-function gabTabImgStyle(item){const src=gabExpImg(item);return src?`--exp-img:url("${String(src).replace(/"/g,"%22")}")`:null;}
+/* URL absoluta: un url() relativo dentro de una variable CSS se resuelve contra la hoja que usa var() (css/), no contra la página. */
+function gabTabImgStyle(item){let src=gabExpImg(item);if(!src)return null;src=String(src);if(!/^data:/i.test(src)){try{src=new URL(src,document.baseURI).href}catch(e){}}return `--exp-img:url("${src.replace(/"/g,"%22")}")`;}
 function gabTabBannerEl(item){return null;}
 let gabAutoFichaVista=null;
 
