@@ -4373,7 +4373,7 @@
         ]
       },
       "tablero": {
-        "titulo": "Tablero de trabajo · el Consejo de Regencia en 1722",
+        "titulo": "Tablero de trabajo · el Consejo de Regencia, 1715–1723",
         "nota": "Lo que ocurre de verdad en esta mesa: los asuntos llegan resueltos del despacho del Regente con Dubois; el consejo los lee, vota y registra. Media mesa está vacía desde la entrada de los cardenales.",
         "roles": [
           {
@@ -4506,6 +4506,161 @@
           }
         ],
         "conflictos": [
+          {
+            "id": "conf-reg-huxelles",
+            "fecha": "Jul. 1718",
+            "titulo": "La firma de Huxelles",
+            "decision_corta": "Huxelles firma la Cuádruple Alianza",
+            "decision_fecha_iso": "1718-08-02",
+            "detalle": "El presidente del consejo de Asuntos Extranjeros se niega a firmar la alianza con Inglaterra y el Emperador contra España, y acaba cediendo.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1718-07-20",
+              "membrete": "París, Palais-Royal, julio de 1718",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: el abate Dubois ha cerrado en Londres el tratado con Inglaterra, el Emperador y Holanda. Obliga a Felipe V a renunciar a Italia y, si se niega, nos pone en guerra contra el nieto de Luis XIV.",
+                  "El mariscal d'Huxelles, presidente del consejo de Asuntos Extranjeros, se niega a firmar. Dice que no pondrá su nombre bajo una alianza contra España. Muchos en la corte piensan como él y no lo dicen.",
+                  "El tratado garantiza a Vuestra Alteza la sucesión si el Rey muriera sin hijos. Felipe V no ha renunciado de verdad a ella. Hay que decidir qué se hace con un presidente que no firma."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El negociador",
+                  "miembros": [
+                    {
+                      "nombre": "Abate Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "La alianza inglesa como garantía de la sucesión de Orleans.",
+                  "teme": "Que París desautorice lo firmado en Londres.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "La vieja diplomacia",
+                  "miembros": [
+                    {
+                      "nombre": "Mariscal d'Huxelles",
+                      "id": "p159"
+                    },
+                    {
+                      "nombre": "Torcy",
+                      "id": "p161"
+                    }
+                  ],
+                  "quiere": "La alianza borbónica con España, como quería Luis XIV.",
+                  "teme": "Una guerra contra el nieto del difunto rey.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El partido español",
+                  "miembros": [
+                    {
+                      "nombre": "Duque de Maine",
+                      "id": "p18"
+                    }
+                  ],
+                  "quiere": "Que Felipe V conserve sus derechos y su influencia en Francia.",
+                  "teme": "Quedar aislado.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Qué se hace con Huxelles?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Relevarle de la presidencia",
+                  "resumen": "Otro firma en su lugar.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "Huxelles se va con honor y se convierte en mártir del partido español.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El consejo de Asuntos Extranjeros queda descabezado.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Presionarle hasta que firme",
+                  "resumen": "El Regente le hace saber que su puesto depende de su firma.",
+                  "quien": "El Regente",
+                  "consecuencias": [
+                    {
+                      "texto": "Huxelles firma.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "La Cuádruple Alianza se firma en Londres el 2 de agosto de 1718.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Los consejos de la polisinodia pierden autoridad: el que se resiste, cede.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "historica": true
+                },
+                {
+                  "id": "c",
+                  "opcion": "Aceptar su objeción",
+                  "resumen": "No firmar y volver a negociar con España.",
+                  "quien": "Huxelles y Torcy",
+                  "consecuencias": [
+                    {
+                      "texto": "Dubois queda desautorizado en Londres.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Inglaterra deja de garantizar la sucesión de Orleans.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Firmar sin pasar por el consejo",
+                  "resumen": "El Regente firma por su cuenta y el consejo se entera después.",
+                  "quien": "Los impacientes",
+                  "consecuencias": [
+                    {
+                      "texto": "El consejo de Asuntos Extranjeros queda vacío de sentido.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Huxelles dimite ruidosamente.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, sobre la negativa del mariscal d'Huxelles (1718)",
+                "resumen": "Saint-Simon cuenta cómo Huxelles se negó a firmar y cómo terminó cediendo, y lo pinta como un hombre más preocupado por su puesto que por sus principios.",
+                "sesgo": "Saint-Simon desprecia a Huxelles.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "Huxelles termina firmando. La Cuádruple Alianza se firma en Londres el 2 de agosto de 1718; en enero de 1719 Francia declara la guerra a España.",
+              "consecuencias": [
+                {
+                  "texto": "Se suprime la polisinodia el 24 de septiembre de 1718; Dubois pasa a ser secretario de Estado de Exteriores.",
+                  "fecha_iso": "1718-09-24"
+                },
+                {
+                  "texto": "Guerra contra España (1719–1720), hasta la adhesión de Felipe V a la alianza.",
+                  "fecha_iso": "1720-02-17"
+                }
+              ]
+            }
+          },
           {
             "id": "conf-reg-legitimados",
             "fecha": "Ago. 1718",
@@ -4671,156 +4826,332 @@
             }
           },
           {
-            "id": "conf-reg-huxelles",
-            "fecha": "Jul. 1718",
-            "titulo": "La firma de Huxelles",
-            "decision_corta": "Huxelles firma la Cuádruple Alianza",
-            "decision_fecha_iso": "1718-08-02",
-            "detalle": "El presidente del consejo de Asuntos Extranjeros se niega a firmar la alianza con Inglaterra y el Emperador contra España, y acaba cediendo.",
+            "id": "conf-reg-cellamare",
+            "fecha": "Dic. 1718",
+            "titulo": "La conjura de Cellamare",
+            "decision_corta": "Arresto de los Maine y expulsión del embajador",
+            "decision_fecha_iso": "1718-12-29",
+            "detalle": "Las cartas del embajador de España, interceptadas en Poitiers, descubren una conspiración para dar la regencia a Felipe V con apoyo de la corte de Sceaux.",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1718-07-20",
-              "membrete": "París, Palais-Royal, julio de 1718",
+              "fecha_iso": "1718-12-10",
+              "membrete": "París, Palais-Royal, 10 de diciembre de 1718",
               "carta": {
                 "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                 "parrafos": [
-                  "Monseñor: el abate Dubois ha cerrado en Londres el tratado con Inglaterra, el Emperador y Holanda. Obliga a Felipe V a renunciar a Italia y, si se niega, nos pone en guerra contra el nieto de Luis XIV.",
-                  "El mariscal d'Huxelles, presidente del consejo de Asuntos Extranjeros, se niega a firmar. Dice que no pondrá su nombre bajo una alianza contra España. Muchos en la corte piensan como él y no lo dicen.",
-                  "El tratado garantiza a Vuestra Alteza la sucesión si el Rey muriera sin hijos. Felipe V no ha renunciado de verdad a ella. Hay que decidir qué se hace con un presidente que no firma."
+                  "Monseñor: el paquete que el joven abate Porto Carrero llevaba a Madrid fue abierto en Poitiers. Las cartas del príncipe de Cellamare a Alberoni no dejan dudas: se prepara un llamamiento a los Estados Generales, una protesta de la nobleza y la regencia para el rey de España.",
+                  "El embajador ya está custodiado en su casa y sus papeles, sellados. En ellos aparecen nombres de la corte de Sceaux: secretarios, poetas, oficiales de la duquesa de Maine. El nombre del duque no aparece escrito; el de la duquesa, por todas partes.",
+                  "La guerra con España está decidida, pero aún no declarada. Lo que se haga con los conjurados dirá a Madrid, al Parlamento y a la corte cuánto pesa Vuestra Alteza. Le ruego que decida antes de que la noticia corra por París."
                 ],
                 "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
                 "conf": "licencia"
               },
               "bandos": [
                 {
-                  "nombre": "El negociador",
+                  "nombre": "El despacho del Regente",
                   "miembros": [
                     {
                       "nombre": "Abate Dubois",
                       "id": "p07"
-                    }
-                  ],
-                  "quiere": "La alianza inglesa como garantía de la sucesión de Orleans.",
-                  "teme": "Que París desautorice lo firmado en Londres.",
-                  "conf": "establecido"
-                },
-                {
-                  "nombre": "La vieja diplomacia",
-                  "miembros": [
-                    {
-                      "nombre": "Mariscal d'Huxelles",
-                      "id": "p159"
                     },
                     {
-                      "nombre": "Torcy",
-                      "id": "p161"
+                      "nombre": "Claude Le Blanc",
+                      "id": "p27"
                     }
                   ],
-                  "quiere": "La alianza borbónica con España, como quería Luis XIV.",
-                  "teme": "Una guerra contra el nieto del difunto rey.",
+                  "quiere": "Usar la conjura para acabar con el partido de los legitimados y justificar la guerra contra Alberoni.",
+                  "teme": "Que un juicio público convierta a los Maine en mártires.",
                   "conf": "probable"
                 },
                 {
-                  "nombre": "El partido español",
+                  "nombre": "La corte de Sceaux",
                   "miembros": [
+                    {
+                      "nombre": "Duquesa de Maine",
+                      "id": "p19"
+                    },
                     {
                       "nombre": "Duque de Maine",
                       "id": "p18"
                     }
                   ],
-                  "quiere": "Que Felipe V conserve sus derechos y su influencia en Francia.",
-                  "teme": "Quedar aislado.",
+                  "quiere": "Devolver a los legitimados el rango perdido en agosto y una regencia sin Orleans.",
+                  "teme": "La Bastilla y la pérdida de todo lo que queda.",
+                  "nota": "El duque se presenta como ajeno a los papeles de su mujer.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "Los príncipes de la sangre",
+                  "miembros": [
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "id": "p12"
+                    }
+                  ],
+                  "quiere": "Que los legitimados no se levanten más.",
+                  "teme": "Que el Regente vuelva a pactar con ellos.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Los que miran a Madrid",
+                  "miembros": [
+                    {
+                      "nombre": "Mariscal de Villars",
+                      "id": "p23"
+                    },
+                    {
+                      "nombre": "Mariscal de Villeroy",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Evitar la guerra contra el nieto de Luis XIV.",
+                  "teme": "Quedar mezclados con los conjurados.",
                   "conf": "probable"
                 }
               ],
-              "pregunta": "¿Qué se hace con Huxelles?",
+              "pregunta": "¿Qué se hace con los conjurados y con el embajador?",
               "opciones": [
                 {
                   "id": "a",
-                  "opcion": "Relevarle de la presidencia",
-                  "resumen": "Otro firma en su lugar.",
+                  "opcion": "Arrestar a los Maine sin juicio",
+                  "resumen": "Órdenes del Rey: el duque a una ciudadela, la duquesa lejos de París; el embajador, escoltado a la frontera.",
                   "quien": "Dubois",
+                  "historica": true,
                   "consecuencias": [
                     {
-                      "texto": "Huxelles se va con honor y se convierte en mártir del partido español.",
-                      "conf": "licencia"
+                      "texto": "El duque de Maine es llevado a la ciudadela de Doullens y la duquesa a Dijon (29 de diciembre).",
+                      "conf": "establecido"
                     },
                     {
-                      "texto": "El consejo de Asuntos Extranjeros queda descabezado.",
-                      "conf": "licencia"
+                      "texto": "Cellamare es conducido a la frontera.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Francia declara la guerra a España el 9 de enero de 1719.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Los Maine salen libres a comienzos de 1720, sin proceso.",
+                      "conf": "probable"
                     }
                   ]
                 },
                 {
                   "id": "b",
-                  "opcion": "Presionarle hasta que firme",
-                  "resumen": "El Regente le hace saber que su puesto depende de su firma.",
-                  "quien": "El Regente",
+                  "opcion": "Juicio ante el Parlamento",
+                  "resumen": "Proceso público por lesa majestad.",
+                  "quien": "Los duques más duros",
                   "consecuencias": [
                     {
-                      "texto": "Huxelles firma.",
-                      "conf": "establecido"
-                    },
-                    {
-                      "texto": "La Cuádruple Alianza se firma en Londres el 2 de agosto de 1718.",
-                      "conf": "establecido"
-                    },
-                    {
-                      "texto": "Los consejos de la polisinodia pierden autoridad: el que se resiste, cede.",
-                      "conf": "probable"
-                    }
-                  ],
-                  "historica": true
-                },
-                {
-                  "id": "c",
-                  "opcion": "Aceptar su objeción",
-                  "resumen": "No firmar y volver a negociar con España.",
-                  "quien": "Huxelles y Torcy",
-                  "consecuencias": [
-                    {
-                      "texto": "Dubois queda desautorizado en Londres.",
+                      "texto": "El Parlamento, humillado en agosto, tiene en sus manos la suerte de un hijo de Luis XIV.",
                       "conf": "licencia"
                     },
                     {
-                      "texto": "Inglaterra deja de garantizar la sucesión de Orleans.",
+                      "texto": "Las declaraciones de los conjurados se leen en todo París y Madrid publica su versión.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Silencio y perdón",
+                  "resumen": "Expulsar al embajador y no tocar a los Maine.",
+                  "quien": "Los prudentes",
+                  "consecuencias": [
+                    {
+                      "texto": "Sceaux sigue siendo un centro de oposición con el camino abierto a Madrid.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La guerra contra España se presenta sin la prueba de la conjura.",
                       "conf": "licencia"
                     }
                   ]
                 },
                 {
                   "id": "d",
-                  "opcion": "Firmar sin pasar por el consejo",
-                  "resumen": "El Regente firma por su cuenta y el consejo se entera después.",
-                  "quien": "Los impacientes",
+                  "opcion": "Negociar con Madrid",
+                  "resumen": "Usar las cartas para obligar a Felipe V a despedir a Alberoni sin guerra.",
+                  "quien": "Torcy y los de Madrid",
                   "consecuencias": [
                     {
-                      "texto": "El consejo de Asuntos Extranjeros queda vacío de sentido.",
+                      "texto": "Alberoni cae un año antes y sin campaña en los Pirineos.",
                       "conf": "licencia"
                     },
                     {
-                      "texto": "Huxelles dimite ruidosamente.",
+                      "texto": "Londres sospecha un acuerdo entre Borbones y la Cuádruple Alianza se tambalea.",
                       "conf": "licencia"
                     }
                   ]
                 }
               ],
               "pieza": {
-                "fuente": "Saint-Simon, Mémoires, sobre la negativa del mariscal d'Huxelles (1718)",
-                "resumen": "Saint-Simon cuenta cómo Huxelles se negó a firmar y cómo terminó cediendo, y lo pinta como un hombre más preocupado por su puesto que por sus principios.",
-                "sesgo": "Saint-Simon desprecia a Huxelles.",
+                "fuente": "Saint-Simon, Mémoires, sobre la conspiración de Cellamare (1718)",
+                "resumen": "Saint-Simon cuenta el arresto de los Maine con satisfacción y carga la culpa en la duquesa.",
+                "sesgo": "Enemigo declarado de los legitimados: celebra su caída.",
                 "conf": "probable",
                 "verificar_literal": true
               },
-              "decision": "Huxelles termina firmando. La Cuádruple Alianza se firma en Londres el 2 de agosto de 1718; en enero de 1719 Francia declara la guerra a España.",
+              "decision": "El duque y la duquesa de Maine son arrestados el 29 de diciembre de 1718 sin proceso; el embajador es llevado a la frontera. En enero de 1719 Francia declara la guerra a España.",
               "consecuencias": [
                 {
-                  "texto": "Se suprime la polisinodia el 24 de septiembre de 1718; Dubois pasa a ser secretario de Estado de Exteriores.",
-                  "fecha_iso": "1718-09-24"
+                  "texto": "Guerra contra España (1719–1720).",
+                  "fecha_iso": "1719-01-09"
                 },
                 {
-                  "texto": "Guerra contra España (1719–1720), hasta la adhesión de Felipe V a la alianza.",
-                  "fecha_iso": "1720-02-17"
+                  "texto": "Felipe V despide a Alberoni.",
+                  "fecha_iso": "1719-12-05"
+                }
+              ]
+            }
+          },
+          {
+            "id": "conf-reg-pontoise",
+            "fecha": "Jul. 1720",
+            "titulo": "El Parlamento a Pontoise",
+            "decision_corta": "Destierro del Parlamento a Pontoise",
+            "decision_fecha_iso": "1720-07-21",
+            "detalle": "Tras la quiebra del Sistema y el motín de la calle Vivienne, el Parlamento se niega a registrar los edictos de Law. El Regente lo destierra.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1720-07-18",
+              "membrete": "París, Palais-Royal, 18 de julio de 1720",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: ayer por la mañana la multitud que esperaba ante el Banco, en la calle Vivienne, se aplastó contra las rejas. Hubo muertos. Llevaron los cuerpos ante el Palais-Royal y la carroza de Law fue apedreada.",
+                  "El Parlamento se niega a registrar el edicto que da a la Compañía de las Indias el comercio a perpetuidad. Los magistrados dicen en voz alta que el Sistema ha arruinado a los tenedores de rentas y que no pondrán su nombre bajo la quiebra.",
+                  "No se puede gobernar con el Parlamento en contra y París en la calle. Le ruego que decida si se lo castiga, se lo aleja o se le da la razón."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El Sistema",
+                  "miembros": [
+                    {
+                      "nombre": "John Law",
+                      "id": "p103"
+                    },
+                    {
+                      "nombre": "Abate Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Registrar los edictos y salvar la Compañía.",
+                  "teme": "Que el Parlamento hunda lo que queda de confianza.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El Parlamento",
+                  "miembros": [
+                    {
+                      "nombre": "Primer presidente de Mesmes",
+                      "id": "p60"
+                    }
+                  ],
+                  "quiere": "Frenar a Law y recuperar el papel que perdió en el lit de justice de 1718.",
+                  "teme": "Un destierro lejos de París, a Blois o más allá.",
+                  "conf": "establecido"
+                },
+                {
+                  "nombre": "La Cancillería",
+                  "miembros": [
+                    {
+                      "nombre": "D'Aguesseau",
+                      "id": "p141"
+                    }
+                  ],
+                  "quiere": "Un acuerdo que no rompa con los magistrados de los que viene.",
+                  "teme": "Quedar como el canciller del destierro.",
+                  "conf": "probable"
+                }
+              ],
+              "pregunta": "¿Qué se hace con el Parlamento?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Desterrarlo a Pontoise",
+                  "resumen": "Lejos de París, pero no tanto como para que la justicia se pare.",
+                  "quien": "El Regente",
+                  "historica": true,
+                  "consecuencias": [
+                    {
+                      "texto": "El Parlamento se instala en Pontoise el 21 de julio de 1720.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Vuelve a París en diciembre, tras registrar la declaración sobre la bula Unigenitus.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "Law sale de París en diciembre de 1720.",
+                      "conf": "establecido"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Desterrarlo a Blois",
+                  "resumen": "Un castigo ejemplar, lejos de la capital.",
+                  "quien": "Los duros del despacho",
+                  "consecuencias": [
+                    {
+                      "texto": "La justicia de París se paraliza y los abogados dejan de pleitear.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El Parlamento se vuelve el héroe de los arruinados.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Lit de justice",
+                  "resumen": "El Rey impone el registro en persona, como en 1718.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "El edicto queda registrado, pero París ve al Rey niño firmando la ruina.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Sacrificar a Law",
+                  "resumen": "Despedir al interventor y retirar el edicto.",
+                  "quien": "D'Aguesseau y el Parlamento",
+                  "consecuencias": [
+                    {
+                      "texto": "El Parlamento gana y el Regente pierde el instrumento con que pagaba la deuda.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La caída de Law llega cinco meses antes.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Mathieu Marais, Journal et mémoires, julio de 1720",
+                "resumen": "El abogado Marais anota el aplastamiento de la calle Vivienne y la salida de los magistrados hacia Pontoise, con simpatía por el Parlamento.",
+                "sesgo": "Abogado del Parlamento, hostil a Law.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "El Parlamento es desterrado a Pontoise el 21 de julio de 1720. Vuelve en diciembre, tras registrar la declaración sobre la bula.",
+              "consecuencias": [
+                {
+                  "texto": "Law sale de París.",
+                  "fecha_iso": "1720-12-14"
+                },
+                {
+                  "texto": "Se ordena el visa de los papeles del Sistema.",
+                  "fecha_iso": "1721-01-26"
                 }
               ]
             }
@@ -5210,7 +5541,1798 @@
             }
           }
         ],
-        "nota_interna": "Los papeles y vínculos resumen hechos establecidos y lecturas comunes (Saint-Simon, Dupilet); las sesiones concretas de 1722 no están documentadas una a una."
+        "nota_interna": "Los papeles y vínculos resumen hechos establecidos y lecturas comunes (Saint-Simon, Dupilet); las sesiones concretas de 1722 no están documentadas una a una.",
+        "roles_desde": "1722-02",
+        "anios": [
+          {
+            "anio": "1715",
+            "resumen": "Muere Luis XIV el 1 de septiembre. El Parlamento da a Orleans la regencia plena (2 sept.) y una declaración crea los consejos de la polisinodia (15 sept.). El Rey, de cinco años, pasa a Vincennes y el 30 de diciembre a las Tullerías: la corte vivirá siete años en París."
+          },
+          {
+            "anio": "1716",
+            "resumen": "Año de las finanzas heredadas de la guerra: Cámara de justicia contra los financieros (marzo) y banco general de Law (mayo). Dubois negocia en secreto con Inglaterra."
+          },
+          {
+            "anio": "1717",
+            "resumen": "Triple Alianza con Inglaterra y las Provincias Unidas (4 ene.). Muere el canciller Voysin y d'Aguesseau recibe la Cancillería. Pedro el Grande visita París. Un edicto de julio quita a los legitimados el derecho a suceder. Nace la Compañía de Occidente."
+          },
+          {
+            "anio": "1718",
+            "resumen": "Año de la ruptura: d'Argenson toma los sellos y las finanzas (enero), Cuádruple Alianza (2 ago.), lit de justice contra Maine y el Parlamento (26 ago.), fin de la polisinodia (24 sept.) y conspiración de Cellamare (diciembre)."
+          },
+          {
+            "anio": "1719",
+            "resumen": "Guerra contra España, declarada el 9 de enero. El Sistema de Law en su apogeo: Banco Real, Compañía de las Indias y arriendo de las granjas. Felipe V despide a Alberoni en diciembre."
+          },
+          {
+            "anio": "1720",
+            "resumen": "Law interventor general (5 ene.) y quiebra del Sistema: arrêt del 21 de mayo, avalancha en la calle Vivienne y Parlamento desterrado a Pontoise (21 jul.). Peste en Marsella. Law sale de París en diciembre."
+          },
+          {
+            "anio": "1721",
+            "resumen": "Liquidación: el visa de los papeles de Law, a cargo de los hermanos Pâris. Paz y alianza con España (Madrid, 27 mar.) y doble compromiso de boda. Dubois cardenal (16 jul.)."
+          },
+          {
+            "anio": "1722",
+            "resumen": "Intercambio de princesas (9 ene.). Entran los cardenales y se van duques y mariscales (feb.). La corte vuelve a Versalles (15 jun.). Villeroy desterrado (13 ago.) y Dubois primer ministro (22 ago.). Consagración en Reims (25 oct.)."
+          },
+          {
+            "anio": "1723",
+            "resumen": "Mayoría del Rey (16 feb.): el Consejo de Regencia se extingue y vuelve el Consejo de Estado."
+          }
+        ],
+        "meses": [
+          {
+            "mes": "1715-09",
+            "resumen": "Muere Luis XIV el 1 de septiembre. Al día siguiente el Parlamento anula el reparto del testamento y da a Orleans la regencia plena; el 15, una declaración crea los consejos particulares, que llevarán sus asuntos al Consejo de Regencia.",
+            "temas": [
+              {
+                "ref": "conf-destino-en-haut",
+                "gab": "gab-1"
+              },
+              {
+                "id": "tema-reg-1715-09-sesion-parlamento",
+                "tema": "Sesión del Parlamento",
+                "detalle": "El Parlamento de París anula las cláusulas del testamento: Orleans preside con voto decisivo y elige a los consejeros. A cambio, el Parlamento recupera el derecho de amonestación.",
+                "conf": "confirmado",
+                "fecha": "2 sept. 1715",
+                "fecha_iso": "1715-09-02",
+                "expediente": {
+                  "fecha_iso": "1715-09-02",
+                  "conf": "confirmado",
+                  "situacion": "Luis XIV había previsto un Consejo de Regencia con nombres fijados por él, que decidiera por mayoría, y la custodia del Rey y de su Casa militar para el duque de Maine. En la sesión del 2 de septiembre el Parlamento anula esas cláusulas y Orleans obtiene la regencia plena.",
+                  "en_la_corte": "Los duques celebran el fin del gobierno de los secretarios; los legitimados pierden de golpe lo que el testamento les daba.",
+                  "en_el_despacho": "El Regente tiene que componer un consejo que no le quite la decisión y pagar al Parlamento el servicio prestado.",
+                  "posturas": [
+                    {
+                      "quien": "Felipe II de Orleans",
+                      "id": "p03",
+                      "postura": "Regencia plena y libertad para elegir a los consejeros"
+                    },
+                    {
+                      "quien": "Duque de Maine",
+                      "id": "p18",
+                      "postura": "El testamento al pie de la letra"
+                    },
+                    {
+                      "quien": "Primer presidente de Mesmes",
+                      "id": "p60",
+                      "postura": "El derecho de amonestación como precio del servicio"
+                    }
+                  ],
+                  "proximo_paso": "Fijar la lista del Consejo de Regencia y de los consejos particulares (declaración del 15 de septiembre).",
+                  "hitos": [
+                    {
+                      "fecha_iso": "1715-09-12",
+                      "texto": "Lit de justice que confirma la regencia en presencia del Rey."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "tema-reg-1715-09-polisinodia",
+                "tema": "Nacen los consejos",
+                "detalle": "Declaración que crea los consejos particulares (Conciencia, Asuntos Extranjeros, Guerra, Finanzas, Marina, Interior; después, Comercio). Sus presidentes examinan los asuntos y los llevan al Consejo de Regencia, el único que decide.",
+                "conf": "confirmado",
+                "fecha": "15 sept. 1715",
+                "fecha_iso": "1715-09-15"
+              },
+              {
+                "id": "tema-reg-1715-09-vincennes",
+                "tema": "El Rey a Vincennes",
+                "detalle": "El Rey niño deja Versalles y se instala en el castillo de Vincennes, por consejo de los médicos.",
+                "conf": "confirmado",
+                "fecha": "9 sept. 1715",
+                "fecha_iso": "1715-09-09"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p18",
+                "nombre": "Duque de Maine",
+                "papel": "Consejero; custodia de la persona del Rey",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p20",
+                "nombre": "Conde de Toulouse",
+                "papel": "Consejero; preside el consejo de Marina",
+                "conf": "confirmado"
+              },
+              {
+                "nombre": "Canciller Voysin",
+                "papel": "Consejero por su cargo de canciller",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1715-10",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1715-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1715-12",
+            "resumen": "El Rey deja Vincennes por las Tullerías: el gobierno queda en París, entre el Palais-Royal y el palacio del Rey.",
+            "temas": [
+              {
+                "id": "tema-reg-1715-12-tullerias",
+                "tema": "El Rey a las Tullerías",
+                "detalle": "El Rey se instala en las Tullerías. El Consejo de Regencia se reunirá allí hasta la vuelta a Versalles en 1722.",
+                "conf": "confirmado",
+                "fecha": "30 dic. 1715",
+                "fecha_iso": "1715-12-30"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1716-01",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-02",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-03",
+            "resumen": "Edicto de marzo: una Cámara de justicia persigue a los financieros que se enriquecieron con la guerra.",
+            "temas": [
+              {
+                "id": "tema-reg-1716-03-camara-justicia",
+                "tema": "Cámara de justicia",
+                "detalle": "Tribunal extraordinario contra los financieros y arrendadores de impuestos: confiscaciones, multas y delaciones premiadas. Recauda menos de lo previsto y se cierra en marzo de 1717.",
+                "conf": "confirmado",
+                "fecha": "Mar. 1716",
+                "fecha_iso": "1716-03-01",
+                "expediente": {
+                  "fecha_iso": "1716-03-01",
+                  "conf": "probable",
+                  "situacion": "La guerra de Sucesión dejó una deuda enorme. El consejo de Finanzas, presidido por Noailles, busca dinero en los que prestaron al Estado a precios de usura.",
+                  "en_la_corte": "Se publica quién paga y cuánto; algunos grandes señores protegen a sus financieros a cambio de una parte.",
+                  "en_el_despacho": "Hay que castigar sin hundir el crédito: los mismos financieros son los que adelantan el dinero del año.",
+                  "posturas": [
+                    {
+                      "quien": "Duque de Noailles",
+                      "id": "p24",
+                      "postura": "Presidente de Finanzas; impulsa la Cámara"
+                    },
+                    {
+                      "quien": "John Law",
+                      "id": "p103",
+                      "postura": "Propone otra salida: un banco y papel moneda"
+                    }
+                  ],
+                  "opciones": [
+                    "Castigo ejemplar y confiscaciones.",
+                    "Tasas negociadas con cada financiero.",
+                    "Renunciar a la Cámara y buscar crédito nuevo."
+                  ],
+                  "proximo_paso": "Fijar las tasas y cerrar la Cámara (marzo de 1717)."
+                }
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-noailles",
+                "papel": "Preside el consejo de Finanzas; lleva la Cámara de justicia",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1716-04",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-05",
+            "resumen": "Cartas patentes del 2 de mayo: Law abre su banco general, privado, con billetes convertibles.",
+            "temas": [
+              {
+                "id": "tema-reg-1716-05-banco-general",
+                "tema": "Banco general de Law",
+                "detalle": "Primer paso del Sistema: un banco privado que emite billetes y acepta los impuestos. Noailles y el consejo de Finanzas desconfían.",
+                "conf": "confirmado",
+                "fecha": "2 may. 1716",
+                "fecha_iso": "1716-05-02"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p103",
+                "nombre": "John Law",
+                "papel": "Fundador del banco general",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1716-06",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-07",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-08",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-09",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-10",
+            "resumen": "Dubois negocia en La Haya y en Hannover el acercamiento a Inglaterra, por encima del consejo de Asuntos Extranjeros.",
+            "temas": [
+              {
+                "id": "tema-reg-1716-10-hannover",
+                "tema": "Negociación de Hannover",
+                "detalle": "Dubois trata en secreto con Stanhope y Jorge I. El consejo de Asuntos Extranjeros, que preside Huxelles, se entera tarde.",
+                "conf": "probable",
+                "fecha": "Otoño de 1716",
+                "fecha_iso": "1716-10-01"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p07",
+                "nombre": "Guillaume Dubois",
+                "papel": "Negociador secreto del Regente",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1716-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1716-12",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1717-01",
+            "resumen": "Se firma en La Haya la Triple Alianza con Inglaterra y las Provincias Unidas. El Pretendiente Estuardo tiene que salir de Francia.",
+            "temas": [
+              {
+                "id": "tema-reg-1717-01-triple-alianza",
+                "tema": "Triple Alianza",
+                "detalle": "Inglaterra garantiza la sucesión de Orleans si el Rey muere; Francia aleja al Pretendiente y desmantela el puerto de Mardyck. Rompe con la diplomacia de Luis XIV.",
+                "conf": "confirmado",
+                "fecha": "4 ene. 1717",
+                "fecha_iso": "1717-01-04"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p07",
+                "nombre": "Guillaume Dubois",
+                "papel": "Autor del tratado",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1717-02",
+            "resumen": "Muere el canciller Voysin. D'Aguesseau, procurador general del Parlamento, pasa a canciller.",
+            "temas": [
+              {
+                "id": "tema-reg-1717-02-daguesseau",
+                "tema": "D'Aguesseau canciller",
+                "detalle": "Muerte de Voysin y nombramiento de d'Aguesseau, magistrado de prestigio y galicano, que entra con la Cancillería en el consejo.",
+                "conf": "confirmado",
+                "fecha": "2 feb. 1717",
+                "fecha_iso": "1717-02-02"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p141",
+                "nombre": "Henri François d'Aguesseau",
+                "papel": "Canciller y guardasellos",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1717-03",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1717-04",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1717-05",
+            "resumen": "El zar Pedro el Grande pasa mayo y junio en París; visita al Rey niño en las Tullerías.",
+            "temas": [
+              {
+                "id": "tema-reg-1717-05-zar",
+                "tema": "El zar en París",
+                "detalle": "Visita de Pedro el Grande. Busca una alianza que el Regente no le da: Francia acaba de firmar con Inglaterra.",
+                "conf": "confirmado",
+                "fecha": "May.–jun. 1717",
+                "fecha_iso": "1717-05-07"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1717-06",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1717-07",
+            "resumen": "Edicto de julio: los legitimados pierden el derecho a suceder en el trono que Luis XIV les había dado en 1714.",
+            "temas": [
+              {
+                "id": "tema-reg-1717-07-edicto-legitimados",
+                "tema": "Edicto contra los legitimados",
+                "detalle": "Los príncipes de la sangre ganan la querella: Maine y Toulouse conservan su rango en vida, pero ya no pueden heredar la corona.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1717",
+                "fecha_iso": "1717-07-01"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p18",
+                "nombre": "Duque de Maine",
+                "papel": "Pierde el derecho a suceder",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "cr-conde",
+                "papel": "Encabeza la querella de los príncipes de la sangre",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1717-08",
+            "resumen": "Law funda la Compañía de Occidente, con el monopolio de la Luisiana.",
+            "temas": [
+              {
+                "id": "tema-reg-1717-08-occidente",
+                "tema": "Compañía de Occidente",
+                "detalle": "Compañía por acciones con el comercio de la Luisiana; las acciones se pagan en billetes de Estado. Es el segundo pie del Sistema.",
+                "conf": "confirmado",
+                "fecha": "Ago. 1717",
+                "fecha_iso": "1717-08-01"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p103",
+                "nombre": "John Law",
+                "papel": "Director de la Compañía de Occidente",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1717-09",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1717-10",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1717-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1717-12",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-01",
+            "resumen": "El Regente quita los sellos a d'Aguesseau y se los da a d'Argenson, teniente de policía, que preside también las Finanzas. Noailles deja el consejo de Finanzas.",
+            "temas": [
+              {
+                "id": "tema-reg-1718-01-argenson",
+                "tema": "D'Argenson con los sellos",
+                "detalle": "D'Aguesseau, contrario a Law, es enviado a Fresnes; d'Argenson recibe los sellos y la presidencia de Finanzas. Noailles deja las Finanzas y pasa a sentarse en el Consejo de Regencia.",
+                "conf": "confirmado",
+                "fecha": "28 ene. 1718",
+                "fecha_iso": "1718-01-28"
+              }
+            ],
+            "agentes": [
+              {
+                "nombre": "Marc-René d'Argenson",
+                "papel": "Guardasellos y presidente de Finanzas",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p141",
+                "nombre": "Henri François d'Aguesseau",
+                "papel": "Canciller sin los sellos, en Fresnes",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1718-02",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-03",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-04",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-05",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-06",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-07",
+            "resumen": "Dubois ha cerrado en Londres el tratado contra España. El presidente de Asuntos Extranjeros se niega a firmar.",
+            "temas": [
+              {
+                "ref": "conf-reg-huxelles"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-huxelles",
+                "papel": "Se niega a firmar la alianza contra España",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1718-08",
+            "resumen": "Cuádruple Alianza (2 ago.) y lit de justice en las Tullerías (26 ago.): el Parlamento es humillado, Maine pierde la educación del Rey y Monsieur le Duc la recibe.",
+            "temas": [
+              {
+                "ref": "conf-reg-legitimados"
+              },
+              {
+                "id": "tema-reg-1718-08-cuadruple",
+                "tema": "Cuádruple Alianza",
+                "detalle": "Francia, Inglaterra, el Emperador y Holanda imponen a Felipe V la renuncia a Italia. España se niega: se va hacia la guerra.",
+                "conf": "confirmado",
+                "fecha": "2 ago. 1718",
+                "fecha_iso": "1718-08-02"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-conde",
+                "papel": "Recibe la superintendencia de la educación del Rey",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p18",
+                "nombre": "Duque de Maine",
+                "papel": "Pierde la educación del Rey",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1718-09",
+            "resumen": "Se suprimen los consejos particulares, salvo el de Marina. Vuelven los secretarios de Estado y Dubois recibe Exteriores.",
+            "temas": [
+              {
+                "id": "tema-reg-1718-09-fin-polisinodia",
+                "tema": "Fin de la polisinodia",
+                "detalle": "El Regente disuelve los consejos de los grandes señores y vuelve al despacho con secretarios de Estado. El Consejo de Regencia sigue, pero los asuntos se preparan fuera.",
+                "conf": "confirmado",
+                "fecha": "24 sept. 1718",
+                "fecha_iso": "1718-09-24"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p07",
+                "nombre": "Guillaume Dubois",
+                "papel": "Secretario de Estado de Exteriores",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p27",
+                "nombre": "Claude Le Blanc",
+                "papel": "Secretario de Estado de Guerra",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1718-10",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1718-12",
+            "resumen": "Se descubre la conspiración del embajador de España, Cellamare, con la corte de Sceaux. El 29 son arrestados los duques de Maine.",
+            "temas": [
+              {
+                "ref": "conf-reg-cellamare"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p18",
+                "nombre": "Duque de Maine",
+                "papel": "Arrestado el 29 de diciembre",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p19",
+                "nombre": "Duquesa de Maine",
+                "papel": "Arrestada; alma de la conjura",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1719-01",
+            "resumen": "Francia declara la guerra a España. Berwick mandará el ejército de los Pirineos.",
+            "temas": [
+              {
+                "id": "tema-reg-1719-01-guerra-espana",
+                "tema": "Guerra contra España",
+                "detalle": "Declaración de guerra al nieto de Luis XIV. Una parte del consejo y de la corte la vive como una traición a la casa de Borbón.",
+                "conf": "confirmado",
+                "fecha": "9 ene. 1719",
+                "fecha_iso": "1719-01-09"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-villars",
+                "papel": "Hostil a la guerra contra España",
+                "conf": "probable"
+              }
+            ]
+          },
+          {
+            "mes": "1719-02",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-03",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-04",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-05",
+            "resumen": "La Compañía de Occidente absorbe a las demás y pasa a llamarse Compañía de las Indias.",
+            "temas": [
+              {
+                "id": "tema-reg-1719-05-indias",
+                "tema": "Compañía de las Indias",
+                "detalle": "Law reúne el comercio colonial en una sola compañía; en los meses siguientes toma la moneda, las granjas y la recaudación. Las acciones suben sin freno.",
+                "conf": "confirmado",
+                "fecha": "May. 1719",
+                "fecha_iso": "1719-05-01"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p103",
+                "nombre": "John Law",
+                "papel": "Director de la Compañía de las Indias",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1719-06",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-07",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-08",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-09",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-10",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1719-12",
+            "resumen": "Felipe V despide a Alberoni, su primer ministro, condición de los aliados para la paz.",
+            "temas": [
+              {
+                "id": "tema-reg-1719-12-alberoni",
+                "tema": "Caída de Alberoni",
+                "detalle": "Con Alberoni fuera, España se prepara para entrar en la Cuádruple Alianza y la guerra se acaba.",
+                "conf": "confirmado",
+                "fecha": "5 dic. 1719",
+                "fecha_iso": "1719-12-05"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1720-01",
+            "resumen": "Law, convertido al catolicismo en diciembre, es nombrado interventor general de Finanzas.",
+            "temas": [
+              {
+                "id": "tema-reg-1720-01-law-interventor",
+                "tema": "Law interventor general",
+                "detalle": "Un escocés, protestante hasta hace un mes, toma las finanzas del reino. El Sistema llega a su punto más alto.",
+                "conf": "confirmado",
+                "fecha": "5 ene. 1720",
+                "fecha_iso": "1720-01-05"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p103",
+                "nombre": "John Law",
+                "papel": "Interventor general de Finanzas",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1720-02",
+            "resumen": "España se adhiere a la Cuádruple Alianza en La Haya: fin de la guerra.",
+            "temas": [
+              {
+                "id": "tema-reg-1720-02-paz-espana",
+                "tema": "Paz con España",
+                "detalle": "Felipe V renuncia a Italia y acepta los términos de los aliados. Queda abierta la reconciliación entre las dos ramas de Borbón.",
+                "conf": "confirmado",
+                "fecha": "17 feb. 1720",
+                "fecha_iso": "1720-02-17"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1720-03",
+            "resumen": "En Nantes se ejecuta a cuatro nobles bretones de la conspiración de Pontcallec.",
+            "temas": [
+              {
+                "id": "tema-reg-1720-03-pontcallec",
+                "tema": "Ejecuciones de Nantes",
+                "detalle": "Pontcallec y otros tres nobles, que habían buscado apoyo español contra la Regencia, son decapitados. Son las únicas ejecuciones políticas de la Regencia.",
+                "conf": "confirmado",
+                "fecha": "26 mar. 1720",
+                "fecha_iso": "1720-03-26"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1720-04",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1720-05",
+            "resumen": "El arrêt del 21 de mayo reduce a la mitad, por etapas, el valor de billetes y acciones. El pánico obliga a revocarlo el 27.",
+            "temas": [
+              {
+                "id": "tema-reg-1720-05-arret-21-mayo",
+                "tema": "Arrêt del 21 de mayo",
+                "detalle": "Primera grieta oficial del Sistema. El Parlamento protesta; la confianza no vuelve aunque el arrêt se revoque.",
+                "conf": "confirmado",
+                "fecha": "21 may. 1720",
+                "fecha_iso": "1720-05-21"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p103",
+                "nombre": "John Law",
+                "papel": "Interventor general; el Sistema se tambalea",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1720-06",
+            "resumen": "El Regente llama de nuevo a d'Aguesseau y le devuelve los sellos para calmar al Parlamento. Dubois es consagrado arzobispo de Cambrai.",
+            "temas": [
+              {
+                "id": "tema-reg-1720-06-vuelve-daguesseau",
+                "tema": "Vuelve d'Aguesseau",
+                "detalle": "D'Argenson entrega los sellos; d'Aguesseau vuelve de Fresnes con ellos.",
+                "conf": "confirmado",
+                "fecha": "8 jun. 1720",
+                "fecha_iso": "1720-06-08"
+              },
+              {
+                "id": "tema-reg-1720-06-dubois-cambrai",
+                "tema": "Dubois arzobispo",
+                "detalle": "Consagración de Dubois como arzobispo de Cambrai. El cardenal de Rohan es uno de los consagrantes.",
+                "conf": "confirmado",
+                "fecha": "9 jun. 1720",
+                "fecha_iso": "1720-06-09"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p141",
+                "nombre": "Henri François d'Aguesseau",
+                "papel": "Canciller con los sellos",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1720-07",
+            "resumen": "Avalancha mortal ante el Banco en la calle Vivienne (17 jul.) y destierro del Parlamento a Pontoise (21 jul.). En Marsella se declara la peste.",
+            "temas": [
+              {
+                "ref": "conf-reg-pontoise"
+              },
+              {
+                "id": "tema-reg-1720-07-peste",
+                "tema": "Peste de Marsella",
+                "detalle": "La peste llega con el Grand-Saint-Antoine, que entró en el puerto el 25 de mayo. Se ordena un cordón sanitario en Provenza.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1720",
+                "fecha_iso": "1720-07-01"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p60",
+                "nombre": "Primer presidente de Mesmes",
+                "papel": "Lleva al Parlamento a Pontoise",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p103",
+                "nombre": "John Law",
+                "papel": "Blanco de la ira de París",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1720-08",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1720-09",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1720-10",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1720-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1720-12",
+            "resumen": "El Parlamento registra la declaración sobre la bula y vuelve a París. Law deja la capital y después el reino.",
+            "temas": [
+              {
+                "id": "tema-reg-1720-12-huida-law",
+                "tema": "Law sale de París",
+                "detalle": "Law entrega el control de las finanzas y sale de París; poco después cruza la frontera. Queda la deuda del Sistema por liquidar.",
+                "conf": "confirmado",
+                "fecha": "14 dic. 1720",
+                "fecha_iso": "1720-12-14"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p103",
+                "nombre": "John Law",
+                "papel": "Sale de París",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1721-01",
+            "resumen": "Se ordena el visa: cada tenedor de papeles del Sistema tiene que declararlos. Lo dirigen los hermanos Pâris.",
+            "temas": [
+              {
+                "ref": "tema-reg-visa-papeles-law"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p99",
+                "nombre": "Joseph Pâris-Duverney",
+                "papel": "Dirige el visa",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1721-02",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1721-03",
+            "resumen": "Tratado de Madrid con España; tras él, la negociación de las dos bodas.",
+            "temas": [
+              {
+                "id": "tema-reg-1721-03-tratado-madrid",
+                "tema": "Tratado de Madrid",
+                "detalle": "Alianza defensiva entre Francia y España. Abre la puerta a la reconciliación dinástica y al Congreso de Cambrai.",
+                "conf": "confirmado",
+                "fecha": "27 mar. 1721",
+                "fecha_iso": "1721-03-27"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1721-04",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1721-05",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1721-06",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1721-07",
+            "resumen": "Dubois recibe el capelo (16 jul.). A fin de mes el Rey cae enfermo y la corte teme por su vida.",
+            "temas": [
+              {
+                "id": "tema-reg-1721-07-capelo",
+                "tema": "Dubois cardenal",
+                "detalle": "Inocencio XIII le da el capelo. Como cardenal podrá reclamar precedencia sobre duques y mariscales si entra en el consejo.",
+                "conf": "confirmado",
+                "fecha": "16 jul. 1721",
+                "fecha_iso": "1721-07-16"
+              },
+              {
+                "id": "tema-reg-1721-07-enfermedad-rey",
+                "tema": "Enfermedad del Rey",
+                "detalle": "Unos días de fiebre del Rey bastan para que todos piensen en la sucesión: si muere, reina Orleans. Se celebran tedeums por su curación en agosto.",
+                "conf": "probable",
+                "fecha": "Fin. jul. 1721",
+                "fecha_iso": "1721-07-31"
+              }
+            ],
+            "agentes": [
+              {
+                "id": "p07",
+                "nombre": "Guillaume Dubois",
+                "papel": "Cardenal",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1721-08",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1721-09",
+            "resumen": "El consejo conoce el doble compromiso: el Rey con la Infanta y la hija del Regente con el príncipe de Asturias.",
+            "temas": [
+              {
+                "ref": "conf-reg-matrimonios"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1721-10",
+            "resumen": "Saint-Simon sale hacia Madrid como embajador extraordinario para pedir la mano de la Infanta.",
+            "temas": [
+              {
+                "id": "tema-reg-1721-10-embajada",
+                "tema": "Saint-Simon a Madrid",
+                "detalle": "El duque pide para su casa honores españoles (la grandeza) a cambio de la embajada.",
+                "conf": "probable",
+                "fecha": "Oct. 1721",
+                "fecha_iso": "1721-10-23"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-saintsimon",
+                "papel": "Embajador extraordinario en Madrid",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1721-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1721-12",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1722-01",
+            "resumen": "Intercambio de princesas en el Bidasoa y boda en Lerma de la hija del Regente con el príncipe de Asturias.",
+            "temas": [
+              {
+                "ref": "conf-intercambio-princesas",
+                "gab": "gab-1"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1722-02",
+            "resumen": "Dubois y el cardenal de Rohan entran en el consejo con precedencia de cardenales. El 22, Villars, Noailles y otros dejan de asistir. El 28, d'Aguesseau es desterrado.",
+            "temas": [
+              {
+                "id": "tema-reg-1722-02-cardenales",
+                "tema": "Entran los cardenales",
+                "detalle": "Como cardenales, Dubois y Rohan se sientan por encima de duques, pares y mariscales. Quien no lo acepta, deja de venir.",
+                "conf": "confirmado",
+                "fecha": "Feb. 1722",
+                "fecha_iso": "1722-02-01",
+                "expediente": {
+                  "fecha_iso": "1722-02-01",
+                  "conf": "confirmado",
+                  "situacion": "El Regente admite en el Consejo de Regencia a los cardenales Dubois y Rohan. La precedencia de los cardenales sobre los duques y pares es la regla en Roma y en la capilla, no en un consejo de Francia.",
+                  "en_la_corte": "Los duques lo leen como una humillación calculada; los mariscales, como el triunfo del hijo del boticario.",
+                  "en_el_despacho": "Dubois quiere el consejo para él solo antes de la mayoría: si los grandes se van por su propio pie, nadie los ha echado.",
+                  "posturas": [
+                    {
+                      "quien": "Guillaume Dubois",
+                      "id": "p07",
+                      "postura": "Precedencia de cardenal"
+                    },
+                    {
+                      "quien": "Cardenal de Rohan",
+                      "id": "p32",
+                      "postura": "Hace que la precedencia parezca una regla"
+                    },
+                    {
+                      "quien": "Mariscal de Villars",
+                      "id": "p23",
+                      "postura": "No se sentará por debajo"
+                    },
+                    {
+                      "quien": "Duque de Noailles",
+                      "id": "p24",
+                      "postura": "Se retira con los mariscales"
+                    }
+                  ],
+                  "opciones": [
+                    "Aceptar la precedencia y seguir en el consejo.",
+                    "Dejar de asistir.",
+                    "Protestar ante el Regente y pedir una regla escrita."
+                  ],
+                  "proximo_paso": "Ver quién se presenta a la próxima sesión.",
+                  "hitos": [
+                    {
+                      "fecha_iso": "1722-02-22",
+                      "texto": "Villars y Noailles dejan de asistir."
+                    },
+                    {
+                      "fecha_iso": "1722-02-28",
+                      "texto": "D'Aguesseau desterrado a Fresnes; Armenonville recibe los sellos."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "tema-reg-1722-02-daguesseau",
+                "tema": "Destierro del canciller",
+                "detalle": "D'Aguesseau vuelve a Fresnes; Fleuriau d'Armenonville recibe los sellos.",
+                "conf": "confirmado",
+                "fecha": "28 feb. 1722",
+                "fecha_iso": "1722-02-28"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-dubois",
+                "papel": "Entra con precedencia de cardenal",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "cr-rohan",
+                "papel": "Entra con Dubois",
+                "conf": "probable"
+              },
+              {
+                "asiento_id": "cr-villars",
+                "papel": "Deja de asistir el 22",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "cr-noailles",
+                "papel": "Deja de asistir",
+                "conf": "probable"
+              },
+              {
+                "id": "p141",
+                "nombre": "Henri François d'Aguesseau",
+                "papel": "Desterrado a Fresnes",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1722-03",
+            "resumen": "La Infanta Mariana Victoria llega a París para ser criada como futura reina.",
+            "temas": [
+              {
+                "id": "tema-reg-1722-03-infanta",
+                "tema": "La Infanta en París",
+                "detalle": "Entrada de la Infanta, de tres años. Se instala en el Louvre.",
+                "conf": "confirmado",
+                "fecha": "2 mar. 1722",
+                "fecha_iso": "1722-03-02"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1722-04",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1722-05",
+            "resumen": "El duque de Noailles, que dejó el consejo en febrero, es desterrado a sus tierras.",
+            "temas": [
+              {
+                "id": "tema-reg-1722-05-noailles",
+                "tema": "Destierro de Noailles",
+                "detalle": "Noailles paga su retirada del consejo y su amistad con d'Aguesseau.",
+                "conf": "probable",
+                "fecha": "May. 1722",
+                "fecha_iso": "1722-05-01"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-noailles",
+                "papel": "Desterrado a sus tierras",
+                "conf": "probable"
+              }
+            ]
+          },
+          {
+            "mes": "1722-06",
+            "resumen": "La corte vuelve a Versalles el 15 de junio. El consejo sigue reuniéndose, pero lo decisivo se trata entre el Regente y Dubois.",
+            "temas": [
+              {
+                "ref": "tema-reg-vuelta-versalles"
+              },
+              {
+                "ref": "conf-reg-sin-voces"
+              },
+              {
+                "ref": "tema-reg-preparar-mayoria"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1722-07",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1722-08",
+            "resumen": "Villeroy, gobernador del Rey, es arrestado en Versalles y llevado a Lyon. El 22, Dubois es nombrado primer ministro.",
+            "temas": [
+              {
+                "id": "tema-reg-1722-08-villeroy",
+                "tema": "Arresto de Villeroy",
+                "detalle": "El gobernador, que no dejaba al Rey a solas con el Regente, es sacado de Versalles.",
+                "conf": "confirmado",
+                "fecha": "13 ago. 1722",
+                "fecha_iso": "1722-08-13"
+              },
+              {
+                "id": "tema-reg-1722-08-primer-ministro",
+                "tema": "Dubois primer ministro",
+                "detalle": "Primer titular del cargo desde Mazarino. El Consejo de Regencia ya solo registra.",
+                "conf": "confirmado",
+                "fecha": "22 ago. 1722",
+                "fecha_iso": "1722-08-22"
+              }
+            ],
+            "agentes": [
+              {
+                "asiento_id": "cr-villeroy",
+                "papel": "Arrestado y desterrado a Lyon",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "cr-dubois",
+                "papel": "Primer ministro",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p08",
+                "nombre": "André-Hercule de Fleury",
+                "papel": "Preceptor del Rey",
+                "conf": "confirmado"
+              }
+            ]
+          },
+          {
+            "mes": "1722-09",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1722-10",
+            "resumen": "Consagración de Luis XV en Reims el 25 de octubre.",
+            "temas": [
+              {
+                "id": "tema-reg-1722-10-consagracion",
+                "tema": "Consagración en Reims",
+                "detalle": "El Rey es ungido en Reims; la mayoría llegará cuatro meses después.",
+                "conf": "confirmado",
+                "fecha": "25 oct. 1722",
+                "fecha_iso": "1722-10-25"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1722-11",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1722-12",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1723-01",
+            "documentado": false,
+            "temas": [],
+            "agentes": []
+          },
+          {
+            "mes": "1723-02",
+            "resumen": "El 16 de febrero el Rey entra en su decimocuarto año: mayoría legal. El Consejo de Regencia deja de existir.",
+            "temas": [
+              {
+                "id": "tema-reg-1723-02-mayoria",
+                "tema": "Fin de la Regencia",
+                "detalle": "Termina la Regencia. El Rey mantiene a Orleans y Dubois; vuelve el Consejo de Estado.",
+                "conf": "confirmado",
+                "fecha": "16 feb. 1723",
+                "fecha_iso": "1723-02-16"
+              }
+            ],
+            "agentes": []
+          }
+        ],
+        "ocupacion": {
+          "cr-orleans": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p03",
+                "nombre": "Felipe II de Orleans"
+              },
+              "capsula": {
+                "texto": "Regente con poder pleno",
+                "tono": "verde"
+              },
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1723-02-16",
+              "estado": "fin_prox",
+              "titular": {
+                "id": "p03",
+                "nombre": "Felipe II de Orleans"
+              },
+              "capsula": {
+                "texto": "Fin de la Regencia",
+                "tono": "azul"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "cr-conde": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p12",
+                "nombre": "Luis Enrique de Borbón"
+              },
+              "capsula": {
+                "texto": "Jefe del consejo",
+                "tono": "verde"
+              },
+              "conf": "confirmado",
+              "resumen": "Jefe del Consejo de Regencia. Tiene veintitrés años: el testamento lo dejaba fuera hasta los veinticuatro y el Regente lo admite."
+            },
+            {
+              "desde": "1718-08-26",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p12",
+                "nombre": "Luis Enrique de Borbón"
+              },
+              "capsula": {
+                "texto": "Jefe · Superint. de la educación",
+                "tono": "verde"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "cr-dubois": [
+            {
+              "desde": "1715-09-02",
+              "estado": "vacante_prox",
+              "fuera": true,
+              "titular": {
+                "id": "p07",
+                "nombre": "Guillaume Dubois"
+              },
+              "capsula": {
+                "texto": "Sin asiento",
+                "tono": "azul"
+              },
+              "conf": "confirmado",
+              "resumen": "Antiguo preceptor y hombre de confianza del Regente; negocia fuera del consejo."
+            },
+            {
+              "desde": "1718-09-24",
+              "estado": "vacante_prox",
+              "fuera": true,
+              "titular": {
+                "id": "p07",
+                "nombre": "Guillaume Dubois"
+              },
+              "capsula": {
+                "texto": "Secretario de Exteriores",
+                "tono": "azul"
+              },
+              "conf": "confirmado",
+              "resumen": "Secretario de Estado de Exteriores; despacha con el Regente sin sentarse en el consejo."
+            },
+            {
+              "desde": "1721-07-16",
+              "estado": "vacante_prox",
+              "fuera": true,
+              "titular": {
+                "id": "p07",
+                "nombre": "Guillaume Dubois"
+              },
+              "capsula": {
+                "texto": "Cardenal, aún sin asiento",
+                "tono": "azul"
+              },
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1722-02-01",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p07",
+                "nombre": "Guillaume Dubois"
+              },
+              "capsula": {
+                "texto": "Entra con precedencia",
+                "tono": "verde"
+              },
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1722-08-22",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p07",
+                "nombre": "Guillaume Dubois"
+              },
+              "capsula": {
+                "texto": "Primer ministro",
+                "tono": "verde"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "cr-rohan": [
+            {
+              "desde": "1715-09-02",
+              "estado": "vacante_prox",
+              "fuera": true,
+              "titular": {
+                "id": "p32",
+                "nombre": "Armand Gaston de Rohan"
+              },
+              "capsula": {
+                "texto": "Sin asiento",
+                "tono": "azul"
+              },
+              "conf": "confirmado",
+              "resumen": "Cardenal y Gran Limosnero; cabeza de los obispos que aceptan la bula Unigenitus."
+            },
+            {
+              "desde": "1722-02-01",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p32",
+                "nombre": "Armand Gaston de Rohan"
+              },
+              "capsula": {
+                "texto": "Entra con Dubois",
+                "tono": "verde"
+              },
+              "conf": "probable"
+            }
+          ],
+          "cr-saintsimon": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p22",
+                "nombre": "Duque de Saint-Simon"
+              },
+              "capsula": {
+                "texto": "Consejero desde 1715",
+                "tono": "verde"
+              },
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1721-10-23",
+              "estado": "ejercicio",
+              "fuera": true,
+              "titular": {
+                "id": "p22",
+                "nombre": "Duque de Saint-Simon"
+              },
+              "capsula": {
+                "texto": "Embajada en Madrid",
+                "tono": "azul"
+              },
+              "conf": "probable",
+              "resumen": "Embajador extraordinario en Madrid para pedir la mano de la Infanta y firmar los contratos de boda.",
+              "nota": "Fecha de regreso aproximada (primavera de 1722)."
+            },
+            {
+              "desde": "1722-04-15",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p22",
+                "nombre": "Duque de Saint-Simon"
+              },
+              "capsula": {
+                "texto": "De vuelta de Madrid",
+                "tono": "verde"
+              },
+              "conf": "dudoso"
+            }
+          ],
+          "cr-saintaignan": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "fuera": true,
+              "titular": {
+                "id": "p55",
+                "nombre": "Duque de Saint-Aignan"
+              },
+              "capsula": {
+                "texto": "Embajador en Madrid",
+                "tono": "azul"
+              },
+              "conf": "confirmado",
+              "resumen": "Embajador de Francia en Madrid desde 1714."
+            },
+            {
+              "desde": "1719-01-01",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p55",
+                "nombre": "Duque de Saint-Aignan"
+              },
+              "capsula": {
+                "texto": "Consejero",
+                "tono": "verde"
+              },
+              "conf": "dudoso",
+              "nota": "Fecha de entrada en el consejo sin verificar; se da desde su salida de Madrid al romperse con España."
+            }
+          ],
+          "cr-huxelles": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p159",
+                "nombre": "Mariscal d'Huxelles"
+              },
+              "capsula": {
+                "texto": "Preside Asuntos Extranjeros",
+                "tono": "azul"
+              },
+              "conf": "probable",
+              "nota": "Nombrado en el testamento (Lavisse); la base lo da consejero 1718–1723."
+            },
+            {
+              "desde": "1718-09-24",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p159",
+                "nombre": "Mariscal d'Huxelles"
+              },
+              "capsula": {
+                "texto": "Consejero",
+                "tono": "verde"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "cr-torcy": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p161",
+                "nombre": "Marqués de Torcy"
+              },
+              "capsula": {
+                "texto": "Ministro · Postas",
+                "tono": "verde"
+              },
+              "conf": "confirmado",
+              "resumen": "Último secretario de Exteriores de Luis XIV; el Regente lo llama al consejo y le deja la superintendencia de Postas."
+            },
+            {
+              "desde": "1722-01-01",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p161",
+                "nombre": "Marqués de Torcy"
+              },
+              "capsula": {
+                "texto": "Sin las Postas desde 1721",
+                "tono": "azul"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "cr-villars": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p23",
+                "nombre": "Mariscal de Villars"
+              },
+              "capsula": {
+                "texto": "Preside el consejo de Guerra",
+                "tono": "azul"
+              },
+              "conf": "probable"
+            },
+            {
+              "desde": "1718-09-24",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p23",
+                "nombre": "Mariscal de Villars"
+              },
+              "capsula": {
+                "texto": "Consejero",
+                "tono": "verde"
+              },
+              "conf": "probable"
+            },
+            {
+              "desde": "1722-02-22",
+              "estado": "exilio",
+              "titular": {
+                "id": "p23",
+                "nombre": "Mariscal de Villars"
+              },
+              "capsula": {
+                "texto": "Se retira el 22 feb.",
+                "tono": "rojo"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "cr-tallard": [
+            {
+              "desde": "1715-09-02",
+              "estado": "vacante_prox",
+              "fuera": true,
+              "titular": {
+                "id": "p160",
+                "nombre": "Mariscal de Tallard"
+              },
+              "capsula": {
+                "texto": "Sin asiento",
+                "tono": "azul"
+              },
+              "conf": "probable",
+              "resumen": "Vencido y prisionero en Blenheim (1704); el Regente no lo incluye en 1715."
+            },
+            {
+              "desde": "1718-01-01",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p160",
+                "nombre": "Mariscal de Tallard"
+              },
+              "capsula": {
+                "texto": "Consejero",
+                "tono": "verde"
+              },
+              "conf": "probable",
+              "nota": "La base lo da miembro desde 1717; mes sin verificar."
+            },
+            {
+              "desde": "1722-02-22",
+              "estado": "exilio",
+              "titular": {
+                "id": "p160",
+                "nombre": "Mariscal de Tallard"
+              },
+              "capsula": {
+                "texto": "Se retira por la precedencia",
+                "tono": "rojo"
+              },
+              "conf": "probable"
+            }
+          ],
+          "cr-noailles": [
+            {
+              "desde": "1715-09-02",
+              "estado": "vacante_prox",
+              "fuera": true,
+              "titular": {
+                "id": "p24",
+                "nombre": "Duque de Noailles"
+              },
+              "capsula": {
+                "texto": "Preside Finanzas",
+                "tono": "azul"
+              },
+              "conf": "confirmado",
+              "resumen": "Presidente del consejo de Finanzas de la polisinodia."
+            },
+            {
+              "desde": "1718-01-28",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p24",
+                "nombre": "Duque de Noailles"
+              },
+              "capsula": {
+                "texto": "Consejero",
+                "tono": "verde"
+              },
+              "conf": "probable"
+            },
+            {
+              "desde": "1722-02-22",
+              "estado": "exilio",
+              "titular": {
+                "id": "p24",
+                "nombre": "Duque de Noailles"
+              },
+              "capsula": {
+                "texto": "Se retira el 22 feb.",
+                "tono": "rojo"
+              },
+              "conf": "probable"
+            },
+            {
+              "desde": "1722-05-01",
+              "estado": "exilio",
+              "titular": {
+                "id": "p24",
+                "nombre": "Duque de Noailles"
+              },
+              "capsula": {
+                "texto": "Desterrado a sus tierras",
+                "tono": "rojo"
+              },
+              "conf": "probable"
+            }
+          ],
+          "cr-villeroy": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p09",
+                "nombre": "François de Neufville"
+              },
+              "capsula": {
+                "texto": "Gobernador del Rey",
+                "tono": "verde"
+              },
+              "conf": "confirmado",
+              "resumen": "Gobernador del Rey niño por el testamento y jefe del consejo de Finanzas; vigila cada encuentro del Rey con el Regente."
+            },
+            {
+              "desde": "1722-08-13",
+              "estado": "exilio",
+              "titular": {
+                "id": "p09",
+                "nombre": "François de Neufville"
+              },
+              "capsula": {
+                "texto": "Desterrado a Lyon",
+                "tono": "rojo"
+              },
+              "conf": "confirmado"
+            }
+          ],
+          "cr-lavrilliere": [
+            {
+              "desde": "1715-09-02",
+              "estado": "ejercicio",
+              "titular": {
+                "id": "p29",
+                "nombre": "Louis Phélypeaux (La Vrillière)"
+              },
+              "capsula": {
+                "texto": "Secretario, sin voto",
+                "tono": "azul"
+              },
+              "conf": "confirmado",
+              "resumen": "Secretario de Estado; asiste como secretario del consejo, sin voz deliberativa (Lavisse)."
+            }
+          ]
+        },
+        "nota_meses": "Agenda de septiembre de 1715 a febrero de 1723 (construcción del juego a partir de hechos fechados). Los meses con documentado:false no tienen asuntos del consejo fechados: se dejan vacíos, sin rellenar. Las sesiones no están documentadas una a una; un tema en un mes indica que el asunto estaba en juego, no que se votara ese día. Los papeles y vínculos generales (roles, vinculos) describen 1722 y solo se pintan desde roles_desde. Ocupación: fuera=true atenúa la silla (aún sin asiento o lejos del consejo). Pendiente de verificar: entrada de Saint-Aignan y Tallard, si Huxelles y Villars se sentaban ya en 1715 además de presidir sus consejos, regreso de Saint-Simon de Madrid, presencia de Toulouse."
       }
     },
     {

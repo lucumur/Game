@@ -1302,3 +1302,10 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-exp-banner{display:block;height:170px;border:1px solid rgba(219,182,94,.55);border-radius:var(--r);overflow:hidden;background:var(--paper);margin:0 0 4px}
 .gab-exp-banner img{width:100%;height:170px;object-fit:cover;object-position:center 35%;display:block}
 .gab-exp-img-ed{border-top:1px dashed var(--line);padding-top:8px}
+
+/* Consejo de Regencia: agenda de varios años (fila de años + meses del año elegido) */
+.gab-meses-multi{display:grid;gap:4px}
+.gab-anio-btn{font-family:var(--f-display);font-size:.8rem}
+.gab-anio-btn.dentro{color:var(--gilt);box-shadow:inset 0 -2px 0 rgba(219,182,94,.7)}
+.gab-mes-btn.vacio:not(.cur){color:rgba(244,236,218,.55)}
+@media(max-width:700px){.gab-meses-multi .gab-meses{grid-template-columns:repeat(auto-fit,minmax(46px,1fr))!important}}
