@@ -1122,6 +1122,193 @@
             }
           },
           {
+            "id": "conf-intercambio-princesas",
+            "fecha": "9 ene. 1722",
+            "titulo": "Intercambio de princesas",
+            "decision_corta": "Intercambio en la isla de los Faisanes, como estaba pactado",
+            "decision_fecha_iso": "1722-01-09",
+            "detalle": "La hija del Regente debe pasar a España y la Infanta a Francia. El pacto está firmado, pero nada es definitivo hasta que las princesas crucen el Bidasoa.",
+            "conf": "establecido",
+            "expediente": {
+              "fecha_iso": "1722-01-02",
+              "membrete": "París, Palais-Royal, 2 de enero de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                "parrafos": [
+                  "Monseñor: Mademoiselle de Montpensier está ya cerca de la frontera y la Infanta ha salido de Madrid. Si nada lo impide, el intercambio se hará en la isla de los Faisanes en los primeros días del mes.",
+                  "Todavía puede impedirse. Una niña de tres años en pleno invierno es una vida frágil: unas viruelas, unas fiebres, y el Rey se quedaría sin prometida y Vuestra Alteza con una hija casada en Madrid sin la contrapartida. En París hay quien dice que ese mismo riesgo le conviene a Vuestra Alteza, porque un Rey sin heredero le deja a un paso del trono.",
+                  "Madrid no perdonaría una marcha atrás y Londres no ve con gusto tanta amistad borbónica. Es preciso que Vuestra Alteza confirme las órdenes o las suspenda antes de que las comitivas lleguen al río."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde y muy obediente servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "La casa de Orleans",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe II de Orleans",
+                      "id": "p03"
+                    },
+                    {
+                      "nombre": "Mademoiselle de Montpensier",
+                      "id": "p84"
+                    }
+                  ],
+                  "quiere": "Ver a su hija reina de España y cerrar la enemistad con Felipe V.",
+                  "teme": "Que una ruptura reabra la hostilidad de Cellamare y de la guerra de 1719.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Madrid",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe V",
+                      "id": "p40"
+                    },
+                    {
+                      "nombre": "Mariana Victoria",
+                      "id": "p02"
+                    }
+                  ],
+                  "quiere": "Una hija reina de Francia y apoyo para los ducados italianos de Don Carlos.",
+                  "teme": "Que París se eche atrás y le deje en ridículo ante Europa.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El despacho",
+                  "miembros": [
+                    {
+                      "nombre": "Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "La paz en el sur sin perder la alianza inglesa.",
+                  "teme": "Que Londres lea las bodas como un bloque borbónico.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "La vieja corte",
+                  "miembros": [
+                    {
+                      "nombre": "Villeroy",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Un heredero cuanto antes para asegurar la línea de Luis XIV.",
+                  "teme": "Que una prometida niña deje la sucesión abierta durante diez años.",
+                  "conf": "licencia"
+                }
+              ],
+              "pregunta": "¿Se hace el intercambio en el Bidasoa?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Hacer el intercambio como está pactado",
+                  "resumen": "Las dos princesas cruzan la frontera en la isla de los Faisanes.",
+                  "quien": "El Regente y Dubois",
+                  "historica": true,
+                  "consecuencias": [
+                    {
+                      "texto": "Mademoiselle de Montpensier pasa a España y se casa en Lerma el 20 de enero.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "La Infanta entra en Francia como prometida del Rey.",
+                      "conf": "establecido"
+                    },
+                    {
+                      "texto": "El Rey no podrá tener heredero en muchos años.",
+                      "conf": "establecido"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Aplazarlo hasta la primavera",
+                  "resumen": "Las comitivas esperan; se alega el invierno y la salud de la Infanta.",
+                  "quien": "Los prudentes",
+                  "consecuencias": [
+                    {
+                      "texto": "Madrid sospecha una marcha atrás y lo dice.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Londres respira; el Congreso de Cambrai se retrasa.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Las dos princesas pasan el invierno lejos de casa, en tierra ajena.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Casar a Montpensier y dejar en suspenso la boda del Rey",
+                  "resumen": "Se cumple la mitad del pacto y se gana tiempo con la otra.",
+                  "quien": "La vieja corte",
+                  "consecuencias": [
+                    {
+                      "texto": "Felipe V lo vive como una afrenta a su hija.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "La boda de Montpensier queda en el aire: era un intercambio, no dos bodas.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "El Regente aparece como quien sacrifica al Rey por su familia.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "d",
+                  "opcion": "Romper el compromiso del Rey y buscar otra novia",
+                  "resumen": "Una princesa casadera: Portugal, el Imperio o la hija del zar, que Pedro I ofreció en 1717.",
+                  "quien": "Nadie lo pide en voz alta",
+                  "consecuencias": [
+                    {
+                      "texto": "Crisis abierta con Madrid y posible vuelta a la guerra fría de 1720.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Una novia en edad de casarse daría un heredero antes de la mayoría.",
+                      "conf": "licencia"
+                    },
+                    {
+                      "texto": "Cualquier candidata se discutirá por su religión y su rango.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Saint-Simon, Mémoires, embajada extraordinaria en España (1721–1722)",
+                "resumen": "Saint-Simon relata desde Madrid la petición de mano, la firma de los contratos y la ceremonia de Lerma, con todo el detalle del ceremonial español.",
+                "sesgo": "Escribe décadas después, engrandece su papel en la embajada y es hostil a Dubois.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "El 9 de enero de 1722 las princesas se cambian en la isla de los Faisanes. Mademoiselle de Montpensier se casa en Lerma el 20 de enero y la Infanta llega a París el 2 de marzo.",
+              "consecuencias": [
+                {
+                  "texto": "Boda del príncipe de Asturias con Luisa Isabel de Orleans en Lerma.",
+                  "fecha_iso": "1722-01-20"
+                },
+                {
+                  "texto": "La Infanta entra en París y se instala en el Louvre.",
+                  "fecha_iso": "1722-03-02"
+                },
+                {
+                  "texto": "En 1725 Monsieur le Duc devuelve la Infanta a España para casar al Rey con una princesa en edad de dar herederos: María Leszczyńska.",
+                  "fecha_iso": "1725-04-05"
+                }
+              ]
+            }
+          },
+          {
             "id": "conf-precedencia-cardenales",
             "fecha": "Feb. 1722",
             "titulo": "Querella de precedencia",
@@ -2520,51 +2707,7 @@
             "resumen": "La corte sigue en París, en las Tullerías. El despacho vive de la doble boda española: intercambio de princesas en el Bidasoa y boda del príncipe de Asturias con la hija del Regente.",
             "temas": [
               {
-                "tema": "Intercambio de princesas",
-                "detalle": "En la isla de los Faisanes, sobre el Bidasoa, Mademoiselle de Montpensier pasa a España y la Infanta Mariana Victoria a Francia.",
-                "conf": "confirmado",
-                "fecha": "9 ene. 1722",
-                "fecha_iso": "1722-01-09",
-                "expediente": {
-                  "fecha_iso": "1722-01-09",
-                  "conf": "probable",
-                  "situacion": "En la isla de los Faisanes, en mitad del Bidasoa, las dos cortes se cambian las novias en un pabellón levantado sobre la frontera. Mademoiselle de Montpensier, hija del Regente, de doce años, pasa a manos españolas para casarse con el príncipe de Asturias. La Infanta Mariana Victoria, de tres años, pasa a manos francesas como prometida de Luis XV. Es la pieza visible de la reconciliación sellada en 1721 tras la guerra de 1719–1720.",
-                  "en_la_corte": "En París se cuentan los años: un rey de doce y una prometida de tres no darán un delfín antes de una década. Los enemigos del Regente murmuran que eso le conviene, porque él es el heredero si el Rey muere sin hijos.",
-                  "en_el_despacho": "Cada detalle del ceremonial es un asunto de rango: quién entrega primero, quién pisa la raya de la frontera, qué séquito acompaña a cada princesa. Un tropiezo aquí sería un agravio entre las dos ramas de la Casa de Borbón.",
-                  "posturas": [
-                    {
-                      "quien": "Felipe II de Orleans",
-                      "id": "p03",
-                      "postura": "Casa a su hija con el heredero de España y se gana a Madrid",
-                      "conf": "confirmado"
-                    },
-                    {
-                      "quien": "Felipe V",
-                      "id": "p40",
-                      "postura": "Recupera el trato con Francia y pone a su hija en el trono francés",
-                      "conf": "confirmado"
-                    },
-                    {
-                      "quien": "Dubois",
-                      "id": "p07",
-                      "postura": "Negoció las bodas; las quiere compatibles con la alianza inglesa",
-                      "conf": "confirmado"
-                    },
-                    {
-                      "quien": "Príncipe de Rohan",
-                      "id": "p54",
-                      "postura": "Encargado de recibir a la Infanta por parte francesa",
-                      "conf": "probable"
-                    }
-                  ],
-                  "proximo_paso": "Llevar a la Infanta a París por etapas y preparar su casa: gobernanta, damas y aposentos.",
-                  "hitos": [
-                    {
-                      "fecha_iso": "1722-01-09",
-                      "texto": "Intercambio de las princesas en la isla de los Faisanes."
-                    }
-                  ]
-                }
+                "ref": "conf-intercambio-princesas"
               },
               {
                 "tema": "Boda en Lerma",
