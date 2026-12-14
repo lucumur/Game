@@ -421,31 +421,64 @@
           "nombre_fr": "Conseil d'en haut",
           "gabinete_id": null,
           "asiento_id": null,
-          "estado": "suspendido",
-          "estado_txt": "Suspendido 1715 · vuelve 16/02/1723",
-          "preside": "El Rey en persona",
+          "estado": "activo",
+          "estado_txt": "Bajo Luis XIV",
+          "preside": "Luis XIV",
           "miembros": "Ministros de Estado llamados por el Rey (3–5 bajo Luis XIV)",
           "asuntos": "Paz, guerra, alianzas y grandes negocios del Estado",
           "ritmo": "Bajo Luis XIV: domingo y miércoles, más jueves alternos",
           "ritmo_conf": "probable",
           "confianza": "confirmado",
-          "fuente": "M. Antoine, Le Conseil du roi sous Louis XV; B. Barbiche, Les institutions de la monarchie française"
-        },
-        {
-          "id": "cons-regencia",
-          "nombre": "Consejo de Regencia",
-          "nombre_fr": "Conseil de Régence",
-          "gabinete_id": "gab-regencia",
-          "asiento_id": null,
-          "estado": "activo",
-          "estado_txt": "Activo 1715–1723 · en crisis",
-          "preside": "El Regente",
-          "miembros": "Príncipes de la sangre, pares, mariscales, ministros y prelados",
-          "asuntos": "Sustituto formal del Consejo de Arriba durante la minoría: edictos mayores, tratados, guerra",
-          "ritmo": "—",
-          "ritmo_conf": "dudoso",
-          "confianza": "confirmado",
-          "fuente": "A. Dupilet, La Régence absolue (2011); Saint-Simon, Mémoires"
+          "fuente": "M. Antoine, Le Conseil du roi sous Louis XV; B. Barbiche, Les institutions de la monarchie française",
+          "alias": [
+            "cons-regencia"
+          ],
+          "preside_personas": [],
+          "tramos": [
+            {
+              "desde": "1715-09-02",
+              "nombre": "Consejo de Regencia",
+              "nombre_fr": "Conseil de Régence",
+              "gabinete_id": "gab-regencia",
+              "estado": "activo",
+              "estado_txt": "En lugar del Conseil d'en haut durante la minoría",
+              "preside": "El Regente",
+              "preside_personas": [
+                {
+                  "id": "p03",
+                  "nombre": "Felipe II de Orleans"
+                }
+              ],
+              "miembros": "Príncipes de la sangre, pares, mariscales, ministros y prelados",
+              "asuntos": "Lo que en mayoría iría al Conseil d'en haut: edictos mayores, tratados, paz y guerra",
+              "ritmo": "—",
+              "ritmo_conf": "dudoso",
+              "conf": "confirmado",
+              "fuente": "A. Dupilet, La Régence absolue (2011); Saint-Simon, Mémoires"
+            },
+            {
+              "desde": "1723-02-16",
+              "nombre": "Consejo de Arriba o de Estado",
+              "nombre_fr": "Conseil d'en haut",
+              "gabinete_id": null,
+              "estado": "activo",
+              "estado_txt": "Restablecido con la mayoría del Rey",
+              "preside": "El Rey en persona",
+              "preside_personas": [
+                {
+                  "id": "p01",
+                  "nombre": "Luis XV"
+                }
+              ],
+              "miembros": "Ministros de Estado llamados por el Rey",
+              "asuntos": "Paz, guerra, alianzas y grandes negocios del Estado",
+              "ritmo": "—",
+              "ritmo_conf": "dudoso",
+              "conf": "confirmado",
+              "fuente": "M. Antoine, Le Conseil du roi sous Louis XV"
+            }
+          ],
+          "nota_interna": "Fusión pedida por el usuario (2026-12-14): se trata el Conseil de Régence como el mismo órgano que el Conseil d'en haut con otro nombre entre 1715 y 1723. Historiográficamente es su sustituto funcional, no el mismo cuerpo: composición distinta (príncipes, pares, mariscales, prelados frente a 3–5 ministros de Estado) y base jurídica propia (testamento de Luis XIV y lit de justice del 2-IX-1715). La mayoría se alcanza el 16-II-1723 y se declara en el lit de justice del 22-II-1723."
         },
         {
           "id": "cons-travail",
@@ -461,7 +494,70 @@
           "ritmo": "Diario, según el ministro",
           "ritmo_conf": "probable",
           "confianza": "probable",
-          "fuente": "M. Antoine, Le Conseil du roi sous Louis XV"
+          "fuente": "M. Antoine, Le Conseil du roi sous Louis XV",
+          "preside_personas": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans"
+            }
+          ],
+          "tramos": [
+            {
+              "desde": "1722-08-22",
+              "preside": "El Regente, con Dubois primer ministro",
+              "preside_personas": [
+                {
+                  "id": "p03",
+                  "nombre": "Felipe II de Orleans"
+                },
+                {
+                  "id": "p07",
+                  "nombre": "Guillaume Dubois"
+                }
+              ],
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1723-02-16",
+              "nombre": "Despacho del primer ministro con los secretarios",
+              "nombre_fr": "Travail du principal ministre",
+              "preside": "Dubois, primer ministro",
+              "preside_personas": [
+                {
+                  "id": "p07",
+                  "nombre": "Guillaume Dubois"
+                }
+              ],
+              "estado_txt": "Fin de la Regencia; el Rey aún no despacha solo",
+              "conf": "probable"
+            },
+            {
+              "desde": "1723-08-11",
+              "nombre": "Despacho del primer ministro con los secretarios",
+              "nombre_fr": "Travail du principal ministre",
+              "preside": "Orleans, primer ministro tras la muerte de Dubois",
+              "preside_personas": [
+                {
+                  "id": "p03",
+                  "nombre": "Felipe II de Orleans"
+                }
+              ],
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1723-12-02",
+              "nombre": "Despacho del primer ministro con los secretarios",
+              "nombre_fr": "Travail du principal ministre",
+              "preside": "Duque de Borbón, primer ministro tras la muerte de Orleans",
+              "preside_personas": [
+                {
+                  "id": "p12",
+                  "nombre": "Luis Enrique de Borbón"
+                }
+              ],
+              "conf": "confirmado"
+            }
+          ]
         },
         {
           "id": "cons-despachos",
@@ -477,7 +573,26 @@
           "ritmo": "Bajo Luis XIV: lunes alternos",
           "ritmo_conf": "probable",
           "confianza": "confirmado",
-          "fuente": "B. Barbiche, Les institutions de la monarchie française"
+          "fuente": "B. Barbiche, Les institutions de la monarchie française",
+          "preside_personas": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans"
+            }
+          ],
+          "tramos": [
+            {
+              "desde": "1723-02-16",
+              "preside": "El Rey en persona",
+              "preside_personas": [
+                {
+                  "id": "p01",
+                  "nombre": "Luis XV"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
         },
         {
           "id": "cons-finanzas",
@@ -493,7 +608,26 @@
           "ritmo": "Bajo Luis XIV: martes y sábado",
           "ritmo_conf": "probable",
           "confianza": "confirmado",
-          "fuente": "B. Barbiche, Les institutions de la monarchie française (creado en 1661 tras la caída de Fouquet)"
+          "fuente": "B. Barbiche, Les institutions de la monarchie française (creado en 1661 tras la caída de Fouquet)",
+          "preside_personas": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans"
+            }
+          ],
+          "tramos": [
+            {
+              "desde": "1723-02-16",
+              "preside": "El Rey en persona",
+              "preside_personas": [
+                {
+                  "id": "p01",
+                  "nombre": "Luis XV"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
         },
         {
           "id": "cons-comercio",
@@ -509,7 +643,59 @@
           "ritmo": "—",
           "ritmo_conf": "dudoso",
           "confianza": "probable",
-          "fuente": "Base del juego (rama Comercio)"
+          "fuente": "Base del juego (rama Comercio)",
+          "preside_personas": [
+            {
+              "nombre": "Le Peletier de La Houssaye"
+            },
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville"
+            }
+          ],
+          "tramos": [
+            {
+              "desde": "1722-02-28",
+              "preside_personas": [
+                {
+                  "nombre": "Le Peletier de La Houssaye"
+                },
+                {
+                  "id": "p142",
+                  "nombre": "Fleuriau de Morville"
+                }
+              ],
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1722-04-21",
+              "preside_personas": [
+                {
+                  "id": "p26",
+                  "nombre": "Charles Gaspard Dodun"
+                },
+                {
+                  "id": "p142",
+                  "nombre": "Fleuriau de Morville"
+                }
+              ],
+              "conf": "probable"
+            },
+            {
+              "desde": "1723-08-16",
+              "preside_personas": [
+                {
+                  "id": "p26",
+                  "nombre": "Charles Gaspard Dodun"
+                },
+                {
+                  "id": "p28",
+                  "nombre": "Maurepas"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
         },
         {
           "id": "cons-conciencia",
@@ -525,7 +711,26 @@
           "ritmo": "—",
           "ritmo_conf": "dudoso",
           "confianza": "probable",
-          "fuente": "Base del juego (rama Religión)"
+          "fuente": "Base del juego (rama Religión)",
+          "preside_personas": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans"
+            }
+          ],
+          "tramos": [
+            {
+              "desde": "1723-02-16",
+              "preside": "El Rey en persona",
+              "preside_personas": [
+                {
+                  "id": "p01",
+                  "nombre": "Luis XV"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
         },
         {
           "id": "cons-privado",
@@ -535,13 +740,32 @@
           "asiento_id": null,
           "estado": "activo",
           "estado_txt": "Justicia del Rey",
-          "preside": "El Canciller (en 1722, el Guardasellos)",
+          "preside": "El Canciller, con los sellos",
           "miembros": "Consejeros de Estado y maestres de súplicas",
           "asuntos": "Casación, conflictos de jurisdicción, avocaciones",
           "ritmo": "—",
           "ritmo_conf": "dudoso",
           "confianza": "confirmado",
-          "fuente": "B. Barbiche, Les institutions de la monarchie française"
+          "fuente": "B. Barbiche, Les institutions de la monarchie française",
+          "preside_personas": [
+            {
+              "id": "p141",
+              "nombre": "Henri François d'Aguesseau"
+            }
+          ],
+          "tramos": [
+            {
+              "desde": "1722-02-28",
+              "preside": "El Guardasellos (el Canciller, desterrado en Fresnes)",
+              "preside_personas": [
+                {
+                  "id": "p25",
+                  "nombre": "Joseph Fleuriau d'Armenonville"
+                }
+              ],
+              "conf": "confirmado"
+            }
+          ]
         }
       ],
       "relevos": {
@@ -4543,6 +4767,23 @@
             }
           ]
         }
+      },
+      "consejos_fechas": {
+        "anios": [
+          "1715",
+          "1716",
+          "1717",
+          "1718",
+          "1719",
+          "1720",
+          "1721",
+          "1722",
+          "1723"
+        ],
+        "abiertos": [
+          "1722",
+          "1723"
+        ]
       }
     },
     {
