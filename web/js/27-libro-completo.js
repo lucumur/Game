@@ -123,6 +123,50 @@ const nacAnio=c=>{const m=String(c.anio||"").match(/\d{4}/);return m?+m[0]:9999}
 const ORD_KEY={riqueza:c=>+c.riqueza||0,edad:c=>-nacAnio(c),rango:c=>+c.rango||0};
 const ORD_VAL={riqueza:c=>"Fortuna "+(c.riqueza??"?")+"/10",edad:c=>(c.edad||"?")+" años",rango:c=>c.estatus_familia||""};
 
+/* ---------- Atributos v2 (datos/atributos.json) ----------
+   Habilidad efectiva = base + Σ peso×(rasgo−neutro), modificador acotado a ±tope, resultado 0–10.
+   Solo se muestra la efectiva; base y pesos son mecánica interna (REGLAS §0). */
+let ATRIB=null;
+function setAtributosData(a){ATRIB=a&&a.version===2?a:null}
+function atribModificador(a,k){
+  if(!ATRIB)return 0;
+  const w=ATRIB.pesos?.[k]||{}, n=ATRIB.rasgo_neutro??3, t=ATRIB.tope_modificador??3;
+  let m=0; for(const r in w){const v=a.rasgos?.[r]; if(v!=null)m+=w[r]*(v-n)}
+  return Math.max(-t,Math.min(t,m));
+}
+function atribEfectiva(a,k){
+  const b=a.habilidades_base?.[k]; if(b==null)return null;
+  return Math.max(0,Math.min(10,b+atribModificador(a,k)));
+}
+function perfilV2El(c,body){
+  const a=c.atributos, doc=a.doc||[];
+  const hdl=el("dl",{});
+  (ATRIB.habilidades||[]).forEach(h=>{
+    const e=atribEfectiva(a,h.id); if(e==null)return;
+    const n=Math.round(e);
+    const w=el("div",{class:"bar"+(n>=6?" elite":""),"aria-label":h.nombre+": "+n+" de 10"});
+    const fill=el("i"); fill.style.width=(e*10)+"%";
+    w.append(fill,el("b",{},String(n)));
+    if(doc.includes(h.id))w.append(docMark());
+    hdl.append(el("dt",{title:h.desc||""},h.nombre),el("dd",{},w));
+  });
+  if(hdl.childElementCount)body.append(el("span",{class:"label"},"Habilidades (0–10)"),hdl);
+  const rdl=el("dl",{});
+  (ATRIB.rasgos||[]).forEach(r=>{
+    const v=+a.rasgos?.[r.id]; if(!v)return;
+    dlPair(rdl,r.nombre,dotsEl(v,v<3?r.bajo:v>3?r.alto:"",doc.includes(r.id)));
+  });
+  if(rdl.childElementCount)body.append(el("span",{class:"label"},"Rasgos (1–5)"),rdl);
+  [["corporal","Corporal"],["intelectos","Intelecto"]].forEach(([g,tit])=>{
+    const vals=a[g]||{}, notas=a[g+"_notas"]||{}, gdl=el("dl",{});
+    (ATRIB[g]||[]).forEach(x=>{
+      const v=+vals[x.id]; if(!v)return;
+      dlPair(gdl,x.nombre,dotsEl(v,notas[x.id]||"",doc.includes(x.id)));
+    });
+    if(gdl.childElementCount)body.append(el("span",{class:"label"},tit),gdl);
+  });
+}
+
 /* Marca de dato documentado: ✅ como en el resto del juego (la clase "doc" es la de los papeles del escritorio). */
 function docMark(){return el("span",{class:"conf-ok doc-mark",title:"Documentado en fuentes","aria-label":"Documentado en fuentes"},"✅")}
 function dotsEl(v,word,doc){
@@ -135,7 +179,8 @@ function dotsEl(v,word,doc){
 function nivelBarEl(x){
   const w=el("div",{class:"bar"+(x.v>=6?" elite":""),"aria-label":x.n+": "+x.v+" de 10"});
   const fill=el("i"); fill.style.width=(x.v*10)+"%";
-  w.append(fill,el("b",{},String(x.v)),x.doc?docMark():null);
+  w.append(fill,el("b",{},String(x.v)));
+  if(x.doc)w.append(docMark());
   return w;
 }
 function dlPair(dl,k,v){
@@ -587,7 +632,9 @@ function renderFichaPersonaje5Tabs(c,container){
     }
     if(t==="perfil"){
       let algo=false;
-      if(c.habilidades){
+      const v2=!!(c.atributos&&ATRIB);
+      if(v2){algo=true;perfilV2El(c,body)}
+      if(!v2&&c.habilidades){
         algo=true;
         const hdl=el("dl",{});
         HAB.forEach(([k,l])=>{
@@ -599,12 +646,12 @@ function renderFichaPersonaje5Tabs(c,container){
         });
         body.append(el("div",{class:"pane-h"},el("span",{class:"label"},"Habilidades (0–10)"),el("button",{type:"button",class:"btn sm",onclick:()=>abrirGuiaHab("erudicion")},"? Guía 0–10")),hdl);
       }
-      if(c.rasgos&&Object.keys(c.rasgos).length){
+      if(!v2&&c.rasgos&&Object.keys(c.rasgos).length){
         const rdl=el("dl",{}), rd=c.rasgos_doc||[];
         RAS.forEach(([k,n,a,b])=>{const v=+c.rasgos[k];if(!v||v===3)return;dlPair(rdl,n,dotsEl(v,v<3?a:b,rd.includes(k)))});
         if(rdl.childElementCount){algo=true;body.append(el("span",{class:"label"},"Rasgos (1–5 · los demás, neutros)"),rdl)}
       }
-      if(c.cualidades){
+      if(!v2&&c.cualidades){
         const cd=c.cualidades_doc||[], cdl=el("dl",{});
         CUAL.forEach(([k,l])=>{
           const v=c.cualidades[k]; if(v==null||v==="")return;
@@ -613,7 +660,7 @@ function renderFichaPersonaje5Tabs(c,container){
         });
         if(cdl.childElementCount){algo=true;body.append(el("span",{class:"label"},"Cualidades innatas"),cdl)}
       }
-      if(c.innatos){
+      if(!v2&&c.innatos){
         const idl=el("dl",{}); INN.forEach(([k,l])=>dlPair(idl,l,c.innatos[k]));
         if(idl.childElementCount){algo=true;body.append(el("span",{class:"label"},"Innatos (resumen)"),idl)}
       }
