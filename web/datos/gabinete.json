@@ -454,7 +454,14 @@
               "ritmo": "—",
               "ritmo_conf": "dudoso",
               "conf": "confirmado",
-              "fuente": "A. Dupilet, La Régence absolue (2011); Saint-Simon, Mémoires"
+              "fuente": "A. Dupilet, La Régence absolue (2011); Saint-Simon, Mémoires",
+              "secretario_personas": [
+                {
+                  "id": "p29",
+                  "nombre": "La Vrillière",
+                  "papel": "Redacta y guarda las deliberaciones"
+                }
+              ]
             },
             {
               "desde": "1723-02-16",
@@ -475,7 +482,8 @@
               "ritmo": "—",
               "ritmo_conf": "dudoso",
               "conf": "confirmado",
-              "fuente": "M. Antoine, Le Conseil du roi sous Louis XV"
+              "fuente": "M. Antoine, Le Conseil du roi sous Louis XV",
+              "secretario_personas": []
             }
           ],
           "nota_interna": "Fusión pedida por el usuario (2026-12-14): se trata el Conseil de Régence como el mismo órgano que el Conseil d'en haut con otro nombre entre 1715 y 1723. Historiográficamente es su sustituto funcional, no el mismo cuerpo: composición distinta (príncipes, pares, mariscales, prelados frente a 3–5 ministros de Estado) y base jurídica propia (testamento de Luis XIV y lit de justice del 2-IX-1715). La mayoría se alcanza el 16-II-1723 y se declara en el lit de justice del 22-II-1723."
@@ -582,6 +590,42 @@
           ],
           "tramos": [
             {
+              "desde": "1722-02-28",
+              "asisten_personas": [
+                {
+                  "id": "p25",
+                  "nombre": "Armenonville",
+                  "papel": "Guardasellos"
+                },
+                {
+                  "id": "p07",
+                  "nombre": "Dubois",
+                  "papel": "Exteriores"
+                },
+                {
+                  "id": "p27",
+                  "nombre": "Le Blanc",
+                  "papel": "Guerra"
+                },
+                {
+                  "id": "p142",
+                  "nombre": "Morville",
+                  "papel": "Marina"
+                },
+                {
+                  "id": "p28",
+                  "nombre": "Maurepas",
+                  "papel": "Casa del Rey"
+                },
+                {
+                  "id": "p29",
+                  "nombre": "La Vrillière",
+                  "papel": "Religión reformada y provincias"
+                }
+              ],
+              "conf": "confirmado"
+            },
+            {
               "desde": "1723-02-16",
               "preside": "El Rey en persona",
               "preside_personas": [
@@ -591,6 +635,101 @@
                 }
               ],
               "conf": "probable"
+            },
+            {
+              "desde": "1723-07-01",
+              "asisten_personas": [
+                {
+                  "id": "p25",
+                  "nombre": "Armenonville",
+                  "papel": "Guardasellos"
+                },
+                {
+                  "id": "p07",
+                  "nombre": "Dubois",
+                  "papel": "Exteriores"
+                },
+                {
+                  "nombre": "Breteuil",
+                  "papel": "Guerra"
+                },
+                {
+                  "id": "p142",
+                  "nombre": "Morville",
+                  "papel": "Marina"
+                },
+                {
+                  "id": "p28",
+                  "nombre": "Maurepas",
+                  "papel": "Casa del Rey"
+                },
+                {
+                  "id": "p29",
+                  "nombre": "La Vrillière",
+                  "papel": "Religión reformada y provincias"
+                }
+              ]
+            },
+            {
+              "desde": "1723-08-16",
+              "asisten_personas": [
+                {
+                  "id": "p25",
+                  "nombre": "Armenonville",
+                  "papel": "Guardasellos"
+                },
+                {
+                  "id": "p142",
+                  "nombre": "Morville",
+                  "papel": "Exteriores"
+                },
+                {
+                  "nombre": "Breteuil",
+                  "papel": "Guerra"
+                },
+                {
+                  "id": "p28",
+                  "nombre": "Maurepas",
+                  "papel": "Casa del Rey y Marina"
+                },
+                {
+                  "id": "p29",
+                  "nombre": "La Vrillière",
+                  "papel": "Religión reformada y provincias"
+                }
+              ]
+            }
+          ],
+          "asisten_personas": [
+            {
+              "id": "p141",
+              "nombre": "D'Aguesseau",
+              "papel": "Canciller con los sellos"
+            },
+            {
+              "id": "p07",
+              "nombre": "Dubois",
+              "papel": "Exteriores"
+            },
+            {
+              "id": "p27",
+              "nombre": "Le Blanc",
+              "papel": "Guerra"
+            },
+            {
+              "id": "p25",
+              "nombre": "Armenonville",
+              "papel": "Marina"
+            },
+            {
+              "id": "p28",
+              "nombre": "Maurepas",
+              "papel": "Casa del Rey"
+            },
+            {
+              "id": "p29",
+              "nombre": "La Vrillière",
+              "papel": "Religión reformada y provincias"
             }
           ]
         },

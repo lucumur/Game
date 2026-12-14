@@ -952,6 +952,15 @@ function gabHubBarEl(sec,sel,elegir){
     )
   );
 }
+/* Fila de personas con retrato (secretario, asistentes): cada una abre su perfil; papel opcional debajo. */
+function gabHubPersonasEl(ps){
+  return el("dd",{class:"gab-hub-pers"},...ps.map(p=>{
+    const b=gabPersonaBtn(p.id,p.nombre);
+    const nom=b.lastElementChild;
+    if(p.papel&&nom)nom.append(el("span",{class:"gab-hub-papel"},p.papel));
+    return b;
+  }));
+}
 function gabHubPresideEl(c){
   const ps=Array.isArray(c.preside_personas)?c.preside_personas:[];
   if(!ps.length)return el("dd",{},c.preside||"—");
@@ -989,6 +998,10 @@ function gabConsejosHubEl(sec){
         c.estado_txt?el("span",{class:"gab-estado","data-estado":c.estado==="suspendido"?"vacante_prox":"ejercicio"},c.estado_txt):null,
         el("dl",{class:"gab-hub-dl"},
           el("dt",{},"Preside"),gabHubPresideEl(c),
+          Array.isArray(c.secretario_personas)&&c.secretario_personas.length?el("dt",{},"Secretario"):null,
+          Array.isArray(c.secretario_personas)&&c.secretario_personas.length?gabHubPersonasEl(c.secretario_personas):null,
+          Array.isArray(c.asisten_personas)&&c.asisten_personas.length?el("dt",{},"Asisten"):null,
+          Array.isArray(c.asisten_personas)&&c.asisten_personas.length?gabHubPersonasEl(c.asisten_personas):null,
           el("dt",{},"Asuntos"),el("dd",{},c.asuntos||"—"),
           el("dt",{},"Reuniones"),el("dd",{},c.ritmo||"—"," ",gabConfBadge(c.ritmo_conf))
         )
