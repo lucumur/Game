@@ -123,7 +123,8 @@ const nacAnio=c=>{const m=String(c.anio||"").match(/\d{4}/);return m?+m[0]:9999}
 const ORD_KEY={riqueza:c=>+c.riqueza||0,edad:c=>-nacAnio(c),rango:c=>+c.rango||0};
 const ORD_VAL={riqueza:c=>"Fortuna "+(c.riqueza??"?")+"/10",edad:c=>(c.edad||"?")+" años",rango:c=>c.estatus_familia||""};
 
-function docMark(){return el("span",{class:"doc",title:"Documentado en fuentes"},"◆ doc.")}
+/* Marca de dato documentado: ✅ como en el resto del juego (la clase "doc" es la de los papeles del escritorio). */
+function docMark(){return el("span",{class:"conf-ok doc-mark",title:"Documentado en fuentes","aria-label":"Documentado en fuentes"},"✅")}
 function dotsEl(v,word,doc){
   const w=el("div",{class:"dots","aria-label":v+" de 5"+(word?", "+word:"")});
   for(let i=1;i<=5;i++)w.append(el("i",{class:i<=v?"on":null}));
