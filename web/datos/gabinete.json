@@ -1163,7 +1163,13 @@
                     },
                     {
                       "nombre": "Mademoiselle de Montpensier",
-                      "id": "p84"
+                      "id": "p84",
+                      "papel": "Hija del Regente, prometida del príncipe de Asturias"
+                    },
+                    {
+                      "nombre": "Duque de Saint-Simon",
+                      "id": "p22",
+                      "papel": "Embajador extraordinario en Madrid"
                     }
                   ],
                   "quiere": "Ver a su hija reina de España y cerrar la enemistad con Felipe V.",
@@ -1175,27 +1181,48 @@
                   "miembros": [
                     {
                       "nombre": "Felipe V",
-                      "id": "p40"
+                      "id": "p40",
+                      "papel": "Rey de España"
                     },
                     {
                       "nombre": "Mariana Victoria",
-                      "id": "p02"
+                      "id": "p02",
+                      "papel": "Infanta, prometida del Rey"
                     }
                   ],
                   "quiere": "Una hija reina de Francia y apoyo para los ducados italianos de Don Carlos.",
                   "teme": "Que París se eche atrás y le deje en ridículo ante Europa.",
-                  "conf": "probable"
+                  "conf": "probable",
+                  "extranjero": true
                 },
                 {
                   "nombre": "El despacho",
                   "miembros": [
                     {
                       "nombre": "Dubois",
-                      "id": "p07"
+                      "id": "p07",
+                      "papel": "Arzobispo de Cambrai, aún sin asiento en el consejo"
                     }
                   ],
                   "quiere": "La paz en el sur sin perder la alianza inglesa.",
                   "teme": "Que Londres lea las bodas como un bloque borbónico.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "La vieja diplomacia",
+                  "miembros": [
+                    {
+                      "nombre": "Marqués de Torcy",
+                      "id": "p161"
+                    },
+                    {
+                      "nombre": "Mariscal d'Huxelles",
+                      "id": "p159"
+                    }
+                  ],
+                  "quiere": "La amistad con el nieto de Luis XIV que siempre defendieron, por delante de la alianza inglesa.",
+                  "teme": "Que las bodas sean un adorno y Dubois siga atado a Londres.",
+                  "nota": "Torcy negoció la sucesión española para Luis XIV; Huxelles se negó en 1718 a firmar la Cuádruple Alianza contra España hasta que el Regente se lo exigió (Saint-Simon).",
                   "conf": "probable"
                 },
                 {
@@ -11394,7 +11421,8 @@
             "temas": [
               {
                 "ref": "conf-intercambio-princesas",
-                "gab": "gab-1"
+                "gab": "gab-1",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-01-casa-infanta",
