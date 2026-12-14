@@ -1232,7 +1232,60 @@
                       "texto": "El Rey no podrá tener heredero en muchos años.",
                       "conf": "establecido"
                     }
-                  ]
+                  ],
+                  "calificacion": "B",
+                  "calificacion_nota": "Cierra la enemistad con Madrid y hace reina a una hija del Regente, pero deja al Rey sin heredero durante años. Para la casa de Orleans era casi un A: mientras el Rey no tuviera hijos, ella seguía siendo la heredera. El coste lo pagaron el Estado y los Condé, que devolvieron a la Infanta en 1725.",
+                  "requisitos": {
+                    "texto": "las dos parejas solteras, el intercambio inmediato y una hostilidad con España por debajo de 1.",
+                    "situacion": [
+                      "España con infanta soltera y Francia con rey soltero",
+                      "España con príncipe soltero y Francia con princesa soltera",
+                      "Transacción inmediata",
+                      "Francia–España hostilidad < 1"
+                    ],
+                    "agente": null
+                  },
+                  "puntajes": {
+                    "inmediatos": {
+                      "horizonte_meses": 2,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": -2,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": 2,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Francia–Inglaterra",
+                          "delta": -1,
+                          "eje": "lealtad"
+                        }
+                      ]
+                    },
+                    "prolongados": {
+                      "horizonte_meses": 24,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": -2,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": 2,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Sucesión",
+                          "delta": -2
+                        }
+                      ]
+                    }
+                  }
                 },
                 {
                   "id": "b",
@@ -1252,7 +1305,54 @@
                       "texto": "Las dos princesas pasan el invierno lejos de casa, en tierra ajena.",
                       "conf": "licencia"
                     }
-                  ]
+                  ],
+                  "calificacion": "C",
+                  "calificacion_nota": "Jugada pasiva: no evita ningún riesgo de fondo y siembra sospechas en Madrid.",
+                  "requisitos": {
+                    "texto": "las dos parejas solteras.",
+                    "situacion": [
+                      "España con infanta soltera y Francia con rey soltero",
+                      "España con príncipe soltero y Francia con princesa soltera"
+                    ],
+                    "agente": null
+                  },
+                  "puntajes": {
+                    "inmediatos": {
+                      "horizonte_meses": 2,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": 1,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": -2,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Francia–Inglaterra",
+                          "delta": 1,
+                          "eje": "lealtad"
+                        }
+                      ]
+                    },
+                    "prolongados": {
+                      "horizonte_meses": 24,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": 1,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": -1,
+                          "eje": "lealtad"
+                        }
+                      ]
+                    }
+                  }
                 },
                 {
                   "id": "c",
@@ -1272,7 +1372,48 @@
                       "texto": "El Regente aparece como quien sacrifica al Rey por su familia.",
                       "conf": "licencia"
                     }
-                  ]
+                  ],
+                  "calificacion": "FF",
+                  "calificacion_nota": "Afrenta a Felipe V en su hija y rompe la lógica del intercambio: Madrid no entrega nada y Francia queda en deuda.",
+                  "requisitos": {
+                    "texto": "España con príncipe soltero y Francia con princesa soltera.",
+                    "situacion": [
+                      "España con príncipe soltero y Francia con princesa soltera"
+                    ],
+                    "agente": null
+                  },
+                  "puntajes": {
+                    "inmediatos": {
+                      "horizonte_meses": 2,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": 2,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": -2,
+                          "eje": "lealtad"
+                        }
+                      ]
+                    },
+                    "prolongados": {
+                      "horizonte_meses": 24,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": 2,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": -3,
+                          "eje": "lealtad"
+                        }
+                      ]
+                    }
+                  }
                 },
                 {
                   "id": "d",
@@ -1292,7 +1433,228 @@
                       "texto": "Cualquier candidata se discutirá por su religión y su rango.",
                       "conf": "licencia"
                     }
-                  ]
+                  ],
+                  "calificacion": "F",
+                  "calificacion_nota": "Dinásticamente sensata, pero en 1722 reabre la hostilidad con España nada más terminar la guerra.",
+                  "requisitos": {
+                    "texto": "Francia con rey soltero y una candidata casadera disponible fuera de España.",
+                    "situacion": [
+                      "Francia con rey soltero",
+                      "Candidata en edad de casarse disponible fuera de España"
+                    ],
+                    "agente": null
+                  },
+                  "puntajes": {
+                    "inmediatos": {
+                      "horizonte_meses": 2,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": 3,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": -3,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Francia–Inglaterra",
+                          "delta": 1,
+                          "eje": "lealtad"
+                        }
+                      ]
+                    },
+                    "prolongados": {
+                      "horizonte_meses": 24,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": 3,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": -3,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Sucesión",
+                          "delta": 2
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "e",
+                  "opcion": "Hacer el intercambio con esponsales de futuro para el Rey",
+                  "conf": "licencia",
+                  "resumen": "Las princesas cruzan como está pactado, pero la boda del Rey se firma como promesa que se ratificará cuando la Infanta tenga edad.",
+                  "quien": "Un consejero versado en derecho canónico",
+                  "consecuencias": [
+                    {
+                      "texto": "Madrid recibe lo que pedía y no ve ninguna reserva ofensiva.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Si un día hay que deshacer el compromiso, será un aplazamiento y no una afrenta.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "calificacion": "A",
+                  "calificacion_nota": "La jugada simple y barata. Unos esponsales de una niña de tres años no obligan en derecho canónico hasta los siete, y el matrimonio solo a la edad núbil: dejarlo escrito no cuesta nada hoy y desactiva la crisis de 1725.",
+                  "requisitos": {
+                    "texto": "las dos parejas solteras, una hostilidad con España por debajo de 1 y alguien en la mesa que conozca el derecho canónico.",
+                    "situacion": [
+                      "España con infanta soltera y Francia con rey soltero",
+                      "España con príncipe soltero y Francia con princesa soltera",
+                      "Francia–España hostilidad < 1"
+                    ],
+                    "agente": {
+                      "via": "decisor o consejero",
+                      "min_alguno": {
+                        "erudicion": 6,
+                        "saber_eclesiastico": 5
+                      },
+                      "nota": "Basta uno de los dos mínimos."
+                    }
+                  },
+                  "puntajes": {
+                    "inmediatos": {
+                      "horizonte_meses": 2,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": -2,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": 1,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Francia–Inglaterra",
+                          "delta": -1,
+                          "eje": "lealtad"
+                        }
+                      ]
+                    },
+                    "prolongados": {
+                      "horizonte_meses": 24,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": -1,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": 1,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Sucesión",
+                          "delta": -1
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "f",
+                  "opcion": "Hacer el intercambio con una cláusula de salida pagada en Italia",
+                  "conf": "licencia",
+                  "resumen": "Un artículo secreto permite a Francia desistir de la boda del Rey si la sucesión lo exige; a cambio garantiza con sus tropas la entrada de Don Carlos en Parma y Toscana.",
+                  "quien": "Un negociador frío y previsor",
+                  "consecuencias": [
+                    {
+                      "texto": "Madrid obtiene en Italia lo que la reina Isabel quería de verdad.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Viena se inquieta por los ducados.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Francia conserva la libertad de casar al Rey con una princesa en edad de dar herederos.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "calificacion": "AA",
+                  "calificacion_nota": "Buena jugada: convierte la futura ruptura en un trato con precio y evita que Madrid se eche en brazos del Emperador. Exige prever 1725 en 1722, y nadie en la mesa lo hizo.",
+                  "requisitos": {
+                    "texto": "las dos parejas solteras, buena relación con España, algo que ofrecer en Italia y un negociador frío y previsor.",
+                    "situacion": [
+                      "España con infanta soltera y Francia con rey soltero",
+                      "España con príncipe soltero y Francia con princesa soltera",
+                      "Francia–España hostilidad < 1 y lealtad ≥ +1",
+                      "Congreso de Cambrai abierto o Francia–Imperio hostilidad ≤ +1"
+                    ],
+                    "agente": {
+                      "via": "decisor o consejero",
+                      "min": {
+                        "planificacion": 8,
+                        "astucia": 4
+                      },
+                      "derivados": {
+                        "cinismo": 1
+                      },
+                      "nota": "cinismo = 3 − media(clemencia, conexión). Ni Felipe (planificación 7, astucia 3) ni Saint-Simon lo reunían; Dubois quizá, pero no quería atarse a España."
+                    }
+                  },
+                  "puntajes": {
+                    "inmediatos": {
+                      "horizonte_meses": 2,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": -2,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": 2,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Francia–Inglaterra",
+                          "delta": -1,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Francia–Imperio",
+                          "delta": 1,
+                          "eje": "hostilidad"
+                        }
+                      ]
+                    },
+                    "prolongados": {
+                      "horizonte_meses": 24,
+                      "efectos": [
+                        {
+                          "contador": "Francia–España",
+                          "delta": -2,
+                          "eje": "hostilidad"
+                        },
+                        {
+                          "contador": "Francia–España",
+                          "delta": 2,
+                          "eje": "lealtad"
+                        },
+                        {
+                          "contador": "Sucesión",
+                          "delta": 1
+                        },
+                        {
+                          "contador": "Francia–Imperio",
+                          "delta": 1,
+                          "eje": "hostilidad"
+                        }
+                      ]
+                    }
+                  }
                 }
               ],
               "pieza": {
@@ -1325,7 +1687,8 @@
                 "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
                 "Jean-Christian Petitfils, Le Régent (1986)",
                 "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
-              ]
+              ],
+              "nota_puntajes": "Puntajes arbitrarios de juego (acordados con el usuario, 2026-12-14). Inmediatos: 2 meses; prolongados: 2 años. Contadores de coronas, cuerpos y Estado, de −10 a +10. Requisitos del agente: solo internos, no se muestran sus números (REGLAS §0)."
             }
           },
           {
