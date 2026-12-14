@@ -630,6 +630,109 @@
           ]
         },
         {
+          "id": "cons-guerra",
+          "nombre": "Consejo de Guerra",
+          "nombre_fr": "Conseil de la guerre",
+          "gabinete_id": "gab-3",
+          "asiento_id": null,
+          "estado": "activo",
+          "estado_txt": "Consejo de la polisinodia",
+          "preside": "Mariscal de Villars",
+          "preside_personas": [
+            {
+              "id": "p23",
+              "nombre": "Claude Louis Hector de Villars"
+            }
+          ],
+          "miembros": "Mariscales y tenientes generales",
+          "asuntos": "Tropas, plazas, nombramientos y gasto de guerra",
+          "ritmo": "—",
+          "ritmo_conf": "dudoso",
+          "conf": "confirmado",
+          "fuente": "A. Dupilet, La Régence absolue; carta del Regente que disuelve los consejos, 24-IX-1718",
+          "tramos": [
+            {
+              "desde": "1718-09-24",
+              "nombre": "Despacho de la Guerra",
+              "nombre_fr": "Secrétairerie d'État de la guerre",
+              "estado": "suspendido",
+              "estado_txt": "Consejo suprimido el 24-IX-1718; despacha el secretario de Estado",
+              "preside": "Secretario de Estado de la Guerra, con el Regente",
+              "preside_personas": [
+                {
+                  "id": "p27",
+                  "nombre": "Claude Le Blanc"
+                }
+              ],
+              "miembros": "Secretario de Estado y sus primeros oficiales; lo mayor sube al Consejo de Regencia",
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1723-07-01",
+              "preside": "Secretario de Estado de la Guerra (Le Blanc, desgraciado el 1-VII-1723)",
+              "preside_personas": [
+                {
+                  "nombre": "Marqués de Breteuil"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
+        },
+        {
+          "id": "cons-marina",
+          "nombre": "Consejo de Marina",
+          "nombre_fr": "Conseil de marine",
+          "gabinete_id": "gab-3f",
+          "asiento_id": null,
+          "estado": "activo",
+          "estado_txt": "Único consejo de la polisinodia que sobrevive a 1718",
+          "preside": "Toulouse, almirante de Francia, jefe del consejo; preside el mariscal d'Estrées",
+          "preside_personas": [
+            {
+              "id": "p20",
+              "nombre": "Luis Alejandro de Borbón"
+            },
+            {
+              "id": "p116",
+              "nombre": "Victor-Marie d'Estrées"
+            }
+          ],
+          "miembros": "Oficiales generales de marina y consejeros; desde febrero de 1722 convive con el secretario de Estado de Marina",
+          "asuntos": "Flota, arsenales, galeras, colonias y comercio marítimo",
+          "ritmo": "—",
+          "ritmo_conf": "dudoso",
+          "conf": "confirmado",
+          "fuente": "Declaración del 15-IX-1715; carta de Dubois del 23-III-1723 («le Conseil de marine ayant cessé par la majorité du roi»)",
+          "tramos": [
+            {
+              "desde": "1723-03-01",
+              "estado": "suspendido",
+              "estado_txt": "El consejo cesa con la mayoría del Rey (marzo de 1723 a más tardar)",
+              "preside": "Secretario de Estado de la Marina",
+              "preside_personas": [
+                {
+                  "id": "p142",
+                  "nombre": "Fleuriau de Morville"
+                }
+              ],
+              "conf": "probable",
+              "nombre": "Despacho de la Marina",
+              "nombre_fr": "Secrétairerie d'État de la marine"
+            },
+            {
+              "desde": "1723-08-16",
+              "preside_personas": [
+                {
+                  "id": "p28",
+                  "nombre": "Maurepas"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
+        },
+        {
           "id": "cons-comercio",
           "nombre": "Consejo Real de Comercio",
           "nombre_fr": "Conseil royal de commerce",
