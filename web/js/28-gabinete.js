@@ -430,6 +430,16 @@ function gabConflictoFecha(item){return gabConflictoFuturo(item)?(item.fecha_pre
 function gabDecisionVisible(item){
   return Boolean(item&&item.decision_corta&&(!item.decision_fecha_iso||item.decision_fecha_iso<=gabHoyIso()));
 }
+/* Puntajes de una opción: efectos sobre los contadores en dos horizontes (inmediato y prolongado).
+   Son contadores de coronas, cuerpos y Estado, no de la verdad de los personajes (REGLAS §0). */
+const GAB_PUNT_HOR={inmediatos:"En 2 meses",prolongados:"En 2 años"};
+function gabExpPuntajesNodes(p){
+  if(!p)return [];
+  const fmt=e=>`${e.contador}${e.eje?" "+e.eje:""} ${e.delta>0?"+":e.delta<0?"−":"±"}${Math.abs(e.delta)}`;
+  const filas=Object.keys(GAB_PUNT_HOR).filter(k=>p[k]&&Array.isArray(p[k].efectos)&&p[k].efectos.length)
+    .map(k=>el("li",{},el("span",{class:"gab-exp-k"},(p[k].titulo||GAB_PUNT_HOR[k])+": "),p[k].efectos.map(fmt).join(" · ")));
+  return filas.length?[el("span",{class:"label"},"Efectos"),el("ul",{class:"gab-poderes-list gab-exp-punt"},...filas)]:[];
+}
 function gabExpContemporaneoNodes(item){
   const futuro=gabConflictoFuturo(item);
   /* Un tema reaparece cada mes con otro expediente: la elección se guarda por tema y mes. */
@@ -469,14 +479,17 @@ function gabExpContemporaneoNodes(item){
         zona.append(el("button",{type:"button",class:"gab-exp-op"+(on?" cur":""),"aria-pressed":String(on),
           onclick:()=>{gabExpSetEleccion(key,on?null:o.id);pintar();}},
           el("span",{class:"gab-exp-op-letra"},letra),
-          el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null)
+          el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion," ",gabConfEtq(o.conf)),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null,
+            o.requisitos&&o.requisitos.texto?el("span",{class:"note gab-exp-req"},"Requiere: "+o.requisitos.texto):null)
         ));
         if(on){
           const cons=(o.consecuencias||[]).map(k=>typeof k==="string"?{texto:k}:k);
           zona.append(el("div",{class:"gab-exp-cons"},
             el("span",{class:"label"},"Consecuencias inmediatas"),
             el("ul",{class:"gab-poderes-list"},...cons.map(k=>el("li",{},k.texto," ",gabConfEtq(k.conf)))),
-            (o.historica&&gabDecisionVisible(item))?el("p",{class:"gab-exp-hist"},"⚜ Fue el camino que se tomó."):null
+            ...gabExpPuntajesNodes(o.puntajes),
+            (o.historica&&gabDecisionVisible(item))?el("p",{class:"gab-exp-hist"},"⚜ Fue el camino que se tomó."):null,
+            (o.calificacion&&gabDecisionVisible(item))?el("p",{class:"gab-exp-calif"},el("strong",{},"Calificación: "+o.calificacion),o.calificacion_nota?" · "+o.calificacion_nota:null):null
           ));
         }
       });
