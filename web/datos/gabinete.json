@@ -6007,36 +6007,167 @@
                 "fecha": "2 sept. 1715",
                 "fecha_iso": "1715-09-02",
                 "expediente": {
-                  "fecha_iso": "1715-09-02",
-                  "conf": "confirmado",
-                  "situacion": "Luis XIV había previsto un Consejo de Regencia con nombres fijados por él, que decidiera por mayoría, y la custodia del Rey y de su Casa militar para el duque de Maine. En la sesión del 2 de septiembre el Parlamento anula esas cláusulas y Orleans obtiene la regencia plena.",
-                  "en_la_corte": "Los duques celebran el fin del gobierno de los secretarios; los legitimados pierden de golpe lo que el testamento les daba.",
-                  "en_el_despacho": "El Regente tiene que componer un consejo que no le quite la decisión y pagar al Parlamento el servicio prestado.",
-                  "posturas": [
+                  "fecha_iso": "1715-09-01",
+                  "membrete": "París, Palais-Royal, 1 de septiembre de 1715, por la noche",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans",
+                    "parrafos": [
+                      "Monseñor: el Rey ha muerto esta mañana y mañana se abre el testamento ante el Parlamento. Lo que se sabe de él no es bueno para Vuestra Alteza: un Consejo de Regencia ya nombrado, en el que votaréis como uno más, y la guardia y la educación del Rey en manos de Monsieur du Maine.",
+                      "El primer presidente de Mesmes y los presidentes de cámara escuchan. Si Vuestra Alteza les devuelve el derecho de amonestación que el difunto Rey les quitó en 1673, la Compañía puede declarar que la regencia os pertenece por nacimiento y sin trabas. Hay que decidir esta noche qué se ofrece y hasta dónde se llega."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Felipe II de Orleans",
-                      "id": "p03",
-                      "postura": "Regencia plena y libertad para elegir a los consejeros"
+                      "nombre": "La casa de Orleans",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        },
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        },
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "La regencia plena, con el mando de la Casa militar y la libre elección del consejo.",
+                      "teme": "Un regente tutelado por los bastardos y por un consejo de criaturas de Madame de Maintenon.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Duque de Maine",
-                      "id": "p18",
-                      "postura": "El testamento al pie de la letra"
+                      "nombre": "Los legitimados",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Augusto de Borbón",
+                          "id": "p18"
+                        },
+                        {
+                          "nombre": "Ana Luisa Benedicta de Borbón",
+                          "id": "p19"
+                        },
+                        {
+                          "nombre": "Luis Alejandro de Borbón",
+                          "id": "p20"
+                        }
+                      ],
+                      "quiere": "Que se cumpla el testamento: la guarda del Rey y las tropas de la Casa para du Maine.",
+                      "teme": "Perder de golpe lo que Luis XIV les dio en sus últimos años.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Primer presidente de Mesmes",
-                      "id": "p60",
-                      "postura": "El derecho de amonestación como precio del servicio"
+                      "nombre": "El Parlamento",
+                      "miembros": [
+                        {
+                          "nombre": "Primer Presidente de Mesmes",
+                          "id": "p60"
+                        }
+                      ],
+                      "quiere": "Recuperar las amonestaciones antes del registro de las leyes.",
+                      "teme": "Que el Regente prometa y luego gobierne como el difunto Rey.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La vieja corte",
+                      "miembros": [
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        },
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        }
+                      ],
+                      "quiere": "Que se respete la última voluntad del Rey.",
+                      "teme": "Un regente libertino con el poder entero.",
+                      "conf": "probable"
                     }
                   ],
-                  "proximo_paso": "Fijar la lista del Consejo de Regencia y de los consejos particulares (declaración del 15 de septiembre).",
-                  "hitos": [
+                  "pregunta": "¿Cómo se toma la regencia?",
+                  "opciones": [
                     {
-                      "fecha_iso": "1715-09-12",
-                      "texto": "Lit de justice que confirma la regencia en presencia del Rey."
+                      "id": "a",
+                      "opcion": "Pedirla al Parlamento a cambio de las amonestaciones",
+                      "resumen": "El Parlamento casa el testamento y el codicilo; el Regente le devuelve la voz.",
+                      "quien": "El Regente y sus amigos",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El Parlamento declara al duque de Orleans regente con plenos poderes el 2 de septiembre.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Du Maine conserva la educación del Rey pero pierde el mando de la Casa militar.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Parlamento recupera un arma que usará contra el gobierno.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Aceptar el testamento tal como está",
+                      "resumen": "Regente que preside un consejo ya nombrado, sin la guardia del Rey.",
+                      "quien": "La vieja corte",
+                      "consecuencias": [
+                        {
+                          "texto": "Du Maine y Villeroy controlan la persona del Rey.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El Regente queda en minoría en su propio consejo.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Imponerse con las tropas y un lecho de justicia",
+                      "resumen": "Se rompe el testamento sin negociar con nadie.",
+                      "quien": "Nadie lo pide en voz alta",
+                      "consecuencias": [
+                        {
+                          "texto": "El Parlamento queda humillado y sin compromiso alguno con la Regencia.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Se dirá que el Regente se apodera del Rey por la fuerza.",
+                          "conf": "licencia"
+                        }
+                      ]
                     }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon cuenta la sesión del 2 de septiembre, la lectura del testamento y la maniobra que deja a du Maine sin la Casa militar.",
+                    "sesgo": "Saint-Simon odia a los bastardos y se atribuye un papel de consejero que la historiografía reduce.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 2 de septiembre de 1715 el Parlamento anula las disposiciones del testamento y del codicilo y reconoce al duque de Orleans como regente con plenos poderes. A cambio recupera el derecho de amonestación.",
+                  "consecuencias": [
+                    {
+                      "texto": "Declaración que devuelve al Parlamento el derecho de amonestación previa al registro.",
+                      "fecha_iso": "1715-09-15",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Jean-Christian Petitfils, Louis XIV (Perrin, 1995), sobre el testamento",
+                    "Archives nationales, registros del Parlamento (X1A)"
                   ]
-                }
+                },
+                "decision_corta": "El Parlamento casa el testamento y da la regencia plena",
+                "decision_fecha_iso": "1715-09-02"
               },
               {
                 "id": "tema-reg-1715-09-polisinodia",
@@ -6044,7 +6175,141 @@
                 "detalle": "Declaración que crea los consejos particulares (Conciencia, Asuntos Extranjeros, Guerra, Finanzas, Marina, Interior; después, Comercio). Sus presidentes examinan los asuntos y los llevan al Consejo de Regencia, el único que decide.",
                 "conf": "confirmado",
                 "fecha": "15 sept. 1715",
-                "fecha_iso": "1715-09-15"
+                "fecha_iso": "1715-09-15",
+                "decision_corta": "Se crean los consejos de la polisinodia",
+                "decision_fecha_iso": "1715-09-15",
+                "expediente": {
+                  "fecha_iso": "1715-09-10",
+                  "membrete": "París, Palais-Royal, septiembre de 1715",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: los secretarios de Estado del difunto Rey esperan órdenes y la nobleza espera otra cosa. Los papeles del difunto duque de Borgoña proponían gobernar con consejos de grandes señores en lugar de con ministros salidos de la toga, y muchos lo tienen por promesa vuestra.",
+                      "Consejos para la guerra, la marina, las finanzas, los asuntos extranjeros, el interior, la conciencia y el comercio darían a cada duque una silla y a Vuestra Alteza un ejército de agradecidos. También darían muchas voces y pocas decisiones."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Los duques y pares",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        },
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "Volver al gobierno con los consejos.",
+                      "teme": "Que los ministros de pluma sigan mandando como bajo el difunto Rey.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los secretarios de Estado",
+                      "miembros": [
+                        {
+                          "nombre": "Jean-Baptiste Colbert, marqués de Torcy",
+                          "id": "p161"
+                        },
+                        {
+                          "nombre": "Louis Phélypeaux",
+                          "id": "p29"
+                        }
+                      ],
+                      "quiere": "Conservar sus despachos y su oficio.",
+                      "teme": "Quedar reducidos a escribanos de los consejos.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Gratificar a la nobleza sin soltar las decisiones.",
+                      "teme": "Que la máquina sea lenta y facciosa.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Cómo se gobierna la Regencia?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Crear los consejos",
+                      "resumen": "Siete consejos presididos por grandes señores, bajo el Consejo de Regencia.",
+                      "quien": "Los duques y Saint-Simon",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Huxelles en Asuntos Extranjeros, Villars en Guerra, Noailles en Finanzas, el cardenal de Noailles en Conciencia, Toulouse en Marina.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Torcy pierde la secretaría de Exteriores.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Las decisiones se alargan y los consejos se pelean por la precedencia.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Mantener a los secretarios de Estado",
+                      "resumen": "Se gobierna como en 1715, con ministros que despachan con el Regente.",
+                      "quien": "Los hombres del difunto Rey",
+                      "consecuencias": [
+                        {
+                          "texto": "La nobleza se siente engañada desde el primer mes.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El Regente gobierna con los mismos que le espiaban.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Consejos de nombre y ministros de hecho",
+                      "resumen": "Se crean los consejos para la galería y las decisiones se toman a puerta cerrada.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Los consejeros descubren pronto que no deciden nada.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon defiende los consejos como proyecto del círculo del duque de Borgoña y reivindica haberlos propuesto.",
+                    "sesgo": "Juez y parte: es uno de los beneficiarios del sistema y lo idealiza.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Una declaración de mediados de septiembre de 1715 crea los consejos particulares bajo el Consejo de Regencia. Los secretarios de Estado quedan como ejecutores.",
+                  "consecuencias": [
+                    {
+                      "texto": "Los consejos se suprimen y vuelven los secretarios de Estado.",
+                      "fecha_iso": "1718-09-24",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (Champ Vallon, 2011)",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (Droz, 1970)"
+                  ]
+                }
               },
               {
                 "id": "tema-reg-1715-09-vincennes",
@@ -6052,7 +6317,128 @@
                 "detalle": "El Rey niño deja Versalles y se instala en el castillo de Vincennes, por consejo de los médicos.",
                 "conf": "confirmado",
                 "fecha": "9 sept. 1715",
-                "fecha_iso": "1715-09-09"
+                "fecha_iso": "1715-09-09",
+                "decision_corta": "El Rey va a Vincennes",
+                "decision_fecha_iso": "1715-09-09",
+                "expediente": {
+                  "fecha_iso": "1715-09-05",
+                  "membrete": "Versalles, septiembre de 1715",
+                  "carta": {
+                    "destinatario": "A Madame de Ventadour, gobernanta de los Hijos de Francia",
+                    "parrafos": [
+                      "Señora: el difunto Rey dejó dicho que el Rey, su bisnieto, se llevase a Vincennes por el aire, mientras se limpia y se airea Versalles. Monseñor el Regente lo quiere en París; Monsieur de Villeroy, donde él pueda vigilarlo.",
+                      "El niño tiene cinco años y ha perdido a padre, madre y hermano en tres años. Cualquier traslado en otoño tiene sus riesgos. Os ruego que digáis vuestro parecer antes de que se den las órdenes."
+                    ],
+                    "firma": "Vuestro muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Tener al Rey cerca de París y del Palais-Royal.",
+                      "teme": "Quedarse aislado en Versalles con la corte del difunto Rey.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La casa del Rey",
+                      "miembros": [
+                        {
+                          "nombre": "Charlotte de La Motte-Houdancourt",
+                          "id": "p11"
+                        },
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        }
+                      ],
+                      "quiere": "Seguir la voluntad del difunto Rey y proteger la salud del niño.",
+                      "teme": "Un viaje en mala estación.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los fieles de Versalles",
+                      "miembros": [
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        }
+                      ],
+                      "quiere": "Que la corte se quede en Versalles.",
+                      "teme": "Que Versalles se vacíe y no vuelva a llenarse.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "pregunta": "¿Adónde se lleva al Rey?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "A Vincennes, como quiso el difunto Rey",
+                      "resumen": "Se cumple su voluntad y se gana tiempo.",
+                      "quien": "Villeroy y Ventadour",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El Rey sale de Versalles el 9 de septiembre.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Versalles queda casi vacío.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Directamente a París",
+                      "resumen": "Las Tullerías se preparan deprisa.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Se acusa al Regente de desobedecer al difunto Rey en su primera semana.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Quedarse en Versalles",
+                      "resumen": "El Rey sigue en su palacio.",
+                      "quien": "La vieja corte",
+                      "consecuencias": [
+                        {
+                          "texto": "El Regente gobierna a cinco leguas del Rey.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Dangeau, Journal (ed. Soulié y Dussieux, 1854–1860)",
+                    "resumen": "Dangeau registra día a día la salida del Rey de Versalles y su instalación en Vincennes.",
+                    "sesgo": "Cortesano puntual y poco crítico: registra hechos, no intenciones.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 9 de septiembre de 1715 el Rey deja Versalles y se instala en Vincennes.",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey pasa a las Tullerías a fin de año.",
+                      "fecha_iso": "1715-12-30",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Dangeau, Journal (ed. Soulié y Dussieux, 1854–1860)",
+                    "Michel Antoine, Louis XV (Fayard, 1989)",
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -6097,7 +6483,119 @@
                 "detalle": "El Rey se instala en las Tullerías. El Consejo de Regencia se reunirá allí hasta la vuelta a Versalles en 1722.",
                 "conf": "confirmado",
                 "fecha": "30 dic. 1715",
-                "fecha_iso": "1715-12-30"
+                "fecha_iso": "1715-12-30",
+                "decision_corta": "El Rey se instala en las Tullerías",
+                "decision_fecha_iso": "1715-12-30",
+                "expediente": {
+                  "fecha_iso": "1715-12-15",
+                  "membrete": "París, Palais-Royal, diciembre de 1715",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el Rey está bien en Vincennes, pero Vincennes no es una corte. Los ministros, los consejos y los embajadores viven en París y pierden medio día en cada audiencia.",
+                      "Las Tullerías están listas. Instalar al Rey en París es tenerlo bajo la mirada del pueblo y de Vuestra Alteza; también es decirle a Versalles que no volverá pronto."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El Regente y los consejos",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Rey, corte y gobierno en París.",
+                      "teme": "Un gobierno partido en dos sitios.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El gobernador del Rey",
+                      "miembros": [
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        }
+                      ],
+                      "quiere": "Tener al Rey solo en sus manos, lejos del Palais-Royal.",
+                      "teme": "Que el Regente se le acerque demasiado.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "París",
+                      "miembros": [],
+                      "quiere": "Ver al Rey y beneficiarse de la corte.",
+                      "teme": "Nada: la ciudad gana.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "pregunta": "¿Dónde vive el Rey este invierno?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "En las Tullerías",
+                      "resumen": "El Rey se instala en París.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El Rey vive en las Tullerías hasta junio de 1722.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La corte se dispersa entre París y sus palacetes.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Seguir en Vincennes",
+                      "resumen": "Se espera a la primavera.",
+                      "quien": "Villeroy",
+                      "consecuencias": [
+                        {
+                          "texto": "Las audiencias siguen siendo un viaje.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Volver a Versalles",
+                      "resumen": "La corte recupera su sitio.",
+                      "quien": "Los fieles de Versalles",
+                      "consecuencias": [
+                        {
+                          "texto": "El Regente gobierna lejos de su Palais-Royal.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "resumen": "Buvat anota la llegada del Rey a las Tullerías y el entusiasmo de los parisinos.",
+                    "sesgo": "Copista de la Biblioteca del Rey: refleja la opinión de la calle, a menudo de oídas.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 30 de diciembre de 1715 el Rey se instala en las Tullerías. La corte vivirá en París siete años.",
+                  "consecuencias": [
+                    {
+                      "texto": "La corte vuelve a Versalles el 15 de junio de 1722.",
+                      "fecha_iso": "1722-06-15",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Michel Antoine, Louis XV (Fayard, 1989)",
+                    "Dangeau, Journal (ed. Soulié y Dussieux, 1854–1860)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -6127,29 +6625,142 @@
                 "fecha_iso": "1716-03-01",
                 "expediente": {
                   "fecha_iso": "1716-03-01",
-                  "conf": "probable",
-                  "situacion": "La guerra de Sucesión dejó una deuda enorme. El consejo de Finanzas, presidido por Noailles, busca dinero en los que prestaron al Estado a precios de usura.",
-                  "en_la_corte": "Se publica quién paga y cuánto; algunos grandes señores protegen a sus financieros a cambio de una parte.",
-                  "en_el_despacho": "Hay que castigar sin hundir el crédito: los mismos financieros son los que adelantan el dinero del año.",
-                  "posturas": [
+                  "membrete": "París, Consejo de Finanzas, marzo de 1716",
+                  "carta": {
+                    "destinatario": "A Monseñor el duque de Noailles, presidente del Consejo de Finanzas",
+                    "parrafos": [
+                      "Monseñor: la deuda pasa de los dos mil millones y las rentas del año próximo ya están gastadas. El pueblo sabe a quién culpar: a los arrendadores y negociantes que se hicieron ricos prestando al difunto Rey a usura.",
+                      "Una cámara de justicia los haría pagar y daría a la Regencia una victoria popular. También asustaría a los únicos que todavía pueden prestar. Monsieur de Saint-Simon, por su parte, va diciendo que lo honrado sería convocar los Estados y declarar la bancarrota."
+                    ],
+                    "firma": "Vuestro muy humilde y muy obediente servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Duque de Noailles",
-                      "id": "p24",
-                      "postura": "Presidente de Finanzas; impulsa la Cámara"
+                      "nombre": "El Consejo de Finanzas",
+                      "miembros": [
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "Sacar dinero de los financieros y reducir la deuda.",
+                      "teme": "Que los grandes financieros escapen o dejen de prestar.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "John Law",
-                      "id": "p103",
-                      "postura": "Propone otra salida: un banco y papel moneda"
+                      "nombre": "Los financieros",
+                      "miembros": [
+                        {
+                          "nombre": "Samuel Bernard",
+                          "id": "p101"
+                        },
+                        {
+                          "nombre": "Antoine Crozat (Marqués du Châtel)",
+                          "id": "p137"
+                        },
+                        {
+                          "nombre": "Joseph Pâris-Duverney",
+                          "id": "p99"
+                        }
+                      ],
+                      "quiere": "Pactar una tasa y seguir prestando.",
+                      "teme": "La cárcel, la confiscación y la delación de sus empleados.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los partidarios de la bancarrota",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        }
+                      ],
+                      "quiere": "Liquidar la deuda del difunto Rey y empezar de cero.",
+                      "teme": "Una cámara que solo alcance a los pequeños.",
+                      "conf": "probable"
                     }
                   ],
+                  "pregunta": "¿Cómo se hace pagar a los financieros?",
                   "opciones": [
-                    "Castigo ejemplar y confiscaciones.",
-                    "Tasas negociadas con cada financiero.",
-                    "Renunciar a la Cámara y buscar crédito nuevo."
+                    {
+                      "id": "a",
+                      "opcion": "Crear una cámara de justicia",
+                      "resumen": "Tribunal extraordinario con delaciones premiadas.",
+                      "quien": "Noailles",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Miles de financieros quedan tasados; las tasas nominales son enormes y lo cobrado, mucho menos.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Los grandes negocian su tasa con la corte.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El crédito se hiela.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Convocar los Estados y declarar la bancarrota",
+                      "resumen": "Se anula la deuda del difunto Rey con la sanción del reino.",
+                      "quien": "Saint-Simon",
+                      "consecuencias": [
+                        {
+                          "texto": "Los rentistas de París se arruinan de golpe.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Los Estados podrían pedir más de lo que se les da.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Negociar una tasa voluntaria",
+                      "resumen": "Cada financiero paga una suma pactada a cambio del olvido.",
+                      "quien": "Los propios financieros",
+                      "consecuencias": [
+                        {
+                          "texto": "Ingresos rápidos y moderados.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El pueblo ve que los ricos compran su perdón.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
                   ],
-                  "proximo_paso": "Fijar las tasas y cerrar la Cámara (marzo de 1717)."
-                }
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon cuenta que propuso la bancarrota con convocatoria de los Estados y que el Regente la rechazó.",
+                    "sesgo": "Escribe a posteriori y presenta su consejo como el sensato.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Un edicto de marzo de 1716 crea la cámara de justicia contra los financieros. Se disuelve un año después con resultados muy por debajo de lo anunciado.",
+                  "consecuencias": [
+                    {
+                      "texto": "Edicto que suprime la cámara de justicia.",
+                      "fecha_iso": "1717-03-01",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)"
+                  ]
+                },
+                "decision_corta": "Se crea la cámara de justicia",
+                "decision_fecha_iso": "1716-03-14"
               }
             ],
             "agentes": [
@@ -6176,7 +6787,128 @@
                 "detalle": "Primer paso del Sistema: un banco privado que emite billetes y acepta los impuestos. Noailles y el consejo de Finanzas desconfían.",
                 "conf": "confirmado",
                 "fecha": "2 may. 1716",
-                "fecha_iso": "1716-05-02"
+                "fecha_iso": "1716-05-02",
+                "decision_corta": "Se autoriza la Banque générale",
+                "decision_fecha_iso": "1716-05-02",
+                "expediente": {
+                  "fecha_iso": "1716-04-20",
+                  "membrete": "París, Palais-Royal, abril de 1716",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el escocés Law vuelve a la carga. El Consejo de Finanzas rechazó en octubre su banco del Estado; ahora pide menos: un banco privado, con su dinero y el de sus socios, que emita billetes pagaderos a la vista en buena moneda.",
+                      "Dice que el crédito hará circular el dinero escondido y bajará el interés. Monsieur de Noailles responde que el reino no conoce los billetes y que el primero que no se pague hundirá a todos."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "John Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "Un banco de emisión con privilegio real.",
+                      "teme": "Que el Consejo de Finanzas lo entierre otra vez.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Consejo de Finanzas",
+                      "miembros": [
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "Sanear con economías y la cámara de justicia.",
+                      "teme": "Un extranjero que le quite las finanzas.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Una salida a la deuda que no sea la bancarrota.",
+                      "teme": "Otro fracaso financiero.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se autoriza el banco de Law?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Autorizar un banco privado",
+                      "resumen": "Letras patentes para la Banque générale, con capital de Law y sus socios.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "La Banque générale abre en mayo de 1716.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Sus billetes empiezan a aceptarse en el pago de impuestos.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Rechazarlo de nuevo",
+                      "resumen": "Se sigue con la cámara de justicia y las economías.",
+                      "quien": "Noailles",
+                      "consecuencias": [
+                        {
+                          "texto": "Law busca fortuna en otra corte.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "La deuda sigue sin salida.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Un banco del Estado",
+                      "resumen": "Lo que Law pidió en 1715: banco real con dinero del Rey.",
+                      "quien": "Law, en el fondo",
+                      "consecuencias": [
+                        {
+                          "texto": "El Rey responde de cada billete desde el primer día.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)",
+                    "resumen": "Marais sigue con desconfianza los primeros pasos del banco de Law.",
+                    "sesgo": "Abogado del Parlamento, hostil al Sistema.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Por letras patentes del 2 de mayo de 1716 Law obtiene su banco privado de emisión.",
+                  "consecuencias": [
+                    {
+                      "texto": "El banco pasa a ser Banque royale.",
+                      "fecha_iso": "1718-12-04",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)",
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -6222,7 +6954,131 @@
                 "detalle": "Dubois trata en secreto con Stanhope y Jorge I. El consejo de Asuntos Extranjeros, que preside Huxelles, se entera tarde.",
                 "conf": "probable",
                 "fecha": "Otoño de 1716",
-                "fecha_iso": "1716-10-01"
+                "fecha_iso": "1716-10-01",
+                "decision_corta": "Dubois negocia en secreto con Stanhope",
+                "decision_fecha_iso": "1716-10-09",
+                "expediente": {
+                  "fecha_iso": "1716-10-01",
+                  "membrete": "París, Palais-Royal, octubre de 1716",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el abate Dubois está en Hannover con el señor Stanhope, que acompaña a su rey. Pide poderes para cerrar con Inglaterra un tratado de garantía mutua: Jorge I garantizaría vuestros derechos a la corona si el Rey muriera, y vos su sucesión protestante.",
+                      "El precio es duro: echar al Pretendiente al otro lado de los Alpes y arrasar el canal de Mardyck. El marqués de Huxelles y su consejo no saben nada, y no lo aprobarían."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho de Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "La alianza inglesa y la garantía de la sucesión de Orleans.",
+                      "teme": "Que Felipe V reclame el trono si muere el Rey.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Consejo de Asuntos Extranjeros",
+                      "miembros": [
+                        {
+                          "nombre": "Nicolas Chalon du Blé, mariscal d'Huxelles",
+                          "id": "p159"
+                        },
+                        {
+                          "nombre": "Jean-Baptiste Colbert, marqués de Torcy",
+                          "id": "p161"
+                        }
+                      ],
+                      "quiere": "La amistad con España y la tradición de Luis XIV.",
+                      "teme": "Una alianza con los herejes ingleses negociada a sus espaldas.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los jacobitas",
+                      "miembros": [],
+                      "quiere": "Que Francia no abandone a Jacobo III.",
+                      "teme": "Ser expulsados de Aviñón.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se da a Dubois poder para firmar?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Darle poderes y negociar en secreto",
+                      "resumen": "El tratado se cierra fuera del consejo.",
+                      "quien": "El Regente y Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Acuerdo con Inglaterra en otoño de 1716.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Consejo de Asuntos Extranjeros queda puenteado.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Pasar el asunto al consejo",
+                      "resumen": "Huxelles y los suyos examinan el tratado.",
+                      "quien": "Huxelles",
+                      "consecuencias": [
+                        {
+                          "texto": "El secreto se pierde y Madrid lo sabe.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El tratado se retrasa o muere.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Romper la negociación",
+                      "resumen": "Francia se queda con su política de 1715.",
+                      "quien": "La vieja corte",
+                      "consecuencias": [
+                        {
+                          "texto": "El Regente queda solo frente a Felipe V.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "resumen": "Chaussinand-Nogaret reconstruye la negociación de Dubois con Stanhope en La Haya y Hannover.",
+                    "sesgo": "Biografía favorable a Dubois, frente a la leyenda negra de Saint-Simon.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "En otoño de 1716 Dubois cierra con Stanhope el acuerdo que será la Triple Alianza.",
+                  "consecuencias": [
+                    {
+                      "texto": "Firma de la Triple Alianza en La Haya.",
+                      "fecha_iso": "1717-01-04",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -6256,7 +7112,140 @@
                 "detalle": "Inglaterra garantiza la sucesión de Orleans si el Rey muere; Francia aleja al Pretendiente y desmantela el puerto de Mardyck. Rompe con la diplomacia de Luis XIV.",
                 "conf": "confirmado",
                 "fecha": "4 ene. 1717",
-                "fecha_iso": "1717-01-04"
+                "fecha_iso": "1717-01-04",
+                "decision_corta": "Firma de la Triple Alianza",
+                "decision_fecha_iso": "1717-01-04",
+                "expediente": {
+                  "fecha_iso": "1717-01-02",
+                  "membrete": "La Haya, enero de 1717",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: los Estados Generales se suman por fin al tratado con Inglaterra. Basta vuestra firma para que haya Triple Alianza.",
+                      "Los artículos son los convenidos: garantía de las sucesiones de Francia y de Inglaterra según Utrecht, salida del Pretendiente de Aviñón y reducción del canal de Mardyck. En París ya se dice que se vende Francia a los ingleses."
+                    ],
+                    "firma": "Vuestro muy humilde servidor, Dubois",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Paz en el norte y garantía de la sucesión de Orleans.",
+                      "teme": "Que Madrid y Viena se unan contra Francia.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los fieles a la política de Luis XIV",
+                      "miembros": [
+                        {
+                          "nombre": "Nicolas Chalon du Blé, mariscal d'Huxelles",
+                          "id": "p159"
+                        },
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        }
+                      ],
+                      "quiere": "No humillarse ante Inglaterra.",
+                      "teme": "La ruina de Mardyck y la amistad con los herejes.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Que el Regente no tenga garantías contra él.",
+                      "teme": "Quedar aislado ante Inglaterra y el Emperador.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se ratifica la Triple Alianza?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Ratificar",
+                      "resumen": "Francia, Inglaterra y las Provincias Unidas se garantizan Utrecht.",
+                      "quien": "El Regente y Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Tratado firmado en La Haya el 4 de enero de 1717.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Pretendiente deja Aviñón en febrero.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Mardyck se reduce.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Ratificar sin Mardyck",
+                      "resumen": "Se pide reabrir el artículo del canal.",
+                      "quien": "Los consejos",
+                      "consecuencias": [
+                        {
+                          "texto": "Londres sospecha y se enfría.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "No ratificar",
+                      "resumen": "Se vuelve a la neutralidad.",
+                      "quien": "La vieja corte",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois cae en desgracia.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Jorge I busca al Emperador.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "resumen": "Chaussinand-Nogaret presenta la Triple Alianza como la obra maestra de Dubois.",
+                    "sesgo": "Favorable a Dubois.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 4 de enero de 1717 se firma en La Haya la Triple Alianza entre Francia, Inglaterra y las Provincias Unidas.",
+                  "consecuencias": [
+                    {
+                      "texto": "El Emperador se suma: Cuádruple Alianza.",
+                      "fecha_iso": "1718-08-02",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)",
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -6278,7 +7267,128 @@
                 "detalle": "Muerte de Voysin y nombramiento de d'Aguesseau, magistrado de prestigio y galicano, que entra con la Cancillería en el consejo.",
                 "conf": "confirmado",
                 "fecha": "2 feb. 1717",
-                "fecha_iso": "1717-02-02"
+                "fecha_iso": "1717-02-02",
+                "decision_corta": "D'Aguesseau canciller",
+                "decision_fecha_iso": "1717-02-02",
+                "expediente": {
+                  "fecha_iso": "1717-02-02",
+                  "membrete": "París, Palais-Royal, 2 de febrero de 1717",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el canciller Voysin ha muerto esta noche. Los sellos están en la mesa y todos miran quién los recoge.",
+                      "El procurador general d'Aguesseau es el magistrado más respetado del Parlamento; también es galicano, escrupuloso y lento, y no ocultó su desconfianza hacia los proyectos del señor Law."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "La toga",
+                      "miembros": [
+                        {
+                          "nombre": "Henri François d'Aguesseau",
+                          "id": "p141"
+                        },
+                        {
+                          "nombre": "Primer Presidente de Mesmes",
+                          "id": "p60"
+                        }
+                      ],
+                      "quiere": "Un canciller salido del Parlamento.",
+                      "teme": "Un hombre de la corte en la cancillería.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los amigos de Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "Un guardasellos dócil.",
+                      "teme": "Un canciller que frene los edictos.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Ganarse al Parlamento con un nombramiento popular.",
+                      "teme": "Un canciller que diga no.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Quién recibe los sellos?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "D'Aguesseau canciller",
+                      "resumen": "El procurador general pasa a canciller.",
+                      "quien": "La toga",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "D'Aguesseau es nombrado canciller el 2 de febrero de 1717.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Parlamento aplaude.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Un guardasellos de confianza",
+                      "resumen": "Se nombra a un hombre fuerte y dócil.",
+                      "quien": "Los amigos de Law",
+                      "consecuencias": [
+                        {
+                          "texto": "El Parlamento lo toma como desafío.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Dejar los sellos en manos del Regente",
+                      "resumen": "Sin canciller por un tiempo.",
+                      "quien": "Nadie en particular",
+                      "consecuencias": [
+                        {
+                          "texto": "Se habla de un Regente que lo quiere todo.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon elogia la virtud de d'Aguesseau y lamenta su indecisión.",
+                    "sesgo": "Respeta al hombre y desprecia su lentitud.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Tras la muerte de Voysin, el procurador general d'Aguesseau es nombrado canciller.",
+                  "consecuencias": [
+                    {
+                      "texto": "El Regente le retira los sellos y los da a d'Argenson.",
+                      "fecha_iso": "1718-01-28",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (Droz, 1970)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -6312,7 +7422,117 @@
                 "detalle": "Visita de Pedro el Grande. Busca una alianza que el Regente no le da: Francia acaba de firmar con Inglaterra.",
                 "conf": "confirmado",
                 "fecha": "May.–jun. 1717",
-                "fecha_iso": "1717-05-07"
+                "fecha_iso": "1717-05-07",
+                "decision_corta": "Tratado de amistad, sin alianza",
+                "decision_fecha_iso": "1717-08-15",
+                "expediente": {
+                  "fecha_iso": "1717-05-08",
+                  "membrete": "París, Palais-Royal, mayo de 1717",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el zar está en París y no ha venido a ver monumentos. Quiere que Francia deje de pagar subsidios a Suecia y firme con él; habla incluso de casar a su hija con el Rey.",
+                      "Francia acaba de firmar con Inglaterra, que no quiere a los rusos en el Báltico. Un tratado grande os pone a mal con Londres; un desaire os pone a mal con un príncipe que no olvida."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Pedro I",
+                      "miembros": [
+                        {
+                          "nombre": "Pedro I de Rusia"
+                        }
+                      ],
+                      "quiere": "Una alianza francesa contra Suecia y un matrimonio para su hija.",
+                      "teme": "Que Francia siga pagando a Carlos XII.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "No estropear la alianza inglesa.",
+                      "teme": "Un pacto con Rusia que asuste a Londres.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los de la vieja alianza sueca",
+                      "miembros": [
+                        {
+                          "nombre": "Nicolas Chalon du Blé, mariscal d'Huxelles",
+                          "id": "p159"
+                        }
+                      ],
+                      "quiere": "Mantener a Suecia como aliada en el norte.",
+                      "teme": "Que Rusia ocupe su sitio.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Qué se le da al zar?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Un tratado de amistad sin alianza",
+                      "resumen": "Buenas palabras y un pacto general, sin compromisos militares.",
+                      "quien": "El despacho",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Tratado de Ámsterdam entre Francia, Rusia y Prusia en agosto de 1717.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El zar se va sin alianza ni boda.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Una alianza en regla",
+                      "resumen": "Francia deja a Suecia y se acerca a Rusia.",
+                      "quien": "El zar",
+                      "consecuencias": [
+                        {
+                          "texto": "Londres desconfía de la Triple Alianza.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Estudiar la boda con la princesa Isabel",
+                      "resumen": "Se abre el expediente matrimonial.",
+                      "quien": "Nadie en el Consejo",
+                      "consecuencias": [
+                        {
+                          "texto": "Una novia ortodoxa para el Rey cristianísimo: escándalo en la Iglesia.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon describe al zar en París, su curiosidad y el famoso abrazo al Rey niño.",
+                    "sesgo": "Anecdótico; bien informado de la corte, menos de la negociación.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El zar sale de París en junio. En agosto se firma en Ámsterdam un tratado de amistad entre Francia, Rusia y Prusia, sin alianza militar.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)",
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -6333,7 +7553,140 @@
                 "detalle": "Los príncipes de la sangre ganan la querella: Maine y Toulouse conservan su rango en vida, pero ya no pueden heredar la corona.",
                 "conf": "confirmado",
                 "fecha": "Jul. 1717",
-                "fecha_iso": "1717-07-01"
+                "fecha_iso": "1717-07-01",
+                "decision_corta": "Los legitimados pierden la sucesión",
+                "decision_fecha_iso": "1717-07-01",
+                "expediente": {
+                  "fecha_iso": "1717-06-20",
+                  "membrete": "París, Palais-Royal, junio de 1717",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: los príncipes de la sangre exigen que se anule el edicto de 1714 que hizo sucesibles al trono a Monsieur du Maine y a Monsieur de Toulouse. Su memoria está en manos del Consejo; la de los legitimados, también.",
+                      "Si se anula todo, Madame du Maine no lo perdonará y tiene amigos en Madrid. Si no se toca nada, Monsieur le Duc y los Conti lo tendrán por traición."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Los príncipes de la sangre",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Enrique de Borbón",
+                          "id": "p12"
+                        },
+                        {
+                          "nombre": "Luis Armando II de Borbón",
+                          "id": "p17"
+                        },
+                        {
+                          "nombre": "Carlos de Borbón",
+                          "id": "p15"
+                        }
+                      ],
+                      "quiere": "Que los bastardos pierdan la sucesión y el rango.",
+                      "teme": "Compartir la corona con los hijos de Montespan.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los legitimados",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Augusto de Borbón",
+                          "id": "p18"
+                        },
+                        {
+                          "nombre": "Ana Luisa Benedicta de Borbón",
+                          "id": "p19"
+                        },
+                        {
+                          "nombre": "Luis Alejandro de Borbón",
+                          "id": "p20"
+                        }
+                      ],
+                      "quiere": "Conservar lo que Luis XIV les dio.",
+                      "teme": "Ser devueltos a la condición de duques.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los duques y pares",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        }
+                      ],
+                      "quiere": "Que los bastardos dejen de precederles.",
+                      "teme": "Que el pleito se resuelva entre príncipes sin contar con ellos.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Qué se hace con los legitimados?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Quitarles la sucesión y dejarles el rango",
+                      "resumen": "Se anula el derecho al trono; los honores se conservan por ahora.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Edicto de julio de 1717: los legitimados pierden la sucesión.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Madame du Maine empieza a conspirar.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Degradarlos del todo",
+                      "resumen": "Sin sucesión y sin rango de príncipes.",
+                      "quien": "Saint-Simon y los duques",
+                      "consecuencias": [
+                        {
+                          "texto": "Los du Maine buscan a España enseguida.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "No tocar nada",
+                      "resumen": "Se aplaza el pleito.",
+                      "quien": "Los legitimados",
+                      "consecuencias": [
+                        {
+                          "texto": "Los príncipes de la sangre rompen con el Regente.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon narra el pleito con pasión: los bastardos son su obsesión.",
+                    "sesgo": "Muy hostil a los legitimados.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Un edicto de julio de 1717 anula el derecho de sucesión de los legitimados; conservan por ahora su rango.",
+                  "consecuencias": [
+                    {
+                      "texto": "Lecho de justicia que reduce a los legitimados al rango de su par.",
+                      "fecha_iso": "1718-08-26",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Henri Brocher, À la cour de Louis XIV. Le rang et l'étiquette (1934)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -6360,7 +7713,128 @@
                 "detalle": "Compañía por acciones con el comercio de la Luisiana; las acciones se pagan en billetes de Estado. Es el segundo pie del Sistema.",
                 "conf": "confirmado",
                 "fecha": "Ago. 1717",
-                "fecha_iso": "1717-08-01"
+                "fecha_iso": "1717-08-01",
+                "decision_corta": "Nace la Compañía de Occidente",
+                "decision_fecha_iso": "1717-08-06",
+                "expediente": {
+                  "fecha_iso": "1717-08-01",
+                  "membrete": "París, agosto de 1717",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el señor Crozat devuelve su privilegio de la Luisiana, que le ha costado más de lo que le ha dado. El señor Law pide crear una compañía nueva para la Luisiana y el comercio del castor de Canadá, con acciones pagaderas en billetes del Estado.",
+                      "Así se retiraría papel de la deuda a cambio de acciones de una colonia que nadie ha visto. Si la colonia prospera, el Rey gana dos veces; si no, se habrán cambiado unos papeles por otros."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "John Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "Una gran compañía de comercio ligada a la deuda.",
+                      "teme": "Que los financieros le cierren el paso.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los financieros",
+                      "miembros": [
+                        {
+                          "nombre": "Antoine Crozat (Marqués du Châtel)",
+                          "id": "p137"
+                        },
+                        {
+                          "nombre": "Joseph Pâris-Duverney",
+                          "id": "p99"
+                        }
+                      ],
+                      "quiere": "Que las colonias sigan en manos de particulares.",
+                      "teme": "El monopolio de Law.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Consejo de Finanzas",
+                      "miembros": [
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "Reducir la deuda sin bancarrota.",
+                      "teme": "Una burbuja de acciones.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Quién explota la Luisiana?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Crear la Compañía de Occidente",
+                      "resumen": "Monopolio de veinticinco años; acciones en billetes del Estado.",
+                      "quien": "Law",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Letras patentes de agosto de 1717.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La compañía funda Nueva Orleans en 1718.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Volver a arrendarla a un particular",
+                      "resumen": "Se busca otro Crozat.",
+                      "quien": "Los financieros",
+                      "consecuencias": [
+                        {
+                          "texto": "La colonia sigue vacía.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Colonia de la Corona",
+                      "resumen": "La Marina la administra.",
+                      "quien": "El Consejo de Marina",
+                      "consecuencias": [
+                        {
+                          "texto": "El Rey paga y no gana.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)",
+                    "resumen": "Marais registra la creación de la compañía y las primeras ventas de acciones.",
+                    "sesgo": "Hostil al Sistema.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "En agosto de 1717 se crea la Compañía de Occidente, base del futuro Sistema de Law.",
+                  "consecuencias": [
+                    {
+                      "texto": "La compañía absorbe la de las Indias orientales y de China: Compañía de las Indias.",
+                      "fecha_iso": "1719-05-23",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)",
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Marcel Giraud, Histoire de la Louisiane française, t. III (1966)"
+                  ]
+                }
               }
             ],
             "agentes": [
