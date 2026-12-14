@@ -7880,7 +7880,131 @@
                 "detalle": "D'Aguesseau, contrario a Law, es enviado a Fresnes; d'Argenson recibe los sellos y la presidencia de Finanzas. Noailles deja las Finanzas y pasa a sentarse en el Consejo de Regencia.",
                 "conf": "confirmado",
                 "fecha": "28 ene. 1718",
-                "fecha_iso": "1718-01-28"
+                "fecha_iso": "1718-01-28",
+                "decision_corta": "D'Argenson recibe los sellos",
+                "decision_fecha_iso": "1718-01-28",
+                "expediente": {
+                  "fecha_iso": "1718-01-25",
+                  "membrete": "París, Palais-Royal, enero de 1718",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el canciller d'Aguesseau frena cada edicto del señor Law y el duque de Noailles ha dejado el Consejo de Finanzas. El Parlamento sabe que tiene un aliado en la cancillería.",
+                      "Monsieur d'Argenson, teniente de policía, se ofrece a tomar los sellos y las finanzas a la vez. Conoce París como nadie y no teme al Parlamento. Retirar los sellos a d'Aguesseau es declarar la guerra a la toga."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Los hombres del Sistema",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        },
+                        {
+                          "nombre": "Marc-René d'Argenson"
+                        }
+                      ],
+                      "quiere": "Un guardasellos que registre los edictos sin discutir.",
+                      "teme": "La resistencia del Parlamento.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La toga",
+                      "miembros": [
+                        {
+                          "nombre": "Henri François d'Aguesseau",
+                          "id": "p141"
+                        },
+                        {
+                          "nombre": "Primer Presidente de Mesmes",
+                          "id": "p60"
+                        }
+                      ],
+                      "quiere": "Que d'Aguesseau siga en la cancillería.",
+                      "teme": "Un policía con los sellos.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Gobernar las finanzas sin trabas.",
+                      "teme": "Un choque abierto con el Parlamento.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se retiran los sellos al canciller?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Dar los sellos y las finanzas a d'Argenson",
+                      "resumen": "D'Aguesseau se retira a Fresnes; conserva el título de canciller.",
+                      "quien": "Law y el Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "D'Argenson guardasellos y presidente del Consejo de Finanzas el 28 de enero de 1718.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Parlamento endurece sus amonestaciones.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Mantener a d'Aguesseau",
+                      "resumen": "Se negocia cada edicto con el canciller.",
+                      "quien": "La toga",
+                      "consecuencias": [
+                        {
+                          "texto": "El Sistema avanza a paso de magistrado.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Separar sellos y finanzas",
+                      "resumen": "Un guardasellos neutro y otro hombre en las finanzas.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Dos ministros que se vigilan.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon retrata a d'Argenson, temido teniente de policía, y la caída del canciller.",
+                    "sesgo": "Respeta a d'Aguesseau y desconfía del policía.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 28 de enero de 1718 d'Aguesseau pierde los sellos, que pasan a d'Argenson con la presidencia del Consejo de Finanzas.",
+                  "consecuencias": [
+                    {
+                      "texto": "D'Aguesseau recupera los sellos.",
+                      "fecha_iso": "1720-06-07",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -7956,7 +8080,147 @@
                 "detalle": "Francia, Inglaterra, el Emperador y Holanda imponen a Felipe V la renuncia a Italia. España se niega: se va hacia la guerra.",
                 "conf": "confirmado",
                 "fecha": "2 ago. 1718",
-                "fecha_iso": "1718-08-02"
+                "fecha_iso": "1718-08-02",
+                "decision_corta": "Francia firma la Cuádruple Alianza",
+                "decision_fecha_iso": "1718-08-02",
+                "expediente": {
+                  "fecha_iso": "1718-07-20",
+                  "membrete": "París, Palais-Royal, julio de 1718",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el rey de España ha tomado Cerdeña y su flota está ante Sicilia. Londres y Viena proponen una alianza de cuatro para imponerle la paz: el Emperador renuncia a España y cambia Cerdeña por Sicilia, y el infante Don Carlos tendrá Parma y Toscana.",
+                      "Firmar es ponerse contra el nieto de Luis XIV junto a ingleses y austríacos. No firmar es dejar sola a Inglaterra y perder la garantía de la sucesión de Orleans."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Forzar a Madrid a aceptar Utrecht.",
+                      "teme": "Que Alberoni reabra la guerra en Italia y en Francia.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        },
+                        {
+                          "nombre": "Giulio Alberoni"
+                        }
+                      ],
+                      "quiere": "Recuperar Italia y desplazar al Regente.",
+                      "teme": "Una coalición europea contra España.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El partido español en París",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Augusto de Borbón",
+                          "id": "p18"
+                        },
+                        {
+                          "nombre": "Ana Luisa Benedicta de Borbón",
+                          "id": "p19"
+                        },
+                        {
+                          "nombre": "Nicolas Chalon du Blé, mariscal d'Huxelles",
+                          "id": "p159"
+                        }
+                      ],
+                      "quiere": "Paz con Felipe V a cualquier precio.",
+                      "teme": "Una guerra fratricida entre Borbones.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Entra Francia en la Cuádruple Alianza?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Firmar la alianza",
+                      "resumen": "Francia, Inglaterra y el Emperador; las Provincias Unidas nominalmente.",
+                      "quien": "El Regente y Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Tratado de Londres del 2 de agosto de 1718.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La flota inglesa destruye la española en cabo Passaro el 11 de agosto.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La guerra con España se acerca.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Mediar sin firmar",
+                      "resumen": "Francia ofrece sus buenos oficios.",
+                      "quien": "El consejo de Huxelles",
+                      "consecuencias": [
+                        {
+                          "texto": "Inglaterra actúa sola y desconfía.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Acercarse a Madrid",
+                      "resumen": "Se busca un acuerdo de Borbones.",
+                      "quien": "El partido español",
+                      "consecuencias": [
+                        {
+                          "texto": "Se rompe la Triple Alianza.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Felipe V reclama sus derechos a la corona francesa.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "resumen": "Chaussinand-Nogaret sigue la negociación de Dubois en Londres en 1718.",
+                    "sesgo": "Favorable a Dubois.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 2 de agosto de 1718 se firma en Londres la Cuádruple Alianza.",
+                  "consecuencias": [
+                    {
+                      "texto": "Francia declara la guerra a España.",
+                      "fecha_iso": "1719-01-09",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)",
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -7983,7 +8247,130 @@
                 "detalle": "El Regente disuelve los consejos de los grandes señores y vuelve al despacho con secretarios de Estado. El Consejo de Regencia sigue, pero los asuntos se preparan fuera.",
                 "conf": "confirmado",
                 "fecha": "24 sept. 1718",
-                "fecha_iso": "1718-09-24"
+                "fecha_iso": "1718-09-24",
+                "decision_corta": "Fin de la polisinodia",
+                "decision_fecha_iso": "1718-09-24",
+                "expediente": {
+                  "fecha_iso": "1718-09-20",
+                  "membrete": "París, Palais-Royal, septiembre de 1718",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: los consejos discuten la precedencia mientras España arma barcos. El consejo de Asuntos Extranjeros no quiso firmar la alianza; el de Guerra no toma una decisión sin el mariscal de Villars.",
+                      "Tras el lecho de justicia de agosto Vuestra Alteza tiene las manos libres. Los secretarios de Estado pueden volver mañana; los duques lo tomarán como una ofensa."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Claude Le Blanc",
+                          "id": "p27"
+                        }
+                      ],
+                      "quiere": "Ministros que despachen solos con el Regente.",
+                      "teme": "Más meses de consejos paralizados.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los presidentes de consejo",
+                      "miembros": [
+                        {
+                          "nombre": "Nicolas Chalon du Blé, mariscal d'Huxelles",
+                          "id": "p159"
+                        },
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        },
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "Conservar sus consejos.",
+                      "teme": "Volver a ser solo cortesanos.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los duques",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        }
+                      ],
+                      "quiere": "La nobleza en el gobierno.",
+                      "teme": "El retorno de la pluma.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se suprimen los consejos?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Suprimirlos y nombrar secretarios de Estado",
+                      "resumen": "Dubois a Exteriores, Le Blanc a Guerra.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Los consejos se suprimen el 24 de septiembre de 1718, salvo Marina y Comercio.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Dubois secretario de Estado de Asuntos Extranjeros.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Reformarlos",
+                      "resumen": "Menos consejeros y presidentes con poderes.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Lo mismo con otro nombre.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Mantenerlos",
+                      "resumen": "Se conserva el sistema de 1715.",
+                      "quien": "Los presidentes",
+                      "consecuencias": [
+                        {
+                          "texto": "La guerra se dirige por comités.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon lamenta el fin de los consejos como el fin de la nobleza en el gobierno.",
+                    "sesgo": "Partidario de los consejos.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 24 de septiembre de 1718 se suprimen los consejos de la polisinodia y vuelven los secretarios de Estado.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Alexandre Dupilet, La Régence absolue. Philippe d'Orléans et la polysynodie (Champ Vallon, 2011)",
+                    "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (Droz, 1970)",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -8046,7 +8433,132 @@
                 "detalle": "Declaración de guerra al nieto de Luis XIV. Una parte del consejo y de la corte la vive como una traición a la casa de Borbón.",
                 "conf": "confirmado",
                 "fecha": "9 ene. 1719",
-                "fecha_iso": "1719-01-09"
+                "fecha_iso": "1719-01-09",
+                "decision_corta": "Guerra contra España",
+                "decision_fecha_iso": "1719-01-09",
+                "expediente": {
+                  "fecha_iso": "1719-01-05",
+                  "membrete": "París, Palais-Royal, enero de 1719",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la conspiración de Cellamare prueba que Madrid quería derribar a Vuestra Alteza. Inglaterra ya está en guerra con España y espera que Francia cumpla la alianza.",
+                      "El mariscal de Berwick puede entrar por los Pasajes y quemar los astilleros. Es duro mandar a un duque de España contra el rey al que sirvió; también es la mejor garantía de que no habrá traición."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Doblegar a Felipe V y echar a Alberoni.",
+                      "teme": "Una guerra larga e impopular.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los militares",
+                      "miembros": [
+                        {
+                          "nombre": "Duque de Berwick",
+                          "id": "p117"
+                        },
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        }
+                      ],
+                      "quiere": "Una campaña corta y decisiva.",
+                      "teme": "Combatir contra el nieto de Luis XIV.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Que los franceses se nieguen a marchar.",
+                      "teme": "Perder su flota y sus puertos.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se declara la guerra a España?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Declararla y mandar a Berwick",
+                      "resumen": "Campaña en Guipúzcoa contra puertos y astilleros.",
+                      "quien": "El Regente y Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Declaración de guerra del 9 de enero de 1719.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Berwick toma Fuenterrabía y San Sebastián.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Guerra solo en el mar",
+                      "resumen": "Se deja la tierra a Inglaterra.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Londres reprocha a Francia su tibieza.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Negociar con Felipe V",
+                      "resumen": "Se intenta separar a Alberoni del rey.",
+                      "quien": "El partido español",
+                      "consecuencias": [
+                        {
+                          "texto": "Alberoni gana tiempo.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Berwick, Mémoires",
+                    "resumen": "Berwick explica su campaña de 1719 y su incomodidad al combatir contra España.",
+                    "sesgo": "Apologético de su propia conducta.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Francia declara la guerra a España el 9 de enero de 1719. Berwick ocupa la frontera guipuzcoana.",
+                  "consecuencias": [
+                    {
+                      "texto": "Caída de Alberoni.",
+                      "fecha_iso": "1719-12-05",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -8085,7 +8597,132 @@
                 "detalle": "Law reúne el comercio colonial en una sola compañía; en los meses siguientes toma la moneda, las granjas y la recaudación. Las acciones suben sin freno.",
                 "conf": "confirmado",
                 "fecha": "May. 1719",
-                "fecha_iso": "1719-05-01"
+                "fecha_iso": "1719-05-01",
+                "decision_corta": "Nace la Compañía de las Indias",
+                "decision_fecha_iso": "1719-05-23",
+                "expediente": {
+                  "fecha_iso": "1719-05-15",
+                  "membrete": "París, mayo de 1719",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el señor Law propone reunir en una sola compañía la de Occidente con las de las Indias orientales y de China. Tendría todo el comercio francés fuera de Europa.",
+                      "Las acciones suben y el público pide más. Una gran compañía puede absorber la deuda del Rey; también puede arrastrar al Rey si cae."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "John Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "Una compañía universal que pague la deuda.",
+                      "teme": "Que se detenga la máquina.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los hermanos Pâris",
+                      "miembros": [
+                        {
+                          "nombre": "Joseph Pâris-Duverney",
+                          "id": "p99"
+                        },
+                        {
+                          "nombre": "Antoine Pâris",
+                          "id": "p100"
+                        }
+                      ],
+                      "quiere": "Conservar las fermas y su anti-sistema.",
+                      "teme": "Que Law se quede con todo.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Parlamento",
+                      "miembros": [
+                        {
+                          "nombre": "Primer Presidente de Mesmes",
+                          "id": "p60"
+                        }
+                      ],
+                      "quiere": "Frenar el papel.",
+                      "teme": "Una ruina general.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se crea la Compañía de las Indias?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Fusionar las compañías",
+                      "resumen": "Nace la Compañía de las Indias.",
+                      "quien": "Law",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Edicto de mayo de 1719.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La compañía añade la moneda, las fermas y la deuda en pocos meses.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Las acciones se disparan en la calle Quincampoix.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Mantener las compañías separadas",
+                      "resumen": "Se limita el monopolio.",
+                      "quien": "Los Pâris",
+                      "consecuencias": [
+                        {
+                          "texto": "El Sistema crece más despacio.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Solo el comercio, sin la deuda",
+                      "resumen": "La compañía no toca las finanzas del Rey.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "La deuda sigue ahí.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)",
+                    "resumen": "Marais describe la fiebre de las acciones en la calle Quincampoix.",
+                    "sesgo": "Hostil al Sistema.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "En mayo de 1719 la Compañía de Occidente absorbe las de Oriente y China y pasa a llamarse Compañía de las Indias.",
+                  "consecuencias": [
+                    {
+                      "texto": "Law contralor general.",
+                      "fecha_iso": "1720-01-05",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)",
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -8143,7 +8780,127 @@
                 "detalle": "Con Alberoni fuera, España se prepara para entrar en la Cuádruple Alianza y la guerra se acaba.",
                 "conf": "confirmado",
                 "fecha": "5 dic. 1719",
-                "fecha_iso": "1719-12-05"
+                "fecha_iso": "1719-12-05",
+                "decision_corta": "Caída de Alberoni",
+                "decision_fecha_iso": "1719-12-05",
+                "expediente": {
+                  "fecha_iso": "1719-11-20",
+                  "membrete": "París, Palais-Royal, noviembre de 1719",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: Madrid pide la paz, pero los aliados ponen una condición: que el cardenal Alberoni salga de España. La reina lo sostiene y el rey duda.",
+                      "Exigir la cabeza de un ministro extranjero es inusual. Dejarlo es darle tiempo para preparar otra Cellamare."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "La caída de Alberoni como prenda de paz.",
+                      "teme": "Que Alberoni sobreviva y vuelva a conspirar.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        },
+                        {
+                          "nombre": "Isabel de Farnesio"
+                        }
+                      ],
+                      "quiere": "Una paz honrosa.",
+                      "teme": "Ceder al dictado de los aliados.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Londres",
+                      "miembros": [
+                        {
+                          "nombre": "Luke Schaub",
+                          "id": "p39"
+                        }
+                      ],
+                      "quiere": "Asegurar Gibraltar y Menorca.",
+                      "teme": "Un ministro español emprendedor.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se exige la salida de Alberoni?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Exigirla como condición de paz",
+                      "resumen": "Los aliados no negocian con él.",
+                      "quien": "Dubois y Stanhope",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Felipe V despide a Alberoni el 5 de diciembre de 1719.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Madrid acepta negociar.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Negociar con él",
+                      "resumen": "Se trata con el ministro en ejercicio.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "La paz se alarga.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Seguir la guerra",
+                      "resumen": "Se busca una victoria completa.",
+                      "quien": "Los militares",
+                      "consecuencias": [
+                        {
+                          "texto": "El coste de la guerra sube con el Sistema en plena fiebre.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon presenta a Alberoni como un aventurero.",
+                    "sesgo": "Hostil a Alberoni y a Dubois a la vez.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Felipe V despide a Alberoni el 5 de diciembre de 1719.",
+                  "consecuencias": [
+                    {
+                      "texto": "España se adhiere a la Cuádruple Alianza.",
+                      "fecha_iso": "1720-02-17",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)",
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -8158,7 +8915,127 @@
                 "detalle": "Un escocés, protestante hasta hace un mes, toma las finanzas del reino. El Sistema llega a su punto más alto.",
                 "conf": "confirmado",
                 "fecha": "5 ene. 1720",
-                "fecha_iso": "1720-01-05"
+                "fecha_iso": "1720-01-05",
+                "decision_corta": "Law contralor general",
+                "decision_fecha_iso": "1720-01-05",
+                "expediente": {
+                  "fecha_iso": "1720-01-03",
+                  "membrete": "París, Palais-Royal, enero de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el señor Law se ha hecho católico y pide el título que ya ejerce: contralor general de las finanzas. D'Argenson lo combate y el Parlamento lo detesta.",
+                      "Darle el cargo es ligar la suerte del Rey a la del Sistema. Negárselo es humillar al hombre que sostiene el crédito del reino."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "John Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "El poder oficial sobre las finanzas.",
+                      "teme": "Que d'Argenson le cierre el paso.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los rivales",
+                      "miembros": [
+                        {
+                          "nombre": "Marc-René d'Argenson"
+                        },
+                        {
+                          "nombre": "Joseph Pâris-Duverney",
+                          "id": "p99"
+                        }
+                      ],
+                      "quiere": "Frenar a Law.",
+                      "teme": "Su caída con él.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Que el Sistema dure.",
+                      "teme": "Una crisis de confianza.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se nombra a Law contralor general?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Nombrarlo",
+                      "resumen": "Law contralor general.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Law contralor general el 5 de enero de 1720.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "D'Argenson pierde las finanzas.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Mantener el statu quo",
+                      "resumen": "Law dirige sin título.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "El poder sigue dividido.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Apartarlo",
+                      "resumen": "Se vuelve a la gestión ordinaria.",
+                      "quien": "Los Pâris",
+                      "consecuencias": [
+                        {
+                          "texto": "Las acciones se hunden.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "resumen": "Edgar Faure analiza el nombramiento como el apogeo y el principio del fin del Sistema.",
+                    "sesgo": "Análisis económico moderno, simpatía crítica por Law.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Law es nombrado contralor general de las finanzas el 5 de enero de 1720.",
+                  "consecuencias": [
+                    {
+                      "texto": "Arrêt del 21 de mayo sobre billetes y acciones.",
+                      "fecha_iso": "1720-05-21",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -8180,7 +9057,124 @@
                 "detalle": "Felipe V renuncia a Italia y acepta los términos de los aliados. Queda abierta la reconciliación entre las dos ramas de Borbón.",
                 "conf": "confirmado",
                 "fecha": "17 feb. 1720",
-                "fecha_iso": "1720-02-17"
+                "fecha_iso": "1720-02-17",
+                "decision_corta": "Paz con España",
+                "decision_fecha_iso": "1720-02-17",
+                "expediente": {
+                  "fecha_iso": "1720-02-10",
+                  "membrete": "París, Palais-Royal, febrero de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: sin Alberoni, Madrid acepta adherirse a la Cuádruple Alianza. Pide a cambio un congreso para discutir Gibraltar y los ducados de Italia.",
+                      "Firmar ya cierra la guerra sin humillar más a Felipe V. Exigir más es arriesgar la paz por unas plazas."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Paz y reconciliación con Madrid.",
+                      "teme": "Que Londres se oponga a cualquier concesión.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Salvar la cara y recuperar Gibraltar.",
+                      "teme": "Una paz sin nada.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los militares",
+                      "miembros": [
+                        {
+                          "nombre": "Duque de Berwick",
+                          "id": "p117"
+                        }
+                      ],
+                      "quiere": "Volver a casa.",
+                      "teme": "Una campaña más.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "pregunta": "¿Se acepta la adhesión española?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Aceptarla y remitir lo demás a un congreso",
+                      "resumen": "Paz de La Haya.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "España se adhiere a la Cuádruple Alianza el 17 de febrero de 1720.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Se prevé el congreso de Cambrai.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Exigir garantías",
+                      "resumen": "Más plazas y compromisos.",
+                      "quien": "Los aliados más duros",
+                      "consecuencias": [
+                        {
+                          "texto": "La guerra se prolonga.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Paz separada con Madrid",
+                      "resumen": "Sin Inglaterra.",
+                      "quien": "El partido español",
+                      "consecuencias": [
+                        {
+                          "texto": "Ruptura con Londres.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    "resumen": "Baudrillart estudia la reconciliación de 1720 desde los archivos españoles.",
+                    "sesgo": "Historia diplomática clásica, documentada.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Felipe V se adhiere a la Cuádruple Alianza el 17 de febrero de 1720.",
+                  "consecuencias": [
+                    {
+                      "texto": "Tratado de Madrid entre Francia y España.",
+                      "fecha_iso": "1721-03-27",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)",
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -8195,7 +9189,116 @@
                 "detalle": "Pontcallec y otros tres nobles, que habían buscado apoyo español contra la Regencia, son decapitados. Son las únicas ejecuciones políticas de la Regencia.",
                 "conf": "confirmado",
                 "fecha": "26 mar. 1720",
-                "fecha_iso": "1720-03-26"
+                "fecha_iso": "1720-03-26",
+                "decision_corta": "Ejecuciones de Nantes",
+                "decision_fecha_iso": "1720-03-26",
+                "expediente": {
+                  "fecha_iso": "1720-03-20",
+                  "membrete": "París, Palais-Royal, marzo de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la cámara real de Nantes ha condenado a muerte a los cabecillas bretones que conspiraron con España. Piden clemencia sus familias y media nobleza de Bretaña.",
+                      "Perdonar es mostrar debilidad tras Cellamare; ejecutar es hacer mártires en una provincia que ya se queja de los impuestos."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El gobierno",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        },
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Un ejemplo que disuada a los conspiradores.",
+                      "teme": "Una Bretaña en armas.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La nobleza bretona",
+                      "miembros": [
+                        {
+                          "nombre": "Marqués de Pontcallec"
+                        }
+                      ],
+                      "quiere": "Clemencia y respeto a los privilegios de Bretaña.",
+                      "teme": "El patíbulo.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los Estados de Bretaña",
+                      "miembros": [],
+                      "quiere": "Sus libertades fiscales.",
+                      "teme": "El fin de su autonomía.",
+                      "conf": "licencia"
+                    }
+                  ],
+                  "pregunta": "¿Se ejecuta a los condenados?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Ejecutar la sentencia",
+                      "resumen": "Pontcallec y tres compañeros decapitados en Nantes.",
+                      "quien": "El gobierno",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Ejecuciones del 26 de marzo de 1720.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Bretaña queda resentida.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Conmutar las penas",
+                      "resumen": "Prisión o destierro.",
+                      "quien": "Las familias",
+                      "consecuencias": [
+                        {
+                          "texto": "El Regente gana fama de clemente.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Perdón general",
+                      "resumen": "Se olvida la conspiración.",
+                      "quien": "Nadie en el Consejo",
+                      "consecuencias": [
+                        {
+                          "texto": "Otros se animan a conspirar.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)",
+                    "resumen": "Marais recoge la noticia de las ejecuciones de Nantes.",
+                    "sesgo": "Lejos de Bretaña; información indirecta.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 26 de marzo de 1720 Pontcallec y otros tres nobles bretones son decapitados en Nantes.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)",
+                    "Joël Cornette, Le marquis et le Régent (Tallandier, 2008)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -8216,7 +9319,126 @@
                 "detalle": "Primera grieta oficial del Sistema. El Parlamento protesta; la confianza no vuelve aunque el arrêt se revoque.",
                 "conf": "confirmado",
                 "fecha": "21 may. 1720",
-                "fecha_iso": "1720-05-21"
+                "fecha_iso": "1720-05-21",
+                "decision_corta": "Arrêt del 21 de mayo",
+                "decision_fecha_iso": "1720-05-21",
+                "expediente": {
+                  "fecha_iso": "1720-05-18",
+                  "membrete": "París, Palais-Royal, mayo de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: hay más billetes que oro en el reino, y la gente empieza a cambiarlos por monedas. El señor Law propone reducir por etapas el valor de billetes y acciones para que el papel recupere proporción con la moneda.",
+                      "Es una deflación ordenada en teoría; en la calle será leída como bancarrota. D'Argenson y los Pâris esperan el error."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "John Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "Salvar el Sistema reduciendo el papel.",
+                      "teme": "La quiebra del Banco.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los tenedores de papel",
+                      "miembros": [],
+                      "quiere": "Que su fortuna no se reduzca a la mitad.",
+                      "teme": "La ruina.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los rivales de Law",
+                      "miembros": [
+                        {
+                          "nombre": "Marc-René d'Argenson"
+                        },
+                        {
+                          "nombre": "Joseph Pâris-Duverney",
+                          "id": "p99"
+                        }
+                      ],
+                      "quiere": "La caída de Law.",
+                      "teme": "Que el Sistema se salve.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se reduce el valor de billetes y acciones?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Publicar el arrêt de reducción",
+                      "resumen": "Billetes y acciones a la mitad en varios meses.",
+                      "quien": "Law",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Arrêt del 21 de mayo de 1720.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Pánico: el Regente lo revoca el 27 de mayo.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La confianza no vuelve.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "No tocar el valor y frenar la emisión",
+                      "resumen": "Se deja de imprimir billetes.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "La inflación sigue un tiempo.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Volver a la moneda",
+                      "resumen": "Se suspende el papel.",
+                      "quien": "Los rivales",
+                      "consecuencias": [
+                        {
+                          "texto": "Bancarrota inmediata del Sistema.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "resumen": "Faure explica el arrêt del 21 de mayo como un intento racional y desastroso.",
+                    "sesgo": "Análisis moderno.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El arrêt del 21 de mayo de 1720 reduce por etapas el valor del papel. El pánico obliga a revocarlo seis días después.",
+                  "consecuencias": [
+                    {
+                      "texto": "Law sale de París.",
+                      "fecha_iso": "1720-12-14",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)",
+                    "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -8238,7 +9460,127 @@
                 "detalle": "D'Argenson entrega los sellos; d'Aguesseau vuelve de Fresnes con ellos.",
                 "conf": "confirmado",
                 "fecha": "8 jun. 1720",
-                "fecha_iso": "1720-06-08"
+                "fecha_iso": "1720-06-08",
+                "decision_corta": "Vuelve d'Aguesseau",
+                "decision_fecha_iso": "1720-06-07",
+                "expediente": {
+                  "fecha_iso": "1720-06-05",
+                  "membrete": "París, Palais-Royal, junio de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: tras el arrêt de mayo, el Parlamento no registrará nada del señor Law. El canciller d'Aguesseau, en Fresnes, es el único hombre que la toga escucharía.",
+                      "Llamarlo es reconocer el error de 1718. No llamarlo es gobernar contra el Parlamento en plena crisis."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "Un apoyo para salvar el Sistema.",
+                      "teme": "Que el canciller lo hunda.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La toga",
+                      "miembros": [
+                        {
+                          "nombre": "Henri François d'Aguesseau",
+                          "id": "p141"
+                        },
+                        {
+                          "nombre": "Primer Presidente de Mesmes",
+                          "id": "p60"
+                        }
+                      ],
+                      "quiere": "Recuperar la cancillería.",
+                      "teme": "Ser utilizada para cubrir a Law.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "D'Argenson",
+                      "miembros": [
+                        {
+                          "nombre": "Marc-René d'Argenson"
+                        }
+                      ],
+                      "quiere": "Conservar los sellos.",
+                      "teme": "Perderlos.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se llama a d'Aguesseau?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Llamarlo y devolverle los sellos",
+                      "resumen": "D'Argenson sale.",
+                      "quien": "El Regente y Law",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "D'Aguesseau recupera los sellos el 7 de junio de 1720.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Parlamento no se calma: será desterrado a Pontoise en julio.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Dejar a d'Argenson",
+                      "resumen": "Se mantiene el gabinete.",
+                      "quien": "D'Argenson",
+                      "consecuencias": [
+                        {
+                          "texto": "Choque frontal con el Parlamento.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Otro guardasellos",
+                      "resumen": "Un nombre nuevo.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Nadie queda contento.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon relata la vuelta de d'Aguesseau de Fresnes.",
+                    "sesgo": "Respeta al canciller.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "D'Aguesseau vuelve de Fresnes y recupera los sellos el 7 de junio de 1720.",
+                  "consecuencias": [
+                    {
+                      "texto": "Destierro del canciller.",
+                      "fecha_iso": "1722-02-28",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)"
+                  ]
+                }
               },
               {
                 "id": "tema-reg-1720-06-dubois-cambrai",
@@ -8246,7 +9588,132 @@
                 "detalle": "Consagración de Dubois como arzobispo de Cambrai. El cardenal de Rohan es uno de los consagrantes.",
                 "conf": "confirmado",
                 "fecha": "9 jun. 1720",
-                "fecha_iso": "1720-06-09"
+                "fecha_iso": "1720-06-09",
+                "decision_corta": "Dubois arzobispo de Cambrai",
+                "decision_fecha_iso": "1720-06-09",
+                "expediente": {
+                  "fecha_iso": "1720-03-01",
+                  "membrete": "París, Palais-Royal, primavera de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el arzobispado de Cambrai está vacante desde la muerte del cardenal de La Trémoille. El abate Dubois lo pide para sí; ni siquiera es sacerdote.",
+                      "Le darían las órdenes en un día y la mitra en otro. El escándalo será grande en la Iglesia; la recompensa, merecida para quien ha hecho la paz de Europa."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Una gran mitra y luego el capelo.",
+                      "teme": "Que su vida pasada lo cierre.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La Iglesia de Francia",
+                      "miembros": [
+                        {
+                          "nombre": "Cardenal de Noailles (Arzobispo de París)",
+                          "id": "p73"
+                        },
+                        {
+                          "nombre": "André-Hercule de Fleury",
+                          "id": "p08"
+                        }
+                      ],
+                      "quiere": "Un arzobispo digno.",
+                      "teme": "Un precedente escandaloso.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Premiar a su ministro.",
+                      "teme": "La sátira.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se nombra a Dubois arzobispo de Cambrai?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Nombrarlo",
+                      "resumen": "Órdenes rápidas y consagración.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois recibe todas las órdenes en pocos días.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Consagrado en el Val-de-Grâce el 9 de junio de 1720 por el cardenal de Rohan.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Los libelos se multiplican.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Darle otra recompensa",
+                      "resumen": "Una abadía rica.",
+                      "quien": "Los devotos",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois no tiene camino al capelo.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Aplazar",
+                      "resumen": "Se espera a que la paz se asiente.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois se ofende.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon narra con escándalo la ordenación exprés de Dubois.",
+                    "sesgo": "Muy hostil a Dubois.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Dubois es consagrado arzobispo de Cambrai el 9 de junio de 1720.",
+                  "consecuencias": [
+                    {
+                      "texto": "Dubois cardenal.",
+                      "fecha_iso": "1721-07-16",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -8271,7 +9738,127 @@
                 "detalle": "La peste llega con el Grand-Saint-Antoine, que entró en el puerto el 25 de mayo. Se ordena un cordón sanitario en Provenza.",
                 "conf": "confirmado",
                 "fecha": "Jul. 1720",
-                "fecha_iso": "1720-07-01"
+                "fecha_iso": "1720-07-01",
+                "decision_corta": "Cordón sanitario en Provenza",
+                "decision_fecha_iso": "1720-09-14",
+                "expediente": {
+                  "fecha_iso": "1720-07-25",
+                  "membrete": "París, Palais-Royal, julio de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el barco que llegó de Levante a Marsella en mayo traía la peste. Ya mueren decenas por día y los médicos de la ciudad lo niegan cada vez menos.",
+                      "Un cordón militar alrededor de Provenza la salvaría del contagio y arruinaría su comercio. El obispo de Belsunce se queda con los enfermos; los magistrados piden auxilio."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El gobierno",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        },
+                        {
+                          "nombre": "Claude Le Blanc",
+                          "id": "p27"
+                        }
+                      ],
+                      "quiere": "Contener la peste.",
+                      "teme": "Que llegue a París.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Marsella",
+                      "miembros": [
+                        {
+                          "nombre": "Obispo de Belsunce (Marsella)",
+                          "id": "p80"
+                        }
+                      ],
+                      "quiere": "Socorro, víveres y médicos.",
+                      "teme": "Morir aislada.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los comerciantes",
+                      "miembros": [],
+                      "quiere": "Que no se cierre el puerto.",
+                      "teme": "La ruina.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Cómo se combate la peste?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Aislar Provenza con tropas",
+                      "resumen": "Cordón sanitario y prohibición de salir.",
+                      "quien": "El gobierno",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Arrêt del Consejo de septiembre de 1720 que aísla Marsella.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Muere cerca de la mitad de la población de Marsella.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La peste se extiende por Provenza y el Gévaudan, pero no llega a París.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Solo cuarentenas locales",
+                      "resumen": "Se confía en los magistrados.",
+                      "quien": "Los comerciantes",
+                      "consecuencias": [
+                        {
+                          "texto": "El contagio avanza más deprisa.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Socorrer sin aislar",
+                      "resumen": "Víveres y médicos, sin cordón.",
+                      "quien": "Belsunce",
+                      "consecuencias": [
+                        {
+                          "texto": "Riesgo para todo el reino.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Charles Carrière, Marcel Courdurié y Ferréol Rebuffat, Marseille ville morte. La peste de 1720 (1968)",
+                    "resumen": "Estudio clásico de la epidemia y de las medidas.",
+                    "sesgo": "Historia moderna, sólida.",
+                    "conf": "confirmado",
+                    "verificar_literal": true
+                  },
+                  "decision": "Se aísla Marsella y luego Provenza con tropas; la peste mata a decenas de miles.",
+                  "consecuencias": [
+                    {
+                      "texto": "Se levanta el muro de la peste en el Vaucluse.",
+                      "fecha_iso": "1721-03-01",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Carrière, Courdurié y Rebuffat, Marseille ville morte (1968)",
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -8323,7 +9910,128 @@
                 "detalle": "Law entrega el control de las finanzas y sale de París; poco después cruza la frontera. Queda la deuda del Sistema por liquidar.",
                 "conf": "confirmado",
                 "fecha": "14 dic. 1720",
-                "fecha_iso": "1720-12-14"
+                "fecha_iso": "1720-12-14",
+                "decision_corta": "Law sale de París",
+                "decision_fecha_iso": "1720-12-14",
+                "expediente": {
+                  "fecha_iso": "1720-12-10",
+                  "membrete": "París, Palais-Royal, diciembre de 1720",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el Sistema ha caído. Los billetes ya no valen y la gente pide la cabeza del señor Law. Monsieur le Duc le ofrece un salvoconducto; otros quieren encerrarlo para que pague.",
+                      "Si se queda, puede morir linchado. Si se va, el pueblo dirá que Vuestra Alteza lo protege."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Law",
+                      "miembros": [
+                        {
+                          "nombre": "John Law",
+                          "id": "p103"
+                        }
+                      ],
+                      "quiere": "Salir vivo de Francia.",
+                      "teme": "La Bastilla o la turba.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los hermanos Pâris",
+                      "miembros": [
+                        {
+                          "nombre": "Joseph Pâris-Duverney",
+                          "id": "p99"
+                        },
+                        {
+                          "nombre": "Antoine Pâris",
+                          "id": "p100"
+                        }
+                      ],
+                      "quiere": "Liquidar el Sistema.",
+                      "teme": "Que Law vuelva.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Enrique de Borbón",
+                          "id": "p12"
+                        }
+                      ],
+                      "quiere": "Proteger a Law.",
+                      "teme": "Perder lo que ganó.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Qué se hace con Law?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Dejarlo salir del reino",
+                      "resumen": "Se le da un pasaporte.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Law deja París el 14 de diciembre de 1720.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Los Pâris dirigen la liquidación.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Arrestarlo",
+                      "resumen": "Se le hace responder de sus cuentas.",
+                      "quien": "El Parlamento",
+                      "consecuencias": [
+                        {
+                          "texto": "Un juicio que comprometería al Regente.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Mantenerlo",
+                      "resumen": "Se intenta salvar el Sistema.",
+                      "quien": "Nadie",
+                      "consecuencias": [
+                        {
+                          "texto": "La crisis se agrava.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon narra la salida de Law.",
+                    "sesgo": "Cercano al Regente, moderado con Law.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Law deja París el 14 de diciembre de 1720.",
+                  "consecuencias": [
+                    {
+                      "texto": "Visa de los papeles de Law.",
+                      "fecha_iso": "1721-01-26",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
+                  ]
+                }
               }
             ],
             "agentes": [
