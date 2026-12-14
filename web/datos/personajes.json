@@ -557,6 +557,238 @@
           "conf": "probable"
         }
       }
+    },
+    "atributos": {
+      "version": 2,
+      "habilidades_base": {
+        "liderazgo": 5,
+        "ejecucion": 6,
+        "constancia": 6,
+        "obediencia": 2,
+        "exploracion": 6.5,
+        "ofensiva": 8.5,
+        "defensiva": 6.5,
+        "relaciones_publicas": 4,
+        "erudicion": 7,
+        "economizacion": 3.5,
+        "planificacion": 9.5,
+        "conquista": 6,
+        "fidelidad": 7,
+        "saber_eclesiastico": 2.5
+      },
+      "habilidades_historicas": {
+        "liderazgo": 7,
+        "ejecucion": 4,
+        "constancia": 3,
+        "obediencia": 3,
+        "exploracion": 8,
+        "ofensiva": 7,
+        "defensiva": 5,
+        "relaciones_publicas": 7,
+        "erudicion": 7,
+        "economizacion": 2,
+        "planificacion": 7,
+        "conquista": 3,
+        "fidelidad": 7,
+        "saber_eclesiastico": 3
+      },
+      "rasgos": {
+        "alegria": 4,
+        "conexion": 3,
+        "envidia": 1,
+        "disgusto": 2,
+        "ira": 1,
+        "volubilidad": 5,
+        "interes": 4,
+        "socialidad": 5,
+        "miedo": 2,
+        "tristeza": 4,
+        "cmp": 4
+      },
+      "corporal": {
+        "vision": 1,
+        "cara": 2,
+        "brazos": 3,
+        "piernas": 3,
+        "torso": 3
+      },
+      "corporal_notas": {
+        "vision": "Muy miope",
+        "cara": "Sanguínea, abotargada",
+        "brazos": "Herida en la muñeca (Turín, 1706)",
+        "piernas": "Herida en el muslo (Turín, 1706)",
+        "torso": "Ancho y pesado; apoplético"
+      },
+      "intelectos": {
+        "memoria": 5,
+        "razon": 5,
+        "elocuencia": 4,
+        "astucia": 3,
+        "resiliencia": 2
+      },
+      "doc": [
+        "constancia",
+        "obediencia",
+        "exploracion",
+        "ofensiva",
+        "alegria",
+        "ira",
+        "volubilidad",
+        "interes",
+        "socialidad",
+        "miedo",
+        "cmp",
+        "vision",
+        "cara",
+        "brazos",
+        "piernas"
+      ],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires (amigo de Felipe, hostil a Dubois)",
+          "Madame Palatine, cartas (madre; anecdótica)",
+          "Petitfils, Le Régent (1986)",
+          "Dupilet, Le Régent (2011)"
+        ],
+        "valores": {
+          "liderazgo": {
+            "conf": "probable",
+            "nota": "Alto en campaña (Lérida, 1707), medio en el gobierno: gobierna delegando en Dubois. En Turín (1706) Marsin lo desautoriza."
+          },
+          "ejecucion": {
+            "conf": "probable",
+            "nota": "Falta de resolución: tópico de Saint-Simon (amigo de Felipe, hostil a Dubois)."
+          },
+          "constancia": {
+            "conf": "confirmado",
+            "nota": "Polisinodia 1715–1718 abandonada; sostiene a Law y lo deja caer en 1720."
+          },
+          "obediencia": {
+            "conf": "confirmado",
+            "nota": "Intrigas de España de 1708–09: Luis XIV lo aparta de los asuntos."
+          },
+          "exploracion": {
+            "conf": "confirmado",
+            "nota": "Laboratorio de química con Homberg en el Palais-Royal."
+          },
+          "ofensiva": {
+            "conf": "confirmado",
+            "nota": "Valor personal: herido en Steinkerque (1692) y Neerwinden (1693)."
+          },
+          "defensiva": {
+            "conf": "probable"
+          },
+          "relaciones_publicas": {
+            "conf": "probable",
+            "nota": "Encanto en el trato, reputación baja: rumores de envenenamiento de 1712 (calumnia)."
+          },
+          "erudicion": {
+            "conf": "probable",
+            "nota": "Aficionado brillante (pintura con Antoine Coypel, ópera Panthée, química) más que erudito; 9–10 reservado a d'Aguesseau, Bignon, Fleury. Saint-Simon lo ve disperso."
+          },
+          "economizacion": {
+            "conf": "probable",
+            "nota": "Gasto personal y apuesta del Sistema de Law."
+          },
+          "planificacion": {
+            "conf": "probable",
+            "nota": "Alta en exterior (Triple Alianza 1717, Cuádruple 1718), baja en interior."
+          },
+          "conquista": {
+            "conf": "probable",
+            "nota": "Guerra con España de 1719 con fines defensivos."
+          },
+          "fidelidad": {
+            "conf": "probable",
+            "nota": "Fiel a Luis XV (los rumores contra el niño son calumnia del bando Maine); confianza casi ciega en Dubois."
+          },
+          "saber_eclesiastico": {
+            "conf": "probable",
+            "nota": "Incrédulo notorio; cumple los ritos mínimos."
+          },
+          "alegria": {
+            "conf": "confirmado",
+            "nota": "Cenas del Palais-Royal con los roués."
+          },
+          "conexion": {
+            "conf": "probable",
+            "nota": "Muchos íntimos, pocos fieles."
+          },
+          "envidia": {
+            "conf": "probable"
+          },
+          "disgusto": {
+            "conf": "probable"
+          },
+          "ira": {
+            "conf": "confirmado",
+            "nota": "Débonnaireté: clemente y sin rencor (Saint-Simon, Palatina)."
+          },
+          "volubilidad": {
+            "conf": "confirmado",
+            "nota": "Rasgo definitorio en todas las fuentes; la «hada mala» de la Palatina es anécdota, no prueba."
+          },
+          "interes": {
+            "conf": "confirmado",
+            "nota": "Curiosidad intelectual (química, pintura, música); no codicioso."
+          },
+          "socialidad": {
+            "conf": "confirmado",
+            "nota": "Cenas y vida de sociedad del Palais-Royal."
+          },
+          "miedo": {
+            "conf": "confirmado",
+            "nota": "Valor físico probado en campaña; en política, más indolente que miedoso."
+          },
+          "tristeza": {
+            "conf": "probable",
+            "nota": "Ennui y desgaste tras Law, según Saint-Simon (1722)."
+          },
+          "cmp": {
+            "conf": "confirmado",
+            "nota": "Cellamare (1718): ninguna condena a muerte, los Maine solo detenidos. Pontcallec (1720): 4 ejecutados de unos veinte acusados. Saint-Simon le reprocha perdonar demasiado."
+          },
+          "vision": {
+            "conf": "confirmado",
+            "nota": "Muy miope. Pérdida parcial de un ojo por accidente: fecha y causa sin verificar."
+          },
+          "cara": {
+            "conf": "confirmado",
+            "nota": "Tez sanguínea, abotargado hacia 1722 (retratos de Santerre y Grimou)."
+          },
+          "brazos": {
+            "conf": "confirmado",
+            "nota": "Herido en la muñeca en Turín (1706)."
+          },
+          "piernas": {
+            "conf": "confirmado",
+            "nota": "Herido en el muslo en Turín (1706)."
+          },
+          "torso": {
+            "conf": "probable",
+            "nota": "Ancho y pesado; cuadro apoplético; muere de apoplejía el 2-XII-1723 (no mostrar: posterior a la partida)."
+          },
+          "memoria": {
+            "conf": "probable"
+          },
+          "razon": {
+            "conf": "probable",
+            "nota": "Inteligencia admitida incluso por sus enemigos."
+          },
+          "elocuencia": {
+            "conf": "probable",
+            "nota": "Llana y sin pompa."
+          },
+          "astucia": {
+            "conf": "probable",
+            "nota": "La astucia política la pone Dubois."
+          },
+          "resiliencia": {
+            "conf": "probable",
+            "nota": "Desgaste en 1722."
+          }
+        }
+      }
     }
   },
   {

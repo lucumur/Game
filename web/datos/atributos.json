@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "nota_interna": "Sistema de atributos v2 (acordado 2026-12-14). Habilidad efectiva = base + modificador; modificador = Σ peso × (rasgo − neutro), acotado a ±tope_modificador; resultado recortado a 0–10. Se trabaja en reverso: la efectiva histórica se fija con fuentes y la base se despeja. Solo la efectiva se muestra; base, pesos y confianza son mecánica interna (REGLAS §0). Personajes sin bloque «atributos» siguen con el perfil v1 (habilidades/rasgos/cualidades).",
+  "escalas": {
+    "habilidades": [0, 10],
+    "rasgos": [1, 5],
+    "corporal": [1, 5],
+    "intelectos": [1, 5]
+  },
+  "rasgo_neutro": 3,
+  "tope_modificador": 3,
+  "habilidades": [
+    {"id": "liderazgo", "nombre": "Liderazgo", "desc": "Hacer que otros le sigan, en campaña o en el gobierno."},
+    {"id": "ejecucion", "nombre": "Ejecución", "desc": "Llevar una decisión a término sin dilación."},
+    {"id": "constancia", "nombre": "Constancia", "desc": "Sostener un rumbo o una obra en el tiempo."},
+    {"id": "obediencia", "nombre": "Obediencia", "desc": "Acatar la autoridad legítima y la disciplina del rango."},
+    {"id": "exploracion", "nombre": "Exploración", "desc": "Curiosidad activa: buscar lo nuevo, en el laboratorio, el libro o el viaje."},
+    {"id": "ofensiva", "nombre": "Ofensiva", "desc": "Atacar: valor personal y arte de llevar la iniciativa."},
+    {"id": "defensiva", "nombre": "Defensiva", "desc": "Resistir y proteger una posición, en el campo o en la corte."},
+    {"id": "relaciones_publicas", "nombre": "Relaciones públicas", "desc": "Trato, encanto y cuidado de la propia reputación."},
+    {"id": "erudicion", "nombre": "Erudición", "desc": "Saber profundo en letras, ciencias o artes."},
+    {"id": "economizacion", "nombre": "Economización", "desc": "Administrar y ahorrar, en la casa propia o en la del Estado."},
+    {"id": "planificacion", "nombre": "Planificación", "desc": "Concebir planes de largo alcance y prever sus consecuencias."},
+    {"id": "conquista", "nombre": "Conquista", "desc": "Voluntad y arte de ganar territorio o poder a costa de otros."},
+    {"id": "fidelidad", "nombre": "Fidelidad", "desc": "Lealtad a una persona o una causa, distinta de la obediencia."},
+    {"id": "saber_eclesiastico", "nombre": "Saber eclesiástico", "desc": "Teología, derecho canónico y práctica de la Iglesia."}
+  ],
+  "rasgos": [
+    {"id": "alegria", "nombre": "Alegría", "bajo": "Sombrío", "alto": "Jovial"},
+    {"id": "conexion", "nombre": "Conexión", "bajo": "Despegado", "alto": "Entregado"},
+    {"id": "envidia", "nombre": "Envidia", "bajo": "Sin envidia", "alto": "Envidioso"},
+    {"id": "disgusto", "nombre": "Disgusto", "bajo": "Tolerante", "alto": "Remilgado"},
+    {"id": "ira", "nombre": "Ira", "bajo": "Plácido", "alto": "Iracundo"},
+    {"id": "volubilidad", "nombre": "Volubilidad", "bajo": "Firme", "alto": "Voluble"},
+    {"id": "interes", "nombre": "Interés", "bajo": "Apático", "alto": "Ávido"},
+    {"id": "socialidad", "nombre": "Socialidad", "bajo": "Retraído", "alto": "Gregario"},
+    {"id": "miedo", "nombre": "Miedo", "bajo": "Impávido", "alto": "Temeroso"},
+    {"id": "tristeza", "nombre": "Tristeza", "bajo": "Sereno", "alto": "Melancólico"},
+    {"id": "cmp", "nombre": "Clemencia", "bajo": "Despiadado", "alto": "Clemente", "nota_interna": "Fusiona la «piedad» como misericordia (propuesta del usuario) con el rasgo v1 cmp (compasión); se conserva el id cmp. No es devoción religiosa."}
+  ],
+  "corporal": [
+    {"id": "vision", "nombre": "Visión"},
+    {"id": "audicion", "nombre": "Audición"},
+    {"id": "cara", "nombre": "Cara (belleza)"},
+    {"id": "brazos", "nombre": "Brazos"},
+    {"id": "piernas", "nombre": "Piernas"},
+    {"id": "torso", "nombre": "Torso (fuerza)"}
+  ],
+  "intelectos": [
+    {"id": "memoria", "nombre": "Memoria"},
+    {"id": "razon", "nombre": "Razón"},
+    {"id": "elocuencia", "nombre": "Elocuencia"},
+    {"id": "astucia", "nombre": "Astucia"},
+    {"id": "resiliencia", "nombre": "Resiliencia"}
+  ],
+  "pesos": {
+    "liderazgo": {"miedo": -1, "ira": -0.5, "volubilidad": -0.5, "socialidad": 0.5},
+    "ejecucion": {"volubilidad": -1, "tristeza": -0.5, "interes": 0.5},
+    "constancia": {"volubilidad": -1.5, "tristeza": -0.5},
+    "obediencia": {"miedo": 1, "envidia": -0.5, "ira": -0.5},
+    "exploracion": {"interes": 1, "miedo": -0.5},
+    "ofensiva": {"ira": 1, "miedo": -1, "cmp": -0.5},
+    "defensiva": {"miedo": 0.5, "volubilidad": -0.5},
+    "relaciones_publicas": {"socialidad": 1, "alegria": 0.5, "envidia": -0.5, "disgusto": -0.5},
+    "erudicion": {"interes": 1, "socialidad": -0.5},
+    "economizacion": {"volubilidad": -0.5, "alegria": -0.5},
+    "planificacion": {"volubilidad": -1, "miedo": 0.5},
+    "conquista": {"cmp": -1, "envidia": 0.5, "ira": 0.5},
+    "fidelidad": {"conexion": 1, "envidia": -1, "volubilidad": -1},
+    "saber_eclesiastico": {"interes": 0.5}
+  }
+}
