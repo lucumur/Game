@@ -1162,6 +1162,15 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-hub-pers .gab-pers-btn{max-width:100%;min-width:0}
 .gab-hub-pers .gab-pers-btn>span:not(.gab-av){display:grid;min-width:0;overflow-wrap:break-word}
 .gab-hub-papel{display:block;color:var(--muted);font-size:.7rem;font-weight:400}
+.gab-hub .gab-mesa-wrap{display:grid;gap:10px}
+.gab-hub .gab-preside-pill{white-space:normal;text-align:left;line-height:1.2}
+.gab-hub .gab-silla-bar{align-items:flex-start}
+.gab-hub-fila{display:grid;gap:4px}
+.gab-hub-fila-lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.gab-hub-tapis .gab-mesa-tapis-in{text-align:left}
+.gab-hub-tapis .gab-mesa-tit{text-align:center}
+.gab-hub-cambios{margin:4px 0 0;padding-left:16px;font-size:.76rem;line-height:1.35;display:grid;gap:3px}
+.gab-hub .gab-silla-num:empty{display:none}
 .gab-hub-preside-txt{color:var(--muted);font-size:.74rem}
 .gab-rel-ley{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.74rem;color:var(--muted)}
 .gab-rel-ley-it{display:inline-flex;align-items:center;gap:5px}
