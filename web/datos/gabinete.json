@@ -5895,17 +5895,106 @@
             "detalle": "La corte regresa a Versalles el 15 de junio de 1722, tras siete años en París.",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1722-06-15",
-              "situacion": "Desde 1715 el Rey vivía en las Tullerías y el Regente gobernaba desde el Palais-Royal. La vuelta a Versalles devuelve al Rey al escenario de su bisabuelo y aleja el gobierno de París.",
-              "en_la_corte": "Se reparten de nuevo los alojamientos y cada familia mide su favor por los metros que le tocan.",
-              "en_el_despacho": "El Regente tiene que ir y venir entre Versalles y París; Dubois se instala cerca del Rey.",
-              "opciones": [
-                "Gobernar desde Versalles a tiempo completo.",
-                "Mantener el Palais-Royal como centro real del gobierno.",
-                "Repartir: consejo en Versalles, despacho en París."
+              "fecha_iso": "1722-04-15",
+              "membrete": "París, Palais-Royal, abril de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el Regente",
+                "parrafos": [
+                  "Monseñor: hay razones para dejar París: el Rey crece, la ciudad está resentida por el Sistema y Versalles espera.",
+                  "Volver a Versalles es recuperar la corte de Luis XIV; también es alejarse de París y del Palais-Royal."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El Regente",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe II de Orleans",
+                      "id": "p03"
+                    }
+                  ],
+                  "quiere": "Un Rey seguro y una corte ordenada.",
+                  "teme": "Perder París.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Villeroy",
+                  "miembros": [
+                    {
+                      "nombre": "François de Neufville",
+                      "id": "p09"
+                    }
+                  ],
+                  "quiere": "Un lugar donde mandar.",
+                  "teme": "Que el Regente se acerque.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "París",
+                  "miembros": [],
+                  "quiere": "La corte.",
+                  "teme": "Perderla.",
+                  "conf": "licencia"
+                }
               ],
-              "proximo_paso": "Fijar dónde y cuándo se reúne el consejo en Versalles."
-            }
+              "pregunta": "¿Vuelve la corte a Versalles?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Volver en junio",
+                  "resumen": "Traslado el 15 de junio.",
+                  "quien": "El Regente",
+                  "historica": true,
+                  "consecuencias": [
+                    {
+                      "texto": "La corte vuelve a Versalles el 15 de junio de 1722.",
+                      "conf": "confirmado"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Quedarse en París",
+                  "resumen": "Se aplaza.",
+                  "quien": "París",
+                  "consecuencias": [
+                    {
+                      "texto": "La corte sigue dispersa.",
+                      "conf": "probable"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Ir a Fontainebleau",
+                  "resumen": "Temporal.",
+                  "quien": "Los cazadores",
+                  "consecuencias": [
+                    {
+                      "texto": "Solución provisional.",
+                      "conf": "licencia"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                "resumen": "Buvat describe la partida de la corte.",
+                "sesgo": "Eco de París.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "La corte vuelve a Versalles el 15 de junio de 1722.",
+              "consecuencias": [],
+              "fuentes": [
+                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                "Michel Antoine, Louis XV (Fayard, 1989)"
+              ]
+            },
+            "decision_corta": "Vuelta a Versalles",
+            "decision_fecha_iso": "1722-06-15"
           },
           {
             "id": "tema-reg-visa-papeles-law",
@@ -5913,23 +6002,115 @@
             "detalle": "Verificación y reducción de los papeles del Sistema, dirigida por los hermanos Pâris (1721–1722).",
             "conf": "establecido",
             "expediente": {
-              "fecha_iso": "1721-01-26",
-              "situacion": "Tras la quiebra del Sistema, cada tenedor de billetes y acciones debe declararlos; una comisión decide cuánto se reconoce de cada fortuna. Las decisiones llegan al consejo como arrêts.",
-              "en_la_corte": "Los que se hicieron ricos en la rue Quincampoix temen el visa; los que lo perdieron todo esperan venganza.",
-              "en_el_despacho": "Hay que reducir la deuda sin arruinar a los que sostienen al gobierno.",
-              "opciones": [
-                "Reducir con dureza a los grandes beneficiarios.",
-                "Tratar a todos por igual.",
-                "Proteger a los fieles del Regente."
-              ],
-              "proximo_paso": "Aprobar los arrêts de liquidación del visa.",
-              "hitos": [
+              "fecha_iso": "1721-01-20",
+              "membrete": "París, Palais-Royal, enero de 1721",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el Regente",
+                "parrafos": [
+                  "Monseñor: tras la salida de Law, los hermanos Pâris proponen verificar todos los papeles del Sistema y reducirlos según su origen.",
+                  "Es justo con los honestos y duro con los especuladores; también es abrir los libros de muchos amigos del Palais-Royal."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
                 {
-                  "fecha_iso": "1721-01-26",
-                  "texto": "Se ordena el visa de los papeles del Sistema."
+                  "nombre": "Los Pâris",
+                  "miembros": [
+                    {
+                      "nombre": "Joseph Pâris-Duverney",
+                      "id": "p99"
+                    },
+                    {
+                      "nombre": "Antoine Pâris",
+                      "id": "p100"
+                    }
+                  ],
+                  "quiere": "Liquidar el Sistema.",
+                  "teme": "Los privilegiados.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Los especuladores",
+                  "miembros": [
+                    {
+                      "nombre": "Luis Enrique de Borbón",
+                      "id": "p12"
+                    }
+                  ],
+                  "quiere": "Conservar sus ganancias.",
+                  "teme": "La reducción.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "El Regente",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe II de Orleans",
+                      "id": "p03"
+                    }
+                  ],
+                  "quiere": "Cerrar la crisis.",
+                  "teme": "Más escándalos.",
+                  "conf": "probable"
                 }
+              ],
+              "pregunta": "¿Se hace el visa?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Visa general",
+                  "resumen": "Todos presentan sus papeles.",
+                  "quien": "Los Pâris",
+                  "historica": true,
+                  "consecuencias": [
+                    {
+                      "texto": "Arrêt del 26 de enero de 1721.",
+                      "conf": "confirmado"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Reconocer todo",
+                  "resumen": "Se paga todo.",
+                  "quien": "Los especuladores",
+                  "consecuencias": [
+                    {
+                      "texto": "La deuda explota.",
+                      "conf": "probable"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Bancarrota",
+                  "resumen": "Se anula.",
+                  "quien": "Los duros",
+                  "consecuencias": [
+                    {
+                      "texto": "Ruina general.",
+                      "conf": "probable"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                "resumen": "Faure sobre el visa.",
+                "sesgo": "Moderno.",
+                "conf": "probable",
+                "verificar_literal": true
+              },
+              "decision": "Se ordena el visa de los papeles de Law.",
+              "consecuencias": [],
+              "fuentes": [
+                "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)"
               ]
-            }
+            },
+            "decision_corta": "Visa de los papeles",
+            "decision_fecha_iso": "1721-01-26"
           },
           {
             "id": "tema-reg-preparar-mayoria",
@@ -5938,16 +6119,127 @@
             "conf": "establecido",
             "expediente": {
               "fecha_iso": "1722-06-15",
-              "situacion": "Con la mayoría, el Consejo de Regencia desaparece y el Rey elegirá su consejo. Todos se preguntan quién seguirá sentado.",
-              "en_la_corte": "Se apuesta por quién tendrá la confianza del Rey: el Regente, el gobernador o el preceptor.",
-              "en_el_despacho": "El Regente quiere seguir gobernando después de la mayoría, con otro título.",
-              "opciones": [
-                "Que el Rey restablezca los consejos de Luis XIV.",
-                "Que el Regente siga como primer ministro.",
-                "Que Dubois sea el primer ministro del nuevo reinado."
+              "membrete": "Versalles, junio de 1722",
+              "carta": {
+                "destinatario": "A Su Alteza Real Monseñor el Regente",
+                "parrafos": [
+                  "Monseñor: el Rey será mayor en febrero. Antes hay consagración, educación y un consejo que preparar.",
+                  "Cada paso de estos meses decidirá quién gobierna después."
+                ],
+                "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                "conf": "licencia"
+              },
+              "bandos": [
+                {
+                  "nombre": "El Regente",
+                  "miembros": [
+                    {
+                      "nombre": "Felipe II de Orleans",
+                      "id": "p03"
+                    }
+                  ],
+                  "quiere": "Una transición tranquila.",
+                  "teme": "Ser apartado.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Dubois",
+                  "miembros": [
+                    {
+                      "nombre": "Guillaume Dubois",
+                      "id": "p07"
+                    }
+                  ],
+                  "quiere": "Seguir.",
+                  "teme": "Perder.",
+                  "conf": "probable"
+                },
+                {
+                  "nombre": "Fleury",
+                  "miembros": [
+                    {
+                      "nombre": "André-Hercule de Fleury",
+                      "id": "p08"
+                    }
+                  ],
+                  "quiere": "Mantener su ascendiente.",
+                  "teme": "Ser alejado.",
+                  "conf": "probable"
+                }
               ],
-              "proximo_paso": "Preparar la ceremonia de la mayoría y la consagración en Reims."
-            }
+              "pregunta": "¿Cómo se prepara la mayoría?",
+              "opciones": [
+                {
+                  "id": "a",
+                  "opcion": "Dejar a Fleury junto al Rey y preparar el consejo con Orleans y Dubois",
+                  "resumen": "Se sigue el calendario: consagración en otoño, mayoría en febrero.",
+                  "quien": "El Regente",
+                  "historica": true,
+                  "consecuencias": [
+                    {
+                      "texto": "Consagración en Reims en octubre.",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "texto": "El ascendiente de Fleury sobre el Rey sigue creciendo.",
+                      "conf": "confirmado"
+                    }
+                  ]
+                },
+                {
+                  "id": "b",
+                  "opcion": "Alejar a Fleury",
+                  "resumen": "Su influencia sobre el Rey preocupa al cardenal Dubois.",
+                  "quien": "Dubois",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey lo vive como un abandono, como cuando Fleury se fue en agosto.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Se gana un enemigo en el corazón del Rey.",
+                      "conf": "licencia"
+                    }
+                  ]
+                },
+                {
+                  "id": "c",
+                  "opcion": "Dar a Monsieur le Duc un lugar fijo en el futuro consejo",
+                  "resumen": "Se ata a los Condé antes de la mayoría.",
+                  "quien": "Monsieur le Duc",
+                  "consecuencias": [
+                    {
+                      "texto": "Los Condé quedan comprometidos con el gobierno.",
+                      "conf": "probable"
+                    },
+                    {
+                      "texto": "Dubois ve crecer a un rival.",
+                      "conf": "probable"
+                    }
+                  ]
+                }
+              ],
+              "pieza": {
+                "fuente": "Michel Antoine, Louis XV (Fayard, 1989)",
+                "resumen": "Michel Antoine sobre la preparación de la mayoría.",
+                "sesgo": "Moderno.",
+                "conf": "confirmado",
+                "verificar_literal": true
+              },
+              "decision": "Se prepara la mayoría del Rey.",
+              "consecuencias": [
+                {
+                  "texto": "Consagración en Reims.",
+                  "fecha_iso": "1722-10-25",
+                  "conf": "confirmado"
+                }
+              ],
+              "fuentes": [
+                "Michel Antoine, Louis XV (Fayard, 1989)"
+              ]
+            },
+            "decision_corta": "Preparar la mayoría",
+            "decision_fecha_iso": "1723-02-16"
           }
         ],
         "nota_interna": "Los papeles y vínculos resumen hechos establecidos y lecturas comunes (Saint-Simon, Dupilet); las sesiones concretas de 1722 no están documentadas una a una.",
@@ -10076,7 +10368,128 @@
                 "detalle": "Alianza defensiva entre Francia y España. Abre la puerta a la reconciliación dinástica y al Congreso de Cambrai.",
                 "conf": "confirmado",
                 "fecha": "27 mar. 1721",
-                "fecha_iso": "1721-03-27"
+                "fecha_iso": "1721-03-27",
+                "decision_corta": "Alianza con España",
+                "decision_fecha_iso": "1721-03-27",
+                "expediente": {
+                  "fecha_iso": "1721-03-20",
+                  "membrete": "París, Palais-Royal, marzo de 1721",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: Madrid ofrece una alianza defensiva con Francia. A cambio pide que Vuestra Alteza apoye ante Londres la devolución de Gibraltar.",
+                      "Firmar reconcilia a los Borbones y prepara las bodas que todos adivinan. Prometer Gibraltar es prometer lo que no es nuestro y lo que Jorge I no dará."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Atar a España sin perder a Inglaterra.",
+                      "teme": "Una promesa que Londres considere traición.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Un aliado para Gibraltar e Italia.",
+                      "teme": "Otra paz sin nada.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Londres",
+                      "miembros": [
+                        {
+                          "nombre": "Luke Schaub",
+                          "id": "p39"
+                        }
+                      ],
+                      "quiere": "Que Francia no apoye a España.",
+                      "teme": "Un bloque borbónico.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se firma la alianza con España?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Firmarla con un compromiso discreto sobre Gibraltar",
+                      "resumen": "Alianza defensiva; Gibraltar en artículo secreto.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Tratado de Madrid del 27 de marzo de 1721.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "En junio se amplía a Inglaterra.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Firmarla sin Gibraltar",
+                      "resumen": "Alianza limpia.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Madrid se siente defraudada.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Esperar",
+                      "resumen": "Sin compromiso.",
+                      "quien": "Londres",
+                      "consecuencias": [
+                        {
+                          "texto": "España busca a Viena.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    "resumen": "Baudrillart reconstruye las negociaciones de 1721 entre París y Madrid.",
+                    "sesgo": "Documentado, desde los archivos españoles.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 27 de marzo de 1721 se firma en Madrid una alianza defensiva entre Francia y España.",
+                  "consecuencias": [
+                    {
+                      "texto": "Tratado tripartito con Inglaterra en Madrid.",
+                      "fecha_iso": "1721-06-13",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)",
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -10109,7 +10522,131 @@
                 "detalle": "Inocencio XIII le da el capelo. Como cardenal podrá reclamar precedencia sobre duques y mariscales si entra en el consejo.",
                 "conf": "confirmado",
                 "fecha": "16 jul. 1721",
-                "fecha_iso": "1721-07-16"
+                "fecha_iso": "1721-07-16",
+                "decision_corta": "Dubois cardenal",
+                "decision_fecha_iso": "1721-07-16",
+                "expediente": {
+                  "fecha_iso": "1721-07-10",
+                  "membrete": "Roma, julio de 1721",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el nuevo papa está dispuesto a dar el capelo al arzobispo de Cambrai. El cardenal de Rohan ha trabajado el cónclave y algunas manos romanas han recibido lo suyo.",
+                      "Un cardenal ministro tendrá precedencia sobre duques y mariscales en el Consejo. Es exactamente lo que Monsieur Dubois busca, y lo que los pares temen."
+                    ],
+                    "firma": "Vuestro muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Armand Gaston de Rohan",
+                          "id": "p32"
+                        }
+                      ],
+                      "quiere": "El capelo y con él la precedencia.",
+                      "teme": "Que el papa se eche atrás.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los pares",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        },
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        }
+                      ],
+                      "quiere": "Que no haya cardenal ministro sobre ellos.",
+                      "teme": "La humillación de ceder el paso.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Roma",
+                      "miembros": [
+                        {
+                          "nombre": "Inocencio XIII"
+                        }
+                      ],
+                      "quiere": "Ganarse a Francia para la Unigenitus.",
+                      "teme": "Un cardenal escandaloso.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se apoya en Roma el capelo de Dubois?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Apoyarlo con todo el peso del Rey",
+                      "resumen": "Se usa la diplomacia y el dinero.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois cardenal el 16 de julio de 1721.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Los pares preparan su resistencia en el Consejo.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Dejarlo a Roma",
+                      "resumen": "Sin presión.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "El capelo se retrasa años.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Pedir el capelo para otro",
+                      "resumen": "Se propone un prelado más digno.",
+                      "quien": "Los devotos",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois rompe con el Regente.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon cuenta las intrigas romanas del capelo.",
+                    "sesgo": "Muy hostil a Dubois.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Inocencio XIII crea cardenal a Dubois el 16 de julio de 1721.",
+                  "consecuencias": [
+                    {
+                      "texto": "Dubois y Rohan entran en el Consejo de Regencia.",
+                      "fecha_iso": "1722-02-01",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
+                  ]
+                }
               },
               {
                 "id": "tema-reg-1721-07-enfermedad-rey",
@@ -10117,7 +10654,131 @@
                 "detalle": "Unos días de fiebre del Rey bastan para que todos piensen en la sucesión: si muere, reina Orleans. Se celebran tedeums por su curación en agosto.",
                 "conf": "probable",
                 "fecha": "Fin. jul. 1721",
-                "fecha_iso": "1721-07-31"
+                "fecha_iso": "1721-07-31",
+                "decision_corta": "El Rey se cura tras una sangría",
+                "decision_fecha_iso": "1721-08-05",
+                "expediente": {
+                  "fecha_iso": "1721-07-31",
+                  "membrete": "París, Tullerías, 31 de julio de 1721",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el Rey tiene fiebre alta desde esta mañana. El primer médico Dodart duda; el joven Helvétius propone sangrarle del pie.",
+                      "Si el Rey muere, Vuestra Alteza es rey, y medio París lo dirá antes de que se enfríe el cuerpo. Cada decisión médica de hoy será leída como política."
+                    ],
+                    "firma": "Vuestro muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Los médicos",
+                      "miembros": [
+                        {
+                          "nombre": "Claude Jean-Baptiste Dodart",
+                          "id": "p35"
+                        },
+                        {
+                          "nombre": "Jean-Adrien Helvétius"
+                        }
+                      ],
+                      "quiere": "Salvar al Rey con su propio método.",
+                      "teme": "Ser culpados de su muerte.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El gobernador",
+                      "miembros": [
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        }
+                      ],
+                      "quiere": "Vigilar cada paso cerca del Rey.",
+                      "teme": "Que se le acuse de negligencia.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Que el Rey viva.",
+                      "teme": "Las calumnias de envenenamiento.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Qué tratamiento se sigue?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "La sangría de Helvétius",
+                      "resumen": "Se sangra al Rey.",
+                      "quien": "Helvétius",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El Rey se cura en pocos días.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Te Deum en toda Francia.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Se habla de casar al Rey cuanto antes.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Esperar con los remedios de Dodart",
+                      "resumen": "Purga y reposo.",
+                      "quien": "Dodart",
+                      "consecuencias": [
+                        {
+                          "texto": "Nadie sabe qué habría pasado.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Llamar a una junta de médicos",
+                      "resumen": "Se discute antes de actuar.",
+                      "quien": "Villeroy",
+                      "consecuencias": [
+                        {
+                          "texto": "Se pierde un día.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "resumen": "Buvat registra la enfermedad del Rey y la alegría de París por su curación.",
+                    "sesgo": "Eco de la calle.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "A fines de julio de 1721 el Rey cae enfermo; sangrado por Helvétius, se recupera.",
+                  "consecuencias": [
+                    {
+                      "texto": "Proyecto de bodas con España.",
+                      "fecha_iso": "1721-09-14",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Michel Antoine, Louis XV (Fayard, 1989)",
+                    "Mathieu Marais, Journal et mémoires (ed. Lescure, 1863–1868)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -10155,7 +10816,127 @@
                 "detalle": "El duque pide para su casa honores españoles (la grandeza) a cambio de la embajada.",
                 "conf": "probable",
                 "fecha": "Oct. 1721",
-                "fecha_iso": "1721-10-23"
+                "fecha_iso": "1721-10-23",
+                "decision_corta": "Saint-Simon embajador en Madrid",
+                "decision_fecha_iso": "1721-10-01",
+                "expediente": {
+                  "fecha_iso": "1721-10-05",
+                  "membrete": "París, Palais-Royal, octubre de 1721",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: falta un embajador extraordinario para pedir en Madrid la mano de la Infanta y firmar los contratos. Monsieur de Saint-Simon lo pide; es duque, es fiel y lo quiere mucho.",
+                      "Es también enemigo de Monsieur Dubois, y un embajador así puede hacer en Madrid una política propia."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Saint-Simon",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        }
+                      ],
+                      "quiere": "La embajada y la grandeza de España.",
+                      "teme": "Que Dubois le sabotee.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Una embajada que no le haga sombra.",
+                      "teme": "Un rival con el oído del Regente.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Un embajador de rango.",
+                      "teme": "Un desaire.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿A quién se manda a Madrid?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "A Saint-Simon",
+                      "resumen": "Embajador extraordinario.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Saint-Simon llega a Madrid en noviembre de 1721.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Dubois le escatima fondos e instrucciones.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Saint-Simon obtiene la grandeza de España.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "A un diplomático de carrera",
+                      "resumen": "Embajada menos vistosa.",
+                      "quien": "Dubois",
+                      "consecuencias": [
+                        {
+                          "texto": "Madrid se siente poco honrada.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "A un príncipe de la sangre",
+                      "resumen": "Máximo rango.",
+                      "quien": "Los protocolarios",
+                      "consecuencias": [
+                        {
+                          "texto": "Gasto y precedencias sin fin.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon dedica cientos de páginas a su embajada.",
+                    "sesgo": "Engrandece su papel; hostil a Dubois.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Saint-Simon parte como embajador extraordinario a Madrid.",
+                  "consecuencias": [
+                    {
+                      "texto": "Intercambio de princesas.",
+                      "fecha_iso": "1722-01-09",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -10194,25 +10975,126 @@
                 "fecha": "Ene. 1722",
                 "fecha_iso": "1722-01-01",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
-                  "conf": "probable",
-                  "situacion": "La Infanta cruza el Bidasoa como prometida del Rey y hay que ponerle casa: quién la educa, quién la sirve y con qué rango. Cada nombramiento es un favor que se reparte entre las familias de la corte.",
-                  "en_la_corte": "Las grandes casas piden puestos para sus hijas; servir a una futura reina es un capital para veinte años.",
-                  "en_el_despacho": "Los nombres los decide el Regente; el consejo aprueba el estado de gastos.",
-                  "posturas": [
+                  "fecha_iso": "1722-01-05",
+                  "membrete": "París, Palais-Royal, enero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la Infanta llegará con una casa española. Madame de Ventadour pide que la sirvan francesas, para que la futura reina hable francés y piense en francés.",
+                      "Madrid quiere damas suyas a su lado. Cada plaza de la casa es también un favor que dar."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Madame de Ventadour",
-                      "id": "p11",
-                      "postura": "Gobernanta de los Hijos de Francia; la candidata natural"
+                      "nombre": "La gobernanta",
+                      "miembros": [
+                        {
+                          "nombre": "Charlotte de La Motte-Houdancourt",
+                          "id": "p11"
+                        }
+                      ],
+                      "quiere": "Una casa francesa bajo su mando.",
+                      "teme": "Damas españolas que la vigilen.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Felipe II de Orleans",
-                      "id": "p03",
-                      "postura": "Reparte los puestos como favores"
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Damas españolas junto a su hija.",
+                      "teme": "Que la Infanta olvide España.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Las familias de corte",
+                      "miembros": [
+                        {
+                          "nombre": "Princesa de Soubise (Anne-Julie de Melun)",
+                          "id": "p122"
+                        },
+                        {
+                          "nombre": "Madame de La Lande",
+                          "id": "p123"
+                        }
+                      ],
+                      "quiere": "Plazas para sus hijas.",
+                      "teme": "Quedarse fuera.",
+                      "conf": "probable"
                     }
                   ],
-                  "proximo_paso": "Fijar la casa antes de que la Infanta llegue a París."
-                }
+                  "pregunta": "¿Quién sirve a la Infanta?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Casa francesa bajo Ventadour",
+                      "resumen": "La mayor parte del séquito español vuelve.",
+                      "quien": "Ventadour",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Madame de Ventadour gobernanta de la Infanta.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Pocas españolas se quedan.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Casa mixta",
+                      "resumen": "Mitad españolas, mitad francesas.",
+                      "quien": "Madrid",
+                      "consecuencias": [
+                        {
+                          "texto": "Rivalidades en la cámara de la niña.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Casa española",
+                      "resumen": "Se respeta el séquito de Madrid.",
+                      "quien": "Felipe V",
+                      "consecuencias": [
+                        {
+                          "texto": "Una futura reina extranjera en su propia corte.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "resumen": "Buvat recoge la formación de la casa de la Infanta.",
+                    "sesgo": "Información de oídas.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "La Infanta queda al cuidado de Madame de Ventadour y de una casa francesa.",
+                  "consecuencias": [
+                    {
+                      "texto": "La princesa de Soubise, subgobernanta.",
+                      "fecha_iso": "1722-04-01",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
+                    "Dangeau, Journal (ed. Soulié y Dussieux, 1854–1860)"
+                  ]
+                },
+                "decision_corta": "Casa francesa para la Infanta",
+                "decision_fecha_iso": "1722-03-02"
               },
               {
                 "id": "tema-reg-1722-01-peste",
@@ -10222,20 +11104,115 @@
                 "fecha": "Ene. 1722",
                 "fecha_iso": "1722-01-01",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
-                  "conf": "probable",
-                  "situacion": "La epidemia que entró en Marsella en 1720 cede en Provenza, pero en el invierno de 1721–1722 sigue en el Gévaudan y alrededor de Aviñón, tierra pontificia. El consejo mantiene el cordón sanitario y las cuarentenas sobre el comercio de Levante.",
-                  "en_la_corte": "En París se teme que la enfermedad suba por el Ródano; cada noticia del sur se lee con miedo.",
-                  "en_el_despacho": "Levantar los cordones reactiva el comercio; mantenerlos protege el reino y arruina a Marsella.",
-                  "posturas": [
+                  "fecha_iso": "1722-01-10",
+                  "membrete": "París, Palais-Royal, enero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la peste ya no está en Marsella sola: Toulon, Arlés y el Gévaudan han sufrido. El invierno la frena; los comerciantes piden que se abran las líneas.",
+                      "Levantar el cordón ahora es apostar a que no vuelve con el calor. Mantenerlo cuesta tropas y dinero que no tenemos."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Belsunce",
-                      "id": "p80",
-                      "postura": "Obispo de Marsella; pide socorros para su diócesis"
+                      "nombre": "El gobierno",
+                      "miembros": [
+                        {
+                          "nombre": "Claude Le Blanc",
+                          "id": "p27"
+                        }
+                      ],
+                      "quiere": "Que no llegue a París ni a Lyon.",
+                      "teme": "Un rebrote.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Provenza",
+                      "miembros": [
+                        {
+                          "nombre": "Obispo de Belsunce (Marsella)",
+                          "id": "p80"
+                        }
+                      ],
+                      "quiere": "Volver a comerciar.",
+                      "teme": "Otra ola.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los comerciantes",
+                      "miembros": [
+                        {
+                          "nombre": "Samuel Bernard",
+                          "id": "p101"
+                        }
+                      ],
+                      "quiere": "Abrir los puertos.",
+                      "teme": "La ruina.",
+                      "conf": "probable"
                     }
                   ],
-                  "proximo_paso": "Decidir hasta cuándo se mantienen los cordones."
-                }
+                  "pregunta": "¿Se mantiene el cordón sanitario?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Mantenerlo hasta el verano",
+                      "resumen": "Se levanta despacio.",
+                      "quien": "El gobierno",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Rebrote en Marsella en mayo de 1722.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "La peste no pasa del sur.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Levantarlo",
+                      "resumen": "Se abre el comercio.",
+                      "quien": "Los comerciantes",
+                      "consecuencias": [
+                        {
+                          "texto": "Riesgo de extender el contagio.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Reforzarlo",
+                      "resumen": "Más tropas y el muro.",
+                      "quien": "Los médicos",
+                      "consecuencias": [
+                        {
+                          "texto": "Provenza se arruina más.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Carrière, Courdurié y Rebuffat, Marseille ville morte (1968)",
+                    "resumen": "Estudio de la epidemia y de su final.",
+                    "sesgo": "Sólido.",
+                    "conf": "confirmado",
+                    "verificar_literal": true
+                  },
+                  "decision": "El cordón sanitario se mantiene durante 1722.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Carrière, Courdurié y Rebuffat, Marseille ville morte (1968)",
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
+                  ]
+                },
+                "decision_corta": "Se mantiene el cordón",
+                "decision_fecha_iso": "1722-01-31"
               },
               {
                 "id": "tema-reg-1722-01-finanzas",
@@ -10245,25 +11222,119 @@
                 "fecha": "Ene. 1722",
                 "fecha_iso": "1722-01-01",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
-                  "conf": "probable",
-                  "situacion": "Un año después de la huida de Law, el consejo aprueba las medidas de liquidación: el Visa reduce los títulos según su origen, las rentas sobre el Hôtel de Ville se recortan y la Compañía de Indias, que sostenía el Sistema, sigue intervenida por comisarios del Rey.",
-                  "en_la_corte": "Muchos consejeros tienen intereses en el papel o en la Compañía y escuchan los recortes con la cuenta en la cabeza.",
-                  "en_el_despacho": "Las cifras las traen los Pâris y el Control General; el consejo solo puede discutir el reparto del daño.",
-                  "posturas": [
+                  "fecha_iso": "1722-01-08",
+                  "membrete": "París, Control General, enero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el visa de los papeles del Sistema avanza. Los hermanos Pâris proponen reducir con más dureza las fortunas hechas en la calle Quincampoix.",
+                      "La Compañía de las Indias pide sobrevivir. Las rentas del Rey deben pagarse. Cualquier corte castiga a alguien que tiene amigos."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Pâris-Duverney",
-                      "id": "p99",
-                      "postura": "Recortar título por título"
+                      "nombre": "Los hermanos Pâris",
+                      "miembros": [
+                        {
+                          "nombre": "Joseph Pâris-Duverney",
+                          "id": "p99"
+                        },
+                        {
+                          "nombre": "Antoine Pâris",
+                          "id": "p100"
+                        }
+                      ],
+                      "quiere": "Reducir la deuda del papel.",
+                      "teme": "Que los ricos del Sistema escapen.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Duque de Noailles",
-                      "id": "p24",
-                      "postura": "Antiguo presidente de Finanzas; desconfía de cualquier vuelta al crédito"
+                      "nombre": "Los accionistas",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Enrique de Borbón",
+                          "id": "p12"
+                        }
+                      ],
+                      "quiere": "Conservar sus ganancias.",
+                      "teme": "La confiscación.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El contralor",
+                      "miembros": [
+                        {
+                          "nombre": "Charles Gaspard Dodun",
+                          "id": "p26"
+                        }
+                      ],
+                      "quiere": "Pagar las rentas.",
+                      "teme": "Otra crisis.",
+                      "conf": "probable"
                     }
                   ],
-                  "proximo_paso": "Cerrar el Visa y decidir el futuro de la Compañía de Indias."
-                }
+                  "pregunta": "¿Cómo se liquida el Sistema?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Visa con reducciones según la fortuna",
+                      "resumen": "Se recortan más las grandes ganancias.",
+                      "quien": "Los Pâris",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "La deuda se reduce y se reconvierte en rentas.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Los grandes especuladores son tasados.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Respetar todos los papeles",
+                      "resumen": "Se reconoce todo.",
+                      "quien": "Los accionistas",
+                      "consecuencias": [
+                        {
+                          "texto": "La deuda vuelve a dispararse.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Bancarrota parcial",
+                      "resumen": "Se anula una parte.",
+                      "quien": "Los duros",
+                      "consecuencias": [
+                        {
+                          "texto": "Ruina de muchos rentistas.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "resumen": "Faure analiza el visa como la liquidación del Sistema.",
+                    "sesgo": "Moderno.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El visa sigue su curso y reduce la deuda del papel.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)"
+                  ]
+                },
+                "decision_corta": "Visa y reducción",
+                "decision_fecha_iso": "1722-01-31"
               },
               {
                 "id": "tema-reg-1722-01-luisiana",
@@ -10273,20 +11344,99 @@
                 "fecha": "Ene. 1722",
                 "fecha_iso": "1722-01-01",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
-                  "conf": "probable",
-                  "situacion": "Tras la quiebra del Sistema, la Luisiana es una colonia endeudada y poco poblada. A finales de 1721 se decide trasladar su capital de Biloxi a Nueva Orleans, que se ejecuta en 1722.",
-                  "en_la_corte": "Mississippi es en París sinónimo de ruina: la colonia que debía hacer ricos a los accionistas de Law.",
-                  "en_el_despacho": "Es asunto de la Compañía y de la Marina; el consejo recibe la noticia más que la decide.",
-                  "posturas": [
+                  "fecha_iso": "1722-01-12",
+                  "membrete": "París, Compañía de las Indias, enero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la Compañía de las Indias ha decidido trasladar la capital de la Luisiana a Nueva Orleans. El señor de Bienville lo pide desde hace tiempo; otros prefieren la costa.",
+                      "Nueva Orleans está en el río y es fácil de defender; también se inunda."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Maurepas",
-                      "id": "p28",
-                      "postura": "Secretario de Estado de Marina, todavía bajo tutela"
+                      "nombre": "La Compañía",
+                      "miembros": [],
+                      "quiere": "Una colonia rentable.",
+                      "teme": "Perder más dinero.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Bienville",
+                      "miembros": [
+                        {
+                          "nombre": "Jean-Baptiste Le Moyne de Bienville"
+                        }
+                      ],
+                      "quiere": "La capital en el río.",
+                      "teme": "Quedarse en la costa.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los colonos",
+                      "miembros": [],
+                      "quiere": "Tierras y abastecimiento.",
+                      "teme": "La miseria.",
+                      "conf": "licencia"
                     }
                   ],
-                  "proximo_paso": "Instalar la administración en Nueva Orleans."
-                }
+                  "pregunta": "¿Dónde está la capital?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Nueva Orleans",
+                      "resumen": "Traslado oficial.",
+                      "quien": "Bienville",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Nueva Orleans capital en 1722.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Biloxi",
+                      "resumen": "Se queda en la costa.",
+                      "quien": "Otros oficiales",
+                      "consecuencias": [
+                        {
+                          "texto": "Un puerto expuesto.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Abandonar la colonia",
+                      "resumen": "Se reduce la inversión.",
+                      "quien": "Los accionistas",
+                      "consecuencias": [
+                        {
+                          "texto": "Fin de la Luisiana francesa.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Marcel Giraud, Histoire de la Louisiane française, t. IV (1974)",
+                    "resumen": "Historia de referencia de la colonia.",
+                    "sesgo": "Sólido.",
+                    "conf": "confirmado",
+                    "verificar_literal": true
+                  },
+                  "decision": "La capital de la Luisiana pasa a Nueva Orleans en 1722.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Marcel Giraud, Histoire de la Louisiane française (1953–1974)"
+                  ]
+                },
+                "decision_corta": "Nueva Orleans capital",
+                "decision_fecha_iso": "1722-01-31"
               },
               {
                 "id": "tema-reg-1722-01-unigenitus",
@@ -10296,30 +11446,119 @@
                 "fecha": "Ene. 1722",
                 "fecha_iso": "1722-01-01",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
-                  "conf": "probable",
-                  "situacion": "La declaración de 1720 impuso un acomodo sobre la bula contra los jansenistas, pero varios obispos siguen apelando a un concilio general. El arzobispo de París, cardenal de Noailles, aceptó el acomodo con reservas que nadie termina de creer.",
-                  "en_la_corte": "Jansenistas y molinistas se acusan en libelos; el Parlamento se inclina por los apelantes.",
-                  "en_el_despacho": "El Regente quiere paz religiosa sin pleito con Roma ni con el Parlamento; Dubois, que espera favores de Roma, se inclina por la bula.",
-                  "posturas": [
+                  "fecha_iso": "1722-01-14",
+                  "membrete": "París, Palais-Royal, enero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el acomodo de 1720 no ha callado a los apelantes. Los obispos Soanen y Colbert siguen protestando contra la bula Unigenitus; Roma pide firmeza.",
+                      "El cardenal de Noailles se mantiene en una aceptación con explicaciones. Cualquier paso irrita a una parte de la Iglesia y al Parlamento."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Cardenal de Noailles",
-                      "id": "p73",
-                      "postura": "Acepta con reservas"
+                      "nombre": "Los apelantes",
+                      "miembros": [
+                        {
+                          "nombre": "Obispo Soanen de Senez",
+                          "id": "p76"
+                        },
+                        {
+                          "nombre": "Obispo Colbert de Montpellier",
+                          "id": "p77"
+                        }
+                      ],
+                      "quiere": "Rechazar la bula.",
+                      "teme": "La persecución.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Cardenal de Rohan",
-                      "id": "p32",
-                      "postura": "Cabeza de los obispos que aceptan la bula"
+                      "nombre": "Los constitucionarios",
+                      "miembros": [
+                        {
+                          "nombre": "Cardenal de Bissy (Obispo de Meaux)",
+                          "id": "p75"
+                        },
+                        {
+                          "nombre": "Armand Gaston de Rohan",
+                          "id": "p32"
+                        }
+                      ],
+                      "quiere": "Imponer la bula.",
+                      "teme": "El jansenismo en los seminarios.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Soanen",
-                      "id": "p76",
-                      "postura": "Obispo de Senez; apelante irreductible"
+                      "nombre": "El arzobispo de París",
+                      "miembros": [
+                        {
+                          "nombre": "Cardenal de Noailles (Arzobispo de París)",
+                          "id": "p73"
+                        }
+                      ],
+                      "quiere": "La paz en su diócesis.",
+                      "teme": "Ser tachado de hereje.",
+                      "conf": "probable"
                     }
                   ],
-                  "proximo_paso": "Evitar que un obispo apelante fuerce una condena pública."
-                }
+                  "pregunta": "¿Qué se hace con la Unigenitus?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Mantener el acomodo y el silencio",
+                      "resumen": "Se evitan nuevas condenas.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "La querella sigue sin estallar del todo.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Perseguir a los apelantes",
+                      "resumen": "Sanciones contra los obispos.",
+                      "quien": "Los constitucionarios",
+                      "consecuencias": [
+                        {
+                          "texto": "El Parlamento protesta.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Abandonar la bula",
+                      "resumen": "Se deja libertad de conciencia.",
+                      "quien": "Los apelantes",
+                      "consecuencias": [
+                        {
+                          "texto": "Ruptura con Roma.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Monique Cottret, Histoire du jansénisme (2016)",
+                    "resumen": "Síntesis moderna sobre el jansenismo.",
+                    "sesgo": "Moderno.",
+                    "conf": "confirmado",
+                    "verificar_literal": true
+                  },
+                  "decision": "El gobierno mantiene el acomodo de 1720 y evita nuevas condenas.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Monique Cottret, Histoire du jansénisme (2016)",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
+                  ]
+                },
+                "decision_corta": "Se mantiene el acomodo",
+                "decision_fecha_iso": "1722-01-31"
               },
               {
                 "id": "tema-reg-1722-01-precedencia",
@@ -10329,30 +11568,123 @@
                 "fecha": "Ene. 1722",
                 "fecha_iso": "1722-01-01",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
-                  "conf": "probable",
-                  "situacion": "Dubois es cardenal desde julio de 1721 y no tiene asiento en el Consejo de Regencia. Se sabe que pedirá entrar, y que como cardenal reclamará la precedencia sobre duques, pares y mariscales.",
-                  "en_la_corte": "Los duques se preparan para no ir; los mariscales hacen cuentas de quién les seguirá.",
-                  "en_el_despacho": "Todavía no está en el orden del día: se habla en los pasillos y en los gabinetes.",
-                  "posturas": [
+                  "fecha_iso": "1722-01-15",
+                  "membrete": "París, Palais-Royal, enero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el cardenal Dubois quiere entrar en el Consejo de Regencia. Como cardenal pide pasar delante de duques y mariscales.",
+                      "Si Vuestra Alteza lo acepta, algunos dejarán de venir. Si no, Dubois se sentirá humillado y Roma también."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Dubois",
-                      "id": "p07",
-                      "postura": "Quiere el asiento y el rango"
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Armand Gaston de Rohan",
+                          "id": "p32"
+                        }
+                      ],
+                      "quiere": "El asiento y la precedencia.",
+                      "teme": "Quedarse fuera.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Villars",
-                      "id": "p23",
-                      "postura": "No cederá el paso a un cardenal"
+                      "nombre": "Duques y mariscales",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        },
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        },
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "No ceder el paso.",
+                      "teme": "La humillación.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Saint-Simon",
-                      "id": "p22",
-                      "postura": "Defiende el rango de los pares, aunque está en Madrid"
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Un consejo útil.",
+                      "teme": "Un consejo vacío.",
+                      "conf": "probable"
                     }
                   ],
-                  "proximo_paso": "Ver si el Regente lo pone en el orden del día."
-                }
+                  "pregunta": "¿Se pone en el orden del día?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Dar entrada a los cardenales",
+                      "resumen": "Dubois y Rohan entran.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Duques y mariscales se ausentan.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Dar entrada sin precedencia",
+                      "resumen": "Se crea un rango especial.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Roma protesta.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Aplazar",
+                      "resumen": "Se deja para después.",
+                      "quien": "Los pares",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois se enoja.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon narra la querella de precedencia.",
+                    "sesgo": "Parte interesada; hostil a Dubois.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "En febrero de 1722 Dubois y Rohan entran en el Consejo.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)"
+                  ]
+                },
+                "decision_corta": "Entrada de los cardenales",
+                "decision_fecha_iso": "1722-02-01"
               },
               {
                 "id": "tema-reg-1722-01-exteriores",
@@ -10362,25 +11694,117 @@
                 "fecha": "Ene. 1722",
                 "fecha_iso": "1722-01-01",
                 "expediente": {
-                  "fecha_iso": "1722-01-01",
-                  "conf": "probable",
-                  "situacion": "El congreso de Cambrai, que debe arreglar las disputas entre España y el Emperador, sigue sin abrirse. Madrid reclama Gibraltar a Londres y cuenta con el apoyo francés.",
-                  "en_la_corte": "La vieja escuela de Luis XIV no entiende la alianza inglesa.",
-                  "en_el_despacho": "Huxelles, que presidió el consejo de Asuntos Extranjeros, y Torcy escuchan informes que ya no redactan.",
-                  "posturas": [
+                  "fecha_iso": "1722-01-16",
+                  "membrete": "París, Palais-Royal, enero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el congreso de Cambrai debería arreglar Italia y Gibraltar. Londres no quiere hablar de Gibraltar; Madrid no quiere hablar de otra cosa.",
+                      "Abrirlo ya es arriesgar un fracaso público. Retrasarlo es darle tiempo a Viena y a Madrid para entenderse."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Mariscal d'Huxelles",
-                      "id": "p159",
-                      "postura": "Escucha lo que antes dirigía"
+                      "nombre": "El despacho",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Ganar tiempo sin romper.",
+                      "teme": "Un congreso que fracase.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Torcy",
-                      "id": "p161",
-                      "postura": "Desconfía de Londres"
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Gibraltar e Italia.",
+                      "teme": "Otra promesa vacía.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Londres",
+                      "miembros": [
+                        {
+                          "nombre": "Luke Schaub",
+                          "id": "p39"
+                        }
+                      ],
+                      "quiere": "No ceder Gibraltar.",
+                      "teme": "Un bloque borbónico.",
+                      "conf": "probable"
                     }
                   ],
-                  "proximo_paso": "Nombrar a los plenipotenciarios para Cambrai."
-                }
+                  "pregunta": "¿Se abre ya el congreso de Cambrai?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Retrasarlo",
+                      "resumen": "Se sigue negociando en secreto.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El congreso solo se abre de verdad en 1724.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Abrirlo ya",
+                      "resumen": "Sesiones públicas.",
+                      "quien": "Madrid",
+                      "consecuencias": [
+                        {
+                          "texto": "Choque abierto sobre Gibraltar.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Renunciar al congreso",
+                      "resumen": "Tratados bilaterales.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "España busca a Viena.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "resumen": "Chaussinand-Nogaret sobre la diplomacia de 1722.",
+                    "sesgo": "Favorable a Dubois.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El congreso de Cambrai se aplaza.",
+                  "consecuencias": [
+                    {
+                      "texto": "Apertura real del congreso.",
+                      "fecha_iso": "1724-01-26",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "fuentes": [
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
+                    "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)"
+                  ]
+                },
+                "decision_corta": "Cambrai se retrasa",
+                "decision_fecha_iso": "1722-01-31"
               }
             ],
             "agentes": [
@@ -10477,49 +11901,131 @@
                 "fecha_iso": "1722-02-01",
                 "expediente": {
                   "fecha_iso": "1722-02-01",
-                  "conf": "confirmado",
-                  "situacion": "El Regente admite en el Consejo de Regencia a los cardenales Dubois y Rohan. La precedencia de los cardenales sobre los duques y pares es la regla en Roma y en la capilla, no en un consejo de Francia.",
-                  "en_la_corte": "Los duques lo leen como una humillación calculada; los mariscales, como el triunfo del hijo del boticario.",
-                  "en_el_despacho": "Dubois quiere el consejo para él solo antes de la mayoría: si los grandes se van por su propio pie, nadie los ha echado.",
-                  "posturas": [
+                  "membrete": "París, Palais-Royal, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: mañana los cardenales Dubois y Rohan toman asiento en el Consejo. Los duques han dicho que no vendrán; los mariscales dudan.",
+                      "Puede hacerse con ceremonia o discretamente; en ambos casos habrá ausencias."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
                     {
-                      "quien": "Guillaume Dubois",
-                      "id": "p07",
-                      "postura": "Precedencia de cardenal"
+                      "nombre": "Los cardenales",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        },
+                        {
+                          "nombre": "Armand Gaston de Rohan",
+                          "id": "p32"
+                        }
+                      ],
+                      "quiere": "Tomar asiento con precedencia.",
+                      "teme": "Un consejo vacío.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Cardenal de Rohan",
-                      "id": "p32",
-                      "postura": "Hace que la precedencia parezca una regla"
+                      "nombre": "Los ausentes",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        },
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        },
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        },
+                        {
+                          "nombre": "Camille d'Hostun, duque y mariscal de Tallard",
+                          "id": "p160"
+                        }
+                      ],
+                      "quiere": "Protestar sin romper.",
+                      "teme": "Perder el favor.",
+                      "conf": "probable"
                     },
                     {
-                      "quien": "Mariscal de Villars",
-                      "id": "p23",
-                      "postura": "No se sentará por debajo"
-                    },
-                    {
-                      "quien": "Duque de Noailles",
-                      "id": "p24",
-                      "postura": "Se retira con los mariscales"
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Un consejo obediente.",
+                      "teme": "El escándalo.",
+                      "conf": "probable"
                     }
                   ],
+                  "pregunta": "¿Cómo se hace la entrada?",
                   "opciones": [
-                    "Aceptar la precedencia y seguir en el consejo.",
-                    "Dejar de asistir.",
-                    "Protestar ante el Regente y pedir una regla escrita."
-                  ],
-                  "proximo_paso": "Ver quién se presenta a la próxima sesión.",
-                  "hitos": [
                     {
-                      "fecha_iso": "1722-02-22",
-                      "texto": "Villars y Noailles dejan de asistir."
+                      "id": "a",
+                      "opcion": "Entrada con precedencia",
+                      "resumen": "Los cardenales primero.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Villars, Tallard, Noailles y otros dejan de asistir.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Consejo de Regencia pierde peso.",
+                          "conf": "confirmado"
+                        }
+                      ]
                     },
                     {
-                      "fecha_iso": "1722-02-28",
-                      "texto": "D'Aguesseau desterrado a Fresnes; Armenonville recibe los sellos."
+                      "id": "b",
+                      "opcion": "Entrada sin precedencia",
+                      "resumen": "Se busca un acuerdo.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Roma protesta.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Aplazar",
+                      "resumen": "Se espera.",
+                      "quien": "Los pares",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois presiona más.",
+                          "conf": "probable"
+                        }
+                      ]
                     }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon narra la retirada de los pares.",
+                    "sesgo": "Parte interesada.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Dubois y Rohan entran en el Consejo de Regencia y varios miembros dejan de asistir.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
+                    "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (Droz, 1970)"
                   ]
-                }
+                },
+                "decision_corta": "Entran los cardenales",
+                "decision_fecha_iso": "1722-02-01"
               },
               {
                 "id": "tema-reg-1722-02-daguesseau",
@@ -10527,7 +12033,117 @@
                 "detalle": "D'Aguesseau vuelve a Fresnes; Fleuriau d'Armenonville recibe los sellos.",
                 "conf": "confirmado",
                 "fecha": "28 feb. 1722",
-                "fecha_iso": "1722-02-28"
+                "fecha_iso": "1722-02-28",
+                "decision_corta": "Destierro del canciller",
+                "decision_fecha_iso": "1722-02-28",
+                "expediente": {
+                  "fecha_iso": "1722-02-25",
+                  "membrete": "París, Palais-Royal, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el canciller d'Aguesseau se niega a ceder el paso a los cardenales. Dubois pide los sellos.",
+                      "Quitárselos es humillar a la toga otra vez; dejárselos es dar la razón a los que no vienen."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Un canciller dócil.",
+                      "teme": "La oposición de la toga.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La toga",
+                      "miembros": [
+                        {
+                          "nombre": "Henri François d'Aguesseau",
+                          "id": "p141"
+                        }
+                      ],
+                      "quiere": "Que el canciller resista.",
+                      "teme": "El destierro.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Fleuriau d'Armenonville",
+                      "miembros": [
+                        {
+                          "nombre": "Joseph Fleuriau d'Armenonville",
+                          "id": "p25"
+                        }
+                      ],
+                      "quiere": "Los sellos.",
+                      "teme": "Quedarse sin ellos.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se quitan los sellos a d'Aguesseau?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Desterrarlo a Fresnes",
+                      "resumen": "Sellos para Fleuriau d'Armenonville.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "D'Aguesseau desterrado el 28 de febrero de 1722.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Armenonville guardasellos.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Dejarlo",
+                      "resumen": "Se tolera su ausencia.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois pierde autoridad.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Negociar",
+                      "resumen": "Se busca un acomodo.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Nadie cede.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon sobre el destierro del canciller.",
+                    "sesgo": "Respeta al canciller.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 28 de febrero de 1722 d'Aguesseau es desterrado y los sellos pasan a Armenonville.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -10569,7 +12185,113 @@
                 "detalle": "Entrada de la Infanta, de tres años. Se instala en el Louvre.",
                 "conf": "confirmado",
                 "fecha": "2 mar. 1722",
-                "fecha_iso": "1722-03-02"
+                "fecha_iso": "1722-03-02",
+                "decision_corta": "La Infanta en el Louvre",
+                "decision_fecha_iso": "1722-03-02",
+                "expediente": {
+                  "fecha_iso": "1722-02-25",
+                  "membrete": "París, Palais-Royal, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la Infanta llega a París la semana próxima. Hay que decidir dónde vivirá: en las Tullerías junto al Rey o en el Louvre, cerca pero aparte.",
+                      "Una niña de tres años necesita cuidados; una futura reina necesita rango."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "La gobernanta",
+                      "miembros": [
+                        {
+                          "nombre": "Charlotte de La Motte-Houdancourt",
+                          "id": "p11"
+                        }
+                      ],
+                      "quiere": "Un alojamiento cómodo.",
+                      "teme": "La humedad del Louvre.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe V",
+                          "id": "p40"
+                        }
+                      ],
+                      "quiere": "Honores de reina.",
+                      "teme": "Que la traten como niña.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "La corte",
+                      "miembros": [
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        }
+                      ],
+                      "quiere": "Un ceremonial claro.",
+                      "teme": "El desorden.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Dónde vive la Infanta?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "En el Louvre",
+                      "resumen": "Aposentos propios.",
+                      "quien": "La gobernanta",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "La Infanta entra en París el 2 de marzo de 1722 y se instala en el Louvre.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "En las Tullerías",
+                      "resumen": "Con el Rey.",
+                      "quien": "Madrid",
+                      "consecuencias": [
+                        {
+                          "texto": "Problemas de precedencia.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "En Versalles",
+                      "resumen": "Lejos de París.",
+                      "quien": "Los fieles de Versalles",
+                      "consecuencias": [
+                        {
+                          "texto": "París queda sin fiesta.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "resumen": "Buvat describe la entrada de la Infanta en París.",
+                    "sesgo": "Eco de la calle.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "La Infanta llega a París el 2 de marzo de 1722 y se instala en el Louvre.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -10590,7 +12312,113 @@
                 "detalle": "Noailles paga su retirada del consejo y su amistad con d'Aguesseau.",
                 "conf": "probable",
                 "fecha": "May. 1722",
-                "fecha_iso": "1722-05-01"
+                "fecha_iso": "1722-05-01",
+                "decision_corta": "Destierro de Noailles",
+                "decision_fecha_iso": "1722-05-15",
+                "expediente": {
+                  "fecha_iso": "1722-05-10",
+                  "membrete": "París, Palais-Royal, mayo de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el duque de Noailles no se contenta con no ir al Consejo. Habla contra el cardenal Dubois en todas partes y reúne descontentos.",
+                      "Desterrarlo es reconocer que tiene peso. Dejarlo es permitir que crezca la oposición."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Silenciar a Noailles.",
+                      "teme": "Una cábala.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Noailles",
+                      "miembros": [
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        }
+                      ],
+                      "quiere": "Volver al poder.",
+                      "teme": "El destierro.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "La paz en la corte.",
+                      "teme": "Perder a un aliado de 1715.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se destierra a Noailles?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Desterrarlo a sus tierras",
+                      "resumen": "Se le aleja de París.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Noailles desterrado en mayo de 1722.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Advertirle",
+                      "resumen": "Se le pide silencio.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Sigue hablando.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Reconciliarlo",
+                      "resumen": "Se le ofrece algo.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois se enfada.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon sobre el destierro de Noailles.",
+                    "sesgo": "Hostil a Noailles.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Noailles es desterrado en mayo de 1722.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -10633,7 +12461,117 @@
                 "detalle": "El gobernador, que no dejaba al Rey a solas con el Regente, es sacado de Versalles.",
                 "conf": "confirmado",
                 "fecha": "13 ago. 1722",
-                "fecha_iso": "1722-08-13"
+                "fecha_iso": "1722-08-13",
+                "decision_corta": "Arresto de Villeroy",
+                "decision_fecha_iso": "1722-08-13",
+                "expediente": {
+                  "fecha_iso": "1722-08-10",
+                  "membrete": "Versalles, agosto de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el mariscal de Villeroy no deja que Vuestra Alteza vea al Rey a solas y habla de veneno. El cardenal Dubois pide su arresto.",
+                      "Arrestarlo es arriesgar las lágrimas del Rey y la marcha de Fleury. No arrestarlo es dejar que el gobernador insulte al Regente."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Quitar a Villeroy de en medio.",
+                      "teme": "La influencia del gobernador.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Villeroy",
+                      "miembros": [
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        }
+                      ],
+                      "quiere": "Conservar su lugar.",
+                      "teme": "El destierro.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Fleury",
+                      "miembros": [
+                        {
+                          "nombre": "André-Hercule de Fleury",
+                          "id": "p08"
+                        }
+                      ],
+                      "quiere": "Seguir junto al Rey.",
+                      "teme": "Ser arrastrado.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se arresta a Villeroy?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Arrestarlo y enviarlo fuera",
+                      "resumen": "Se le saca de Versalles.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Arresto del 13 de agosto de 1722; destierro a Lyon.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Fleury se va y vuelve.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Advertirle",
+                      "resumen": "Se le pide prudencia.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Villeroy sigue igual.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Dejarlo",
+                      "resumen": "Se espera la mayoría.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Más insultos.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "resumen": "Saint-Simon narra el arresto de Villeroy.",
+                    "sesgo": "Hostil a Villeroy.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Villeroy es arrestado el 13 de agosto de 1722.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Michel Antoine, Louis XV (Fayard, 1989)"
+                  ]
+                }
               },
               {
                 "id": "tema-reg-1722-08-primer-ministro",
@@ -10641,7 +12579,113 @@
                 "detalle": "Primer titular del cargo desde Mazarino. El Consejo de Regencia ya solo registra.",
                 "conf": "confirmado",
                 "fecha": "22 ago. 1722",
-                "fecha_iso": "1722-08-22"
+                "fecha_iso": "1722-08-22",
+                "decision_corta": "Dubois primer ministro",
+                "decision_fecha_iso": "1722-08-22",
+                "expediente": {
+                  "fecha_iso": "1722-08-20",
+                  "membrete": "Versalles, agosto de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el cardenal Dubois pide el título de primer ministro. Con Villeroy fuera, nadie se opone abiertamente.",
+                      "Darle el título es dejar claro quién manda; también es preparar el gobierno tras la mayoría."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "El título de primer ministro.",
+                      "teme": "Quedarse sin él.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los pares",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        }
+                      ],
+                      "quiere": "Que no haya primer ministro.",
+                      "teme": "Un plebeyo por encima de todos.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Enrique de Borbón",
+                          "id": "p12"
+                        }
+                      ],
+                      "quiere": "Ser él primer ministro algún día.",
+                      "teme": "Que Dubois se eternice.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Se nombra a Dubois primer ministro?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Nombrarlo",
+                      "resumen": "Título oficial.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois primer ministro el 22 de agosto de 1722.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "No",
+                      "resumen": "Se mantiene el statu quo.",
+                      "quien": "Los pares",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois presiona.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Un título menor",
+                      "resumen": "Superintendente.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois se ofende.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
+                    "resumen": "Dupilet sobre el nombramiento de Dubois.",
+                    "sesgo": "Moderno, equilibrado.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Dubois es nombrado primer ministro el 22 de agosto de 1722.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
+                    "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)"
+                  ]
+                }
               }
             ],
             "agentes": [
@@ -10679,7 +12723,117 @@
                 "detalle": "El Rey es ungido en Reims; la mayoría llegará cuatro meses después.",
                 "conf": "confirmado",
                 "fecha": "25 oct. 1722",
-                "fecha_iso": "1722-10-25"
+                "fecha_iso": "1722-10-25",
+                "decision_corta": "Consagración en Reims",
+                "decision_fecha_iso": "1722-10-25",
+                "expediente": {
+                  "fecha_iso": "1722-09-20",
+                  "membrete": "Versalles, septiembre de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la consagración del Rey en Reims se fija para octubre. Hay que decidir quién representa a los pares laicos ausentes y cómo se reparte la precedencia.",
+                      "Cada lugar en la catedral es una querella."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Los pares",
+                      "miembros": [
+                        {
+                          "nombre": "Louis de Rouvroy",
+                          "id": "p22"
+                        }
+                      ],
+                      "quiere": "Su lugar tradicional.",
+                      "teme": "Ser desplazados.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Los príncipes",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Enrique de Borbón",
+                          "id": "p12"
+                        },
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Representar a los antiguos pares.",
+                      "teme": "Que los bastardos tengan lugar.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "El arzobispo de Reims",
+                      "miembros": [
+                        {
+                          "nombre": "Arzobispo de Reims (Rohan-Guémené)",
+                          "id": "p74"
+                        }
+                      ],
+                      "quiere": "Oficiar.",
+                      "teme": "Que otro lo haga.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Cómo se organiza la consagración?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Según la costumbre, con los príncipes como pares",
+                      "resumen": "Ceremonia tradicional.",
+                      "quien": "El Gran Maestre de Ceremonias",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Consagración del 25 de octubre de 1722.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Simplificar",
+                      "resumen": "Menos ceremonial.",
+                      "quien": "Los prudentes",
+                      "consecuencias": [
+                        {
+                          "texto": "Críticas por falta de pompa.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Aplazar",
+                      "resumen": "Esperar la mayoría.",
+                      "quien": "Nadie",
+                      "consecuencias": [
+                        {
+                          "texto": "Mal presagio.",
+                          "conf": "licencia"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "resumen": "Buvat describe la consagración.",
+                    "sesgo": "Eco de París.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Luis XV es consagrado en Reims el 25 de octubre de 1722.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Michel Antoine, Louis XV (Fayard, 1989)"
+                  ]
+                }
               }
             ],
             "agentes": []
@@ -10712,7 +12866,113 @@
                 "detalle": "Termina la Regencia. El Rey mantiene a Orleans y Dubois; vuelve el Consejo de Estado.",
                 "conf": "confirmado",
                 "fecha": "16 feb. 1723",
-                "fecha_iso": "1723-02-16"
+                "fecha_iso": "1723-02-16",
+                "decision_corta": "Fin de la Regencia",
+                "decision_fecha_iso": "1723-02-16",
+                "expediente": {
+                  "fecha_iso": "1723-01-20",
+                  "membrete": "Versalles, enero de 1723",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el Rey cumple trece años en febrero y la Regencia termina. Hay que decidir qué consejo tendrá el Rey mayor y quién lo dirige.",
+                      "Vuestra Alteza puede retirarse o quedarse junto al Rey; el cardenal Dubois quiere seguir."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Seguir gobernando.",
+                      "teme": "Ser apartado.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Dubois",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Seguir como primer ministro.",
+                      "teme": "Perder el cargo.",
+                      "conf": "probable"
+                    },
+                    {
+                      "nombre": "Monsieur le Duc",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Enrique de Borbón",
+                          "id": "p12"
+                        }
+                      ],
+                      "quiere": "El poder.",
+                      "teme": "Seguir esperando.",
+                      "conf": "probable"
+                    }
+                  ],
+                  "pregunta": "¿Qué gobierno tendrá el Rey mayor?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Continuidad: Dubois primer ministro, Orleans en el consejo",
+                      "resumen": "Lecho de justicia de mayoría.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Lecho de justicia del 22 de febrero de 1723.",
+                          "conf": "confirmado"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Orleans primer ministro",
+                      "resumen": "Orleans toma el título.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Dubois se aparta.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Monsieur le Duc",
+                      "resumen": "Cambio de equipo.",
+                      "quien": "Los Condé",
+                      "consecuencias": [
+                        {
+                          "texto": "Ruptura con Orleans.",
+                          "conf": "probable"
+                        }
+                      ]
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Michel Antoine, Louis XV (Fayard, 1989)",
+                    "resumen": "Michel Antoine sobre el paso a la mayoría.",
+                    "sesgo": "Moderno.",
+                    "conf": "confirmado",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 16 de febrero de 1723 el Rey es mayor y la Regencia termina.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Michel Antoine, Louis XV (Fayard, 1989)",
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
+                  ]
+                }
               }
             ],
             "agentes": []
