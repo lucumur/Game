@@ -287,7 +287,7 @@ function gabSillaMesaEl(secId,a,opts={}){
     return out;
   };
   const mediaCls="gab-silla-media"+(avList.length>=4?" cuadruple":avList.length===3?" triple":avList.length>1?" doble":"");
-  const sub=gabSubDe(GAB_BY_ID[secId],a);
+  const sub=opts.alPulsar?null:gabSubDe(GAB_BY_ID[secId],a);
   const subN=sub?(sub.asientos||[]).length:0;
   const attrs={
     role:"button",
@@ -296,8 +296,8 @@ function gabSillaMesaEl(secId,a,opts={}){
     "data-estado":a.estado||"",
     "data-nat":a.naturaleza||"",
     "aria-label":`${a.nombre} (${noms})`,
-    onclick:()=>openFichaAsiento(secId,a.id),
-    onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaAsiento(secId,a.id)}}
+    onclick:()=>opts.alPulsar?opts.alPulsar():openFichaAsiento(secId,a.id),
+    onkeydown:e=>{if(e.target!==e.currentTarget)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();opts.alPulsar?opts.alPulsar():openFichaAsiento(secId,a.id)}}
   };
   if(opts.pos)attrs["data-pos"]=opts.pos;
   if(opts.fueraMes)attrs["data-mes"]="fuera";
@@ -335,11 +335,11 @@ function gabSillaMesaEl(secId,a,opts={}){
 
   return el("div",attrs,
     el("div",{class:"gab-silla-bar"},
-      el("span",{class:"gab-silla-num"},"#"+a.num),
+      a.num_txt!=null?el("span",{class:"gab-silla-num"},a.num_txt):el("span",{class:"gab-silla-num"},"#"+a.num),
       cap?el("span",{class:`gab-preside-pill ${cap.tono||"verde"}`},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),cap.texto):null
     ),
     el("div",{class:"gab-silla-head"},
-      el("div",{class:mediaCls},...avList),
+      opts.sinAv?el("span"):el("div",{class:mediaCls},...avList),
       el("div",{class:"gab-silla-id"},
         el("strong",{class:"gab-silla-nom"},a.nombre),
         a.nombre_fr?el("span",{class:"gab-silla-fr"},a.nombre_fr):null,
@@ -347,7 +347,7 @@ function gabSillaMesaEl(secId,a,opts={}){
       ),
       el("span",{class:"gab-silla-sello"},gabSelloEl(a,false))
     ),
-    bodyNodes.length?el("div",{class:"gab-silla-body"},...bodyNodes):null
+    (bodyNodes.length||opts.extra)?el("div",{class:"gab-silla-body"},...bodyNodes,...(opts.extra||[])):null
   );
 }
 
@@ -969,44 +969,108 @@ function gabHubPresideEl(c){
     c.preside?el("span",{class:"gab-hub-preside-txt"},c.preside," ",gabConfBadge(c.conf)):null
   );
 }
+/* Los consejos del Rey como mesa (estilo de la mesa 1.II): cabecera Regente/Rey según la fecha, consejos y despachos
+   alrededor con su presidente, y en el centro el resumen del mes y los relevos que caen en él. */
+function gabHubCabecera(sec,f){
+  const r={};
+  (Array.isArray(sec.consejos_cabecera)?sec.consejos_cabecera:[]).filter(t=>t.desde&&t.desde<=f).forEach(t=>Object.assign(r,t));
+  return r;
+}
+function gabHubCambios(sec,desde,hasta){
+  const out=[];
+  const fmt=d=>{const [y,m,dd]=d.split("-").map(Number);return `${dd} ${GAB_MESES_CORTOS[m-1]} ${y}`;};
+  const antes=d=>{const x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()-1);return x.toISOString().slice(0,10);};
+  (sec.consejos||[]).filter(c=>!c.en_cabecera).forEach(c=>(c.tramos||[]).forEach(t=>{
+    if(!t.desde||t.desde<desde||t.desde>hasta)return;
+    const prev=gabConsejoEnFecha(c,antes(t.desde)).nombre;
+    const quien=(t.preside_personas||[]).map(p=>p.nombre).join(" y ");
+    const que=t.nombre&&t.nombre!==prev?`pasa a ${t.nombre}`:(quien?"preside "+quien:(t.asisten_personas?"cambian los asistentes":t.estado_txt||""));
+    if(que)out.push({f:t.desde,txt:`${fmt(t.desde)} · ${prev}: ${que}`,conf:t.conf});
+  }));
+  (sec.consejos_cabecera||[]).forEach(t=>{
+    if(!t.desde||t.desde<desde||t.desde>hasta)return;
+    if(t.persona)out.push({f:t.desde,txt:`${fmt(t.desde)} · Cabecera: ${t.cargo}, ${t.persona.nombre}`,conf:t.conf});
+    if(t.primer_ministro)out.push({f:t.desde,txt:`${fmt(t.desde)} · Primer ministro: ${t.primer_ministro.nombre}`,conf:t.conf});
+  });
+  const vistos=new Set();
+  return out.sort((x,y)=>x.f<y.f?-1:x.f>y.f?1:0).filter(x=>!vistos.has(x.txt)&&vistos.add(x.txt));
+}
+function gabHubSillaEl(sec,c0,f,cab){
+  const c=gabConsejoEnFecha(c0,f);
+  const dest=c.gabinete_id&&GAB_BY_ID[c.gabinete_id]?GAB_BY_ID[c.gabinete_id]:null;
+  const ps=Array.isArray(c.preside_personas)?c.preside_personas:[];
+  /* Si preside quien está en la cabecera, no se repite su retrato. */
+  const mismo=ps.length===1&&cab.persona&&ps[0].id===cab.persona.id;
+  const a={id:c.id,num_txt:dest?dest.codigo+" ↗":"",nombre:c.nombre,nombre_fr:c.nombre_fr,naturaleza:c0.id.startsWith("cons-")&&/^Despacho/.test(c.nombre)?"comision":"colegiado",
+    sello:c.sello||null,insignia:c.sello?null:"🏛",estado:c.estado==="suspendido"?"vacante_prox":"",
+    titulares:mismo?[]:ps.map(p=>({id:p.id,nombre:p.nombre})),titular_nombre:mismo?(c.preside||cab.cargo):(ps.length?null:(c.preside||"—")),
+    capsula:c.estado_txt?{texto:c.estado_txt,tono:c.estado==="suspendido"?"azul":"verde"}:null,resumen:c.asuntos||null};
+  if(mismo)a.titular_id=null;
+  const extra=[];
+  if(!mismo&&c.preside)extra.push(el("span",{class:"gab-hub-preside-txt"},c.preside," ",gabConfBadge(c.conf)));
+  const fila=(lbl,arr)=>Array.isArray(arr)&&arr.length?el("div",{class:"gab-hub-fila"},el("span",{class:"gab-hub-fila-lbl"},lbl),gabHubPersonasEl(arr)):null;
+  extra.push(fila("Secretario",c.secretario_personas),fila("Asisten",c.asisten_personas));
+  const ir=dest?()=>gabIrA(dest.id,c.asiento_id):null;
+  const n=gabSillaMesaEl(sec.id,a,{fijo:true,sinAv:mismo,capsula:a.capsula,alPulsar:ir||(()=>{}),extra:extra.filter(Boolean),maxAv:2});
+  n.dataset.consejo=c0.id;
+  if(dest)n.title="Ir a la mesa "+dest.codigo;
+  return n;
+}
 function gabConsejosHubEl(sec){
   const lista=Array.isArray(sec?.consejos)?sec.consejos:[];
   if(!lista.length)return null;
   const sel=gabHubSeleccion(sec);
-  const f=/^\d{4}$/.test(sel)?gabMesFechaRef(sel+"-12"):gabMesFechaRef(sel);
-  const cuando=/^\d{4}$/.test(sel)?"a finales de "+sel:"en "+gabMesLargo(sel);
+  const esAnio=/^\d{4}$/.test(sel);
+  const f=esAnio?gabMesFechaRef(sel+"-12"):gabMesFechaRef(sel);
+  const cuando=esAnio?"a finales de "+sel:"en "+gabMesLargo(sel);
+  const cab=gabHubCabecera(sec,f);
   const blk=el("section",{class:"gab-sec gab-hub","aria-label":"Los consejos del Rey"});
   const elegir=v=>{gabHubSel=v;const n=gabConsejosHubEl(sec);if(n&&blk.parentNode)blk.replaceWith(n);};
+  const porId=Object.fromEntries(lista.map(c=>[c.id,c]));
+  const orden=sec.consejos_mesa||{};
+  const usados=new Set([...(orden.izq||[]),...(orden.der||[]),...(orden.base||[])]);
+  const resto=lista.filter(c=>!usados.has(c.id)&&!c.en_cabecera).map(c=>c.id);
+  const sillas=ids=>ids.map(id=>porId[id]).filter(Boolean).map(c=>gabHubSillaEl(sec,c,f,cab));
+  /* Cabecera: el Regente hasta la mayoría, después el Rey; a su lado, el primer ministro si lo hay. */
+  const pm=cab.primer_ministro;
+  const cabA={id:"cab",num_txt:"",nombre:cab.cargo||"Regente del Reino",nombre_fr:cab.cargo_fr||null,naturaleza:"soberania",insignia:"👑",
+    titulares:cab.persona?[cab.persona]:[],resumen:cab.nota||null};
+  const cabExtra=pm?[el("div",{class:"gab-hub-fila"},el("span",{class:"gab-hub-fila-lbl"},"Primer ministro"),gabHubPersonasEl([pm]))]:[];
+  const cabN=gabSillaMesaEl(sec.id,cabA,{fijo:true,pos:"cabecera",preside:true,extra:cabExtra,
+    alPulsar:cab.ficha?()=>openFichaAsiento(cab.ficha.gab,cab.ficha.asiento):()=>{}});
+  /* Centro: resumen del mes (o del año) y los relevos que caen en ese periodo, sin pasar de la fecha de la partida. */
+  const desde=esAnio?sel+"-01-01":sel+"-01";
+  const cambios=gabHubCambios(sec,desde,f);
+  const mesD=!esAnio?gabMesDatos(sec,sel):null;
+  const anioD=esAnio?(sec.tablero?.anios||[]).find(x=>String(x.anio)===sel):null;
+  const resumen=mesD?.resumen||anioD?.resumen||"";
+  const tapis=el("div",{class:"gab-mesa-tapis gab-mesa-tapis-secs gab-hub-tapis"},
+    el("div",{class:"gab-mesa-tapis-in"},
+      el("span",{class:"gab-mesa-lis"},"⚜"),
+      el("strong",{class:"gab-mesa-tit"},esAnio?"Año "+sel:gabMesLargo(sel)),
+      resumen?el("p",{class:"gab-mesa-nota"},resumen):null,
+      el("div",{class:"gab-tapis-imp"},
+        el("span",{class:"gab-tapis-imp-lbl"},esAnio?"Cambios del año":"Cambios del mes"),
+        cambios.length?el("ul",{class:"gab-hub-cambios"},...cambios.map(x=>el("li",{},x.txt," ",gabConfBadge(x.conf))))
+          :el("p",{},"Sin relevos en los consejos.")
+      )
+    )
+  );
   blk.append(
-    el("div",{class:"gab-hub-head"},
-      el("span",{class:"label"},"Los consejos del Rey "+cuando),
-      el("span",{class:"note"},"Pulsa un presidente para ver su perfil, o la tarjeta para ir a su mesa")
-    ),
-    gabHubBarEl(sec,sel,elegir),
-    el("div",{class:"gab-hub-grid"},...lista.map(c0=>{
-      const c=gabConsejoEnFecha(c0,f);
-      const dest=c.gabinete_id&&GAB_BY_ID[c.gabinete_id]?GAB_BY_ID[c.gabinete_id]:null;
-      const ir=dest?()=>gabIrA(dest.id,c.asiento_id):null;
-      const attrs={class:"gab-hub-card","data-estado":c.estado||"","data-id":c.id};
-      if(ir){Object.assign(attrs,{role:"button",tabindex:"0",onclick:ir,onkeydown:e=>{if(e.target!==e.currentTarget)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();ir()}}});}
-      return el("div",attrs,
-        el("div",{class:"gab-hub-top"},
-          el("strong",{class:"gab-hub-nom"},c.nombre),
-          dest?el("span",{class:"gab-hub-cod"},`${dest.codigo} ↗`):null
-        ),
-        c.nombre_fr?el("span",{class:"gab-silla-fr"},c.nombre_fr):null,
-        c.estado_txt?el("span",{class:"gab-estado","data-estado":c.estado==="suspendido"?"vacante_prox":"ejercicio"},c.estado_txt):null,
-        el("dl",{class:"gab-hub-dl"},
-          el("dt",{},"Preside"),gabHubPresideEl(c),
-          Array.isArray(c.secretario_personas)&&c.secretario_personas.length?el("dt",{},"Secretario"):null,
-          Array.isArray(c.secretario_personas)&&c.secretario_personas.length?gabHubPersonasEl(c.secretario_personas):null,
-          Array.isArray(c.asisten_personas)&&c.asisten_personas.length?el("dt",{},"Asisten"):null,
-          Array.isArray(c.asisten_personas)&&c.asisten_personas.length?gabHubPersonasEl(c.asisten_personas):null,
-          el("dt",{},"Asuntos"),el("dd",{},c.asuntos||"—"),
-          el("dt",{},"Reuniones"),el("dd",{},c.ritmo||"—"," ",gabConfBadge(c.ritmo_conf))
-        )
-      );
-    }))
+    el("div",{class:"gab-mesa-wrap gab-mesa-secs","data-piso":"marqueterie-dore","aria-label":"Los consejos del Rey "+cuando},
+      el("div",{class:"gab-mesa-head"},
+        el("span",{class:"label"},"Los consejos del Rey "+cuando),
+        el("span",{class:"note"},"Pulsa un consejo para ir a su mesa, o un retrato para ver el perfil")
+      ),
+      gabHubBarEl(sec,sel,elegir),
+      el("div",{class:"gab-secs-stage gab-hub-stage"},
+        cabN,
+        el("div",{class:"gab-secs-col-izq"},...sillas(orden.izq||[])),
+        tapis,
+        el("div",{class:"gab-secs-col-der"},...sillas(orden.der||[])),
+        el("div",{class:"gab-mesa-base"},...sillas([...(orden.base||[]),...resto]))
+      )
+    )
   );
   return blk;
 }
@@ -2092,39 +2156,11 @@ function gabMesaMaisonEl(sec){
   );
 }
 
+/* La mesa 1.II (Secretarías y Finanzas) se fusionó con «Los consejos del Rey» (2026-12-14): se pinta la mesa fusionada.
+   Sus asientos siguen en los datos para fichas, búsqueda y enlaces. */
 function gabMesaSecretariasEl(sec){
-  if(!sec||sec.id!=="gab-1-despachos"||!Array.isArray(sec.asientos))return null;
-  const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
-  const mk=(id,pos,preside=false)=>byId[id]?gabSillaMesaEl(sec.id,byId[id],{pos,preside}):null;
-
-  return el("div",{class:"gab-mesa-block gab-mesa-secs-block"},
-    el("div",{class:"gab-mesa-wrap gab-mesa-secs","data-piso":"marqueterie-dore","aria-label":"Mesa de las Secretarías de Estado y Finanzas con el Regente (1722)"},
-      el("div",{class:"gab-mesa-head"},
-        el("span",{class:"label"},"Despacho del Regente · Finanzas y cuatro Secretarías de Estado (1722)"),
-        el("span",{class:"note"},"Pulsa cualquier silla para abrir su ficha o ir a su departamento")
-      ),
-      el("div",{class:"gab-secs-stage"},
-        mk("c-desp-regente","cabecera",true),
-        el("div",{class:"gab-secs-col-izq"},
-          mk("c-controleur-general","izq-1"),
-          mk("c-sec-exteriores","izq-2")
-        ),
-        el("div",{class:"gab-mesa-tapis gab-mesa-tapis-secs"},
-          el("div",{class:"gab-mesa-tapis-in"},
-            el("span",{class:"gab-mesa-lis"},"⚜"),
-            el("strong",{class:"gab-mesa-tit"},"Secretarías y Finanzas"),
-            sec.nota?el("p",{class:"gab-mesa-nota"},sec.nota):el("span",{class:"gab-mesa-sub"},"Despacho Ejecutivo · 1722"),
-            gabTapisImpEl(sec)
-          )
-        ),
-        el("div",{class:"gab-secs-col-der"},
-          mk("c-sec-guerra","der-1"),
-          mk("c-sec-marina","der-2")
-        ),
-        el("div",{class:"gab-mesa-base"},mk("c-sec-maison","base-fila"),mk("c-sec-lavrilliere","base-fila"))
-      )
-    )
-  );
+  if(!sec||sec.id!=="gab-1-despachos")return null;
+  return GAB_BY_ID["gab-1"]?gabConsejosHubEl(GAB_BY_ID["gab-1"]):null;
 }
 
 function gabMesaDespachosEl(sec){
@@ -2361,6 +2397,7 @@ function drawGabinete(){
     const raiz=GAB_BY_ID[rama.raiz_id], hub=raiz?gabConsejosHubEl(raiz):null;
     if(hub)seats.append(hub);
     seccionesN1.forEach(sec=>{
+      if(sec.id==="gab-1-despachos"&&hub)return;
       const mesa=gabMesaVisualEl(sec);
       const grid=mesa?null:el("div",{class:"gab-grid"+((sec.asientos||[]).length===5?" gab-grid-5":"")});
       if(grid)(sec.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(sec,a)));

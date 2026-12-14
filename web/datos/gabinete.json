@@ -565,7 +565,8 @@
               ],
               "conf": "confirmado"
             }
-          ]
+          ],
+          "en_cabecera": true
         },
         {
           "id": "cons-despachos",
@@ -756,6 +757,17 @@
           ],
           "tramos": [
             {
+              "desde": "1722-04-21",
+              "asisten_personas": [
+                {
+                  "id": "p26",
+                  "nombre": "Charles Gaspard Dodun",
+                  "papel": "Interventor General"
+                }
+              ],
+              "conf": "confirmado"
+            },
+            {
               "desde": "1723-02-16",
               "preside": "El Rey en persona",
               "preside_personas": [
@@ -765,6 +777,13 @@
                 }
               ],
               "conf": "probable"
+            }
+          ],
+          "sello": "datos/sellos/controleur_general_finances.svg",
+          "asisten_personas": [
+            {
+              "nombre": "Le Peletier de La Houssaye",
+              "papel": "Interventor General"
             }
           ]
         },
@@ -816,7 +835,8 @@
               ],
               "conf": "probable"
             }
-          ]
+          ],
+          "sello": "datos/sellos/secretaire_de_la_guerre.svg"
         },
         {
           "id": "cons-marina",
@@ -869,7 +889,8 @@
               ],
               "conf": "probable"
             }
-          ]
+          ],
+          "sello": "datos/sellos/secretaire_de_la_marine.svg"
         },
         {
           "id": "cons-comercio",
@@ -1008,6 +1029,84 @@
               "conf": "confirmado"
             }
           ]
+        },
+        {
+          "id": "cons-exteriores",
+          "nombre": "Despacho de Exteriores",
+          "nombre_fr": "Secrétairerie d'État des affaires étrangères",
+          "gabinete_id": "gab-exterior",
+          "asiento_id": null,
+          "sello": "datos/sellos/secretaire_affaires_etrangeres.svg",
+          "estado": "activo",
+          "estado_txt": "Sin consejo propio desde el 24-IX-1718",
+          "preside": "Secretario de Estado",
+          "preside_personas": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois"
+            }
+          ],
+          "conf": "confirmado",
+          "asuntos": "Política exterior, tratados, cifras diplomáticas y red de embajadas",
+          "ritmo": "Despacho con el Regente",
+          "ritmo_conf": "probable",
+          "fuente": "Fin de la polisinodia, 24-IX-1718; Dubois secretario de Estado desde esa fecha",
+          "tramos": [
+            {
+              "desde": "1723-08-16",
+              "preside_personas": [
+                {
+                  "id": "p142",
+                  "nombre": "Fleuriau de Morville"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
+        },
+        {
+          "id": "cons-maison",
+          "nombre": "Despacho de la Casa del Rey",
+          "nombre_fr": "Secrétairerie d'État de la Maison du Roi",
+          "gabinete_id": "gab-5",
+          "asiento_id": null,
+          "sello": "datos/sellos/secretaire_maison_du_roi.svg",
+          "estado": "activo",
+          "estado_txt": "Secretaría de Estado",
+          "preside": "Secretario de Estado",
+          "preside_personas": [
+            {
+              "id": "p28",
+              "nombre": "Maurepas"
+            }
+          ],
+          "conf": "confirmado",
+          "asuntos": "Corte, Versalles, París, clero, lettres de cachet y provincias de su departamento",
+          "ritmo": "Despacho con el Regente",
+          "ritmo_conf": "probable",
+          "fuente": "Base del juego (mesa 1.II)"
+        },
+        {
+          "id": "cons-rpr",
+          "nombre": "Despacho de La Vrillière",
+          "nombre_fr": "Secrétairerie d'État de la R.P.R.",
+          "gabinete_id": "gab-4",
+          "asiento_id": null,
+          "sello": "datos/sellos/secretaire_de_la_guerre.svg",
+          "estado": "activo",
+          "estado_txt": "Religión reformada y provincias",
+          "preside": "Secretario de Estado",
+          "preside_personas": [
+            {
+              "id": "p29",
+              "nombre": "La Vrillière"
+            }
+          ],
+          "conf": "confirmado",
+          "asuntos": "Asuntos de los protestantes y correspondencia con las provincias de su departamento",
+          "ritmo": "Despacho con el Regente",
+          "ritmo_conf": "probable",
+          "fuente": "Base del juego (mesa 1.II)"
         }
       ],
       "relevos": {
@@ -5025,6 +5124,81 @@
         "abiertos": [
           "1722",
           "1723"
+        ]
+      },
+      "consejos_cabecera": [
+        {
+          "desde": "1715-09-02",
+          "cargo": "Regente del Reino",
+          "cargo_fr": "Régent du Royaume",
+          "persona": {
+            "id": "p03",
+            "nombre": "Felipe II de Orleans"
+          },
+          "nota": "Recibe a cada ministro por separado",
+          "ficha": {
+            "gab": "gab-1-despachos",
+            "asiento": "c-desp-regente"
+          },
+          "conf": "confirmado"
+        },
+        {
+          "desde": "1722-08-22",
+          "primer_ministro": {
+            "id": "p07",
+            "nombre": "Guillaume Dubois"
+          },
+          "conf": "confirmado"
+        },
+        {
+          "desde": "1723-02-16",
+          "cargo": "Rey de Francia y de Navarra",
+          "cargo_fr": "Roi de France et de Navarre",
+          "persona": {
+            "id": "p01",
+            "nombre": "Luis XV"
+          },
+          "nota": "Mayor de edad desde el 16-II-1723",
+          "ficha": {
+            "gab": "gab-1",
+            "asiento": "c-rey"
+          },
+          "conf": "confirmado"
+        },
+        {
+          "desde": "1723-08-11",
+          "primer_ministro": {
+            "id": "p03",
+            "nombre": "Felipe II de Orleans"
+          },
+          "conf": "confirmado"
+        },
+        {
+          "desde": "1723-12-02",
+          "primer_ministro": {
+            "id": "p12",
+            "nombre": "Luis Enrique de Borbón"
+          },
+          "conf": "confirmado"
+        }
+      ],
+      "consejos_mesa": {
+        "izq": [
+          "cons-en-haut",
+          "cons-despachos",
+          "cons-finanzas",
+          "cons-comercio"
+        ],
+        "der": [
+          "cons-exteriores",
+          "cons-guerra",
+          "cons-marina",
+          "cons-maison"
+        ],
+        "base": [
+          "cons-conciencia",
+          "cons-privado",
+          "cons-rpr"
         ]
       }
     },
@@ -14440,7 +14614,7 @@
       "nombre": "Mesa de las Secretarías de Estado y Finanzas",
       "nombre_fr": "Travail du Régent · secrétaires d'État et contrôleur général",
       "preside": "Regente del Reino (Felipe II de Orleans)",
-      "nota": "Despacho ejecutivo del Regente con el Interventor General y los cuatro secretarios de Estado. Licencia creativa: se pinta como mesa, pero cada ministro despachaba a solas con su legajo.",
+      "nota": "Despacho ejecutivo del Regente con el Interventor General y los cuatro secretarios de Estado.",
       "asientos": [
         {
           "id": "c-desp-regente",
@@ -14680,7 +14854,8 @@
           "fecha_iso": "1723-08-16"
         }
       ],
-      "banner": "datos/banners/despacho-secretarias.jpg"
+      "banner": "datos/banners/despacho-secretarias.jpg",
+      "nota_interna": "Se pinta como mesa, pero cada ministro despachaba a solas con su legajo (licencia de presentación). Desde 2026-12-14 la mesa visible es la fusionada de «Los consejos del Rey» (gab-1.consejos)."
     },
     {
       "id": "gab-finanzas",
