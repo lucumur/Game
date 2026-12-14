@@ -1152,6 +1152,14 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-hub-dl{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;margin:4px 0 0;font-size:.78rem;line-height:1.3}
 .gab-hub-dl dt{color:var(--muted)}
 .gab-hub-dl dd{margin:0}
+.gab-hub.gab-sec{margin-bottom:18px}
+.gab-hub-fechas{margin:0}
+.gab-hub-preside{display:grid;gap:4px}
+.gab-hub-pers{display:flex;flex-wrap:wrap;gap:6px}
+.gab-hub-pers .gab-pers-btn{width:auto;display:inline-flex;align-items:center;gap:7px;text-align:left;font-size:.8rem;padding:2px 8px 2px 2px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.gab-hub-pers .gab-pers-btn:hover,.gab-hub-pers .gab-pers-btn:focus-visible{border-color:var(--gilt)}
+.gab-hub-pers .gab-av{width:40px;max-width:40px}
+.gab-hub-preside-txt{color:var(--muted);font-size:.74rem}
 .gab-rel-ley{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.74rem;color:var(--muted)}
 .gab-rel-ley-it{display:inline-flex;align-items:center;gap:5px}
 .gab-rel-sw,.gab-comp-sw{width:14px;height:9px;border-radius:2px;display:inline-block}
