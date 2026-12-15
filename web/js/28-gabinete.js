@@ -1512,19 +1512,37 @@ function gabMesaRegenciaEl(sec){
   const f=sel==="todo"?null:gabSelFechaRef(sec,sel);
   const conRoles=!f||!t.roles_desde||f.slice(0,7)>=t.roles_desde;
   const byId=Object.fromEntries(sec.asientos.map(a=>[a.id,a]));
-  const mk=(id,pos,preside=false)=>{
+  const mk=(id,pos,preside=false,num=null)=>{
     let a=byId[id]; if(!a)return null;
     if(f)a=gabAsientoEnFecha(sec,a,f);
+    if(num)a={...a,num};
     /* Los papeles y vínculos generales describen 1722: antes de roles_desde no se pintan. */
     const base=conRoles?gabTableroDataParaAsiento(sec,a):{rol:null,salientes:[],entrantes:[]};
     const ag=mes?mes.agentes.find(x=>x.asiento_id===id):null;
     const rol=ag||(mes&&!conRoles?null:base.rol);
     return gabSillaMesaEl(sec.id,a,{pos,preside,fijo:Boolean(f),fueraMes:Boolean(a._fuera),tablero:{sec,...base,rol}});
   };
-  const cab=mk("cr-orleans","cabecera",true);
-  const izq=["cr-conde","cr-dubois","cr-rohan","cr-saintsimon","cr-saintaignan"].map((id,i)=>mk(id,"izq-"+(i+1))).filter(Boolean);
-  const der=["cr-huxelles","cr-torcy","cr-villars","cr-tallard","cr-villeroy"].map((id,i)=>mk(id,"der-"+(i+1))).filter(Boolean);
-  const baseSillas=["cr-noailles","cr-lavrilliere"].map(id=>mk(id,"base-fila")).filter(Boolean);
+  /* Orden de asiento (Saint-Simon, t. XIII): sillón del Rey vacío en la cabecera; el Regente primero a la derecha
+     del sillón (izquierda de la pantalla), Monsieur le Duc enfrente, y el resto alternando por rango.
+     Quien aún no tiene asiento en la fecha va al final; el secretario, al pie. Número = puesto en la mesa (el Rey es #1). */
+  const fOrden=f||gabHoyIso();
+  const prec=(Array.isArray(t.precedencia)?t.precedencia:[]).filter(x=>!x.desde||x.desde<=fOrden).pop();
+  const orden=(prec?.orden||sec.asientos.map(a=>a.id).filter(id=>id!=="cr-lavrilliere")).filter(id=>byId[id]);
+  const sinAsiento=id=>{const a=gabAsientoEnFecha(sec,byId[id],fOrden);return a.estado==="vacante_prox"&&a._fuera;};
+  const ordenFecha=[...orden.filter(id=>!sinAsiento(id)),...orden.filter(sinAsiento)];
+  const cab=el("div",{class:"gab-silla gab-silla-rey","data-pos":"cabecera",role:"note","aria-label":"Sillón del Rey"},
+    el("div",{class:"gab-silla-bar"},el("span",{class:"gab-silla-num"},"#1"),
+      el("span",{class:"gab-preside-pill azul"},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),"Sillón vacío")),
+    el("div",{class:"gab-silla-head"},
+      el("div",{class:"gab-silla-media"},el("span",{class:"gab-silla-av gab-rey-trono","aria-hidden":"true"},"👑")),
+      el("div",{class:"gab-silla-id"},
+        el("strong",{class:"gab-silla-nom"},"Sillón del Rey"),
+        el("span",{class:"gab-silla-fr"},"Fauteuil du Roi"),
+        el("span",{class:"gab-silla-tit"},"Luis XV"))),
+    el("div",{class:"gab-silla-body"},el("p",{class:"gab-silla-desc"},"Solo al cabo de la mesa larga: el Rey se tiene por presente y todos, el Regente incluido, se sientan en taburetes plegables.")));
+  const izq=[], der=[];
+  ordenFecha.forEach((id,i)=>{const n=mk(id,(i%2?"der-":"izq-")+(Math.floor(i/2)+1),id==="cr-orleans",i+2);if(n)(i%2?der:izq).push(n);});
+  const baseSillas=["cr-lavrilliere"].map(id=>mk(id,"base-fila",false,ordenFecha.length+2)).filter(Boolean);
   const base=baseSillas.length?el("div",{class:"gab-mesa-base"},...baseSillas):null;
 
   const blk=el("div",{class:"gab-mesa-block gab-mesa-reg-block"});
