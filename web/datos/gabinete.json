@@ -5204,6 +5204,46 @@
             "gab": "gab-1-despachos",
             "asiento": "c-desp-regente"
           },
+          "conf": "confirmado",
+          "asesores_norte": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "papel": "Secretario de Exteriores y consejero principal",
+              "conf": "confirmado"
+            },
+            {
+              "id": "p141",
+              "nombre": "Henri François d'Aguesseau",
+              "papel": "Canciller, con los sellos",
+              "conf": "confirmado"
+            }
+          ],
+          "asesores_sur": [
+            {
+              "id": "p22",
+              "nombre": "Duque de Saint-Simon",
+              "papel": "Confidente y amigo de juventud del Regente",
+              "conf": "probable"
+            }
+          ]
+        },
+        {
+          "desde": "1722-02-28",
+          "asesores_norte": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "papel": "Secretario de Exteriores y consejero principal",
+              "conf": "confirmado"
+            },
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "papel": "Guardasellos (el canciller, desterrado)",
+              "conf": "confirmado"
+            }
+          ],
           "conf": "confirmado"
         },
         {
@@ -5212,7 +5252,21 @@
             "id": "p07",
             "nombre": "Guillaume Dubois"
           },
-          "conf": "confirmado"
+          "conf": "confirmado",
+          "asesores_norte": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "papel": "Primer ministro",
+              "conf": "confirmado"
+            },
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "papel": "Guardasellos (el canciller, desterrado)",
+              "conf": "confirmado"
+            }
+          ]
         },
         {
           "desde": "1723-02-16",
@@ -5227,7 +5281,29 @@
             "gab": "gab-1",
             "asiento": "c-rey"
           },
-          "conf": "confirmado"
+          "conf": "confirmado",
+          "asesores_norte": [
+            {
+              "id": "p07",
+              "nombre": "Guillaume Dubois",
+              "papel": "Primer ministro",
+              "conf": "confirmado"
+            },
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "papel": "Guardasellos (el canciller, desterrado)",
+              "conf": "confirmado"
+            }
+          ],
+          "asesores_sur": [
+            {
+              "id": "p08",
+              "nombre": "André-Hercule de Fleury",
+              "papel": "Preceptor del Rey",
+              "conf": "confirmado"
+            }
+          ]
         },
         {
           "desde": "1723-08-11",
@@ -5235,7 +5311,21 @@
             "id": "p03",
             "nombre": "Felipe II de Orleans"
           },
-          "conf": "confirmado"
+          "conf": "confirmado",
+          "asesores_norte": [
+            {
+              "id": "p03",
+              "nombre": "Felipe II de Orleans",
+              "papel": "Primer ministro",
+              "conf": "confirmado"
+            },
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "papel": "Guardasellos (el canciller, desterrado)",
+              "conf": "confirmado"
+            }
+          ]
         },
         {
           "desde": "1723-12-02",
@@ -5243,7 +5333,21 @@
             "id": "p12",
             "nombre": "Luis Enrique de Borbón"
           },
-          "conf": "confirmado"
+          "conf": "confirmado",
+          "asesores_norte": [
+            {
+              "id": "p12",
+              "nombre": "Luis Enrique de Borbón",
+              "papel": "Primer ministro",
+              "conf": "confirmado"
+            },
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "papel": "Guardasellos (el canciller, desterrado)",
+              "conf": "confirmado"
+            }
+          ]
         }
       ],
       "consejos_mesa": {
@@ -5264,7 +5368,8 @@
           "cons-maison",
           "cons-rpr"
         ]
-      }
+      },
+      "consejos_asesores_nota": "Asesores del centro: Dubois y el canciller o guardasellos arriba; abajo quien intercede (Saint-Simon con el Regente, conf probable: su papel de confidente lo cuenta él mismo, fuente interesada; Fleury con el Rey tras la mayoría)."
     },
     {
       "id": "gab-regencia",

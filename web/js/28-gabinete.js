@@ -1036,7 +1036,17 @@ function gabConsejosHubEl(sec){
   const pm=cab.primer_ministro;
   const cabA={id:"cab",num_txt:"",nombre:cab.cargo||"Regente del Reino",nombre_fr:cab.cargo_fr||null,naturaleza:"soberania",insignia:"👑",
     titulares:cab.persona?[cab.persona]:[],resumen:cab.nota||null};
-  const cabExtra=pm?[el("div",{class:"gab-hub-fila"},el("span",{class:"gab-hub-fila-lbl"},"Primer ministro"),gabHubPersonasEl([pm]))]:[];
+  /* El primer ministro ya sale entre los asesores del norte. */
+  const cabExtra=pm&&!(cab.asesores_norte||[]).some(x=>x.id===pm.id)?[el("div",{class:"gab-hub-fila"},el("span",{class:"gab-hub-fila-lbl"},"Primer ministro"),gabHubPersonasEl([pm]))]:[];
+  /* Asesores del centro: arriba y abajo de la cabecera, en fichas azul rey. */
+  const asesorEl=x=>{
+    const ab=x.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(x.id):null;
+    const attrs={class:"gab-hub-asesor"};
+    if(ab)Object.assign(attrs,{role:"button",tabindex:"0",title:"Perfil de "+x.nombre,onclick:ab,onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();ab()}}});
+    return el("div",attrs,gabRetratoEl(x.id,x.nombre),
+      el("span",{class:"gab-hub-asesor-txt"},el("strong",{},x.nombre),x.papel?el("span",{class:"gab-hub-asesor-papel"},x.papel," ",gabConfBadge(x.conf)):null));
+  };
+  const filaAses=(lst,lbl)=>Array.isArray(lst)&&lst.length?el("div",{class:"gab-hub-asesores","aria-label":lbl},...lst.map(asesorEl)):null;
   const cabN=gabSillaMesaEl(sec.id,cabA,{fijo:true,pos:"cabecera",preside:true,extra:cabExtra,
     alPulsar:cab.ficha?()=>openFichaAsiento(cab.ficha.gab,cab.ficha.asiento):()=>{}});
   /* Centro: resumen del mes (o del año) y los relevos que caen en ese periodo, sin pasar de la fecha de la partida. */
@@ -1064,7 +1074,7 @@ function gabConsejosHubEl(sec){
       gabHubBarEl(sec,sel,elegir),
       el("div",{class:"gab-hub-org"},
         col("Consejos","Órganos colegiados",[...(orden.izq||[]),...resto]),
-        el("div",{class:"gab-hub-centro"},cabN,resumenEl),
+        el("div",{class:"gab-hub-centro"},filaAses(cab.asesores_norte,"Asesores"),cabN,filaAses(cab.asesores_sur,"Quien intercede"),resumenEl),
         col("Secretarías","Despacho a solas con el "+(cab.persona&&cab.persona.id==="p01"?"Rey":"Regente"),orden.der||[])
       )
     )
