@@ -460,6 +460,14 @@ function gabExpConsecuenciasEl(item,o){
     (o.calificacion&&gabDecisionVisible(item))?el("p",{class:"gab-exp-calif"},el("strong",{},"Calificación: "+o.calificacion),o.calificacion_nota?" · "+o.calificacion_nota:null):null
   );
 }
+/* Bandos que apoyan una opción y su fuerza sumada (bando.apoya = id de la opción). */
+function gabExpApoyosEl(x,o){
+  const bs=(Array.isArray(x.bandos)?x.bandos:[]).filter(b=>b.apoya===o.id);
+  if(!(x.bandos||[]).some(b=>b.apoya))return null;
+  if(!bs.length)return el("span",{class:"note gab-exp-apoyos"},"Nadie la apoya en la mesa.");
+  const total=bs.reduce((t,b)=>t+(Number(b.fuerza)||0),0);
+  return el("span",{class:"note gab-exp-apoyos"},"Apoyan: "+bs.map(b=>b.nombre+(b.fuerza!=null?" ("+b.fuerza+")":"")).join(", ")+(bs.length>1?" · fuerza total "+total:""));
+}
 function gabExpContemporaneoNodes(item,opts={}){
   const futuro=gabConflictoFuturo(item);
   /* Un tema reaparece cada mes con otro expediente: la elección se guarda por tema y mes. */
@@ -500,6 +508,8 @@ function gabExpContemporaneoNodes(item,opts={}){
           /* Izquierda: código de la opción (E11 = enero, asunto 1, opción 1). */
           el("span",{class:"gab-exp-op-letra gab-exp-op-cod"},gabOpcionCodigo(x,i)),
           el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion," ",gabConfEtq(o.conf)),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null,
+            o.origen?el("span",{class:"gab-exp-origen"},el("span",{class:"gab-exp-k"},o.conf==="licencia"?"Por qué sería buena: ":"Cómo surgió: "),o.origen):null,
+            gabExpApoyosEl(x,o),
             o.requisitos&&o.requisitos.texto?el("span",{class:"note gab-exp-req"},"Requiere: "+o.requisitos.texto):null),
           /* Derecha: sello real arriba (la que ocurrió) y calificación abajo; ambos solo cuando la decisión ya es pasado. */
           gabDecisionVisible(item)&&(o.historica||o.calificacion)?el("span",{class:"gab-exp-op-der"},
@@ -1696,7 +1706,7 @@ function gabFacStageEl(sec,r,fRef,cerrar){
       /* Fuera del consejo: estamento del miembro o del bando (extranjero, nobleza, curia); por defecto nobleza. */
       const est=m.estamento||b.estamento||((m.extranjero||b.extranjero)?"extranjero":"nobleza");
       const lado=c?"consejo":(GAB_FAC_LADOS[est]?est:"nobleza");
-      const sub=c?c.sub:(m.papel||GAB_FAC_LADOS[lado]);
+      const sub=c?c.sub:(m.papel||({nobleza:"Fuera del consejo",curia:"Iglesia",extranjero:"Corte extranjera"})[lado]);
       return {id:m.id,nombre:m.nombre,lado,sub,bando:b.nombre,tono};
     }).sort((p,q)=>orden[p.lado]-orden[q.lado]);
     return el("div",{class:"gab-fac-bando",style:`--fac:${tono}`},
