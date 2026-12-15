@@ -854,20 +854,17 @@ function gabMesaConsejoTapisEl(sec,ym,mes,opts={}){
         c.firma?el("p",{class:"gab-exp-firma"},c.firma):null);
       const cartaBd=bd?(bd.carta||{membrete:bd.nombre,parrafos:[bd.quiere?"Queremos: "+bd.quiere:null,bd.teme?"Tememos: "+bd.teme:null,bd.nota||null].filter(Boolean),firma:(bd.miembros||[]).map(m=>m.nombre).join(", "),conf:bd.conf}):null;
       secs.push(el("div",{class:"gab-tapis-sec gab-tapis-carta"},
-        el("div",{class:"gab-tapis-carta-nav"},
-          el("button",{type:"button",class:"btn sm",onclick:()=>opts.alElegirTema(cartaR)},"← Volver a los asuntos del mes"),
-          bd&&opts.alElegirBando?el("button",{type:"button",class:"btn sm",onclick:()=>opts.alElegirBando(bi)},"← Carta del asunto"):null),
-        bd?el("span",{class:"gab-tapis-imp-lbl"},"Posición del partido · "+bd.nombre):null,
-        bd?cartaEl(cartaBd,cartaBd.membrete||bd.nombre):cartaEl(carta,x.membrete)));
-      /* Debajo, los partidos del asunto: cada uno abre su escrito. */
+        el("button",{type:"button",class:"btn sm",onclick:()=>opts.alElegirTema(cartaR)},"← Volver a los asuntos del mes"),
+        cartaEl(carta,x.membrete)));
+      /* Debajo, los partidos del asunto; el escrito del que se pulse se lee bajo la carta, a la vez. */
       if(bandos.length&&opts.alElegirBando)secs.push(el("div",{class:"gab-tapis-sec gab-tapis-partidos"},
         el("span",{class:"gab-tapis-imp-lbl"},"Los partidos explican su posición"),
-        el("div",{class:"gab-tapis-partidos-lista"},...bandos.map((b,i)=>{
-          const btn=el("button",{type:"button",class:"gab-tapis-partido"+(i===bi?" cur":""),"aria-pressed":i===bi?"true":"false",onclick:()=>opts.alElegirBando(i)},
-            el("strong",{},b.nombre),
-            (b.miembros||[]).length?el("span",{class:"gab-tapis-partido-m"},(b.miembros||[]).map(m=>m.nombre).join(" · ")):null);
-          return btn;
-        }))));
+        el("div",{class:"gab-tapis-partidos-lista"},...bandos.map((b,i)=>el("button",{type:"button",class:"gab-tapis-partido"+(i===bi?" cur":""),"aria-pressed":i===bi?"true":"false",onclick:()=>opts.alElegirBando(i)},
+          el("strong",{},b.nombre),
+          (b.miembros||[]).length?el("span",{class:"gab-tapis-partido-m"},(b.miembros||[]).map(m=>m.nombre).join(" · ")):null))),
+        bd?el("div",{class:"gab-tapis-carta gab-tapis-carta-partido"},
+          el("span",{class:"gab-tapis-imp-lbl"},"Posición del partido · "+bd.nombre),
+          cartaEl(cartaBd,cartaBd.membrete||bd.nombre)):null));
     }else secs.push(lista("Sobre la mesa",mes.temas.map(x=>conFac(x,ym)).filter(Boolean)));
     const fuera=opts.sinAgentes?[]:mes.agentes.filter(a=>!a.asiento_id);
     if(fuera.length)secs.push(el("div",{class:"gab-tapis-sec"},
