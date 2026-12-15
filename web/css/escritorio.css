@@ -1165,6 +1165,15 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-hub .gab-mesa-wrap{display:grid;gap:10px}
 .gab-hub .gab-preside-pill{white-space:normal;text-align:left;line-height:1.2}
 .gab-hub .gab-silla-bar{align-items:flex-start}
+.gab-hub-org{display:grid;gap:14px;align-items:start}
+@media(min-width:1000px){.gab-hub-org{grid-template-columns:minmax(0,1fr) minmax(280px,.9fr) minmax(0,1fr)}}
+.gab-hub-centro>.gab-silla[data-pos="cabecera"]{grid-area:auto;justify-self:stretch;max-width:none}
+.gab-hub-col,.gab-hub-centro{display:grid;gap:10px;align-content:start}
+.gab-hub-centro{position:sticky;top:12px}
+.gab-hub-col-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:0 4px;flex-wrap:wrap}
+.gab-hub-resumen{display:grid;gap:6px;padding:10px 12px;border:1px solid rgba(219,182,94,.45);border-radius:var(--r);background:rgba(16,33,61,.9)}
+.gab-hub-resumen-tit{font-family:var(--f-display);color:var(--gilt)}
+.gab-hub-resumen-tit::first-letter{text-transform:uppercase}
 .gab-hub-fila{display:grid;gap:4px}
 .gab-hub-fila-lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .gab-hub-tapis .gab-mesa-tapis-in{text-align:left}

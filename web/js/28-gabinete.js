@@ -1009,7 +1009,8 @@ function gabHubSillaEl(sec,c0,f,cab){
   const extra=[];
   if(!mismo&&c.preside)extra.push(el("span",{class:"gab-hub-preside-txt"},c.preside," ",gabConfBadge(c.conf)));
   const fila=(lbl,arr)=>Array.isArray(arr)&&arr.length?el("div",{class:"gab-hub-fila"},el("span",{class:"gab-hub-fila-lbl"},lbl),gabHubPersonasEl(arr)):null;
-  extra.push(fila("Secretario",c.secretario_personas),fila("Asisten",c.asisten_personas));
+  /* Los asistentes (secretarios) ya tienen su columna: aquí solo el secretario del consejo. */
+  extra.push(fila("Secretario",c.secretario_personas));
   const ir=dest?()=>gabIrA(dest.id,c.asiento_id):null;
   const n=gabSillaMesaEl(sec.id,a,{fijo:true,sinAv:mismo,capsula:a.capsula,alPulsar:ir||(()=>{}),extra:extra.filter(Boolean),maxAv:2});
   n.dataset.consejo=c0.id;
@@ -1044,31 +1045,27 @@ function gabConsejosHubEl(sec){
   const mesD=!esAnio?gabMesDatos(sec,sel):null;
   const anioD=esAnio?(sec.tablero?.anios||[]).find(x=>String(x.anio)===sel):null;
   const resumen=mesD?.resumen||anioD?.resumen||"";
-  const tapis=el("div",{class:"gab-mesa-tapis gab-mesa-tapis-secs gab-hub-tapis"},
-    el("div",{class:"gab-mesa-tapis-in"},
-      el("span",{class:"gab-mesa-lis"},"⚜"),
-      el("strong",{class:"gab-mesa-tit"},esAnio?"Año "+sel:gabMesLargo(sel)),
-      resumen?el("p",{class:"gab-mesa-nota"},resumen):null,
-      el("div",{class:"gab-tapis-imp"},
-        el("span",{class:"gab-tapis-imp-lbl"},esAnio?"Cambios del año":"Cambios del mes"),
-        cambios.length?el("ul",{class:"gab-hub-cambios"},...cambios.map(x=>el("li",{},x.txt," ",gabConfBadge(x.conf))))
-          :el("p",{},"Sin relevos en los consejos.")
-      )
-    )
+  const resumenEl=el("div",{class:"gab-hub-resumen"},
+    el("strong",{class:"gab-hub-resumen-tit"},esAnio?"Año "+sel:gabMesLargo(sel)),
+    resumen?el("p",{class:"gab-silla-desc"},resumen):null,
+    el("span",{class:"gab-hub-fila-lbl"},esAnio?"Cambios del año":"Cambios del mes"),
+    cambios.length?el("ul",{class:"gab-hub-cambios"},...cambios.map(x=>el("li",{},x.txt," ",gabConfBadge(x.conf))))
+      :el("p",{class:"gab-silla-desc"},"Sin relevos en los consejos ni en las secretarías.")
   );
+  const col=(lbl,sub,ids)=>el("div",{class:"gab-hub-col"},
+    el("div",{class:"gab-hub-col-head"},el("span",{class:"label"},lbl),el("span",{class:"note"},sub)),
+    ...sillas(ids));
   blk.append(
     el("div",{class:"gab-mesa-wrap gab-mesa-secs","data-piso":"marqueterie-dore","aria-label":"Los consejos del Rey "+cuando},
       el("div",{class:"gab-mesa-head"},
         el("span",{class:"label"},"Los consejos del Rey "+cuando),
-        el("span",{class:"note"},"Pulsa un consejo para ir a su mesa, o un retrato para ver el perfil")
+        el("span",{class:"note"},"Pulsa un consejo o una secretaría para ir a su mesa, o un retrato para ver el perfil")
       ),
       gabHubBarEl(sec,sel,elegir),
-      el("div",{class:"gab-secs-stage gab-hub-stage"},
-        cabN,
-        el("div",{class:"gab-secs-col-izq"},...sillas(orden.izq||[])),
-        tapis,
-        el("div",{class:"gab-secs-col-der"},...sillas(orden.der||[])),
-        el("div",{class:"gab-mesa-base"},...sillas([...(orden.base||[]),...resto]))
+      el("div",{class:"gab-hub-org"},
+        col("Consejos","Órganos colegiados",[...(orden.izq||[]),...resto]),
+        el("div",{class:"gab-hub-centro"},cabN,resumenEl),
+        col("Secretarías","Despacho a solas con el "+(cab.persona&&cab.persona.id==="p01"?"Rey":"Regente"),orden.der||[])
       )
     )
   );
