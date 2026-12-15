@@ -769,10 +769,10 @@ function gabTemaRefItem(sec,x,ym=null){
 function gabTapisItemBtn(sec,tipo,c,alPulsar=null){
   /* alPulsar: la mesa de Regencia reorganiza sus sillas por partidos en vez de abrir la ficha. */
   if(alPulsar)return el("button",{type:"button",class:"gab-tab-item "+tipo+" gab-tab-fac"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),
-    title:"Ver la mesa por partidos",onclick:alPulsar},
+    title:"Abre la ficha y los partidos del asunto",onclick:alPulsar},
     gabConflictoFecha(c)||c.fecha?el("span",{class:"gab-tab-item-fecha"},tipo==="conflicto"?gabConflictoFecha(c):c.fecha):null,
     el("span",{class:"gab-tab-item-tit"},el("strong",{},tipo==="conflicto"?gabConflictoTitulo(c):c.tema),
-      el("span",{class:"gab-tab-item-dec gab-tab-fac-hint"},"⚑ Ver los partidos en la mesa")),
+      el("span",{class:"gab-tab-item-dec gab-tab-fac-hint"},"⚑ Ficha y partidos del asunto")),
     gabConfEtq(c.conf));
   if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
     gabTabBannerEl(c),
@@ -1564,6 +1564,8 @@ function gabMesaRegenciaEl(sec){
     if(gabFacMesa[sec.id]?.id===k)delete gabFacMesa[sec.id];
     else gabFacMesa[sec.id]={id:k,sel,r};
     repintar();
+    /* El tema abre también su ficha en la barra lateral, como cualquier otro tema. */
+    if(gabFacMesa[sec.id]?.id===k)openFichaTableroItem(r.sec||sec,r.tipo,r.item);
   };
   const facActivo=facSel&&facSel.sel===sel?facSel.r:null;
   const lbl=esMes?gabMesLargo(sel):esAnio?sel:null;
