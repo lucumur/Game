@@ -6122,7 +6122,14 @@
             "persona": "Guillaume Dubois",
             "papel": "El que trae los asuntos",
             "detalle": "Lleva Exteriores y prepara cada expediente antes de que llegue a la mesa. Cardenal desde 1721, se sienta por encima de duques y mariscales.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "tramos": [
+              {
+                "desde": "1722-08-22",
+                "papel": "Primer ministro",
+                "detalle": "Primer ministro desde el 22 de agosto de 1722; lleva el gobierno y el consejo en nombre del Regente."
+              }
+            ]
           },
           {
             "asiento_id": "cr-rohan",
@@ -6157,7 +6164,14 @@
             "persona": "Mariscal de Villeroy",
             "papel": "El gobernador vigilante",
             "detalle": "Gobernador del Rey por testamento de Luis XIV. Desconfía del Regente y desprecia a Dubois, y no lo oculta.",
-            "conf": "establecido"
+            "conf": "establecido",
+            "tramos": [
+              {
+                "desde": "1722-08-13",
+                "papel": "Desterrado",
+                "detalle": "Arrestado en Versalles el 13 de agosto de 1722 y enviado a Lyon."
+              }
+            ]
           },
           {
             "asiento_id": "cr-lavrilliere",
@@ -6185,7 +6199,19 @@
             "persona": "Duque de Noailles",
             "papel": "Ausente y desterrado",
             "detalle": "Se retiró el 22 de febrero de 1722 y fue desterrado a sus tierras en mayo.",
-            "conf": "probable"
+            "conf": "probable",
+            "tramos": [
+              {
+                "desde": "1722-02-22",
+                "papel": "Ausente por la precedencia",
+                "detalle": "Se retiró el 22 de febrero de 1722 para no sentarse por debajo de los cardenales."
+              },
+              {
+                "desde": "1722-05-01",
+                "papel": "Ausente y desterrado",
+                "detalle": "Se retiró el 22 de febrero de 1722 y fue desterrado a sus tierras en mayo."
+              }
+            ]
           }
         ],
         "vinculos": [
@@ -16009,7 +16035,8 @@
                 "texto": "Regente con poder pleno",
                 "tono": "verde"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Preside el Conseil de Régence en nombre del Rey menor y retiene la decisión real frente a las facciones."
             },
             {
               "desde": "1723-02-16",
@@ -16022,7 +16049,8 @@
                 "texto": "Fin de la Regencia",
                 "tono": "azul"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "La mayoría del Rey pone fin a la Regencia; el duque de Orleans deja de presidir el consejo."
             }
           ],
           "cr-conde": [
@@ -16051,7 +16079,8 @@
                 "texto": "Jefe · Superint. de la educación",
                 "tono": "verde"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Jefe del Consejo de Regencia y, desde la caída del duque de Maine (1718), superintendente de la educación del Rey; príncipe de la sangre de la rama Condé y rival de los Orleans."
             }
           ],
           "cr-dubois": [
@@ -16097,7 +16126,8 @@
                 "texto": "Cardenal, aún sin asiento",
                 "tono": "azul"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Cardenal desde julio de 1721 y secretario de Exteriores; reclama entrar en el consejo con la precedencia de la púrpura sobre duques y mariscales."
             },
             {
               "desde": "1722-02-01",
@@ -16110,7 +16140,8 @@
                 "texto": "Entra con precedencia",
                 "tono": "verde"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Entra en el consejo con la precedencia de cardenal; duques y mariscales se niegan a sentarse detrás de él."
             },
             {
               "desde": "1722-08-22",
@@ -16123,7 +16154,8 @@
                 "texto": "Primer ministro",
                 "tono": "verde"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Primer ministro desde el 22 de agosto de 1722; dirige el gobierno en nombre del Regente."
             }
           ],
           "cr-rohan": [
@@ -16153,7 +16185,8 @@
                 "texto": "Entra con Dubois",
                 "tono": "verde"
               },
-              "conf": "probable"
+              "conf": "probable",
+              "resumen": "Cardenal y Gran Limosnero de Francia; su entrada junto a Dubois en febrero de 1722 da a los cardenales la precedencia y provoca la retirada de varios consejeros."
             }
           ],
           "cr-saintsimon": [
@@ -16168,7 +16201,8 @@
                 "texto": "Consejero desde 1715",
                 "tono": "verde"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Par de Francia, defensor de la alta aristocracia frente a los legitimados y a la toga; amigo de juventud del Regente."
             },
             {
               "desde": "1721-10-23",
@@ -16197,7 +16231,8 @@
                 "texto": "De vuelta de Madrid",
                 "tono": "verde"
               },
-              "conf": "dudoso"
+              "conf": "dudoso",
+              "resumen": "Par de Francia, defensor de la alta aristocracia; de vuelta de su embajada extraordinaria en Madrid."
             }
           ],
           "cr-saintaignan": [
@@ -16228,7 +16263,8 @@
                 "tono": "verde"
               },
               "conf": "dudoso",
-              "nota": "Fecha de entrada en el consejo sin verificar; se da desde su salida de Madrid al romperse con España."
+              "nota": "Fecha de entrada en el consejo sin verificar; se da desde su salida de Madrid al romperse con España.",
+              "resumen": "Duque y par leal al equilibrio de corte; interviene en cuestiones protocolarias y diplomáticas."
             }
           ],
           "cr-huxelles": [
@@ -16244,7 +16280,8 @@
                 "tono": "azul"
               },
               "conf": "probable",
-              "nota": "Nombrado en el testamento (Lavisse); la base lo da consejero 1718–1723."
+              "nota": "Nombrado en el testamento (Lavisse); la base lo da consejero 1718–1723.",
+              "resumen": "Mariscal; preside el Consejo de Asuntos Extranjeros de la polisinodia."
             },
             {
               "desde": "1718-09-24",
@@ -16257,7 +16294,8 @@
                 "texto": "Consejero",
                 "tono": "verde"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Veterano militar y antiguo presidente del Consejo de Exteriores durante la Polisinodia."
             }
           ],
           "cr-torcy": [
@@ -16286,7 +16324,8 @@
                 "texto": "Sin las Postas desde 1721",
                 "tono": "azul"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Antiguo secretario de Exteriores de Luis XIV; conserva rango de ministro aunque apartado del poder efectivo por Dubois."
             }
           ],
           "cr-villars": [
@@ -16301,7 +16340,8 @@
                 "texto": "Preside el consejo de Guerra",
                 "tono": "azul"
               },
-              "conf": "probable"
+              "conf": "probable",
+              "resumen": "Mariscal vencedor de Denain; preside el Consejo de Guerra de la polisinodia."
             },
             {
               "desde": "1718-09-24",
@@ -16314,7 +16354,8 @@
                 "texto": "Consejero",
                 "tono": "verde"
               },
-              "conf": "probable"
+              "conf": "probable",
+              "resumen": "Mariscal vencedor de Denain; consejero de Regencia tras la supresión de los consejos de la polisinodia."
             },
             {
               "desde": "1722-02-22",
@@ -16327,7 +16368,8 @@
                 "texto": "Se retira el 22 feb.",
                 "tono": "rojo"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Mariscal vencedor de Denain; apartado de las deliberaciones desde febrero de 1722 por rechazar la precedencia de Dubois."
             }
           ],
           "cr-tallard": [
@@ -16358,7 +16400,8 @@
                 "tono": "verde"
               },
               "conf": "probable",
-              "nota": "La base lo da miembro desde 1717; mes sin verificar."
+              "nota": "La base lo da miembro desde 1717; mes sin verificar.",
+              "resumen": "Mariscal y antiguo embajador en Londres; entra en el Consejo de Regencia."
             },
             {
               "desde": "1722-02-22",
@@ -16371,7 +16414,8 @@
                 "texto": "Se retira por la precedencia",
                 "tono": "rojo"
               },
-              "conf": "probable"
+              "conf": "probable",
+              "resumen": "Mariscal y antiguo embajador; se retira junto a los pares y mariscales por el conflicto de precedencia de 1722."
             }
           ],
           "cr-noailles": [
@@ -16401,7 +16445,8 @@
                 "texto": "Consejero",
                 "tono": "verde"
               },
-              "conf": "probable"
+              "conf": "probable",
+              "resumen": "Deja la presidencia de Finanzas cuando d'Argenson toma los sellos y las finanzas, y pasa al Consejo de Regencia; enemigo declarado de Law."
             },
             {
               "desde": "1722-02-22",
@@ -16414,7 +16459,8 @@
                 "texto": "Se retira el 22 feb.",
                 "tono": "rojo"
               },
-              "conf": "probable"
+              "conf": "probable",
+              "resumen": "Se retira del consejo el 22 de febrero de 1722 con duques y mariscales, por la precedencia de los cardenales."
             },
             {
               "desde": "1722-05-01",
@@ -16427,7 +16473,8 @@
                 "texto": "Desterrado a sus tierras",
                 "tono": "rojo"
               },
-              "conf": "probable"
+              "conf": "probable",
+              "resumen": "Antiguo jefe del Consejo de Finanzas; apartado en febrero y desterrado en mayo de 1722 por su oposición abierta a Dubois."
             }
           ],
           "cr-villeroy": [
@@ -16456,7 +16503,8 @@
                 "texto": "Desterrado a Lyon",
                 "tono": "rojo"
               },
-              "conf": "confirmado"
+              "conf": "confirmado",
+              "resumen": "Gobernador del Rey niño y consejero de Regencia; arrestado en Versalles en agosto de 1722 y desterrado a Lyon tras enfrentarse al Regente."
             }
           ],
           "cr-lavrilliere": [
