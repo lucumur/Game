@@ -1,108 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
-  <defs>
-    <radialGradient id="scdp-wax" cx="38%" cy="32%" r="68%">
-      <stop offset="0%" stop-color="#B32E36" />
-      <stop offset="55%" stop-color="#8B1E24" />
-      <stop offset="100%" stop-color="#520E12" />
-    </radialGradient>
-    <linearGradient id="scdp-field" x1="20%" y1="15%" x2="85%" y2="88%">
-      <stop offset="0%" stop-color="#5E1116" />
-      <stop offset="100%" stop-color="#661318" />
-    </linearGradient>
-    <linearGradient id="scdp-fig" x1="25%" y1="15%" x2="80%" y2="88%">
-      <stop offset="0%" stop-color="#F7D78B" />
-      <stop offset="52%" stop-color="#E6B85C" />
-      <stop offset="100%" stop-color="#9C7221" />
-    </linearGradient>
-    <filter id="scdp-drop" x="-12%" y="-12%" width="124%" height="128%">
-      <feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#0A0807" flood-opacity="0.34" />
-    </filter>
-    <filter id="scdp-relief" x="-10%" y="-10%" width="120%" height="124%">
-      <feDropShadow dx="0.8" dy="1.3" stdDeviation="0.85" flood-color="#090706" flood-opacity="0.52" />
-    </filter>
-  </defs>
-  <g filter="url(#scdp-drop)">
-    <path d="M60 4.5
-             C73 4.2, 85 8.8, 94.5 16.5
-             C104.2 24.5, 111.5 35.8, 114.2 48.5
-             C116.8 60.8, 114.5 74.2, 108.2 85.5
-             C101.8 97.2, 91.2 106.5, 78.8 111.2
-             C66.2 115.8, 52.2 115.8, 39.8 111.2
-             C27.2 106.5, 16.8 97.2, 10.5 85.2
-             C4.2 73.5, 2.8 59.5, 5.8 46.8
-             C8.8 34.2, 16.2 22.8, 26.5 15.2
-             C36.2 8.2, 47.8 4.8, 60 4.5 Z"
-          fill="url(#scdp-wax)" />
-    <path d="M60 7.2
-             C72.2 7, 83.8 11.2, 92.8 18.6
-             C102 26.2, 108.8 37, 111.4 49
-             C113.8 60.6, 111.6 73.2, 105.6 84
-             C99.5 95, 89.4 103.8, 77.6 108.2
-             C65.6 112.6, 52.4 112.6, 40.6 108.2
-             C28.8 103.8, 18.8 95, 12.8 83.6
-             C6.8 72.5, 5.5 59.2, 8.4 47.2
-             C11.2 35.2, 18.2 24.4, 28 17.2
-             C37.2 10.6, 48.2 7.4, 60 7.2 Z"
-          stroke="#B32E36" stroke-width="1.35" stroke-opacity="0.78" />
-    <circle cx="60" cy="60" r="44.5" fill="#3B090C" />
-    <circle cx="60" cy="60" r="42.8" fill="url(#scdp-field)" stroke="#B32E36" stroke-width="0.9" stroke-opacity="0.6" />
-    <circle cx="60" cy="60" r="39.2" stroke="url(#scdp-fig)" stroke-width="1.75" stroke-dasharray="1.35 2.75" stroke-linecap="round" />
-    <circle cx="60" cy="60" r="36.4" stroke="url(#scdp-fig)" stroke-width="0.65" stroke-opacity="0.72" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
 
-  <g filter="url(#scdp-relief)" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Cornetín de posta real (correo oficial a provincias) en la parte superior -->
+  <!-- Masa orgánica irregular de lacre carmesí -->
+  <path d="M60 4 C72 3.5, 84 8, 93.5 15.5 C103 23, 111.5 33.5, 114.5 46 C117.5 58.5, 115.5 72.5, 109.5 84 C103.5 95.5, 93.5 105.5, 81 111 C68.5 116.5, 53.5 117, 40.5 112 C27.5 107, 16.5 97.5, 10.5 85.5 C4.5 73.5, 3.5 59, 6.5 46 C9.5 33, 17 21.5, 27 14 C37 6.5, 48 4.5, 60 4 Z"
+        fill="#8B1E24" stroke="#5E1116" stroke-width="1.6" />
+  <!-- Reborde exterior de cera presionada -->
+  <circle cx="60" cy="60" r="47.5" fill="none" stroke="#B52F37" stroke-width="1.2" opacity="0.85" />
+  <!-- Campo circular hundido de la matriz -->
+  <circle cx="60" cy="60" r="45.8" fill="#681419" stroke="#5E1116" stroke-width="1.4" />
+  <!-- Cordoncillo / Grènetis punteado interior -->
+  <g><circle cx="103.20" cy="60.00" r="0.95" fill="#B52F37" /><circle cx="102.54" cy="67.50" r="0.95" fill="#B52F37" /><circle cx="100.59" cy="74.78" r="0.95" fill="#B52F37" /><circle cx="97.41" cy="81.60" r="0.95" fill="#B52F37" /><circle cx="93.09" cy="87.77" r="0.95" fill="#B52F37" /><circle cx="87.77" cy="93.09" r="0.95" fill="#B52F37" /><circle cx="81.60" cy="97.41" r="0.95" fill="#B52F37" /><circle cx="74.78" cy="100.59" r="0.95" fill="#B52F37" /><circle cx="67.50" cy="102.54" r="0.95" fill="#B52F37" /><circle cx="60.00" cy="103.20" r="0.95" fill="#B52F37" /><circle cx="52.50" cy="102.54" r="0.95" fill="#B52F37" /><circle cx="45.22" cy="100.59" r="0.95" fill="#B52F37" /><circle cx="38.40" cy="97.41" r="0.95" fill="#B52F37" /><circle cx="32.23" cy="93.09" r="0.95" fill="#B52F37" /><circle cx="26.91" cy="87.77" r="0.95" fill="#B52F37" /><circle cx="22.59" cy="81.60" r="0.95" fill="#B52F37" /><circle cx="19.41" cy="74.78" r="0.95" fill="#B52F37" /><circle cx="17.46" cy="67.50" r="0.95" fill="#B52F37" /><circle cx="16.80" cy="60.00" r="0.95" fill="#B52F37" /><circle cx="17.46" cy="52.50" r="0.95" fill="#B52F37" /><circle cx="19.41" cy="45.22" r="0.95" fill="#B52F37" /><circle cx="22.59" cy="38.40" r="0.95" fill="#B52F37" /><circle cx="26.91" cy="32.23" r="0.95" fill="#B52F37" /><circle cx="32.23" cy="26.91" r="0.95" fill="#B52F37" /><circle cx="38.40" cy="22.59" r="0.95" fill="#B52F37" /><circle cx="45.22" cy="19.41" r="0.95" fill="#B52F37" /><circle cx="52.50" cy="17.46" r="0.95" fill="#B52F37" /><circle cx="60.00" cy="16.80" r="0.95" fill="#B52F37" /><circle cx="67.50" cy="17.46" r="0.95" fill="#B52F37" /><circle cx="74.78" cy="19.41" r="0.95" fill="#B52F37" /><circle cx="81.60" cy="22.59" r="0.95" fill="#B52F37" /><circle cx="87.77" cy="26.91" r="0.95" fill="#B52F37" /><circle cx="93.09" cy="32.23" r="0.95" fill="#B52F37" /><circle cx="97.41" cy="38.40" r="0.95" fill="#B52F37" /><circle cx="100.59" cy="45.22" r="0.95" fill="#B52F37" /><circle cx="102.54" cy="52.50" r="0.95" fill="#B52F37" /></g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cornetín de posta real superior -->
     <g transform="translate(60, 34)">
-      <!-- Cordón de suspensión superior -->
-      <path d="M-8 -5 Q0 -11 8 -5" stroke="url(#scdp-fig)" stroke-width="1.25" />
-      <!-- Espira del cornetín -->
-      <circle cx="0" cy="0" r="5.5" stroke="#735112" stroke-width="2.9" />
-      <circle cx="0" cy="0" r="5.5" stroke="url(#scdp-fig)" stroke-width="1.8" />
-      <!-- Boquilla izquierda -->
-      <path d="M-12.5 2.5 L-5.5 1.5" stroke="url(#scdp-fig)" stroke-width="2.0" />
-      <line x1="-13" y1="0.8" x2="-12" y2="4.2" stroke="url(#scdp-fig)" stroke-width="1.6" />
-      <!-- Pabellón acampanado derecho -->
-      <path d="M5 1.2 L13.5 -1.5 L14.5 4.8 L5 2.5 Z"
-            fill="url(#scdp-fig)" stroke="#735112" stroke-width="0.65" />
+      <path d="M-8 -5 Q0 -11 8 -5" fill="none" stroke="#F8DC94" stroke-width="1.3" />
+      <circle cx="0" cy="0" r="5.5" fill="none" stroke="#7A5412" stroke-width="3" />
+      <circle cx="0" cy="0" r="5.5" fill="none" stroke="#F8DC94" stroke-width="1.8" />
+      <line x1="-12.5" y1="2.5" x2="-5.5" y2="1.5" stroke="#F8DC94" stroke-width="2" />
+      <path d="M5 1.2 L13.5 -1.5 L14.5 4.8 L5 2.5 Z" fill="#F8DC94" stroke="#7A5412" stroke-width="0.7" />
     </g>
 
-    <!-- Rollo de despacho real 1 (inclinación -38°) -->
+    <!-- Rollos de despachos cruzados en aspa -->
     <g transform="translate(60, 56) rotate(-38)">
-      <rect x="-23" y="-4.4" width="46" height="8.8" rx="2.5"
-            fill="url(#scdp-fig)" stroke="#735112" stroke-width="0.6" />
-      <ellipse cx="-21.5" cy="0" rx="2" ry="4.4" fill="url(#scdp-fig)" stroke="#805A14" stroke-width="0.75" />
-      <ellipse cx="21.5" cy="0" rx="2" ry="4.4" fill="url(#scdp-fig)" stroke="#805A14" stroke-width="0.75" />
-      <!-- Cinta de atadura -->
-      <rect x="-2" y="-4.6" width="4" height="9.2" fill="url(#scdp-fig)" stroke="#805A14" stroke-width="0.8" />
+      <rect x="-23" y="-4.4" width="46" height="8.8" rx="2.5" fill="#E6B85C" stroke="#7A5412" stroke-width="0.85" />
+      <rect x="-2" y="-4.6" width="4" height="9.2" fill="#F8DC94" stroke="#7A5412" stroke-width="0.8" />
     </g>
-
-    <!-- Rollo de despacho real 2 (inclinación +38°) -->
     <g transform="translate(60, 56) rotate(38)">
-      <rect x="-23" y="-4.4" width="46" height="8.8" rx="2.5"
-            fill="url(#scdp-fig)" stroke="#735112" stroke-width="0.6" />
-      <ellipse cx="-21.5" cy="0" rx="2" ry="4.4" fill="url(#scdp-fig)" stroke="#805A14" stroke-width="0.75" />
-      <ellipse cx="21.5" cy="0" rx="2" ry="4.4" fill="url(#scdp-fig)" stroke="#805A14" stroke-width="0.75" />
-      <!-- Cinta y sello en el cruce -->
-      <rect x="-2" y="-4.6" width="4" height="9.2" fill="url(#scdp-fig)" stroke="#805A14" stroke-width="0.8" />
-      <circle cx="0" cy="0" r="3.4" fill="url(#scdp-fig)" stroke="#735112" stroke-width="0.75" />
+      <rect x="-23" y="-4.4" width="46" height="8.8" rx="2.5" fill="#F8DC94" stroke="#7A5412" stroke-width="0.85" />
+      <rect x="-2" y="-4.6" width="4" height="9.2" fill="#E6B85C" stroke="#7A5412" stroke-width="0.8" />
+      <circle cx="0" cy="0" r="3.4" fill="#F8DC94" stroke="#7A5412" stroke-width="0.8" />
     </g>
 
-    <!-- Mojón / hito territorial real (Borne provinciale) en la base -->
+    <!-- Mojón territorial con flor de lis en la base -->
     <g transform="translate(60, 77)">
-      <!-- Plinto de piedra -->
-      <rect x="-14" y="6.5" width="28" height="3.8" rx="1"
-            fill="url(#scdp-fig)" stroke="#735112" stroke-width="0.6" />
-      <!-- Cuerpo del mojón redondeado en la cima -->
-      <path d="M-10.5 6.5 L-9.5 -7.5 C-9.5 -13, 9.5 -13, 9.5 -7.5 L10.5 6.5 Z"
-            fill="url(#scdp-fig)" stroke="#735112" stroke-width="0.6" />
-      <!-- Flor de lis grabada sobre el mojón territorial -->
-      <path d="M0 -8.5 C-1.4 -5.5, -1.4 -2.5, 0 -0.2 C1.4 -2.5, 1.4 -5.5, 0 -8.5 Z"
-            fill="#805A14" />
-      <path d="M-0.4 -0.8 C-2.4 -3, -4.8 -3, -5 -0.8 C-5.2 0.8, -3.2 1.4, -1.8 0.5 Z"
-            fill="#805A14" />
-      <path d="M0.4 -0.8 C2.4 -3, 4.8 -3, 5 -0.8 C5.2 0.8, 3.2 1.4, 1.8 0.5 Z"
-            fill="#805A14" />
-      <rect x="-3.2" y="0.2" width="6.4" height="1.3" rx="0.5" fill="#805A14" />
+      <rect x="-14" y="6.5" width="28" height="3.8" rx="1" fill="#E6B85C" stroke="#7A5412" stroke-width="0.85" />
+      <path d="M-10.5 6.5 L-9.5 -7.5 C-9.5 -13, 9.5 -13, 9.5 -7.5 L10.5 6.5 Z" fill="#F8DC94" stroke="#7A5412" stroke-width="0.85" />
+      <path d="M0 -8.5 C-1.4 -5.5, -1.4 -2.5, 0 -0.2 C1.4 -2.5, 1.4 -5.5, 0 -8.5 Z" fill="#7A5412" />
+      <path d="M-0.4 -0.8 C-2.4 -3, -4.8 -3, -5 -0.8 C-5.2 0.8, -3.2 1.4, -1.8 0.5 Z" fill="#7A5412" />
+      <path d="M0.4 -0.8 C2.4 -3, 4.8 -3, 5 -0.8 C5.2 0.8, 3.2 1.4, 1.8 0.5 Z" fill="#7A5412" />
+      <rect x="-3.2" y="0.2" width="6.4" height="1.3" rx="0.5" fill="#7A5412" />
     </g>
   </g>
 </svg>

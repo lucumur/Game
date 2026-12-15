@@ -1,104 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
-  <defs>
-    <radialGradient id="scrc-wax" cx="38%" cy="32%" r="68%">
-      <stop offset="0%" stop-color="#B32E36" />
-      <stop offset="55%" stop-color="#8B1E24" />
-      <stop offset="100%" stop-color="#520E12" />
-    </radialGradient>
-    <linearGradient id="scrc-field" x1="20%" y1="15%" x2="85%" y2="88%">
-      <stop offset="0%" stop-color="#5E1116" />
-      <stop offset="100%" stop-color="#661318" />
-    </linearGradient>
-    <linearGradient id="scrc-fig" x1="25%" y1="15%" x2="80%" y2="88%">
-      <stop offset="0%" stop-color="#F7D78B" />
-      <stop offset="52%" stop-color="#E6B85C" />
-      <stop offset="100%" stop-color="#9C7221" />
-    </linearGradient>
-    <filter id="scrc-drop" x="-12%" y="-12%" width="124%" height="128%">
-      <feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#0A0807" flood-opacity="0.34" />
-    </filter>
-    <filter id="scrc-relief" x="-10%" y="-10%" width="120%" height="124%">
-      <feDropShadow dx="0.8" dy="1.3" stdDeviation="0.85" flood-color="#090706" flood-opacity="0.52" />
-    </filter>
-  </defs>
-  <g filter="url(#scrc-drop)">
-    <path d="M60 4.5
-             C73 4.2, 85 8.8, 94.5 16.5
-             C104.2 24.5, 111.5 35.8, 114.2 48.5
-             C116.8 60.8, 114.5 74.2, 108.2 85.5
-             C101.8 97.2, 91.2 106.5, 78.8 111.2
-             C66.2 115.8, 52.2 115.8, 39.8 111.2
-             C27.2 106.5, 16.8 97.2, 10.5 85.2
-             C4.2 73.5, 2.8 59.5, 5.8 46.8
-             C8.8 34.2, 16.2 22.8, 26.5 15.2
-             C36.2 8.2, 47.8 4.8, 60 4.5 Z"
-          fill="url(#scrc-wax)" />
-    <path d="M60 7.2
-             C72.2 7, 83.8 11.2, 92.8 18.6
-             C102 26.2, 108.8 37, 111.4 49
-             C113.8 60.6, 111.6 73.2, 105.6 84
-             C99.5 95, 89.4 103.8, 77.6 108.2
-             C65.6 112.6, 52.4 112.6, 40.6 108.2
-             C28.8 103.8, 18.8 95, 12.8 83.6
-             C6.8 72.5, 5.5 59.2, 8.4 47.2
-             C11.2 35.2, 18.2 24.4, 28 17.2
-             C37.2 10.6, 48.2 7.4, 60 7.2 Z"
-          stroke="#B32E36" stroke-width="1.35" stroke-opacity="0.78" />
-    <circle cx="60" cy="60" r="44.5" fill="#3B090C" />
-    <circle cx="60" cy="60" r="42.8" fill="url(#scrc-field)" stroke="#B32E36" stroke-width="0.9" stroke-opacity="0.6" />
-    <circle cx="60" cy="60" r="39.2" stroke="url(#scrc-fig)" stroke-width="1.75" stroke-dasharray="1.35 2.75" stroke-linecap="round" />
-    <circle cx="60" cy="60" r="36.4" stroke="url(#scrc-fig)" stroke-width="0.65" stroke-opacity="0.72" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
 
-  <g filter="url(#scrc-relief)" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Gallardete con flor de lis en el tope del palo mayor -->
+  <!-- Masa orgánica irregular de lacre carmesí -->
+  <path d="M60 4 C72 3.5, 84 8, 93.5 15.5 C103 23, 111.5 33.5, 114.5 46 C117.5 58.5, 115.5 72.5, 109.5 84 C103.5 95.5, 93.5 105.5, 81 111 C68.5 116.5, 53.5 117, 40.5 112 C27.5 107, 16.5 97.5, 10.5 85.5 C4.5 73.5, 3.5 59, 6.5 46 C9.5 33, 17 21.5, 27 14 C37 6.5, 48 4.5, 60 4 Z"
+        fill="#8B1E24" stroke="#5E1116" stroke-width="1.6" />
+  <!-- Reborde exterior de cera presionada -->
+  <circle cx="60" cy="60" r="47.5" fill="none" stroke="#B52F37" stroke-width="1.2" opacity="0.85" />
+  <!-- Campo circular hundido de la matriz -->
+  <circle cx="60" cy="60" r="45.8" fill="#681419" stroke="#5E1116" stroke-width="1.4" />
+  <!-- Cordoncillo / Grènetis punteado interior -->
+  <g><circle cx="103.20" cy="60.00" r="0.95" fill="#B52F37" /><circle cx="102.54" cy="67.50" r="0.95" fill="#B52F37" /><circle cx="100.59" cy="74.78" r="0.95" fill="#B52F37" /><circle cx="97.41" cy="81.60" r="0.95" fill="#B52F37" /><circle cx="93.09" cy="87.77" r="0.95" fill="#B52F37" /><circle cx="87.77" cy="93.09" r="0.95" fill="#B52F37" /><circle cx="81.60" cy="97.41" r="0.95" fill="#B52F37" /><circle cx="74.78" cy="100.59" r="0.95" fill="#B52F37" /><circle cx="67.50" cy="102.54" r="0.95" fill="#B52F37" /><circle cx="60.00" cy="103.20" r="0.95" fill="#B52F37" /><circle cx="52.50" cy="102.54" r="0.95" fill="#B52F37" /><circle cx="45.22" cy="100.59" r="0.95" fill="#B52F37" /><circle cx="38.40" cy="97.41" r="0.95" fill="#B52F37" /><circle cx="32.23" cy="93.09" r="0.95" fill="#B52F37" /><circle cx="26.91" cy="87.77" r="0.95" fill="#B52F37" /><circle cx="22.59" cy="81.60" r="0.95" fill="#B52F37" /><circle cx="19.41" cy="74.78" r="0.95" fill="#B52F37" /><circle cx="17.46" cy="67.50" r="0.95" fill="#B52F37" /><circle cx="16.80" cy="60.00" r="0.95" fill="#B52F37" /><circle cx="17.46" cy="52.50" r="0.95" fill="#B52F37" /><circle cx="19.41" cy="45.22" r="0.95" fill="#B52F37" /><circle cx="22.59" cy="38.40" r="0.95" fill="#B52F37" /><circle cx="26.91" cy="32.23" r="0.95" fill="#B52F37" /><circle cx="32.23" cy="26.91" r="0.95" fill="#B52F37" /><circle cx="38.40" cy="22.59" r="0.95" fill="#B52F37" /><circle cx="45.22" cy="19.41" r="0.95" fill="#B52F37" /><circle cx="52.50" cy="17.46" r="0.95" fill="#B52F37" /><circle cx="60.00" cy="16.80" r="0.95" fill="#B52F37" /><circle cx="67.50" cy="17.46" r="0.95" fill="#B52F37" /><circle cx="74.78" cy="19.41" r="0.95" fill="#B52F37" /><circle cx="81.60" cy="22.59" r="0.95" fill="#B52F37" /><circle cx="87.77" cy="26.91" r="0.95" fill="#B52F37" /><circle cx="93.09" cy="32.23" r="0.95" fill="#B52F37" /><circle cx="97.41" cy="38.40" r="0.95" fill="#B52F37" /><circle cx="100.59" cy="45.22" r="0.95" fill="#B52F37" /><circle cx="102.54" cy="52.50" r="0.95" fill="#B52F37" /></g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Gallardete en el palo mayor -->
     <g transform="translate(60, 29.5)">
-      <path d="M0 -4.5 L0 4.5" stroke="url(#scrc-fig)" stroke-width="1.5" />
-      <path d="M0 -4.2 L12.5 -2.2 L9.5 0 L12.5 2.2 L0 3.2 Z"
-            fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.6" />
-      <!-- Pequeña lis estilizada en el gallardete -->
-      <path d="M4.8 -2.1 L4.8 1.3 M3.4 -0.4 L6.2 -0.4" stroke="#805A14" stroke-width="0.85" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="#F8DC94" stroke-width="1.6" />
+      <path d="M0 -4.2 L13 -2.2 L9.8 0 L13 2.2 L0 3.2 Z" fill="#F8DC94" stroke="#7A5412" stroke-width="0.85" />
     </g>
 
-    <!-- Tres mástiles (Trinquete, Mayor y Mesana) y bauprés -->
-    <rect x="44.2" y="38" width="2.2" height="28.5" rx="0.8" fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.55" />
-    <rect x="58.8" y="33.5" width="2.4" height="33" rx="0.8" fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.55" />
-    <rect x="73.6" y="40" width="2.1" height="26.5" rx="0.8" fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.55" />
-    <!-- Bauprés a proa (izquierda) -->
-    <path d="M35.5 64 L26.5 55.5" stroke="url(#scrc-fig)" stroke-width="1.9" />
+    <!-- Tres mástiles y bauprés -->
+    <rect x="44.2" y="38" width="2.2" height="28.5" rx="0.8" fill="#E6B85C" stroke="#7A5412" stroke-width="0.65" />
+    <rect x="58.8" y="33.5" width="2.4" height="33" rx="0.8" fill="#E6B85C" stroke="#7A5412" stroke-width="0.65" />
+    <rect x="73.6" y="40" width="2.1" height="26.5" rx="0.8" fill="#E6B85C" stroke="#7A5412" stroke-width="0.65" />
+    <line x1="35.5" y1="64" x2="26.5" y2="55.5" stroke="#F8DC94" stroke-width="2" />
 
-    <!-- Vela cuadrada de Trinquete (izquierda) -->
-    <path d="M38.5 43.5 Q45.3 42.5 52 43.5 Q50.2 51.5 52 59.5 Q45.3 58.2 38.5 59.5 Q40.2 51.5 38.5 43.5 Z"
-          fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.6" />
-    <path d="M39.5 51.5 Q45.3 50.6 51 51.5" stroke="#805A14" stroke-width="0.75" />
+    <!-- Velas cuadradas desplegadas -->
+    <path d="M38.5 43.5 Q45.3 42.5 52 43.5 Q50.2 51.5 52 59.5 Q45.3 58.2 38.5 59.5 Q40.2 51.5 38.5 43.5 Z" fill="#F8DC94" stroke="#7A5412" stroke-width="0.85" />
+    <path d="M51.5 38.5 Q60 37.2 68.5 38.5 Q66.5 49 68.5 59.5 Q60 58 51.5 59.5 Q53.5 49 51.5 38.5 Z" fill="#F8DC94" stroke="#7A5412" stroke-width="0.85" />
+    <path d="M68 45 Q74.6 44 81.2 45 Q79.5 52.2 81.2 59.5 Q74.6 58.3 68 59.5 Q69.6 52.2 68 45 Z" fill="#F8DC94" stroke="#7A5412" stroke-width="0.85" />
 
-    <!-- Vela cuadrada Mayor (centro, mayor envergadura) -->
-    <path d="M51.5 38.5 Q60 37.2 68.5 38.5 Q66.5 49 68.5 59.5 Q60 58 51.5 59.5 Q53.5 49 51.5 38.5 Z"
-          fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.6" />
-    <path d="M52.8 49 Q60 47.8 67.2 49" stroke="#805A14" stroke-width="0.8" />
+    <!-- Casco del navío mercante -->
+    <path d="M32 63.5 L42 65 L75 65 L86.5 60.5 L83.5 72.5 C74 75.5, 47 75.5, 37.5 72.5 Z" fill="#E6B85C" stroke="#7A5412" stroke-width="0.85" />
+    <line x1="35.5" y1="68" x2="84.5" y2="66" stroke="#7A5412" stroke-width="0.9" />
+    <circle cx="47" cy="70.6" r="1" fill="#7A5412" />
+    <circle cx="55.5" cy="70.8" r="1" fill="#7A5412" />
+    <circle cx="64" cy="70.8" r="1" fill="#7A5412" />
+    <circle cx="72.5" cy="70.2" r="1" fill="#7A5412" />
 
-    <!-- Vela cuadrada de Mesana (derecha) -->
-    <path d="M68 45 Q74.6 44 81.2 45 Q79.5 52.2 81.2 59.5 Q74.6 58.3 68 59.5 Q69.6 52.2 68 45 Z"
-          fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.6" />
-    <path d="M69 52.2 Q74.6 51.4 80.2 52.2" stroke="#805A14" stroke-width="0.75" />
-
-    <!-- Casco del navío mercante real con alcázar de popa y mascarón -->
-    <path d="M32 63.5 L42 65 L75 65 L86.5 60.5 L83.5 72.5 C74 75.5, 47 75.5, 37.5 72.5 Z"
-          fill="url(#scrc-fig)" stroke="#735112" stroke-width="0.6" />
-    <!-- Línea de cubierta y portas de artillería/bodega -->
-    <path d="M35.5 68 L84.5 66" stroke="#805A14" stroke-width="0.85" />
-    <circle cx="46" cy="70.5" r="0.95" fill="#805A14" />
-    <circle cx="53.5" cy="70.8" r="0.95" fill="#805A14" />
-    <circle cx="61" cy="70.8" r="0.95" fill="#805A14" />
-    <circle cx="68.5" cy="70.5" r="0.95" fill="#805A14" />
-    <circle cx="76" cy="69.8" r="0.95" fill="#805A14" />
-
-    <!-- Tres líneas de oleaje heráldico limpio -->
-    <path d="M31 78.5 Q38.2 75.2 45.5 78.5 T60 78.5 T74.5 78.5 T89 78.5"
-          stroke="url(#scrc-fig)" stroke-width="1.8" />
-    <path d="M35 83.2 Q41.2 80.4 47.5 83.2 T60 83.2 T72.5 83.2 T85 83.2"
-          stroke="url(#scrc-fig)" stroke-width="1.55" />
-    <path d="M40.5 87.6 Q45.3 85.4 50.2 87.6 T60 87.6 T69.8 87.6 T79.5 87.6"
-          stroke="url(#scrc-fig)" stroke-width="1.3" />
+    <!-- Tres líneas de oleaje heráldico -->
+    <path d="M31 78.5 Q38.2 75.2 45.5 78.5 T60 78.5 T74.5 78.5 T89 78.5" fill="none" stroke="#F8DC94" stroke-width="1.9" />
+    <path d="M35 83.2 Q41.2 80.4 47.5 83.2 T60 83.2 T72.5 83.2 T85 83.2" fill="none" stroke="#E6B85C" stroke-width="1.6" />
+    <path d="M40.5 87.6 Q45.3 85.4 50.2 87.6 T60 87.6 T69.8 87.6 T79.5 87.6" fill="none" stroke="#E6B85C" stroke-width="1.35" />
   </g>
 </svg>
