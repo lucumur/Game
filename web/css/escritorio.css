@@ -1494,3 +1494,5 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-tapis-partido.cur{background:rgba(212,175,55,.18);border-color:var(--gilt);box-shadow:0 0 0 1px var(--gilt) inset}
 .gab-tapis-partido strong{color:var(--gilt);font-weight:600}
 .gab-tapis-partido-m{font-size:.68rem;opacity:.8;line-height:1.25}
+.gab-tapis-carta-partido{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(212,175,55,.4)}
+.gab-tapis-carta-partido .gab-exp-carta{background-color:#efe6cf}
