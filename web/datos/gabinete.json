@@ -14811,7 +14811,44 @@
             }
           ]
         },
-        "nota_meses": "Agenda de septiembre de 1715 a febrero de 1723 (construcción del juego a partir de hechos fechados). Los meses con documentado:false no tienen asuntos del consejo fechados: se dejan vacíos, sin rellenar. Las sesiones no están documentadas una a una; un tema en un mes indica que el asunto estaba en juego, no que se votara ese día. Los papeles y vínculos generales (roles, vinculos) describen 1722 y solo se pintan desde roles_desde. Ocupación: fuera=true atenúa la silla (aún sin asiento o lejos del consejo). Pendiente de verificar: entrada de Saint-Aignan y Tallard, si Huxelles y Villars se sentaban ya en 1715 además de presidir sus consejos, regreso de Saint-Simon de Madrid, presencia de Toulouse."
+        "nota_meses": "Agenda de septiembre de 1715 a febrero de 1723 (construcción del juego a partir de hechos fechados). Los meses con documentado:false no tienen asuntos del consejo fechados: se dejan vacíos, sin rellenar. Las sesiones no están documentadas una a una; un tema en un mes indica que el asunto estaba en juego, no que se votara ese día. Los papeles y vínculos generales (roles, vinculos) describen 1722 y solo se pintan desde roles_desde. Ocupación: fuera=true atenúa la silla (aún sin asiento o lejos del consejo). Pendiente de verificar: entrada de Saint-Aignan y Tallard, si Huxelles y Villars se sentaban ya en 1715 además de presidir sus consejos, regreso de Saint-Simon de Madrid, presencia de Toulouse.",
+        "precedencia": [
+          {
+            "desde": "1715-09-02",
+            "orden": [
+              "cr-orleans",
+              "cr-conde",
+              "cr-saintsimon",
+              "cr-saintaignan",
+              "cr-noailles",
+              "cr-villeroy",
+              "cr-villars",
+              "cr-tallard",
+              "cr-huxelles",
+              "cr-torcy",
+              "cr-dubois",
+              "cr-rohan"
+            ]
+          },
+          {
+            "desde": "1722-02-01",
+            "orden": [
+              "cr-orleans",
+              "cr-conde",
+              "cr-dubois",
+              "cr-rohan",
+              "cr-saintsimon",
+              "cr-saintaignan",
+              "cr-noailles",
+              "cr-villeroy",
+              "cr-villars",
+              "cr-tallard",
+              "cr-huxelles",
+              "cr-torcy"
+            ]
+          }
+        ],
+        "nota_precedencia": "Orden de asiento según Saint-Simon, Mémoires t. XIII cap. 8 (1715): sillón del Rey vacío al cabo de la mesa larga; el Regente en la primera plaza a la derecha del sillón, Monsieur le Duc enfrente; luego a derecha e izquierda por rango, duques primero y oficiales de la corona después por antigüedad de dignidad; Pontchartrain y La Vrillière al pie, sin voto. Alternancia uno a uno: lectura probable, no cotejada literalmente. Orden entre pares (Saint-Simon 1635; Saint-Aignan, Noailles y Villeroy, promoción de 1663; Villars 1709; Tallard 1715) sin verificar; Huxelles (mariscal) y Torcy (ministro sin dignidad) al final. Desde feb. 1722 los cardenales Dubois y Rohan pasan por delante de duques y mariscales: causa de la retirada de estos (establecido)."
       }
     },
     {

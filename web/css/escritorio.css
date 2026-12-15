@@ -1419,3 +1419,5 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-fac-bando.neutral .gab-fac-cards{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 
 .gab-mesa-reg>.gab-comp{margin:10px 0 4px}
+.gab-silla-rey{cursor:default;border-left-color:var(--gilt)}
+.gab-rey-trono{display:grid;place-items:center;font-size:1.9rem;width:56px;height:56px;border-radius:50%;border:1px dashed var(--gilt);background:rgba(219,182,94,.08)}
