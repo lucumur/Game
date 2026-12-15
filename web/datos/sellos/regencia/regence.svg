@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M60 4 C74 3.5, 86 8.5, 95.5 17 C105 25.5, 112.5 37, 115 50 C117.5 63, 114.5 76, 108 87 C101.5 98, 90.5 107, 78 111.5 C65.5 116, 51.5 115.5, 39 110.5 C26.5 105.5, 16 96, 10 84 C4 72, 3 58, 6.5 45.5 C10 33, 17.5 22, 28 14.5 C37.5 7.8, 48.5 4.4, 60 4 Z" fill="#1E4D36" stroke="#123021" stroke-width="1.2" />
+                    <path d="M60 7.2 C73 6.8, 84.5 11.4, 93.4 19.3 C102.3 27.2, 109.2 38, 111.5 50.2 C113.8 62.4, 111 74.6, 104.8 85 C98.6 95.4, 88.4 103.8, 76.6 108 C64.8 112.2, 51.8 111.8, 40.2 107.1 C28.6 102.4, 18.8 93.5, 13.2 82.2 C7.6 70.9, 6.6 57.8, 9.8 46.1 C13 34.4, 20 24.1, 29.8 17.1 C38.6 10.8, 49.2 7.6, 60 7.2 Z" fill="none" stroke="#2D6E4E" stroke-width="1.5" />
+                    <circle cx="60" cy="60" r="43.5" fill="#143625" stroke="#2D6E4E" stroke-width="1" />
+                    <circle class="relief-ring" cx="60" cy="60" r="39.5" fill="none" stroke="#E6B85C" stroke-width="1.75" stroke-dasharray="1.4 2.8" stroke-linecap="round" />
+                    <g class="relief-figure" stroke-linecap="round" stroke-linejoin="round">
+                      <rect class="r-fill" x="46" y="34" width="28" height="4.2" rx="1" fill="#E6B85C" stroke="#8F651A" stroke-width="0.7" />
+                      <path class="r-fill" d="M49.5 34 L47.5 29.5 L49.8 31 L51 27.5 L52.2 31 L54.5 29.5 L52.5 34 Z" fill="#E6B85C" stroke="#8F651A" stroke-width="0.6" />
+                      <path class="r-fill" d="M58 34 L55.5 28.5 L58.4 30.4 L60 25.8 L61.6 30.4 L64.5 28.5 L62 34 Z" fill="#F7D78B" stroke="#8F651A" stroke-width="0.65" />
+                      <path class="r-fill" d="M67.5 34 L65.5 29.5 L67.8 31 L69 27.5 L70.2 31 L72.5 29.5 L70.5 34 Z" fill="#E6B85C" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-detail" cx="53" cy="36.1" r="0.9" fill="#8F651A" />
+                      <circle class="r-detail" cx="60" cy="36.1" r="1.1" fill="#8F651A" />
+                      <circle class="r-detail" cx="67" cy="36.1" r="0.9" fill="#8F651A" />
+                      <line class="r-stroke" x1="60" y1="41.5" x2="60" y2="92.5" stroke="#E6B85C" stroke-width="2.5" />
+                      <line class="r-stroke" x1="34.5" y1="67" x2="85.5" y2="67" stroke="#E6B85C" stroke-width="2.5" />
+                      <line class="r-stroke" x1="42" y1="49" x2="78" y2="85" stroke="#E6B85C" stroke-width="2.5" />
+                      <line class="r-stroke" x1="78" y1="49" x2="42" y2="85" stroke="#E6B85C" stroke-width="2.5" />
+                      <circle class="r-light" cx="60" cy="41.2" r="2.1" fill="#F7D78B" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-light" cx="60" cy="92.8" r="2.1" fill="#F7D78B" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-light" cx="34.2" cy="67" r="2.1" fill="#F7D78B" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-light" cx="85.8" cy="67" r="2.1" fill="#F7D78B" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-fill" cx="41.8" cy="48.8" r="1.9" fill="#E6B85C" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-fill" cx="78.2" cy="85.2" r="1.9" fill="#E6B85C" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-fill" cx="78.2" cy="48.8" r="1.9" fill="#E6B85C" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-fill" cx="41.8" cy="85.2" r="1.9" fill="#E6B85C" stroke="#8F651A" stroke-width="0.6" />
+                      <circle class="r-stroke" cx="60" cy="67" r="17.5" fill="none" stroke="#E6B85C" stroke-width="4.2" />
+                      <circle class="r-detail" cx="60" cy="67" r="17.5" fill="none" stroke="#8F651A" stroke-width="0.8" stroke-dasharray="3 3" />
+                      <circle class="r-fill" cx="60" cy="67" r="5.5" fill="#E6B85C" stroke="#8F651A" stroke-width="0.8" />
+                      <circle class="r-detail" cx="60" cy="67" r="2.1" fill="#8F651A" />
+                    </g>
+                  </svg>
