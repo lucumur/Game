@@ -1122,7 +1122,7 @@ function gabConsejosHubEl(sec){
       ),
       el("div",{class:"gab-hub-org"},
         col("Consejos","Órganos colegiados",[...(orden.izq||[]),...resto],"consejo"),
-        col("Secretarías","Despacho a solas con el "+(cab.persona&&cab.persona.id==="p01"?"Rey":"Regente"),orden.der||[],"secretaria")
+        col("Secretarios de Estado","Despacho a solas con el "+(cab.persona&&cab.persona.id==="p01"?"Rey":"Regente"),orden.der||[],"secretaria")
       )
     )
   );
