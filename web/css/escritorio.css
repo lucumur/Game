@@ -1435,3 +1435,21 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
   .gab-fac-tapete .gab-fac-cab-btns,.gab-fac-tapete .gab-fac-leyenda{justify-content:center}
   .gab-fac-pos-base{grid-area:base}
 }
+/* Franja de partidos bajo la gráfica de precedencia */
+.gab-fac-franja{margin:6px 0 12px}
+.gab-fac-franja .gab-fac-bandos{overflow-x:auto;padding-bottom:4px}
+.gab-fac-franja .gab-fac-bando.neutral{grid-column:auto}
+.gab-fac-franja .gab-fac-bando.neutral .gab-fac-cards{grid-template-columns:1fr}
+.gab-fac-vacio{display:grid;gap:4px;place-items:center;text-align:center;min-height:110px;padding:16px;border:1px dashed rgba(219,182,94,.45);border-radius:var(--r);background:rgba(11,21,42,.45)}
+.gab-fac-vacio .note{margin:0;max-width:560px}
+.gab-tab-item.gab-tab-fac.cur{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}
+.gab-fac-franja .gab-fac-bandos{grid-template-columns:repeat(auto-fit,minmax(155px,1fr));overflow:visible;gap:8px}
+.gab-fac-franja .gab-fac-bando{padding:8px 9px}
+.gab-fac-franja .gab-fac-q{font-size:.72rem}
+.gab-fac-franja .gab-fac-card{flex-wrap:wrap;padding:6px 7px;gap:6px}
+.gab-fac-franja .gab-fac-pill{position:static;order:-1;flex:0 0 100%;max-width:100%;justify-content:flex-start}
+.gab-fac-franja .gab-fac-card .gab-av{width:32px;height:32px;max-width:32px;flex:0 0 32px}
+.gab-fac-franja .gab-fac-card-txt{flex:1}
+.gab-fac-franja .gab-fac-card-txt strong{font-size:.76rem}
+.gab-fac-franja .gab-fac-bando.neutral .gab-fac-card-sub{display:none}
+.gab-fac-franja .gab-fac-bando.neutral .gab-fac-card{padding:4px 6px}

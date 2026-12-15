@@ -800,7 +800,11 @@ function gabMesaConsejoTapisEl(sec,ym,mes,opts={}){
   );
   const lista=(lbl,items)=>items.length?el("div",{class:"gab-tapis-sec"},
     el("span",{class:"gab-tapis-imp-lbl"},`${lbl} (${items.length} · pulsa para detalle)`),
-    el("div",{class:"gab-tapis-list"},...items.map(r=>gabTapisItemBtn(r.sec||sec,r.tipo,r.item,(r.fac&&opts.alElegirTema)?()=>opts.alElegirTema(r):null)))):null;
+    el("div",{class:"gab-tapis-list"},...items.map(r=>{
+      const b=gabTapisItemBtn(r.sec||sec,r.tipo,r.item,(r.fac&&opts.alElegirTema)?()=>opts.alElegirTema(r):null);
+      if(r.fac&&opts.temaActivo&&opts.temaActivo===(r.item.id||r.item.tema)){b.classList.add("cur");b.setAttribute("aria-pressed","true");}
+      return b;
+    }))):null;
   /* {ref|id, mesa_facciones:true}: el tema puede reorganizar la mesa por partidos. */
   const conFac=(x,ym)=>{const r=gabTemaRefItem(sec,x,ym);if(r&&x.mesa_facciones&&gabFacBandos(r.item))r.fac=true;return r;};
   const secs=[];
@@ -1573,11 +1577,11 @@ function gabMesaRegenciaEl(sec){
       ),
       gabMesesBarEl(sec,sel,elegir),
       gabRegenciaComposicionEl(f,lbl),
-      facActivo?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo)):
+      facActivo?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo)):gabFacVacioEl(),
       el("div",{class:"gab-reg-stage modo-tablero"},
         cab,
         el("div",{class:"gab-reg-col-izq"},...izq),
-        gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",alElegirTema:elegirTema}),
+        gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null}),
         el("div",{class:"gab-reg-col-der"},...der),
         base
       )
@@ -1654,29 +1658,30 @@ function gabFacStageEl(sec,r,fRef,cerrar){
   const fecha=r.tipo==="conflicto"?gabConflictoFecha(item):item.fecha;
   /* Alrededor de la mesa: el primer bando en la cabecera, los demás alternando izquierda y derecha,
      y los consejeros sin partido al pie; el tema queda en el tapete del centro. */
-  const neutral=neutros.length?paneles.pop():null;
-  const [cabP,...resto]=paneles;
-  const izqP=resto.filter((_,i)=>i%2===0), derP=resto.filter((_,i)=>i%2===1);
-  return el("div",{class:"gab-fac-stage gab-fac-mesa"},
-    cabP?el("div",{class:"gab-fac-pos-cab"},cabP):null,
-    el("div",{class:"gab-fac-pos-izq"},...izqP),
-    el("div",{class:"gab-fac-cab gab-fac-tapete"},
+  /* Franja horizontal bajo la gráfica de precedencia: un bando por columna, «sin partido» al final. */
+  return el("div",{class:"gab-fac-stage gab-fac-franja"},
+    el("div",{class:"gab-fac-cab"},
       el("div",{class:"gab-fac-cab-txt"},
-        el("span",{class:"gab-tapis-imp-lbl"},"La mesa por partidos"+(fecha?" · "+fecha:"")),
+        el("span",{class:"gab-tapis-imp-lbl"},"Partidos en este asunto"+(fecha?" · "+fecha:"")),
         el("strong",{class:"gab-mesa-tit"},titulo),
         x.pregunta?el("p",{class:"gab-tab-tapis-nota"},x.pregunta):null
       ),
       el("div",{class:"gab-fac-cab-btns"},
         el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTableroItem(r.sec||sec,r.tipo,item)},"▸ Abrir expediente"),
-        el("button",{type:"button",class:"btn sm",onclick:cerrar},"← Volver a la mesa")
+        el("button",{type:"button",class:"btn sm",onclick:cerrar},"× Cerrar")
       ),
       el("div",{class:"gab-fac-leyenda"},
         el("span",{"data-lado":"consejo"},"Consejo de Regencia"),
         ...Object.entries(GAB_FAC_LADOS).map(([k,v])=>el("span",{"data-lado":k},v+" (fuera del consejo)")))
     ),
-    el("div",{class:"gab-fac-pos-der"},...derP),
-    neutral?el("div",{class:"gab-fac-pos-base"},neutral):null
+    el("div",{class:"gab-fac-bandos"},...paneles)
   );
+}
+/* Hueco de la franja cuando no hay asunto elegido: espera el clic en un tema marcado con ⚑. */
+function gabFacVacioEl(){
+  return el("div",{class:"gab-fac-stage gab-fac-franja gab-fac-vacio"},
+    el("span",{class:"gab-tapis-imp-lbl"},"Partidos en este asunto"),
+    el("p",{class:"note"},"Pulsa un asunto de la mesa marcado con ⚑ para ver aquí sus partidos: qué quiere y qué teme cada uno, y quién lo forma."));
 }
 
 /* ---------- Consejo de Regencia: ficha de mesa, movimientos de 1722 y precedencia ---------- */
