@@ -1404,9 +1404,10 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-fac-bando.neutral .gab-fac-bando-nom{color:#cbd5e1}
 .gab-fac-q{margin:0;font-size:.78rem;line-height:1.35}
 .gab-fac-cards{display:grid;gap:6px;margin-top:2px}
-.gab-fac-stage [data-lado="consejo"]{--lado-bg:rgba(30,58,138,.6);--lado-bd:#60a5fa;--lado-tx:#dbeafe}
-.gab-fac-stage [data-lado="francia"]{--lado-bg:rgba(133,77,14,.6);--lado-bd:#facc15;--lado-tx:#fef9c3}
-.gab-fac-stage [data-lado="extranjero"]{--lado-bg:rgba(127,29,29,.62);--lado-bd:#f87171;--lado-tx:#fee2e2}
+.gab-fac-stage [data-lado="consejo"]{--lado-bg:rgba(11,21,42,.92);--lado-bd:rgba(96,165,250,.45);--lado-tx:var(--ink)}
+.gab-fac-stage [data-lado="extranjero"]{--lado-bg:rgba(6,78,59,.72);--lado-bd:#10b981;--lado-tx:#d1fae5}
+.gab-fac-stage [data-lado="nobleza"]{--lado-bg:rgba(103,16,32,.75);--lado-bd:#b4304f;--lado-tx:#fde2e7}
+.gab-fac-stage [data-lado="curia"]{--lado-bg:rgba(76,29,111,.75);--lado-bd:#a855f7;--lado-tx:#f3e8ff}
 .gab-fac-card{position:relative;display:flex;align-items:center;gap:9px;padding:8px 10px;padding-top:22px;border-radius:10px;border:1px solid var(--lado-bd);border-left-width:4px;background:var(--lado-bg);color:var(--lado-tx);cursor:pointer;transition:transform .15s,filter .15s}
 .gab-fac-card:hover,.gab-fac-card:focus-visible{transform:translateY(-1px);filter:brightness(1.12)}
 .gab-fac-card .gab-av{width:40px;height:40px;flex:0 0 40px}
@@ -1421,3 +1422,16 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-mesa-reg>.gab-comp{margin:10px 0 4px}
 .gab-silla-rey{cursor:default;border-left-color:var(--gilt)}
 .gab-rey-trono{display:grid;place-items:center;font-size:1.9rem;width:56px;height:56px;border-radius:50%;border:1px dashed var(--gilt);background:rgba(219,182,94,.08)}
+/* Mesa por partidos alrededor del tapete */
+.gab-fac-mesa{grid-template-columns:minmax(0,1fr);gap:12px}
+.gab-fac-pos-izq,.gab-fac-pos-der{display:grid;gap:12px;align-content:start}
+.gab-fac-pos-base .gab-fac-bando.neutral{grid-column:auto}
+@media(min-width:960px){
+  .gab-fac-mesa{grid-template-columns:minmax(250px,1fr) minmax(300px,1.15fr) minmax(250px,1fr);grid-template-areas:"cab cab cab" "izq tapis der" "base base base";gap:14px 16px;align-items:start}
+  .gab-fac-pos-cab{grid-area:cab;justify-self:center;width:100%;max-width:560px}
+  .gab-fac-pos-izq{grid-area:izq}
+  .gab-fac-pos-der{grid-area:der}
+  .gab-fac-tapete{grid-area:tapis;align-self:stretch;grid-template-columns:1fr;align-content:center;text-align:center;border:3px solid rgba(219,182,94,.6);border-radius:999px / 60px;padding:22px 20px;min-height:260px}
+  .gab-fac-tapete .gab-fac-cab-btns,.gab-fac-tapete .gab-fac-leyenda{justify-content:center}
+  .gab-fac-pos-base{grid-area:base}
+}

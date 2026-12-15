@@ -1592,6 +1592,7 @@ function gabMesaRegenciaEl(sec){
    Amarillo: otras facciones francesas. Rojo: extranjeros (bando.extranjero o miembro.extranjero).
    Consejeros que no figuran en ningún bando: grupo «Sin partido en este asunto», atenuado. */
 const gabFacMesa=Object.create(null);
+const GAB_FAC_LADOS={nobleza:"Nobleza",curia:"Curia",extranjero:"Extranjeros"};
 const GAB_FAC_TONOS=["#4ade80","#c084fc","#22d3ee","#fb923c","#f472b6","#a3e635"];
 function gabFacBandos(item){
   if(!item||gabConflictoFuturo(item))return null;
@@ -1626,12 +1627,14 @@ function gabFacStageEl(sec,r,fRef,cerrar){
   const usados=new Set();
   const paneles=bandos.map((b,i)=>{
     const tono=GAB_FAC_TONOS[i%GAB_FAC_TONOS.length];
-    const orden={consejo:0,francia:1,extranjero:2};
+    const orden={consejo:0,nobleza:1,curia:2,extranjero:3};
     const cards=(b.miembros||[]).map(m=>{
       const c=m.id&&enConsejo.get(m.id);
       if(c)usados.add(m.id);
-      const lado=c?"consejo":(b.extranjero||m.extranjero)?"extranjero":"francia";
-      const sub=c?c.sub:(m.papel||(lado==="extranjero"?"Corte extranjera":"Fuera del consejo"));
+      /* Fuera del consejo: estamento del miembro o del bando (extranjero, nobleza, curia); por defecto nobleza. */
+      const est=m.estamento||b.estamento||((m.extranjero||b.extranjero)?"extranjero":"nobleza");
+      const lado=c?"consejo":(GAB_FAC_LADOS[est]?est:"nobleza");
+      const sub=c?c.sub:(m.papel||GAB_FAC_LADOS[lado]);
       return {id:m.id,nombre:m.nombre,lado,sub,bando:b.nombre,tono};
     }).sort((p,q)=>orden[p.lado]-orden[q.lado]);
     return el("div",{class:"gab-fac-bando",style:`--fac:${tono}`},
@@ -1649,8 +1652,15 @@ function gabFacStageEl(sec,r,fRef,cerrar){
   ));
   const titulo=r.tipo==="conflicto"?gabConflictoTitulo(item):item.tema;
   const fecha=r.tipo==="conflicto"?gabConflictoFecha(item):item.fecha;
-  return el("div",{class:"gab-fac-stage"},
-    el("div",{class:"gab-fac-cab"},
+  /* Alrededor de la mesa: el primer bando en la cabecera, los demás alternando izquierda y derecha,
+     y los consejeros sin partido al pie; el tema queda en el tapete del centro. */
+  const neutral=neutros.length?paneles.pop():null;
+  const [cabP,...resto]=paneles;
+  const izqP=resto.filter((_,i)=>i%2===0), derP=resto.filter((_,i)=>i%2===1);
+  return el("div",{class:"gab-fac-stage gab-fac-mesa"},
+    cabP?el("div",{class:"gab-fac-pos-cab"},cabP):null,
+    el("div",{class:"gab-fac-pos-izq"},...izqP),
+    el("div",{class:"gab-fac-cab gab-fac-tapete"},
       el("div",{class:"gab-fac-cab-txt"},
         el("span",{class:"gab-tapis-imp-lbl"},"La mesa por partidos"+(fecha?" · "+fecha:"")),
         el("strong",{class:"gab-mesa-tit"},titulo),
@@ -1662,10 +1672,10 @@ function gabFacStageEl(sec,r,fRef,cerrar){
       ),
       el("div",{class:"gab-fac-leyenda"},
         el("span",{"data-lado":"consejo"},"Consejo de Regencia"),
-        el("span",{"data-lado":"francia"},"Otras facciones francesas"),
-        el("span",{"data-lado":"extranjero"},"Extranjeros"))
+        ...Object.entries(GAB_FAC_LADOS).map(([k,v])=>el("span",{"data-lado":k},v+" (fuera del consejo)")))
     ),
-    el("div",{class:"gab-fac-bandos"},...paneles)
+    el("div",{class:"gab-fac-pos-der"},...derP),
+    neutral?el("div",{class:"gab-fac-pos-base"},neutral):null
   );
 }
 
