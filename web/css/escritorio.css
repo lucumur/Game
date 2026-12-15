@@ -1486,3 +1486,11 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-tapis-eleccion .gab-exp-cons{background:rgba(2,6,23,.35);border-radius:8px;padding:8px 10px}
 .gab-exp-origen{font-size:.8rem;line-height:1.35}
 .gab-exp-apoyos{color:var(--gilt)}
+/* Partidos del asunto en el tapete: cada uno abre su escrito */
+.gab-tapis-carta-nav{display:flex;flex-wrap:wrap;gap:6px}
+.gab-tapis-partidos-lista{display:flex;flex-wrap:wrap;gap:6px}
+.gab-tapis-partido{display:grid;gap:2px;text-align:left;padding:6px 10px;border-radius:8px;border:1px solid rgba(212,175,55,.45);background:rgba(2,6,23,.4);color:inherit;cursor:pointer;font:inherit;font-size:.78rem;max-width:240px}
+.gab-tapis-partido:hover{border-color:var(--gilt)}
+.gab-tapis-partido.cur{background:rgba(212,175,55,.18);border-color:var(--gilt);box-shadow:0 0 0 1px var(--gilt) inset}
+.gab-tapis-partido strong{color:var(--gilt);font-weight:600}
+.gab-tapis-partido-m{font-size:.68rem;opacity:.8;line-height:1.25}

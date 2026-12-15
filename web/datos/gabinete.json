@@ -1849,7 +1849,18 @@
                   "teme": "Que una ruptura reabra la hostilidad de Cellamare y de la guerra de 1719.",
                   "conf": "probable",
                   "apoya": "a",
-                  "fuerza": 5
+                  "fuerza": 5,
+                  "carta": {
+                    "membrete": "Madrid, Buen Retiro, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: escribo desde Madrid, donde el Rey Católico me recibe cada día con más confianza. Aquí nadie duda ya: Mademoiselle de Montpensier será princesa de Asturias, y la Infanta viene a ser reina de Francia. Lo que en 1719 era guerra es hoy parentesco.",
+                      "Suspender ahora sería tirar por la ventana lo único que Cellamare y la guerra no pudieron romper: la paz entre las dos ramas de la casa. Y daría la razón a quienes en París repiten que Vuestra Alteza quiere un Rey sin heredero.",
+                      "Mi consejo es que las órdenes se confirmen tal como están y que el intercambio se haga en el río en la fecha prevista. Que se vea que la casa de Orleans cumple su palabra."
+                    ],
+                    "firma": "El duque de Saint-Simon, embajador extraordinario",
+                    "conf": "licencia"
+                  }
                 },
                 {
                   "nombre": "Madrid",
@@ -1870,7 +1881,18 @@
                   "conf": "probable",
                   "estamento": "extranjero",
                   "apoya": "a",
-                  "fuerza": 3
+                  "fuerza": 3,
+                  "carta": {
+                    "membrete": "Madrid, enero de 1722",
+                    "destinatario": "A mi primo el duque de Orleans",
+                    "parrafos": [
+                      "Primo mío: la Reina y yo hemos visto salir a nuestra hija de Madrid con el corazón partido, pero con la certeza de que va a ser reina de Francia, como lo fue su bisabuela María Teresa.",
+                      "Os pido que nada se cambie. Un aplazamiento, a estas alturas, sería tenido en toda Europa como una burla hecha a mi casa, y no podría consentirlo. Espero también de vuestra amistad que sostengáis en el congreso los derechos de mi hijo Don Carlos sobre Parma y Toscana.",
+                      "Encomiendo a la Infanta a vuestro cuidado. Que se haga el intercambio en la isla de los Faisanes, como está concertado."
+                    ],
+                    "firma": "Yo el Rey",
+                    "conf": "licencia"
+                  }
                 },
                 {
                   "nombre": "El despacho",
@@ -1886,7 +1908,18 @@
                   "teme": "Que Londres lea las bodas como un bloque borbónico.",
                   "conf": "probable",
                   "apoya": "a",
-                  "fuerza": 3
+                  "fuerza": 3,
+                  "carta": {
+                    "membrete": "París, Palais-Royal, despacho de Asuntos Exteriores, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: el tratado de Madrid del año pasado nos ha puesto en paz con España sin romper con Inglaterra. Las bodas son el sello de esa paz y conviene cerrarlas.",
+                      "Pero hay que hacerlo sin ruido. En Londres ya se murmura de un bloque borbónico; muerto Stanhope, no tenemos allí el mismo apoyo. Propongo que el intercambio se haga sin fasto añadido y que yo mismo explique a Schaub que nada cambia en nuestra alianza.",
+                      "Romper o aplazar nos haría perder a España sin ganar nada en Inglaterra. Hagamos el intercambio y tranquilicemos a Londres."
+                    ],
+                    "firma": "El arzobispo de Cambrai, cardenal Dubois",
+                    "conf": "licencia"
+                  }
                 },
                 {
                   "nombre": "La vieja diplomacia",
@@ -1905,7 +1938,18 @@
                   "nota": "Torcy negoció la sucesión española para Luis XIV; Huxelles se negó en 1718 a firmar la Cuádruple Alianza contra España hasta que el Regente se lo exigió (Saint-Simon).",
                   "conf": "probable",
                   "apoya": "a",
-                  "fuerza": 2
+                  "fuerza": 2,
+                  "carta": {
+                    "membrete": "París, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: el difunto Rey puso a su nieto en el trono de España a costa de doce años de guerra. Todo lo que acerque las dos coronas sirve a esa obra, y estas bodas la coronan.",
+                      "Nos permitimos una sola advertencia: que no sean un adorno. Si después del intercambio la política del reino sigue dictándose en Londres, Madrid lo notará pronto y la amistad se agriará.",
+                      "Votamos por que el intercambio se haga como está pactado, y por que se trate a España como a una aliada y no como a una vecina a la que hay que contentar."
+                    ],
+                    "firma": "Torcy · el mariscal d'Huxelles",
+                    "conf": "licencia"
+                  }
                 },
                 {
                   "nombre": "La vieja corte",
@@ -1919,7 +1963,18 @@
                   "teme": "Que una prometida niña deje la sucesión abierta durante diez años.",
                   "conf": "licencia",
                   "apoya": "c",
-                  "fuerza": 2
+                  "fuerza": 2,
+                  "carta": {
+                    "membrete": "Tullerías, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: soy responsable ante Dios y ante la memoria del difunto Rey de la persona de su bisnieto. Mi deber es pensar en la sucesión, y la Infanta tiene tres años.",
+                      "Si se casa con ella, el Rey no tendrá hijos en diez años o más. Durante todo ese tiempo, la corona quedará pendiente de una sola vida. No me parece prudente.",
+                      "Que se case a Mademoiselle de Montpensier, puesto que está en camino, pero que la boda del Rey quede en suspenso hasta que pueda elegirse una princesa en edad de darle herederos."
+                    ],
+                    "firma": "El mariscal duque de Villeroy, gobernador del Rey",
+                    "conf": "licencia"
+                  }
                 }
               ],
               "pregunta": "¿Se hace el intercambio en el Bidasoa?",
@@ -12347,7 +12402,18 @@
                       "teme": "Damas españolas que la vigilen.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 4
+                      "fuerza": 4,
+                      "carta": {
+                        "membrete": "Tullerías, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: he criado al Rey desde la cuna y sé lo que es una casa que obedece a una sola mano. La Infanta debe tener una casa francesa, y la reina de Francia debe criarse como francesa.",
+                          "Unas damas españolas que escriban cada semana a Madrid harían de esa casa dos casas, y de cada fiebre un asunto de Estado. Bastará con que la niña conserve a quien la ha acompañado en el viaje mientras se acostumbra.",
+                          "Pido a Vuestra Alteza que me confíe la casa entera, con la princesa de Soubise y Madame de La Lande a mi lado."
+                        ],
+                        "firma": "La duquesa de Ventadour, gobernanta de los Hijos de Francia",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Madrid",
@@ -12362,7 +12428,18 @@
                       "conf": "probable",
                       "apoya": "b",
                       "fuerza": 3,
-                      "estamento": "extranjero"
+                      "estamento": "extranjero",
+                      "carta": {
+                        "membrete": "Madrid, enero de 1722",
+                        "destinatario": "A mi primo el duque de Orleans",
+                        "parrafos": [
+                          "Primo mío: mi hija es una niña y va a vivir lejos de su madre. Es justo que tenga junto a ella damas de su lengua y de su religión, como se hizo con la reina María Teresa.",
+                          "No pido una corte española en París, solo unas pocas personas de nuestra confianza que nos digan cómo está. Negárnoslo sería tratar a la Infanta como a una rehén y no como a una reina.",
+                          "Confío en que vuestra prudencia encontrará la manera de unir a sus servidores de las dos naciones."
+                        ],
+                        "firma": "Yo el Rey",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Las familias de corte",
@@ -12380,7 +12457,18 @@
                       "teme": "Quedarse fuera.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 2
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "Versalles y París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: la casa de una reina es la mejor escuela para nuestras hijas y la recompensa más alta que pueden esperar las familias que sirven al Rey.",
+                          "Si se llena de españolas, quedaremos fuera de la única casa nueva que se forma en muchos años. Os rogamos que las plazas de damas, de azafatas y de criadas se den a familias francesas de servicio probado.",
+                          "Madame de Ventadour sabrá elegir. Pedimos solo que se nos tenga en cuenta."
+                        ],
+                        "firma": "La princesa de Soubise · Madame de La Lande",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Quién sirve a la Infanta?",
@@ -12663,7 +12751,18 @@
                       "teme": "Un rebrote.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 4
+                      "fuerza": 4,
+                      "carta": {
+                        "membrete": "París, secretaría de la Guerra, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el mal remite en Marsella, pero no está vencido. Quedan focos en el Gévaudan y en algunos lugares del Comtat, y bastaría una carga de ropa sin cuarentena para llevarlo a Lyon o a París.",
+                          "Las tropas del cordón cuestan caras y los pueblos se quejan, pero el coste de un rebrote sería infinitamente mayor. Mi parecer es mantener las líneas hasta el verano y abrirlas poco a poco, provincia por provincia, con boletas de sanidad.",
+                          "Me hago responsable de que las tropas se mantengan disciplinadas y de que los víveres lleguen a los lugares cercados."
+                        ],
+                        "firma": "Le Blanc, secretario de Estado de la Guerra",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Provenza",
@@ -12678,7 +12777,18 @@
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 2,
-                      "estamento": "curia"
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "Marsella, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: he enterrado a la mitad de mi pueblo. Nadie desea más que yo que Marsella vuelva a vivir y que sus barcos salgan otra vez. Los pobres no comen sin el puerto.",
+                          "Pero he visto cómo el mal vuelve cuando uno se cree a salvo. Os suplico que no se levante el cordón con prisas. Que se levante cuando Dios haya dado la señal, y que entretanto se socorra a la ciudad con trigo y con limosnas.",
+                          "Ruego por Vuestra Alteza y por el Rey, y bendigo a quienes han guardado las líneas."
+                        ],
+                        "firma": "Henri de Belsunce, obispo de Marsella",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Los comerciantes",
@@ -12692,7 +12802,18 @@
                       "teme": "La ruina.",
                       "conf": "probable",
                       "apoya": "b",
-                      "fuerza": 3
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: desde hace año y medio, el comercio de Levante está muerto, los puertos cerrados y las letras de cambio sin pagar. Holandeses e ingleses ocupan los mercados que eran nuestros.",
+                          "En Marsella ya no muere nadie. Mantener el cordón es arruinar Provenza y el Lyonnais para protegerlos de un mal que ya se ha ido. Las cuarentenas en los puertos bastan.",
+                          "Os pido que se abran las líneas y que se devuelva a los negociantes la libertad de circular. El crédito del reino también depende de ellos."
+                        ],
+                        "firma": "Samuel Bernard, en nombre de los negociantes",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Se mantiene el cordón sanitario?",
@@ -12922,7 +13043,18 @@
                       "nota": "El Visa se ordena por decisión del Regente en enero de 1721 y lo ejecutan los Pâris.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 5
+                      "fuerza": 5,
+                      "carta": {
+                        "membrete": "París, Palais-Royal, enero de 1722",
+                        "destinatario": "Nota para el Consejo de Regencia",
+                        "parrafos": [
+                          "Su Alteza Real quiere que el Sistema se cierre sin más sacudidas. El Visa ha permitido saber quién tiene qué papel y de dónde viene. Ahora hay que convertirlo en rentas que el Rey pueda pagar.",
+                          "Reconocer todos los papeles es imposible; una bancarrota haría responsable al Regente de la ruina de los pequeños tenedores. La vía es la reducción según el origen y la cuantía: respetar al pequeño, recortar al especulador.",
+                          "Su Alteza Real confía la ejecución a los Pâris y al contralor general, y espera que el Consejo la apruebe sin dividirse."
+                        ],
+                        "firma": "Por orden de Su Alteza Real: el cardenal Dubois",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Los enemigos de Law",
@@ -12942,7 +13074,18 @@
                       "nota": "Noailles dirigió la Cámara de Justicia de 1716 contra los financieros y fue desplazado por Law en 1718; Villars se mantuvo hostil al Sistema.",
                       "conf": "licencia",
                       "apoya": "d",
-                      "fuerza": 2
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: cuando presidía el Consejo de Finanzas, la Cámara de Justicia hizo devolver a los traficantes lo que habían robado al Estado. Lo que ha pasado con el papel de Law es peor, y los culpables son más altos.",
+                          "Si el Visa recorta al pequeño tenedor y deja intactas las fortunas hechas en la rue Quincampoix, el pueblo lo verá como una injusticia y tendrá razón. Pedimos que se imponga sin demora una tasa a los grandes ganadores, sean quienes sean, incluso príncipes de la sangre.",
+                          "Es la única manera de que el Visa sea visto como justicia y no como otra bancarrota disfrazada."
+                        ],
+                        "firma": "El duque de Noailles · el mariscal de Villars",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "El duque de Saint-Simon",
@@ -12957,7 +13100,18 @@
                       "nota": "En 1715 propuso al Regente la bancarrota y convocar los Estados Generales; sostiene la misma idea.",
                       "conf": "licencia",
                       "apoya": "c",
-                      "fuerza": 1
+                      "fuerza": 1,
+                      "carta": {
+                        "membrete": "Madrid, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: desde aquí sigo lo que se hace en París con el papel. Recuerdo a Vuestra Alteza lo que le dije en 1715: más vale una bancarrota franca, declarada de una vez, que años de remiendos.",
+                          "El Visa es un remiendo largo. Mantiene vivas mil esperanzas y mil pleitos, y deja al Estado cargado con una deuda que no puede pagar. Anular una parte del papel sería duro un día y saludable diez años.",
+                          "Sé que no me escucharán. Lo digo para que conste."
+                        ],
+                        "firma": "El duque de Saint-Simon",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Los hermanos Pâris",
@@ -12975,7 +13129,18 @@
                       "teme": "Que los ricos del Sistema escapen.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 4
+                      "fuerza": 4,
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "Memoria para el Consejo",
+                        "parrafos": [
+                          "Hemos examinado los papeles presentados al Visa. Una gran parte procede de compras hechas en el momento más alto del Sistema, por gentes que vendieron a tiempo y compraron tierras, casas y joyas.",
+                          "Proponemos reducir cada papel según su origen y la fortuna de su tenedor: casi intacto para quien lo recibió en pago de una deuda antigua, muy recortado para quien especuló. Así la deuda del Rey baja a lo que puede pagar.",
+                          "El trabajo es largo, pero las cuentas lo permiten. Respondemos de él."
+                        ],
+                        "firma": "Pâris-Duverney · Antoine Pâris",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Los accionistas",
@@ -12989,7 +13154,18 @@
                       "teme": "La confiscación.",
                       "conf": "probable",
                       "apoya": "b",
-                      "fuerza": 3
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, palacio de Condé, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el Rey firmó los edictos que crearon esos papeles; la Compañía los vendió con su garantía. Revisarlos ahora es decir a toda Europa que la palabra del Rey no vale nada.",
+                          "Quien compró acciones lo hizo bajo la ley vigente. Distinguir después entre los buenos y los malos tenedores es abrir la puerta a la arbitrariedad y a la delación.",
+                          "Pido que se respeten todos los papeles. El crédito del reino depende de ello más que de unas cuantas fortunas."
+                        ],
+                        "firma": "Luis Enrique de Borbón",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "El contralor",
@@ -13004,7 +13180,18 @@
                       "teme": "Otra crisis.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 2
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, Control General, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: mi único deber es que las rentas del Hôtel de Ville se paguen a su vencimiento. Si se paga, París estará tranquila; si no, nada lo estará.",
+                          "El Visa permite saber cuánto debe realmente el Rey. Con las reducciones que proponen los Pâris, la deuda vuelve a ser soportable y puedo pagar. Cualquier otro camino me deja sin fondos o sin crédito.",
+                          "Apoyo el Visa con reducciones y pido que se termine pronto."
+                        ],
+                        "firma": "Le Peletier de La Houssaye, contralor general",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Cómo se liquida el Sistema?",
@@ -13273,7 +13460,18 @@
                       "teme": "Perder más dinero.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 3
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, Compañía de las Indias, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: la Luisiana nos ha costado millones y no ha dado nada. Si ha de rendir, tiene que hacerlo desde el río, donde llegan los barcos y salen las pieles y el tabaco.",
+                          "Nueva Orleans está mejor situada que Biloxi: más alta, protegida de los temporales de la costa y en el camino natural del Misisipi. Los ingenieros ya han trazado las calles.",
+                          "Pedimos que se confirme Nueva Orleans como sede del gobierno y de los almacenes de la Compañía."
+                        ],
+                        "firma": "Los directores de la Compañía de las Indias",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Bienville",
@@ -13286,7 +13484,18 @@
                       "teme": "Quedarse en la costa.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 2
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "Biloxi, Luisiana",
+                        "destinatario": "A los señores directores de la Compañía de las Indias",
+                        "parrafos": [
+                          "Señores: fundé Nueva Orleans hace cuatro años porque es el único lugar donde el río se domina. Desde Biloxi no se ve llegar nada; desde la Nueva Orleans se ve todo.",
+                          "La costa es arena, fiebre y temporales. Los barcos grandes no entran. Seguir aquí es condenar la colonia a vivir de lo que le mandan de Francia.",
+                          "Les ruego que el traslado se haga ya, con los almacenes y la tropa."
+                        ],
+                        "firma": "Le Moyne de Bienville, comandante general",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Los colonos",
@@ -13295,7 +13504,18 @@
                       "teme": "La miseria.",
                       "conf": "licencia",
                       "apoya": "b",
-                      "fuerza": 1
+                      "fuerza": 1,
+                      "carta": {
+                        "membrete": "Biloxi, Luisiana",
+                        "destinatario": "A Su Alteza Real el Regente, súplica de los habitantes",
+                        "parrafos": [
+                          "Monseñor: somos los colonos que vinimos con las promesas de la Compañía. Muchos murieron de hambre y de fiebres en la playa esperando los víveres.",
+                          "Trasladar ahora la capital al río es obligarnos a empezar otra vez en un pantano, sin casas ni cosecha. Pedimos que se quede donde está hasta que haya tierras desbrozadas y abastecimiento asegurado.",
+                          "Os suplicamos que no se nos abandone."
+                        ],
+                        "firma": "Los habitantes de Biloxi",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Dónde está la capital?",
@@ -13490,7 +13710,18 @@
                       "conf": "probable",
                       "apoya": "c",
                       "fuerza": 2,
-                      "estamento": "curia"
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "Senez y Montpellier, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: no podemos aceptar una bula que condena verdades que la Iglesia ha enseñado siempre. Hemos apelado a un concilio general y mantenemos nuestra apelación.",
+                          "El acomodo de 1720 no ha traído la paz; ha traído el silencio impuesto a quienes no están de acuerdo. Pedimos que el Rey deje de exigir la bula y que se deje a los obispos enseñar según su conciencia.",
+                          "Rezamos por el Rey y por Vuestra Alteza, y no tememos sufrir por la verdad."
+                        ],
+                        "firma": "Jean Soanen, obispo de Senez · Charles-Joachim Colbert, obispo de Montpellier",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Los constitucionarios",
@@ -13509,7 +13740,18 @@
                       "conf": "probable",
                       "apoya": "b",
                       "fuerza": 3,
-                      "estamento": "curia"
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: la bula es ley de la Iglesia y del Estado. Mientras algunos obispos sigan apelando y los seminarios enseñen contra ella, la unidad de la fe estará rota en el reino.",
+                          "El acomodo ha sido un respiro, no una solución. Pedimos que se obligue a los apelantes a someterse y que se aparte de las cátedras a quienes difunden el jansenismo.",
+                          "Roma espera ver que Francia es fiel. Vuestra Alteza tiene en ello un interés que va más allá de la doctrina."
+                        ],
+                        "firma": "El cardenal de Bissy · el cardenal de Rohan",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "El arzobispo de París",
@@ -13524,7 +13766,18 @@
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 3,
-                      "estamento": "curia"
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, arzobispado, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: acepté el acomodo para dar la paz a mi diócesis, y la paz ha vuelto. No la rompamos.",
+                          "Perseguir ahora a los apelantes sería llenar las prisiones de buenos sacerdotes y hacer mártires. Abandonar la bula sería enfrentarse a Roma. Lo prudente es mantener el silencio que todos hemos aceptado.",
+                          "Ruego a Vuestra Alteza que no permita que se me acuse de lo que he hecho por obediencia."
+                        ],
+                        "firma": "Louis-Antoine, cardenal de Noailles, arzobispo de París",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Qué se hace con la Unigenitus?",
@@ -13783,7 +14036,18 @@
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 4,
-                      "estamento": "curia"
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, Palais-Royal, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el Rey ha querido que haya cardenales en su consejo desde que hay consejos. Richelieu, Mazarino: nadie discutió entonces su rango.",
+                          "La púrpura no se sienta detrás de nadie, ni en Roma ni en Madrid ni en Viena. Pedimos entrar en el Consejo de Regencia con la precedencia que nos corresponde, como en todas las cortes católicas.",
+                          "No se trata de nuestra persona, sino de la dignidad de la Iglesia y del servicio del Rey."
+                        ],
+                        "firma": "El cardenal Dubois · el cardenal de Rohan",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Duques y mariscales",
@@ -13805,7 +14069,18 @@
                       "teme": "La humillación.",
                       "conf": "probable",
                       "apoya": "c",
-                      "fuerza": 3
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: nuestros asientos en el Consejo no son un favor, son el rango que el Rey dio a nuestras dignidades. Ceder el paso a los cardenales sería reconocer que un capelo vale más que la corona ducal y el bastón de mariscal.",
+                          "Si se les da entrada con precedencia, no podremos sentarnos detrás de ellos sin deshonrarnos. Pedimos que el asunto se aplace hasta que el Rey sea mayor y pueda decidirlo él mismo.",
+                          "No nos negamos a servir. Nos negamos a servir humillados."
+                        ],
+                        "firma": "El mariscal de Villars · el duque de Noailles, también por el duque de Saint-Simon, ausente en Madrid",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "El Regente",
@@ -13819,7 +14094,18 @@
                       "teme": "Un consejo vacío.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 5
+                      "fuerza": 5,
+                      "carta": {
+                        "membrete": "París, Palais-Royal, enero de 1722",
+                        "destinatario": "Nota para el Consejo",
+                        "parrafos": [
+                          "Su Alteza Real necesita un consejo que trabaje. Hoy los asuntos de importancia se tratan fuera, con el cardenal Dubois, y el consejo se limita a aprobar.",
+                          "Si el cardenal entra, los asuntos entrarán con él. Su Alteza Real desea que los cardenales tengan asiento y que la cuestión del rango no impida el servicio.",
+                          "Espera que los duques y mariscales comprendan que la utilidad del consejo está por encima de las cuestiones de etiqueta."
+                        ],
+                        "firma": "Por orden de Su Alteza Real",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Se pone en el orden del día?",
@@ -14019,7 +14305,18 @@
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 5,
-                      "estamento": "curia"
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, Asuntos Exteriores, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: un congreso que se abre sin acuerdo previo es un congreso que fracasa. Hoy Madrid quiere Gibraltar, Viena no quiere dar las investiduras de Parma y Toscana, y Londres no quiere oír hablar de ninguna de las dos cosas.",
+                          "Propongo esperar y negociar antes por separado, para que en Cambrai solo haya que firmar. Mientras tanto, la paz se mantiene y nadie puede culparnos de nada.",
+                          "Ganar tiempo no es perderlo."
+                        ],
+                        "firma": "El cardenal Dubois",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Madrid",
@@ -14034,7 +14331,18 @@
                       "conf": "probable",
                       "apoya": "b",
                       "fuerza": 3,
-                      "estamento": "extranjero"
+                      "estamento": "extranjero",
+                      "carta": {
+                        "membrete": "Madrid, enero de 1722",
+                        "destinatario": "A mi primo el duque de Orleans",
+                        "parrafos": [
+                          "Primo mío: se me prometió en 1721 que la cuestión de Gibraltar se trataría y que mi hijo Don Carlos recibiría las investiduras de Parma y Toscana. No veo ni lo uno ni lo otro.",
+                          "El congreso debe abrirse ya. Cada mes que se retrasa es un mes más de Gibraltar en manos inglesas y de los ducados en manos del Emperador.",
+                          "Espero que Francia, ahora que nuestras casas están unidas, sostenga a España en Cambrai."
+                        ],
+                        "firma": "Yo el Rey",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Londres",
@@ -14049,7 +14357,18 @@
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 3,
-                      "estamento": "extranjero"
+                      "estamento": "extranjero",
+                      "carta": {
+                        "membrete": "París, embajada de Su Majestad Británica, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: Su Majestad Británica no puede ceder Gibraltar; el Parlamento no lo permitiría. Abrir el congreso ahora sería poner sobre la mesa una cuestión que solo puede romperlo.",
+                          "Su Majestad aprecia la paz con España, pero no a costa de la alianza con Francia. Unas bodas borbónicas y un congreso a gusto de Madrid darían a pensar en Londres.",
+                          "Os ruego que el congreso espere a que las posiciones estén más cerca."
+                        ],
+                        "firma": "Luke Schaub, ministro de Su Majestad Británica",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Se abre ya el congreso de Cambrai?",
