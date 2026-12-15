@@ -1201,13 +1201,19 @@ function gabRegenciaComposicionEl(f=null,lbl=null){
   const orden=Object.fromEntries(EST.map(([k],i)=>[k,i]));
   const fila=g=>el("div",{class:"gab-comp-row","data-grupo":g.k},
     el("span",{class:"gab-rel-lab"},`${g.tit} (${g.as.length})`),
-    el("div",{class:"gab-comp-bar",style:`width:${g.as.length/total*100}%`},
+    el("div",{class:"gab-comp-bar"},
       ...g.as.slice().sort((x,y)=>orden[gabEstamentoDeAsiento(x)]-orden[gabEstamentoDeAsiento(y)]).map(a=>{
         const e=gabEstamentoDeAsiento(a), lab=EST.find(x=>x[0]===e)?.[1]||e;
         const est=a.capsula?.texto||a.estado_txt;
         const tip=`${a.titular_nombre||a.nombre} · ${lab}${est?" · "+est:""}`;
-        return el("span",{class:"gab-comp-seg","data-est":e,title:tip,"aria-label":tip,tabindex:"0",role:"button",
-          onclick:()=>gabIrA("gab-regencia",a.id)},el("span",{class:"gab-rel-txt"},(a.titular_nombre||"").replace(/^(Mariscal|Duque|Marqués) (de |d')?/,"")));
+        /* Tarjeta: retrato, nombre completo y sello del puesto; el color de estamento va en el borde. */
+        const L=a.titular_id&&typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===a.titular_id||c.escritorio_id===a.titular_id):null;
+        const ir=()=>gabIrA("gab-regencia",a.id);
+        return el("span",{class:"gab-comp-seg","data-est":e,title:tip,"aria-label":tip,tabindex:"0",role:"button",onclick:ir,
+          onkeydown:ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();ir()}}},
+          gabRetratoEl(L?.id||a.titular_id,a.titular_nombre),
+          el("span",{class:"gab-comp-nom"},a.titular_nombre||a.nombre),
+          a.sello?el("img",{class:"gab-comp-sello",src:a.sello,alt:"Sello: "+(a.nombre_fr||a.nombre),loading:"lazy"}):null);
       })
     )
   );
@@ -1548,6 +1554,7 @@ function gabMesaRegenciaEl(sec){
         )
       ),
       gabMesesBarEl(sec,sel,elegir),
+      gabRegenciaComposicionEl(f,lbl),
       facActivo?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo)):
       el("div",{class:"gab-reg-stage modo-tablero"},
         cab,
@@ -1556,8 +1563,7 @@ function gabMesaRegenciaEl(sec){
         el("div",{class:"gab-reg-col-der"},...der),
         base
       )
-    ),
-    gabRegenciaComposicionEl(f,lbl)
+    )
   );
   return blk;
 }
