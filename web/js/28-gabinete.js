@@ -368,10 +368,16 @@ function gabNormStr(s){
   return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
 }
 
-function gabTableroDataParaAsiento(sec,a){
+function gabTableroDataParaAsiento(sec,a,f=null){
   const t=sec?.tablero;
   if(!t)return {rol:null,salientes:[],entrantes:[]};
-  const rol=(t.roles||[]).find(r=>r.asiento_id===a.id)||null;
+  let rol=(t.roles||[]).find(r=>r.asiento_id===a.id)||null;
+  /* rol.tramos[{desde,papel,detalle}]: el papel cambia con la fecha y no adelanta lo que aún no ha pasado. */
+  if(rol&&Array.isArray(rol.tramos)&&rol.tramos.length){
+    const fx=f||gabHoyIso();
+    const tr=rol.tramos.filter(x=>!x.desde||x.desde<=fx).pop();
+    rol=tr?{...rol,...tr}:rol;
+  }
   const hay=gabNormStr([a.titular_nombre,rol?.persona,...(a.titulares||[]).map(x=>x.nombre)].filter(Boolean).join(" "));
   const match=nom=>{
     const n=gabNormStr(nom);
@@ -690,7 +696,8 @@ function gabAsientoEnFecha(sec,a,f){
   if(!Array.isArray(tramos)||!tramos.length)return gabAsientoHoy(a);
   const tr=tramos.filter(x=>!x.desde||x.desde<=f).pop()||tramos[0];
   const r={...a,estado:tr.estado||a.estado,capsula:tr.capsula||null,estado_txt:null};
-  if(tr.resumen)r.resumen=tr.resumen;
+  /* El resumen fechado sustituye también al oficio de la ficha, que puede contar hechos posteriores. */
+  if(tr.resumen){r.resumen=tr.resumen;r.oficio=tr.oficio||tr.resumen;}
   /* fuera: la persona aún no se sienta (o está lejos) en esa fecha; la silla se atenúa. */
   if(tr.fuera)r._fuera=true;
   if(tr.titular){r.titular_id=tr.titular.id;r.titular_nombre=tr.titular.nombre;r.titulares=[{id:tr.titular.id,nombre:tr.titular.nombre}];}
@@ -1640,7 +1647,7 @@ function gabMesaRegenciaEl(sec){
     if(f)a=gabAsientoEnFecha(sec,a,f);
     if(num)a=num==="–"?{...a,num_txt:"—"}:{...a,num};
     /* Los papeles y vínculos generales describen 1722: antes de roles_desde no se pintan. */
-    const base=conRoles?gabTableroDataParaAsiento(sec,a):{rol:null,salientes:[],entrantes:[]};
+    const base=conRoles?gabTableroDataParaAsiento(sec,a,f):{rol:null,salientes:[],entrantes:[]};
     const ag=mes?mes.agentes.find(x=>x.asiento_id===id):null;
     const rol=ag||(mes&&!conRoles?null:base.rol);
     return gabSillaMesaEl(sec.id,a,{pos,preside,fijo:Boolean(f),fueraMes:Boolean(a._fuera),tablero:{sec,...base,rol}});
@@ -2698,7 +2705,11 @@ function drawGabinete(){
 
 function openFichaAsiento(gabId,asientoId,reset=false){
   const g=GAB_BY_ID[gabId];
-  const a=gabAsientoHoy(g?.asientos?.find(x=>x.id===asientoId));
+  /* Si la mesa fecha sus sillas (tablero.ocupacion), la ficha se lee en la fecha elegida en la barra de meses. */
+  const a0=g?.asientos?.find(x=>x.id===asientoId);
+  const selM=a0&&g?.tablero?.ocupacion?.[asientoId]?gabMesSeleccionado(g):null;
+  const fR=selM&&selM!=="todo"?gabSelFechaRef(g,selM):null;
+  const a=fR?gabAsientoEnFecha(g,a0,fR):gabAsientoHoy(a0);
   if(!g||!a)return;
   const run=()=>{
     const f=$("#ficha"); if(!f)return; f.innerHTML="";
