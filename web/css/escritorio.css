@@ -1453,3 +1453,19 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-fac-franja .gab-fac-card-txt strong{font-size:.76rem}
 .gab-fac-franja .gab-fac-bando.neutral .gab-fac-card-sub{display:none}
 .gab-fac-franja .gab-fac-bando.neutral .gab-fac-card{padding:4px 6px}
+/* Opciones: calificación a la izquierda, sello real a la derecha en la que ocurrió */
+.gab-exp-op-txt{flex:1}
+.gab-exp-calif-ico{flex:0 0 auto;min-width:2.3em;height:2.3em;padding:0 4px;display:grid;place-items:center;border-radius:7px;border:1px solid currentColor;font-family:var(--f-display);font-weight:700;font-size:.8rem;letter-spacing:.02em;background:rgba(2,6,23,.45)}
+.gab-exp-calif-ico[data-calif="AAA"]{color:#fde68a;background:rgba(161,98,7,.45)}
+.gab-exp-calif-ico[data-calif="AA"]{color:#4ade80}
+.gab-exp-calif-ico[data-calif="A"]{color:#86efac}
+.gab-exp-calif-ico[data-calif="B"]{color:#a3e635}
+.gab-exp-calif-ico[data-calif="C"]{color:#facc15}
+.gab-exp-calif-ico[data-calif="D"]{color:#fb923c}
+.gab-exp-calif-ico[data-calif="F"]{color:#f87171}
+.gab-exp-calif-ico[data-calif="FF"]{color:#fecaca;background:rgba(127,29,29,.6)}
+.gab-exp-sello-hist{flex:0 0 46px;width:46px;height:46px;margin-left:auto;align-self:center;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+.gab-exp-completa{margin:8px 0}
+/* Carta del asunto elegido dentro del tapete */
+.gab-tapis-carta{display:grid;gap:8px;justify-items:start}
+.gab-tapis-carta .gab-exp-carta{width:100%;max-height:none}

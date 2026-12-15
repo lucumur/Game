@@ -442,7 +442,8 @@ function gabExpPuntajesNodes(p){
     .map(k=>el("li",{},el("span",{class:"gab-exp-k"},(p[k].titulo||GAB_PUNT_HOR[k])+": "),p[k].efectos.map(fmt).join(" · ")));
   return filas.length?[el("span",{class:"label"},"Efectos"),el("ul",{class:"gab-poderes-list gab-exp-punt"},...filas)]:[];
 }
-function gabExpContemporaneoNodes(item){
+const GAB_SELLO_HISTORICA="datos/sellos/regencia/regence.svg";
+function gabExpContemporaneoNodes(item,opts={}){
   const futuro=gabConflictoFuturo(item);
   /* Un tema reaparece cada mes con otro expediente: la elección se guarda por tema y mes. */
   const x=futuro?(item.previo||{}):item.expediente, H=gabHoyIso(), key=(item.id||item.titulo)+(item._mes?"@"+item._mes:"");
@@ -452,7 +453,7 @@ function gabExpContemporaneoNodes(item){
     return ab?el("button",{type:"button",class:"btn sm link-ficha",onclick:ab},m.nombre):el("strong",{},m.nombre);
   };
   const out=[];
-  const c=x.carta;
+  const c=opts.compacto?null:x.carta;
   if(c){
     out.push(el("div",{class:"gab-exp-carta"},
       x.membrete?el("p",{class:"gab-exp-membrete"},x.membrete," ",gabConfEtq(c.conf)):null,
@@ -461,7 +462,7 @@ function gabExpContemporaneoNodes(item){
       c.firma?el("p",{class:"gab-exp-firma"},c.firma):null
     ));
   }
-  if(Array.isArray(x.bandos)&&x.bandos.length){
+  if(!opts.compacto&&Array.isArray(x.bandos)&&x.bandos.length){
     out.push(blk("Los partidos",el("div",{class:"gab-exp-bandos"},...x.bandos.map(b=>el("div",{class:"gab-exp-bando"},
       el("div",{class:"gab-hub-top"},el("strong",{},b.nombre),gabConfEtq(b.conf)),
       Array.isArray(b.miembros)&&b.miembros.length?el("div",{class:"gab-exp-miembros"},...b.miembros.map(persona)):null,
@@ -480,9 +481,14 @@ function gabExpContemporaneoNodes(item){
         const letra=String.fromCharCode(65+i);
         zona.append(el("button",{type:"button",class:"gab-exp-op"+(on?" cur":""),"aria-pressed":String(on),
           onclick:()=>{gabExpSetEleccion(key,on?null:o.id);pintar();}},
-          el("span",{class:"gab-exp-op-letra"},letra),
+          /* Izquierda: calificación (solo cuando la decisión ya es pasado); antes, la letra de la opción. */
+          (o.calificacion&&gabDecisionVisible(item))
+            ?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion,title:"Calificación "+o.calificacion},o.calificacion)
+            :el("span",{class:"gab-exp-op-letra"},letra),
           el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion," ",gabConfEtq(o.conf)),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null,
-            o.requisitos&&o.requisitos.texto?el("span",{class:"note gab-exp-req"},"Requiere: "+o.requisitos.texto):null)
+            o.requisitos&&o.requisitos.texto?el("span",{class:"note gab-exp-req"},"Requiere: "+o.requisitos.texto):null),
+          /* Derecha: sello real en la opción que ocurrió, cuando ya es pasado. */
+          (o.historica&&gabDecisionVisible(item))?el("img",{class:"gab-exp-sello-hist",src:GAB_SELLO_HISTORICA,alt:"Sello real: fue el camino que se tomó",title:"Fue el camino que se tomó"}):null
         ));
         if(on){
           const cons=(o.consecuencias||[]).map(k=>typeof k==="string"?{texto:k}:k);
@@ -526,7 +532,7 @@ function gabExpContemporaneoNodes(item){
 }
 
 /* Cabecera y cuerpo de un conflicto o tema del tablero. Los usa la ficha del juego y la página suelta expediente.html. */
-function gabTableroItemNodes(sec,tipo,item){
+function gabTableroItemNodes(sec,tipo,item,opts={}){
     const tipoLbl=tipo==="conflicto"?`Conflicto · ${sec.nombre}`:tipo==="tema"?`Tema en la mesa (1722) · ${sec.nombre}`:`Vínculo en el despacho · ${sec.nombre}`;
     const titulo=tipo==="conflicto"?gabConflictoTitulo(item):tipo==="tema"?item.tema:`${item.de} → ${item.a}`;
     const metaNodes=[];
@@ -543,7 +549,7 @@ function gabTableroItemNodes(sec,tipo,item){
       el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
       (tipo!=="vinculo"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
-      ...(contemporaneo?gabExpContemporaneoNodes(item):[
+      ...(contemporaneo?gabExpContemporaneoNodes(item,opts):[
         el("div",{class:"rule"}),
         item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
         ...gabExpedienteNodes(item.expediente)
@@ -568,7 +574,7 @@ function gabCopiarEnlaceBtn(item){
   }},"🔗 Copiar enlace");
   return b;
 }
-function openFichaTableroItem(sec,tipo,item,reset=false){
+function openFichaTableroItem(sec,tipo,item,reset=false,opts={}){
   if(!sec||!item)return;
   const run=()=>{
     const f=$("#ficha"); if(!f)return; f.innerHTML="";
@@ -597,7 +603,9 @@ function openFichaTableroItem(sec,tipo,item,reset=false){
 
     f.append(
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
-      ...gabTableroItemNodes(sec,tipo,item),
+      /* Compacta (abierta desde la mesa, que ya muestra carta y partidos): botón para la tarjeta completa. */
+      opts.compacto?el("div",{class:"gab-exp-completa"},el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTableroItem(sec,tipo,item,false,{})},"▸ Ver tarjeta completa (carta y partidos)")):null,
+      ...gabTableroItemNodes(sec,tipo,item,opts),
       cp?el("div",{class:"gab-exp-compartir"},cp):null,
       ed,
       btns.length?el("div",{class:"jer-subs"},...btns):null
@@ -813,7 +821,19 @@ function gabMesaConsejoTapisEl(sec,ym,mes,opts={}){
       el("span",{class:"gab-tapis-imp-lbl"},gabMesLargo(ym)),
       mes.resumen?el("p",{class:"gab-tab-tapis-nota"},mes.resumen):null
     ));
-    secs.push(lista("Sobre la mesa",mes.temas.map(x=>conFac(x,ym)).filter(Boolean)));
+    /* Asunto elegido: su carta ocupa el tapete y eclipsa los demás temas del mes. */
+    const cartaR=opts.temaActivo?mes.temas.map(x=>conFac(x,ym)).filter(Boolean).find(r=>r.fac&&(r.item.id||r.item.tema)===opts.temaActivo):null;
+    const carta=cartaR&&!gabConflictoFuturo(cartaR.item)?cartaR.item.expediente?.carta:null;
+    if(carta){
+      const x=cartaR.item.expediente;
+      secs.push(el("div",{class:"gab-tapis-sec gab-tapis-carta"},
+        el("button",{type:"button",class:"btn sm",onclick:()=>opts.alElegirTema(cartaR)},"← Volver a los asuntos del mes"),
+        el("div",{class:"gab-exp-carta"},
+          x.membrete?el("p",{class:"gab-exp-membrete"},x.membrete," ",gabConfEtq(carta.conf)):null,
+          carta.destinatario?el("p",{class:"gab-exp-dest"},carta.destinatario):null,
+          ...(carta.parrafos||[]).map(t=>el("p",{},t)),
+          carta.firma?el("p",{class:"gab-exp-firma"},carta.firma):null)));
+    }else secs.push(lista("Sobre la mesa",mes.temas.map(x=>conFac(x,ym)).filter(Boolean)));
     const fuera=mes.agentes.filter(a=>!a.asiento_id);
     if(fuera.length)secs.push(el("div",{class:"gab-tapis-sec"},
       el("span",{class:"gab-tapis-imp-lbl"},"También en juego"),
@@ -1565,7 +1585,7 @@ function gabMesaRegenciaEl(sec){
     else gabFacMesa[sec.id]={id:k,sel,r};
     repintar();
     /* El tema abre también su ficha en la barra lateral, como cualquier otro tema. */
-    if(gabFacMesa[sec.id]?.id===k)openFichaTableroItem(r.sec||sec,r.tipo,r.item);
+    if(gabFacMesa[sec.id]?.id===k)openFichaTableroItem(r.sec||sec,r.tipo,r.item,false,{compacto:true});
   };
   const facActivo=facSel&&facSel.sel===sel?facSel.r:null;
   const lbl=esMes?gabMesLargo(sel):esAnio?sel:null;
