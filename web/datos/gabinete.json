@@ -794,6 +794,7 @@
           "sello": "datos/sellos/conseil-royal-finances.svg",
           "asisten_personas": [
             {
+              "id": "p162",
               "nombre": "Le Peletier de La Houssaye",
               "papel": "Interventor General"
             }
@@ -909,6 +910,7 @@
           "fuente": "Base del juego (rama Comercio)",
           "preside_personas": [
             {
+              "id": "p162",
               "nombre": "Le Peletier de La Houssaye",
               "papel": "Interventor General"
             },
@@ -923,6 +925,7 @@
               "desde": "1722-02-28",
               "preside_personas": [
                 {
+                  "id": "p162",
                   "nombre": "Le Peletier de La Houssaye",
                   "papel": "Interventor General"
                 },
@@ -1138,6 +1141,7 @@
           "preside": "Interventor General",
           "preside_personas": [
             {
+              "id": "p162",
               "nombre": "Le Peletier de La Houssaye",
               "papel": "Interventor General"
             }
@@ -12935,6 +12939,7 @@
                       "nombre": "El contralor",
                       "miembros": [
                         {
+                          "id": "p162",
                           "nombre": "Le Peletier de La Houssaye",
                           "papel": "Contralor general hasta abril de 1722"
                         }
