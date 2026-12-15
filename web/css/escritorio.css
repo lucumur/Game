@@ -1482,3 +1482,5 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-fac-op .gab-exp-calif-ico{min-width:1.9em;height:1.9em;font-size:.68rem}
 .gab-fac-huerfanas{display:grid;gap:5px;font-size:.72rem;padding:6px 0;border-bottom:1px dashed rgba(148,163,184,.4)}
 .gab-fac-bando.neutral .gab-fac-huerfanas{opacity:1}
+.gab-tapis-op{display:grid;gap:6px}
+.gab-tapis-eleccion .gab-exp-cons{background:rgba(2,6,23,.35);border-radius:8px;padding:8px 10px}

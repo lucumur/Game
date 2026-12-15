@@ -422,7 +422,11 @@ function gabExpSetEleccion(key,val){
   const o={...(store.get("vg_expedientes",{})||{})};
   if(val)o[key]=val; else delete o[key];
   store.set("vg_expedientes",Object.keys(o).length?o:null);
+  /* La mesa de Regencia muestra la opción elegida junto a la carta: se repinta al elegir. */
+  if(typeof gabTrasEleccion==="function")gabTrasEleccion();
 }
+let gabTrasEleccion=null;
+function gabExpClave(item){return (item.id||item.titulo)+(item._mes?"@"+item._mes:"");}
 /* Antes de la fecha del expediente, el conflicto se muestra con título neutro y solo lo que se sabe. */
 function gabConflictoFuturo(item){
   return Boolean(item&&item.expediente&&item.expediente.fecha_iso&&item.expediente.fecha_iso>gabHoyIso()&&(item.titulo_previo||item.previo));
@@ -445,10 +449,21 @@ function gabExpPuntajesNodes(p){
 const GAB_SELLO_HISTORICA="datos/sellos/regencia/regence.svg";
 /* Código de una opción: expediente.codigo (p. ej. «E1», enero, asunto 1) + número de opción; si no hay, la letra. */
 function gabOpcionCodigo(x,i){return x&&x.codigo?x.codigo+(i+1):String.fromCharCode(65+i);}
+/* Consecuencias de una opción elegida (ficha lateral y tapete de la mesa). */
+function gabExpConsecuenciasEl(item,o){
+  const cons=(o.consecuencias||[]).map(k=>typeof k==="string"?{texto:k}:k);
+  return el("div",{class:"gab-exp-cons"},
+    el("span",{class:"label"},"Consecuencias inmediatas"),
+    el("ul",{class:"gab-poderes-list"},...cons.map(k=>el("li",{},k.texto," ",gabConfEtq(k.conf)))),
+    ...gabExpPuntajesNodes(o.puntajes),
+    (o.historica&&gabDecisionVisible(item))?el("p",{class:"gab-exp-hist"},"⚜ Fue el camino que se tomó."):null,
+    (o.calificacion&&gabDecisionVisible(item))?el("p",{class:"gab-exp-calif"},el("strong",{},"Calificación: "+o.calificacion),o.calificacion_nota?" · "+o.calificacion_nota:null):null
+  );
+}
 function gabExpContemporaneoNodes(item,opts={}){
   const futuro=gabConflictoFuturo(item);
   /* Un tema reaparece cada mes con otro expediente: la elección se guarda por tema y mes. */
-  const x=futuro?(item.previo||{}):item.expediente, H=gabHoyIso(), key=(item.id||item.titulo)+(item._mes?"@"+item._mes:"");
+  const x=futuro?(item.previo||{}):item.expediente, H=gabHoyIso(), key=gabExpClave(item);
   const blk=(tit,...nodes)=>el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},tit),...nodes);
   const persona=(m)=>{
     const ab=m.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(m.id):null;
@@ -491,16 +506,7 @@ function gabExpContemporaneoNodes(item,opts={}){
             o.historica?el("img",{class:"gab-exp-sello-hist",src:GAB_SELLO_HISTORICA,alt:"Sello real: fue el camino que se tomó",title:"Fue el camino que se tomó"}):el("span"),
             o.calificacion?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion,title:"Calificación "+o.calificacion},o.calificacion):null):null
         ));
-        if(on){
-          const cons=(o.consecuencias||[]).map(k=>typeof k==="string"?{texto:k}:k);
-          zona.append(el("div",{class:"gab-exp-cons"},
-            el("span",{class:"label"},"Consecuencias inmediatas"),
-            el("ul",{class:"gab-poderes-list"},...cons.map(k=>el("li",{},k.texto," ",gabConfEtq(k.conf)))),
-            ...gabExpPuntajesNodes(o.puntajes),
-            (o.historica&&gabDecisionVisible(item))?el("p",{class:"gab-exp-hist"},"⚜ Fue el camino que se tomó."):null,
-            (o.calificacion&&gabDecisionVisible(item))?el("p",{class:"gab-exp-calif"},el("strong",{},"Calificación: "+o.calificacion),o.calificacion_nota?" · "+o.calificacion_nota:null):null
-          ));
-        }
+        if(on)zona.append(gabExpConsecuenciasEl(item,o));
       });
     };
     pintar();
@@ -834,8 +840,19 @@ function gabMesaConsejoTapisEl(sec,ym,mes,opts={}){
           carta.destinatario?el("p",{class:"gab-exp-dest"},carta.destinatario):null,
           ...(carta.parrafos||[]).map(t=>el("p",{},t)),
           carta.firma?el("p",{class:"gab-exp-firma"},carta.firma):null)));
+      /* Debajo de la carta, la opción que ha elegido el jugador, desplegada con sus consecuencias. */
+      const ops=Array.isArray(x.opciones)?x.opciones:[];
+      const elegida=gabExpGetEleccion(gabExpClave(cartaR.item));
+      const i=ops.findIndex(o=>o.id===elegida);
+      secs.push(el("div",{class:"gab-tapis-sec gab-tapis-eleccion"},
+        el("span",{class:"gab-tapis-imp-lbl"},"Opción elegida"),
+        i<0?el("p",{class:"note"},"Todavía no has elegido. Elige una opción en la ficha de la barra lateral."):
+        el("div",{class:"gab-tapis-op"},
+          el("div",{class:"gab-fac-op"},el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)),el("strong",{class:"gab-fac-op-tit"},ops[i].opcion)),
+          ops[i].resumen?el("p",{class:"gab-tab-tapis-nota"},ops[i].resumen):null,
+          gabExpConsecuenciasEl(cartaR.item,ops[i]))));
     }else secs.push(lista("Sobre la mesa",mes.temas.map(x=>conFac(x,ym)).filter(Boolean)));
-    const fuera=mes.agentes.filter(a=>!a.asiento_id);
+    const fuera=opts.sinAgentes?[]:mes.agentes.filter(a=>!a.asiento_id);
     if(fuera.length)secs.push(el("div",{class:"gab-tapis-sec"},
       el("span",{class:"gab-tapis-imp-lbl"},"También en juego"),
       el("div",{class:"gab-tapis-agentes"},...fuera.map(a=>el("div",{class:"gab-tapis-agente"},
@@ -1572,6 +1589,7 @@ function gabMesaRegenciaEl(sec){
 
   const blk=el("div",{class:"gab-mesa-block gab-mesa-reg-block"});
   const repintar=()=>{const nuevo=gabMesaRegenciaEl(sec);if(nuevo&&blk.parentNode)blk.replaceWith(nuevo);};
+  gabTrasEleccion=()=>{if(blk.isConnected&&gabFacMesa[sec.id])repintar();};
   const elegir=val=>{
     if(gabMesSeleccionado(sec)===val)return;
     gabMesMesa[sec.id]=val;
@@ -1604,7 +1622,7 @@ function gabMesaRegenciaEl(sec){
       el("div",{class:"gab-reg-stage modo-tablero"},
         cab,
         el("div",{class:"gab-reg-col-izq"},...izq),
-        gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null}),
+        gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",sinAgentes:true,alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null}),
         el("div",{class:"gab-reg-col-der"},...der),
         base
       )
