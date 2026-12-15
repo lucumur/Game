@@ -1496,3 +1496,34 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-tapis-partido-m{font-size:.68rem;opacity:.8;line-height:1.25}
 .gab-tapis-carta-partido{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(212,175,55,.4)}
 .gab-tapis-carta-partido .gab-exp-carta{background-color:#efe6cf}
+/* Regencia: gráfica de precedencia con tarjetas completas envueltas en el color del estamento */
+.gab-prec-grupo{display:grid;gap:6px;margin-top:8px}
+.gab-prec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-items:stretch}
+.gab-comp-card{border-radius:12px;padding:4px;background:var(--est-col,var(--gilt));box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.gab-comp-card>.gab-silla{width:100%;max-width:none;height:100%;margin:0;background:#0b152a}
+.gab-comp-card[data-est="sangre"]{--est-col:#338ced}
+.gab-comp-card[data-est="clero"]{--est-col:#e24d8b}
+.gab-comp-card[data-est="par"]{--est-col:#d28e05}
+.gab-comp-card[data-est="mariscal"]{--est-col:#e76624}
+.gab-comp-card[data-est="ministro"]{--est-col:#00a888}
+.gab-prec-grupo+.gab-prec-grupo .gab-comp-card{opacity:.8}
+/* Mesa de trabajo: asuntos a la izquierda, carta, partidos y mapa a la derecha */
+.gab-reg-trabajo{display:grid;grid-template-columns:minmax(300px,2fr) 3fr;gap:14px;align-items:start;margin-top:12px}
+.gab-reg-trab-izq .gab-mesa-tapis{position:static;width:auto;max-width:none;margin:0}
+.gab-reg-trab-der{display:grid;gap:10px;padding:12px;border-radius:14px;border:1px solid rgba(212,175,55,.35);background:rgba(2,6,23,.55);min-height:240px;align-content:start}
+.gab-reg-trab-vacio{display:grid;gap:6px;place-content:center;text-align:center;min-height:200px;opacity:.8}
+@media(max-width:980px){.gab-reg-trabajo{grid-template-columns:1fr}}
+/* Mapa de lugares */
+.gab-mapa{margin:0;display:grid;gap:6px}
+.gab-mapa-svg{width:100%;height:auto;border-radius:10px;border:1px solid #8a6d3b;display:block}
+.gab-mapa-mar{fill:#b9c9c4}
+.gab-mapa-tierra path{fill:#efe3c4;stroke:#8a6d3b;stroke-width:.8;stroke-linejoin:round}
+.gab-mapa-tierra path.gab-mapa-lago{fill:#b9c9c4}
+.gab-mapa-pt circle{fill:#8b1e1e;stroke:#fff8e7;stroke-width:1.5}
+.gab-mapa-pt.principal circle{fill:#b8860b;stroke:#3b2a0a}
+.gab-mapa-pt text{font:600 13px Georgia,serif;fill:#2a1d0c;paint-order:stroke;stroke:#fff8e7;stroke-width:3px;stroke-linejoin:round}
+.gab-mapa figcaption{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.74rem;opacity:.9}
+.gab-exp-bando-carta summary{cursor:pointer;color:var(--gilt);font-size:.8rem}
+.gab-exp-bando-carta .gab-exp-carta{margin-top:6px}
+.gab-reg-trab-izq .gab-mesa-tapis{border-radius:22px;place-items:stretch;text-align:left}
+.gab-comp-card>.gab-silla[data-mes="fuera"]{opacity:1;filter:none}

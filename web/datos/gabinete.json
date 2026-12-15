@@ -2462,7 +2462,34 @@
               ],
               "nota_puntajes": "Puntajes arbitrarios de juego (acordados con el usuario, 2026-12-14). Inmediatos: 2 meses; prolongados: 2 años. Contadores de coronas, cuerpos y Estado, de −10 a +10. Requisitos del agente: solo internos, no se muestran sus números (REGLAS §0).",
               "codigo": "E1",
-              "nota_apoyos": "Opción favorita (apoya) y fuerza de cada bando: valores de juego arbitrarios (usuario, 2026-12-15), siguiendo «quien» de cada opción. Fuerza en puntos sin escala fija todavía."
+              "nota_apoyos": "Opción favorita (apoya) y fuerza de cada bando: valores de juego arbitrarios (usuario, 2026-12-15), siguiendo «quien» de cada opción. Fuerza en puntos sin escala fija todavía.",
+              "lugares": [
+                {
+                  "nombre": "Isla de los Faisanes",
+                  "lat": 43.343,
+                  "lon": -1.766,
+                  "papel": "Intercambio en el Bidasoa",
+                  "principal": true
+                },
+                {
+                  "nombre": "Madrid",
+                  "lat": 40.417,
+                  "lon": -3.704,
+                  "papel": "Sale la Infanta"
+                },
+                {
+                  "nombre": "París",
+                  "lat": 48.857,
+                  "lon": 2.352,
+                  "papel": "Sale Mademoiselle de Montpensier"
+                },
+                {
+                  "nombre": "Lerma",
+                  "lat": 42.026,
+                  "lon": -3.758,
+                  "papel": "Corte de Felipe V"
+                }
+              ]
             }
           },
           {
@@ -12711,7 +12738,22 @@
                     "Dangeau, Journal (ed. Soulié y Dussieux, 1854–1860)"
                   ],
                   "codigo": "E2",
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, el Louvre",
+                      "lat": 48.861,
+                      "lon": 2.338,
+                      "papel": "Residencia prevista de la Infanta",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "lat": 40.417,
+                      "lon": -3.704,
+                      "papel": "Corte de sus padres"
+                    }
+                  ]
                 },
                 "decision_corta": "Casa francesa para la Infanta",
                 "decision_fecha_iso": "1722-03-02",
@@ -12996,7 +13038,39 @@
                     "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
                   ],
                   "codigo": "E3",
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "Marsella",
+                      "lat": 43.296,
+                      "lon": 5.37,
+                      "papel": "Origen del contagio (1720)",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Mende, Gévaudan",
+                      "lat": 44.518,
+                      "lon": 3.5,
+                      "papel": "Focos aún activos"
+                    },
+                    {
+                      "nombre": "Aviñón",
+                      "lat": 43.949,
+                      "lon": 4.806,
+                      "papel": "Comtat, tierra del papa"
+                    },
+                    {
+                      "nombre": "Lyon",
+                      "lat": 45.764,
+                      "lon": 4.836,
+                      "papel": "Lo que hay que proteger"
+                    },
+                    {
+                      "nombre": "París",
+                      "lat": 48.857,
+                      "lon": 2.352
+                    }
+                  ]
                 },
                 "decision_corta": "Se mantiene el cordón",
                 "decision_fecha_iso": "1722-01-31",
@@ -13425,7 +13499,22 @@
                     "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)"
                   ],
                   "codigo": "E4",
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0). El contralor en enero de 1722 es Le Peletier de La Houssaye; Dodun entra el 21-IV-1722. Fecha de la tasa sobre los grandes ganadores (¿arrêt de sept. 1722?) sin cotejar."
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0). El contralor en enero de 1722 es Le Peletier de La Houssaye; Dodun entra el 21-IV-1722. Fecha de la tasa sobre los grandes ganadores (¿arrêt de sept. 1722?) sin cotejar.",
+                  "lugares": [
+                    {
+                      "nombre": "París, rue Quincampoix",
+                      "lat": 48.862,
+                      "lon": 2.351,
+                      "papel": "Bolsa del Sistema",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Lorient",
+                      "lat": 47.748,
+                      "lon": -3.37,
+                      "papel": "Puerto de la Compañía de las Indias"
+                    }
+                  ]
                 },
                 "decision_corta": "Visa y reducción",
                 "decision_fecha_iso": "1722-01-31",
@@ -13665,7 +13754,28 @@
                     "Marcel Giraud, Histoire de la Louisiane française (1953–1974)"
                   ],
                   "codigo": "E5",
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "Nueva Orleans",
+                      "lat": 29.951,
+                      "lon": -90.072,
+                      "papel": "Capital propuesta",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Biloxi",
+                      "lat": 30.396,
+                      "lon": -88.885,
+                      "papel": "Capital actual"
+                    },
+                    {
+                      "nombre": "Mobile",
+                      "lat": 30.695,
+                      "lon": -88.04,
+                      "papel": "Primer asentamiento"
+                    }
+                  ]
                 },
                 "decision_corta": "Nueva Orleans capital",
                 "decision_fecha_iso": "1722-01-31",
@@ -13991,7 +14101,40 @@
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
                   ],
                   "codigo": "E6",
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París",
+                      "lat": 48.857,
+                      "lon": 2.352,
+                      "papel": "Arzobispado del cardenal de Noailles",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Senez",
+                      "lat": 43.912,
+                      "lon": 6.395,
+                      "papel": "Obispo Soanen, apelante"
+                    },
+                    {
+                      "nombre": "Montpellier",
+                      "lat": 43.611,
+                      "lon": 3.877,
+                      "papel": "Obispo Colbert, apelante"
+                    },
+                    {
+                      "nombre": "Meaux",
+                      "lat": 48.96,
+                      "lon": 2.879,
+                      "papel": "Cardenal de Bissy"
+                    },
+                    {
+                      "nombre": "Roma",
+                      "lat": 41.903,
+                      "lon": 12.496,
+                      "papel": "La Santa Sede"
+                    }
+                  ]
                 },
                 "decision_corta": "Se mantiene el acomodo",
                 "decision_fecha_iso": "1722-01-31",
@@ -14264,7 +14407,22 @@
                     "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)"
                   ],
                   "codigo": "E7",
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, Tullerías",
+                      "lat": 48.863,
+                      "lon": 2.327,
+                      "papel": "Donde se reúne el consejo",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Versalles",
+                      "lat": 48.805,
+                      "lon": 2.12,
+                      "papel": "Palacio del Rey, sin corte desde 1715"
+                    }
+                  ]
                 },
                 "decision_corta": "Entrada de los cardenales",
                 "decision_fecha_iso": "1722-02-01",
@@ -14599,7 +14757,52 @@
                     "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)"
                   ],
                   "codigo": "E8",
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "Cambrai",
+                      "lat": 50.176,
+                      "lon": 3.235,
+                      "papel": "Sede del congreso",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "lat": 40.417,
+                      "lon": -3.704,
+                      "papel": "Felipe V"
+                    },
+                    {
+                      "nombre": "Londres",
+                      "lat": 51.507,
+                      "lon": -0.128,
+                      "papel": "Jorge I"
+                    },
+                    {
+                      "nombre": "Viena",
+                      "lat": 48.208,
+                      "lon": 16.374,
+                      "papel": "El Emperador"
+                    },
+                    {
+                      "nombre": "Gibraltar",
+                      "lat": 36.14,
+                      "lon": -5.353,
+                      "papel": "Plaza inglesa reclamada"
+                    },
+                    {
+                      "nombre": "Parma",
+                      "lat": 44.801,
+                      "lon": 10.328,
+                      "papel": "Ducado para Don Carlos"
+                    },
+                    {
+                      "nombre": "Florencia",
+                      "lat": 43.769,
+                      "lon": 11.256,
+                      "papel": "Toscana para Don Carlos"
+                    }
+                  ]
                 },
                 "decision_corta": "Cambrai se retrasa",
                 "decision_fecha_iso": "1722-01-31",
