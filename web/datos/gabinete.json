@@ -1097,13 +1097,13 @@
         },
         {
           "id": "cons-rpr",
-          "nombre": "Secretaría de La Vrillière",
+          "nombre": "Secretaría de la R.P.R. y provincias",
           "nombre_fr": "Secrétairerie d'État de la R.P.R.",
           "gabinete_id": "gab-4",
           "asiento_id": null,
           "sello": "datos/sellos/secretaire_de_la_guerre.svg",
           "estado": "activo",
-          "estado_txt": "Religión reformada y provincias",
+          "estado_txt": "«Religión pretendida reformada»: protestantes y provincias de su departamento",
           "preside": "Secretario de Estado",
           "preside_personas": [
             {
@@ -1116,7 +1116,8 @@
           "asuntos": "Asuntos de los protestantes y correspondencia con las provincias de su departamento",
           "ritmo": "Despacho con el Regente",
           "ritmo_conf": "probable",
-          "fuente": "Base del juego (mesa 1.II)"
+          "fuente": "Base del juego (mesa 1.II)",
+          "nota_interna": "Nombre funcional, no oficial: las secretarías se designaban por su titular o su departamento. La Vrillière secretario de Estado desde 1700, con el ramo de la R.P.R. y un lote de provincias; además secretario del Consejo de Regencia."
         },
         {
           "id": "cons-controleur",
