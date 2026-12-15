@@ -1843,7 +1843,9 @@
                   ],
                   "quiere": "Ver a su hija reina de España y cerrar la enemistad con Felipe V.",
                   "teme": "Que una ruptura reabra la hostilidad de Cellamare y de la guerra de 1719.",
-                  "conf": "probable"
+                  "conf": "probable",
+                  "apoya": "a",
+                  "fuerza": 5
                 },
                 {
                   "nombre": "Madrid",
@@ -1862,7 +1864,9 @@
                   "quiere": "Una hija reina de Francia y apoyo para los ducados italianos de Don Carlos.",
                   "teme": "Que París se eche atrás y le deje en ridículo ante Europa.",
                   "conf": "probable",
-                  "estamento": "extranjero"
+                  "estamento": "extranjero",
+                  "apoya": "a",
+                  "fuerza": 3
                 },
                 {
                   "nombre": "El despacho",
@@ -1876,7 +1880,9 @@
                   ],
                   "quiere": "La paz en el sur sin perder la alianza inglesa.",
                   "teme": "Que Londres lea las bodas como un bloque borbónico.",
-                  "conf": "probable"
+                  "conf": "probable",
+                  "apoya": "a",
+                  "fuerza": 3
                 },
                 {
                   "nombre": "La vieja diplomacia",
@@ -1893,7 +1899,9 @@
                   "quiere": "La amistad con el nieto de Luis XIV que siempre defendieron, por delante de la alianza inglesa.",
                   "teme": "Que las bodas sean un adorno y Dubois siga atado a Londres.",
                   "nota": "Torcy negoció la sucesión española para Luis XIV; Huxelles se negó en 1718 a firmar la Cuádruple Alianza contra España hasta que el Regente se lo exigió (Saint-Simon).",
-                  "conf": "probable"
+                  "conf": "probable",
+                  "apoya": "a",
+                  "fuerza": 2
                 },
                 {
                   "nombre": "La vieja corte",
@@ -1905,7 +1913,9 @@
                   ],
                   "quiere": "Un heredero cuanto antes para asegurar la línea de Luis XIV.",
                   "teme": "Que una prometida niña deje la sucesión abierta durante diez años.",
-                  "conf": "licencia"
+                  "conf": "licencia",
+                  "apoya": "c",
+                  "fuerza": 2
                 }
               ],
               "pregunta": "¿Se hace el intercambio en el Bidasoa?",
@@ -2385,7 +2395,9 @@
                 "Jean-Christian Petitfils, Le Régent (1986)",
                 "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
               ],
-              "nota_puntajes": "Puntajes arbitrarios de juego (acordados con el usuario, 2026-12-14). Inmediatos: 2 meses; prolongados: 2 años. Contadores de coronas, cuerpos y Estado, de −10 a +10. Requisitos del agente: solo internos, no se muestran sus números (REGLAS §0)."
+              "nota_puntajes": "Puntajes arbitrarios de juego (acordados con el usuario, 2026-12-14). Inmediatos: 2 meses; prolongados: 2 años. Contadores de coronas, cuerpos y Estado, de −10 a +10. Requisitos del agente: solo internos, no se muestran sus números (REGLAS §0).",
+              "codigo": "E1",
+              "nota_apoyos": "Opción favorita (apoya) y fuerza de cada bando: valores de juego arbitrarios (usuario, 2026-12-15), siguiendo «quien» de cada opción. Fuerza en puntos sin escala fija todavía."
             }
           },
           {
@@ -12417,7 +12429,8 @@
                     "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
                     "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
                     "Dangeau, Journal (ed. Soulié y Dussieux, 1854–1860)"
-                  ]
+                  ],
+                  "codigo": "E2"
                 },
                 "decision_corta": "Casa francesa para la Infanta",
                 "decision_fecha_iso": "1722-03-02"
@@ -12537,7 +12550,8 @@
                   "fuentes": [
                     "Carrière, Courdurié y Rebuffat, Marseille ville morte (1968)",
                     "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
-                  ]
+                  ],
+                  "codigo": "E3"
                 },
                 "decision_corta": "Se mantiene el cordón",
                 "decision_fecha_iso": "1722-01-31"
@@ -12661,7 +12675,8 @@
                   "fuentes": [
                     "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
                     "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)"
-                  ]
+                  ],
+                  "codigo": "E4"
                 },
                 "decision_corta": "Visa y reducción",
                 "decision_fecha_iso": "1722-01-31"
@@ -12765,7 +12780,8 @@
                   "consecuencias": [],
                   "fuentes": [
                     "Marcel Giraud, Histoire de la Louisiane française (1953–1974)"
-                  ]
+                  ],
+                  "codigo": "E5"
                 },
                 "decision_corta": "Nueva Orleans capital",
                 "decision_fecha_iso": "1722-01-31"
@@ -12889,7 +12905,8 @@
                   "fuentes": [
                     "Monique Cottret, Histoire du jansénisme (2016)",
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
-                  ]
+                  ],
+                  "codigo": "E6"
                 },
                 "decision_corta": "Se mantiene el acomodo",
                 "decision_fecha_iso": "1722-01-31"
@@ -13017,7 +13034,8 @@
                   "fuentes": [
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
                     "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)"
-                  ]
+                  ],
+                  "codigo": "E7"
                 },
                 "decision_corta": "Entrada de los cardenales",
                 "decision_fecha_iso": "1722-02-01"
@@ -13139,7 +13157,8 @@
                   "fuentes": [
                     "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
                     "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)"
-                  ]
+                  ],
+                  "codigo": "E8"
                 },
                 "decision_corta": "Cambrai se retrasa",
                 "decision_fecha_iso": "1722-01-31"
