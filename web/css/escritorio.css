@@ -1174,6 +1174,8 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .gab-hub-ficha[data-tipo="secretaria"]{background:linear-gradient(160deg,#1d3f8a,#13285a 70%,#0d1a3a)}
 .gab-hub-ficha[data-estado="suspendido"]{border-style:dashed;opacity:.85}
 .gab-hub-ficha:hover,.gab-hub-ficha:focus-visible{border-color:var(--gilt);transform:translateY(-2px);outline:none}
+.gab-hub-lat-sello{display:grid;place-items:center;margin:4px 0 8px;font-size:4.5rem;line-height:1}
+.gab-hub-lat-sello img{width:140px;height:140px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
 .gab-hub-dir{display:grid;gap:8px;justify-items:stretch;align-content:start;align-self:stretch;padding-left:12px;border-left:1px solid rgba(219,182,94,.3)}
 .gab-hub-dir-item{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;align-items:center;border-radius:8px;padding:3px}
 .gab-hub-dir-item[role=button]{cursor:pointer}

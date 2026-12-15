@@ -1043,6 +1043,7 @@ function openFichaConsejo(sec,c0,fRef,reset=false){
     const fecha=fRef?fmt(fRef):"";
     fi.append(...[
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{fi.hidden=true}},"×"),
+      el("div",{class:"gab-hub-lat-sello"},c.sello?el("img",{src:c.sello,alt:"Sello: "+(c.nombre_fr||c.nombre)}):el("span",{"aria-hidden":"true"},c.insignia||(/^Secretar|^Interventor/.test(c.nombre)?"📜":"🏛"))),
       el("span",{class:"label"},"Los consejos del Rey · "+fecha),
       el("h2",{class:"gab-ficha-title"},el("span",{},c.nombre)),
       c.nombre_fr?el("p",{class:"tipo-fr"},el("em",{},c.nombre_fr)):null,
