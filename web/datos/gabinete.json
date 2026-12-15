@@ -820,8 +820,8 @@
           "tramos": [
             {
               "desde": "1718-09-24",
-              "nombre": "Secretaría de Guerra",
-              "nombre_fr": "Secrétairerie d'État de la guerre",
+              "nombre": "Secretario de Guerra",
+              "nombre_fr": "Secrétaire d'État de la guerre",
               "estado": "activo",
               "estado_txt": "El Consejo de Guerra se suprimió el 24-IX-1718",
               "preside": "Secretario de Estado de la Guerra, con el Regente",
@@ -1038,8 +1038,8 @@
         },
         {
           "id": "cons-exteriores",
-          "nombre": "Secretaría de Exteriores",
-          "nombre_fr": "Secrétairerie d'État des affaires étrangères",
+          "nombre": "Secretario de Asuntos Exteriores",
+          "nombre_fr": "Secrétaire d'État des affaires étrangères",
           "gabinete_id": "gab-exterior",
           "asiento_id": null,
           "sello": "datos/sellos/secretaire_affaires_etrangeres.svg",
@@ -1074,8 +1074,8 @@
         },
         {
           "id": "cons-maison",
-          "nombre": "Secretaría de la Casa del Rey",
-          "nombre_fr": "Secrétairerie d'État de la Maison du Roi",
+          "nombre": "Secretario de la Casa del Rey",
+          "nombre_fr": "Secrétaire d'État de la Maison du Roi",
           "gabinete_id": "gab-5",
           "asiento_id": null,
           "sello": "datos/sellos/secretaire_maison_du_roi.svg",
@@ -1097,8 +1097,8 @@
         },
         {
           "id": "cons-rpr",
-          "nombre": "Secretaría de la R.P.R. y provincias",
-          "nombre_fr": "Secrétairerie d'État de la R.P.R.",
+          "nombre": "Secretario de la R.P.R. y provincias",
+          "nombre_fr": "Secrétaire d'État de la R.P.R.",
           "gabinete_id": "gab-4",
           "asiento_id": null,
           "sello": "datos/sellos/secretaire_de_la_guerre.svg",
@@ -1156,8 +1156,8 @@
         },
         {
           "id": "cons-sec-marina",
-          "nombre": "Secretaría de Marina",
-          "nombre_fr": "Secrétairerie d'État de la marine",
+          "nombre": "Secretario de Marina",
+          "nombre_fr": "Secrétaire d'État de la marine",
           "gabinete_id": "gab-3f",
           "asiento_id": null,
           "sello": "datos/sellos/secretaire_de_la_marine.svg",
