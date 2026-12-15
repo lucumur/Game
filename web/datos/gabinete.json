@@ -12904,6 +12904,62 @@
                   },
                   "bandos": [
                     {
+                      "nombre": "El Palais-Royal",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03",
+                          "papel": "Ordenó el Visa"
+                        },
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07",
+                          "papel": "Secretario de Exteriores"
+                        }
+                      ],
+                      "quiere": "Cerrar el Sistema sin hundir el crédito del Rey.",
+                      "teme": "Que el Parlamento y los rentistas le pasen la cuenta de Law.",
+                      "nota": "El Visa se ordena por decisión del Regente en enero de 1721 y lo ejecutan los Pâris.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5
+                    },
+                    {
+                      "nombre": "Los enemigos de Law",
+                      "miembros": [
+                        {
+                          "nombre": "Duque de Noailles",
+                          "id": "p24",
+                          "papel": "Ex presidente del Consejo de Finanzas"
+                        },
+                        {
+                          "nombre": "Mariscal de Villars",
+                          "id": "p23"
+                        }
+                      ],
+                      "quiere": "Que paguen los que se enriquecieron con el papel.",
+                      "teme": "Que los príncipes salgan impunes.",
+                      "nota": "Noailles dirigió la Cámara de Justicia de 1716 contra los financieros y fue desplazado por Law en 1718; Villars se mantuvo hostil al Sistema.",
+                      "conf": "licencia",
+                      "apoya": "d",
+                      "fuerza": 2
+                    },
+                    {
+                      "nombre": "El duque de Saint-Simon",
+                      "miembros": [
+                        {
+                          "nombre": "Duque de Saint-Simon",
+                          "id": "p22"
+                        }
+                      ],
+                      "quiere": "Cortar por lo sano y no prolongar el papel.",
+                      "teme": "Otra década de deuda y especuladores.",
+                      "nota": "En 1715 propuso al Regente la bancarrota y convocar los Estados Generales; sostiene la misma idea.",
+                      "conf": "licencia",
+                      "apoya": "c",
+                      "fuerza": 1
+                    },
+                    {
                       "nombre": "Los hermanos Pâris",
                       "miembros": [
                         {
