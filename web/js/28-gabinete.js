@@ -1670,7 +1670,6 @@ function gabMesaRegenciaEl(sec){
   const porPrec=(x,y)=>(ordEst[est(x)]??9)-(ordEst[est(y)]??9)||(precIdx[x.id]??99)-(precIdx[y.id]??99);
   const gDentro=vistos.filter(v=>!v.a._fuera&&v.a.estado!=="exilio").sort(porPrec);
   const gExilio=vistos.filter(v=>v.a.estado==="exilio").sort(porPrec);
-  const gSin=vistos.filter(v=>v.a._fuera&&v.a.estado!=="exilio").sort(porPrec);
   let nPrec=0;
   const tarjeta=(v,num)=>el("div",{class:"gab-comp-card","data-est":est(v)},mk(v.id,"prec",v.id==="cr-orleans",num));
   const grupoPrec=(tit,lista,numerar)=>lista.length?el("div",{class:"gab-prec-grupo"},
@@ -1718,7 +1717,6 @@ function gabMesaRegenciaEl(sec){
           el("span",{class:"gab-rel-ley"},...EST.map(([k,v])=>el("span",{class:"gab-rel-ley-it"},el("span",{class:"gab-comp-sw","data-est":k,"aria-hidden":"true"}),v)))),
         grupoPrec("En sesión",gDentro,true),
         grupoPrec("Apartados o desterrados",gExilio,false),
-        grupoPrec("Aún sin asiento o lejos del consejo",gSin,false),
         el("p",{class:"note"},"Por estamento (sangre real, cardenales, duques y pares, mariscales, ministros) y, dentro de cada uno, por el orden de asiento de Saint-Simon (t. XIII). La Vrillière se cuenta como secretario del consejo.")),
       facActivo?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo)):gabFacVacioEl(),
       /* Mesa de trabajo: a la izquierda los asuntos del periodo; a la derecha, la carta del elegido, sus partidos y el mapa. */
