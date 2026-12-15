@@ -1862,7 +1862,7 @@
                   "quiere": "Una hija reina de Francia y apoyo para los ducados italianos de Don Carlos.",
                   "teme": "Que París se eche atrás y le deje en ridículo ante Europa.",
                   "conf": "probable",
-                  "extranjero": true
+                  "estamento": "extranjero"
                 },
                 {
                   "nombre": "El despacho",
@@ -1870,7 +1870,8 @@
                     {
                       "nombre": "Dubois",
                       "id": "p07",
-                      "papel": "Arzobispo de Cambrai, aún sin asiento en el consejo"
+                      "papel": "Arzobispo de Cambrai, aún sin asiento en el consejo",
+                      "estamento": "curia"
                     }
                   ],
                   "quiere": "La paz en el sur sin perder la alianza inglesa.",
