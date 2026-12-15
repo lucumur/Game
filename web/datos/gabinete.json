@@ -811,10 +811,10 @@
           "tramos": [
             {
               "desde": "1718-09-24",
-              "nombre": "Despacho de la Guerra",
+              "nombre": "Secretaría de Guerra",
               "nombre_fr": "Secrétairerie d'État de la guerre",
-              "estado": "suspendido",
-              "estado_txt": "Consejo suprimido el 24-IX-1718; despacha el secretario de Estado",
+              "estado": "activo",
+              "estado_txt": "El Consejo de Guerra se suprimió el 24-IX-1718",
               "preside": "Secretario de Estado de la Guerra, con el Regente",
               "preside_personas": [
                 {
@@ -867,26 +867,9 @@
             {
               "desde": "1723-03-01",
               "estado": "suspendido",
-              "estado_txt": "El consejo cesa con la mayoría del Rey (marzo de 1723 a más tardar)",
-              "preside": "Secretario de Estado de la Marina",
-              "preside_personas": [
-                {
-                  "id": "p142",
-                  "nombre": "Fleuriau de Morville"
-                }
-              ],
-              "conf": "probable",
-              "nombre": "Despacho de la Marina",
-              "nombre_fr": "Secrétairerie d'État de la marine"
-            },
-            {
-              "desde": "1723-08-16",
-              "preside_personas": [
-                {
-                  "id": "p28",
-                  "nombre": "Maurepas"
-                }
-              ],
+              "estado_txt": "Cesa con la mayoría del Rey (marzo de 1723 a más tardar)",
+              "preside": "—",
+              "preside_personas": [],
               "conf": "probable"
             }
           ],
@@ -1032,7 +1015,7 @@
         },
         {
           "id": "cons-exteriores",
-          "nombre": "Despacho de Exteriores",
+          "nombre": "Secretaría de Exteriores",
           "nombre_fr": "Secrétairerie d'État des affaires étrangères",
           "gabinete_id": "gab-exterior",
           "asiento_id": null,
@@ -1066,7 +1049,7 @@
         },
         {
           "id": "cons-maison",
-          "nombre": "Despacho de la Casa del Rey",
+          "nombre": "Secretaría de la Casa del Rey",
           "nombre_fr": "Secrétairerie d'État de la Maison du Roi",
           "gabinete_id": "gab-5",
           "asiento_id": null,
@@ -1088,7 +1071,7 @@
         },
         {
           "id": "cons-rpr",
-          "nombre": "Despacho de La Vrillière",
+          "nombre": "Secretaría de La Vrillière",
           "nombre_fr": "Secrétairerie d'État de la R.P.R.",
           "gabinete_id": "gab-4",
           "asiento_id": null,
@@ -1107,6 +1090,87 @@
           "ritmo": "Despacho con el Regente",
           "ritmo_conf": "probable",
           "fuente": "Base del juego (mesa 1.II)"
+        },
+        {
+          "id": "cons-controleur",
+          "nombre": "Interventor General de Finanzas",
+          "nombre_fr": "Contrôle général des finances",
+          "gabinete_id": "gab-finanzas",
+          "asiento_id": "cf-controleur",
+          "sello": "datos/sellos/controleur_general_finances.svg",
+          "estado": "activo",
+          "estado_txt": "Ministro de Finanzas, sin rango de secretario de Estado",
+          "preside": "Interventor General",
+          "preside_personas": [
+            {
+              "nombre": "Le Peletier de La Houssaye"
+            }
+          ],
+          "conf": "confirmado",
+          "asuntos": "Hacienda, deuda, recaudación e intendencias",
+          "ritmo": "Despacho con el Regente",
+          "ritmo_conf": "probable",
+          "fuente": "Base del juego (mesa 1.II)",
+          "tramos": [
+            {
+              "desde": "1722-04-21",
+              "preside_personas": [
+                {
+                  "id": "p26",
+                  "nombre": "Charles Gaspard Dodun"
+                }
+              ],
+              "conf": "confirmado"
+            }
+          ]
+        },
+        {
+          "id": "cons-sec-marina",
+          "nombre": "Secretaría de Marina",
+          "nombre_fr": "Secrétairerie d'État de la marine",
+          "gabinete_id": "gab-3f",
+          "asiento_id": null,
+          "sello": "datos/sellos/secretaire_de_la_marine.svg",
+          "estado": "activo",
+          "estado_txt": "Convive con el Consejo de Marina hasta 1723",
+          "preside": "Secretario de Estado",
+          "preside_personas": [
+            {
+              "id": "p25",
+              "nombre": "Joseph Fleuriau d'Armenonville"
+            }
+          ],
+          "conf": "confirmado",
+          "asuntos": "Armada, galeras, arsenales, colonias y consulados",
+          "ritmo": "Despacho con el Regente",
+          "ritmo_conf": "probable",
+          "fuente": "Base del juego (mesa 1.II)",
+          "tramos": [
+            {
+              "desde": "1722-02-28",
+              "preside_personas": [
+                {
+                  "id": "p142",
+                  "nombre": "Fleuriau de Morville"
+                }
+              ],
+              "conf": "confirmado"
+            },
+            {
+              "desde": "1723-03-01",
+              "estado_txt": "Sola al frente de la Marina"
+            },
+            {
+              "desde": "1723-08-16",
+              "preside_personas": [
+                {
+                  "id": "p28",
+                  "nombre": "Maurepas"
+                }
+              ],
+              "conf": "probable"
+            }
+          ]
         }
       ],
       "relevos": {
@@ -5187,17 +5251,17 @@
           "cons-en-haut",
           "cons-despachos",
           "cons-finanzas",
-          "cons-comercio"
-        ],
-        "der": [
-          "cons-exteriores",
-          "cons-guerra",
-          "cons-marina",
-          "cons-maison"
-        ],
-        "base": [
+          "cons-comercio",
           "cons-conciencia",
           "cons-privado",
+          "cons-marina"
+        ],
+        "der": [
+          "cons-controleur",
+          "cons-exteriores",
+          "cons-guerra",
+          "cons-sec-marina",
+          "cons-maison",
           "cons-rpr"
         ]
       }
