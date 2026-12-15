@@ -1992,7 +1992,8 @@
                         }
                       ]
                     }
-                  }
+                  },
+                  "origen": "Lo pactado en 1721: el tratado de Madrid y la doble boda que el Regente y Dubois negociaron para cerrar la guerra de 1719."
                 },
                 {
                   "id": "b",
@@ -2059,7 +2060,8 @@
                         }
                       ]
                     }
-                  }
+                  },
+                  "origen": "La sugieren los prudentes, inquietos por el viaje de una niña de tres años en pleno invierno."
                 },
                 {
                   "id": "c",
@@ -2120,7 +2122,8 @@
                         }
                       ]
                     }
-                  }
+                  },
+                  "origen": "La vieja corte la susurra: casar a la hija del Regente y no atar al Rey a una niña que tardará diez años en darle herederos."
                 },
                 {
                   "id": "d",
@@ -2191,7 +2194,8 @@
                         }
                       ]
                     }
-                  }
+                  },
+                  "origen": "Nadie la propone en voz alta, pero está en el aire: un Rey de doce años prometido a una niña de tres inquieta a quien piensa en la sucesión."
                 },
                 {
                   "id": "e",
@@ -2267,7 +2271,8 @@
                         }
                       ]
                     }
-                  }
+                  },
+                  "origen": "un compromiso que se ratifica más tarde da a Francia una salida legal sin ofender a Madrid. Requiere a alguien versado en derecho canónico."
                 },
                 {
                   "id": "f",
@@ -2361,7 +2366,8 @@
                         }
                       ]
                     }
-                  }
+                  },
+                  "origen": "convierte la futura ruptura en un trato con precio y evita que Madrid se eche en brazos del Emperador."
                 }
               ],
               "pieza": {
@@ -12335,7 +12341,9 @@
                       ],
                       "quiere": "Una casa francesa bajo su mando.",
                       "teme": "Damas españolas que la vigilen.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 4
                     },
                     {
                       "nombre": "Madrid",
@@ -12347,7 +12355,10 @@
                       ],
                       "quiere": "Damas españolas junto a su hija.",
                       "teme": "Que la Infanta olvide España.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3,
+                      "estamento": "extranjero"
                     },
                     {
                       "nombre": "Las familias de corte",
@@ -12363,7 +12374,9 @@
                       ],
                       "quiere": "Plazas para sus hijas.",
                       "teme": "Quedarse fuera.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 2
                     }
                   ],
                   "pregunta": "¿Quién sirve a la Infanta?",
@@ -12383,7 +12396,44 @@
                           "texto": "Pocas españolas se quedan.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "La salida sencilla y barata: es la costumbre de la casa de Francia y pone a la niña en manos de quien ya crió al Rey. Molesta a Madrid, pero poco.",
+                      "origen": "Lo pide Madame de Ventadour y es la costumbre: la reina extranjera se hace francesa al cruzar la frontera. María Teresa conservó una servidumbre española en 1660 y la corte lo recuerda como un error.",
+                      "requisitos": {
+                        "texto": "una gobernanta francesa de prestigio disponible.",
+                        "situacion": [
+                          "Gobernanta de los Hijos de Francia en el cargo"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Nobleza",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "b",
@@ -12395,7 +12445,44 @@
                           "texto": "Rivalidades en la cámara de la niña.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Contenta a todos a medias y siembra rivalidades en la cámara de una niña de tres años.",
+                      "origen": "Término medio que propone el embajador de Madrid para no volver con las manos vacías.",
+                      "requisitos": {
+                        "texto": "embajador español en la corte que lo negocie.",
+                        "situacion": [
+                          "Embajada de España en París"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "c",
@@ -12407,7 +12494,108 @@
                           "texto": "Una futura reina extranjera en su propia corte.",
                           "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Una futura reina servida por extranjeros en su propia corte: había mejores salidas.",
+                      "origen": "Es lo que querría Felipe V, que no desea que su hija olvide España; nadie en París lo defiende.",
+                      "requisitos": {
+                        "texto": "Francia en deuda con España.",
+                        "situacion": [
+                          "Francia–España lealtad ≥ +2"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Nobleza",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": -2,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Casa francesa con una camarera española y correo directo a Madrid",
+                      "conf": "licencia",
+                      "resumen": "Ventadour manda la casa; una sola dama de confianza de la reina Isabel se queda junto a la niña y escribe a Madrid.",
+                      "quien": "Un cortesano hábil",
+                      "consecuencias": [
+                        {
+                          "texto": "La educación sigue en manos francesas.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Felipe V recibe noticias de su hija por alguien suyo.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "Un gesto barato que desactiva la queja de Madrid sin ceder nada importante.",
+                      "origen": "Da a Madrid una persona, no una casa: Felipe V tendría ojos junto a su hija y Ventadour seguiría mandando. Cuesta una plaza.",
+                      "requisitos": {
+                        "texto": "una gobernanta francesa y alguien en la mesa con mano para la corte.",
+                        "situacion": [
+                          "Gobernanta de los Hijos de Francia en el cargo"
+                        ],
+                        "agente": {
+                          "via": "decisor o consejero",
+                          "min": {
+                            "relaciones_publicas": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Nobleza",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      }
                     }
                   ],
                   "pieza": {
@@ -12430,10 +12618,12 @@
                     "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
                     "Dangeau, Journal (ed. Soulié y Dussieux, 1854–1860)"
                   ],
-                  "codigo": "E2"
+                  "codigo": "E2",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
                 },
                 "decision_corta": "Casa francesa para la Infanta",
-                "decision_fecha_iso": "1722-03-02"
+                "decision_fecha_iso": "1722-03-02",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-01-peste",
@@ -12467,7 +12657,9 @@
                       ],
                       "quiere": "Que no llegue a París ni a Lyon.",
                       "teme": "Un rebrote.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 4
                     },
                     {
                       "nombre": "Provenza",
@@ -12479,7 +12671,10 @@
                       ],
                       "quiere": "Volver a comerciar.",
                       "teme": "Otra ola.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 2,
+                      "estamento": "curia"
                     },
                     {
                       "nombre": "Los comerciantes",
@@ -12491,7 +12686,9 @@
                       ],
                       "quiere": "Abrir los puertos.",
                       "teme": "La ruina.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3
                     }
                   ],
                   "pregunta": "¿Se mantiene el cordón sanitario?",
@@ -12511,7 +12708,50 @@
                           "texto": "La peste no pasa del sur.",
                           "conf": "confirmado"
                         }
-                      ]
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "Prudente y eficaz: el mal se aletarga con el frío y vuelve con el calor, y el cordón es lo único que lo ha frenado.",
+                      "origen": "Lo sostiene el secretario de Guerra, que tiene las tropas en las líneas, con el consejo de los médicos de Montpellier.",
+                      "requisitos": {
+                        "texto": "tropas disponibles en el sur y algo de dinero.",
+                        "situacion": [
+                          "Tropas en las líneas del Ródano y la Durance",
+                          "Tesoro ≥ −6"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": -1
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": -1
+                            },
+                            {
+                              "contador": "Salud pública",
+                              "delta": 1
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Salud pública",
+                              "delta": 2
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": 1
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "b",
@@ -12523,7 +12763,43 @@
                           "texto": "Riesgo de extender el contagio.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "F",
+                      "calificacion_nota": "Abrir en pleno invierno, con el mal solo dormido, es jugarse Lyon y quizá París por unos meses de comercio.",
+                      "origen": "Lo piden los comerciantes de Marsella y de Lyon y la Compañía de las Indias, que viven del comercio de Levante.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 2
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": 1
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Salud pública",
+                              "delta": -4
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": -2
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "c",
@@ -12535,7 +12811,50 @@
                           "texto": "Provenza se arruina más.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Seguro, pero arruina más a Provenza y al Tesoro sin ganar casi nada sobre la opción A.",
+                      "origen": "Lo piden los médicos más alarmados y los intendentes de las provincias vecinas.",
+                      "requisitos": {
+                        "texto": "tropas y dinero de sobra.",
+                        "situacion": [
+                          "Tropas en las líneas del Ródano y la Durance",
+                          "Tesoro ≥ −3"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": -2
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": -2
+                            },
+                            {
+                              "contador": "Salud pública",
+                              "delta": 2
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Salud pública",
+                              "delta": 2
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": -1
+                            }
+                          ]
+                        }
+                      }
                     }
                   ],
                   "pieza": {
@@ -12551,10 +12870,12 @@
                     "Carrière, Courdurié y Rebuffat, Marseille ville morte (1968)",
                     "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
                   ],
-                  "codigo": "E3"
+                  "codigo": "E3",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
                 },
                 "decision_corta": "Se mantiene el cordón",
-                "decision_fecha_iso": "1722-01-31"
+                "decision_fecha_iso": "1722-01-31",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-01-finanzas",
@@ -12592,7 +12913,9 @@
                       ],
                       "quiere": "Reducir la deuda del papel.",
                       "teme": "Que los ricos del Sistema escapen.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 4
                     },
                     {
                       "nombre": "Los accionistas",
@@ -12604,19 +12927,23 @@
                       ],
                       "quiere": "Conservar sus ganancias.",
                       "teme": "La confiscación.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3
                     },
                     {
                       "nombre": "El contralor",
                       "miembros": [
                         {
-                          "nombre": "Charles Gaspard Dodun",
-                          "id": "p26"
+                          "nombre": "Le Peletier de La Houssaye",
+                          "papel": "Contralor general hasta abril de 1722"
                         }
                       ],
                       "quiere": "Pagar las rentas.",
                       "teme": "Otra crisis.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 2
                     }
                   ],
                   "pregunta": "¿Cómo se liquida el Sistema?",
@@ -12636,7 +12963,46 @@
                           "texto": "Los grandes especuladores son tasados.",
                           "conf": "confirmado"
                         }
-                      ]
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Sencillo y eficaz: reduce la deuda del papel cargando más a quien más ganó y protege a los pequeños rentistas.",
+                      "origen": "Plan de los hermanos Pâris, que llevan el visa desde 1721 con un ejército de escribanos.",
+                      "requisitos": {
+                        "texto": "financieros capaces de llevar el visa.",
+                        "situacion": [
+                          "Hermanos Pâris al servicio del gobierno"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 1
+                            },
+                            {
+                              "contador": "Nobleza",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 3
+                            },
+                            {
+                              "contador": "Crédito",
+                              "delta": 1
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "b",
@@ -12648,7 +13014,40 @@
                           "texto": "La deuda vuelve a dispararse.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "F",
+                      "calificacion_nota": "Devuelve a la deuda todo lo que el Sistema infló: el Tesoro no puede pagarlo.",
+                      "origen": "Lo piden los grandes accionistas, con Monsieur le Duc a la cabeza.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": -4
+                            },
+                            {
+                              "contador": "Crédito",
+                              "delta": -2
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "c",
@@ -12660,7 +13059,108 @@
                           "texto": "Ruina de muchos rentistas.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "La vieja receta: alivia el Tesoro pero arruina a los rentistas y hunde el crédito para años.",
+                      "origen": "La proponen los duros del Consejo de Finanzas, como en las bancarrotas de Luis XIV.",
+                      "requisitos": {
+                        "texto": "un contralor dispuesto.",
+                        "situacion": [
+                          "Contralor general en el cargo"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 2
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Crédito",
+                              "delta": -3
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": 1
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Visa y tasa inmediata a los grandes ganadores, sin excepción de príncipes",
+                      "conf": "licencia",
+                      "resumen": "Al visa se suma desde ya una tasa extraordinaria sobre los mayores beneficios del Sistema, Monsieur le Duc incluido.",
+                      "quien": "Un gobernante firme",
+                      "consecuencias": [
+                        {
+                          "texto": "El Tesoro cobra pronto y de quien puede pagar.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los Condé se vuelven enemigos declarados.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "Más justa y más rápida que la opción A, pero exige enfrentarse al primer príncipe de la sangre.",
+                      "origen": "Cobrar ya a quien más ganó con el Sistema, sin excepciones, reparte mejor el ajuste y llena antes el Tesoro que esperar al final del visa.",
+                      "requisitos": {
+                        "texto": "los hermanos Pâris y alguien en la mesa con autoridad para tasar a un príncipe.",
+                        "situacion": [
+                          "Hermanos Pâris al servicio del gobierno"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "liderazgo": 7,
+                            "economizacion": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 2
+                            },
+                            {
+                              "contador": "Nobleza",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 4
+                            },
+                            {
+                              "contador": "Crédito",
+                              "delta": 1
+                            }
+                          ]
+                        }
+                      }
                     }
                   ],
                   "pieza": {
@@ -12676,10 +13176,12 @@
                     "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
                     "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)"
                   ],
-                  "codigo": "E4"
+                  "codigo": "E4",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0). El contralor en enero de 1722 es Le Peletier de La Houssaye; Dodun entra el 21-IV-1722. Fecha de la tasa sobre los grandes ganadores (¿arrêt de sept. 1722?) sin cotejar."
                 },
                 "decision_corta": "Visa y reducción",
-                "decision_fecha_iso": "1722-01-31"
+                "decision_fecha_iso": "1722-01-31",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-01-luisiana",
@@ -12708,7 +13210,9 @@
                       "miembros": [],
                       "quiere": "Una colonia rentable.",
                       "teme": "Perder más dinero.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 3
                     },
                     {
                       "nombre": "Bienville",
@@ -12719,14 +13223,18 @@
                       ],
                       "quiere": "La capital en el río.",
                       "teme": "Quedarse en la costa.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 2
                     },
                     {
                       "nombre": "Los colonos",
                       "miembros": [],
                       "quiere": "Tierras y abastecimiento.",
                       "teme": "La miseria.",
-                      "conf": "licencia"
+                      "conf": "licencia",
+                      "apoya": "b",
+                      "fuerza": 1
                     }
                   ],
                   "pregunta": "¿Dónde está la capital?",
@@ -12742,7 +13250,45 @@
                           "texto": "Nueva Orleans capital en 1722.",
                           "conf": "confirmado"
                         }
-                      ]
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "El sitio es malo de clima pero excelente de posición: domina el río y la ruta de los Illinois, y está a cubierto de escuadras y huracanes.",
+                      "origen": "Bienville lo pide desde que fundó Nueva Orleans en 1718; los directores de la Compañía lo aprueban.",
+                      "requisitos": {
+                        "texto": "la Compañía de las Indias dispuesta a invertir.",
+                        "situacion": [
+                          "Compañía de las Indias en funciones"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Colonias",
+                              "delta": 1
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": -1
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Colonias",
+                              "delta": 2
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": 1
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "b",
@@ -12754,7 +13300,30 @@
                           "texto": "Un puerto expuesto.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Un puerto expuesto a los huracanes y a cualquier escuadra, y lejos del río que da sentido a la colonia.",
+                      "origen": "Lo defienden oficiales instalados en la costa, que temen las crecidas del río.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": []
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Colonias",
+                              "delta": -1
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "c",
@@ -12766,7 +13335,40 @@
                           "texto": "Fin de la Luisiana francesa.",
                           "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "F",
+                      "calificacion_nota": "Entrega el Misisipi a España o a Inglaterra por ahorrar lo que ya se ha perdido.",
+                      "origen": "Lo murmuran los accionistas arruinados por la caída del Sistema.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 1
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Colonias",
+                              "delta": -4
+                            },
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      }
                     }
                   ],
                   "pieza": {
@@ -12781,10 +13383,12 @@
                   "fuentes": [
                     "Marcel Giraud, Histoire de la Louisiane française (1953–1974)"
                   ],
-                  "codigo": "E5"
+                  "codigo": "E5",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
                 },
                 "decision_corta": "Nueva Orleans capital",
-                "decision_fecha_iso": "1722-01-31"
+                "decision_fecha_iso": "1722-01-31",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-01-unigenitus",
@@ -12822,7 +13426,10 @@
                       ],
                       "quiere": "Rechazar la bula.",
                       "teme": "La persecución.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 2,
+                      "estamento": "curia"
                     },
                     {
                       "nombre": "Los constitucionarios",
@@ -12838,7 +13445,10 @@
                       ],
                       "quiere": "Imponer la bula.",
                       "teme": "El jansenismo en los seminarios.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3,
+                      "estamento": "curia"
                     },
                     {
                       "nombre": "El arzobispo de París",
@@ -12850,7 +13460,10 @@
                       ],
                       "quiere": "La paz en su diócesis.",
                       "teme": "Ser tachado de hereje.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 3,
+                      "estamento": "curia"
                     }
                   ],
                   "pregunta": "¿Qué se hace con la Unigenitus?",
@@ -12866,7 +13479,33 @@
                           "texto": "La querella sigue sin estallar del todo.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Compra tranquilidad, pero no resuelve nada: la querella volverá con más fuerza.",
+                      "origen": "Es la línea del Regente desde el acomodo de 1720: silencio impuesto a los dos bandos.",
+                      "requisitos": {
+                        "texto": "el arzobispo de París dentro del acomodo.",
+                        "situacion": [
+                          "Acomodo de 1720 vigente"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": []
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "b",
@@ -12878,7 +13517,44 @@
                           "texto": "El Parlamento protesta.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Contenta a Roma y a los constitucionarios, pero lleva la querella al Parlamento y la enciende.",
+                      "origen": "La piden los cardenales de Bissy y de Rohan, con el apoyo de Roma.",
+                      "requisitos": {
+                        "texto": "buena relación con Roma.",
+                        "situacion": [
+                          "Francia–Roma lealtad ≥ 0"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": -2,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "c",
@@ -12890,7 +13566,101 @@
                           "texto": "Ruptura con Roma.",
                           "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "F",
+                      "calificacion_nota": "Ruptura con Roma cuando Dubois acaba de recibir de ella el capelo.",
+                      "origen": "Es lo que piden los obispos apelantes, Soanen y Colbert.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -3,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -3,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Pedir a Roma una explicación doctrinal de la bula y amnistiar a los apelantes que la acepten",
+                      "conf": "licencia",
+                      "resumen": "Se negocia con el papa un texto que aclare la bula; quien la acepte con esa explicación queda en paz y quien no, solo.",
+                      "quien": "Un canonista con crédito en Roma",
+                      "consecuencias": [
+                        {
+                          "texto": "Muchos apelantes moderados vuelven al redil.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los irreductibles quedan aislados.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Divide a los apelantes y desarma al Parlamento a bajo coste, si Roma colabora.",
+                      "origen": "Usa el crédito de Dubois en Roma para cerrar la herida desde arriba en vez de taparla o ensancharla.",
+                      "requisitos": {
+                        "texto": "buena relación con Roma y alguien en la mesa versado en teología.",
+                        "situacion": [
+                          "Francia–Roma lealtad ≥ +1"
+                        ],
+                        "agente": {
+                          "via": "decisor o consejero",
+                          "min": {
+                            "saber_eclesiastico": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      }
                     }
                   ],
                   "pieza": {
@@ -12906,10 +13676,12 @@
                     "Monique Cottret, Histoire du jansénisme (2016)",
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
                   ],
-                  "codigo": "E6"
+                  "codigo": "E6",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
                 },
                 "decision_corta": "Se mantiene el acomodo",
-                "decision_fecha_iso": "1722-01-31"
+                "decision_fecha_iso": "1722-01-31",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-01-precedencia",
@@ -12947,7 +13719,10 @@
                       ],
                       "quiere": "El asiento y la precedencia.",
                       "teme": "Quedarse fuera.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 4,
+                      "estamento": "curia"
                     },
                     {
                       "nombre": "Duques y mariscales",
@@ -12967,7 +13742,9 @@
                       ],
                       "quiere": "No ceder el paso.",
                       "teme": "La humillación.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 3
                     },
                     {
                       "nombre": "El Regente",
@@ -12979,7 +13756,9 @@
                       ],
                       "quiere": "Un consejo útil.",
                       "teme": "Un consejo vacío.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5
                     }
                   ],
                   "pregunta": "¿Se pone en el orden del día?",
@@ -12995,7 +13774,44 @@
                           "texto": "Duques y mariscales se ausentan.",
                           "conf": "confirmado"
                         }
-                      ]
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Dubois gana su asiento, pero el consejo se arriesga a perder a duques y mariscales y a quedarse sin peso.",
+                      "origen": "Lo exige Dubois, cardenal desde julio de 1721, con los precedentes de Richelieu y Mazarino; Rohan entra con él.",
+                      "requisitos": {
+                        "texto": "un cardenal ministro en la corte.",
+                        "situacion": [
+                          "Dubois cardenal"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": -2,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "b",
@@ -13007,7 +13823,42 @@
                           "texto": "Roma protesta.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "La salida más barata: Dubois entra y nadie tiene que ceder el paso.",
+                      "origen": "La sugieren los prudentes: un rango aparte, como el de los ministros de Estado, sin tocar la precedencia.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a contrariar a Dubois.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "c",
@@ -13019,7 +13870,37 @@
                           "texto": "Dubois se enoja.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Solo aplaza el choque y enfada al hombre que dirige la política exterior.",
+                      "origen": "Es lo que piden los pares para ganar tiempo.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      }
                     }
                   ],
                   "pieza": {
@@ -13035,10 +13916,12 @@
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
                     "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)"
                   ],
-                  "codigo": "E7"
+                  "codigo": "E7",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
                 },
                 "decision_corta": "Entrada de los cardenales",
-                "decision_fecha_iso": "1722-02-01"
+                "decision_fecha_iso": "1722-02-01",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-01-exteriores",
@@ -13072,7 +13955,10 @@
                       ],
                       "quiere": "Ganar tiempo sin romper.",
                       "teme": "Un congreso que fracase.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5,
+                      "estamento": "curia"
                     },
                     {
                       "nombre": "Madrid",
@@ -13084,7 +13970,10 @@
                       ],
                       "quiere": "Gibraltar e Italia.",
                       "teme": "Otra promesa vacía.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3,
+                      "estamento": "extranjero"
                     },
                     {
                       "nombre": "Londres",
@@ -13096,7 +13985,10 @@
                       ],
                       "quiere": "No ceder Gibraltar.",
                       "teme": "Un bloque borbónico.",
-                      "conf": "probable"
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 3,
+                      "estamento": "extranjero"
                     }
                   ],
                   "pregunta": "¿Se abre ya el congreso de Cambrai?",
@@ -13112,7 +14004,44 @@
                           "texto": "El congreso solo se abre de verdad en 1724.",
                           "conf": "confirmado"
                         }
-                      ]
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Gana tiempo y salva las bodas, pero deja a Madrid y a Viena tiempo para entenderse sin Francia.",
+                      "origen": "Es la línea de Dubois: negociar en secreto y abrir el congreso solo cuando el acuerdo esté hecho.",
+                      "requisitos": {
+                        "texto": "alianza inglesa vigente.",
+                        "situacion": [
+                          "Francia–Inglaterra lealtad ≥ +1"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Imperio",
+                              "delta": 1,
+                              "eje": "hostilidad"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "b",
@@ -13124,7 +14053,42 @@
                           "texto": "Choque abierto sobre Gibraltar.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Un fracaso público sobre Gibraltar en plena luna de miel con España.",
+                      "origen": "Lo pide Madrid, que solo quiere hablar de Gibraltar y de Italia.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "c",
@@ -13136,7 +14100,103 @@
                           "texto": "España busca a Viena.",
                           "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "F",
+                      "calificacion_nota": "Rompe el marco de la paz de 1720 y empuja a España hacia el Emperador.",
+                      "origen": "La sugieren algunos prudentes cansados de esperar.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Imperio",
+                              "delta": 1,
+                              "eje": "hostilidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Imperio",
+                              "delta": 2,
+                              "eje": "hostilidad"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Mediar en secreto entre Madrid y Viena sobre Italia y dejar Gibraltar fuera",
+                      "conf": "licencia",
+                      "resumen": "Francia arregla con Viena la investidura de Parma y Toscana para Don Carlos y deja que Madrid y Londres se entiendan solos sobre Gibraltar.",
+                      "quien": "Un diplomático previsor",
+                      "consecuencias": [
+                        {
+                          "texto": "Madrid obtiene en Italia lo que más quiere, por mano de Francia.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Viena y Madrid no tienen motivo para entenderse a espaldas de París.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "Quita a Madrid la razón para buscar al Emperador, que es el peor escenario que señala la carta.",
+                      "origen": "El peligro que la carta señala es un acuerdo Madrid–Viena sin Francia; ponerse en medio del asunto italiano lo desactiva sin tocar Gibraltar.",
+                      "requisitos": {
+                        "texto": "alianza inglesa vigente, una relación tolerable con Viena y un diplomático previsor.",
+                        "situacion": [
+                          "Francia–Inglaterra lealtad ≥ +1",
+                          "Francia–Imperio hostilidad ≤ +1"
+                        ],
+                        "agente": {
+                          "via": "decisor o consejero",
+                          "min": {
+                            "relaciones_publicas": 7,
+                            "planificacion": 7
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Imperio",
+                              "delta": -1,
+                              "eje": "hostilidad"
+                            }
+                          ]
+                        }
+                      }
                     }
                   ],
                   "pieza": {
@@ -13158,10 +14218,12 @@
                     "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)",
                     "Lucien Bély, Les relations internationales en Europe, XVIIe–XVIIIe siècles (PUF, 1992)"
                   ],
-                  "codigo": "E8"
+                  "codigo": "E8",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0)."
                 },
                 "decision_corta": "Cambrai se retrasa",
-                "decision_fecha_iso": "1722-01-31"
+                "decision_fecha_iso": "1722-01-31",
+                "mesa_facciones": true
               }
             ],
             "agentes": [
