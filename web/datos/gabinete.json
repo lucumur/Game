@@ -12,6 +12,12 @@
   },
   "ramas": [
     {
+      "id": "panorama",
+      "nombre": "Panorama",
+      "subtitulo": "Los consejos y las secretarías del Rey, y quién los dirige en cada fecha.",
+      "raiz_id": "gab-1"
+    },
+    {
       "id": "consejos",
       "nombre": "Mesa de Gobierno",
       "subtitulo": "Gobierno central, Secretarías de Estado, Consejos del Rey y alta administración.",
@@ -520,7 +526,8 @@
                 },
                 {
                   "id": "p07",
-                  "nombre": "Guillaume Dubois"
+                  "nombre": "Guillaume Dubois",
+                  "papel": "Primer ministro"
                 }
               ],
               "conf": "confirmado"
@@ -533,7 +540,8 @@
               "preside_personas": [
                 {
                   "id": "p07",
-                  "nombre": "Guillaume Dubois"
+                  "nombre": "Guillaume Dubois",
+                  "papel": "Primer ministro"
                 }
               ],
               "estado_txt": "Fin de la Regencia; el Rey aún no despacha solo",
@@ -799,7 +807,8 @@
           "preside_personas": [
             {
               "id": "p23",
-              "nombre": "Claude Louis Hector de Villars"
+              "nombre": "Claude Louis Hector de Villars",
+              "papel": "Mariscal, presidente del consejo"
             }
           ],
           "miembros": "Mariscales y tenientes generales",
@@ -819,7 +828,8 @@
               "preside_personas": [
                 {
                   "id": "p27",
-                  "nombre": "Claude Le Blanc"
+                  "nombre": "Claude Le Blanc",
+                  "papel": "Secretario de Estado"
                 }
               ],
               "miembros": "Secretario de Estado y sus primeros oficiales; lo mayor sube al Consejo de Regencia",
@@ -830,7 +840,8 @@
               "preside": "Secretario de Estado de la Guerra (Le Blanc, desgraciado el 1-VII-1723)",
               "preside_personas": [
                 {
-                  "nombre": "Marqués de Breteuil"
+                  "nombre": "Marqués de Breteuil",
+                  "papel": "Secretario de Estado"
                 }
               ],
               "conf": "probable"
@@ -850,11 +861,13 @@
           "preside_personas": [
             {
               "id": "p20",
-              "nombre": "Luis Alejandro de Borbón"
+              "nombre": "Luis Alejandro de Borbón",
+              "papel": "Almirante, jefe del consejo"
             },
             {
               "id": "p116",
-              "nombre": "Victor-Marie d'Estrées"
+              "nombre": "Victor-Marie d'Estrées",
+              "papel": "Mariscal, presidente"
             }
           ],
           "miembros": "Oficiales generales de marina y consejeros; desde febrero de 1722 convive con el secretario de Estado de Marina",
@@ -892,11 +905,13 @@
           "fuente": "Base del juego (rama Comercio)",
           "preside_personas": [
             {
-              "nombre": "Le Peletier de La Houssaye"
+              "nombre": "Le Peletier de La Houssaye",
+              "papel": "Interventor General"
             },
             {
               "id": "p25",
-              "nombre": "Joseph Fleuriau d'Armenonville"
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "papel": "Secretario de Marina"
             }
           ],
           "tramos": [
@@ -904,11 +919,13 @@
               "desde": "1722-02-28",
               "preside_personas": [
                 {
-                  "nombre": "Le Peletier de La Houssaye"
+                  "nombre": "Le Peletier de La Houssaye",
+                  "papel": "Interventor General"
                 },
                 {
                   "id": "p142",
-                  "nombre": "Fleuriau de Morville"
+                  "nombre": "Fleuriau de Morville",
+                  "papel": "Secretario de Marina"
                 }
               ],
               "conf": "confirmado"
@@ -918,11 +935,13 @@
               "preside_personas": [
                 {
                   "id": "p26",
-                  "nombre": "Charles Gaspard Dodun"
+                  "nombre": "Charles Gaspard Dodun",
+                  "papel": "Interventor General"
                 },
                 {
                   "id": "p142",
-                  "nombre": "Fleuriau de Morville"
+                  "nombre": "Fleuriau de Morville",
+                  "papel": "Secretario de Marina"
                 }
               ],
               "conf": "probable"
@@ -932,11 +951,13 @@
               "preside_personas": [
                 {
                   "id": "p26",
-                  "nombre": "Charles Gaspard Dodun"
+                  "nombre": "Charles Gaspard Dodun",
+                  "papel": "Interventor General"
                 },
                 {
                   "id": "p28",
-                  "nombre": "Maurepas"
+                  "nombre": "Maurepas",
+                  "papel": "Secretario de Marina"
                 }
               ],
               "conf": "probable"
@@ -996,7 +1017,8 @@
           "preside_personas": [
             {
               "id": "p141",
-              "nombre": "Henri François d'Aguesseau"
+              "nombre": "Henri François d'Aguesseau",
+              "papel": "Canciller"
             }
           ],
           "tramos": [
@@ -1006,7 +1028,8 @@
               "preside_personas": [
                 {
                   "id": "p25",
-                  "nombre": "Joseph Fleuriau d'Armenonville"
+                  "nombre": "Joseph Fleuriau d'Armenonville",
+                  "papel": "Guardasellos"
                 }
               ],
               "conf": "confirmado"
@@ -1026,7 +1049,8 @@
           "preside_personas": [
             {
               "id": "p07",
-              "nombre": "Guillaume Dubois"
+              "nombre": "Guillaume Dubois",
+              "papel": "Secretario de Estado"
             }
           ],
           "conf": "confirmado",
@@ -1040,7 +1064,8 @@
               "preside_personas": [
                 {
                   "id": "p142",
-                  "nombre": "Fleuriau de Morville"
+                  "nombre": "Fleuriau de Morville",
+                  "papel": "Secretario de Estado"
                 }
               ],
               "conf": "probable"
@@ -1060,7 +1085,8 @@
           "preside_personas": [
             {
               "id": "p28",
-              "nombre": "Maurepas"
+              "nombre": "Maurepas",
+              "papel": "Secretario de Estado"
             }
           ],
           "conf": "confirmado",
@@ -1082,7 +1108,8 @@
           "preside_personas": [
             {
               "id": "p29",
-              "nombre": "La Vrillière"
+              "nombre": "La Vrillière",
+              "papel": "Secretario de Estado"
             }
           ],
           "conf": "confirmado",
@@ -1103,7 +1130,8 @@
           "preside": "Interventor General",
           "preside_personas": [
             {
-              "nombre": "Le Peletier de La Houssaye"
+              "nombre": "Le Peletier de La Houssaye",
+              "papel": "Interventor General"
             }
           ],
           "conf": "confirmado",
@@ -1117,7 +1145,8 @@
               "preside_personas": [
                 {
                   "id": "p26",
-                  "nombre": "Charles Gaspard Dodun"
+                  "nombre": "Charles Gaspard Dodun",
+                  "papel": "Interventor General"
                 }
               ],
               "conf": "confirmado"
@@ -1137,7 +1166,8 @@
           "preside_personas": [
             {
               "id": "p25",
-              "nombre": "Joseph Fleuriau d'Armenonville"
+              "nombre": "Joseph Fleuriau d'Armenonville",
+              "papel": "Secretario de Estado"
             }
           ],
           "conf": "confirmado",
@@ -1151,7 +1181,8 @@
               "preside_personas": [
                 {
                   "id": "p142",
-                  "nombre": "Fleuriau de Morville"
+                  "nombre": "Fleuriau de Morville",
+                  "papel": "Secretario de Estado"
                 }
               ],
               "conf": "confirmado"
@@ -1165,7 +1196,8 @@
               "preside_personas": [
                 {
                   "id": "p28",
-                  "nombre": "Maurepas"
+                  "nombre": "Maurepas",
+                  "papel": "Secretario de Estado"
                 }
               ],
               "conf": "probable"

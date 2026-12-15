@@ -1,6 +1,6 @@
 /* ---------- Gabinete (sección Mundo): estructura compartimental por niveles ---------- */
 let GAB_DATA=null, GAB_BY_ID={}, GAB_RAMA_BY_ID={};
-let gabRamaActual="consejos", gabActualPorRama={}, gabInit=false;
+let gabRamaActual="panorama", gabActualPorRama={}, gabInit=false;
 /* Imágenes de conflictos y temas: web/datos/expedientes/<id>.jpg, listadas en indice.json → expedientes.
    También vale un campo "imagen" con la ruta en el propio conflicto o tema. */
 let EXP_IMG={};
@@ -64,6 +64,8 @@ function setGabRama(ramaId,gabIdOpt=null){
 }
 
 function abrirGabinete(gabId){
+  /* La mesa 1.II se fusionó con «Los consejos del Rey», que viven en la pestaña Panorama. */
+  if(gabId==="gab-1-despachos"&&GAB_RAMA_BY_ID.panorama)return setGabRama("panorama");
   const g=GAB_BY_ID[gabId]; if(!g)return;
   setGabRama(g.rama,g.id);
 }
@@ -148,7 +150,7 @@ function gabSelloEl(a,grande=false){
 }
 
 /* En la Mesa de Gobierno solo se muestran las mesas: sin niveles, organigrama ni subgabinetes. */
-const GAB_RAMAS_SIN_NIVELES=new Set(["consejos"]);
+const GAB_RAMAS_SIN_NIVELES=new Set(["consejos","panorama"]);
 function gabSinNiveles(g){return !!g&&GAB_RAMAS_SIN_NIVELES.has(g.rama||g.id)}
 function gabSubDe(g,a){return a?.subgabinete_id&&!gabSinNiveles(g)?GAB_BY_ID[a.subgabinete_id]||null:null}
 
@@ -999,31 +1001,33 @@ function gabHubCambios(sec,desde,hasta){
 function gabHubFichaEl(sec,c0,f,cab,tipo){
   const c=gabConsejoEnFecha(c0,f);
   const dest=c.gabinete_id&&GAB_BY_ID[c.gabinete_id]?GAB_BY_ID[c.gabinete_id]:null;
-  const ps=Array.isArray(c.preside_personas)?c.preside_personas:[];
-  const mismo=ps.length===1&&cab.persona&&ps[0].id===cab.persona.id;
+  let ps=Array.isArray(c.preside_personas)?c.preside_personas:[];
+  const esRegRey=p=>p&&(p.id==="p03"||p.id==="p01")&&!p.papel;
+  ps=ps.map(p=>esRegRey(p)?{...p,papel:p.id==="p01"?"Rey":"Regente"}:p);
   const icono=c.sello?el("img",{class:"gab-hub-ico-img",src:c.sello,alt:"",loading:"lazy"}):el("span",{"aria-hidden":"true"},c.insignia||(tipo==="secretaria"?"📜":"🏛"));
   const abrir=()=>openFichaConsejo(sec,c0,f);
   const flecha=dest?el("button",{type:"button",class:"gab-hub-ir",title:"Ir a "+dest.nombre,"aria-label":"Ir a "+dest.nombre,
     onclick:e=>{e.stopPropagation();gabIrA(dest.id,c.asiento_id)},onkeydown:e=>e.stopPropagation()},"→"):null;
+  /* Director a la derecha: foto, nombre y cargo; abre su perfil. */
+  const dirEl=(p,i)=>{
+    const ab=p.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(p.id):null;
+    const attrs={class:"gab-hub-dir-item"};
+    if(ab)Object.assign(attrs,{role:"button",tabindex:"0",title:"Perfil de "+p.nombre,onclick:e=>{e.stopPropagation();ab()},onkeydown:e=>{e.stopPropagation();if(e.key==="Enter"||e.key===" "){e.preventDefault();ab()}}});
+    return el("div",attrs,gabRetratoEl(p.id,p.nombre),el("span",{class:"gab-hub-dir-txt"},el("strong",{},p.nombre),el("span",{class:"gab-hub-dir-cargo"},p.papel||c.preside||"",i===ps.length-1?" ":null,i===ps.length-1?gabConfBadge(c.conf):null)));
+  };
+  const dir=ps.length?el("div",{class:"gab-hub-dir"},...ps.map(dirEl))
+    :el("div",{class:"gab-hub-dir gab-hub-dir-vacio"},el("span",{class:"gab-hub-dir-cargo"},c.preside||"—"));
   return el("div",{class:"gab-hub-ficha","data-tipo":tipo,"data-estado":c.estado||"","data-consejo":c0.id,role:"button",tabindex:"0",
       onclick:abrir,onkeydown:e=>{if(e.target!==e.currentTarget)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();abrir()}}},
-    el("div",{class:"gab-hub-ficha-top"},
-      el("span",{class:"gab-hub-ico"},icono),
-      el("div",{class:"gab-hub-ficha-id"},
-        el("strong",{class:"gab-hub-ficha-nom"},c.nombre," ",flecha),
-        c.nombre_fr?el("span",{class:"gab-silla-fr"},c.nombre_fr):null,
-        c.estado_txt?el("span",{class:"gab-hub-estado"},c.estado_txt):null
-      )
+    el("span",{class:"gab-hub-ico"},icono),
+    el("div",{class:"gab-hub-ficha-id"},
+      el("strong",{class:"gab-hub-ficha-nom"},c.nombre," ",flecha),
+      c.nombre_fr?el("span",{class:"gab-silla-fr"},c.nombre_fr):null,
+      c.estado_txt?el("span",{class:"gab-hub-estado"},c.estado_txt):null,
+      c.asuntos?el("p",{class:"gab-hub-ficha-asuntos"},c.asuntos):null,
+      Array.isArray(c.secretario_personas)&&c.secretario_personas.length?el("div",{class:"gab-hub-ficha-preside"},el("span",{class:"gab-hub-fila-lbl"},"Secretario"),gabHubPersonasEl(c.secretario_personas)):null
     ),
-    el("div",{class:"gab-hub-ficha-preside"},
-      el("span",{class:"gab-hub-fila-lbl"},tipo==="secretaria"?"Titular":"Preside"),
-      mismo||!ps.length?el("span",{class:"gab-hub-ficha-txt"},mismo?(cab.persona.id==="p01"?"El Rey en persona":"El Regente"):(c.preside||"—")," ",gabConfBadge(c.conf))
-        :(()=>{const pp=gabHubPersonasEl(ps);const bd=gabConfBadge(c.conf);
-          if(tipo==="secretaria"||!c.preside){if(bd)pp.append(bd);return el("div",{},pp);}
-          return el("div",{},pp,el("span",{class:"gab-hub-preside-txt"},c.preside," ",bd));})()
-    ),
-    Array.isArray(c.secretario_personas)&&c.secretario_personas.length?el("div",{class:"gab-hub-ficha-preside"},el("span",{class:"gab-hub-fila-lbl"},"Secretario"),gabHubPersonasEl(c.secretario_personas)):null,
-    c.asuntos?el("p",{class:"gab-hub-ficha-asuntos"},c.asuntos):null
+    dir
   );
 }
 function openFichaConsejo(sec,c0,fRef,reset=false){
@@ -2366,6 +2370,14 @@ function drawGabinete(){
   if(crumb)crumb.innerHTML="";
   if(head){head.innerHTML="";head.hidden=false;}
   seats.innerHTML="";
+  if(rama.id==="panorama"){
+    if(head)head.hidden=true;
+    if(indice)indice.innerHTML="";
+    const hub=GAB_BY_ID[rama.raiz_id]?gabConsejosHubEl(GAB_BY_ID[rama.raiz_id]):null;
+    seats.append(hub||el("p",{class:"note"},"Cargando…"));
+    if(typeof window.syncFichaIdle==="function")window.syncFichaIdle();
+    return;
+  }
 
   /* Si hay búsqueda o filtro por naturaleza, busca en todos los niveles de la rama actual */
   if(words.length||fnat){
@@ -2443,11 +2455,9 @@ function drawGabinete(){
 
   if(gab.id===rama.raiz_id&&seccionesN1.length>1){
     if(head)head.hidden=true;
-    /* Los consejos del Rey van primero, encima de todas las mesas de la rama. */
-    const raiz=GAB_BY_ID[rama.raiz_id], hub=raiz?gabConsejosHubEl(raiz):null;
-    if(hub)seats.append(hub);
     seccionesN1.forEach(sec=>{
-      if(sec.id==="gab-1-despachos"&&hub)return;
+      /* 1.II vive fusionada en Panorama. */
+      if(sec.id==="gab-1-despachos"&&GAB_RAMA_BY_ID.panorama)return;
       const mesa=gabMesaVisualEl(sec);
       const grid=mesa?null:el("div",{class:"gab-grid"+((sec.asientos||[]).length===5?" gab-grid-5":"")});
       if(grid)(sec.asientos||[]).forEach(a=>grid.append(tarjetaAsientoEl(sec,a)));
