@@ -1469,3 +1469,16 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 /* Carta del asunto elegido dentro del tapete */
 .gab-tapis-carta{display:grid;gap:8px;justify-items:start}
 .gab-tapis-carta .gab-exp-carta{width:100%;max-height:none}
+/* Código de opción a la izquierda; sello y calificación en la columna derecha */
+.gab-exp-op-cod{font-family:var(--f-display);color:var(--gilt);font-weight:700;min-width:2.4em;letter-spacing:.02em}
+.gab-exp-op-der{flex:0 0 auto;margin-left:auto;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;gap:6px}
+.gab-exp-op-der .gab-exp-sello-hist{margin-left:0;align-self:flex-end}
+/* Apoyos de los bandos en la franja */
+.gab-fac-apoyo{display:grid;gap:4px;padding:6px 7px;border-radius:8px;border:1px solid var(--fac,var(--gilt));background:rgba(2,6,23,.35)}
+.gab-fac-apoyo-top{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:.72rem}
+.gab-fac-fuerza{padding:1px 7px;border-radius:999px;background:var(--fac,var(--gilt));color:#0b152a;font-weight:700;font-size:.68rem;white-space:nowrap}
+.gab-fac-op{display:flex;align-items:center;gap:6px;font-size:.74rem;line-height:1.25}
+.gab-fac-op-tit{flex:1;min-width:0}
+.gab-fac-op .gab-exp-calif-ico{min-width:1.9em;height:1.9em;font-size:.68rem}
+.gab-fac-huerfanas{display:grid;gap:5px;font-size:.72rem;padding:6px 0;border-bottom:1px dashed rgba(148,163,184,.4)}
+.gab-fac-bando.neutral .gab-fac-huerfanas{opacity:1}

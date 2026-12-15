@@ -443,6 +443,8 @@ function gabExpPuntajesNodes(p){
   return filas.length?[el("span",{class:"label"},"Efectos"),el("ul",{class:"gab-poderes-list gab-exp-punt"},...filas)]:[];
 }
 const GAB_SELLO_HISTORICA="datos/sellos/regencia/regence.svg";
+/* Código de una opción: expediente.codigo (p. ej. «E1», enero, asunto 1) + número de opción; si no hay, la letra. */
+function gabOpcionCodigo(x,i){return x&&x.codigo?x.codigo+(i+1):String.fromCharCode(65+i);}
 function gabExpContemporaneoNodes(item,opts={}){
   const futuro=gabConflictoFuturo(item);
   /* Un tema reaparece cada mes con otro expediente: la elección se guarda por tema y mes. */
@@ -478,17 +480,16 @@ function gabExpContemporaneoNodes(item,opts={}){
       zona.innerHTML="";
       x.opciones.forEach((o,i)=>{
         const on=sel===o.id;
-        const letra=String.fromCharCode(65+i);
         zona.append(el("button",{type:"button",class:"gab-exp-op"+(on?" cur":""),"aria-pressed":String(on),
           onclick:()=>{gabExpSetEleccion(key,on?null:o.id);pintar();}},
-          /* Izquierda: calificación (solo cuando la decisión ya es pasado); antes, la letra de la opción. */
-          (o.calificacion&&gabDecisionVisible(item))
-            ?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion,title:"Calificación "+o.calificacion},o.calificacion)
-            :el("span",{class:"gab-exp-op-letra"},letra),
+          /* Izquierda: código de la opción (E11 = enero, asunto 1, opción 1). */
+          el("span",{class:"gab-exp-op-letra gab-exp-op-cod"},gabOpcionCodigo(x,i)),
           el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion," ",gabConfEtq(o.conf)),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null,
             o.requisitos&&o.requisitos.texto?el("span",{class:"note gab-exp-req"},"Requiere: "+o.requisitos.texto):null),
-          /* Derecha: sello real en la opción que ocurrió, cuando ya es pasado. */
-          (o.historica&&gabDecisionVisible(item))?el("img",{class:"gab-exp-sello-hist",src:GAB_SELLO_HISTORICA,alt:"Sello real: fue el camino que se tomó",title:"Fue el camino que se tomó"}):null
+          /* Derecha: sello real arriba (la que ocurrió) y calificación abajo; ambos solo cuando la decisión ya es pasado. */
+          gabDecisionVisible(item)&&(o.historica||o.calificacion)?el("span",{class:"gab-exp-op-der"},
+            o.historica?el("img",{class:"gab-exp-sello-hist",src:GAB_SELLO_HISTORICA,alt:"Sello real: fue el camino que se tomó",title:"Fue el camino que se tomó"}):el("span"),
+            o.calificacion?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion,title:"Calificación "+o.calificacion},o.calificacion):null):null
         ));
         if(on){
           const cons=(o.consecuencias||[]).map(k=>typeof k==="string"?{texto:k}:k);
@@ -1639,6 +1640,23 @@ function gabFacCardEl(p){
       p.sub?el("span",{class:"gab-fac-card-sub"},p.sub):null)
   );
 }
+/* Una opción en la franja: código, título y calificación si la decisión ya es pasado. */
+function gabFacOpcionEl(x,o,i,item){
+  return el("div",{class:"gab-fac-op"},
+    el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)),
+    el("span",{class:"gab-fac-op-tit"},o.opcion),
+    (o.calificacion&&gabDecisionVisible(item))?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion},o.calificacion):null);
+}
+/* Opción favorita del bando y su fuerza (puntos de juego). */
+function gabFacApoyoEl(x,b,item){
+  const ops=Array.isArray(x.opciones)?x.opciones:[];
+  const i=ops.findIndex(o=>o.id===b.apoya);
+  if(i<0&&b.fuerza==null)return null;
+  return el("div",{class:"gab-fac-apoyo"},
+    el("div",{class:"gab-fac-apoyo-top"},el("span",{class:"gab-exp-k"},"Apoya"),
+      b.fuerza!=null?el("span",{class:"gab-fac-fuerza",title:"Fuerza del bando en este asunto"},"Fuerza "+b.fuerza):null),
+    i>=0?gabFacOpcionEl(x,ops[i],i,item):null);
+}
 function gabFacStageEl(sec,r,fRef,cerrar){
   const item=r.item, x=item.expediente||{};
   const bandos=gabFacBandos(item)||[];
@@ -1667,14 +1685,22 @@ function gabFacStageEl(sec,r,fRef,cerrar){
       el("div",{class:"gab-hub-top"},el("strong",{class:"gab-fac-bando-nom"},b.nombre),gabConfEtq(b.conf)),
       b.quiere?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Quiere: "),b.quiere):null,
       b.teme?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Teme: "),b.teme):null,
+      gabFacApoyoEl(x,b,item),
       el("div",{class:"gab-fac-cards"},...cards.map(gabFacCardEl))
     );
   });
   const neutros=[...enConsejo.entries()].filter(([id])=>!usados.has(id)).map(([id,c])=>({id,nombre:c.a.titular_nombre,lado:"consejo",sub:c.sub,bando:null}));
-  if(neutros.length)paneles.push(el("div",{class:"gab-fac-bando neutral"},
+  /* Opciones que ningún bando apoya: van con los consejeros sin partido. */
+  const ops=Array.isArray(x.opciones)?x.opciones:[];
+  const apoyadas=new Set(bandos.map(b=>b.apoya).filter(Boolean));
+  const huerfanas=apoyadas.size?ops.map((o,i)=>({o,i})).filter(({o})=>!apoyadas.has(o.id)):[];
+  if(neutros.length||huerfanas.length)paneles.push(el("div",{class:"gab-fac-bando neutral"},
     el("div",{class:"gab-hub-top"},el("strong",{class:"gab-fac-bando-nom"},"Sin partido en este asunto")),
-    el("p",{class:"gab-fac-q note"},"Consejeros que asisten sin tomar partido."),
-    el("div",{class:"gab-fac-cards"},...neutros.map(gabFacCardEl))
+    huerfanas.length?el("div",{class:"gab-fac-huerfanas"},
+      el("span",{class:"gab-exp-k"},"Opciones que nadie apoya:"),
+      ...huerfanas.map(({o,i})=>gabFacOpcionEl(x,o,i,item))):null,
+    neutros.length?el("p",{class:"gab-fac-q note"},"Consejeros que asisten sin tomar partido."):null,
+    neutros.length?el("div",{class:"gab-fac-cards"},...neutros.map(gabFacCardEl)):null
   ));
   const titulo=r.tipo==="conflicto"?gabConflictoTitulo(item):item.tema;
   const fecha=r.tipo==="conflicto"?gabConflictoFecha(item):item.fecha;
