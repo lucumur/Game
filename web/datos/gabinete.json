@@ -467,7 +467,8 @@
                   "nombre": "La Vrillière",
                   "papel": "Redacta y guarda las deliberaciones"
                 }
-              ]
+              ],
+              "sello": "datos/sellos/conseil_de_regence.svg"
             },
             {
               "desde": "1723-02-16",
@@ -489,10 +490,12 @@
               "ritmo_conf": "dudoso",
               "conf": "confirmado",
               "fuente": "M. Antoine, Le Conseil du roi sous Louis XV",
-              "secretario_personas": []
+              "secretario_personas": [],
+              "sello": "datos/sellos/conseil_d_en_haut.svg"
             }
           ],
-          "nota_interna": "Fusión pedida por el usuario (2026-12-14): se trata el Conseil de Régence como el mismo órgano que el Conseil d'en haut con otro nombre entre 1715 y 1723. Historiográficamente es su sustituto funcional, no el mismo cuerpo: composición distinta (príncipes, pares, mariscales, prelados frente a 3–5 ministros de Estado) y base jurídica propia (testamento de Luis XIV y lit de justice del 2-IX-1715). La mayoría se alcanza el 16-II-1723 y se declara en el lit de justice del 22-II-1723."
+          "nota_interna": "Fusión pedida por el usuario (2026-12-14): se trata el Conseil de Régence como el mismo órgano que el Conseil d'en haut con otro nombre entre 1715 y 1723. Historiográficamente es su sustituto funcional, no el mismo cuerpo: composición distinta (príncipes, pares, mariscales, prelados frente a 3–5 ministros de Estado) y base jurídica propia (testamento de Luis XIV y lit de justice del 2-IX-1715). La mayoría se alcanza el 16-II-1723 y se declara en el lit de justice del 22-II-1723.",
+          "sello": "datos/sellos/conseil_d_en_haut.svg"
         },
         {
           "id": "cons-travail",
@@ -740,7 +743,8 @@
               "nombre": "La Vrillière",
               "papel": "Religión reformada y provincias"
             }
-          ]
+          ],
+          "sello": "datos/sellos/conseil-depeches.svg"
         },
         {
           "id": "cons-finanzas",
@@ -787,7 +791,7 @@
               "conf": "probable"
             }
           ],
-          "sello": "datos/sellos/controleur_general_finances.svg",
+          "sello": "datos/sellos/conseil_royal_des_finances.svg",
           "asisten_personas": [
             {
               "nombre": "Le Peletier de La Houssaye",
@@ -962,7 +966,8 @@
               ],
               "conf": "probable"
             }
-          ]
+          ],
+          "sello": "datos/sellos/conseil-royal-commerce.svg"
         },
         {
           "id": "cons-conciencia",
@@ -997,7 +1002,8 @@
               ],
               "conf": "probable"
             }
-          ]
+          ],
+          "sello": "datos/sellos/conseil-conscience.svg"
         },
         {
           "id": "cons-privado",
@@ -1034,7 +1040,8 @@
               ],
               "conf": "confirmado"
             }
-          ]
+          ],
+          "sello": "datos/sellos/conseil-prive.svg"
         },
         {
           "id": "cons-exteriores",
@@ -1101,7 +1108,7 @@
           "nombre_fr": "Secrétaire d'État de la R.P.R.",
           "gabinete_id": "gab-4",
           "asiento_id": null,
-          "sello": "datos/sellos/secretaire_de_la_guerre.svg",
+          "sello": "datos/sellos/secretariat-etat.svg",
           "estado": "activo",
           "estado_txt": "«Religión pretendida reformada»: protestantes y provincias de su departamento",
           "preside": "Secretario de Estado",

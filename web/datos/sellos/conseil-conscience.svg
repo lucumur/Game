@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <radialGradient id="sccs-wax" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#B32E36" />
+      <stop offset="55%" stop-color="#8B1E24" />
+      <stop offset="100%" stop-color="#520E12" />
+    </radialGradient>
+    <linearGradient id="sccs-field" x1="20%" y1="15%" x2="85%" y2="88%">
+      <stop offset="0%" stop-color="#5E1116" />
+      <stop offset="100%" stop-color="#661318" />
+    </linearGradient>
+    <linearGradient id="sccs-fig" x1="25%" y1="15%" x2="80%" y2="88%">
+      <stop offset="0%" stop-color="#F7D78B" />
+      <stop offset="52%" stop-color="#E6B85C" />
+      <stop offset="100%" stop-color="#9C7221" />
+    </linearGradient>
+    <filter id="sccs-drop" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#0A0807" flood-opacity="0.34" />
+    </filter>
+    <filter id="sccs-relief" x="-10%" y="-10%" width="120%" height="124%">
+      <feDropShadow dx="0.8" dy="1.3" stdDeviation="0.85" flood-color="#090706" flood-opacity="0.52" />
+    </filter>
+  </defs>
+  <g filter="url(#sccs-drop)">
+    <path d="M60 4.5
+             C73 4.2, 85 8.8, 94.5 16.5
+             C104.2 24.5, 111.5 35.8, 114.2 48.5
+             C116.8 60.8, 114.5 74.2, 108.2 85.5
+             C101.8 97.2, 91.2 106.5, 78.8 111.2
+             C66.2 115.8, 52.2 115.8, 39.8 111.2
+             C27.2 106.5, 16.8 97.2, 10.5 85.2
+             C4.2 73.5, 2.8 59.5, 5.8 46.8
+             C8.8 34.2, 16.2 22.8, 26.5 15.2
+             C36.2 8.2, 47.8 4.8, 60 4.5 Z"
+          fill="url(#sccs-wax)" />
+    <path d="M60 7.2
+             C72.2 7, 83.8 11.2, 92.8 18.6
+             C102 26.2, 108.8 37, 111.4 49
+             C113.8 60.6, 111.6 73.2, 105.6 84
+             C99.5 95, 89.4 103.8, 77.6 108.2
+             C65.6 112.6, 52.4 112.6, 40.6 108.2
+             C28.8 103.8, 18.8 95, 12.8 83.6
+             C6.8 72.5, 5.5 59.2, 8.4 47.2
+             C11.2 35.2, 18.2 24.4, 28 17.2
+             C37.2 10.6, 48.2 7.4, 60 7.2 Z"
+          stroke="#B32E36" stroke-width="1.35" stroke-opacity="0.78" />
+    <circle cx="60" cy="60" r="44.5" fill="#3B090C" />
+    <circle cx="60" cy="60" r="42.8" fill="url(#sccs-field)" stroke="#B32E36" stroke-width="0.9" stroke-opacity="0.6" />
+    <circle cx="60" cy="60" r="39.2" stroke="url(#sccs-fig)" stroke-width="1.75" stroke-dasharray="1.35 2.75" stroke-linecap="round" />
+    <circle cx="60" cy="60" r="36.4" stroke="url(#sccs-fig)" stroke-width="0.65" stroke-opacity="0.72" />
+  </g>
+
+  <g filter="url(#sccs-relief)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Báculo pastoral cruzado en aspa (de abajo-derecha a arriba-izquierda) -->
+    <g>
+      <!-- Vara del báculo -->
+      <path d="M81 84 L41 37" stroke="#735112" stroke-width="3.2" />
+      <path d="M81 84 L41 37" stroke="url(#sccs-fig)" stroke-width="2.1" />
+      <!-- Nudo bajo la voluta -->
+      <ellipse cx="43.5" cy="40" rx="3.1" ry="1.8" transform="rotate(-40 43.5 40)"
+               fill="url(#sccs-fig)" stroke="#735112" stroke-width="0.65" />
+      <!-- Voluta espiral del báculo pastoral -->
+      <path d="M41 37 C35.5 31, 37 24.5, 43.5 25 C48.5 25.4, 50.5 30.2, 47.5 33.5 C45.5 35.5, 42.5 34.5, 43 32"
+            stroke="#735112" stroke-width="3.1" />
+      <path d="M41 37 C35.5 31, 37 24.5, 43.5 25 C48.5 25.4, 50.5 30.2, 47.5 33.5 C45.5 35.5, 42.5 34.5, 43 32"
+            stroke="url(#sccs-fig)" stroke-width="2.0" />
+    </g>
+
+    <!-- Eje complementario del aspa: Carta pastoral lacrada con cinta (arriba-derecha) -->
+    <g>
+      <!-- Vara/asta de enlace diagonal hacia abajo-izquierda -->
+      <path d="M39 84 L74 44" stroke="#735112" stroke-width="3.0" />
+      <path d="M39 84 L74 44" stroke="url(#sccs-fig)" stroke-width="1.9" />
+      <!-- Carta pastoral cerrada con cinta y sello lacrado -->
+      <g transform="translate(79, 38) rotate(-18)">
+        <rect x="-11" y="-8" width="22" height="16" rx="1.6"
+              fill="url(#sccs-fig)" stroke="#735112" stroke-width="0.6" />
+        <!-- Pliegues del sobre pastoral -->
+        <path d="M-10.5 -7.5 L0 0.5 L10.5 -7.5" stroke="#805A14" stroke-width="0.85" />
+        <!-- Cinta transversal -->
+        <rect x="-2" y="-8.2" width="4" height="16.4"
+              fill="url(#sccs-fig)" stroke="#805A14" stroke-width="0.7" />
+        <!-- Sello lacrado central -->
+        <circle cx="0" cy="0.5" r="3.4"
+                fill="url(#sccs-fig)" stroke="#735112" stroke-width="0.75" />
+        <path d="M0 -1.2 L0 2.2 M-1.4 0.5 L1.4 0.5" stroke="#805A14" stroke-width="0.85" />
+      </g>
+    </g>
+
+    <!-- Mitra episcopal ornamentada en el eje central -->
+    <g transform="translate(60, 56)">
+      <!-- Dos ínfulas colgantes con flecos -->
+      <path d="M-7 13 L-11.5 27.5 L-7.5 26.5 L-4.5 13 Z"
+            fill="url(#sccs-fig)" stroke="#735112" stroke-width="0.65" />
+      <path d="M7 13 L11.5 27.5 L7.5 26.5 L4.5 13 Z"
+            fill="url(#sccs-fig)" stroke="#735112" stroke-width="0.65" />
+
+      <!-- Cuerpo apuntado de la mitra (titulus) -->
+      <path d="M0 -23 C-9 -16, -15.5 -6, -14 10 L14 10 C15.5 -6, 9 -16, 0 -23 Z"
+            fill="url(#sccs-fig)" stroke="#735112" stroke-width="0.6" />
+
+      <!-- Orfray / galón vertical y horizontal en cruz -->
+      <rect x="-2" y="-19.5" width="4" height="29.5"
+            fill="url(#sccs-fig)" stroke="#805A14" stroke-width="0.8" />
+      <rect x="-13.6" y="-4.5" width="27.2" height="3.6"
+            fill="url(#sccs-fig)" stroke="#805A14" stroke-width="0.8" />
+
+      <!-- Bandas inferiores de la mitra (circulus) -->
+      <rect x="-14.5" y="9.5" width="29" height="4.2" rx="1"
+            fill="url(#sccs-fig)" stroke="#735112" stroke-width="0.6" />
+      <!-- Gemas del circulus -->
+      <circle cx="-7.5" cy="11.6" r="1.1" fill="#805A14" />
+      <circle cx="0" cy="11.6" r="1.3" fill="#805A14" />
+      <circle cx="7.5" cy="11.6" r="1.1" fill="#805A14" />
+    </g>
+  </g>
+</svg>
