@@ -1527,3 +1527,4 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-exp-bando-carta .gab-exp-carta{margin-top:6px}
 .gab-reg-trab-izq .gab-mesa-tapis{border-radius:22px;place-items:stretch;text-align:left}
 .gab-comp-card>.gab-silla[data-mes="fuera"]{opacity:1;filter:none}
+.gab-prec-grid{zoom:.8}
