@@ -1820,7 +1820,13 @@ function gabFacStageEl(sec,r,fRef,cerrar){
       el("span",{class:"gab-exp-k"},"Opciones que nadie apoya:"),
       ...huerfanas.map(({o,i})=>gabFacOpcionEl(x,o,i,item))):null,
     neutros.length?el("p",{class:"gab-fac-q note"},"Consejeros que asisten sin tomar partido."):null,
-    neutros.length?el("div",{class:"gab-fac-cards"},...neutros.map(gabFacCardEl)):null
+    /* Solo el retrato: el nombre al pasar el ratón y la ficha al pulsar. */
+    neutros.length?el("div",{class:"gab-fac-neutros"},...neutros.map(p=>{
+      const L=typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===p.id||c.escritorio_id===p.id):null;
+      const ab=p.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(p.id):null;
+      const tip=p.nombre+(p.sub?" · "+p.sub:"");
+      return el("button",{type:"button",class:"gab-fac-neutro",title:tip,"aria-label":"Ficha de "+tip,onclick:ab||null,disabled:ab?null:"disabled"},gabRetratoEl(L?.id||p.id,p.nombre));
+    })):null
   ));
   const titulo=r.tipo==="conflicto"?gabConflictoTitulo(item):item.tema;
   const fecha=r.tipo==="conflicto"?gabConflictoFecha(item):item.fecha;
