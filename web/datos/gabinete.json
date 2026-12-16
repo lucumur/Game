@@ -2489,7 +2489,41 @@
                   "lon": -3.758,
                   "papel": "Corte de Felipe V"
                 }
-              ]
+              ],
+              "informe": {
+                "titulo": "Las novias posibles en Europa",
+                "autor": {
+                  "id": "p161",
+                  "nombre": "Marqués de Torcy",
+                  "papel": "Ministro de Estado; negoció las bodas de Luis XIV"
+                },
+                "parrafos": [
+                  "He repasado, por encargo, las princesas católicas o convertibles que podrían casar con el Rey. Ninguna llega tan preparada como la Infanta: la boda la quiere Madrid, cierra la guerra de 1719 y no cuesta un solo soldado.",
+                  "Las demás tienen todas un pero. La infanta de Portugal, María Bárbara, tiene diez años y una buena dote, pero Lisboa mira a Londres. Las hijas del príncipe de Gales son protestantes y habría que convertirlas, cosa que en Londres nadie aceptaría. El Zar ofreció a su hija Isabel hace pocos años, cuando visitó París; es de la edad del Rey, pero la casa es nueva y la religión, cismática. En Viena, las archiduquesas son niñas y su padre es nuestro rival en Italia. En Lorena, la hija del duque Leopoldo es sobrina de Vuestra Alteza: buena sangre, ninguna alianza.",
+                  "Las princesas de la sangre francesas, Condé u Orleans, darían al Rey una esposa en edad, pero harían de la boda una victoria de una rama sobre otra. Por eso, en mi opinión, la Infanta es la elección menos mala. Su único defecto es la edad: no habrá heredero antes de diez años."
+                ],
+                "cifras": [
+                  {
+                    "t": "Edad del Rey",
+                    "v": "11 años; cumple 12 en febrero",
+                    "conf": "confirmado"
+                  },
+                  {
+                    "t": "Edad de la Infanta",
+                    "v": "3 años (nacida el 31 de marzo de 1718)",
+                    "conf": "confirmado"
+                  },
+                  {
+                    "t": "Boda consumable",
+                    "v": "hacia 1730, cuando ella cumpla 12"
+                  },
+                  {
+                    "t": "Princesas en edad repasadas",
+                    "v": "una docena, entre católicas y convertibles"
+                  }
+                ],
+                "conf": "licencia"
+              }
             }
           },
           {
@@ -12779,7 +12813,42 @@
                       "lon": -3.704,
                       "papel": "Corte de sus padres"
                     }
-                  ]
+                  ],
+                  "informe": {
+                    "titulo": "Cómo se hizo con las reinas españolas",
+                    "autor": {
+                      "id": "p09",
+                      "nombre": "Mariscal de Villeroy",
+                      "papel": "Gobernador del Rey; de joven vio llegar a la reina María Teresa"
+                    },
+                    "parrafos": [
+                      "Hay dos precedentes, y conozco bien los dos. Ana de Austria vino en 1615 con una corte española numerosa; a los tres años el rey Luis XIII la despidió casi entera porque las damas servían más a Madrid que a París, y la Reina lo vivió como una humillación.",
+                      "María Teresa llegó en 1660 con poca gente. Se le dejaron su camarera, doña María Molina, un confesor y unas pocas criadas de cámara; todo lo demás fue francés desde el primer día. Funcionó: la Reina tuvo con quién hablar su lengua y el Rey no tuvo espías en la alcoba.",
+                      "Mi consejo es el mismo: la casa, francesa y bajo Madame de Ventadour; una o dos personas españolas de confianza junto a la niña, que no cuesta nada y contenta a Madrid. Lo que no conviene es una casa doble con dos cadenas de mando."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Ana de Austria (1615)",
+                        "v": "corte española despedida en 1618",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "María Teresa (1660)",
+                        "v": "camarera, confesor y pocas criadas españolas",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Plazas de una casa de reina",
+                        "v": "más de cien, entre damas, oficiales y criados"
+                      },
+                      {
+                        "t": "Gobernanta",
+                        "v": "Madame de Ventadour, la misma del Rey",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 },
                 "decision_corta": "Casa francesa para la Infanta",
                 "decision_fecha_iso": "1722-03-02",
@@ -13096,7 +13165,48 @@
                       "lat": 48.857,
                       "lon": 2.352
                     }
-                  ]
+                  ],
+                  "informe": {
+                    "titulo": "Lo que ha costado la peste y lo que da el cordón",
+                    "autor": {
+                      "id": "p23",
+                      "nombre": "Mariscal de Villars",
+                      "papel": "Gobernador de Provenza desde 1712"
+                    },
+                    "parrafos": [
+                      "Como gobernador de Provenza recibo los estados de cada comunidad. Marsella ha perdido más de la mitad de su gente en año y medio; Toulon, otro tanto; Aix y Arles, una cuarta parte. Luego vino el Gévaudan, por donde el mal subió hacia el Macizo Central.",
+                      "El cordón y el muro del Comtat no curan, pero cortan el camino al contagio: donde se han guardado bien las líneas, el mal no ha pasado. Lyon y el Delfinado siguen limpios. Cada mes de cordón cuesta pan, soldados y comercio, y los pueblos cercados pasan hambre si no se les abastece.",
+                      "Hay dos peligros: levantar las líneas antes de tiempo, con ropas y fardos contaminados todavía en los almacenes, o mantenerlas tanto que los pueblos dejen de respetarlas. Lo prudente es abrir provincia por provincia, con cuarentenas y boletas de sanidad."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Muertos en Marsella",
+                        "v": "cerca de 50.000 de unos 90.000 habitantes",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Muertos en el resto del sur",
+                        "v": "otros 50.000 aproximadamente",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Toulon",
+                        "v": "más de la mitad de la población",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Aix y Arles",
+                        "v": "una cuarta parte",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Muro de la peste",
+                        "v": "piedra seca, unos 2 m de alto, en el Comtat (1721)",
+                        "conf": "probable"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 },
                 "decision_corta": "Se mantiene el cordón",
                 "decision_fecha_iso": "1722-01-31",
@@ -13541,7 +13651,43 @@
                       "lon": -3.37,
                       "papel": "Puerto de la Compañía de las Indias"
                     }
-                  ]
+                  ],
+                  "informe": {
+                    "titulo": "Las cuentas del Visa",
+                    "autor": {
+                      "id": "p24",
+                      "nombre": "Duque de Noailles",
+                      "papel": "Presidió el Consejo de Finanzas (1715–1718)"
+                    },
+                    "parrafos": [
+                      "Cuando el difunto Rey murió, la deuda pasaba de dos mil millones de libras y los ingresos de un año apenas cubrían los intereses. Law prometió pagarla convirtiéndola en acciones; lo que hizo fue multiplicar el papel. Ahora hay que saber cuánto de ese papel es deuda verdadera.",
+                      "Los Pâris han recibido más de medio millón de declaraciones. Clasifican cada partida según su origen y aplican reducciones que van de casi nada, para el viejo rentista, a la mayor parte, para quien compró en la calle Quincampoix en el otoño de 1719. Lo que queda se convertirá en rentas sobre el Rey.",
+                      "Hay otras salidas. La Cámara de Justicia de 1716 tasó a los financieros en más de doscientos millones, pero se cobró mucho menos y se cerró con indultos comprados; una tasa a los grandes ganadores tendría el mismo riesgo si no se hace de una vez. Una bancarrota limpia ahorraría años de trabajo, pero arruinaría a los pequeños, que son los que llenan las calles."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Deuda en 1715",
+                        "v": "más de 2.000 millones de libras",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Declarantes del Visa",
+                        "v": "más de 500.000",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Papel declarado",
+                        "v": "unos 2.200 millones de libras",
+                        "conf": "dudoso"
+                      },
+                      {
+                        "t": "Cámara de Justicia de 1716",
+                        "v": "más de 200 millones tasados; mucho menos cobrado",
+                        "conf": "probable"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 },
                 "decision_corta": "Visa y reducción",
                 "decision_fecha_iso": "1722-01-31",
@@ -13802,7 +13948,38 @@
                       "lon": -88.04,
                       "papel": "Primer asentamiento"
                     }
-                  ]
+                  ],
+                  "informe": {
+                    "titulo": "La Luisiana en cifras",
+                    "autor": {
+                      "id": "p12",
+                      "nombre": "Luis Enrique de Borbón",
+                      "papel": "Jefe del Consejo; gran accionista de la Compañía"
+                    },
+                    "parrafos": [
+                      "La Compañía de Occidente se comprometió en 1717 a llevar a la Luisiana seis mil colonos blancos y tres mil esclavos en veinticinco años. Han partido muchos barcos, pero buena parte de la gente murió en la playa de Biloxi esperando tierras y víveres.",
+                      "Nueva Orleans, fundada en 1718, está en el único punto donde el río se puede vigilar y donde los barcos de mar llegan cerca del Misisipi. Los ingenieros Le Blond de La Tour y Pauger ya han trazado una cuadrícula de calles. Biloxi tiene mejor fondeadero para los navíos grandes, pero es arena y fiebre; Mobile queda lejos del río.",
+                      "La alternativa de abandonar la colonia ahorra dinero, pero entrega el valle a ingleses y españoles. Para la Compañía, que ahora sobrevive gracias al tabaco y al comercio de Indias, la Luisiana solo tiene sentido si produce tabaco, añil y pieles a partir del río."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Compromiso de 1717",
+                        "v": "6.000 colonos y 3.000 esclavos en 25 años",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Nueva Orleans",
+                        "v": "fundada en 1718 por Bienville",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Plano de la ciudad",
+                        "v": "Le Blond de La Tour y Pauger (1721)",
+                        "conf": "probable"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 },
                 "decision_corta": "Nueva Orleans capital",
                 "decision_fecha_iso": "1722-01-31",
@@ -14161,7 +14338,43 @@
                       "lon": 12.496,
                       "papel": "La Santa Sede"
                     }
-                  ]
+                  ],
+                  "informe": {
+                    "titulo": "Dónde está la querella de la bula",
+                    "autor": {
+                      "id": "p32",
+                      "nombre": "Cardenal de Rohan",
+                      "papel": "Gran Limosnero; cabeza de los aceptantes"
+                    },
+                    "parrafos": [
+                      "La bula de 1713 condena ciento una proposiciones del padre Quesnel. La mayoría de los obispos la ha aceptado; en 1717 cuatro obispos apelaron a un concilio general y arrastraron tras de sí a una parte de la Sorbona y a muchos curas de París.",
+                      "El acomodo de 1720 dio una salida: el cardenal de Noailles aceptó la bula con explicaciones, y una declaración real impuso silencio a las dos partes. Quedan fuera Senez, Montpellier y algunos más, que siguen apelando, y el Parlamento, que solo registró la declaración desterrado en Pontoise.",
+                      "Vuestra Alteza tiene tres caminos: dejar que el silencio haga su trabajo, castigar a los obstinados con cartas de sello, o pedir a Roma una explicación que permita a los dudosos someterse sin humillarse. El primero no cuesta nada pero deja la herida abierta; el segundo hace mártires; el tercero depende de Roma, que no tiene prisa."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Proposiciones condenadas",
+                        "v": "101, del padre Quesnel",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Obispos apelantes en 1717",
+                        "v": "4",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Eclesiásticos apelantes",
+                        "v": "varios miles en todo el reino",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Acomodo",
+                        "v": "declaración real de agosto de 1720",
+                        "conf": "probable"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 },
                 "decision_corta": "Se mantiene el acomodo",
                 "decision_fecha_iso": "1722-01-31",
@@ -14449,7 +14662,42 @@
                       "lon": 2.12,
                       "papel": "Palacio del Rey, sin corte desde 1715"
                     }
-                  ]
+                  ],
+                  "informe": {
+                    "titulo": "Los precedentes de la querella",
+                    "autor": {
+                      "id": "p22",
+                      "nombre": "Duque de Saint-Simon",
+                      "papel": "Par de Francia; el que más sabe de rangos"
+                    },
+                    "parrafos": [
+                      "Escribo desde Madrid lo que sé de los precedentes. Con Luis XIII y la regencia de Ana de Austria, los cardenales Richelieu y Mazarino se sentaron en el consejo como primeros ministros, y nadie les discutió el paso. Pero eran dos, y eran el gobierno. Desde 1661 el difunto Rey no admitió a ningún cardenal en su consejo de Estado.",
+                      "Desde 1715, el Consejo de Regencia se sienta por rango: príncipes de la sangre, duques y pares, mariscales, ministros. Meter a los cardenales delante rompe ese orden; en la querella del bonete con los presidentes del Parlamento, los duques ya dejamos claro que no cederemos el paso a la toga, y menos a la púrpura.",
+                      "Hay salidas que no humillan a nadie: dar asiento a los cardenales sin rango, sentándose cada cual según llegue; o hacerles asistir solo cuando se traten los asuntos de la Iglesia. Si se les da la precedencia sin más, los duques y mariscales se retirarán: no por capricho, sino porque su rango es lo único que tienen en ese consejo."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Cardenales en el consejo",
+                        "v": "Richelieu y Mazarino; ninguno con Luis XIV desde 1661",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Consejeros con voto (enero de 1722)",
+                        "v": "alrededor de doce"
+                      },
+                      {
+                        "t": "Duques entre los consejeros",
+                        "v": "Saint-Simon, Noailles, Saint-Aignan, Villeroy, Villars y Tallard",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Mariscales sentados",
+                        "v": "Villeroy, Villars, Huxelles, Tallard",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 },
                 "decision_corta": "Entrada de los cardenales",
                 "decision_fecha_iso": "1722-02-01",
@@ -14829,7 +15077,43 @@
                       "lon": 11.256,
                       "papel": "Toscana para Don Carlos"
                     }
-                  ]
+                  ],
+                  "informe": {
+                    "titulo": "Qué se juega en Cambrai",
+                    "autor": {
+                      "id": "p159",
+                      "nombre": "Mariscal d'Huxelles",
+                      "papel": "Presidió el Consejo de Asuntos Exteriores (1715–1718)"
+                    },
+                    "parrafos": [
+                      "Cambrai debía cerrar lo que quedó abierto con la Cuádruple Alianza de 1718 y la paz de 1720: que el Emperador entregue a Don Carlos las investiduras de Parma y de Toscana, cuyos duques no tienen herederos, y que España renuncie definitivamente a lo que perdió en Utrecht.",
+                      "El escollo es Gibraltar. Inglaterra lo tomó en 1704 y lo retuvo en Utrecht; el rey Jorge escribió el verano pasado a Felipe V una carta en la que prometía proponer su devolución al Parlamento en cuanto hubiera ocasión. Madrid la lee como una promesa; Londres, como una cortesía.",
+                      "Si se abre el congreso ya, Madrid sacará Gibraltar y Londres se levantará de la mesa. Si se retrasa, Viena gana tiempo en Italia. La vía más útil sería separar los asuntos: acordar Italia entre Madrid y Viena con Francia de mediadora y dejar Gibraltar para una negociación directa con Londres."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Gibraltar",
+                        "v": "inglés desde 1704; cedido en Utrecht (1713)",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Carta de Jorge I",
+                        "v": "junio de 1721, sobre una futura devolución",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Don Carlos",
+                        "v": "5 años; hijo de Isabel de Farnesio",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Ducados en juego",
+                        "v": "Parma-Plasencia y Toscana",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 },
                 "decision_corta": "Cambrai se retrasa",
                 "decision_fecha_iso": "1722-01-31",

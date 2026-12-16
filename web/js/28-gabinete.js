@@ -494,6 +494,7 @@ function gabExpContemporaneoNodes(item,opts={}){
     ));
   }
   if(!opts.compacto&&Array.isArray(x.lugares)&&x.lugares.length)out.push(blk("Dónde ocurre",gabMapaLugaresEl(x.lugares)));
+  if(!opts.compacto&&x.informe){const inf=gabInformeEl(x.informe);if(inf)out.push(blk("El consejero que más sabe",inf));}
   if(!opts.compacto&&Array.isArray(x.bandos)&&x.bandos.length){
     out.push(blk("Los partidos",el("div",{class:"gab-exp-bandos"},...x.bandos.map(b=>el("div",{class:"gab-exp-bando"},
       el("div",{class:"gab-hub-top"},el("strong",{},b.nombre),gabConfEtq(b.conf)),
@@ -827,6 +828,21 @@ function gabTapisItemBtn(sec,tipo,c,alPulsar=null){
 /* Tapete único de una mesa con agenda: lo usan el Conseil du roi y el Consejo de Regencia.
    sel es "todo", un año ("1718") o un mes ("1718-08"); mes trae los datos del mes elegido. */
 /* Carta del asunto elegido, partidos que explican su posición, escrito del partido pulsado y mapa de lugares. */
+/* Informe del consejero que más sabe del asunto: contexto, otras salidas y cifras (expediente.informe). */
+function gabInformeEl(inf){
+  if(!inf||!Array.isArray(inf.parrafos)||!inf.parrafos.length)return null;
+  const a=inf.autor||{};
+  const L=a.id&&typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===a.id||c.escritorio_id===a.id):null;
+  const ab=a.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(a.id):null;
+  const cab=el("div",{class:"gab-informe-cab"},
+    a.id&&typeof gabRetratoEl==="function"?(ab?el("button",{type:"button",class:"gab-informe-av",title:"Ficha de "+a.nombre,onclick:ab},gabRetratoEl(L?.id||a.id,a.nombre)):gabRetratoEl(L?.id||a.id,a.nombre)):null,
+    el("div",{class:"gab-informe-id"},
+      el("strong",{},inf.titulo||"Informe"),
+      a.nombre?el("span",{class:"note"},a.nombre+(a.papel?" · "+a.papel:"")," ",gabConfEtq(inf.conf)):null));
+  const cifras=Array.isArray(inf.cifras)&&inf.cifras.length?el("dl",{class:"gab-informe-cifras"},
+    ...inf.cifras.flatMap(c=>[el("dt",{},c.t),el("dd",{},c.v," ",gabConfEtq(c.conf))])):null;
+  return el("div",{class:"gab-informe"},cab,...inf.parrafos.map(t=>el("p",{},t)),cifras);
+}
 function gabTapisCartaSecs(cartaR,opts={}){
   const carta=cartaR&&!gabConflictoFuturo(cartaR.item)?cartaR.item.expediente?.carta:null;
   if(!carta)return [];
@@ -857,6 +873,8 @@ function gabTapisCartaSecs(cartaR,opts={}){
   const lug=cartaR.item.expediente?.lugares;
   if(opts.conMapa&&Array.isArray(lug)&&lug.length)out.push(el("div",{class:"gab-tapis-sec gab-tapis-mapa"},
     el("span",{class:"gab-tapis-imp-lbl"},"Dónde ocurre"),gabMapaLugaresEl(lug)));
+  const inf=opts.conMapa?gabInformeEl(cartaR.item.expediente?.informe):null;
+  if(inf)out.push(el("div",{class:"gab-tapis-sec gab-tapis-informe"},el("span",{class:"gab-tapis-imp-lbl"},"El consejero que más sabe"),inf));
   return out;
 }
 /* ---------- Mapa de lugares de un expediente ----------
