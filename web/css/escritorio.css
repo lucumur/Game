@@ -1528,3 +1528,8 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-reg-trab-izq .gab-mesa-tapis{border-radius:22px;place-items:stretch;text-align:left}
 .gab-comp-card>.gab-silla[data-mes="fuera"]{opacity:1;filter:none}
 .gab-prec-grid{zoom:.8}
+/* Consejeros sin partido: solo el retrato */
+.gab-fac-neutros{display:flex;flex-wrap:wrap;gap:5px}
+.gab-fac-neutro{padding:0;border:2px solid #1e3a8a;border-radius:50%;background:none;cursor:pointer;line-height:0}
+.gab-fac-neutro .gab-av{width:34px;height:34px;max-width:34px}
+.gab-fac-neutro:hover,.gab-fac-neutro:focus-visible{border-color:var(--gilt);outline:none}
