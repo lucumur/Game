@@ -1533,3 +1533,15 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-fac-neutro{padding:0;border:2px solid #1e3a8a;border-radius:50%;background:none;cursor:pointer;line-height:0}
 .gab-fac-neutro .gab-av{width:34px;height:34px;max-width:34px}
 .gab-fac-neutro:hover,.gab-fac-neutro:focus-visible{border-color:var(--gilt);outline:none}
+/* Informe del consejero experto */
+.gab-informe{display:grid;gap:7px;padding:10px 12px;border-radius:10px;border:1px solid rgba(212,175,55,.4);background:rgba(11,21,42,.75);font-size:.86rem;line-height:1.45}
+.gab-informe p{margin:0}
+.gab-informe-cab{display:flex;align-items:center;gap:9px}
+.gab-informe-cab .gab-av{width:40px;height:40px;max-width:40px;flex:0 0 40px}
+.gab-informe-av{padding:0;border:0;background:none;cursor:pointer;line-height:0}
+.gab-informe-id{display:grid;gap:1px}
+.gab-informe-id strong{color:var(--gilt);font-family:var(--f-display)}
+.gab-informe-cifras{display:grid;grid-template-columns:minmax(140px,auto) 1fr;gap:3px 12px;margin:4px 0 0;padding-top:7px;border-top:1px dashed rgba(212,175,55,.35);font-size:.8rem}
+.gab-informe-cifras dt{opacity:.8}
+.gab-informe-cifras dd{margin:0;color:var(--gilt)}
+.gab-informe p,.gab-informe-cifras{font-family:Georgia,"Times New Roman",serif;font-variant:normal;text-transform:none;letter-spacing:0}
