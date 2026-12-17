@@ -15115,9 +15115,10 @@
                         "membrete": "París, Asuntos Exteriores, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: un congreso que se abre sin acuerdo previo es un congreso que fracasa. Hoy Madrid quiere Gibraltar, Viena no quiere dar las investiduras de Parma y Toscana, y Londres no quiere oír hablar de ninguna de las dos cosas.",
-                          "Propongo esperar y negociar antes por separado, para que en Cambrai solo haya que firmar. Mientras tanto, la paz se mantiene y nadie puede culparnos de nada.",
-                          "Ganar tiempo no es perderlo."
+                          "Monseñor: Vuestra Alteza ha levantado en cinco años un edificio que nadie creía posible. La alianza con Inglaterra de 1717 nos dio la paz en el norte; la guerra de 1719 y la paz de La Haya obligaron a Madrid a aceptar el reparto de Italia; los tratados de Madrid del año pasado y las bodas de este invierno nos han devuelto la amistad de Felipe V. Francia está hoy en el centro de todo, y eso tiene un precio: no puede elegir en público entre sus amigos.",
+                          "Cambrai es exactamente el lugar donde nos obligarían a elegir. Si el congreso se abre mañana, el primer día Madrid pedirá Gibraltar en nombre de la carta que el rey Jorge escribió en junio, Londres se negará porque su Parlamento no tolera ni la palabra, y los dos se volverán hacia nosotros. Lo que digamos ese día lo pagaremos con uno de los dos.",
+                          "Mientras tanto, Viena no ha entregado las cartas de investidura de Parma y de Toscana para Don Carlos y discute cada palabra. Sin ellas, Madrid no tiene nada que firmar en Cambrai, y un congreso abierto sin nada que firmar es un fracaso a la vista de Europa.",
+                          "Propongo lo que se hace en todas las grandes negociaciones: arreglarlo todo antes, corte por corte, en secreto. Arrancar a Viena las investiduras con la presión de Londres, convencer a Madrid de que Gibraltar se trate aparte con los ingleses, y abrir Cambrai solo para firmar. Ganar tiempo no es perderlo, Monseñor; es elegir el momento."
                         ],
                         "firma": "El cardenal Dubois",
                         "conf": "licencia"
@@ -15141,9 +15142,10 @@
                         "membrete": "Madrid, enero de 1722",
                         "destinatario": "A mi primo el duque de Orleans",
                         "parrafos": [
-                          "Primo mío: se me prometió en 1721 que la cuestión de Gibraltar se trataría y que mi hijo Don Carlos recibiría las investiduras de Parma y Toscana. No veo ni lo uno ni lo otro.",
-                          "El congreso debe abrirse ya. Cada mes que se retrasa es un mes más de Gibraltar en manos inglesas y de los ducados en manos del Emperador.",
-                          "Espero que Francia, ahora que nuestras casas están unidas, sostenga a España en Cambrai."
+                          "Primo mío: en La Haya entregué Sicilia y Cerdeña, que eran de mi corona, porque se me prometieron dos cosas. Que el Emperador renunciaría para siempre a la corona de España y que mi hijo Don Carlos tendría Parma, Plasencia y Toscana, cuyos príncipes no dejarán herederos. Han pasado dos años. El Emperador sigue usando mis títulos y dando mi Toisón, y las cartas de investidura no llegan.",
+                          "En junio del año pasado firmé con Francia y con Inglaterra, devolví a los ingleses sus privilegios de comercio y recibí del rey Jorge una carta en la que prometía proponer a su Parlamento la devolución de Gibraltar. La Reina y yo la tenemos por promesa de rey. No consentiré que se la trate como una cortesía.",
+                          "Por eso pido que el congreso se abra. Mientras se negocia en secreto, el Emperador gana tiempo y los ingleses olvidan; en sesión pública, ante Europa, nadie podrá negar lo que firmó. Lo que se aplaza en Cambrai no se da nunca.",
+                          "Os he dado a mi hija, que será reina de Francia, y he recibido a la vuestra como princesa de Asturias. Nuestras casas son una. Espero que en Cambrai Francia hable con la voz de España y no con la de Londres."
                         ],
                         "firma": "Yo el Rey",
                         "conf": "licencia"
@@ -15167,11 +15169,38 @@
                         "membrete": "París, embajada de Su Majestad Británica, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: Su Majestad Británica no puede ceder Gibraltar; el Parlamento no lo permitiría. Abrir el congreso ahora sería poner sobre la mesa una cuestión que solo puede romperlo.",
-                          "Su Majestad aprecia la paz con España, pero no a costa de la alianza con Francia. Unas bodas borbónicas y un congreso a gusto de Madrid darían a pensar en Londres.",
-                          "Os ruego que el congreso espere a que las posiciones estén más cerca."
+                          "Monseñor: el Rey mi amo desea tanto como Vuestra Alteza que Cambrai acabe con lo que quedó pendiente en La Haya, y apoyará que el Emperador entregue a Don Carlos las investiduras de Parma y de Toscana. En eso Inglaterra y Francia piensan lo mismo.",
+                          "Gibraltar es otra cosa. Es inglés por el tratado de Utrecht. La carta que el Rey escribió a Felipe V en junio prometía proponerlo al Parlamento cuando hubiera ocasión favorable y con su consentimiento; ese consentimiento no existe, y ningún ministro del Rey sobreviviría una semana si lo pidiera. Llevar Gibraltar a Cambrai no lo devolvería: solo rompería el congreso.",
+                          "Permítame Vuestra Alteza decirlo con franqueza: en Londres se observa con atención la boda del Rey Cristianísimo con la Infanta y la de Mademoiselle de Montpensier con el príncipe de Asturias. Nadie duda de la palabra de Vuestra Alteza, pero si en Cambrai Francia sostuviera a Madrid sobre Gibraltar, muchos en el Parlamento dirían que la alianza de 1717 ha terminado.",
+                          "Por eso os ruego que el congreso espere a que las investiduras estén entregadas y a que Madrid acepte tratar Gibraltar aparte, directamente con nosotros. Así la alianza que Vuestra Alteza construyó con el difunto lord Stanhope saldrá entera de Cambrai."
                         ],
                         "firma": "Luke Schaub, ministro de Su Majestad Británica",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Torcy y la vieja escuela",
+                      "miembros": [
+                        {
+                          "nombre": "Marqués de Torcy",
+                          "id": "p161"
+                        }
+                      ],
+                      "quiere": "Que Francia arregle Italia entre Madrid y Viena y deje Gibraltar a los ingleses.",
+                      "teme": "Un acuerdo entre el Rey Católico y el Emperador sin Francia.",
+                      "conf": "licencia",
+                      "apoya": "d",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: negocié Utrecht por el difunto Rey y conozco a los tres que se sientan en Cambrai. Permitidme decir lo que el despacho calla: esperar no basta. Mientras esperamos, Madrid y Viena tienen cada día menos razones para necesitarnos.",
+                          "En Cambrai hay dos asuntos, y solo uno es nuestro. Italia sí: las investiduras de Parma y de Toscana, los títulos y el Toisón son cosas entre el Rey Católico y el Emperador, y Francia puede ser quien las arregle. Gibraltar no: es un pleito entre Madrid y Londres, y cada vez que lo tocamos perdemos a uno de los dos.",
+                          "Propongo que Vuestra Alteza ofrezca en secreto a Viena y a Madrid su mediación sobre Italia, fuera del congreso: que Francia lleve y traiga, que Francia garantice. Si Don Carlos recibe los ducados por mano nuestra, Madrid nos deberá lo que más desea, y el Emperador no tendrá nada que ofrecerle que no le hayamos dado ya. Gibraltar, que lo traten los ingleses con los españoles; no es asunto nuestro decir que sí ni que no.",
+                          "El peligro de verdad no es un congreso que fracase. Es que un día Madrid, cansada de esperar, envíe a alguien a Viena y los dos se entiendan sin nosotros. Ese día todo lo ganado desde 1718 se habrá perdido."
+                        ],
+                        "firma": "Colbert de Torcy",
                         "conf": "licencia"
                       }
                     }
