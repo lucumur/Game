@@ -14327,6 +14327,11 @@
                               "contador": "Iglesia galicana",
                               "delta": -1,
                               "eje": "orden"
+                            },
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
                             }
                           ]
                         }
@@ -14380,9 +14385,19 @@
                           "horizonte_meses": 24,
                           "efectos": [
                             {
+                              "contador": "Francia–Roma",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
                               "contador": "Iglesia galicana",
                               "delta": -2,
                               "eje": "orden"
+                            },
+                            {
+                              "contador": "Iglesia jansenista",
+                              "delta": 1,
+                              "eje": "legitimidad"
                             }
                           ]
                         }
@@ -14414,8 +14429,10 @@
                       "calificacion_nota": "Con lo que se sabe en 1722 es una salida decente: tiene a su favor la tradición galicana de 1682, el Parlamento, la Sorbona apelante y buena parte del clero de París. Su precio es la ira de Roma cuando Dubois acaba de recibir de ella el capelo.",
                       "origen": "Es lo que piden los obispos apelantes, Soanen y Colbert, con el apoyo tácito del Parlamento.",
                       "requisitos": {
-                        "texto": "ninguno.",
-                        "situacion": [],
+                        "texto": "el arzobispo de París de su lado: sin él, nadie puede pedir semejante cosa ante Roma.",
+                        "situacion": [
+                          "Arzobispo de París con los apelantes"
+                        ],
                         "agente": null
                       },
                       "puntajes": {
