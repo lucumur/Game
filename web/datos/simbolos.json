@@ -241,6 +241,45 @@
     }
   },
   {
+    "id": "ennoblecido",
+    "nombre": "Anobli",
+    "grupo": "Dignidad",
+    "desc": "Nobleza reciente: cartas de nobleza, cargo ennoblecedor o capitulado municipal.",
+    "svg": "<path d='M12 3l2.2 4.6 5 .7-3.6 3.5.9 5L12 14.5 7.5 16.8l.9-5L4.8 8.3l5-.7L12 3z'/><path d='M7 20h10'/>",
+    "ficha": {
+      "significado": "Señala a quien es noble por concesión reciente, propia o de su padre: cartas de nobleza, un cargo que ennoblece (secretario del rey, capitoul de Toulouse) o el servicio premiado.",
+      "motivo": "Una estrella sobre una línea: la dignidad recién puesta sobre una base llana.",
+      "contexto": "La antigua nobleza miraba con desdén a los anoblis y les reprochaba la «savonnette à vilain», el cargo que «lavaba» la plebeyez. Jurídicamente eran tan nobles como los demás.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "burguesia",
+    "nombre": "Bourgeois",
+    "grupo": "Dignidad",
+    "desc": "Tercer Estado acomodado: comercio, banca, oficios liberales, letras.",
+    "svg": "<path d='M5 20V9l7-5 7 5v11'/><path d='M9 20v-6h6v6M5 20h14'/>",
+    "ficha": {
+      "significado": "Señala a quien nace en el Tercer Estado acomodado: comerciantes, banqueros, notarios, médicos, artistas al servicio del rey. Ni la fortuna ni las condecoraciones como la cruz de San Luis lo hacen noble.",
+      "motivo": "Una casa urbana: el burgués era, en origen, el vecino de una ciudad con sus privilegios.",
+      "contexto": "Muchos aspiraban a «vivir noblemente» y a comprar un cargo que los ennobleciera. La cuna se ve en la ficha, junto al rango y al cargo.",
+      "confianza": "confirmado"
+    }
+  },
+  {
+    "id": "pueblo",
+    "nombre": "Peuple",
+    "grupo": "Dignidad",
+    "desc": "Artesanos, criados, labradores y gentes de oficio manual.",
+    "svg": "<path d='M6 20l6-14 6 14'/><path d='M8.5 14h7M4 20h16'/>",
+    "ficha": {
+      "significado": "Señala a quien nace en el pueblo llano: artesanos, criados, labradores, comediantes de origen humilde.",
+      "motivo": "Un caballete de trabajo sobre el suelo: el oficio manual.",
+      "contexto": "El trabajo manual («derogeance») hacía perder la nobleza a quien la tenía; para el pueblo era la condición común.",
+      "confianza": "confirmado"
+    }
+  },
+  {
     "id": "cardenal",
     "nombre": "Cardinal",
     "grupo": "Dignidad",
