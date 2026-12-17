@@ -112,6 +112,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 5,
     "presencia_versalles": "reside",
     "residencia": [
@@ -248,6 +250,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 1,
     "presencia_versalles": "reside",
     "residencia": [
@@ -444,6 +448,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 4,
     "presencia_versalles": "reside",
     "residencia": [
@@ -899,6 +905,8 @@
     "rangos": [
       "legitime"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "presencia_versalles": "frecuenta",
     "residencia": [
@@ -1088,6 +1096,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "presencia_versalles": "ocasional",
     "residencia": [
@@ -1249,6 +1259,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "presencia_versalles": "reside",
     "residencia": [
@@ -1423,6 +1435,9 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de un médico-boticario de Brive.",
     "favor": 2,
     "escritorio_id": "dubois",
     "presencia_versalles": "reside",
@@ -1837,6 +1852,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 4,
     "escritorio_id": "villeroy",
     "presencia_versalles": "reside",
@@ -2052,6 +2069,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 2,
     "escritorio_id": "charost",
     "presencia_versalles": "reside",
@@ -2205,6 +2224,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 5,
     "escritorio_id": "ventadour",
     "presencia_versalles": "reside",
@@ -2372,6 +2393,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "presencia_versalles": "reside",
     "residencia": [
@@ -2605,6 +2628,9 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hija del financiero Berthelot de Pléneuf; la casa de su marido (Prie) es de espada.",
     "favor": 1,
     "escritorio_id": "prie",
     "presencia_versalles": "frecuenta",
@@ -2764,6 +2790,8 @@
     "rangos": [
       "legitime"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "presencia_versalles": "ocasional",
     "residencia": [
@@ -2920,6 +2948,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 1,
     "presencia_versalles": "frecuenta",
     "residencia": [
@@ -3050,6 +3080,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 1,
     "presencia_versalles": "frecuenta",
     "residencia": [
@@ -3200,6 +3232,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 1,
     "presencia_versalles": "frecuenta",
     "residencia": [
@@ -3363,6 +3397,8 @@
     "rangos": [
       "legitime"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 3,
     "presencia_versalles": "ocasional",
     "residencia": [
@@ -3519,6 +3555,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 1,
     "presencia_versalles": "ocasional",
     "residencia": [
@@ -3673,6 +3711,8 @@
     "rangos": [
       "legitime"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 4,
     "presencia_versalles": "frecuenta",
     "residencia": [
@@ -3828,6 +3868,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "escritorio_id": "antin",
     "presencia_versalles": "frecuenta",
@@ -4000,6 +4042,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 1,
     "escritorio_id": "saint-simon",
     "presencia_versalles": "frecuenta",
@@ -4246,6 +4290,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "escritorio_id": "villars",
     "presencia_versalles": "frecuenta",
@@ -4484,6 +4530,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 1,
     "escritorio_id": "noailles",
     "presencia_versalles": "ausente",
@@ -4697,6 +4745,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 1,
     "escritorio_id": "armenonville",
     "presencia_versalles": "frecuenta",
@@ -4836,6 +4886,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 1,
     "escritorio_id": "dodun",
     "presencia_versalles": "frecuenta",
@@ -4986,6 +5038,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 1,
     "escritorio_id": "le-blanc",
     "presencia_versalles": "reside",
@@ -5124,6 +5178,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 2,
     "escritorio_id": "maurepas",
     "presencia_versalles": "reside",
@@ -5274,6 +5330,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 1,
     "escritorio_id": "la-vrilliere",
     "presencia_versalles": "reside",
@@ -5487,6 +5545,9 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
+    "cuna_nota": "Nieto del superintendente Nicolas Fouquet: linaje de toga, carrera de espada.",
     "favor": 1,
     "escritorio_id": "belle-isle",
     "presencia_versalles": "frecuenta",
@@ -5632,6 +5693,8 @@
     "rangos": [
       "etranger"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 4,
     "escritorio_id": "carlos-de-lorena",
     "presencia_versalles": "reside",
@@ -5800,6 +5863,8 @@
       "etranger",
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "escritorio_id": "cardenal-rohan",
     "presencia_versalles": "reside",
@@ -5958,6 +6023,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 2,
     "escritorio_id": "rohan-guemene",
     "presencia_versalles": "por verificar",
@@ -6101,6 +6168,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Ennoblecido por cartas en 1707.",
     "favor": 3,
     "escritorio_id": "mareschal",
     "presencia_versalles": "reside",
@@ -6463,6 +6533,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de un sastre.",
     "favor": 2,
     "escritorio_id": "lalande",
     "presencia_versalles": "reside",
@@ -6600,6 +6673,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Dinastía de músicos parisinos.",
     "favor": 1,
     "escritorio_id": "couperin",
     "presencia_versalles": "frecuenta",
@@ -6911,6 +6987,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 3,
     "escritorio_id": "felipe-v",
     "presencia_versalles": "ausente",
@@ -7055,6 +7133,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 4,
     "escritorio_id": "la-tremoille",
     "presencia_versalles": "reside",
@@ -7208,6 +7288,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 1,
     "escritorio_id": "parabere",
     "presencia_versalles": "ocasional",
@@ -7499,6 +7581,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Nieto de Dangeau y heredero de su pasión por anotar cada detalle ceremonial de Versalles. El rey adquirió su antiguo ducado de Chevreuse a cambio del condado de Montfort-l'Amaury.",
@@ -7597,6 +7681,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Hijo de la célebre Hortense Mancini",
@@ -7696,6 +7782,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Recién sucedido a su anciano padre en 1721 como Duque de Bouillon y Gran Chambelán de Francia",
@@ -7793,6 +7881,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Primo hermano del Duque de Antin y del Duque de Bouillon",
@@ -7890,6 +7980,8 @@
       "etranger",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Uno de los grandes ganadores nobles del Sistema de Law",
@@ -7980,6 +8072,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Cabeza de la antiquísima casa normanda de Harcourt y Capitán de Guardias de Corps en servicio directo junto a la persona de Luis XV.",
@@ -8085,6 +8179,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Celoso de la antigüedad y precedencia de su paría; tenaz en el protocolo",
@@ -8183,6 +8279,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Audaz, seductor, burlón e indisciplinado",
@@ -8288,6 +8386,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Como Coronel del regimiento de Guardias Francesas, garantizó con sus bayonetas el golpe parlamentario del Regente en 1715 y el Lit de Justice de 1718.",
@@ -8393,6 +8493,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Hermano del poderoso Cardenal de Rohan y yerno de la gobernanta real Madame de Ventadour",
@@ -8498,6 +8600,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Hermano menor del virtuoso Duque de Beauvilliers e íntimo amigo del Duque de Saint-Simon",
@@ -8680,6 +8784,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Tío carnal del joven Duque de Luynes (p45) y nieto de Colbert",
@@ -8785,6 +8891,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Primo hermano de la Duquesa de Orleans y de los príncipes legitimados por vía Montespan, y nieto de Colbert",
@@ -8883,6 +8991,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Nieto del inmortal autor de las Máximas",
@@ -8980,6 +9090,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Puente político entre el Palais-Royal (donde sirve como Caballero de Honor de la Duquesa de Orleans) y los Estados del Languedoc en Montpellier.",
@@ -9072,6 +9184,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Cabeza de la magistratura francesa desde 1712. Ingenioso, mundano y mordaz",
@@ -9169,6 +9283,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Primer Presidente del Parlamento de Ruan entre 1703 y 1726",
@@ -9256,6 +9372,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Nombrado Primer Presidente del Parlamento de Burdeos en 1714 tras décadas como Presidente a mortero",
@@ -9343,6 +9461,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Encabeza desde 1710 el Parlamento de Toulouse, segunda corte soberana de Francia en dignidad inmediatamente después de París.",
@@ -9430,6 +9550,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Como Primer Presidente en Grenoble ejerce por derecho histórico el mando gubernativo del Delfinado cuando el Gobernador (el Duque de Chartres) reside en Versalles.",
@@ -9517,6 +9639,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Nombrado Primer Presidente del Parlamento de Borgoña en 1715",
@@ -9604,6 +9728,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Caso único en Francia de magistrado que ejerce a la vez como Intendente del Rey y Primer Presidente del Parlamento",
@@ -9691,6 +9817,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Su Palacio del Parlamento fue de los pocos edificios de Rennes que se salvaron del devastador incendio de diciembre de 1720.",
@@ -9778,6 +9906,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Nombrado Primer Presidente en Pau en 1711",
@@ -9865,6 +9995,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Sucedió a su padre en 1710 al frente del Parlamento de Flandes, instalado definitivamente en Douai en 1714 tras el Tratado de Utrecht.",
@@ -9952,6 +10084,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Jurista experto en derecho feudal germánico y lorenés al frente de la estratégica corte fronteriza de Metz.",
@@ -10039,6 +10173,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Decano de los Primeros Presidentes de Francia: preside el Parlamento del Franco Condado desde 1676 hasta su retiro en 1723.",
@@ -10126,6 +10262,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Primer Presidente en Colmar desde 1700",
@@ -10214,6 +10352,8 @@
       "pair",
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Prelado piadoso, de costumbres irreprochables pero carácter vacilante",
@@ -10328,6 +10468,8 @@
       "pair",
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Con solo 27 años ocupa el primer rango entre todos los Pares de Francia",
@@ -10424,6 +10566,8 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Sucesor de Bossuet en el obispado de Meaux",
@@ -10528,6 +10672,9 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de un procurador del presidial de Riom.",
     "favor": 3,
     "innatos": {
       "temperamento": "Llamado por sus fieles 'el Nuevo Atanasio'",
@@ -10630,6 +10777,8 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Sobrino del gran Colbert",
@@ -10718,6 +10867,8 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Hijo del Gobernador del Rey (Mariscal de Villeroy)",
@@ -10821,6 +10972,8 @@
       "etranger",
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Sobrino del famoso Cardenal de Bouillon",
@@ -10929,6 +11082,8 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Antiguo jesuita convertido en leyenda viva en toda Europa por permanecer en Marsella administrando los sacramentos a los moribundos durante los dos años de la Peste",
@@ -11026,6 +11181,8 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Hermano del temido teniente de policía y Guarda de los Sellos Marc-René d'Argenson",
@@ -11135,6 +11292,8 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Antiguo obispo de Tournai y arzobispo de Toulouse",
@@ -11246,6 +11405,8 @@
     "rangos": [
       "eglise"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "innatos": {
       "temperamento": "Cortesano asiduo del Palais-Royal y Primer Limosnero del Regente",
@@ -11342,6 +11503,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -11437,6 +11600,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -11512,6 +11677,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -11601,6 +11768,8 @@
       "sang",
       "eglise"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -11682,6 +11851,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -11763,6 +11934,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -11844,6 +12017,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -11925,6 +12100,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12005,6 +12182,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12078,6 +12257,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12168,6 +12349,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12257,6 +12440,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12330,6 +12515,8 @@
     "rangos": [
       "legitime"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12404,6 +12591,8 @@
     "rangos": [
       "legitime"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12478,6 +12667,8 @@
     "rangos": [
       "sang"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12560,6 +12751,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijos de un posadero de Moirans enriquecidos en los abastecimientos del ejército.",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12635,6 +12829,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijos de un posadero de Moirans enriquecidos en los abastecimientos del ejército.",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12710,6 +12907,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Ennoblecido por cartas en 1699.",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12798,6 +12998,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijos de un comerciante de Toulouse que llegó a capitoul, cargo que ennoblecía.",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -12878,6 +13081,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de un orfebre-banquero de Edimburgo que compró la tierra de Lauriston.",
     "favor": 1,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13321,6 +13527,9 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hija de un maestre de cuentas (Marguenat de Courcelles).",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13404,6 +13613,9 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hija de un presidente del parlamento de Grenoble.",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13486,6 +13698,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13567,6 +13781,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13657,6 +13873,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13739,6 +13957,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "pueblo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hija de un sombrerero de Damery.",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13885,6 +14106,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Familia de criados de cámara del rey.",
     "favor": 4,
     "rasgos": {},
     "rasgos_doc": [],
@@ -13958,6 +14182,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14053,6 +14279,9 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo natural de Jacobo II de Inglaterra, no legitimado en Francia.",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14146,6 +14375,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14221,6 +14452,9 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
+    "cuna_nota": "Linaje Secondat de espada; heredó la presidencia a mortero de Burdeos.",
     "favor": 1,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14304,6 +14538,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "confirmado",
+    "cuna_nota": "Hijo de François Arouet, notario y luego pagador de la Cámara de Cuentas.",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14392,6 +14629,8 @@
     "rangos": [
       "legitime"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14476,6 +14715,8 @@
       "etranger",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14559,6 +14800,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14639,6 +14882,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14728,6 +14973,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 1,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14818,6 +15065,9 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hija de la familia de toga Roque de Varengeville.",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14907,6 +15157,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -14996,6 +15248,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hija del pintor Cordier, emigrado a Inglaterra.",
     "favor": 1,
     "rasgos": {},
     "rasgos_doc": [],
@@ -15535,6 +15790,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijos de un posadero de Moirans enriquecidos en los abastecimientos del ejército.",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -15622,6 +15880,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijos de un posadero de Moirans enriquecidos en los abastecimientos del ejército.",
     "favor": 3,
     "rasgos": {},
     "rasgos_doc": [],
@@ -15704,6 +15965,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijos de un comerciante de Toulouse que llegó a capitoul, cargo que ennoblecía.",
     "favor": 2,
     "rasgos": {},
     "rasgos_doc": [],
@@ -15792,6 +16056,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Comerciantes de paños de Carcasona.",
     "favor": 1,
     "rasgos": {},
     "rasgos_doc": [],
@@ -15936,6 +16203,9 @@
     "rangos": [
       "finance"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Banquero ginebrino; Ginebra no tenía nobleza.",
     "favor": 1,
     "rasgos": {},
     "rasgos_doc": [],
@@ -15989,6 +16259,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "hitos": "Canciller de Francia desde 1717; apartado a sus tierras de Fresnes en febrero de 1722 por oponerse a Dubois, conservando la dignidad vitalicia [confirmado]",
     "escritorio_id": "henri-francois-daguesseau",
     "casa_id": "aguesseau",
@@ -16043,6 +16315,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "hitos": "Ex embajador en La Haya; nombrado Secretario de Estado de la Marina en marzo de 1722 y luego de Asuntos Exteriores en 1723 [confirmado]",
     "simbolos": [
       "orden-san-luis",
@@ -16091,6 +16365,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "hitos": "Asume en abril de 1722 la Tenencia General de Policía de París (hasta enero de 1724); futuro Secretario de Estado de la Guerra [confirmado]",
     "simbolos": [
       "orden-san-luis",
@@ -16138,6 +16414,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "hitos": "Magistrado galicano clave como enlace entre la Corona y el Parlamento de París durante toda la Regencia y el reinado de Luis XV [confirmado]",
     "escritorio_id": "guillaume-joly-fleury",
     "casa_id": "joly-fleury",
@@ -16192,6 +16470,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "hitos": "Cabeza de la dinastía togada Nicolay al frente de la Cámara de Cuentas hasta 1734 [confirmado en cargo; fechas probables]",
     "escritorio_id": "jean-aymar-nicolay",
     "casa_id": "nicolay",
@@ -16247,6 +16527,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "hitos": "Antiguo embajador en Constantinopla, Lisboa y La Haya; preboste de los mercaderes de París en 1720–1725 [confirmado en cargo; año 1644 probable]",
     "escritorio_id": "pierre-antoine-chateauneuf",
     "casa_id": "castagnere-chateauneuf",
@@ -16293,6 +16575,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Manda el arma de dragones desde 1704; futuro Mariscal de Francia (1734) y Duque de Coigny (1747) [confirmado]",
     "simbolos": [
       "orden-san-luis",
@@ -16348,6 +16632,9 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de Benoît Bidal, comerciante y residente en Suecia, hecho barón de Asfeld.",
     "hitos": "Sucesor técnico de la administración de fortificaciones desde 1715; futuro Mariscal de Francia en 1734 [confirmado]",
     "simbolos": [
       "orden-san-luis",
@@ -16406,6 +16693,9 @@
       "legitime",
       "epee"
     ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
+    "cuna_nota": "Hijo natural legitimado del Regente.",
     "hitos": "Legitimado en 1706 por Luis XIV; General de las Galeras desde 1716 y Gran Prior de la Orden de Malta en Francia [confirmado]",
     "escritorio_id": "jean-philippe-dorleans",
     "casa_id": "borbon-orleans",
@@ -16465,6 +16755,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Ex embajador en Londres tras Utrecht; en junio de 1722 ejerce como Primer Gentilhombre de la Cámara hasta su muerte en abril de 1723 [confirmado]",
     "simbolos": [
       "orden-espiritu-santo",
@@ -16524,6 +16816,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Acumula el cargo de Primer Gentilhombre de la Cámara con el gobierno militar de París desde 1704 [confirmado]",
     "escritorio_id": "francois-potier-gesvres",
     "casa_id": "potier-gesvres",
@@ -16580,6 +16874,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Dirige el servicio ordinario de la mesa real bajo el Gran Maestre de Francia hasta su muerte en noviembre de 1723 [confirmado]",
     "escritorio_id": "louis-sanguin-livry",
     "casa_id": "sanguin-livry",
@@ -16643,6 +16939,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Dirige la Petite Écurie desde 1692; coleccionista célebre de grabados y oficial de caballería [confirmado]",
     "simbolos": [
       "orden-espiritu-santo",
@@ -16701,6 +16999,9 @@
       "epee",
       "service"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
+    "cuna_nota": "Los Dreux vienen de la toga; el cargo de gran maestre de ceremonias es de corte.",
     "hitos": "Organiza las recepciones diplomáticas, lutos y el ceremonial de la consagración de Luis XV en Reims (octubre de 1722) [confirmado]",
     "escritorio_id": "thomas-dreux-breze",
     "casa_id": "dreux-breze",
@@ -16749,6 +17050,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Ejerce la jurisdicción policial y judicial sumaria sobre el recinto real de Versalles y la corte [confirmado]",
     "escritorio_id": "louis-bouchet-sourches",
     "casa_id": "bouchet-sourches",
@@ -16804,6 +17107,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Sobrino del célebre Charles de Batz-Castelmore; manda la 1.ª compañía de Mosqueteros de la Guardia desde 1716 [confirmado]",
     "simbolos": [
       "orden-san-luis",
@@ -16854,6 +17159,8 @@
       "epee",
       "service"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "hitos": "Primer subteniente desde noviembre de 1718; se convirtió en capitán-teniente de la 2.ª compañía en abril de 1729 [confirmado].",
     "escritorio_id": "philippe-montboissier-canillac",
     "casa_id": "montboissier-canillac",
@@ -16913,6 +17220,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "simbolos": [
       "toison-oro",
       "noble-espada",
@@ -16968,6 +17277,8 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "simbolos": [
       "marques-conde",
       "mariscal",
@@ -17136,6 +17447,8 @@
       "pair",
       "epee"
     ],
+    "cuna": "espada",
+    "cuna_conf": "probable",
     "simbolos": [
       "duque",
       "par",
@@ -17302,6 +17615,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "simbolos": [
       "marques-conde",
       "orden-espiritu-santo",
@@ -17476,6 +17791,8 @@
     "rangos": [
       "robe"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
     "simbolos": [
       "noble-toga",
       "orden-espiritu-santo",
@@ -17630,6 +17947,9 @@
     "rangos": [
       "epee"
     ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Su padre, Charles Le Moyne, fue ennoblecido en 1668.",
     "simbolos": [
       "noble-espada",
       "militar",
@@ -17797,6 +18117,9 @@
     "rangos": [
       "service"
     ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Familia plebeya. La cruz de San Luis y el cargo de ingeniero del rey no ennoblecían.",
     "simbolos": [
       "militar",
       "orden-san-luis",
@@ -17947,6 +18270,9 @@
       "service",
       "finance"
     ],
+    "cuna": "toga",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de Jacques Raudot, consejero de la Cour des aides e intendente de Nueva Francia.",
     "simbolos": [
       "noble-toga",
       "financiero",

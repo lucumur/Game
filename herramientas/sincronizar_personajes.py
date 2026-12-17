@@ -32,6 +32,8 @@ RANGOS_VALIDOS = {
     "sang", "legitime", "etranger", "pair", "epee",
     "robe", "eglise", "service", "finance", "ambassade",
 }
+CUNAS_VALIDAS = {"real", "espada", "toga", "nuevo", "burguesia", "pueblo"}
+CUNA_CONF_VALIDAS = {"confirmado", "probable", "dudoso"}
 PRESENCIAS_VALIDAS = {
     "reside", "frecuenta", "ocasional", "ausente", "por verificar",
 }
@@ -238,6 +240,12 @@ def validar(datos, canon_obj, pj00):
         rs = d.get("rangos") or []
         if not rs or any(r not in RANGOS_VALIDOS for r in rs):
             errores.append(f"{pid} ({eid}): rangos inválidos ({rs!r})")
+
+        cu = d.get("cuna")
+        if cu is not None and cu not in CUNAS_VALIDAS:
+            errores.append(f"{pid} ({eid}): cuna inválida ({cu!r})")
+        if cu is not None and d.get("cuna_conf") not in CUNA_CONF_VALIDAS:
+            errores.append(f"{pid} ({eid}): cuna_conf inválida ({d.get('cuna_conf')!r})")
 
         sm = d.get("simbolos") or []
         bad_sm = [s for s in sm if s not in sims_validos]

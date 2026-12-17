@@ -17,6 +17,15 @@ const RANGOS=[
 ];
 const RANGO_N=Object.fromEntries(RANGOS.map(([k,fr])=>[k,fr]));
 const RANGO_ES=Object.fromEntries(RANGOS.map(([k,,es])=>[k,es]));
+/* Cuna de los personajes históricos: mismos valores que el creador (05) más "real". cuna_conf: confirmado ✅, probable sin marca, dudoso ▲. */
+const CUNA_HIST={real:"Sangre real",espada:"Nobleza de espada",toga:"Nobleza de toga",nuevo:"Ennoblecido",burguesia:"Burguesía",pueblo:"Pueblo"};
+function cunaEl(c){
+  if(!c?.cuna||!CUNA_HIST[c.cuna])return "";
+  const s=el("span",{class:"cuna",title:c.cuna_nota||null},CUNA_HIST[c.cuna]);
+  if(c.cuna_conf==="confirmado")s.append(" ",el("span",{class:"conf-ok",title:"Histórico verificado","aria-label":"Histórico verificado"},"✅"));
+  else if(c.cuna_conf==="dudoso")s.append(" ",el("span",{class:"conf-fic",title:"Hipótesis","aria-label":"Hipótesis"},"▲"));
+  return s;
+}
 function rangosEl(rs,inter=true){
   const s=el("span",{class:"rangos-list"});
   (rs||[]).forEach((r,i)=>{
