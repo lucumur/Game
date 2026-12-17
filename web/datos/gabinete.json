@@ -14918,10 +14918,14 @@
                         {
                           "texto": "Dubois y Rohan tienen que aceptarlo y agradecerlo en público: un ducado-par dado por el Rey ante la corte y la Iglesia es una distinción, y rechazarlo sería una afrenta.",
                           "conf": "licencia"
+                        },
+                        {
+                          "texto": "Llegando en plena querella, la corte lo lee como un jaque a Dubois: lo agradece en público y lo cobra en privado.",
+                          "conf": "licencia"
                         }
                       ],
-                      "calificacion": "AA",
-                      "calificacion_nota": "Mete a los cardenales en la regla de los pares en vez de romperla, con precedente en el arzobispo de París, duque de Saint-Cloud. Dado en público, el ducado-par es una distinción que no pueden rechazar: aunque la púrpura aspire a más, tienen que agradecerlo. El coste es el registro en el Parlamento y el murmullo de los duques.",
+                      "calificacion": "A",
+                      "calificacion_nota": "Mete a los cardenales en la regla de los pares en vez de romperla, con precedente en el arzobispo de París, duque de Saint-Cloud, y es una distinción que no pueden rechazar. Pero llega tarde: en plena querella se lee como un remate contra Dubois. Dada antes de que reclamara el asiento, al recibir el capelo, habría sido AA. Cuesta además el registro en el Parlamento.",
                       "origen": "Hay precedente: el arzobispado de París es ducado-par desde 1674 y su titular, el cardenal de Noailles, se sienta entre los pares. Si los cardenales son pares, la disputa se resuelve con la regla de siempre, la antigüedad del título.",
                       "requisitos": {
                         "texto": "un Regente dispuesto a crear ducados-pares y un Parlamento que registre las cartas.",
@@ -14951,7 +14955,7 @@
                             },
                             {
                               "contador": "Consejo",
-                              "delta": 2,
+                              "delta": 1,
                               "eje": "cohesión"
                             }
                           ]
