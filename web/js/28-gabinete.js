@@ -6,6 +6,10 @@ let gabRamaActual="panorama", gabActualPorRama={}, gabInit=false;
 let EXP_IMG={};
 function gabSetExpImg(lista){EXP_IMG={};(Array.isArray(lista)?lista:[]).forEach(f=>{EXP_IMG[f.replace(/\.\w+$/,"")]="datos/expedientes/"+f});}
 function gabExpImg(item){return (item&&((item.id&&EXP_IMG[item.id])||item.imagen))||null;}
+/* Segunda imagen, opcional, encima de la carta: web/datos/expedientes/<id>.carta.jpg (clave "<id>.carta") o campo "imagen_carta". */
+const EXP_IMG2_SUF=".carta";
+function gabExpImg2(item){return (item&&((item.id&&EXP_IMG[item.id+EXP_IMG2_SUF])||item.imagen_carta))||null;}
+function gabExpCartaImgEl(item,alt){const src=gabExpImg2(item);return src?el("div",{class:"gab-exp-carta-img"},el("img",{src,alt:alt||"",loading:"lazy"})):null;}
 /* La imagen ocupa toda la carta del tapete: va como fondo del botón, con un velo para que se lea el texto. */
 /* URL absoluta: un url() relativo dentro de una variable CSS se resuelve contra la hoja que usa var() (css/), no contra la página. */
 function gabTabImgStyle(item){let src=gabExpImg(item);if(!src)return null;src=String(src);if(!/^data:/i.test(src)){try{src=new URL(src,document.baseURI).href}catch(e){}}return `--exp-img:url("${src.replace(/"/g,"%22")}")`;}
@@ -486,6 +490,8 @@ function gabExpContemporaneoNodes(item,opts={}){
   const out=[];
   const c=opts.compacto?null:x.carta;
   if(c){
+    const im2=gabExpCartaImgEl(item,c.destinatario||"");
+    if(im2)out.push(im2);
     out.push(el("div",{class:"gab-exp-carta"},
       x.membrete?el("p",{class:"gab-exp-membrete"},x.membrete," ",gabConfEtq(c.conf)):null,
       c.destinatario?el("p",{class:"gab-exp-dest"},c.destinatario):null,
@@ -582,6 +588,7 @@ function gabTableroItemNodes(sec,tipo,item,opts={}){
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
       ...(contemporaneo?gabExpContemporaneoNodes(item,opts):[
         el("div",{class:"rule"}),
+        gabExpCartaImgEl(item,titulo),
         item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
         ...gabExpedienteNodes(item.expediente)
       ])
@@ -646,34 +653,40 @@ function openFichaTableroItem(sec,tipo,item,reset=false,opts={}){
   if(typeof fichaIr==="function")fichaIr(run,reset); else run();
 }
 
-/* Subir o quitar la imagen de un conflicto o tema (solo el dueño, con llave de GitHub, en modo mundo). */
+/* Subir o quitar las imágenes de un conflicto o tema (solo el dueño, con llave de GitHub, en modo mundo).
+   Imagen 1 (<id>.jpg): tapete verde y banner de la barra lateral. Imagen 2 (<id>.carta.jpg): encima de la carta. */
 function gabExpImgEditorEl(item,rehacer){
   const puede=typeof OWNER!=="undefined"&&OWNER&&((typeof db!=="undefined"&&db)||(typeof GH_OK!=="undefined"&&GH_OK))&&typeof appMode!=="undefined"&&appMode!=="partida";
   if(!puede||!item||!item.id||typeof GH==="undefined")return null;
   const st=el("span",{class:"note"});
-  const inp=el("input",{type:"file",accept:"image/*",hidden:""});
-  inp.addEventListener("change",async()=>{
-    const f=inp.files&&inp.files[0]; if(!f)return;
-    st.textContent="Subiendo…";
-    try{
-      const img=await achicarImg(f,1600);
-      await GH.doc("expedientes/"+item.id).set({img});
-      EXP_IMG[item.id]=img; st.textContent="Imagen guardada. Tardará unos minutos en verse en otros dispositivos.";
-      if(typeof rehacer==="function")rehacer();
-    }catch(e){st.textContent="No se pudo subir: "+(e&&e.message||e);}
-  });
-  const tiene=Boolean(EXP_IMG[item.id]);
+  const fila=(clave,lbl)=>{
+    const inp=el("input",{type:"file",accept:"image/*",hidden:""});
+    inp.addEventListener("change",async()=>{
+      const f=inp.files&&inp.files[0]; if(!f)return;
+      st.textContent="Subiendo…";
+      try{
+        const img=await achicarImg(f,1600);
+        await GH.doc("expedientes/"+clave).set({img});
+        EXP_IMG[clave]=img; st.textContent="Imagen guardada. Tardará unos minutos en verse en otros dispositivos.";
+        if(typeof rehacer==="function")rehacer();
+      }catch(e){st.textContent="No se pudo subir: "+(e&&e.message||e);}
+    });
+    const tiene=Boolean(EXP_IMG[clave]);
+    return el("div",{class:"gab-exp-img-fila"},
+      el("span",{class:"gab-exp-img-lbl"},lbl),
+      el("div",{class:"jer-subs"},
+        el("button",{type:"button",class:"btn sm",onclick:()=>inp.click()},tiene?"Cambiar":"Subir"),
+        tiene?el("button",{type:"button",class:"btn sm",onclick:async()=>{
+          st.textContent="Quitando…";
+          try{await GH.doc("expedientes/"+clave).delete();delete EXP_IMG[clave];st.textContent="Imagen quitada.";if(typeof rehacer==="function")rehacer();}
+          catch(e){st.textContent="No se pudo quitar: "+(e&&e.message||e);}
+        }},"Quitar"):null,
+        inp));
+  };
   return el("div",{class:"gab-ficha-blk gab-exp-img-ed"},
-    el("span",{class:"label"},"Imagen del expediente (solo tú)"),
-    el("div",{class:"jer-subs"},
-      el("button",{type:"button",class:"btn sm",onclick:()=>inp.click()},tiene?"Cambiar imagen":"Subir imagen"),
-      tiene?el("button",{type:"button",class:"btn sm",onclick:async()=>{
-        st.textContent="Quitando…";
-        try{await GH.doc("expedientes/"+item.id).delete();delete EXP_IMG[item.id];st.textContent="Imagen quitada.";if(typeof rehacer==="function")rehacer();}
-        catch(e){st.textContent="No se pudo quitar: "+(e&&e.message||e);}
-      }},"Quitar imagen"):null,
-      inp
-    ),
+    el("span",{class:"label"},"Imágenes del expediente (solo tú)"),
+    fila(item.id,"1 · Tapete y banner"),
+    fila(item.id+EXP_IMG2_SUF,"2 · Encima de la carta"),
     st
   );
 }
@@ -860,6 +873,7 @@ function gabTapisCartaSecs(cartaR,opts={}){
   const cartaBd=bd?(bd.carta||{membrete:bd.nombre,parrafos:[bd.quiere?"Queremos: "+bd.quiere:null,bd.teme?"Tememos: "+bd.teme:null,bd.nota||null].filter(Boolean),firma:(bd.miembros||[]).map(m=>m.nombre).join(", "),conf:bd.conf}):null;
   out.push(el("div",{class:"gab-tapis-sec gab-tapis-carta"},
     el("button",{type:"button",class:"btn sm",onclick:()=>opts.alElegirTema(cartaR)},opts.cerrarTxt||"← Volver a los asuntos del mes"),
+    gabExpCartaImgEl(cartaR.item,carta.destinatario||""),
     cartaEl(carta,x.membrete)));
   /* Debajo, los partidos del asunto; el escrito del que se pulse se lee bajo la carta, a la vez. */
   if(bandos.length&&opts.alElegirBando)out.push(el("div",{class:"gab-tapis-sec gab-tapis-partidos"},
