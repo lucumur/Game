@@ -15087,10 +15087,11 @@
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: el congreso de Cambrai, que la paz de 1720 prometió para arreglar lo que quedaba pendiente, todavía no se ha abierto. Los plenipotenciarios están nombrados, se han alquilado casas en la ciudad y los cocineros esperan, pero nadie quiere ser el primero en sentarse.",
-                      "Madrid solo quiere hablar de Gibraltar y de los ducados italianos de Don Carlos. Londres no quiere hablar de Gibraltar, y el Parlamento inglés ha dejado claro que ningún ministro sobreviviría a su devolución. Viena se niega a ceder nada en Italia y reclama la investidura de Parma y Toscana a su manera.",
-                      "Abrir ya el congreso es arriesgar un fracaso público justo cuando las bodas españolas se celebran. Retrasarlo es dar tiempo a Viena y a Madrid para entenderse a espaldas de Francia, lo que sería la peor combinación posible.",
-                      "El cardenal Dubois propone seguir negociando en secreto y abrir el congreso solo cuando el acuerdo esté hecho. Vuestra Alteza decide si se abre, se retrasa o se abandona."
+                      "Monseñor: cuando España se adhirió a la Cuádruple Alianza en La Haya, en febrero de 1720, aceptó perder Sicilia y Cerdeña a cambio de dos cosas: que el Emperador renunciara para siempre a la corona de España y que el infante Don Carlos heredara Parma, Plasencia y Toscana cuando se extingan sus casas reinantes. Todo lo que quedó por concretar se remitió a un congreso en Cambrai, con Francia e Inglaterra como mediadoras.",
+                      "El congreso no se abre porque cada corte espera algo que la otra no da. Madrid quiere que lo primero sean las cartas de investidura de los ducados para Don Carlos, que Viena retrasa, y quiere que se hable de Gibraltar. Viena discute los términos de esas cartas y no quiere soltar los títulos españoles ni el Toisón de Oro, que reclaman los dos soberanos. Londres no admite que Gibraltar entre en el orden del día.",
+                      "Ahí está el nudo para nosotros. La política de Vuestra Alteza se sostiene sobre dos alianzas a la vez: la inglesa, desde 1717, y la española, que las bodas acaban de sellar. En la mesa de Cambrai, Madrid nos pedirá que apoyemos lo de Gibraltar contra Londres, y Londres nos pedirá lo contrario. Lo que hoy es un equilibrio discreto se volvería una elección pública.",
+                      "Hay además un peligro detrás: si Madrid se cansa de esperar las investiduras por la vía de Cambrai, puede ir a buscarlas directamente a Viena, y un acuerdo entre el Rey Católico y el Emperador sin Francia desharía todo lo ganado desde 1720.",
+                      "El cardenal Dubois propone no abrir hasta tener las investiduras en la mano y Gibraltar fuera del orden del día. Vuestra Alteza decide si se espera, se abre ahora o se abandona el congreso."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -15175,23 +15176,27 @@
                       }
                     }
                   ],
-                  "pregunta": "¿Se abre ya el congreso de Cambrai?",
+                  "pregunta": "¿Qué hace Francia, mediadora, con un congreso que enfrenta a sus dos aliados?",
                   "opciones": [
                     {
                       "id": "a",
-                      "opcion": "Retrasarlo",
-                      "resumen": "Se sigue negociando en secreto.",
+                      "opcion": "Esperar a tener el acuerdo hecho",
+                      "resumen": "No abrir hasta que Viena entregue las cartas de investidura y Madrid acepte dejar Gibraltar fuera; mientras, negociar en secreto con las tres cortes.",
                       "quien": "Dubois",
                       "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "El congreso solo se abre de verdad en 1724.",
-                          "conf": "confirmado"
+                          "texto": "Francia no tiene que elegir en público entre Madrid y Londres.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Los plenipotenciarios siguen en Cambrai sin sesiones; Madrid se impacienta.",
+                          "conf": "probable"
                         }
                       ],
                       "calificacion": "B",
                       "calificacion_nota": "Gana tiempo y salva las bodas, pero deja a Madrid y a Viena tiempo para entenderse sin Francia.",
-                      "origen": "Es la línea de Dubois: negociar en secreto y abrir el congreso solo cuando el acuerdo esté hecho.",
+                      "origen": "Es la línea de Dubois: negociar en secreto con las tres cortes y abrir el congreso solo cuando el acuerdo esté hecho.",
                       "requisitos": {
                         "texto": "alianza inglesa vigente.",
                         "situacion": [
@@ -15236,18 +15241,22 @@
                     },
                     {
                       "id": "b",
-                      "opcion": "Abrirlo ya",
-                      "resumen": "Sesiones públicas.",
+                      "opcion": "Abrir las sesiones ya",
+                      "resumen": "Abrir el congreso aunque falten las investiduras, para obligar a Viena a mostrar sus cartas ante Europa.",
                       "quien": "Madrid",
                       "consecuencias": [
                         {
-                          "texto": "Choque abierto sobre Gibraltar.",
+                          "texto": "Viena queda en evidencia si sigue retrasando las investiduras.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Madrid pone Gibraltar sobre la mesa y Francia tiene que tomar partido entre sus dos aliados en público.",
                           "conf": "probable"
                         }
                       ],
                       "calificacion": "D",
-                      "calificacion_nota": "Un fracaso público sobre Gibraltar en plena luna de miel con España.",
-                      "origen": "Lo pide Madrid, que solo quiere hablar de Gibraltar y de Italia.",
+                      "calificacion_nota": "Fuerza a Viena, pero convierte Gibraltar en un choque público entre los dos aliados de Francia en plena luna de miel con España.",
+                      "origen": "Lo pide Madrid, que quiere un congreso abierto para apretar en público a Viena por las investiduras y reclamar Gibraltar.",
                       "requisitos": {
                         "texto": "ninguno.",
                         "situacion": [],
@@ -15290,18 +15299,22 @@
                     },
                     {
                       "id": "c",
-                      "opcion": "Renunciar al congreso",
-                      "resumen": "Tratados bilaterales.",
+                      "opcion": "Abandonar el congreso",
+                      "resumen": "Dar Cambrai por muerto y arreglar cada asunto por tratados entre dos cortes; Francia deja de ser mediadora.",
                       "quien": "Los prudentes",
                       "consecuencias": [
                         {
-                          "texto": "España busca a Viena.",
+                          "texto": "Francia pierde el papel de árbitro que le dio la paz de 1720.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Madrid queda libre para tratar con Viena por su cuenta.",
                           "conf": "probable"
                         }
                       ],
                       "calificacion": "F",
                       "calificacion_nota": "Rompe el marco de la paz de 1720 y empuja a España hacia el Emperador.",
-                      "origen": "La sugieren algunos prudentes cansados de esperar.",
+                      "origen": "La sugieren algunos prudentes cansados de esperar un congreso que lleva dos años convocado.",
                       "requisitos": {
                         "texto": "ninguno.",
                         "situacion": [],
