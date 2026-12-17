@@ -15644,7 +15644,7 @@
           },
           {
             "mes": "1722-02",
-            "resumen": "El 8, el cardenal de Rohan toma asiento en el Consejo, el primero después de los príncipes de la sangre; el 22 le sigue Dubois. Una quincena de duques y mariscales deja de venir. El 28, d'Aguesseau pierde los sellos. Además: el confesor del Rey, la oferta del zar, la querella de los Conti y el juego de la feria.",
+            "resumen": "El 8, el cardenal de Rohan toma asiento en el Consejo, el primero después de los príncipes de la sangre; el 22 le sigue Dubois. El 15 no hay Consejo por la disputa; el 22 no acuden ni el canciller, ni cuatro duques, ni ocho mariscales. El 28, d'Aguesseau pierde los sellos. Además: el pleito de Saint-Malo con la Compañía, el confesor del Rey, la oferta del zar, la querella de los Conti y el juego de la feria.",
             "temas": [
               {
                 "id": "tema-reg-1722-02-cardenales",
@@ -15665,7 +15665,7 @@
                     "parrafos": [
                       "Monseñor: Vuestra Alteza ha resuelto que los cardenales entren en el Consejo de Regencia. Falta decidir cómo, y del cómo depende quién se queda en la mesa.",
                       "El problema es el asiento. En el Consejo se sientan primero los príncipes de la sangre, después los duques y pares, después los mariscales y los ministros, y el canciller d'Aguesseau ocupa su sitio por la dignidad de su cargo. Un cardenal, según los usos de Richelieu y de Mazarino, pasa delante de todos ellos. Si los cardenales se sientan «los primeros después de los príncipes», cada duque, cada mariscal y el propio canciller retroceden un puesto, y para ellos un puesto es su honor.",
-                      "Hay dos cardenales, y no pesan lo mismo. El cardenal de Rohan es un gran señor, de una casa que los duques respetan, Gran Limosnero de Francia, y nadie le reprocha su nacimiento. El cardenal Dubois era abate hace diez años y es hijo de un boticario de Brive: es a él a quien no quieren ceder el paso. Se puede hacer entrar a los dos el mismo día, o abrir la puerta con Rohan y dejar que Dubois pase después, cuando la costumbre ya esté hecha.",
+                      "Hay dos cardenales, y no pesan lo mismo. El cardenal de Rohan es un gran señor, de una casa que los duques respetan, Gran Limosnero de Francia, acaba de volver de Roma, donde negoció el capelo de Dubois, y nadie le reprocha su nacimiento. El cardenal Dubois era abate hace diez años y es hijo de un boticario de Brive: es a él a quien no quieren ceder el paso. Se puede hacer entrar a los dos el mismo día, o abrir la puerta con Rohan y dejar que Dubois pase después, cuando la costumbre ya esté hecha.",
                       "También se puede evitar la cuestión: darles asiento sin rango fijo, o compensar a los duques en otra querella que les importa tanto como esta. Os ruego que lo resolváis antes de la sesión del domingo."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
@@ -15780,15 +15780,15 @@
                       "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "El 8 de febrero el Regente presenta a Rohan al Rey y le dice en el Consejo: «Monsieur, voilà votre place, qui est la première après les princes du sang».",
+                          "texto": "El 8 de febrero el Regente presenta a Rohan al Rey, recién llegado de Roma, con el pretexto de que se honra con la entrada en el Consejo a quien vuelve de servir al Estado en el extranjero. El Rey consiente; Villeroy se entera allí mismo.",
                           "conf": "confirmado"
                         },
                         {
-                          "texto": "D'Aguesseau le cede el sitio; Villars, d'Antin y Noailles protestan en vano.",
-                          "conf": "probable"
+                          "texto": "Rohan se sienta primero en la silla del conde de Charolais y, cuando este llega, sobre el canciller, que cambia dos veces de sitio. Villars, d'Antin y Noailles protestan; el Regente les responde que están mal informados. En la corte lo llaman «tomar la medicina en dos vasos».",
+                          "conf": "confirmado"
                         },
                         {
-                          "texto": "Dubois toma asiento el 22 de febrero sin oposición en la sala; muchos duques y mariscales dejan de venir.",
+                          "texto": "A Rohan lo apodan «el calzador del cardenal Dubois». El 15 no hay Consejo por la disputa; el 22 Dubois entra con Rohan, y ni el canciller ni los duques ni los mariscales acuden.",
                           "conf": "confirmado"
                         }
                       ],
@@ -16056,15 +16056,16 @@
                     }
                   ],
                   "pieza": {
-                    "fuente": "Carta de Dubois a Tencin, 10 de febrero de 1722, citada por H. Leclercq, Histoire de la Régence, t. III (1922)",
-                    "resumen": "Dubois anuncia que Rohan ha entrado en el Consejo y que él «suivra de près».",
-                    "sesgo": "Dubois escribe a su agente en Roma: presenta la entrada como un éxito sin resistencia.",
-                    "conf": "probable",
-                    "verificar_literal": true
+                    "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 8 de febrero de 1722",
+                    "resumen": "Marais cuenta la presentación de Rohan al Rey, las protestas de los duques y los dos cambios de silla del canciller: «le Régent a bien mené son affaire, en lui faisant prendre séance avant d'en parler à personne, et en France, en matière de rang, on ne descend jamais».",
+                    "sesgo": "Abogado del Parlamento, amigo y admirador del canciller; hostil a los cardenales en el Consejo.",
+                    "conf": "confirmado",
+                    "verificar_literal": false
                   },
                   "decision": "El 8 de febrero de 1722 el Regente sienta a Rohan en el Consejo, el primero después de los príncipes de la sangre. Dubois entra el 22.",
                   "consecuencias": [],
                   "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 8, 15–17 y 22 de febrero de 1722",
                     "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
                     "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722",
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
@@ -16133,7 +16134,7 @@
               {
                 "id": "tema-reg-1722-02-ausentes",
                 "tema": "Los que dejan de venir",
-                "detalle": "Desde la entrada de Rohan, una quincena de duques, mariscales y consejeros no acude al Consejo. Hay que decidir qué hacer con ellos.",
+                "detalle": "El 22 de febrero, cuando entra Dubois, no acuden ni el canciller, ni cuatro duques, ni ocho mariscales. Hay que decidir qué hacer con ellos.",
                 "conf": "confirmado",
                 "fecha": "Feb. 1722",
                 "fecha_iso": "1722-02-22",
@@ -16147,7 +16148,7 @@
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: desde que el cardenal de Rohan tomó asiento, el Consejo de Regencia se reúne con la mitad de las sillas vacías. El mariscal de Villars, el duque de Noailles, el duque de Antin, el mariscal de Tallard y otros no vienen. El día de la entrada del cardenal Dubois, Noailles y Saint-Aignan vinieron solo para protestar, y el mariscal de Villeroy sacó al Rey de la sesión antes de tiempo.",
+                      "Monseñor: el domingo 15 no hubo Consejo, porque los duques se reunieron en casa del canciller y en la de Vuestra Alteza sin llegar a nada. El domingo 22 entró el cardenal Dubois con el cardenal de Rohan, y no vino nadie más que el Rey, Vuestra Alteza, los príncipes, el antiguo obispo de Troyes, Monsieur de Torcy, Monsieur de La Vrillière y tres o cuatro consejeros. Faltaron el canciller, los duques de La Force, Gramont, Saint-Aignan y Noailles, y los mariscales de Villeroy, Villars, Berwick, Tallard, Estrées, Huxelles, Bezons y Montesquiou. Los cardenales precedieron a un obispo, a un secretario de Estado y a unos cuantos gentilhombres.",
                       "Los ausentes no se niegan a servir: se niegan a sentarse. Siguen en París, cenan juntos y hablan. Cada uno de ellos cobra del Rey una pensión de consejero, que no tiene sentido pagar a quien no se sienta. Y cada día que pasan fuera, el Consejo parece menos el consejo del Rey y más la antesala del cardenal.",
                       "Hay un riesgo que no se ve desde París. Madrid ha aceptado las bodas porque cree que el Regente gobierna con todo el reino detrás. Si los grandes nombres de la corte aparecen en las gacetas de Europa como enemigos del ministro que firmó las bodas, Felipe V puede preguntarse quién manda en Francia.",
                       "Vuestra Alteza puede dejarlos fuera sin más, castigarlos, ganarlos uno a uno o hacer que el escándalo caiga sobre ellos. Lo que se decida esta semana fijará si el Consejo sigue siendo el lugar donde se gobierna."
@@ -16256,8 +16257,8 @@
                       "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "El Regente bromea: «C'est autant de pensions de vingt mille francs de gagnées».",
-                          "conf": "probable"
+                          "texto": "El Regente dice que no le importa y que se pasará muy bien sin ellos; según Dubois, bromea sobre las pensiones de veinte mil francos ahorradas.",
+                          "conf": "confirmado"
                         },
                         {
                           "texto": "El Consejo sigue reuniéndose, más corto y más dócil.",
@@ -16510,16 +16511,17 @@
                     }
                   ],
                   "pieza": {
-                    "fuente": "Carta de Dubois a Tencin, 24 de febrero de 1722, citada por H. Leclercq, Histoire de la Régence, t. III (1922)",
-                    "resumen": "Dubois cuenta su entrada del 22 y la broma del Regente sobre las pensiones ahorradas.",
-                    "sesgo": "Dubois escribe a su agente en Roma; minimiza la protesta.",
-                    "conf": "probable",
-                    "verificar_literal": true
+                    "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 22 de febrero de 1722",
+                    "resumen": "Marais da la lista de los presentes y de los ausentes del Consejo del 22: «c'étoit un parti pris entre eux qui a été courageusement soutenu et exécuté. Ainsi, la préséance n'a pas été grande». El Regente «a dit qu'il ne s'en soucioit guère et qu'il se passeroit bien d'eux».",
+                    "sesgo": "Simpatiza con el canciller y los ausentes.",
+                    "conf": "confirmado",
+                    "verificar_literal": false
                   },
                   "decision": "El Regente deja fuera a los que no vienen. El 2 de marzo, Dubois entrega al duque de Osuna una memoria contra la «cábala» de los duques.",
                   "consecuencias": [],
                   "fuentes": [
-                    "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 15–17 y 22 de febrero de 1722",
+                    "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV (cartas de Dubois a Tencin)",
                     "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722: «Le maréchal de Villars et le duc de Noailles»",
                     "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
@@ -16554,9 +16556,14 @@
                     ],
                     "cifras": [
                       {
-                        "t": "Ausentes tras la entrada de Rohan",
-                        "v": "una quincena de duques, mariscales y consejeros",
-                        "conf": "probable"
+                        "t": "Ausentes el 22 de febrero",
+                        "v": "el canciller, 4 duques y 8 mariscales",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Presentes el 22",
+                        "v": "el Rey, el Regente, Borbón, Charolais, Toulouse, los 2 cardenales, el antiguo obispo de Troyes, Torcy, La Vrillière, Canillac, Des Forts y Biron",
+                        "conf": "confirmado"
                       },
                       {
                         "t": "Pensión de un consejero de Regencia",
@@ -16590,7 +16597,7 @@
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: el canciller d'Aguesseau cedió su sitio al cardenal de Rohan el día 8, pero lo hizo sorprendido y a disgusto, y desde entonces sus amigos dicen en todo París que la cancillería ha sido humillada. El cardenal Dubois pide que se le quiten los sellos.",
+                      "Monseñor: el canciller d'Aguesseau cedió su sitio al cardenal de Rohan el día 8, sorprendido y a disgusto, y tuvo que cambiar dos veces de silla. Desde entonces reunió a los duques en su casa, cruzó palabras gruesas con el cardenal Dubois y envió a Vuestra Alteza el acta de 1624 en que el condestable de Lesdiguières cedió el paso a Richelieu «sin que sirviera de precedente». El 22 no vino al Consejo. El cardenal Dubois pide que se le quiten los sellos.",
                       "Conviene recordar lo que se puede y lo que no. Un canciller de Francia no se destituye: el cargo es vitalicio y d'Aguesseau seguirá siendo canciller hasta su muerte. Lo que el Rey puede quitarle son los sellos, es decir, el poder de sellar las leyes y las cartas, y dárselos a un guardasellos. Es lo que se hizo en 1718, cuando los sellos pasaron a Monsieur d'Argenson, y lo que se deshizo en 1720, cuando Vuestra Alteza llamó de nuevo a d'Aguesseau para calmar al Parlamento durante la crisis del Sistema.",
                       "Dubois propone a Monsieur Fleuriau d'Armenonville, secretario de Estado, hombre de trabajo, sin partido y sin enemigos. Los sellos irían a manos seguras. Pero el Parlamento, que ve en d'Aguesseau a uno de los suyos, lo leerá como una segunda humillación de la toga, y el canciller, si se le destierra a Fresnes como en 1718, se convertirá otra vez en su mártir.",
                       "Vuestra Alteza puede pedirle los sellos y desterrarlo, pedírselos dejándolo en París, dejarle los sellos o buscarle un acomodo en el Consejo. Dubois espera la respuesta esta semana."
@@ -16933,15 +16940,16 @@
                     }
                   ],
                   "pieza": {
-                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
-                    "resumen": "Saint-Simon sobre la debilidad del canciller y su segundo destierro.",
-                    "sesgo": "Aprecia la virtud del canciller y desprecia su indecisión; hostil a Dubois.",
-                    "conf": "probable",
-                    "verificar_literal": true
+                    "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 28 de febrero de 1722",
+                    "resumen": "«Sur les trois heures après midi, on a su que les sceaux avoient été ôtés à M. d'Aguesseau et donnés à M. d'Armenonville, secrétaire d'État de la marine… C'est l'affaire des cardinaux qui lui attire cette disgrâce. Il a ordre de se retirer demain à Fresnes.»",
+                    "sesgo": "Amigo del canciller: dos días antes se negó a escribir para Rohan una memoria sobre la precedencia.",
+                    "conf": "confirmado",
+                    "verificar_literal": false
                   },
                   "decision": "El 28 de febrero de 1722 La Vrillière pide los sellos a d'Aguesseau, que pasan a Fleuriau d'Armenonville. El canciller sale para Fresnes el 1 de marzo.",
                   "consecuencias": [],
                   "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 8, 15–17 y 28 de febrero de 1722",
                     "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
                     "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero y marzo de 1722",
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
@@ -16982,8 +16990,13 @@
                         "conf": "confirmado"
                       },
                       {
-                        "t": "Primer destierro a Fresnes",
-                        "v": "enero de 1718 a junio de 1720",
+                        "t": "Primera pérdida de los sellos",
+                        "v": "28 de enero de 1718; devueltos el 8 de junio de 1720",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Boda de su hija mayor",
+                        "v": "con el conde de Chastellux, 16 de febrero de 1722",
                         "conf": "confirmado"
                       },
                       {
@@ -17858,7 +17871,7 @@
               {
                 "id": "tema-reg-1722-02-conti",
                 "tema": "La querella de los Conti",
-                "detalle": "El príncipe de Conti emplaza a su mujer a volver a su casa; ella se niega y da a luz el 5 de febrero en casa de su madre. Dos ramas de la sangre real, frente a frente.",
+                "detalle": "El príncipe de Conti ha intimado a su mujer a volver a su casa. Ella sigue en casa de su abuela, Madame la Princesa, donde da a luz a primeros de febrero. Dos ramas de la sangre real, frente a frente.",
                 "conf": "probable",
                 "fecha": "Ene.–feb. 1722",
                 "fecha_iso": "1722-02-05",
@@ -17872,7 +17885,7 @@
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: la princesa de Conti ha dado a luz un hijo el 5 de febrero, el conde de Alais, en casa de su madre, Madame la Duquesa, y no en la de su marido. El príncipe de Conti le había enviado en enero una intimación en regla para que volviera al domicilio conyugal. Ella no ha vuelto.",
+                      "Monseñor: la princesa de Conti, a la que nadie creía tan avanzada en su embarazo, ha dado a luz un hijo, el conde de Alais, en casa de su abuela, Madame la Princesa, y no en la de su marido. El canciller asistió al parto. El niño ha sido llevado al hôtel de Conti, donde el príncipe lo ha recibido bien; la madre se queda donde está «hasta que se haga la paz». El príncipe le había enviado en enero una intimación en regla para que volviera al domicilio conyugal.",
                       "El fondo del asunto lo conoce todo París. El príncipe es celoso y violento; la princesa dice que ya no puede vivir con él sin peligro. Él dice que una mujer no abandona a su marido y que el niño ha de criarse en su casa. Los dos están dispuestos a llevar la causa al Parlamento, con abogados, memorias impresas y todo París leyéndolas.",
                       "No es un pleito como los demás. La princesa es hermana del señor duque de Borbón, jefe del Consejo de Regencia. El príncipe es primo suyo y príncipe de la sangre como él. Si el Parlamento juzga, juzgará a dos ramas de la familia real, y las memorias de los abogados dirán de príncipes de la sangre cosas que nunca deberían imprimirse.",
                       "Vuestra Alteza, como jefe de la familia durante la minoría, puede dejar que la justicia siga su curso, ordenar a la princesa que vuelva, protegerla con una separación de hecho o reunir a la familia y zanjar la querella sin jueces."
@@ -17890,7 +17903,7 @@
                           "papel": "Príncipe de Conti"
                         }
                       ],
-                      "quiere": "Que su mujer vuelva y que el niño se críe en su casa.",
+                      "quiere": "Que su mujer vuelva a su casa, donde ya está su hijo.",
                       "teme": "Quedar en ridículo ante la corte.",
                       "conf": "probable",
                       "apoya": "b",
@@ -17900,7 +17913,7 @@
                         "membrete": "París, hôtel de Conti, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: mi mujer ha dejado mi casa sin permiso y ha dado a luz a mi hijo bajo otro techo. Ninguna ley del reino permite eso, y ningún príncipe lo toleraría.",
+                          "Monseñor: mi mujer ha dejado mi casa sin permiso y ha dado a luz a mi hijo bajo otro techo. He recibido al niño como debía; ahora espero a su madre. Ninguna ley del reino permite a una mujer vivir fuera de la casa de su marido.",
                           "Pido a Vuestra Alteza una orden del Rey que la devuelva a su casa. Si no, la pediré al Parlamento, y el Parlamento me la dará.",
                           "No acepto que se me haga pasar por un tirano porque exijo lo que cualquier marido de Francia tiene derecho a exigir."
                         ],
@@ -17917,9 +17930,14 @@
                           "papel": "Princesa de Conti"
                         },
                         {
+                          "nombre": "Ana Enriqueta del Palatinado",
+                          "id": "p98",
+                          "papel": "Madame la Princesa, su abuela"
+                        },
+                        {
                           "nombre": "Luisa Francisca de Borbón",
                           "id": "p14",
-                          "papel": "Madame la Duquesa"
+                          "papel": "Madame la Duquesa, su madre"
                         },
                         {
                           "nombre": "Luis Enrique de Borbón",
@@ -17932,11 +17950,11 @@
                       "apoya": "c",
                       "fuerza": 4,
                       "carta": {
-                        "membrete": "París, Palais-Bourbon, febrero de 1722",
+                        "membrete": "París, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: mi hija no ha abandonado a su marido. Ha huido de él. Los médicos que la han visitado saben por qué.",
-                          "No pido escándalo: pido que viva en paz, en mi casa o en un convento, con lo necesario para su rango, y que sus hijos no sean un arma contra ella.",
+                          "Monseñor: mi hija no ha abandonado a su marido. Ha huido de él, y su abuela la ha recogido. Los médicos que la han visitado saben por qué.",
+                          "No pido escándalo: pido que viva en paz, con los suyos o en un convento, con lo necesario para su rango, y que sus hijos no sean un arma contra ella.",
                           "Vuestra Alteza es padre. Le ruego que no devuelva a una mujer a una casa de la que ha salido con miedo."
                         ],
                         "firma": "Luisa Francisca de Borbón, duquesa viuda de Borbón",
@@ -18093,7 +18111,7 @@
                     {
                       "id": "c",
                       "opcion": "Separación de hecho",
-                      "resumen": "La princesa vive con su madre o en un convento con pensión fijada por el Regente; el pleito se suspende.",
+                      "resumen": "La princesa vive con los suyos o en un convento con pensión fijada por el Regente; el pleito se suspende.",
                       "quien": "La casa de Condé",
                       "consecuencias": [
                         {
@@ -18107,7 +18125,7 @@
                       ],
                       "calificacion": "B",
                       "calificacion_nota": "Protege a la princesa y agrada al jefe del Consejo, pero solo aplaza el pleito, y Conti no lo aceptará sin pelear.",
-                      "origen": "La pide Madame la Duquesa: que su hija viva aparte y en paz.",
+                      "origen": "La piden su madre y su abuela: que viva aparte y en paz.",
                       "requisitos": {
                         "texto": "ninguno.",
                         "situacion": [],
@@ -18216,26 +18234,26 @@
                     }
                   ],
                   "pieza": {
-                    "fuente": "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), enero y febrero de 1722",
-                    "resumen": "Barbier anota la intimación del príncipe de Conti a la princesa y su parto.",
-                    "sesgo": "Abogado parisino: atento al pleito y a los rumores.",
-                    "conf": "probable",
-                    "verificar_literal": true
+                    "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 6 de febrero de 1722",
+                    "resumen": "«On l'a porté à l'hôtel de Conti, chez le prince de Conti, son père, qui l'a bien reçu. La mère reste toujours chez Mme la Princesse, jusqu'à ce que la paix se fasse. M. le Chancelier a assisté aux couches.»",
+                    "sesgo": "Abogado del Parlamento, atento a los pleitos de los grandes.",
+                    "conf": "confirmado",
+                    "verificar_literal": false
                   },
                   "decision": "El Regente no interviene y la querella sigue ante el Parlamento.",
                   "consecuencias": [],
                   "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 6 de febrero de 1722",
                     "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857): «Sommation du prince de Conti à la princesse» (enero de 1722), «Accouchement de la princesse de Conti» (febrero de 1722)",
-                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, 1863), sin cotejar",
-                    "Charles de Bourbon, conde de Alais, nacido el 5 de febrero de 1722 (genealogías de la casa de Borbón-Conti)"
+                    "Charles de Bourbon, conde de Alais, nacido a primeros de febrero de 1722 (las genealogías dan el 5)"
                   ],
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
                   "lugares": [
                     {
-                      "nombre": "París, Palais-Bourbon",
-                      "lat": 48.862,
-                      "lon": 2.318,
-                      "papel": "Madame la Duquesa y su hija",
+                      "nombre": "París, hôtel de Condé",
+                      "lat": 48.849,
+                      "lon": 2.338,
+                      "papel": "Madame la Princesa; allí está la princesa de Conti",
                       "principal": true
                     },
                     {
@@ -18638,6 +18656,464 @@
                     "conf": "licencia"
                   }
                 }
+              },
+              {
+                "id": "tema-reg-1722-02-saint-malo",
+                "tema": "Los navíos de Saint-Malo contra la Compañía",
+                "detalle": "La Compañía de las Indias embargó en las Indias barcos y mercancías de negociantes de Saint-Malo. El pleito llega al Consejo el 3 de febrero.",
+                "conf": "confirmado",
+                "fecha": "3 feb. 1722",
+                "fecha_iso": "1722-02-03",
+                "decision_corta": "Reembolso en moneda fuerte",
+                "decision_fecha_iso": "1722-02-03",
+                "mesa_facciones": true,
+                "expediente": {
+                  "codigo": "F8",
+                  "fecha_iso": "1722-02-01",
+                  "membrete": "París, Louvre, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el martes Monsieur Fagon dará cuenta en el Consejo del pleito entre los negociantes de Saint-Malo y la Compañía de las Indias. Conviene que Vuestra Alteza conozca el fondo antes de la sesión.",
+                      "Durante la última guerra y los años que siguieron, los armadores de Saint-Malo hicieron el comercio de las Indias con permisos de la antigua Compañía, que no tenía barcos para hacerlo. Cuando el señor Law reunió todas las compañías en una sola, en 1719, la nueva Compañía de las Indias recibió el monopolio entero. Barcos malouinos que estaban en las Indias o volvían de ellas fueron embargados con sus cargamentos en nombre de ese monopolio.",
+                      "Los malouinos dicen que salieron de buena fe, con papeles en regla, antes de que existiera el monopolio, y piden que se les devuelva todo. La Compañía dice que su privilegio es la base de su comercio y que, si cede una vez, todos los puertos del reino mandarán barcos a las Indias. Y la Compañía, después de la caída del Sistema, no tiene dinero: si paga, paga con lo que no tiene.",
+                      "Detrás de los dos hay algo más. Saint-Malo es el primer puerto de armadores del reino y ha prestado mucho al Rey en las guerras. La Compañía es la que debe reconstruir el comercio de Oriente y sostener la deuda que heredó del Sistema. Vuestra Alteza tendrá que decidir a quién da la razón y cómo se paga."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Los negociantes de Saint-Malo",
+                      "miembros": [
+                        {
+                          "nombre": "Negociantes de Saint-Malo",
+                          "papel": "Armadores"
+                        },
+                        {
+                          "nombre": "Mathieu Marais",
+                          "papel": "Abogado del Parlamento; escribe su memoria"
+                        }
+                      ],
+                      "quiere": "Que se les devuelvan barcos y mercancías.",
+                      "teme": "Que la Compañía se quede con todo.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "Saint-Malo, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: nuestros barcos salieron con permisos del Rey y de la antigua Compañía, años antes de que se diera a nadie el monopolio de las Indias. Nadie puede ser castigado por una ley que no existía.",
+                          "Hemos perdido barcos, mercancías, fletes y seguros. Muchas de nuestras casas no se levantarán si no se nos hace justicia.",
+                          "Saint-Malo ha dado al Rey hombres, barcos y dinero en todas sus guerras. Pedimos que no se nos trate peor que a un enemigo."
+                        ],
+                        "firma": "Los negociantes de Saint-Malo",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Los jueces del Consejo",
+                      "miembros": [
+                        {
+                          "nombre": "Henri François d'Aguesseau",
+                          "id": "p141"
+                        },
+                        {
+                          "nombre": "Luis Armando II de Borbón",
+                          "id": "p17",
+                          "papel": "Príncipe de Conti"
+                        },
+                        {
+                          "nombre": "François de Neufville",
+                          "id": "p09"
+                        },
+                        {
+                          "nombre": "Monsieur d'Ormesson",
+                          "papel": "Intendente de finanzas"
+                        }
+                      ],
+                      "quiere": "Dar la razón a los negociantes.",
+                      "teme": "Que el monopolio sirva para despojar a quien obró de buena fe.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: hemos leído las piezas. Los barcos salieron con papeles en regla antes del edicto que dio el monopolio a la Compañía. La ley no tiene efecto retroactivo.",
+                          "Si el Consejo del Rey confisca lo que se adquirió de buena fe, ningún armador del reino volverá a arriesgar un barco con un permiso del Rey.",
+                          "Nuestro parecer es que se devuelva a los negociantes lo embargado, o su valor entero."
+                        ],
+                        "firma": "El canciller d'Aguesseau, por los consejeros de su parecer",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "La Compañía",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        },
+                        {
+                          "nombre": "Antoine-Denis Raudot",
+                          "id": "p165"
+                        },
+                        {
+                          "nombre": "Charles Savalette",
+                          "id": "p139"
+                        }
+                      ],
+                      "quiere": "Que se respete el monopolio.",
+                      "teme": "Que todos los puertos manden barcos a las Indias.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 4,
+                      "estamento": "nobleza",
+                      "carta": {
+                        "membrete": "París, Compañía de las Indias, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el privilegio de las Indias es la única riqueza que le queda a la Compañía después de la caída del Sistema. Sin él no hay comercio de Oriente, ni dividendos, ni manera de pagar lo que la Compañía debe.",
+                          "Si se da la razón a Saint-Malo, mañana Nantes, Burdeos y La Rochelle enviarán barcos y dirán que también tenían permisos.",
+                          "Pedimos que se mantengan los embargos. Si el Consejo quiere indemnizar a los negociantes, que no sea en moneda fuerte, que la Compañía no tiene."
+                        ],
+                        "firma": "Los directores de la Compañía de las Indias",
+                        "conf": "licencia"
+                      }
+                    }
+                  ],
+                  "pregunta": "¿A quién da la razón el Consejo, y cómo se paga?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Monopolio intacto, reembolso en moneda fuerte",
+                      "resumen": "La Compañía conserva su privilegio y paga a los malouinos mercancías, barco, flete y seguros en especie fuerte.",
+                      "quien": "El Consejo",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El canciller, Conti, Villeroy y d'Ormesson votan por los negociantes; el Regente toma partido por la Compañía y casi se enfada.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Se ordena reembolsar a los malouinos sus mercancías y su barco, con flete y seguros, en moneda fuerte.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "No es justicia entera: los negociantes habrían ganado más vendiendo ellos mismos sus mercancías.",
+                          "conf": "confirmado"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Salva el principio del monopolio y paga a los negociantes en buena moneda: cada parte se lleva lo que más le importaba. La Compañía, ya sin dinero, carga con el gasto.",
+                      "origen": "Sale de la sesión misma: el Regente defiende el monopolio y la mayoría de los jueces defiende a los negociantes.",
+                      "requisitos": {
+                        "texto": "un Consejo con jueces que defiendan a los negociantes.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Crédito",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Colonias",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p03",
+                        "nombre": "Felipe II de Orleans",
+                        "papel": "Regente",
+                        "conf": "probable"
+                      },
+                      "desean": "Que el monopolio se respete sin arruinar a Saint-Malo."
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Dar la razón a la Compañía",
+                      "resumen": "Se mantienen los embargos; a lo sumo, una indemnización en papel.",
+                      "quien": "La Compañía",
+                      "consecuencias": [
+                        {
+                          "texto": "Saint-Malo se arruina y deja de prestar al Rey.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Ningún armador se fía de un permiso real.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Defiende el monopolio a costa del primer puerto armador del reino y de la palabra del Rey, en plena ruina del comercio.",
+                      "origen": "La piden los directores de la Compañía.",
+                      "requisitos": {
+                        "texto": "un Regente que ponga la Compañía por delante de todo.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 4
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": -2,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Crédito",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p165",
+                        "nombre": "Antoine-Denis Raudot",
+                        "papel": "Director de la Compañía de las Indias",
+                        "conf": "probable"
+                      },
+                      "desean": "Que el privilegio de las Indias sea intocable."
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Dar la razón a Saint-Malo",
+                      "resumen": "Restitución completa y reconocimiento de los permisos anteriores al monopolio.",
+                      "quien": "El canciller",
+                      "consecuencias": [
+                        {
+                          "texto": "Otros puertos reclaman permisos parecidos.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "La Compañía pierde su principal argumento ante sus acreedores.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Justa con los negociantes, pero abre una brecha en el monopolio que todos los puertos querrán ensanchar, cuando la Compañía es la que sostiene la deuda del Sistema.",
+                      "origen": "Es el parecer del canciller, que estudió el pleito a fondo, y de los consejeros que lo siguen.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a contrariar a la Compañía.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 2,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Crédito",
+                              "delta": -2,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Crédito",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p141",
+                        "nombre": "Henri François d'Aguesseau",
+                        "papel": "Canciller de Francia",
+                        "conf": "probable"
+                      },
+                      "desean": "Justicia entera para quien comerció de buena fe."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Licencias de la Compañía para Saint-Malo",
+                      "conf": "licencia",
+                      "resumen": "Reembolso, y además permisos de la Compañía para que los malouinos sigan comerciando en las Indias pagándole un derecho por barco.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "La Compañía cobra sin arriesgar barcos propios.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Saint-Malo vuelve a armar para las Indias.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "Convierte al rival en cliente: la Compañía conserva el privilegio y gana una renta, y Saint-Malo pone los barcos y la experiencia que a ella le faltan. Es el sistema que funcionó antes de 1719.",
+                      "origen": "Antes del Sistema, la antigua Compañía, sin barcos, vendía permisos a los armadores de Saint-Malo, y el comercio de las Indias no se interrumpió. Basta con volver a ese arreglo dentro del nuevo monopolio.",
+                      "requisitos": {
+                        "texto": "un Regente que conozca el comercio de los puertos.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 2,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Crédito",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 2,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Colonias",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p20",
+                        "nombre": "Luis Alejandro de Borbón",
+                        "papel": "Conde de Toulouse; almirante de Francia y gobernador de Bretaña",
+                        "conf": "licencia"
+                      },
+                      "desean": "El privilegio de la Compañía y los barcos de Saint-Malo trabajando juntos."
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 2 y 3 de febrero de 1722",
+                    "resumen": "Marais, que escribió la memoria de los negociantes, cuenta la sesión: «Le Régent a pris parti pour la Compagnie, et s'est presque fâché… il a été ordonné qu'ils seront remboursés de leurs marchandises et vaisseau saisis aux Indes, fret et assurances en espèces fortes».",
+                    "sesgo": "Parte interesada: es el abogado de los malouinos.",
+                    "conf": "confirmado",
+                    "verificar_literal": false
+                  },
+                  "decision": "El 3 de febrero de 1722 el Consejo ordena reembolsar a los negociantes de Saint-Malo sus mercancías y su barco, con flete y seguros, en moneda fuerte.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 2 y 3 de febrero de 1722",
+                    "André Lespagnol, Messieurs de Saint-Malo. Une élite négociante au temps de Louis XIV (PUR, 1997), sin cotejar",
+                    "Philippe Haudrère, La Compagnie française des Indes au XVIIIe siècle (Les Indes savantes, 2005), sin cotejar"
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "Saint-Malo",
+                      "lat": 48.649,
+                      "lon": -2.026,
+                      "papel": "Puerto de los armadores",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Lorient",
+                      "lat": 47.748,
+                      "lon": -3.366,
+                      "papel": "Puerto de la Compañía de las Indias"
+                    },
+                    {
+                      "nombre": "París, Louvre",
+                      "lat": 48.861,
+                      "lon": 2.336,
+                      "papel": "Donde se juzga el pleito"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Saint-Malo y las Indias",
+                    "autor": {
+                      "id": "p20",
+                      "nombre": "Conde de Toulouse",
+                      "papel": "Almirante de Francia y gobernador de Bretaña"
+                    },
+                    "parrafos": [
+                      "Saint-Malo es el primer puerto de armadores del reino. En la última guerra sus corsarios y sus barcos de la mar del Sur trajeron más plata a Francia que ninguna flota del Rey, y sus negociantes prestaron al Tesoro cuando nadie más lo hacía.",
+                      "Desde 1708 la antigua Compañía de las Indias Orientales, sin barcos ni dinero, cedía su privilegio a los malouinos a cambio de un tanto sobre las ventas. Así se mantuvo el comercio de Oriente durante la guerra.",
+                      "La Compañía de Law heredó el privilegio en 1719 y quiso hacerlo todo ella. Hoy tiene barcos en Lorient, pero no tiene dinero para armarlos. Los malouinos tienen las dos cosas que le faltan: capital y práctica de la ruta."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Monopolio de las Indias",
+                        "v": "Compañía de las Indias, desde mayo de 1719",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Permisos a los malouinos",
+                        "v": "desde 1708, de la antigua Compañía",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Ponente del pleito",
+                        "v": "Monsieur Fagon",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
+                }
               }
             ],
             "agentes": [
@@ -18658,8 +19134,8 @@
               },
               {
                 "asiento_id": "cr-noailles",
-                "papel": "Protesta el 22 y deja de asistir",
-                "conf": "probable"
+                "papel": "Protesta el 8; no acude el 22",
+                "conf": "confirmado"
               },
               {
                 "id": "p141",
@@ -18682,8 +19158,23 @@
               {
                 "id": "p17",
                 "nombre": "Luis Armando II de Borbón",
-                "papel": "Pleito con la princesa de Conti",
-                "conf": "probable"
+                "papel": "Vota por Saint-Malo el 3; pleito con su mujer",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "cr-villeroy",
+                "papel": "No acude el 22",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "cr-huxelles",
+                "papel": "No acude el 22",
+                "conf": "confirmado"
+              },
+              {
+                "asiento_id": "cr-saintaignan",
+                "papel": "No acude el 22",
+                "conf": "confirmado"
               }
             ]
           },
@@ -19745,6 +20236,20 @@
               "conf": "dudoso",
               "nota": "Fecha de entrada en el consejo sin verificar; se da desde su salida de Madrid al romperse con España.",
               "resumen": "Duque y par leal al equilibrio de corte; interviene en cuestiones protocolarias y diplomáticas."
+            },
+            {
+              "desde": "1722-02-22",
+              "estado": "exilio",
+              "titular": {
+                "id": "p55",
+                "nombre": "Duque de Saint-Aignan"
+              },
+              "capsula": {
+                "texto": "Ausente desde el 22 feb.",
+                "tono": "rojo"
+              },
+              "conf": "confirmado",
+              "resumen": "No acude al Consejo del 22 de febrero de 1722, el de la entrada de Dubois, con el canciller, los duques y los mariscales (Marais)."
             }
           ],
           "cr-huxelles": [
@@ -19776,6 +20281,20 @@
               },
               "conf": "confirmado",
               "resumen": "Veterano militar y antiguo presidente del Consejo de Exteriores durante la Polisinodia."
+            },
+            {
+              "desde": "1722-02-22",
+              "estado": "exilio",
+              "titular": {
+                "id": "p159",
+                "nombre": "Mariscal d'Huxelles"
+              },
+              "capsula": {
+                "texto": "Ausente desde el 22 feb.",
+                "tono": "rojo"
+              },
+              "conf": "confirmado",
+              "resumen": "No acude al Consejo del 22 de febrero de 1722, el de la entrada de Dubois, con el canciller, los duques y los mariscales (Marais)."
             }
           ],
           "cr-torcy": [
@@ -19973,6 +20492,20 @@
               "resumen": "Gobernador del Rey niño por el testamento y jefe del consejo de Finanzas; vigila cada encuentro del Rey con el Regente."
             },
             {
+              "desde": "1722-02-22",
+              "estado": "exilio",
+              "titular": {
+                "id": "p09",
+                "nombre": "François de Neufville"
+              },
+              "capsula": {
+                "texto": "Ausente desde el 22 feb.",
+                "tono": "rojo"
+              },
+              "conf": "confirmado",
+              "resumen": "No acude al Consejo del 22 de febrero de 1722, el de la entrada de Dubois, con el canciller, los duques y los mariscales (Marais)."
+            },
+            {
               "desde": "1722-08-13",
               "estado": "exilio",
               "titular": {
@@ -20004,7 +20537,7 @@
             }
           ]
         },
-        "nota_meses": "Agenda de septiembre de 1715 a febrero de 1723 (construcción del juego a partir de hechos fechados). Los meses con documentado:false no tienen asuntos del consejo fechados: se dejan vacíos, sin rellenar. Las sesiones no están documentadas una a una; un tema en un mes indica que el asunto estaba en juego, no que se votara ese día. Los papeles y vínculos generales (roles, vinculos) describen 1722 y solo se pintan desde roles_desde. Ocupación: fuera=true atenúa la silla (aún sin asiento o lejos del consejo). Pendiente de verificar: entrada de Saint-Aignan y Tallard, si Huxelles y Villars se sentaban ya en 1715 además de presidir sus consejos, regreso de Saint-Simon de Madrid, presencia de Toulouse. Febrero de 1722 (2026-12-17): Rohan entra el 8 y Dubois el 22 (Leclercq, t. III, cap. LV, con cartas de Dubois a Tencin del 10 y el 24); antes se fechaba la entrada de ambos el 1.",
+        "nota_meses": "Agenda de septiembre de 1715 a febrero de 1723 (construcción del juego a partir de hechos fechados). Los meses con documentado:false no tienen asuntos del consejo fechados: se dejan vacíos, sin rellenar. Las sesiones no están documentadas una a una; un tema en un mes indica que el asunto estaba en juego, no que se votara ese día. Los papeles y vínculos generales (roles, vinculos) describen 1722 y solo se pintan desde roles_desde. Ocupación: fuera=true atenúa la silla (aún sin asiento o lejos del consejo). Pendiente de verificar: entrada de Saint-Aignan y Tallard, si Huxelles y Villars se sentaban ya en 1715 además de presidir sus consejos, regreso de Saint-Simon de Madrid, presencia de Toulouse. Febrero de 1722 (2026-12-17): Rohan entra el 8 y Dubois el 22 (Leclercq, t. III, cap. LV, con cartas de Dubois a Tencin del 10 y el 24); antes se fechaba la entrada de ambos el 1. Marais (t. II, 8, 15 y 22 feb. 1722) confirma: Rohan el 8, sin Consejo el 15, Dubois el 22 sin canciller, duques (La Force, Gramont, Saint-Aignan, Noailles) ni mariscales (Villeroy, Villars, Berwick, Tallard, Estrées, Huxelles, Bezons, Montesquiou). Leclercq dice que Noailles y Saint-Aignan vinieron el 22 a protestar: se sigue a Marais.",
         "precedencia": [
           {
             "desde": "1715-09-02",
