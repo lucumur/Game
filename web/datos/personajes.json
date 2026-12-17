@@ -17769,5 +17769,303 @@
       "nota": "Orden de San Luis: consta como caballero, fecha sin verificar. Nunca se casó (por verificar). Familia Le Moyne ennoblecida en 1668 (padre); escudo sin verificar."
     },
     "prompt": "Jean-Baptiste Le Moyne de Bienville, 42-year-old French-Canadian naval officer, commandant general of French Louisiana, 1722. Weathered, sun-tanned, lean face, sharp dark eyes, clean shaven. Short practical campaign wig, lightly powdered, tied back. Dark blue French naval officer's coat with red cuffs and gilt buttons, buff waistcoat, plain white cravat, sword at the hip; small gilt cross of the Order of Saint Louis on a red ribbon at the buttonhole. Standing on the wooden landing of a palisaded fort on the Mississippi, cypress trees with Spanish moss, muddy river, humid haze, warm low sunlight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, rouge, full-bottomed wig, beard, mustache, text, watermark, frame"
+  },
+  {
+    "id": "p164",
+    "escritorio_id": "pierre-le-blond-de-la-tour",
+    "orden": 164,
+    "nombre": "Pierre Le Blond de La Tour",
+    "nombre_nac": "Pierre Le Blond de La Tour",
+    "sexo": "M",
+    "anio": 1673,
+    "edad": "49",
+    "nacimiento": "1673, Francia",
+    "muerte": "1723",
+    "casa": "Le Blond de La Tour",
+    "casa_id": "le-blond-de-la-tour",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": "Señor de La Tour",
+    "cargo": "Ingeniero jefe de la Luisiana; teniente general de la colonia",
+    "puesto": "Ingénieur en chef de la Louisiane (1720–)",
+    "faccion": "Compañía de las Indias",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "epee"
+    ],
+    "simbolos": [
+      "noble-espada",
+      "militar",
+      "orden-san-luis",
+      "provinciano"
+    ],
+    "hitos": "Ingeniero militar al servicio del Rey, caballero de San Luis. Llega a la Luisiana en diciembre de 1720 como ingeniero jefe de la Compañía de las Indias [confirmado]; en enero de 1721 presenta el plano de Nuevo Biloxi y defiende la costa frente al emplazamiento de Nueva Orleans [confirmado]. Es el segundo de Bienville en el mando de la colonia.",
+    "apodos": [
+      "Monsieur de La Tour"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1720–1722",
+        "texto": "Monsieur l'Ingénieur en chef",
+        "nota": "Cargo en la colonia por la Compañía.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 3,
+      "estatura": "media",
+      "intelecto": 4,
+      "memoria": 4
+    },
+    "rasgos": {
+      "soc": 2,
+      "com": 3,
+      "amb": 3,
+      "dis": 5,
+      "cre": 3,
+      "pie": 3,
+      "ani": 2,
+      "cur": 4,
+      "cst": 4,
+      "obe": 4
+    },
+    "habilidades": {
+      "galanteria": 1,
+      "erudicion": 5,
+      "intriga": 3,
+      "diplomacia": 3,
+      "armas": 5,
+      "devocion": 3
+    },
+    "idiomas": [],
+    "perfil_fuentes": {
+      "fuentes": [
+        "Wikipedia (en), «Pierre Le Blond de La Tour», como punto de partida",
+        "Dawdy, Building the Devil's Empire (2008), sobre los planos de Nueva Orleans (por cotejar)"
+      ],
+      "valores": {
+        "dis": {
+          "conf": "probable",
+          "nota": "Ingeniero de planos y alineaciones"
+        },
+        "erudicion": {
+          "conf": "probable",
+          "nota": "Formación de ingeniero del Rey"
+        },
+        "cst": {
+          "conf": "probable",
+          "nota": "Defiende Biloxi durante años contra Nueva Orleans"
+        },
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "dudoso"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "dudoso"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "dudoso"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "dudoso"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "dudoso"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "dudoso"
+        },
+        "obe": {
+          "conf": "dudoso"
+        },
+        "galanteria": {
+          "conf": "dudoso"
+        },
+        "intriga": {
+          "conf": "dudoso"
+        },
+        "diplomacia": {
+          "conf": "dudoso"
+        },
+        "armas": {
+          "conf": "dudoso"
+        },
+        "devocion": {
+          "conf": "dudoso"
+        }
+      }
+    },
+    "prompt": "Pierre Le Blond de La Tour, 49-year-old French military engineer, chief engineer of French Louisiana, Biloxi, 1722. Period film still, photorealistic, not an oil painting. Thin, sunburnt face, tired grey eyes, clean shaven, slight stubble from the heat. Short powdered campaign wig tied back. Plain dark grey-blue officer's coat of the king's engineers, open, buff waistcoat, simple linen cravat, small gilt cross of Saint-Louis on a red ribbon at the buttonhole. Holding rolled ink plans of a gridded town; drafting compass on a rough plank table, palmetto-thatched shed and sandy Gulf shore behind, humid hazy light. Natural, Rigaud-like dignity without pomp. --no oil painting texture, clown blush, heavy makeup, full-bottomed wig, lace jabot, armour, tricorn worn indoors, modern clothing, 19th-century uniform"
+  },
+  {
+    "id": "p165",
+    "escritorio_id": "antoine-denis-raudot",
+    "orden": 165,
+    "nombre": "Antoine-Denis Raudot",
+    "nombre_nac": "Antoine-Denis Raudot",
+    "sexo": "M",
+    "anio": 1679,
+    "edad": "43",
+    "nacimiento": "1679, París",
+    "muerte": "28/07/1737, Versalles",
+    "casa": "Raudot",
+    "casa_id": "raudot",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": null,
+    "cargo": "Director de la Compañía de las Indias, a cargo de la Luisiana; consejero para los asuntos coloniales",
+    "puesto": "Directeur de la Compagnie des Indes (1717–)",
+    "faccion": "Compañía de las Indias",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "parisino"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "service",
+      "finance"
+    ],
+    "simbolos": [
+      "noble-toga",
+      "financiero",
+      "parisino"
+    ],
+    "hitos": "Hijo de Jacques Raudot, intendente de Nueva Francia, con quien sirve de intendente adjunto en Quebec de 1705 a 1710 [confirmado]. Comisario de la Marina, consejero para los asuntos coloniales desde 1711 y primer comisario de la Casa del Rey en 1713 [confirmado]. En febrero de 1717 entra como director en la compañía de Law y se ocupa sobre todo de la Luisiana y de sus problemas económicos [confirmado]; se interesa por una ruta al mar del Oeste y escribe a los geógrafos.",
+    "apodos": [
+      "Monsieur Raudot fils"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1717–1722",
+        "texto": "Monsieur Raudot",
+        "nota": "Para distinguirlo de su padre, a veces «Raudot fils».",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 3,
+      "estatura": "media",
+      "intelecto": 5,
+      "memoria": 4
+    },
+    "rasgos": {
+      "soc": 3,
+      "com": 3,
+      "amb": 4,
+      "dis": 4,
+      "cre": 3,
+      "pie": 3,
+      "ani": 2,
+      "cur": 5,
+      "cst": 4,
+      "obe": 4
+    },
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 7,
+      "intriga": 4,
+      "diplomacia": 4,
+      "armas": 0,
+      "devocion": 3
+    },
+    "idiomas": [],
+    "perfil_fuentes": {
+      "fuentes": [
+        "Dictionary of Canadian Biography / Dictionnaire biographique du Canada, «Raudot, Antoine-Denis» (biographi.ca)"
+      ],
+      "valores": {
+        "cur": {
+          "conf": "probable",
+          "nota": "Correspondencia con geógrafos sobre el mar del Oeste"
+        },
+        "erudicion": {
+          "conf": "probable",
+          "nota": "Memorias sobre las colonias; administrador de la Marina"
+        },
+        "intelecto": {
+          "conf": "probable"
+        },
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "dudoso"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "dudoso"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "dudoso"
+        },
+        "dis": {
+          "conf": "dudoso"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "dudoso"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cst": {
+          "conf": "dudoso"
+        },
+        "obe": {
+          "conf": "dudoso"
+        },
+        "galanteria": {
+          "conf": "dudoso"
+        },
+        "intriga": {
+          "conf": "dudoso"
+        },
+        "diplomacia": {
+          "conf": "dudoso"
+        },
+        "armas": {
+          "conf": "dudoso"
+        },
+        "devocion": {
+          "conf": "dudoso"
+        }
+      }
+    },
+    "prompt": "Antoine-Denis Raudot, 43-year-old French colonial administrator and director of the Compagnie des Indes, Paris, 1722. Period film still, photorealistic, not an oil painting. Intelligent, pale, slightly long face, attentive dark eyes, clean shaven. Medium full-bottomed powdered wig, not exaggerated. Sober black silk coat and waistcoat of a high official of the robe, white linen bands or plain cravat, no orders. Seated at a desk in a panelled office with ledgers, a manuscript map of the Mississippi and the Gulf coast spread open, quill and sand-shaker. Cool northern window light. Natural, Rigaud-like restraint. --no oil painting texture, clown blush, heavy makeup, sword, armour, military uniform, red judge's robe, ermine, modern clothing, exaggerated wig"
   }
 ]
