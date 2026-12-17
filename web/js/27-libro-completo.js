@@ -579,6 +579,7 @@ function renderFichaPersonaje5Tabs(c,container){
       const dl=el("dl",{});
       const rs=Array.isArray(c.residencia)?c.residencia:c.residencia?[c.residencia]:[];
       if((c.rangos||[]).length)dlPair(dl,"Rango",rangosEl(c.rangos));
+      if(c.cuna)dlPair(dl,"Cuna",cunaEl(c));
       dlPair(dl,"Título",c.titulo_nob||c.titulo);
       dlPair(dl,"Puesto",c.puesto||c.cargo);
       dlPair(dl,"Nació",c.nacimiento);
