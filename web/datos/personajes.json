@@ -18476,5 +18476,304 @@
       }
     },
     "prompt": "Antoine-Denis Raudot, 43-year-old French colonial administrator and director of the Compagnie des Indes, Paris, 1722. Period film still, photorealistic, not an oil painting. Intelligent, pale, slightly long face, attentive dark eyes, clean shaven. Medium full-bottomed powdered wig, not exaggerated. Sober black silk coat and waistcoat of a high official of the robe, white linen bands or plain cravat, no orders. Seated at a desk in a panelled office with ledgers, a manuscript map of the Mississippi and the Gulf coast spread open, quill and sand-shaker. Cool northern window light. Natural, Rigaud-like restraint. --no oil painting texture, clown blush, heavy makeup, sword, armour, military uniform, red judge's robe, ermine, modern clothing, exaggerated wig"
+  },
+  {
+    "id": "p166",
+    "escritorio_id": "pedro-i-de-rusia",
+    "orden": 166,
+    "nombre": "Pedro I de Rusia",
+    "nombre_nac": "Piotr Alekséyevich Romanov",
+    "sexo": "M",
+    "anio": 1672,
+    "edad": "50",
+    "nacimiento": "09/06/1672, Moscú",
+    "muerte": null,
+    "casa": "Romanov",
+    "casa_id": "romanov",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": null,
+    "cargo": "Zar de todas las Rusias; emperador desde octubre de 1721",
+    "puesto": "Tsar et Empereur de toutes les Russies",
+    "faccion": "Rusia",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "extranjero"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "etranger"
+    ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
+    "cuna_nota": "Hijo del zar Alejo I y de Natalia Narýshkina.",
+    "simbolos": [
+      "rey",
+      "principe-extranjero",
+      "extranjero"
+    ],
+    "hitos": "Zar desde 1682, solo desde 1696 [confirmado]. Visita Francia de mayo a junio de 1717: ve al Rey niño en las Tullerías, recorre Versalles, Marly y la Sorbona, y propone ya entonces una alianza y una boda [confirmado]. Gana la Gran Guerra del Norte: paz de Nystad con Suecia, 10 de septiembre de 1721, que le da Livonia, Estonia, Ingria y parte de Carelia [confirmado]. El Senado lo proclama Padre de la Patria, Emperador de toda Rusia y el Grande el 2 de noviembre de 1721 (22 de octubre, calendario juliano) [confirmado]. Busca para su hija Isabel un marido francés y el reconocimiento del título imperial [probable].",
+    "apodos": [
+      "el Zar",
+      "el Grande"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1721–1722",
+        "texto": "Sa Majesté Czarienne",
+        "nota": "Versalles evita llamarlo emperador mientras no reconozca el título.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 5,
+      "estatura": "muy alta (cerca de 2 m)",
+      "intelecto": 5,
+      "memoria": 4
+    },
+    "rasgos": {
+      "soc": 4,
+      "com": 5,
+      "amb": 5,
+      "dis": 2,
+      "cre": 4,
+      "pie": 3,
+      "ani": 4,
+      "cur": 5,
+      "cst": 4,
+      "obe": 1
+    },
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 6,
+      "intriga": 5,
+      "diplomacia": 6,
+      "armas": 8,
+      "devocion": 3
+    },
+    "idiomas": [
+      "ruso",
+      "neerlandés",
+      "alemán"
+    ],
+    "perfil_fuentes": {
+      "fuentes": [
+        "Robert K. Massie, Peter the Great: His Life and World (1980)",
+        "Saint-Simon, Mémoires, sobre la visita de 1717"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "probable"
+        },
+        "estatura": {
+          "conf": "confirmado",
+          "nota": "Unos 2 m según todos los testigos"
+        },
+        "intelecto": {
+          "conf": "dudoso"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "dudoso"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "confirmado"
+        },
+        "dis": {
+          "conf": "dudoso"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "dudoso"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "confirmado",
+          "nota": "Talleres, astilleros, academias: la visita de 1717"
+        },
+        "cst": {
+          "conf": "dudoso"
+        },
+        "obe": {
+          "conf": "probable"
+        },
+        "galanteria": {
+          "conf": "dudoso"
+        },
+        "erudicion": {
+          "conf": "dudoso"
+        },
+        "intriga": {
+          "conf": "dudoso"
+        },
+        "diplomacia": {
+          "conf": "dudoso"
+        },
+        "armas": {
+          "conf": "probable"
+        },
+        "devocion": {
+          "conf": "dudoso"
+        }
+      }
+    },
+    "prompt": "Peter I of Russia, 50-year-old emperor, 1722. Period film still, photorealistic, not an oil painting. Very tall, broad-shouldered, round weathered face, short dark moustache, dark hair worn natural and short, no wig, piercing dark eyes, a slight nervous tension in the face. Dark green Preobrazhensky-style coat with red facings, plain waistcoat, blue sash of the Order of Saint Andrew across the chest, sword at the hip. Standing in a timber-panelled room by a window over the Neva with ships, a ship model and naval charts on the table. Cold northern light. Natural, Rigaud-like restraint. --no oil painting texture, powdered wig, crown, ermine robe, clown blush, heavy makeup, modern clothing, fur hat"
+  },
+  {
+    "id": "p167",
+    "escritorio_id": "jacques-de-campredon",
+    "orden": 167,
+    "nombre": "Jacques de Campredon",
+    "nombre_nac": "Jacques de Campredon",
+    "sexo": "M",
+    "anio": 1672,
+    "edad": "50",
+    "nacimiento": "1672",
+    "muerte": null,
+    "casa": "Campredon",
+    "casa_id": "campredon",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": null,
+    "cargo": "Ministro del Rey ante el zar en San Petersburgo",
+    "puesto": "Ministre plénipotentiaire du Roi en Russie (1721–)",
+    "faccion": "Exteriores (Dubois)",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "extranjero"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "ambassade"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Origen familiar sin cotejar; diplomático de carrera, no de linaje.",
+    "simbolos": [
+      "burguesia",
+      "embajador",
+      "extranjero"
+    ],
+    "hitos": "Especialista en los asuntos del Norte desde 1701 y enviado del Rey en Suecia [probable]. Enviado a Rusia en 1721, donde servirá hasta 1726 [probable]. En noviembre de 1721 propone una entrevista secreta entre Pedro I y el rey Federico I de Suecia [probable]. Defiende en sus despachos una alianza con el zar y la boda de la princesa Isabel con un príncipe francés.",
+    "apodos": [],
+    "apelaciones": [],
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 3,
+      "estatura": "media",
+      "intelecto": 4,
+      "memoria": 4
+    },
+    "rasgos": {
+      "soc": 4,
+      "com": 3,
+      "amb": 4,
+      "dis": 4,
+      "cre": 3,
+      "pie": 3,
+      "ani": 3,
+      "cur": 4,
+      "cst": 4,
+      "obe": 4
+    },
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 5,
+      "intriga": 5,
+      "diplomacia": 7,
+      "armas": 0,
+      "devocion": 3
+    },
+    "idiomas": [
+      "francés",
+      "sueco"
+    ],
+    "perfil_fuentes": {
+      "fuentes": [
+        "Biocrónica de Pedro I, Escuela Superior de Economía de San Petersburgo (spb.hse.ru)",
+        "Sbornik Imperatorskago Russkago Istoricheskago Obshchestva, t. XL y XLIX (despachos de Campredon), sin cotejar"
+      ],
+      "valores": {
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "constitucion": {
+          "conf": "dudoso"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "dudoso"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "dudoso"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "dudoso"
+        },
+        "dis": {
+          "conf": "dudoso"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "dudoso"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "dudoso"
+        },
+        "cst": {
+          "conf": "dudoso"
+        },
+        "obe": {
+          "conf": "dudoso"
+        },
+        "galanteria": {
+          "conf": "dudoso"
+        },
+        "erudicion": {
+          "conf": "dudoso"
+        },
+        "intriga": {
+          "conf": "dudoso"
+        },
+        "diplomacia": {
+          "conf": "probable",
+          "nota": "Veinte años de misiones en el Norte"
+        },
+        "armas": {
+          "conf": "dudoso"
+        },
+        "devocion": {
+          "conf": "dudoso"
+        }
+      }
+    },
+    "prompt": "Jacques de Campredon, 50-year-old French diplomat, minister plenipotentiary in Saint Petersburg, winter 1722. Period film still, photorealistic, not an oil painting. Shrewd, composed face, clean shaven, attentive grey eyes, medium powdered full-bottomed wig. Dark brown wool coat lined against the cold, plain silk waistcoat, white cravat, no orders. Seated at a writing table by a frosted window, a cipher table and a sealed dispatch with the arms of France before him, candlelight mixing with snow light. Natural, Rigaud-like restraint. --no oil painting texture, clown blush, heavy makeup, armour, military uniform, ermine, modern clothing, fur hat"
   }
 ]

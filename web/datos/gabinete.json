@@ -15644,25 +15644,29 @@
           },
           {
             "mes": "1722-02",
-            "resumen": "Dubois y el cardenal de Rohan entran en el consejo con precedencia de cardenales. El 22, Villars, Noailles y otros dejan de asistir. El 28, d'Aguesseau es desterrado.",
+            "resumen": "El 8, el cardenal de Rohan toma asiento en el Consejo, el primero después de los príncipes de la sangre; el 22 le sigue Dubois. Una quincena de duques y mariscales deja de venir. El 28, d'Aguesseau pierde los sellos. Además: el confesor del Rey, la oferta del zar, la querella de los Conti y el juego de la feria.",
             "temas": [
               {
                 "id": "tema-reg-1722-02-cardenales",
                 "tema": "Entran los cardenales",
-                "detalle": "Como cardenales, Dubois y Rohan se sientan por encima de duques, pares y mariscales. Quien no lo acepta, deja de venir.",
+                "detalle": "Rohan toma asiento el 8 de febrero, el primero después de los príncipes de la sangre; Dubois lo sigue el 22. Quien no acepta sentarse detrás de un cardenal deja de venir.",
                 "conf": "confirmado",
-                "fecha": "Feb. 1722",
-                "fecha_iso": "1722-02-01",
+                "fecha": "8 y 22 feb. 1722",
+                "fecha_iso": "1722-02-08",
+                "decision_corta": "Rohan primero, Dubois después",
+                "decision_fecha_iso": "1722-02-08",
+                "mesa_facciones": true,
                 "expediente": {
-                  "fecha_iso": "1722-02-01",
+                  "codigo": "F1",
+                  "fecha_iso": "1722-02-05",
                   "membrete": "París, Palais-Royal, febrero de 1722",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: mañana los cardenales Dubois y Rohan toman asiento en el Consejo de Regencia. La decisión está tomada y anunciada, y París no habla de otra cosa.",
-                      "Los duques han hecho saber que no vendrán. El mariscal de Villars dice que no se sentará detrás de un cardenal; el mariscal de Tallard y el duque de Noailles lo siguen. El canciller d'Aguesseau no ha dicho nada, lo que nadie toma por buena señal. Monsieur de Saint-Simon, todavía en Madrid, ha escrito que no lo aceptará.",
-                      "Queda por decidir el modo. La entrada puede hacerse con ceremonia, con los cardenales en su lugar de precedencia desde el primer momento, o discretamente, con un arreglo provisional sobre los asientos que salve la cara de unos y otros.",
-                      "En ambos casos habrá ausencias. Lo que se juega ahora es si el Consejo de Regencia seguirá siendo el lugar donde se gobierna o si será un salón donde el cardenal Dubois informe a quienes quieran escucharle."
+                      "Monseñor: Vuestra Alteza ha resuelto que los cardenales entren en el Consejo de Regencia. Falta decidir cómo, y del cómo depende quién se queda en la mesa.",
+                      "El problema es el asiento. En el Consejo se sientan primero los príncipes de la sangre, después los duques y pares, después los mariscales y los ministros, y el canciller d'Aguesseau ocupa su sitio por la dignidad de su cargo. Un cardenal, según los usos de Richelieu y de Mazarino, pasa delante de todos ellos. Si los cardenales se sientan «los primeros después de los príncipes», cada duque, cada mariscal y el propio canciller retroceden un puesto, y para ellos un puesto es su honor.",
+                      "Hay dos cardenales, y no pesan lo mismo. El cardenal de Rohan es un gran señor, de una casa que los duques respetan, Gran Limosnero de Francia, y nadie le reprocha su nacimiento. El cardenal Dubois era abate hace diez años y es hijo de un boticario de Brive: es a él a quien no quieren ceder el paso. Se puede hacer entrar a los dos el mismo día, o abrir la puerta con Rohan y dejar que Dubois pase después, cuando la costumbre ya esté hecha.",
+                      "También se puede evitar la cuestión: darles asiento sin rango fijo, o compensar a los duques en otra querella que les importa tanto como esta. Os ruego que lo resolváis antes de la sesión del domingo."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -15680,17 +15684,532 @@
                           "id": "p32"
                         }
                       ],
-                      "quiere": "Tomar asiento con precedencia.",
-                      "teme": "Un consejo vacío.",
-                      "conf": "probable"
+                      "quiere": "Entrar con la precedencia de la púrpura, sin rebajas.",
+                      "teme": "Un asiento «sin rango» que los humille ante Roma.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 4,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: la púrpura no se sienta detrás de nadie más que de los príncipes de la sangre. Así es en Roma, en Madrid y en Viena, y así fue en este reino con Richelieu y con Mazarino.",
+                          "Pedimos entrar juntos y el mismo día, con el rango que nos corresponde. Hacerlo de otro modo sería reconocer que el rango del cardenal se discute, y el Santo Padre no lo entendería.",
+                          "Un consejo donde los duques deciden quién se sienta dónde no es el consejo del Rey, sino el suyo."
+                        ],
+                        "firma": "El cardenal Dubois · el cardenal de Rohan",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "El Palais-Royal",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        },
+                        {
+                          "nombre": "Louis Phélypeaux (La Vrillière)",
+                          "id": "p29"
+                        }
+                      ],
+                      "quiere": "Que Rohan abra la puerta y Dubois entre después sin ruido.",
+                      "teme": "Una sesión con todos los duques levantándose a la vez.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5,
+                      "carta": {
+                        "membrete": "París, Palais-Royal, febrero de 1722",
+                        "destinatario": "Nota para el secretario del Consejo",
+                        "parrafos": [
+                          "Su Alteza Real presentará primero al cardenal de Rohan al Rey y lo hará sentar en el Consejo en el puesto que sigue a los príncipes de la sangre. A un Rohan nadie le negará el paso en voz alta.",
+                          "El cardenal Dubois entrará unos días después, cuando el sitio ya esté ocupado por un cardenal y la cuestión parezca resuelta. Entonces su entrada no será una novedad, sino una costumbre.",
+                          "Quien quiera protestar podrá hacerlo. Su Alteza Real no piensa obligar a nadie a venir."
+                        ],
+                        "firma": "Por orden de Su Alteza Real · La Vrillière",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Duques y mariscales",
+                      "miembros": [
+                        {
+                          "nombre": "Claude Louis Hector de Villars",
+                          "id": "p23"
+                        },
+                        {
+                          "nombre": "Adrien Maurice de Noailles",
+                          "id": "p24"
+                        },
+                        {
+                          "nombre": "Louis-Antoine de Pardaillan",
+                          "id": "p21",
+                          "papel": "Duque de Antin"
+                        },
+                        {
+                          "nombre": "Camille d'Hostun, duque y mariscal de Tallard",
+                          "id": "p160"
+                        }
+                      ],
+                      "quiere": "Que los cardenales se sienten sin rango o que no se sienten.",
+                      "teme": "Retroceder un puesto delante de la corte.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: no discutimos que los cardenales sirvan al Rey. Discutimos que pasen delante de las dignidades que el Rey ha dado a nuestras casas y de los bastones que hemos ganado en la guerra.",
+                          "Si se les da asiento, que sea sin rango: cada cual donde llegue, como se hace en las comisiones. Así nadie cede y nadie gana.",
+                          "Si se les da la precedencia, no podremos sentarnos. No será desobediencia, sino la única manera que tenemos de no deshonrarnos."
+                        ],
+                        "firma": "El mariscal de Villars · el duque de Noailles · el duque de Antin",
+                        "conf": "licencia"
+                      }
+                    }
+                  ],
+                  "pregunta": "¿Cómo entran los cardenales en el Consejo?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Rohan primero, Dubois después",
+                      "resumen": "El Regente sienta a Rohan el primero tras los príncipes; Dubois entra días más tarde.",
+                      "quien": "El Regente",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El 8 de febrero el Regente presenta a Rohan al Rey y le dice en el Consejo: «Monsieur, voilà votre place, qui est la première après les princes du sang».",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "D'Aguesseau le cede el sitio; Villars, d'Antin y Noailles protestan en vano.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Dubois toma asiento el 22 de febrero sin oposición en la sala; muchos duques y mariscales dejan de venir.",
+                          "conf": "confirmado"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Barata y eficaz: un Rohan absorbe el golpe que Dubois no podía absorber y la entrada de Dubois llega como costumbre. No evita el vacío de duques y mariscales.",
+                      "origen": "La prepara el Palais-Royal: Rohan es un gran señor al que los duques no pueden despreciar, y su entrada fija el puesto de los cardenales antes de que llegue Dubois.",
+                      "requisitos": {
+                        "texto": "un cardenal de gran casa dispuesto a entrar primero.",
+                        "situacion": [
+                          "Rohan cardenal en París"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": -2,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p03",
+                        "nombre": "Felipe II de Orleans",
+                        "papel": "Regente",
+                        "conf": "probable"
+                      },
+                      "desean": "Que los cardenales entren sin una escena y que el consejo trabaje con Dubois dentro."
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Los dos el mismo día, con ceremonia",
+                      "resumen": "Dubois y Rohan entran juntos y con precedencia declarada.",
+                      "quien": "Los cardenales",
+                      "consecuencias": [
+                        {
+                          "texto": "Toda la protesta se concentra en Dubois.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los duques se levantan en la misma sesión.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Da a la protesta un blanco y una fecha: los duques se van todos juntos y Dubois queda como el hombre que vació el consejo.",
+                      "origen": "La piden los cardenales: entrar juntos para que su rango no parezca discutido.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": -3,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": -2,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -2,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y Ministro de Estado",
+                        "conf": "probable"
+                      },
+                      "desean": "Entrar el mismo día y con su rango, para que nadie pueda decir que la púrpura pidió permiso."
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Asiento sin rango fijo",
+                      "resumen": "Cada uno se sienta donde llega, como en las comisiones.",
+                      "quien": "Duques y mariscales",
+                      "consecuencias": [
+                        {
+                          "texto": "Los duques vuelven a sus asientos.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Dubois y Rohan lo toman como un desaire; Roma protesta.",
+                          "conf": "probable"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Conserva a los duques, pero niega a Dubois lo único que pedía y la pelea vuelve en la sesión siguiente.",
+                      "origen": "La piden los duques: es la fórmula de las comisiones y de los consejos sin ceremonial.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a contrariar a Dubois.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Dubois",
+                              "delta": -1,
+                              "eje": "popularidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p23",
+                        "nombre": "Mariscal de Villars",
+                        "papel": "Mariscal de Francia y consejero de Regencia",
+                        "conf": "probable"
+                      },
+                      "desean": "Que nadie retroceda un puesto: los cardenales dentro, pero sin pasar delante."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Precedencia para los cardenales y el bonete para los duques",
+                      "conf": "licencia",
+                      "resumen": "El Regente da la precedencia a los cardenales y, el mismo día, decide a favor de los pares la querella del bonete contra los presidentes del Parlamento.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Los duques pierden un puesto en el Consejo y ganan la querella que llevan años reclamando.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El Parlamento lo toma como una afrenta.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Compra el silencio de los duques con una moneda que no cuesta nada al Tesoro: la querella del bonete, pendiente desde 1714. El precio lo paga el Parlamento, que ya está resentido desde Pontoise.",
+                      "origen": "Los duques llevan desde 1714 pidiendo que el primer presidente se descubra ante ellos al pedirles su voto en las sesiones solemnes del Parlamento; el Regente lo aplazó en 1716. Concederlo ahora compensa un rango perdido con otro ganado.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a enfrentarse al Parlamento.",
+                        "situacion": [
+                          "Parlamento lealtad ≥ −1"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Parlamento",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p22",
+                        "nombre": "Duque de Saint-Simon",
+                        "papel": "Par y consejero de Regencia",
+                        "conf": "licencia"
+                      },
+                      "desean": "Un rango por otro: que los pares cedan ante la púrpura, pero no ante la toga."
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Carta de Dubois a Tencin, 10 de febrero de 1722, citada por H. Leclercq, Histoire de la Régence, t. III (1922)",
+                    "resumen": "Dubois anuncia que Rohan ha entrado en el Consejo y que él «suivra de près».",
+                    "sesgo": "Dubois escribe a su agente en Roma: presenta la entrada como un éxito sin resistencia.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El 8 de febrero de 1722 el Regente sienta a Rohan en el Consejo, el primero después de los príncipes de la sangre. Dubois entra el 22.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
+                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722",
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
+                    "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (Droz, 1970)"
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, Tullerías",
+                      "lat": 48.863,
+                      "lon": 2.327,
+                      "papel": "El Rey y el Consejo de Regencia",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "París, Palais-Royal",
+                      "lat": 48.864,
+                      "lon": 2.337,
+                      "papel": "El Regente"
+                    },
+                    {
+                      "nombre": "Roma",
+                      "lat": 41.902,
+                      "lon": 12.453,
+                      "papel": "La Santa Sede, que mira el rango de sus cardenales"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Quién retrocede un puesto",
+                    "autor": {
+                      "id": "p29",
+                      "nombre": "Marqués de La Vrillière",
+                      "papel": "Secretario del Consejo de Regencia; lleva el orden de las sesiones"
+                    },
+                    "parrafos": [
+                      "Llevo el registro de las sesiones desde 1715 y sé dónde se sienta cada uno. Si los cardenales pasan delante de todos salvo de los príncipes, el canciller pierde el primer puesto de los laicos, los duques bajan un escalón y los mariscales dos.",
+                      "No todos lo sienten igual. El canciller no protestará en voz alta, pero no le gusta. Villars, Noailles y d'Antin sí lo harán; Tallard y Huxelles siguen a Villars. Saint-Simon está en Madrid y escribirá. Torcy y Saint-Aignan son hombres de despacho y aceptarán lo que se decida.",
+                      "Si Rohan entra primero, nadie podrá decir que se cede ante un advenedizo: los Rohan preceden a casi toda la corte desde hace un siglo. Cuando entre Dubois, el puesto ya estará hecho."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Consejeros con asiento (febrero de 1722)",
+                        "v": "unos doce, más el Regente"
+                      },
+                      {
+                        "t": "Cardenales en el consejo del difunto Rey",
+                        "v": "ninguno desde 1661",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Rohan",
+                        "v": "Gran Limosnero de Francia desde 1713",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Dubois",
+                        "v": "cardenal desde el 16 de julio de 1721",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
+                }
+              },
+              {
+                "id": "tema-reg-1722-02-ausentes",
+                "tema": "Los que dejan de venir",
+                "detalle": "Desde la entrada de Rohan, una quincena de duques, mariscales y consejeros no acude al Consejo. Hay que decidir qué hacer con ellos.",
+                "conf": "confirmado",
+                "fecha": "Feb. 1722",
+                "fecha_iso": "1722-02-22",
+                "decision_corta": "Dejarlos fuera",
+                "decision_fecha_iso": "1722-03-02",
+                "mesa_facciones": true,
+                "expediente": {
+                  "codigo": "F2",
+                  "fecha_iso": "1722-02-24",
+                  "membrete": "París, Palais-Royal, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: desde que el cardenal de Rohan tomó asiento, el Consejo de Regencia se reúne con la mitad de las sillas vacías. El mariscal de Villars, el duque de Noailles, el duque de Antin, el mariscal de Tallard y otros no vienen. El día de la entrada del cardenal Dubois, Noailles y Saint-Aignan vinieron solo para protestar, y el mariscal de Villeroy sacó al Rey de la sesión antes de tiempo.",
+                      "Los ausentes no se niegan a servir: se niegan a sentarse. Siguen en París, cenan juntos y hablan. Cada uno de ellos cobra del Rey una pensión de consejero, que no tiene sentido pagar a quien no se sienta. Y cada día que pasan fuera, el Consejo parece menos el consejo del Rey y más la antesala del cardenal.",
+                      "Hay un riesgo que no se ve desde París. Madrid ha aceptado las bodas porque cree que el Regente gobierna con todo el reino detrás. Si los grandes nombres de la corte aparecen en las gacetas de Europa como enemigos del ministro que firmó las bodas, Felipe V puede preguntarse quién manda en Francia.",
+                      "Vuestra Alteza puede dejarlos fuera sin más, castigarlos, ganarlos uno a uno o hacer que el escándalo caiga sobre ellos. Lo que se decida esta semana fijará si el Consejo sigue siendo el lugar donde se gobierna."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El Regente",
+                      "miembros": [
+                        {
+                          "nombre": "Felipe II de Orleans",
+                          "id": "p03"
+                        }
+                      ],
+                      "quiere": "Seguir sin ellos y no darles importancia.",
+                      "teme": "Convertirlos en mártires.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5,
+                      "carta": {
+                        "membrete": "París, Palais-Royal, febrero de 1722",
+                        "destinatario": "Nota para el Consejo",
+                        "parrafos": [
+                          "Su Alteza Real no obligará a nadie a sentarse. El Consejo seguirá reuniéndose a su hora con quienes vengan, y los asuntos no esperarán a nadie.",
+                          "Quien no viene no cobra: es lo justo y no necesita más castigo. Su Alteza Real ha dicho, riendo, que son otras tantas pensiones de veinte mil francos ahorradas.",
+                          "Las puertas siguen abiertas. Quien quiera volver, volverá a su sitio, que es el que el Rey le dio."
+                        ],
+                        "firma": "Por orden de Su Alteza Real",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "El despacho del cardenal",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Que Madrid vea a los ausentes como una cábala contra la Infanta.",
+                      "teme": "Que los duques se ganen a Felipe V.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 4,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, Asuntos Exteriores, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: no nos engañemos sobre esta gente. Los mismos que hoy se niegan a sentarse detrás de un cardenal son los que no querían las bodas españolas y los que preferirían ver a la Infanta de vuelta en Madrid.",
+                          "El duque de Osuna está en París y escribe a su rey cada semana. Conviene que sepa por nosotros, y antes que por ellos, quiénes son los amigos de España en este reino y quiénes no.",
+                          "Si Felipe V da su desaprobación a esos señores, no les quedará más tribuna que sus cenas."
+                        ],
+                        "firma": "El cardenal Dubois",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Los ausentes",
                       "miembros": [
-                        {
-                          "nombre": "Louis de Rouvroy",
-                          "id": "p22"
-                        },
                         {
                           "nombre": "Claude Louis Hector de Villars",
                           "id": "p23"
@@ -15702,122 +16221,409 @@
                         {
                           "nombre": "Camille d'Hostun, duque y mariscal de Tallard",
                           "id": "p160"
-                        }
-                      ],
-                      "quiere": "Protestar sin romper.",
-                      "teme": "Perder el favor.",
-                      "conf": "probable"
-                    },
-                    {
-                      "nombre": "El Regente",
-                      "miembros": [
+                        },
                         {
-                          "nombre": "Felipe II de Orleans",
-                          "id": "p03"
+                          "nombre": "Louis-Antoine de Pardaillan",
+                          "id": "p21",
+                          "papel": "Duque de Antin"
                         }
                       ],
-                      "quiere": "Un consejo obediente.",
-                      "teme": "El escándalo.",
-                      "conf": "probable"
+                      "quiere": "Que el Regente los llame y les devuelva su rango.",
+                      "teme": "Perder el favor y la pensión.",
+                      "conf": "probable",
+                      "apoya": "d",
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: no hemos abandonado el servicio del Rey. Hemos dejado una silla en la que no podíamos sentarnos sin deshonra.",
+                          "Si Vuestra Alteza quiere oírnos, cada uno de nosotros irá a verle cuando lo mande. Hay maneras de servir que no pasan por sentarse detrás de un cardenal: el ejército, las provincias, los consejos particulares.",
+                          "Lo único que pedimos es no ser tratados como rebeldes por defender lo que el difunto Rey nos dio."
+                        ],
+                        "firma": "El mariscal de Villars · el duque de Noailles · el mariscal de Tallard",
+                        "conf": "licencia"
+                      }
                     }
                   ],
-                  "pregunta": "¿Cómo se hace la entrada?",
+                  "pregunta": "¿Qué se hace con los consejeros que no vienen?",
                   "opciones": [
                     {
                       "id": "a",
-                      "opcion": "Entrada con precedencia",
-                      "resumen": "Los cardenales primero.",
-                      "quien": "Dubois",
+                      "opcion": "Seguir sin ellos",
+                      "resumen": "El Consejo se reúne con quien venga; quien no viene no cobra.",
+                      "quien": "El Regente",
                       "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "Villars, Tallard, Noailles y otros dejan de asistir.",
-                          "conf": "confirmado"
+                          "texto": "El Regente bromea: «C'est autant de pensions de vingt mille francs de gagnées».",
+                          "conf": "probable"
                         },
                         {
-                          "texto": "El Consejo de Regencia pierde peso.",
-                          "conf": "confirmado"
+                          "texto": "El Consejo sigue reuniéndose, más corto y más dócil.",
+                          "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "No cuesta nada hoy y evita mártires, pero deja que el Consejo se vacíe de los nombres que le daban peso.",
+                      "origen": "Es el temperamento del Regente: no persigue, se ríe y deja que el tiempo haga su trabajo.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -2,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Nobleza",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p03",
+                        "nombre": "Felipe II de Orleans",
+                        "papel": "Regente",
+                        "conf": "probable"
+                      },
+                      "desean": "Un consejo que trabaje sin depender de los humores de los duques."
                     },
                     {
                       "id": "b",
-                      "opcion": "Entrada sin precedencia",
-                      "resumen": "Se busca un acuerdo.",
-                      "quien": "Los prudentes",
+                      "opcion": "Castigarlos",
+                      "resumen": "Retirar pensiones y gobiernos y desterrar a los cabecillas.",
+                      "quien": "Los celosos del cardenal",
                       "consecuencias": [
                         {
-                          "texto": "Roma protesta.",
-                          "conf": "probable"
+                          "texto": "Los desterrados se vuelven héroes en los salones.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Las grandes familias se cierran contra Dubois.",
+                          "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Hace mártires de hombres que solo pedían un puesto en la mesa y une a la nobleza contra el cardenal.",
+                      "origen": "La piden algunos en el entorno de Dubois: un destierro a tiempo enseña más que diez sesiones.",
+                      "requisitos": {
+                        "texto": "un decisor duro.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 4
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": -3,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Dubois",
+                              "delta": -1,
+                              "eje": "popularidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y Ministro de Estado",
+                        "conf": "licencia"
+                      },
+                      "desean": "Que la protesta cueste cara y nadie la repita."
                     },
                     {
                       "id": "c",
-                      "opcion": "Aplazar",
-                      "resumen": "Se espera.",
-                      "quien": "Los pares",
+                      "opcion": "Denunciarlos ante Madrid",
+                      "resumen": "Dar al embajador de España una memoria contra la «cábala» de los ausentes.",
+                      "quien": "Dubois",
                       "consecuencias": [
                         {
-                          "texto": "Dubois presiona más.",
+                          "texto": "Felipe V se declara sorprendido por la conducta de los duques.",
                           "conf": "probable"
+                        },
+                        {
+                          "texto": "Si los duques se enteran, la querella de etiqueta se vuelve odio personal contra Dubois.",
+                          "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Mete a un rey extranjero en una querella de la corte y acusa sin pruebas a los primeros nombres del reino. Funciona mientras nadie lo sepa.",
+                      "origen": "Dubois prepara una memoria para el duque de Osuna, embajador de Felipe V, que presenta a los duques, al canciller y a los mariscales como enemigos de la Infanta.",
+                      "requisitos": {
+                        "texto": "un embajador de España en París y un ministro que lleve la correspondencia con Madrid.",
+                        "situacion": [
+                          "Francia–España lealtad ≥ 1"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Nobleza",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y Ministro de Estado",
+                        "conf": "probable"
+                      },
+                      "desean": "Que Madrid tome partido por el cardenal y que los duques pierdan su último apoyo."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Llamarlos uno a uno",
+                      "resumen": "El Regente recibe a cada ausente en privado y ofrece a cada uno una salida honrosa fuera del Consejo.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Villars recibe un mando o un campo de maniobras; Noailles, una comisión de hacienda; d'Antin, los Edificios del Rey, que ya dirige.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El frente de los ausentes se rompe en intereses separados.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Divide la protesta en lugar de enfrentarla: cada uno vuelve a servir sin tener que sentarse detrás de un cardenal.",
+                      "origen": "Los ausentes no se niegan a servir, se niegan a sentarse: basta con ofrecer a cada uno una manera de servir que no pase por esa silla.",
+                      "requisitos": {
+                        "texto": "un Regente con encanto y tiempo para recibirlos.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p161",
+                        "nombre": "Marqués de Torcy",
+                        "papel": "Ministro de Estado",
+                        "conf": "licencia"
+                      },
+                      "desean": "Volver a servir sin humillarse."
                     }
                   ],
                   "pieza": {
-                    "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
-                    "resumen": "Saint-Simon narra la retirada de los pares.",
-                    "sesgo": "Parte interesada.",
+                    "fuente": "Carta de Dubois a Tencin, 24 de febrero de 1722, citada por H. Leclercq, Histoire de la Régence, t. III (1922)",
+                    "resumen": "Dubois cuenta su entrada del 22 y la broma del Regente sobre las pensiones ahorradas.",
+                    "sesgo": "Dubois escribe a su agente en Roma; minimiza la protesta.",
                     "conf": "probable",
                     "verificar_literal": true
                   },
-                  "decision": "Dubois y Rohan entran en el Consejo de Regencia y varios miembros dejan de asistir.",
+                  "decision": "El Regente deja fuera a los que no vienen. El 2 de marzo, Dubois entrega al duque de Osuna una memoria contra la «cábala» de los duques.",
                   "consecuencias": [],
                   "fuentes": [
-                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
+                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722: «Le maréchal de Villars et le duc de Noailles»",
                     "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
-                    "Michel Antoine, Le Conseil du roi sous le règne de Louis XV (Droz, 1970)"
-                  ]
-                },
-                "decision_corta": "Entran los cardenales",
-                "decision_fecha_iso": "1722-02-01"
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, Tullerías",
+                      "lat": 48.863,
+                      "lon": 2.327,
+                      "papel": "El Consejo, medio vacío",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "lat": 40.417,
+                      "lon": -3.704,
+                      "papel": "Felipe V, que lee las cartas de Osuna"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Quién falta y qué cobra",
+                    "autor": {
+                      "id": "p161",
+                      "nombre": "Marqués de Torcy",
+                      "papel": "Ministro de Estado; conoce a cada uno de los ausentes desde el reinado anterior"
+                    },
+                    "parrafos": [
+                      "Conozco a estos hombres desde hace treinta años. Villars quiere gloria y un mando; si se le da algo que hacer, olvidará la silla. Noailles quiere volver a las finanzas y no soporta que otro las dirija. D'Antin quiere estar bien con todos y volverá en cuanto pueda hacerlo sin parecer que cede.",
+                      "Lo que tienen en común es que ninguno quiere romper con el Regente. Están fuera por honor, no por partido. Si se les trata como una cábala, acabarán siéndolo.",
+                      "Mezclar a Madrid sería un error: Felipe V tiene buena memoria y mucha amistad con algunos de ellos. Lo que hoy le contemos contra ellos, mañana se lo contarán contra nosotros."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Ausentes tras la entrada de Rohan",
+                        "v": "una quincena de duques, mariscales y consejeros",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Pensión de un consejero de Regencia",
+                        "v": "unas 20.000 libras al año",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Dubois en el Consejo",
+                        "v": "desde el 22 de febrero de 1722",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
+                }
               },
               {
                 "id": "tema-reg-1722-02-daguesseau",
-                "tema": "Destierro del canciller",
-                "detalle": "D'Aguesseau vuelve a Fresnes; Fleuriau d'Armenonville recibe los sellos.",
+                "tema": "Los sellos de d'Aguesseau",
+                "detalle": "El canciller ha cedido su sitio a Rohan, pero no esconde lo que piensa. Dubois pide los sellos para Fleuriau d'Armenonville.",
                 "conf": "confirmado",
                 "fecha": "28 feb. 1722",
                 "fecha_iso": "1722-02-28",
-                "decision_corta": "Destierro del canciller",
+                "decision_corta": "Sellos a Armenonville; d'Aguesseau a Fresnes",
                 "decision_fecha_iso": "1722-02-28",
+                "mesa_facciones": true,
                 "expediente": {
+                  "codigo": "F3",
                   "fecha_iso": "1722-02-25",
                   "membrete": "París, Palais-Royal, febrero de 1722",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: el canciller d'Aguesseau ha hecho saber que no cederá el paso a los cardenales en el Consejo. Para él la cancillería es la primera dignidad del reino después de los príncipes, y no la rebajará ante un cardenal que salió de la nada.",
-                      "El cardenal Dubois pide los sellos. Dice que un canciller que se niega a sentarse en el Consejo no puede seguir guardando los sellos del Rey, y propone a Monsieur Fleuriau d'Armenonville, secretario de Estado, hombre de experiencia y sin ambiciones peligrosas.",
-                      "Quitar los sellos a d'Aguesseau es humillar a la toga por segunda vez, cuatro años después de 1718, y enviar al Parlamento un mensaje que no olvidará. Dejárselos es dar la razón a los que no vienen al Consejo y debilitar al nuevo cardenal ministro en su primer combate.",
-                      "Vuestra Alteza puede desterrar al canciller a Fresnes, tolerar su ausencia o buscar un acomodo. Dubois espera la respuesta esta semana."
+                      "Monseñor: el canciller d'Aguesseau cedió su sitio al cardenal de Rohan el día 8, pero lo hizo sorprendido y a disgusto, y desde entonces sus amigos dicen en todo París que la cancillería ha sido humillada. El cardenal Dubois pide que se le quiten los sellos.",
+                      "Conviene recordar lo que se puede y lo que no. Un canciller de Francia no se destituye: el cargo es vitalicio y d'Aguesseau seguirá siendo canciller hasta su muerte. Lo que el Rey puede quitarle son los sellos, es decir, el poder de sellar las leyes y las cartas, y dárselos a un guardasellos. Es lo que se hizo en 1718, cuando los sellos pasaron a Monsieur d'Argenson, y lo que se deshizo en 1720, cuando Vuestra Alteza llamó de nuevo a d'Aguesseau para calmar al Parlamento durante la crisis del Sistema.",
+                      "Dubois propone a Monsieur Fleuriau d'Armenonville, secretario de Estado, hombre de trabajo, sin partido y sin enemigos. Los sellos irían a manos seguras. Pero el Parlamento, que ve en d'Aguesseau a uno de los suyos, lo leerá como una segunda humillación de la toga, y el canciller, si se le destierra a Fresnes como en 1718, se convertirá otra vez en su mártir.",
+                      "Vuestra Alteza puede pedirle los sellos y desterrarlo, pedírselos dejándolo en París, dejarle los sellos o buscarle un acomodo en el Consejo. Dubois espera la respuesta esta semana."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
                   },
                   "bandos": [
                     {
-                      "nombre": "Dubois",
+                      "nombre": "El cardenal",
                       "miembros": [
                         {
                           "nombre": "Guillaume Dubois",
                           "id": "p07"
                         }
                       ],
-                      "quiere": "Un canciller dócil.",
-                      "teme": "La oposición de la toga.",
-                      "conf": "probable"
+                      "quiere": "Los sellos en manos dóciles y el canciller lejos de París.",
+                      "teme": "Un jefe para la toga dentro del gobierno.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, Asuntos Exteriores, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: un canciller que se sienta de mala gana y habla bien alto fuera del Consejo no sirve al Rey, sirve a los que no vienen.",
+                          "Monsieur d'Armenonville guardará los sellos sin hacer política con ellos. Monsieur d'Aguesseau estará mejor en Fresnes, entre sus libros, que en París entre los descontentos.",
+                          "Hacerlo ahora, con todo lo demás, cuesta un solo ruido. Hacerlo más tarde costará dos."
+                        ],
+                        "firma": "El cardenal Dubois",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "La toga",
@@ -15825,11 +16631,32 @@
                         {
                           "nombre": "Henri François d'Aguesseau",
                           "id": "p141"
+                        },
+                        {
+                          "nombre": "Primer Presidente de Mesmes",
+                          "id": "p60"
+                        },
+                        {
+                          "nombre": "Guillaume-François Joly de Fleury",
+                          "id": "p144"
                         }
                       ],
-                      "quiere": "Que el canciller resista.",
-                      "teme": "El destierro.",
-                      "conf": "probable"
+                      "quiere": "Que el canciller conserve los sellos y su rango.",
+                      "teme": "Un segundo destierro, como en 1718.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el canciller ha cedido su sitio por obediencia, no por convicción. Castigar a un magistrado por haber obedecido sería una lección extraña para el reino.",
+                          "La cancillería es la cabeza de toda la justicia. Si los sellos cambian de mano cada vez que cambia un humor en la corte, ¿qué valor tendrá lo que sellan?",
+                          "El Parlamento ha registrado lo que Vuestra Alteza le ha pedido estos dos años. Pedimos que no se le dé motivo para lamentarlo."
+                        ],
+                        "firma": "Por la toga de París · Joly de Fleury, procurador general",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Fleuriau d'Armenonville",
@@ -15839,97 +16666,2024 @@
                           "id": "p25"
                         }
                       ],
-                      "quiere": "Los sellos.",
-                      "teme": "Quedarse sin ellos.",
-                      "conf": "probable"
+                      "quiere": "Los sellos, sin cargar con el destierro de nadie.",
+                      "teme": "Parecer el hombre del cardenal.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: si Vuestra Alteza me confía los sellos, los guardaré como un depósito del Rey, no como un despojo.",
+                          "Me atrevo a pedir que Monsieur d'Aguesseau no sea tratado como un culpable. Puede quedarse en París, canciller como es, sin los sellos y sin asistir al Consejo: así nadie podrá decir que he subido sobre su caída.",
+                          "Serviré en cualquier caso, pero serviría mejor con la toga tranquila."
+                        ],
+                        "firma": "Fleuriau d'Armenonville",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pregunta": "¿Se quitan los sellos a d'Aguesseau?",
                   "opciones": [
                     {
                       "id": "a",
-                      "opcion": "Desterrarlo a Fresnes",
-                      "resumen": "Sellos para Fleuriau d'Armenonville.",
+                      "opcion": "Pedirle los sellos y desterrarlo a Fresnes",
+                      "resumen": "Sellos a Armenonville; el canciller, a sus tierras.",
                       "quien": "Dubois",
                       "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "D'Aguesseau desterrado el 28 de febrero de 1722.",
+                          "texto": "El 28 de febrero La Vrillière va a pedirle los sellos, que pasan a Fleuriau d'Armenonville.",
                           "conf": "confirmado"
                         },
                         {
-                          "texto": "Armenonville guardasellos.",
+                          "texto": "D'Aguesseau sale para Fresnes el 1 de marzo; sigue siendo canciller.",
                           "conf": "confirmado"
                         }
-                      ]
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Quita del gobierno al único que podía hacer de cabeza de la toga, con un sucesor sin enemigos. El destierro sobra: le devuelve al canciller su papel de mártir.",
+                      "origen": "La pide Dubois, que quiere acabar en una semana con todas las resistencias a su entrada.",
+                      "requisitos": {
+                        "texto": "un guardasellos disponible y aceptable para la corte.",
+                        "situacion": [
+                          "Armenonville en el gobierno"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Parlamento",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Parlamento",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y Ministro de Estado",
+                        "conf": "probable"
+                      },
+                      "desean": "Un gobierno sin nadie que hable por la toga en la mesa."
                     },
                     {
                       "id": "b",
-                      "opcion": "Dejarlo",
-                      "resumen": "Se tolera su ausencia.",
-                      "quien": "Los prudentes",
+                      "opcion": "Dejarle los sellos",
+                      "resumen": "Se tolera su disgusto y se espera que se calme.",
+                      "quien": "La toga",
                       "consecuencias": [
                         {
-                          "texto": "Dubois pierde autoridad.",
-                          "conf": "probable"
+                          "texto": "El Parlamento se tranquiliza.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Dubois sale de su primera semana en el Consejo con una derrota.",
+                          "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Conserva la paz con la toga, pero deja dentro del gobierno a un adversario que ya no disimula y debilita a Dubois en su primer combate.",
+                      "origen": "La piden los amigos del canciller en el Parlamento.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a contrariar a Dubois.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Dubois",
+                              "delta": -1,
+                              "eje": "popularidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p60",
+                        "nombre": "Primer Presidente de Mesmes",
+                        "papel": "Primer presidente del Parlamento de París",
+                        "conf": "probable"
+                      },
+                      "desean": "Una cancillería que no cambie de manos al ritmo de la corte."
                     },
                     {
                       "id": "c",
-                      "opcion": "Negociar",
-                      "resumen": "Se busca un acomodo.",
+                      "opcion": "Sellos a Armenonville sin destierro",
+                      "resumen": "El canciller entrega los sellos y se queda en París, sin asistir al Consejo.",
+                      "quien": "Armenonville",
+                      "consecuencias": [
+                        {
+                          "texto": "La toga lo siente, pero sin mártir.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "D'Aguesseau sigue en París, a dos calles de los descontentos.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Logra lo útil, los sellos en manos seguras, sin el gesto inútil del destierro. El riesgo es que el canciller se convierta en el salón de los ausentes.",
+                      "origen": "La sugiere el propio Armenonville, que no quiere entrar en el cargo sobre la caída de un hombre respetado.",
+                      "requisitos": {
+                        "texto": "un Regente que prefiera evitar mártires.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Parlamento",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": []
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p25",
+                        "nombre": "Joseph Fleuriau d'Armenonville",
+                        "papel": "Secretario de Estado",
+                        "conf": "licencia"
+                      },
+                      "desean": "Los sellos sin la mancha de un destierro."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Un asiento aparte para el canciller",
+                      "conf": "licencia",
+                      "resumen": "D'Aguesseau conserva los sellos, preside los consejos de justicia y no asiste al de Regencia cuando se sientan los cardenales.",
                       "quien": "El Regente",
                       "consecuencias": [
                         {
-                          "texto": "Nadie cede.",
+                          "texto": "Nadie cede el paso a nadie.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Dubois lo toma como una excepción hecha contra él.",
                           "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Ingeniosa y sin víctimas, pero crea una excepción que los duques reclamarán también para ellos.",
+                      "origen": "El canciller tiene su propio terreno, el Consejo privado y los asuntos de justicia: allí preside sin discusión. Basta con que no coincida con los cardenales.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a contrariar a Dubois.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Dubois",
+                              "delta": -1,
+                              "eje": "popularidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p141",
+                        "nombre": "Henri François d'Aguesseau",
+                        "papel": "Canciller de Francia",
+                        "conf": "licencia"
+                      },
+                      "desean": "Servir al Rey sin ceder el paso a un cardenal."
                     }
                   ],
                   "pieza": {
                     "fuente": "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
-                    "resumen": "Saint-Simon sobre el destierro del canciller.",
-                    "sesgo": "Respeta al canciller.",
+                    "resumen": "Saint-Simon sobre la debilidad del canciller y su segundo destierro.",
+                    "sesgo": "Aprecia la virtud del canciller y desprecia su indecisión; hostil a Dubois.",
                     "conf": "probable",
                     "verificar_literal": true
                   },
-                  "decision": "El 28 de febrero de 1722 d'Aguesseau es desterrado y los sellos pasan a Armenonville.",
+                  "decision": "El 28 de febrero de 1722 La Vrillière pide los sellos a d'Aguesseau, que pasan a Fleuriau d'Armenonville. El canciller sale para Fresnes el 1 de marzo.",
                   "consecuencias": [],
                   "fuentes": [
+                    "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
+                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero y marzo de 1722",
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
                     "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
-                  ]
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, cancillería (place Vendôme)",
+                      "lat": 48.867,
+                      "lon": 2.329,
+                      "papel": "Donde se guardan los sellos",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Fresnes (Fresnes-sur-Marne)",
+                      "lat": 48.94,
+                      "lon": 2.73,
+                      "papel": "Tierra del canciller"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Canciller y guardasellos",
+                    "autor": {
+                      "id": "p25",
+                      "nombre": "Joseph Fleuriau d'Armenonville",
+                      "papel": "Secretario de Estado; conoce la cancillería por dentro"
+                    },
+                    "parrafos": [
+                      "El canciller es inamovible: solo la muerte o una renuncia lo apartan del cargo. Los sellos, en cambio, son del Rey, que los confía a quien quiere; cuando no los tiene el canciller, los guarda un guardasellos, que sella las leyes, las cartas de gracia y las patentes.",
+                      "Desde 1715 los sellos han cambiado tres veces: Voysin, canciller hasta su muerte en 1717; d'Aguesseau, canciller; d'Argenson, guardasellos de 1718 a 1720 mientras d'Aguesseau estaba en Fresnes; y de nuevo d'Aguesseau desde junio de 1720.",
+                      "Quien guarde los sellos tiene en la mano todas las leyes del reino. Pero quien los pierde conserva el título, la dignidad y la estima del Parlamento, y eso, en París, también es poder."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Canciller",
+                        "v": "d'Aguesseau, desde febrero de 1717",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Primer destierro a Fresnes",
+                        "v": "enero de 1718 a junio de 1720",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Guardasellos 1718–1720",
+                        "v": "Marc-René d'Argenson",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
+                }
+              },
+              {
+                "id": "tema-reg-1722-02-confesor",
+                "tema": "Un nuevo confesor para el Rey",
+                "detalle": "El abate Fleury, confesor del Rey desde 1716, tiene más de ochenta años. Quien confiese al Rey a los doce años lo guiará hasta la mayoría, y cada partido de la Iglesia tiene candidato.",
+                "conf": "probable",
+                "fecha": "Feb. 1722",
+                "fecha_iso": "1722-02-20",
+                "decision_corta": "Un jesuita para el Rey",
+                "decision_fecha_iso": "1722-03-02",
+                "mesa_facciones": true,
+                "expediente": {
+                  "codigo": "F4",
+                  "fecha_iso": "1722-02-20",
+                  "membrete": "París, Palais-Royal, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el abate Claude Fleury, que confiesa al Rey desde 1716, tiene más de ochenta años y pide retirarse. Es un sabio, autor de la Historia eclesiástica, y nadie ha tenido nada que reprocharle. Pero hay que nombrar a su sucesor, y no es un nombramiento como los demás.",
+                      "El confesor ve al Rey a solas, cada semana, durante los años en que el Rey aprende a ser rey. Los reyes de Francia se han confesado con jesuitas desde Enrique IV: el padre La Chaize y el padre Le Tellier lo fueron del difunto Rey. En 1716 se rompió la costumbre y se eligió a un sacerdote secular, amigo del cardenal de Noailles, para no dar el confesor a la Compañía en plena querella de la bula.",
+                      "Ahora cada partido tiene su candidato. El cardenal de Noailles quiere un hombre de su confianza, que no sea jesuita. El cardenal de Rohan, Gran Limosnero, propone un jesuita. El obispo de Fréjus, preceptor del Rey, tiene el suyo y vela por que el Rey no reciba dos educaciones contrarias. Y Madrid y Roma, que acaban de casar al Rey y de dar el capelo al cardenal Dubois, esperan un jesuita.",
+                      "La elección dirá de qué lado de la bula está el gobierno, aunque no se diga una palabra de la bula. Espero las órdenes de Vuestra Alteza."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "Los jesuitas",
+                      "miembros": [
+                        {
+                          "nombre": "Armand Gaston de Rohan",
+                          "id": "p32"
+                        },
+                        {
+                          "nombre": "Padre de Linières",
+                          "id": "p44",
+                          "papel": "Jesuita"
+                        },
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Devolver el confesor del Rey a la Compañía.",
+                      "teme": "Un confesor de Noailles junto al Rey.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: los reyes de Francia se han confesado con la Compañía durante un siglo, y nadie ha dicho que les fuera mal.",
+                          "Un jesuita junto al Rey será la mejor respuesta a Roma y a Madrid, que han visto con buenos ojos las bodas y el capelo. El padre de Linières es hombre sencillo, piadoso, ajeno a toda intriga.",
+                          "Lo contrario sería decir a Europa que en Francia los apelantes siguen teniendo la conciencia del Rey."
+                        ],
+                        "firma": "El cardenal de Rohan, Gran Limosnero de Francia",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "El arzobispo de París",
+                      "miembros": [
+                        {
+                          "nombre": "Cardenal de Noailles (Arzobispo de París)",
+                          "id": "p73"
+                        }
+                      ],
+                      "quiere": "Un sacerdote secular de su confianza.",
+                      "teme": "Que la Compañía vuelva a gobernar la conciencia del Rey.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 2,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, arzobispado, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el confesor del Rey es un sacerdote de mi diócesis. Me parece natural que el arzobispo de París sea oído.",
+                          "El abate Fleury ha demostrado que el Rey puede ser bien guiado sin dar su conciencia a una orden que tiene sus propias querellas. Pido que se siga ese camino.",
+                          "Un jesuita junto al Rey, hoy, sería leído por todo el clero como una victoria en la querella de la bula. La paz de 1720 no resistiría."
+                        ],
+                        "firma": "El cardenal de Noailles, arzobispo de París",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "El preceptor",
+                      "miembros": [
+                        {
+                          "nombre": "André-Hercule de Fleury",
+                          "id": "p08"
+                        }
+                      ],
+                      "quiere": "Un confesor que no le dispute la confianza del Rey.",
+                      "teme": "Un confesor con partido.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 3,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "Tullerías, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el Rey es un niño reservado que da su confianza a pocas personas. Un confesor que llegue con un partido detrás la perderá, o la usará.",
+                          "Pido que el elegido sea un hombre de piedad sencilla, que no haga política y que sepa callar. Me importa menos el hábito que el carácter.",
+                          "Si es jesuita, que sea uno de los que no han escrito contra nadie."
+                        ],
+                        "firma": "Fleury, antiguo obispo de Fréjus, preceptor del Rey",
+                        "conf": "licencia"
+                      }
+                    }
+                  ],
+                  "pregunta": "¿Quién confesará al Rey?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Un jesuita: el padre de Linières",
+                      "resumen": "La conciencia del Rey vuelve a la Compañía.",
+                      "quien": "Rohan y Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "El 2 de marzo Dubois escribe al padre Daubenton, confesor de Felipe V, que el Regente ha decidido.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Roma y Madrid lo reciben bien; los apelantes, como una derrota.",
+                          "conf": "probable"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Contenta a Roma, a Madrid y al preceptor con un hombre sin partido, en el momento en que más se necesita su buena voluntad. El precio lo pagan los apelantes, que ya no tienen a quién quejarse.",
+                      "origen": "La propone el cardenal de Rohan; Dubois la apoya porque necesita a Roma y a Madrid, y el padre de Linières no tiene enemigos.",
+                      "requisitos": {
+                        "texto": "un jesuita sin partido en la querella de la bula.",
+                        "situacion": [
+                          "Francia–Roma lealtad ≥ 0"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Iglesia jansenista",
+                              "delta": -1,
+                              "eje": "legitimidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p32",
+                        "nombre": "Armand Gaston de Rohan",
+                        "papel": "Cardenal y Gran Limosnero",
+                        "conf": "probable"
+                      },
+                      "desean": "Un rey criado en la obediencia a Roma y a la bula."
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Un sacerdote de Noailles",
+                      "resumen": "Otro secular del arzobispado, como el abate Fleury.",
+                      "quien": "El cardenal de Noailles",
+                      "consecuencias": [
+                        {
+                          "texto": "Roma lo lee como un apoyo a los apelantes.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Madrid se inquieta por la educación del futuro marido de la Infanta.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Prolonga una excepción que tenía sentido en 1716 y que hoy irrita a Roma y a Madrid justo cuando más se les necesita.",
+                      "origen": "La pide el cardenal de Noailles, que considera al confesor un sacerdote de su diócesis.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a contrariar a Roma.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 4
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Iglesia jansenista",
+                              "delta": 1,
+                              "eje": "legitimidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p73",
+                        "nombre": "Cardenal de Noailles",
+                        "papel": "Arzobispo de París",
+                        "conf": "probable"
+                      },
+                      "desean": "Que la conciencia del Rey no pase a manos de la Compañía."
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "El candidato del preceptor",
+                      "resumen": "Un hombre de piedad sencilla, elegido por Fleury.",
+                      "quien": "El obispo de Fréjus",
+                      "consecuencias": [
+                        {
+                          "texto": "Fleury refuerza su lugar junto al Rey.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Rohan y Noailles quedan igual de descontentos.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Prudente: protege la educación del Rey, pero no aprovecha la ocasión de ganar a Roma y deja crecer la influencia del preceptor sin contrapeso.",
+                      "origen": "La sugiere el preceptor, que no quiere un confesor con partido junto al Rey.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p08",
+                        "nombre": "André-Hercule de Fleury",
+                        "papel": "Preceptor del Rey",
+                        "conf": "probable"
+                      },
+                      "desean": "Un confesor que guíe al Rey sin gobernarlo."
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Carta de Dubois al padre Daubenton, 2 de marzo de 1722, citada por H. Leclercq, Histoire de la Régence, t. III (1922)",
+                    "resumen": "Dubois enumera los candidatos de Noailles, de Rohan y del obispo de Fréjus y anuncia que el Regente ha decidido.",
+                    "sesgo": "Dubois escribe al confesor jesuita de Felipe V: le interesa presentarse como el valedor de la Compañía.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El Regente da al Rey un confesor jesuita, el padre de Linières.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
+                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), abril y junio de 1722",
+                    "Claude Fleury (1640–1723), confesor de Luis XV desde 1716 (Catholic Encyclopedia, «Claude Fleury»)"
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, Tullerías",
+                      "lat": 48.863,
+                      "lon": 2.327,
+                      "papel": "El Rey",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "Roma",
+                      "lat": 41.902,
+                      "lon": 12.453,
+                      "papel": "La Santa Sede"
+                    },
+                    {
+                      "nombre": "Madrid",
+                      "lat": 40.417,
+                      "lon": -3.704,
+                      "papel": "El padre Daubenton, confesor de Felipe V"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Los confesores del Rey",
+                    "autor": {
+                      "id": "p32",
+                      "nombre": "Cardenal de Rohan",
+                      "papel": "Gran Limosnero de Francia; jefe de la capilla del Rey"
+                    },
+                    "parrafos": [
+                      "Desde Enrique IV, que llamó al padre Coton, los reyes de Francia se han confesado con jesuitas: el padre La Chaize durante treinta y cuatro años, el padre Le Tellier hasta la muerte del difunto Rey. El confesor tiene además la hoja de beneficios: aconseja al Rey en el nombramiento de obispos y abades.",
+                      "En 1716 se apartó al padre Le Tellier y se eligió al abate Fleury, sacerdote secular, para no dar a la Compañía la conciencia del Rey niño en plena querella de la bula. Fue una excepción, y todos la entendieron como tal.",
+                      "Hoy el Rey tiene doce años y en uno será mayor. El confesor que se elija ahora estará a su lado el día de su consagración y en los primeros años de su reinado."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Claude Fleury",
+                        "v": "confesor desde 1716; nacido en 1640",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Padre La Chaize",
+                        "v": "confesor de Luis XIV de 1675 a 1709",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Padre Le Tellier",
+                        "v": "de 1709 a 1715",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Mayoría del Rey",
+                        "v": "a los 13 años: febrero de 1723",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
+                }
+              },
+              {
+                "id": "tema-reg-1722-02-rusia",
+                "tema": "El zar quiere una boda francesa",
+                "detalle": "Pedro I, vencedor de Suecia y proclamado emperador, ofrece a su hija Isabel para el Rey o para un príncipe francés, y pide que Francia reconozca su título.",
+                "conf": "probable",
+                "fecha": "Invierno de 1722",
+                "fecha_iso": "1722-02-10",
+                "decision_corta": "Dar largas al zar",
+                "decision_fecha_iso": "1722-02-28",
+                "mesa_facciones": true,
+                "expediente": {
+                  "codigo": "F5",
+                  "fecha_iso": "1722-02-10",
+                  "membrete": "París, Asuntos Exteriores, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: el zar Pedro ha ganado su guerra. Por la paz de Nystad, firmada con Suecia en septiembre, se queda con Livonia, Estonia e Ingria, y con ellas con el Báltico entero desde Riga hasta su nueva ciudad de San Petersburgo. En noviembre su Senado lo proclamó Emperador de toda Rusia. Ninguna corte de Europa ha reconocido todavía ese título.",
+                      "Ahora el zar se vuelve hacia nosotros. Ya en su visita de 1717 propuso una alianza y una boda. Hoy su ministro en París, el príncipe Dolgoruki, y nuestro ministro en San Petersburgo, Monsieur de Campredon, hablan de lo mismo: la princesa Isabel, hija del zar, de doce años, para el Rey. Y si el Rey no está libre, para un príncipe de la casa de Francia que el zar ayudaría a ser elegido rey de Polonia a la muerte del rey Augusto.",
+                      "El Rey no está libre: está prometido a la Infanta, que llega a París dentro de unos días. La pregunta es la otra. El duque de Chartres, hijo de Vuestra Alteza, tiene dieciocho años y está soltero. Una corona para la casa de Orleans y la amistad del nuevo amo del Norte no se ofrecen todos los días.",
+                      "Pero hay obstáculos serios. Inglaterra, nuestra aliada desde 1717, ve al zar como un enemigo en el Báltico y en Alemania, donde el rey Jorge tiene su Hannover. Viena no quiere un francés en Varsovia. Y la princesa nació antes de que el zar se casara con su madre, lo que en Europa no se olvida. Hay que decidir qué se responde al zar."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El zar",
+                      "miembros": [
+                        {
+                          "nombre": "Pedro I de Rusia",
+                          "id": "p166"
+                        },
+                        {
+                          "nombre": "Príncipe Vasili Dolgoruki",
+                          "papel": "Ministro del zar en París"
+                        }
+                      ],
+                      "quiere": "Una boda francesa y el reconocimiento del título imperial.",
+                      "teme": "Que Francia lo trate como a un bárbaro útil.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3,
+                      "estamento": "extranjero",
+                      "carta": {
+                        "membrete": "San Petersburgo, invierno de 1722",
+                        "destinatario": "A Su Alteza Real el duque de Orleans",
+                        "parrafos": [
+                          "Monseñor: Nos hemos dado la paz al Norte y no tenemos ya enemigos que nos impidan ser amigos de Francia. Lo dijimos en París hace cinco años y lo repetimos hoy.",
+                          "Nuestra hija Isabel tiene la edad, la belleza y la salud. Si el Rey Cristianísimo está comprometido, un príncipe de su sangre sería recibido en nuestra casa como un hijo, y Nos sabríamos ayudarle a una corona vecina.",
+                          "Pedimos además que Francia nos dé el título que nuestro Senado nos ha dado. Quien nos reconozca el primero será nuestro primer amigo."
+                        ],
+                        "firma": "Pedro, por la gracia de Dios Emperador de toda Rusia (traducción del despacho del príncipe Dolgoruki)",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Los partidarios del Norte",
+                      "miembros": [
+                        {
+                          "nombre": "Jacques de Campredon",
+                          "id": "p167"
+                        },
+                        {
+                          "nombre": "Luis de Orleans",
+                          "id": "p06",
+                          "papel": "Duque de Chartres"
+                        }
+                      ],
+                      "quiere": "Aceptar la boda para Chartres y una alianza con el zar.",
+                      "teme": "Que Inglaterra decida por Francia.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "San Petersburgo, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: he visto a la princesa Isabel. Es hermosa, viva, alegre, y habla francés mejor que muchas damas de París. Su padre la adora.",
+                          "El zar es hoy el príncipe más fuerte del Norte. Suecia ya no cuenta. Si no lo tenemos con nosotros, lo tendrán Viena o Londres. Una boda con el duque de Chartres y la corona de Polonia a la muerte del rey Augusto harían de él nuestro aliado durante una generación.",
+                          "Sé lo que piensa Inglaterra. Pero Inglaterra no nos dará nunca lo que el zar nos ofrece."
+                        ],
+                        "firma": "Campredon",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "El despacho del cardenal",
+                      "miembros": [
+                        {
+                          "nombre": "Guillaume Dubois",
+                          "id": "p07"
+                        }
+                      ],
+                      "quiere": "Dar largas sin cerrar la puerta.",
+                      "teme": "Perder a Inglaterra por una boda en el fin del mundo.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 5,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, Asuntos Exteriores, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: todo lo que hemos conseguido desde 1717 descansa en la alianza con Inglaterra. El rey Jorge no perdonaría una boda que pusiera al zar en Polonia, a las puertas de su Hannover.",
+                          "No digamos que no. Digamos que la cosa merece estudio, que Polonia tiene rey, que la princesa es muy joven. El zar prepara una campaña contra Persia y puede esperar.",
+                          "Mientras tanto, mantengamos a Monsieur de Campredon en San Petersburgo para que el zar no busque amigos en Viena."
+                        ],
+                        "firma": "El cardenal Dubois",
+                        "conf": "licencia"
+                      }
+                    }
+                  ],
+                  "pregunta": "¿Qué se responde al zar?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Dar largas",
+                      "resumen": "Ni sí ni no: estudiar, esperar, no ofender.",
+                      "quien": "Dubois",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Campredon sigue negociando en San Petersburgo sin instrucciones para cerrar.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Londres queda tranquila.",
+                          "conf": "probable"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Protege la alianza inglesa, que es la base de toda la política de la Regencia, sin ofender al zar. Pero deja pasar la ocasión de tener al Norte de su lado.",
+                      "origen": "Es la línea de Dubois: nada que pueda inquietar a Londres mientras dure la alianza.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y secretario de Estado de Exteriores",
+                        "conf": "probable"
+                      },
+                      "desean": "No perder a Inglaterra y no cerrar la puerta al zar."
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Isabel para el duque de Chartres",
+                      "resumen": "Boda, alianza y candidatura a Polonia.",
+                      "quien": "Campredon",
+                      "consecuencias": [
+                        {
+                          "texto": "Londres protesta y Viena se inquieta.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "La casa de Orleans queda ligada a una corona que aún no existe.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Cambia una alianza segura por una corona incierta: Polonia tiene rey y elige al siguiente, y la boda ofende a Londres y a Viena a la vez. Además pone al Regente bajo sospecha de casar a su hijo por interés de familia.",
+                      "origen": "La empuja Campredon desde San Petersburgo; el Regente la mira con interés por su hijo.",
+                      "requisitos": {
+                        "texto": "una corte que acepte enfrentarse a Inglaterra.",
+                        "situacion": [
+                          "Francia–Inglaterra lealtad ≤ 1"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "diplomacia": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": 3,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": -3,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Imperio",
+                              "delta": 1,
+                              "eje": "hostilidad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": -2,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p167",
+                        "nombre": "Jacques de Campredon",
+                        "papel": "Ministro del Rey en San Petersburgo",
+                        "conf": "probable"
+                      },
+                      "desean": "Una alianza con el zar y una corona para la casa de Orleans."
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Isabel para el Rey",
+                      "resumen": "Romper el compromiso con la Infanta.",
+                      "quien": "El zar",
+                      "consecuencias": [
+                        {
+                          "texto": "Felipe V lo tomaría como una traición.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "FF",
+                      "calificacion_nota": "Romper la palabra dada a Felipe V con la Infanta ya en camino deshace en un día las bodas y la reconciliación con España.",
+                      "origen": "Es el primer deseo del zar, desde 1717.",
+                      "requisitos": {
+                        "texto": "el compromiso con la Infanta roto.",
+                        "situacion": [
+                          "Infanta no prometida"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": -5,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–España",
+                              "delta": 4,
+                              "eje": "hostilidad"
+                            },
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": 3,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 3,
+                              "eje": "hostilidad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p166",
+                        "nombre": "Pedro I de Rusia",
+                        "papel": "Zar y Emperador de toda Rusia",
+                        "conf": "probable"
+                      },
+                      "desean": "Una emperatriz rusa reina de Francia."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Tratado sin boda",
+                      "conf": "licencia",
+                      "resumen": "Dar al zar el título imperial a cambio de un tratado de comercio y de la mediación francesa entre Rusia y Suecia, sin boda.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "El zar obtiene lo que más le importa, el título, de la primera gran corte.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los barcos franceses entran en el Báltico con ventaja.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Londres refunfuña pero no rompe: no hay boda ni Polonia.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Separa lo que cuesta poco, un título, de lo que cuesta mucho, una boda y Polonia, y gana al zar sin dar a Inglaterra motivo de ruptura.",
+                      "origen": "El zar quiere sobre todo que se le reconozca como emperador; Francia puede darle ese título sin boda ni corona de Polonia, y pedirle a cambio comercio y la mediación en el Norte, donde Campredon ya hace de intermediario con Suecia.",
+                      "requisitos": {
+                        "texto": "un ministro capaz de negociar con Londres al mismo tiempo.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "diplomacia": 7
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p161",
+                        "nombre": "Marqués de Torcy",
+                        "papel": "Ministro de Estado",
+                        "conf": "licencia"
+                      },
+                      "desean": "Al zar como amigo sin perder a Inglaterra."
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "Despachos de Campredon, en Sbornik Imperatorskago Russkago Istoricheskago Obshchestva, t. XL y XLIX (San Petersburgo, 1884–1885)",
+                    "resumen": "Campredon informa de las propuestas del zar y elogia a la princesa Isabel.",
+                    "sesgo": "Campredon defiende su propia negociación.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "Dubois da largas al zar: ni boda ni título por ahora, y Campredon sigue en San Petersburgo.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "Robert K. Massie, Peter the Great: His Life and World (Knopf, 1980), cap. sobre la boda francesa",
+                    "Biocrónica de Pedro I, Escuela Superior de Economía de San Petersburgo (spb.hse.ru), sobre Campredon y la paz del Norte",
+                    "Sbornik Imperatorskago Russkago Istoricheskago Obshchestva, t. XL y XLIX (despachos de Campredon), sin cotejar"
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "San Petersburgo",
+                      "lat": 59.939,
+                      "lon": 30.316,
+                      "papel": "Corte del zar; Campredon",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "París",
+                      "lat": 48.857,
+                      "lon": 2.352,
+                      "papel": "El Regente; el príncipe Dolgoruki"
+                    },
+                    {
+                      "nombre": "Varsovia",
+                      "lat": 52.23,
+                      "lon": 21.012,
+                      "papel": "Corona de Polonia, electiva"
+                    },
+                    {
+                      "nombre": "Londres",
+                      "lat": 51.507,
+                      "lon": -0.128,
+                      "papel": "Jorge I, aliado de Francia"
+                    },
+                    {
+                      "nombre": "Hannover",
+                      "lat": 52.375,
+                      "lon": 9.732,
+                      "papel": "Electorado del rey Jorge"
+                    },
+                    {
+                      "nombre": "Nystad (Uusikaupunki)",
+                      "lat": 60.8,
+                      "lon": 21.408,
+                      "papel": "Paz con Suecia, sept. de 1721"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Lo que pesa el Norte",
+                    "autor": {
+                      "id": "p161",
+                      "nombre": "Marqués de Torcy",
+                      "papel": "Ministro de Estado; secretario de Exteriores del difunto Rey (1696–1715)"
+                    },
+                    "parrafos": [
+                      "Durante cincuenta años nuestro aliado en el Norte fue Suecia, que mantenía ocupados al Emperador y a los príncipes alemanes. Esa Suecia ya no existe: Nystad la ha dejado sin sus provincias del Báltico, y el zar ocupa su lugar.",
+                      "Polonia es una corona electiva. El rey Augusto, elector de Sajonia, está viejo y enfermo; a su muerte la Dieta elegirá, y el que tenga dinero y tropas cerca pesará más que el que tenga derechos. El zar tiene tropas cerca.",
+                      "Todo depende de lo que valga la alianza inglesa. Mientras sea la base de nuestra política, no podemos casar a un príncipe francés con Rusia. Pero un título no es una boda: se puede dar uno sin la otra."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Paz de Nystad",
+                        "v": "10 de septiembre de 1721",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Título de Emperador",
+                        "v": "2 de noviembre de 1721 (22 de octubre, calendario juliano)",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Princesa Isabel",
+                        "v": "12 años; nacida en diciembre de 1709",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Duque de Chartres",
+                        "v": "18 años, soltero",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Rey Augusto II de Polonia",
+                        "v": "51 años",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
+                }
+              },
+              {
+                "id": "tema-reg-1722-02-conti",
+                "tema": "La querella de los Conti",
+                "detalle": "El príncipe de Conti emplaza a su mujer a volver a su casa; ella se niega y da a luz el 5 de febrero en casa de su madre. Dos ramas de la sangre real, frente a frente.",
+                "conf": "probable",
+                "fecha": "Ene.–feb. 1722",
+                "fecha_iso": "1722-02-05",
+                "decision_corta": "Que juzgue el Parlamento",
+                "decision_fecha_iso": "1722-02-28",
+                "mesa_facciones": true,
+                "expediente": {
+                  "codigo": "F6",
+                  "fecha_iso": "1722-02-12",
+                  "membrete": "París, Palais-Royal, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la princesa de Conti ha dado a luz un hijo el 5 de febrero, el conde de Alais, en casa de su madre, Madame la Duquesa, y no en la de su marido. El príncipe de Conti le había enviado en enero una intimación en regla para que volviera al domicilio conyugal. Ella no ha vuelto.",
+                      "El fondo del asunto lo conoce todo París. El príncipe es celoso y violento; la princesa dice que ya no puede vivir con él sin peligro. Él dice que una mujer no abandona a su marido y que el niño ha de criarse en su casa. Los dos están dispuestos a llevar la causa al Parlamento, con abogados, memorias impresas y todo París leyéndolas.",
+                      "No es un pleito como los demás. La princesa es hermana del señor duque de Borbón, jefe del Consejo de Regencia. El príncipe es primo suyo y príncipe de la sangre como él. Si el Parlamento juzga, juzgará a dos ramas de la familia real, y las memorias de los abogados dirán de príncipes de la sangre cosas que nunca deberían imprimirse.",
+                      "Vuestra Alteza, como jefe de la familia durante la minoría, puede dejar que la justicia siga su curso, ordenar a la princesa que vuelva, protegerla con una separación de hecho o reunir a la familia y zanjar la querella sin jueces."
+                    ],
+                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "El marido",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Armando II de Borbón",
+                          "id": "p17",
+                          "papel": "Príncipe de Conti"
+                        }
+                      ],
+                      "quiere": "Que su mujer vuelva y que el niño se críe en su casa.",
+                      "teme": "Quedar en ridículo ante la corte.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 2,
+                      "estamento": "nobleza",
+                      "carta": {
+                        "membrete": "París, hôtel de Conti, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: mi mujer ha dejado mi casa sin permiso y ha dado a luz a mi hijo bajo otro techo. Ninguna ley del reino permite eso, y ningún príncipe lo toleraría.",
+                          "Pido a Vuestra Alteza una orden del Rey que la devuelva a su casa. Si no, la pediré al Parlamento, y el Parlamento me la dará.",
+                          "No acepto que se me haga pasar por un tirano porque exijo lo que cualquier marido de Francia tiene derecho a exigir."
+                        ],
+                        "firma": "Luis Armando de Borbón, príncipe de Conti",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "La casa de Condé",
+                      "miembros": [
+                        {
+                          "nombre": "Luisa Isabel de Borbón-Condé",
+                          "id": "p93",
+                          "papel": "Princesa de Conti"
+                        },
+                        {
+                          "nombre": "Luisa Francisca de Borbón",
+                          "id": "p14",
+                          "papel": "Madame la Duquesa"
+                        },
+                        {
+                          "nombre": "Luis Enrique de Borbón",
+                          "id": "p12"
+                        }
+                      ],
+                      "quiere": "Que la princesa viva separada y protegida.",
+                      "teme": "Que el Rey la obligue a volver.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 4,
+                      "carta": {
+                        "membrete": "París, Palais-Bourbon, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: mi hija no ha abandonado a su marido. Ha huido de él. Los médicos que la han visitado saben por qué.",
+                          "No pido escándalo: pido que viva en paz, en mi casa o en un convento, con lo necesario para su rango, y que sus hijos no sean un arma contra ella.",
+                          "Vuestra Alteza es padre. Le ruego que no devuelva a una mujer a una casa de la que ha salido con miedo."
+                        ],
+                        "firma": "Luisa Francisca de Borbón, duquesa viuda de Borbón",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "La toga",
+                      "miembros": [
+                        {
+                          "nombre": "Primer Presidente de Mesmes",
+                          "id": "p60"
+                        }
+                      ],
+                      "quiere": "Juzgar el pleito.",
+                      "teme": "Que el Regente se lo quite de las manos.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, Palacio de Justicia, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el matrimonio de los príncipes de la sangre está sometido a las mismas leyes que el de los demás súbditos del Rey. El Parlamento tiene jueces para ello.",
+                          "Una orden del Rey en un pleito entre esposos sería una novedad que el Parlamento tendría que recordar respetuosamente a Vuestra Alteza.",
+                          "Juzgaremos con la discreción que exige el rango de las partes."
+                        ],
+                        "firma": "De Mesmes, primer presidente",
+                        "conf": "licencia"
+                      }
+                    }
+                  ],
+                  "pregunta": "¿Quién zanja la querella de los Conti?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Que juzgue el Parlamento",
+                      "resumen": "El Regente no interviene; el pleito sigue su curso.",
+                      "quien": "La toga",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "La causa se pleitea ante el Parlamento de París.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Las memorias de los abogados circulan por París.",
+                          "conf": "probable"
+                        }
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Cómoda para el Regente, pero entrega al Parlamento el papel de árbitro entre príncipes de la sangre y deja que París lea su ropa sucia impresa.",
+                      "origen": "Es lo que pasa si nadie hace nada: los dos esposos ya han buscado abogados.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p60",
+                        "nombre": "Primer Presidente de Mesmes",
+                        "papel": "Primer presidente del Parlamento de París",
+                        "conf": "probable"
+                      },
+                      "desean": "Que la ley sea la misma para todos, también para los príncipes."
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Orden del Rey: que vuelva",
+                      "resumen": "Una carta del Rey devuelve a la princesa al hôtel de Conti.",
+                      "quien": "El príncipe de Conti",
+                      "consecuencias": [
+                        {
+                          "texto": "El duque de Borbón, jefe del Consejo, lo toma como una afrenta a su casa.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "París compadece a la princesa.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "F",
+                      "calificacion_nota": "Pone al Regente contra el jefe del Consejo por un marido que nadie defiende, y en un asunto donde la fuerza no arregla nada.",
+                      "origen": "La pide el príncipe de Conti.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a enfrentarse al duque de Borbón.",
+                        "situacion": [
+                          "Borbón jefe del Consejo"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": -2,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p17",
+                        "nombre": "Luis Armando II de Borbón",
+                        "papel": "Príncipe de Conti",
+                        "conf": "probable"
+                      },
+                      "desean": "Que la autoridad del marido no se discuta, tampoco entre príncipes."
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Separación de hecho",
+                      "resumen": "La princesa vive con su madre o en un convento con pensión fijada por el Regente; el pleito se suspende.",
+                      "quien": "La casa de Condé",
+                      "consecuencias": [
+                        {
+                          "texto": "El duque de Borbón queda agradecido.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Conti se siente humillado y lo dice.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Protege a la princesa y agrada al jefe del Consejo, pero solo aplaza el pleito, y Conti no lo aceptará sin pelear.",
+                      "origen": "La pide Madame la Duquesa: que su hija viva aparte y en paz.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p14",
+                        "nombre": "Luisa Francisca de Borbón",
+                        "papel": "Madame la Duquesa",
+                        "conf": "probable"
+                      },
+                      "desean": "Una vida separada y segura para la princesa."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Arbitraje de familia",
+                      "conf": "licencia",
+                      "resumen": "El Regente reúne a los príncipes de la sangre y fija por escrito la separación de habitación, la pensión y la crianza de los hijos, sin jueces.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "El pleito no llega al Parlamento.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Conti cede ante la familia lo que no cedería ante su mujer.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Saca de la plaza pública una querella de la familia real y deja a cada parte una salida digna. Cuesta horas de negociación del Regente y un Parlamento que se siente apartado.",
+                      "origen": "Las querellas de los príncipes se arreglaban en familia, ante el Rey, antes de que llegaran a los jueces. Durante la minoría, el Regente es el jefe de esa familia.",
+                      "requisitos": {
+                        "texto": "un Regente respetado por las dos ramas.",
+                        "situacion": [
+                          "Príncipes de la sangre cohesión ≥ −1"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": 2,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Príncipes de la sangre",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p03",
+                        "nombre": "Felipe II de Orleans",
+                        "papel": "Regente; jefe de la familia real durante la minoría",
+                        "conf": "licencia"
+                      },
+                      "desean": "Que la familia real no se pelee ante los jueces."
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), enero y febrero de 1722",
+                    "resumen": "Barbier anota la intimación del príncipe de Conti a la princesa y su parto.",
+                    "sesgo": "Abogado parisino: atento al pleito y a los rumores.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "El Regente no interviene y la querella sigue ante el Parlamento.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857): «Sommation du prince de Conti à la princesse» (enero de 1722), «Accouchement de la princesse de Conti» (febrero de 1722)",
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, 1863), sin cotejar",
+                    "Charles de Bourbon, conde de Alais, nacido el 5 de febrero de 1722 (genealogías de la casa de Borbón-Conti)"
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, Palais-Bourbon",
+                      "lat": 48.862,
+                      "lon": 2.318,
+                      "papel": "Madame la Duquesa y su hija",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "París, hôtel de Conti",
+                      "lat": 48.857,
+                      "lon": 2.337,
+                      "papel": "El príncipe de Conti"
+                    },
+                    {
+                      "nombre": "París, Palacio de Justicia",
+                      "lat": 48.856,
+                      "lon": 2.345,
+                      "papel": "El Parlamento"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Qué puede la justicia entre esposos",
+                    "autor": {
+                      "id": "p60",
+                      "nombre": "Primer Presidente de Mesmes",
+                      "papel": "Primer presidente del Parlamento de París"
+                    },
+                    "parrafos": [
+                      "En Francia no hay divorcio: el matrimonio es un sacramento. Lo que existe es la separación de cuerpos y de bienes, que el juez pronuncia si la mujer prueba malos tratos graves. Mientras no se pronuncie, la mujer debe vivir con su marido, y el marido puede intimarla a volver.",
+                      "La princesa tendrá que probar lo que dice, con médicos y testigos, y el príncipe responderá con lo que sabe o cree saber de ella. Todo eso quedará en memorias impresas, que se venden en el Palacio a cinco sueldos.",
+                      "Los hijos siguen al padre. Si la separación se pronuncia, la madre puede obtener una pensión y el derecho de verlos, no su custodia."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Matrimonio",
+                        "v": "9 de julio de 1713, en Versalles",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Hijos vivos",
+                        "v": "el príncipe Luis Francisco (1717), el duque de Mercœur (1720) y el conde de Alais (1722)",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Edades",
+                        "v": "él, 26 años; ella, 28",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
+                }
+              },
+              {
+                "id": "tema-reg-1722-02-feria",
+                "tema": "Juego y cafés en la feria de Saint-Germain",
+                "detalle": "La feria abre el 3 de febrero hasta Pasión. Con ella vuelven las mesas de faraón y de biribí, los cafés abiertos toda la noche y las riñas.",
+                "conf": "probable",
+                "fecha": "Feb. 1722",
+                "fecha_iso": "1722-02-03",
+                "decision_corta": "Juego prohibido en la feria",
+                "decision_fecha_iso": "1722-02-20",
+                "mesa_facciones": true,
+                "expediente": {
+                  "codigo": "F7",
+                  "fecha_iso": "1722-02-08",
+                  "membrete": "París, Châtelet, febrero de 1722",
+                  "carta": {
+                    "destinatario": "A Su Alteza Real Monseñor el Regente",
+                    "parrafos": [
+                      "Monseñor: la feria de Saint-Germain se abrió el 3 de febrero, como cada año, y durará hasta el domingo de Pasión. Hay en ella teatros de marionetas, volatineros, vendedores de todo el reino y, este año como los anteriores, mesas de juego y cafés que no cierran.",
+                      "El juego es el problema. El faraón, el biribí y los dados están prohibidos por las ordenanzas, pero en la feria se juega a la vista de todos, y la gente que perdió su fortuna en papel hace dos años la pierde ahora en las mesas. Hay deudas, riñas de espada y robos; las bandas que trabajaban con Cartouche no han desaparecido con él. Y algunos grandes señores tienen sus propias bancas en sus palacios, que la policía no puede tocar.",
+                      "Los cafés son el otro problema. Se habla en ellos de todo, del cardenal, de los duques, del Sistema, y se leen en voz alta los libelos que corren. Cerrarlos temprano es fácil; impedir que se hable en ellos, no.",
+                      "El teniente general de policía pide instrucciones: renovar y aplicar la prohibición, tolerar lo que no se puede impedir o sacar provecho del juego dándolo en privilegio y destinando la renta al Hospital General."
+                    ],
+                    "firma": "Taschereau de Baudry, teniente general de policía",
+                    "conf": "licencia"
+                  },
+                  "bandos": [
+                    {
+                      "nombre": "La policía",
+                      "miembros": [
+                        {
+                          "nombre": "Gabriel Taschereau de Baudry",
+                          "papel": "Teniente general de policía de París"
+                        },
+                        {
+                          "nombre": "Louis Phélypeaux (La Vrillière)",
+                          "id": "p29"
+                        }
+                      ],
+                      "quiere": "Una ordenanza clara y los medios para aplicarla.",
+                      "teme": "Las riñas, los robos y los libelos.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, Châtelet, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: la ordenanza existe; lo que falta es que se cumpla. Pido que se renueve con todo su rigor para la feria: multas para los banqueros, cierre de los cafés a las diez de la noche y patrullas de la guardia.",
+                          "Si se tolera el juego en la feria, se tolerará en todo París. Cada noche hay heridos, y la mitad de los robos del barrio empiezan en una mesa de juego.",
+                          "No pido tocar las casas de los grandes. Pido que la calle sea del Rey."
+                        ],
+                        "firma": "Taschereau de Baudry",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Los que juegan",
+                      "miembros": [
+                        {
+                          "nombre": "Carlos de Borbón",
+                          "id": "p15",
+                          "papel": "Conde de Charolais"
+                        }
+                      ],
+                      "quiere": "Que se deje jugar en paz.",
+                      "teme": "Que la policía entre donde no debe.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: la feria ha tenido siempre su juego, y el Rey no ha perdido nada con ello.",
+                          "Prohibir lo que todo el mundo hace solo sirve para que los comisarios cobren por no ver. Mejor tolerarlo y vigilarlo.",
+                          "La corte se aburre en París. Que al menos se divierta."
+                        ],
+                        "firma": "Por los jugadores de la feria",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "El Hospital General",
+                      "miembros": [
+                        {
+                          "nombre": "Cardenal de Noailles (Arzobispo de París)",
+                          "id": "p73"
+                        }
+                      ],
+                      "quiere": "Que, si hay juego, pague a los pobres.",
+                      "teme": "Un invierno sin fondos.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 2,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, arzobispado, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el Hospital General tiene este invierno más pobres que nunca: los arruinados del Sistema se han sumado a los de siempre.",
+                          "No me corresponde aprobar el juego. Pero si se tolera, que pague. Ya la ópera y los espectáculos de la feria pagan su cuarto de los pobres; no veo por qué las mesas de faraón no habrían de hacerlo.",
+                          "Lo que se pierde en el juego, al menos, alimentaría a alguien."
+                        ],
+                        "firma": "El cardenal de Noailles, arzobispo de París",
+                        "conf": "licencia"
+                      }
+                    }
+                  ],
+                  "pregunta": "¿Qué se hace con el juego y los cafés de la feria?",
+                  "opciones": [
+                    {
+                      "id": "a",
+                      "opcion": "Renovar la prohibición",
+                      "resumen": "Ordenanza contra los juegos de azar y cierre temprano de los cafés.",
+                      "quien": "La policía",
+                      "historica": true,
+                      "consecuencias": [
+                        {
+                          "texto": "Se publica de nuevo la prohibición de los juegos de azar.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El juego se refugia en los palacios y en las trastiendas.",
+                          "conf": "probable"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Sostiene el orden en la calle con los medios que hay, sin enfrentarse a los grandes. No acaba con el juego, solo lo esconde.",
+                      "origen": "La pide la policía: es la ordenanza de siempre, renovada para la feria.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p29",
+                        "nombre": "Marqués de La Vrillière",
+                        "papel": "Secretario de Estado; lleva los asuntos de policía de París",
+                        "conf": "probable"
+                      },
+                      "desean": "Que la calle sea del Rey y que se acaben las riñas de la feria."
+                    },
+                    {
+                      "id": "b",
+                      "opcion": "Tolerar y vigilar",
+                      "resumen": "Dejar jugar, con comisarios atentos.",
+                      "quien": "Los que juegan",
+                      "consecuencias": [
+                        {
+                          "texto": "Más riñas y más robos.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los comisarios cobran por no ver.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Renuncia a la ley sin sacar nada a cambio y deja a la policía en manos de los sobornos.",
+                      "origen": "La piden los jugadores y algunos señores con banca propia.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": -2,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p15",
+                        "nombre": "Carlos de Borbón",
+                        "papel": "Conde de Charolais",
+                        "conf": "licencia"
+                      },
+                      "desean": "Jugar sin que nadie moleste."
+                    },
+                    {
+                      "id": "c",
+                      "opcion": "Dar el juego en privilegio",
+                      "conf": "licencia",
+                      "resumen": "Un solo privilegio de banca para la feria, con horario y guardia, y un tanto de lo jugado para el Hospital General.",
+                      "quien": "El Hospital General",
+                      "consecuencias": [
+                        {
+                          "texto": "El juego sale de las trastiendas a un solo lugar vigilado.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los devotos protestan: el Rey vive del vicio.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Convierte lo que no se puede impedir en algo vigilado y útil para los pobres, como ya se hace con el cuarto de los pobres sobre los espectáculos. El coste es el escándalo de los devotos.",
+                      "origen": "Los espectáculos de París ya pagan un derecho a los pobres. Un privilegio único concentra el juego donde la policía lo ve, en vez de dispersarlo por todo el barrio.",
+                      "requisitos": {
+                        "texto": "un Regente al que no le asuste el qué dirán.",
+                        "situacion": [],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "intriga": 4
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Salud pública",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p73",
+                        "nombre": "Cardenal de Noailles",
+                        "papel": "Arzobispo de París",
+                        "conf": "licencia"
+                      },
+                      "desean": "Que el juego, si existe, pague a los pobres."
+                    }
+                  ],
+                  "pieza": {
+                    "fuente": "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722: «La foire Saint-Germain; les jeux et les cafés»",
+                    "resumen": "Barbier anota el juego y los cafés de la feria.",
+                    "sesgo": "Abogado parisino, moralista y atento a la policía.",
+                    "conf": "probable",
+                    "verificar_literal": true
+                  },
+                  "decision": "La policía renueva la prohibición de los juegos de azar en la feria.",
+                  "consecuencias": [],
+                  "fuentes": [
+                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722",
+                    "Gabriel Taschereau de Baudry, teniente general de policía de París del 1 de julio de 1720 al 26 de abril de 1722",
+                    "Nicolas Delamare, Traité de la police, t. I (1705), sobre las ordenanzas contra el juego"
+                  ],
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "lugares": [
+                    {
+                      "nombre": "París, feria de Saint-Germain",
+                      "lat": 48.852,
+                      "lon": 2.335,
+                      "papel": "Feria, del 3 de febrero a Pasión",
+                      "principal": true
+                    },
+                    {
+                      "nombre": "París, Châtelet",
+                      "lat": 48.858,
+                      "lon": 2.347,
+                      "papel": "Teniente general de policía"
+                    }
+                  ],
+                  "informe": {
+                    "titulo": "Lo que se juega en la feria",
+                    "autor": {
+                      "id": "p29",
+                      "nombre": "Marqués de La Vrillière",
+                      "papel": "Secretario de Estado; despacha con la policía de París"
+                    },
+                    "parrafos": [
+                      "Las ordenanzas prohíben los juegos de azar desde hace más de un siglo, y se renuevan casi cada año. Las multas son altas, pero los banqueros las pagan con lo que ganan en una noche.",
+                      "En la feria hay unos cuantos cientos de tiendas y barracas. La guardia de París no tiene hombres para vigilarlas todas a la vez, y menos de noche.",
+                      "Los cafés se han multiplicado desde el Sistema. Son lugares tranquilos de día; de noche, son donde se leen los libelos. Cerrarlos a las diez no cuesta nada y quita a la policía la mitad de sus problemas."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Feria de Saint-Germain",
+                        "v": "del 3 de febrero al domingo de Pasión",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Juegos prohibidos",
+                        "v": "faraón, biribí, bacará, dados",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Teniente de policía",
+                        "v": "Taschereau de Baudry, desde julio de 1720",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  }
                 }
               }
             ],
             "agentes": [
               {
-                "asiento_id": "cr-dubois",
-                "papel": "Entra con precedencia de cardenal",
+                "asiento_id": "cr-rohan",
+                "papel": "Toma asiento el 8, primero tras los príncipes",
                 "conf": "confirmado"
               },
               {
-                "asiento_id": "cr-rohan",
-                "papel": "Entra con Dubois",
-                "conf": "probable"
+                "asiento_id": "cr-dubois",
+                "papel": "Entra el 22",
+                "conf": "confirmado"
               },
               {
                 "asiento_id": "cr-villars",
-                "papel": "Deja de asistir el 22",
+                "papel": "Deja de asistir",
                 "conf": "confirmado"
               },
               {
                 "asiento_id": "cr-noailles",
-                "papel": "Deja de asistir",
+                "papel": "Protesta el 22 y deja de asistir",
                 "conf": "probable"
               },
               {
                 "id": "p141",
                 "nombre": "Henri François d'Aguesseau",
-                "papel": "Desterrado a Fresnes",
+                "papel": "Pierde los sellos el 28; a Fresnes",
                 "conf": "confirmado"
+              },
+              {
+                "id": "p25",
+                "nombre": "Joseph Fleuriau d'Armenonville",
+                "papel": "Guardasellos desde el 28",
+                "conf": "confirmado"
+              },
+              {
+                "id": "p166",
+                "nombre": "Pedro I de Rusia",
+                "papel": "Ofrece a su hija para un príncipe francés",
+                "conf": "probable"
+              },
+              {
+                "id": "p17",
+                "nombre": "Luis Armando II de Borbón",
+                "papel": "Pleito con la princesa de Conti",
+                "conf": "probable"
               }
             ]
           },
@@ -16856,18 +19610,18 @@
               "resumen": "Cardenal desde julio de 1721 y secretario de Exteriores; reclama entrar en el consejo con la precedencia de la púrpura sobre duques y mariscales."
             },
             {
-              "desde": "1722-02-01",
+              "desde": "1722-02-22",
               "estado": "ejercicio",
               "titular": {
                 "id": "p07",
                 "nombre": "Guillaume Dubois"
               },
               "capsula": {
-                "texto": "Entra con precedencia",
+                "texto": "Entra el 22 feb.",
                 "tono": "verde"
               },
               "conf": "confirmado",
-              "resumen": "Entra en el consejo con la precedencia de cardenal; duques y mariscales se niegan a sentarse detrás de él."
+              "resumen": "Entra en el consejo el 22 de febrero de 1722 con la precedencia de cardenal, detrás de Rohan; duques y mariscales se niegan a sentarse detrás de él."
             },
             {
               "desde": "1722-08-22",
@@ -16901,18 +19655,18 @@
               "resumen": "Cardenal y Gran Limosnero; cabeza de los obispos que aceptan la bula Unigenitus."
             },
             {
-              "desde": "1722-02-01",
+              "desde": "1722-02-08",
               "estado": "ejercicio",
               "titular": {
                 "id": "p32",
                 "nombre": "Armand Gaston de Rohan"
               },
               "capsula": {
-                "texto": "Entra con Dubois",
+                "texto": "Entra el 8 feb.",
                 "tono": "verde"
               },
-              "conf": "probable",
-              "resumen": "Cardenal y Gran Limosnero de Francia; su entrada junto a Dubois en febrero de 1722 da a los cardenales la precedencia y provoca la retirada de varios consejeros."
+              "conf": "confirmado",
+              "resumen": "Cardenal y Gran Limosnero de Francia. El 8 de febrero de 1722 el Regente lo sienta el primero después de los príncipes de la sangre; abre la puerta a Dubois."
             }
           ],
           "cr-saintsimon": [
@@ -17250,7 +20004,7 @@
             }
           ]
         },
-        "nota_meses": "Agenda de septiembre de 1715 a febrero de 1723 (construcción del juego a partir de hechos fechados). Los meses con documentado:false no tienen asuntos del consejo fechados: se dejan vacíos, sin rellenar. Las sesiones no están documentadas una a una; un tema en un mes indica que el asunto estaba en juego, no que se votara ese día. Los papeles y vínculos generales (roles, vinculos) describen 1722 y solo se pintan desde roles_desde. Ocupación: fuera=true atenúa la silla (aún sin asiento o lejos del consejo). Pendiente de verificar: entrada de Saint-Aignan y Tallard, si Huxelles y Villars se sentaban ya en 1715 además de presidir sus consejos, regreso de Saint-Simon de Madrid, presencia de Toulouse.",
+        "nota_meses": "Agenda de septiembre de 1715 a febrero de 1723 (construcción del juego a partir de hechos fechados). Los meses con documentado:false no tienen asuntos del consejo fechados: se dejan vacíos, sin rellenar. Las sesiones no están documentadas una a una; un tema en un mes indica que el asunto estaba en juego, no que se votara ese día. Los papeles y vínculos generales (roles, vinculos) describen 1722 y solo se pintan desde roles_desde. Ocupación: fuera=true atenúa la silla (aún sin asiento o lejos del consejo). Pendiente de verificar: entrada de Saint-Aignan y Tallard, si Huxelles y Villars se sentaban ya en 1715 además de presidir sus consejos, regreso de Saint-Simon de Madrid, presencia de Toulouse. Febrero de 1722 (2026-12-17): Rohan entra el 8 y Dubois el 22 (Leclercq, t. III, cap. LV, con cartas de Dubois a Tencin del 10 y el 24); antes se fechaba la entrada de ambos el 1.",
         "precedencia": [
           {
             "desde": "1715-09-02",
@@ -17270,7 +20024,7 @@
             ]
           },
           {
-            "desde": "1722-02-01",
+            "desde": "1722-02-08",
             "orden": [
               "cr-orleans",
               "cr-conde",
