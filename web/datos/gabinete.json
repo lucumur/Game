@@ -14049,7 +14049,7 @@
                       "Monseñor: el acomodo de 1720, por el que el cardenal de Noailles aceptó la bula Unigenitus con sus explicaciones, no ha traído la paz. Los obispos de Senez y de Montpellier, Soanen y Colbert, siguen apelando contra la bula a un concilio general, con buena parte del clero parisino y de los curas de varias diócesis.",
                       "Roma, con el nuevo papa, pide firmeza y recuerda que el capelo del cardenal Dubois se dio contando con ella. Los constitucionarios, el cardenal de Bissy y el cardenal de Rohan, piden sanciones contra los apelantes y la depuración de los seminarios.",
                       "El Parlamento, galicano, defiende a los apelantes contra lo que llama las pretensiones ultramontanas, y cualquier medida contra ellos acabará en la Gran Cámara. El cardenal de Noailles quiere ante todo la paz en su diócesis, que es la del Rey.",
-                      "Vuestra Alteza puede mantener el acomodo y el silencio que impuso, perseguir a los apelantes como pide Roma o dejar que la querella siga sola. Cada camino irrita a una parte de la Iglesia y del reino."
+                      "Vuestra Alteza puede mantener el acomodo y el silencio que impuso, perseguir a los apelantes como pide Roma o dejar de exigir la bula, como piden ellos. Cada camino irrita a una parte de la Iglesia y del reino."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -14067,7 +14067,7 @@
                           "id": "p77"
                         }
                       ],
-                      "quiere": "Rechazar la bula.",
+                      "quiere": "Que el Rey deje de exigir la bula y respete la apelación al concilio.",
                       "teme": "La persecución.",
                       "conf": "probable",
                       "apoya": "c",
@@ -14077,9 +14077,12 @@
                         "membrete": "Senez y Montpellier, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: no podemos aceptar una bula que condena verdades que la Iglesia ha enseñado siempre. Hemos apelado a un concilio general y mantenemos nuestra apelación.",
-                          "El acomodo de 1720 no ha traído la paz; ha traído el silencio impuesto a quienes no están de acuerdo. Pedimos que el Rey deje de exigir la bula y que se deje a los obispos enseñar según su conciencia.",
-                          "Rezamos por el Rey y por Vuestra Alteza, y no tememos sufrir por la verdad."
+                          "Monseñor: antes de que Vuestra Alteza decida, permita a dos obispos que no piden nada para sí explicar por qué no se someten. El 5 de marzo de 1717, en la Sorbona, los obispos de Senez, Montpellier, Mirepoix y Boulogne apelamos de la bula Unigenitus al futuro concilio general. No lo hicimos por rebeldía, sino por la vía que la Iglesia galicana ha seguido siempre: el clero de Francia declaró en 1682 que el juicio del Papa en materia de fe no es irreformable sin el consentimiento de la Iglesia.",
+                          "La bula condena en bloque ciento una proposiciones del padre Quesnel con una lista de censuras, «falsas, capciosas, malsonantes, temerarias, heréticas», sin decir cuál merece cuál. Así quedan condenadas con las demás verdades que enseñan san Agustín y santo Tomás: que la gracia de Jesucristo es necesaria para todo bien y que obra con eficacia; que la lectura de la Sagrada Escritura es para todos, y no solo para los doctos; que el amor de Dios, y no el miedo, es el alma de la vida cristiana.",
+                          "Hay una que toca a la corona: que el temor de una excomunión injusta no debe impedirnos cumplir con nuestro deber. Si esa proposición es falsa, mañana bastará una excomunión de Roma, justa o no, para desligar a los súbditos de la obediencia a su Rey. Lo que defendemos con nuestra apelación son las libertades de la Iglesia galicana y la independencia de la corona, como lo ha entendido el Parlamento.",
+                          "Se nos dice que el acomodo de 1720 ha traído la paz. Ha traído el silencio, y solo a una parte. Los constitucionarios predican, escriben y censuran; a los nuestros se les quitan las facultades de confesar, se les envían órdenes de destierro y se cierran los seminarios a los jóvenes que no firman. A eso no se le puede llamar paz, porque en las parroquias ya se nota el miedo.",
+                          "Pedimos cuatro cosas: que el Rey no exija la firma de la bula a sacerdotes ni a profesores; que se levanten las órdenes dictadas contra los curas apelantes; que nuestra apelación siga su curso hasta que la Iglesia reunida juzgue; y que los obispos puedan enseñar en sus diócesis la doctrina de san Agustín sin ser tratados de herejes. Hemos escrito con otros obispos al nuevo Pontífice para pedirle que explique la bula, y esperamos su respuesta.",
+                          "Sabemos que Roma se irritará y que Vuestra Alteza tiene razones de Estado para complacerla. Pero una paz comprada con la conciencia de los sacerdotes no dura. Uno de nosotros tiene setenta y cinco años y no espera ya nada de este mundo: rezamos por el Rey y por Vuestra Alteza, y no tememos sufrir por la verdad."
                         ],
                         "firma": "Jean Soanen, obispo de Senez · Charles-Joachim Colbert, obispo de Montpellier",
                         "conf": "licencia"
@@ -14234,18 +14237,22 @@
                     },
                     {
                       "id": "c",
-                      "opcion": "Abandonar la bula",
-                      "resumen": "Se deja libertad de conciencia.",
+                      "opcion": "Dejar de exigir la bula",
+                      "resumen": "El Rey deja de imponer la firma y respeta la apelación al concilio.",
                       "quien": "Los apelantes",
                       "consecuencias": [
                         {
-                          "texto": "Ruptura con Roma.",
+                          "texto": "Roma protesta y amenaza con censuras.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El Parlamento y el clero apelante lo celebran.",
                           "conf": "licencia"
                         }
                       ],
-                      "calificacion": "F",
-                      "calificacion_nota": "Ruptura con Roma cuando Dubois acaba de recibir de ella el capelo.",
-                      "origen": "Es lo que piden los obispos apelantes, Soanen y Colbert.",
+                      "calificacion": "B",
+                      "calificacion_nota": "Con lo que se sabe en 1722 es una salida decente: tiene a su favor la tradición galicana de 1682, el Parlamento, la Sorbona apelante y buena parte del clero de París. Su precio es la ira de Roma cuando Dubois acaba de recibir de ella el capelo.",
+                      "origen": "Es lo que piden los obispos apelantes, Soanen y Colbert, con el apoyo tácito del Parlamento.",
                       "requisitos": {
                         "texto": "ninguno.",
                         "situacion": [],
@@ -14257,12 +14264,12 @@
                           "efectos": [
                             {
                               "contador": "Francia–Roma",
-                              "delta": -3,
+                              "delta": -2,
                               "eje": "lealtad"
                             },
                             {
                               "contador": "Parlamento",
-                              "delta": 1,
+                              "delta": 2,
                               "eje": "lealtad"
                             }
                           ]
@@ -14272,8 +14279,13 @@
                           "efectos": [
                             {
                               "contador": "Francia–Roma",
-                              "delta": -3,
+                              "delta": -2,
                               "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": 1,
+                              "eje": "orden"
                             }
                           ]
                         }
