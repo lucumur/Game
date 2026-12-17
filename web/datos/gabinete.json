@@ -14961,6 +14961,21 @@
                               "contador": "Consejo",
                               "delta": 1,
                               "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Dubois",
+                              "eje": "popularidad",
+                              "delta": -1,
+                              "persona_id": "p07"
+                            }
+                          ],
+                          "efectos_ocultos": [
+                            {
+                              "persona_id": "p03",
+                              "nombre": "Felipe II de Orleans",
+                              "rasgo": "favoritista",
+                              "delta": 1,
+                              "nota": "Deriva de rasgo (REGLAS §0: invisible para el jugador). «Favoritista» aún no figura en atributos.json."
                             }
                           ]
                         },
