@@ -14903,6 +14903,82 @@
                         "conf": "probable"
                       },
                       "desean": "No ceder el paso a los cardenales y ganar tiempo."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Hacer pares de Francia a los cardenales",
+                      "conf": "licencia",
+                      "resumen": "El Regente erige un ducado-par para cada cardenal del consejo: entran como pares, iguales a los demás, y se sientan por antigüedad del título.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Los cardenales entran en el consejo con un rango que los duques reconocen.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Dubois y Rohan reciben el título como una rebaja: la púrpura pretende ir por delante de los pares.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Mete a los cardenales en la regla de los pares en vez de romperla, y hay precedente en el arzobispo de París, duque de Saint-Cloud. Pero pide al Parlamento registrar las cartas de un ducado para Dubois, y los cardenales la leen como una rebaja.",
+                      "origen": "Hay precedente: el arzobispado de París es ducado-par desde 1674 y su titular, el cardenal de Noailles, se sienta entre los pares. Si los cardenales son pares, la disputa se resuelve con la regla de siempre, la antigüedad del título.",
+                      "requisitos": {
+                        "texto": "un Regente dispuesto a crear ducados-pares y un Parlamento que registre las cartas.",
+                        "situacion": [
+                          "Parlamento lealtad ≥ 0"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "relaciones_publicas": 5
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Nobleza",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": 1,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p03",
+                        "nombre": "Felipe II de Orleans",
+                        "papel": "Regente",
+                        "conf": "licencia"
+                      },
+                      "desean": "Cardenales en el consejo sin tocar la regla de los pares: todos iguales, cada uno en el puesto de su título."
                     }
                   ],
                   "pieza": {
