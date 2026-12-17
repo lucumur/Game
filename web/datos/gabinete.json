@@ -14922,6 +14922,10 @@
                         {
                           "texto": "Llegando en plena querella, la corte lo lee como un jaque a Dubois: lo agradece en público y lo cobra en privado.",
                           "conf": "licencia"
+                        },
+                        {
+                          "texto": "La corte murmura: otro título más para Dubois, sin mérito que lo explique.",
+                          "conf": "licencia"
                         }
                       ],
                       "calificacion": "A",
@@ -14945,7 +14949,7 @@
                           "efectos": [
                             {
                               "contador": "Nobleza",
-                              "delta": -1,
+                              "delta": -2,
                               "eje": "lealtad"
                             },
                             {
