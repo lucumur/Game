@@ -2052,7 +2052,14 @@
                       ]
                     }
                   },
-                  "origen": "Lo pactado en 1721: el tratado de Madrid y la doble boda que el Regente y Dubois negociaron para cerrar la guerra de 1719."
+                  "origen": "Lo pactado en 1721: el tratado de Madrid y la doble boda que el Regente y Dubois negociaron para cerrar la guerra de 1719.",
+                  "apoyador": {
+                    "id": "p03",
+                    "nombre": "Felipe II de Orleans",
+                    "papel": "Regente",
+                    "conf": "establecido"
+                  },
+                  "desean": "Ver a su hija reina de España, cerrar la enemistad con Felipe V y que Madrid deje de conspirar contra la Regencia."
                 },
                 {
                   "id": "b",
@@ -2120,7 +2127,14 @@
                       ]
                     }
                   },
-                  "origen": "La sugieren los prudentes, inquietos por el viaje de una niña de tres años en pleno invierno."
+                  "origen": "La sugieren los prudentes, inquietos por el viaje de una niña de tres años en pleno invierno.",
+                  "apoyador": {
+                    "id": "p11",
+                    "nombre": "Madame de Ventadour",
+                    "papel": "Aya de los hijos de Francia",
+                    "conf": "licencia"
+                  },
+                  "desean": "Que la niña no cruce los Pirineos en pleno invierno y ganar unos meses para preparar su casa."
                 },
                 {
                   "id": "c",
@@ -2182,7 +2196,14 @@
                       ]
                     }
                   },
-                  "origen": "La vieja corte la susurra: casar a la hija del Regente y no atar al Rey a una niña que tardará diez años en darle herederos."
+                  "origen": "La vieja corte la susurra: casar a la hija del Regente y no atar al Rey a una niña que tardará diez años en darle herederos.",
+                  "apoyador": {
+                    "id": "p09",
+                    "nombre": "Mariscal de Villeroy",
+                    "papel": "Gobernador del Rey",
+                    "conf": "probable"
+                  },
+                  "desean": "Un Rey libre para casarse pronto y un heredero que asegure la línea de Luis XIV."
                 },
                 {
                   "id": "d",
@@ -2254,7 +2275,14 @@
                       ]
                     }
                   },
-                  "origen": "Nadie la propone en voz alta, pero está en el aire: un Rey de doce años prometido a una niña de tres inquieta a quien piensa en la sucesión."
+                  "origen": "Nadie la propone en voz alta, pero está en el aire: un Rey de doce años prometido a una niña de tres inquieta a quien piensa en la sucesión.",
+                  "apoyador": {
+                    "id": "p12",
+                    "nombre": "Duque de Borbón",
+                    "papel": "Jefe del Consejo de Regencia",
+                    "conf": "licencia"
+                  },
+                  "desean": "Un heredero en pocos años y que la casa de Orleans deje de ser la primera en la sucesión."
                 },
                 {
                   "id": "e",
@@ -2331,7 +2359,14 @@
                       ]
                     }
                   },
-                  "origen": "un compromiso que se ratifica más tarde da a Francia una salida legal sin ofender a Madrid. Requiere a alguien versado en derecho canónico."
+                  "origen": "un compromiso que se ratifica más tarde da a Francia una salida legal sin ofender a Madrid. Requiere a alguien versado en derecho canónico.",
+                  "apoyador": {
+                    "id": "p32",
+                    "nombre": "Cardenal de Rohan",
+                    "papel": "Gran Limosnero",
+                    "conf": "licencia"
+                  },
+                  "desean": "Dar a Madrid lo que pide sin atar al Rey para siempre: una promesa que se ratifique cuando la Infanta tenga edad."
                 },
                 {
                   "id": "f",
@@ -2426,7 +2461,14 @@
                       ]
                     }
                   },
-                  "origen": "convierte la futura ruptura en un trato con precio y evita que Madrid se eche en brazos del Emperador."
+                  "origen": "convierte la futura ruptura en un trato con precio y evita que Madrid se eche en brazos del Emperador.",
+                  "apoyador": {
+                    "id": "p07",
+                    "nombre": "Guillaume Dubois",
+                    "papel": "Cardenal y Ministro de Estado",
+                    "conf": "licencia"
+                  },
+                  "desean": "Que una ruptura futura tenga precio pactado en Italia y que Madrid no busque al Emperador."
                 }
               ],
               "pieza": {
@@ -12612,7 +12654,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p11",
+                        "nombre": "Madame de Ventadour",
+                        "papel": "Aya de los hijos de Francia",
+                        "conf": "establecido"
+                      },
+                      "desean": "Mandar la casa de la futura reina y educarla como francesa desde el primer día."
                     },
                     {
                       "id": "b",
@@ -12661,7 +12710,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p40",
+                        "nombre": "Felipe V",
+                        "papel": "Rey de España",
+                        "conf": "probable"
+                      },
+                      "desean": "Damas españolas junto a su hija y voz de Madrid en su educación."
                     },
                     {
                       "id": "c",
@@ -12710,7 +12766,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p40",
+                        "nombre": "Felipe V",
+                        "papel": "Rey de España",
+                        "conf": "probable"
+                      },
+                      "desean": "Que la Infanta no olvide España y crezca rodeada de los suyos."
                     },
                     {
                       "id": "d",
@@ -12774,7 +12837,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p22",
+                        "nombre": "Duque de Saint-Simon",
+                        "papel": "Embajador extraordinario en Madrid",
+                        "conf": "licencia"
+                      },
+                      "desean": "Contentar a Felipe V con una persona de su confianza sin ceder la casa."
                     }
                   ],
                   "pieza": {
@@ -13040,7 +13110,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p27",
+                        "nombre": "Claude Le Blanc",
+                        "papel": "Secretario de Estado de la Guerra",
+                        "conf": "establecido"
+                      },
+                      "desean": "Que la peste no llegue a París ni a Lyon y que las tropas sigan en las líneas hasta el verano."
                     },
                     {
                       "id": "b",
@@ -13088,7 +13165,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p101",
+                        "nombre": "Samuel Bernard",
+                        "papel": "Banquero de la Corona",
+                        "conf": "probable"
+                      },
+                      "desean": "Reabrir los puertos y el comercio de Levante cuanto antes."
                     },
                     {
                       "id": "c",
@@ -13143,7 +13227,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p35",
+                        "nombre": "Claude Dodart",
+                        "papel": "Primer médico del Rey",
+                        "conf": "licencia"
+                      },
+                      "desean": "Más tropas en las líneas y cuarentenas más largas, aunque cueste el comercio de un año."
                     }
                   ],
                   "pieza": {
@@ -13488,7 +13579,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p99",
+                        "nombre": "Joseph Pâris-Duverney",
+                        "papel": "Director del visa",
+                        "conf": "establecido"
+                      },
+                      "desean": "Reducir la deuda del papel según la fortuna de cada tenedor y salvar el crédito del Rey."
                     },
                     {
                       "id": "b",
@@ -13533,7 +13631,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p12",
+                        "nombre": "Duque de Borbón",
+                        "papel": "Gran accionista",
+                        "conf": "probable"
+                      },
+                      "desean": "Conservar íntegras las ganancias del Sistema."
                     },
                     {
                       "id": "c",
@@ -13584,7 +13689,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p22",
+                        "nombre": "Duque de Saint-Simon",
+                        "papel": "Par y consejero de Regencia",
+                        "conf": "probable"
+                      },
+                      "desean": "Cortar por lo sano, como en las bancarrotas del viejo Rey, y no prolongar el papel."
                     },
                     {
                       "id": "d",
@@ -13646,7 +13758,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p24",
+                        "nombre": "Duque de Noailles",
+                        "papel": "Ex presidente del Consejo de Finanzas",
+                        "conf": "licencia"
+                      },
+                      "desean": "Que paguen ya los que se enriquecieron con el papel, príncipes incluidos."
                     }
                   ],
                   "pieza": {
@@ -13879,7 +13998,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p163",
+                        "nombre": "Bienville",
+                        "papel": "Comandante general de la Luisiana",
+                        "conf": "establecido"
+                      },
+                      "desean": "La capital en el río, donde pasa todo el comercio del Misisipi."
                     },
                     {
                       "id": "b",
@@ -13914,7 +14040,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p164",
+                        "nombre": "Le Blond de La Tour",
+                        "papel": "Ingeniero jefe de la Luisiana",
+                        "conf": "probable"
+                      },
+                      "desean": "Seguir en la costa, a salvo de las crecidas, con tierras y abastecimiento seguros."
                     },
                     {
                       "id": "c",
@@ -13959,7 +14092,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p24",
+                        "nombre": "Duque de Noailles",
+                        "papel": "Ex presidente del Consejo de Finanzas",
+                        "conf": "licencia"
+                      },
+                      "desean": "Dejar de gastar en una colonia que solo ha dado pérdidas y olvidar el Misisipi de Law."
                     }
                   ],
                   "pieza": {
@@ -14190,7 +14330,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p03",
+                        "nombre": "Felipe II de Orleans",
+                        "papel": "Regente",
+                        "conf": "establecido"
+                      },
+                      "desean": "La paz religiosa del acomodo de 1720: que nadie hable y nadie sea perseguido."
                     },
                     {
                       "id": "b",
@@ -14239,7 +14386,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p75",
+                        "nombre": "Cardenal de Bissy",
+                        "papel": "Obispo de Meaux",
+                        "conf": "probable"
+                      },
+                      "desean": "Imponer la bula a todo el clero y castigar a los apelantes."
                     },
                     {
                       "id": "c",
@@ -14295,7 +14449,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p76",
+                        "nombre": "Obispo Soanen",
+                        "papel": "Obispo de Senez",
+                        "conf": "probable"
+                      },
+                      "desean": "Que el Rey deje de exigir la bula y respete la apelación al concilio."
                     },
                     {
                       "id": "d",
@@ -14354,7 +14515,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y Ministro de Estado",
+                        "conf": "licencia"
+                      },
+                      "desean": "Cerrar la querella desde Roma: una explicación de la bula que los apelantes puedan firmar."
                     }
                   ],
                   "pieza": {
@@ -14607,7 +14775,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y Ministro de Estado",
+                        "conf": "establecido"
+                      },
+                      "desean": "El asiento en el consejo y la precedencia sobre duques y mariscales."
                     },
                     {
                       "id": "b",
@@ -14654,7 +14829,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p161",
+                        "nombre": "Marqués de Torcy",
+                        "papel": "Ministro de Estado",
+                        "conf": "licencia"
+                      },
+                      "desean": "Un consejo útil con Dubois dentro y sin tocar la precedencia de los pares."
                     },
                     {
                       "id": "c",
@@ -14696,7 +14878,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p22",
+                        "nombre": "Duque de Saint-Simon",
+                        "papel": "Par y consejero de Regencia",
+                        "conf": "probable"
+                      },
+                      "desean": "No ceder el paso a los cardenales y ganar tiempo."
                     }
                   ],
                   "pieza": {
@@ -14920,7 +15109,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y Ministro de Estado",
+                        "conf": "establecido"
+                      },
+                      "desean": "Ganar tiempo sin romper con nadie y abrir el congreso con el acuerdo ya hecho."
                     },
                     {
                       "id": "b",
@@ -14967,7 +15163,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p40",
+                        "nombre": "Felipe V",
+                        "papel": "Rey de España",
+                        "conf": "probable"
+                      },
+                      "desean": "Gibraltar e Italia, y hablar de ello cuanto antes."
                     },
                     {
                       "id": "c",
@@ -15014,7 +15217,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p159",
+                        "nombre": "Mariscal d'Huxelles",
+                        "papel": "Mariscal de Francia",
+                        "conf": "licencia"
+                      },
+                      "desean": "Dejar de esperar un congreso que no llega."
                     },
                     {
                       "id": "d",
@@ -15075,7 +15285,14 @@
                             }
                           ]
                         }
-                      }
+                      },
+                      "apoyador": {
+                        "id": "p161",
+                        "nombre": "Marqués de Torcy",
+                        "papel": "Ministro de Estado",
+                        "conf": "licencia"
+                      },
+                      "desean": "Que Madrid y Viena no se entiendan sin Francia sobre Italia."
                     }
                   ],
                   "pieza": {
