@@ -13747,6 +13747,11 @@
                       "nombre": "La Compañía",
                       "miembros": [
                         {
+                          "id": "p12",
+                          "nombre": "Luis Enrique de Borbón",
+                          "papel": "Jefe del Consejo; gran accionista de la Compañía"
+                        },
+                        {
                           "id": "p165",
                           "nombre": "Antoine-Denis Raudot",
                           "papel": "Director de la Compañía, a cargo de la Luisiana"
@@ -13756,7 +13761,7 @@
                       "teme": "Perder más dinero.",
                       "conf": "probable",
                       "apoya": "a",
-                      "fuerza": 3,
+                      "fuerza": 5,
                       "carta": {
                         "membrete": "París, Compañía de las Indias, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
@@ -13768,7 +13773,7 @@
                         "firma": "Raudot, por los directores de la Compañía de las Indias",
                         "conf": "licencia"
                       },
-                      "nota": "Raudot lleva desde 1717 los asuntos de la Luisiana en la dirección de la Compañía, hoy bajo la administración de los comisarios del Rey."
+                      "nota": "Monsieur le Duc salió del Sistema con una fortuna en acciones y quiere que la Compañía vuelva a rendir. Raudot lleva desde 1717 los asuntos de la Luisiana en la dirección, hoy bajo la administración de los comisarios del Rey."
                     },
                     {
                       "nombre": "Bienville",
@@ -14001,7 +14006,7 @@
                     },
                     "parrafos": [
                       "La Compañía de Occidente se comprometió en 1717 a llevar a la Luisiana seis mil colonos blancos y tres mil esclavos en veinticinco años. Han partido muchos barcos, pero buena parte de la gente murió en la playa de Biloxi esperando tierras y víveres.",
-                      "Nueva Orleans, fundada en 1718, está en el único punto donde el río se puede vigilar y donde los barcos de mar llegan cerca del Misisipi. Los ingenieros Le Blond de La Tour y Pauger ya han trazado una cuadrícula de calles. Biloxi tiene mejor fondeadero para los navíos grandes, pero es arena y fiebre; Mobile queda lejos del río.",
+                      "Nueva Orleans, fundada en 1718, está en el único punto donde el río se puede vigilar y donde los barcos de mar llegan cerca del Misisipi. El ingeniero Pauger ya ha trazado una cuadrícula de calles. Biloxi tiene mejor fondeadero para los navíos grandes, pero es arena y fiebre; Mobile queda lejos del río.",
                       "La alternativa de abandonar la colonia ahorra dinero, pero entrega el valle a ingleses y españoles. Para la Compañía, que ahora sobrevive gracias al tabaco y al comercio de Indias, la Luisiana solo tiene sentido si produce tabaco, añil y pieles a partir del río."
                     ],
                     "cifras": [
