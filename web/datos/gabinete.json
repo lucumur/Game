@@ -12902,6 +12902,33 @@
                       }
                     },
                     {
+                      "nombre": "El gobernador de Provenza",
+                      "miembros": [
+                        {
+                          "nombre": "Mariscal de Villars",
+                          "id": "p23",
+                          "papel": "Gobernador de Provenza"
+                        }
+                      ],
+                      "quiere": "Reabrir su provincia sin que vuelva el mal.",
+                      "teme": "Cargar con la ruina de Provenza.",
+                      "nota": "Villars es gobernador de Provenza desde 1712; en la provincia manda en su nombre el comandante Langeron.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: Provenza es mi gobierno y me duele como propia. Recibo cada semana los estados de Langeron y de las comunidades: el mal ha cedido en Marsella, pero no en todas partes.",
+                          "Pido que el cordón se mantenga hasta el verano y que después se abra por etapas, empezando por las comarcas limpias desde hace más tiempo. Abrir de golpe sería arriesgar en un mes lo que ha costado año y medio de sacrificios.",
+                          "Pido también que, mientras dure, se socorra a la provincia con trigo y con una rebaja de la talla. Los pueblos han guardado las líneas con disciplina; no es justo que además paguen como si nada hubiera pasado."
+                        ],
+                        "firma": "El mariscal duque de Villars, gobernador de Provenza",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
                       "nombre": "Provenza",
                       "miembros": [
                         {
