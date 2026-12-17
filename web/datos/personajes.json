@@ -17602,5 +17602,172 @@
       "nota": "Orden del Espíritu Santo: preboste y maestro de ceremonias (gran oficial) desde el 25/03/1721; forma exacta de su insignia sin verificar. Familia: hijo Félix-Claude Le Peletier de La Houssaye de Signy (intendente de finanzas); padres sin verificar. Escudo sin verificar: no confundir con los Le Peletier de Rosanbo / des Forts."
     },
     "prompt": "Félix Le Peletier de La Houssaye, former Controller General of Finances of France, 59-year-old French magistrate, June 1722, Paris. Lean, tired, intelligent face, clean shaven, natural complexion. Full-bottomed powdered Regency wig falling below the shoulders, parted in the middle. Black silk magistrate's coat and waistcoat, white lace jabot and cuffs; wide light-blue moiré sash of the Order of the Holy Spirit from the right shoulder to the left hip, embroidered silver Holy Spirit star on the left breast. Seated in a Paris study, ledgers and papers on a desk covered with green cloth, soft daylight from a tall window. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, heavy rouge, armor, military uniform, beard, mustache, text, watermark, frame"
+  },
+  {
+    "id": "p163",
+    "escritorio_id": "jean-baptiste-le-moyne-bienville",
+    "orden": 163,
+    "nombre": "Jean-Baptiste Le Moyne de Bienville",
+    "nombre_nac": "Jean-Baptiste Le Moyne",
+    "sexo": "M",
+    "anio": 1680,
+    "edad": "42",
+    "nacimiento": "23/02/1680, Ville-Marie (Montreal), Nueva Francia",
+    "muerte": "07/03/1767",
+    "casa": "Le Moyne",
+    "casa_id": "le-moyne",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "titulo_nob": "Señor de Bienville",
+    "cargo": "Comandante general de la Luisiana; fundador de Nueva Orleans",
+    "puesto": "Commandant général de la Louisiane (1718–)",
+    "faccion": "Compañía de las Indias",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "epee"
+    ],
+    "simbolos": [
+      "noble-espada",
+      "militar",
+      "gobernador",
+      "orden-san-luis",
+      "provinciano"
+    ],
+    "hitos": "Duodécimo de los catorce hijos de Charles Le Moyne y Catherine Primot; hermano menor de Pierre Le Moyne d'Iberville, con quien llega al golfo de México en 1699. Gobierna la Luisiana de 1701 a 1713 y de nuevo desde 1717–1718; funda Nueva Orleans en la primavera de 1718 [confirmado].",
+    "apodos": [
+      "Monsieur de Bienville"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "c. 1700–1722",
+        "texto": "Monsieur de Bienville",
+        "nota": "Nombre de tierra, como los de sus hermanos (Iberville, Sérigny, Châteauguay).",
+        "conf": "probable",
+        "estado": "vigente"
+      },
+      {
+        "fecha": "1718–1722",
+        "texto": "Monsieur le Commandant général",
+        "nota": "Mando de la colonia por la Compañía.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "cualidades": {
+      "belleza": 3,
+      "constitucion": 5,
+      "estatura": "media",
+      "intelecto": 4,
+      "memoria": 4
+    },
+    "rasgos": {
+      "soc": 3,
+      "com": 4,
+      "amb": 4,
+      "dis": 3,
+      "cre": 2,
+      "pie": 3,
+      "ani": 4,
+      "cur": 4,
+      "cst": 5,
+      "obe": 3
+    },
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 3,
+      "intriga": 5,
+      "diplomacia": 7,
+      "armas": 6,
+      "devocion": 3
+    },
+    "idiomas": [
+      {
+        "doc": false,
+        "n": "Lenguas indígenas del Misisipi (mobiliano)",
+        "v": 4
+      }
+    ],
+    "perfil_fuentes": {
+      "fuentes": [
+        "Wikipedia (en), «Jean-Baptiste Le Moyne de Bienville», como punto de partida",
+        "Dictionary of Canadian Biography, voz Le Moyne de Bienville (por cotejar)"
+      ],
+      "valores": {
+        "constitucion": {
+          "conf": "probable",
+          "nota": "Veinte años de clima del golfo y vive hasta 1767"
+        },
+        "cst": {
+          "conf": "probable",
+          "nota": "Insiste en Nueva Orleans desde 1718 contra la Compañía y los colonos"
+        },
+        "diplomacia": {
+          "conf": "probable",
+          "nota": "Alianzas con choctaws y otras naciones; habla lenguas indígenas"
+        },
+        "armas": {
+          "conf": "probable",
+          "nota": "Oficial de marina; campañas contra los chickasaws y Pensacola (1719)"
+        },
+        "intriga": {
+          "conf": "dudoso",
+          "nota": "Pleitos constantes con comisarios y gobernadores rivales (Cadillac)"
+        },
+        "belleza": {
+          "conf": "dudoso"
+        },
+        "memoria": {
+          "conf": "dudoso"
+        },
+        "estatura": {
+          "conf": "dudoso"
+        },
+        "intelecto": {
+          "conf": "dudoso"
+        },
+        "soc": {
+          "conf": "dudoso"
+        },
+        "com": {
+          "conf": "dudoso"
+        },
+        "amb": {
+          "conf": "dudoso"
+        },
+        "dis": {
+          "conf": "dudoso"
+        },
+        "cre": {
+          "conf": "dudoso"
+        },
+        "pie": {
+          "conf": "dudoso"
+        },
+        "ani": {
+          "conf": "dudoso"
+        },
+        "cur": {
+          "conf": "dudoso"
+        },
+        "obe": {
+          "conf": "dudoso"
+        },
+        "galanteria": {
+          "conf": "dudoso"
+        },
+        "erudicion": {
+          "conf": "dudoso"
+        },
+        "devocion": {
+          "conf": "dudoso"
+        }
+      },
+      "nota": "Orden de San Luis: consta como caballero, fecha sin verificar. Nunca se casó (por verificar). Familia Le Moyne ennoblecida en 1668 (padre); escudo sin verificar."
+    },
+    "prompt": "Jean-Baptiste Le Moyne de Bienville, 42-year-old French-Canadian naval officer, commandant general of French Louisiana, 1722. Weathered, sun-tanned, lean face, sharp dark eyes, clean shaven. Short practical campaign wig, lightly powdered, tied back. Dark blue French naval officer's coat with red cuffs and gilt buttons, buff waistcoat, plain white cravat, sword at the hip; small gilt cross of the Order of Saint Louis on a red ribbon at the buttonhole. Standing on the wooden landing of a palisaded fort on the Mississippi, cypress trees with Spanish moss, muddy river, humid haze, warm low sunlight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, rouge, full-bottomed wig, beard, mustache, text, watermark, frame"
   }
 ]
