@@ -13745,7 +13745,13 @@
                   "bandos": [
                     {
                       "nombre": "La Compañía",
-                      "miembros": [],
+                      "miembros": [
+                        {
+                          "id": "p165",
+                          "nombre": "Antoine-Denis Raudot",
+                          "papel": "Director de la Compañía, a cargo de la Luisiana"
+                        }
+                      ],
                       "quiere": "Una colonia rentable.",
                       "teme": "Perder más dinero.",
                       "conf": "probable",
@@ -13759,9 +13765,10 @@
                           "Nueva Orleans está mejor situada que Biloxi: más alta, protegida de los temporales de la costa y en el camino natural del Misisipi. Los ingenieros ya han trazado las calles.",
                           "Pedimos que se confirme Nueva Orleans como sede del gobierno y de los almacenes de la Compañía."
                         ],
-                        "firma": "Los directores de la Compañía de las Indias",
+                        "firma": "Raudot, por los directores de la Compañía de las Indias",
                         "conf": "licencia"
-                      }
+                      },
+                      "nota": "Raudot lleva desde 1717 los asuntos de la Luisiana en la dirección de la Compañía, hoy bajo la administración de los comisarios del Rey."
                     },
                     {
                       "nombre": "Bienville",
@@ -13790,7 +13797,13 @@
                     },
                     {
                       "nombre": "Los colonos",
-                      "miembros": [],
+                      "miembros": [
+                        {
+                          "id": "p164",
+                          "nombre": "Pierre Le Blond de La Tour",
+                          "papel": "Ingeniero jefe de la colonia; trazó el plano de Nuevo Biloxi"
+                        }
+                      ],
                       "quiere": "Tierras y abastecimiento.",
                       "teme": "La miseria.",
                       "conf": "licencia",
@@ -13800,13 +13813,14 @@
                         "membrete": "Biloxi, Luisiana",
                         "destinatario": "A Su Alteza Real el Regente, súplica de los habitantes",
                         "parrafos": [
-                          "Monseñor: somos los colonos que vinimos con las promesas de la Compañía. Muchos murieron de hambre y de fiebres en la playa esperando los víveres.",
-                          "Trasladar ahora la capital al río es obligarnos a empezar otra vez en un pantano, sin casas ni cosecha. Pedimos que se quede donde está hasta que haya tierras desbrozadas y abastecimiento asegurado.",
-                          "Os suplicamos que no se nos abandone."
+                          "Monseñor: elevo a Vuestra Alteza la súplica de los habitantes de Biloxi, y le uno mi parecer de ingeniero. Vinieron con las promesas de la Compañía; muchos murieron de hambre y de fiebres en la playa esperando los víveres.",
+                          "Nuevo Biloxi tiene ya su plano desde enero del año pasado y su rada recibe los navíos de Francia. Nueva Orleans se anega con cada crecida, y la barra de la desembocadura no deja entrar a los barcos de porte sin aligerarlos.",
+                          "Trasladar ahora la capital al río es obligar a estas gentes a empezar otra vez en un pantano, sin casas ni cosecha. Pedimos que se quede donde está hasta que haya tierras desbrozadas y abastecimiento asegurado."
                         ],
-                        "firma": "Los habitantes de Biloxi",
+                        "firma": "Le Blond de La Tour, ingeniero jefe, por los habitantes de Biloxi",
                         "conf": "licencia"
-                      }
+                      },
+                      "nota": "El ingeniero jefe llegó en diciembre de 1720 y presentó en enero de 1721 el plano de Nuevo Biloxi; prefiere la costa al emplazamiento del río."
                     }
                   ],
                   "pregunta": "¿Dónde está la capital?",
