@@ -15666,7 +15666,7 @@
                       "Monseñor: Vuestra Alteza ha resuelto que los cardenales entren en el Consejo de Regencia. Falta decidir cómo, y del cómo depende quién se queda en la mesa.",
                       "El problema es el asiento. En el Consejo se sientan primero los príncipes de la sangre, después los duques y pares, después los mariscales y los ministros, y el canciller d'Aguesseau ocupa su sitio por la dignidad de su cargo. Un cardenal, según los usos de Richelieu y de Mazarino, pasa delante de todos ellos. Si los cardenales se sientan «los primeros después de los príncipes», cada duque, cada mariscal y el propio canciller retroceden un puesto, y para ellos un puesto es su honor.",
                       "Hay dos cardenales, y no pesan lo mismo. El cardenal de Rohan es un gran señor, de una casa que los duques respetan, Gran Limosnero de Francia, acaba de volver de Roma, donde negoció el capelo de Dubois, y nadie le reprocha su nacimiento. El cardenal Dubois era abate hace diez años y es hijo de un boticario de Brive: es a él a quien no quieren ceder el paso. Se puede hacer entrar a los dos el mismo día, o abrir la puerta con Rohan y dejar que Dubois pase después, cuando la costumbre ya esté hecha.",
-                      "También se puede evitar la cuestión: darles asiento sin rango fijo, o compensar a los duques en otra querella que les importa tanto como esta. Os ruego que lo resolváis antes de la sesión del domingo."
+                      "También se puede evitar la cuestión: darles asiento sin rango fijo, o compensar a los duques en otra querella que les importa tanto como esta. El canciller, por su parte, hace saber que no discutirá el rango de los cardenales si se le permite no sentarse detrás de ellos. Os ruego que lo resolváis antes de la sesión del domingo."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -15766,6 +15766,37 @@
                           "Si se les da la precedencia, no podremos sentarnos. No será desobediencia, sino la única manera que tenemos de no deshonrarnos."
                         ],
                         "firma": "El mariscal de Villars · el duque de Noailles · el duque de Antin",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "El canciller",
+                      "miembros": [
+                        {
+                          "nombre": "Henri François d'Aguesseau",
+                          "id": "p141"
+                        },
+                        {
+                          "nombre": "Guillaume-François Joly de Fleury",
+                          "id": "p144",
+                          "papel": "Procurador general"
+                        }
+                      ],
+                      "quiere": "Que los cardenales se sienten, pero sin la toga detrás de ellos.",
+                      "teme": "Tener que ceder el paso en público y que la justicia del Rey quede por debajo de Roma.",
+                      "conf": "probable",
+                      "apoya": "e",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, cancillería, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: no vengo a discutir la voluntad de Vuestra Alteza. Si ha resuelto que los cardenales entren en el Consejo, entrarán, y no seré yo quien levante la voz contra la púrpura ni contra la persona del cardenal Dubois.",
+                          "Pero Vuestra Alteza sabe lo que es el canciller. No es un consejero más: es la boca del Rey en materia de justicia. Los parlamentos, los presidiales y los bailíos juzgan bajo los sellos que guardo. Si el canciller se sienta detrás de un cardenal, no es Henri d'Aguesseau quien cede el paso, es la justicia del Rey la que se pone detrás de Roma, y eso no lo puedo hacer en nombre de quienes juzgan bajo mi sello.",
+                          "Hay una salida que no humilla a nadie. Que los cardenales ocupen en el Consejo de Regencia el puesto que Vuestra Alteza les da, y que yo no asista a las sesiones en que estén. Seguiré presidiendo el Consejo privado y despachando la justicia, como es propio de mi cargo, y llevaré a Vuestra Alteza por escrito lo que el Consejo necesite de la cancillería.",
+                          "Así nadie cede en público, nadie protesta, y el día en que esta cuestión se resuelva con más calma, el canciller podrá volver a su silla sin que nadie pueda decir que la perdió. En 1624 el condestable cedió a Richelieu «sin que sirviera de precedente»: os pido algo menos, que no ceda nadie."
+                        ],
+                        "firma": "D'Aguesseau, canciller de Francia",
                         "conf": "licencia"
                       }
                     }
@@ -16053,6 +16084,77 @@
                         "conf": "licencia"
                       },
                       "desean": "Un rango por otro: que los pares cedan ante la púrpura, pero no ante la toga."
+                    },
+                    {
+                      "id": "e",
+                      "opcion": "Que se sienten, pero sin nosotros",
+                      "resumen": "Los cardenales entran con su precedencia; el canciller deja de asistir al Consejo de Regencia y despacha la justicia en los consejos donde ellos no se sientan.",
+                      "quien": "El canciller d'Aguesseau",
+                      "consecuencias": [
+                        {
+                          "texto": "Nadie cede el paso en público: el canciller simplemente no está.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "El Consejo de Regencia se queda sin la cabeza de la justicia, y su silla vacía habla más que una protesta.",
+                          "conf": "probable"
+                        }
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Salva el honor del canciller sin desafiar abiertamente al Regente, pero convierte la ausencia en un estatuto: el Consejo pierde a la toga, los duques encuentran un modelo para hacer lo mismo y Dubois un pretexto.",
+                      "origen": "Es la salida que el canciller y los suyos tienen a mano: no discutir el rango de la púrpura, sino no sentarse detrás de ella. El canciller preside por derecho el Consejo privado y los asuntos de justicia, donde los cardenales no tienen asiento.",
+                      "requisitos": {
+                        "texto": "un canciller dispuesto a apartarse sin romper y un Regente que tolere su ausencia.",
+                        "situacion": [
+                          "Cardenales con precedencia en el Consejo",
+                          "Canciller en el cargo"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Consejo",
+                              "delta": -1,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Consejo",
+                              "delta": -2,
+                              "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p141",
+                        "nombre": "Henri François d'Aguesseau",
+                        "papel": "Canciller de Francia",
+                        "conf": "probable"
+                      },
+                      "desean": "Que la púrpura se siente donde el Regente quiera, pero que la justicia del Rey no se siente detrás de ella."
                     }
                   ],
                   "pieza": {
