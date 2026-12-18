@@ -10,7 +10,7 @@ Estados: **[Canónico]** decidido · **[Provisional]** a probar en juego · **[A
 - **[Canónico] Dos capas de información.**
   - *Verdad* (`narrador/`): ejes reales, fuentes del ego, secretos, motivaciones, rencores. Solo la usa el narrador para que cada personaje actúe con coherencia. El desarrollador la ve al esculpir personajes; el jugador, no.
   - *Creencias del jugador* (`jugador/`): observaciones con origen y fiabilidad. Pueden ser incompletas o falsas.
-- **[Canónico] Ninguna herramienta del juego opera sobre la verdad.** Sin filtros ni rankings por rasgo, sin indicadores de deriva. El libro de caras se ordena por nombre, rango y lugar. Las notas del jugador son texto suyo.
+- **[Canónico] Las cifras pueden mostrarse.** Rango, estima, rasgos y atributos pueden verse como números o barras, con su desglose en texto. Las notas del jugador son texto suyo.
 - **[Canónico] El narrador no filtra la verdad.** Solo narra lo que el personaje del jugador podría percibir. Los cambios internos de un personaje se conocen por sus actos.
 - **[Canónico] La base es la autoridad.** Si la narración contradice la base, gana la base y se corrige la narración.
 - **[Canónico] Un objeto, personaje o hecho solo existe si está en la base.**
@@ -19,7 +19,7 @@ Estados: **[Canónico]** decidido · **[Provisional]** a probar en juego · **[A
 
 ## 1. Ejes de carácter
 
-Cinco ejes, cinco grados cada uno. En pantalla se muestran con palabras; el valor numérico (−2 a +2) vive solo en la base.
+Cinco ejes, cinco grados cada uno. En pantalla se muestran con palabras y pueden llevar su valor numérico (−2 a +2).
 
 | Eje | −2 | −1 | 0 | +1 | +2 |
 |---|---|---|---|---|---|
