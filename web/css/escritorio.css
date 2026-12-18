@@ -1589,3 +1589,4 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-est-hoja td.n{text-align:right;padding-left:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .gab-est-hoja tfoot td{border-top:1px solid rgba(42,32,22,.5);font-weight:700;padding-top:3px}
 .gab-est-nota{margin:0}
+.gab-reg-trab-izq>.gab-tapis-estimas{margin-top:12px;display:grid;gap:6px}
