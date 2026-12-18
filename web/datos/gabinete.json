@@ -16839,6 +16839,24 @@
                               "contador": "Consejo",
                               "delta": 1,
                               "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Regente",
+                              "rasgo": "Marioneta",
+                              "persona_id": "p03",
+                              "signo": "-"
+                            },
+                            {
+                              "contador": "Regente",
+                              "rasgo": "Absolutista",
+                              "persona_id": "p03",
+                              "signo": "-"
+                            },
+                            {
+                              "contador": "Regente",
+                              "eje": "opinión de la corte",
+                              "delta": -2,
+                              "persona_id": "p03"
                             }
                           ]
                         },
@@ -16902,6 +16920,18 @@
                               "contador": "Dubois",
                               "delta": -1,
                               "eje": "popularidad"
+                            },
+                            {
+                              "contador": "Regente",
+                              "rasgo": "Templanza",
+                              "persona_id": "p03",
+                              "signo": "+"
+                            },
+                            {
+                              "contador": "Regente",
+                              "eje": "opinión de la corte",
+                              "delta": 1,
+                              "persona_id": "p03"
                             }
                           ]
                         },
@@ -16965,6 +16995,12 @@
                               "contador": "Consejo",
                               "delta": 1,
                               "eje": "cohesión"
+                            },
+                            {
+                              "contador": "Regente",
+                              "eje": "opinión de la corte",
+                              "delta": 0,
+                              "persona_id": "p03"
                             }
                           ]
                         },
@@ -17023,6 +17059,18 @@
                               "contador": "Dubois",
                               "delta": -1,
                               "eje": "popularidad"
+                            },
+                            {
+                              "contador": "Regente",
+                              "rasgo": "Sabio",
+                              "persona_id": "p03",
+                              "signo": "+"
+                            },
+                            {
+                              "contador": "Regente",
+                              "eje": "opinión de la corte",
+                              "delta": 1,
+                              "persona_id": "p03"
                             }
                           ]
                         },

@@ -451,7 +451,8 @@ function gabDecisionVisible(item){
 const GAB_PUNT_HOR={inmediatos:"En 2 meses",prolongados:"En 2 años"};
 function gabExpPuntajesNodes(p){
   if(!p)return [];
-  const fmt=e=>`${e.contador}${e.eje?" "+e.eje:""} ${e.delta>0?"+":e.delta<0?"−":"±"}${Math.abs(e.delta)}`;
+  /* Un efecto puede ser un rasgo que el personaje gana a ojos de la corte (sin número). */
+  const fmt=e=>e.rasgo?`${e.contador} gana el rasgo «${e.rasgo}»`:`${e.contador}${e.eje?" "+e.eje:""} ${e.delta>0?"+":e.delta<0?"−":"±"}${Math.abs(e.delta)}`;
   const filas=Object.keys(GAB_PUNT_HOR).filter(k=>p[k]&&Array.isArray(p[k].efectos)&&p[k].efectos.length)
     .map(k=>el("li",{},el("span",{class:"gab-exp-k"},(p[k].titulo||GAB_PUNT_HOR[k])+": "),p[k].efectos.map(fmt).join(" · ")));
   return filas.length?[el("span",{class:"label"},"Efectos"),el("ul",{class:"gab-poderes-list gab-exp-punt"},...filas)]:[];
@@ -1907,6 +1908,8 @@ function gabFacEfectosEl(p){
   const ef=p&&Array.isArray(p.efectos)?p.efectos:[];
   if(!ef.length)return el("p",{class:"gab-fac-q note"},"Sin cambios notables.");
   return el("div",{class:"gab-fac-efectos"},...ef.map(e=>{
+    if(e.rasgo)return el("span",{class:"gab-fac-ef gab-fac-ef-rasgo","data-signo":e.signo||"0"},
+      el("span",{},e.contador+" · rasgo"),el("strong",{},e.rasgo));
     const d=Number(e.delta)||0, bueno=e.eje==="hostilidad"?d<0:d>0;
     return el("span",{class:"gab-fac-ef","data-signo":d===0?"0":bueno?"+":"-"},
       el("span",{},e.contador+(e.eje?" · "+e.eje:"")),

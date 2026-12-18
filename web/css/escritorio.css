@@ -1565,3 +1565,4 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-fac-ef strong{font-family:var(--f-display)}
 .gab-fac-ef[data-signo="+"]{border-color:#4ade80;color:#bbf7d0}
 .gab-fac-ef[data-signo="-"]{border-color:#f87171;color:#fecaca}
+.gab-fac-ef-rasgo{border-style:dashed;font-style:italic}
