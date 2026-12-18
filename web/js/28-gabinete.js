@@ -500,6 +500,7 @@ function gabExpContemporaneoNodes(item,opts={}){
       c.firma?el("p",{class:"gab-exp-firma"},c.firma):null
     ));
   }
+  if(!opts.compacto&&x.estimas){const est=gabEstimasEl(x.estimas);if(est)out.push(blk("Cómo se miran",est));}
   if(!opts.compacto&&Array.isArray(x.lugares)&&x.lugares.length)out.push(blk("Dónde ocurre",gabMapaLugaresEl(x.lugares)));
   if(!opts.compacto&&x.informe){const inf=gabInformeEl(x.informe);if(inf)out.push(blk("El consejero que más sabe",inf));}
   if(!opts.compacto&&Array.isArray(x.bandos)&&x.bandos.length){
@@ -857,6 +858,40 @@ function gabInformeEl(inf){
     ...inf.cifras.flatMap(c=>[el("dt",{},c.t),el("dd",{},c.v," ",gabConfEtq(c.conf))])):null;
   return el("div",{class:"gab-informe"},cab,...inf.parrafos.map(t=>el("p",{},t)),cifras);
 }
+/* Estima entre personajes en un asunto (expediente.estimas): el personaje central frente a cada uno,
+   en los dos sentidos; al pasar el ratón, la hoja con las partidas que suman la cifra. */
+function gabEstimaFmt(v){const r=Math.round(v*100)/100;return (r>0?"+":r<0?"−":"±")+Math.abs(r).toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function gabEstimaNumEl(partidas,quien,flecha){
+  const ps=Array.isArray(partidas)?partidas:[];
+  const tot=ps.reduce((a,x)=>a+(Number(x.v)||0),0);
+  const signo=tot>0.001?"+":tot<-0.001?"-":"0";
+  return el("span",{class:"gab-est-num",tabindex:"0","data-signo":signo},
+    el("span",{class:"gab-est-flecha"},flecha),el("strong",{},gabEstimaFmt(tot)),
+    el("span",{class:"gab-est-hoja",role:"tooltip"},
+      el("span",{class:"gab-est-hoja-tit"},quien),
+      el("table",{},
+        el("tbody",{},...ps.map(x=>el("tr",{},el("td",{},x.t),el("td",{class:"n"},gabEstimaFmt(Number(x.v)||0))))),
+        el("tfoot",{},el("tr",{},el("td",{},"Estima"),el("td",{class:"n"},gabEstimaFmt(tot)))))));
+}
+function gabEstimasEl(est){
+  if(!est||!Array.isArray(est.pares)||!est.pares.length)return null;
+  const c=est.centro||{};
+  const av=(id,nombre)=>{
+    if(!id||typeof gabRetratoEl!=="function")return null;
+    const ab=typeof gabAbrirPersona==="function"?gabAbrirPersona(id):null;
+    return ab?el("button",{type:"button",class:"gab-est-av",title:"Ficha de "+nombre,onclick:ab},gabRetratoEl(id,nombre)):el("span",{class:"gab-est-av"},gabRetratoEl(id,nombre));
+  };
+  return el("div",{class:"gab-est"},
+    el("div",{class:"gab-est-cab"},av(c.id,c.nombre),
+      el("div",{},el("strong",{},est.titulo||("Cómo se miran · "+(c.nombre||""))),
+        el("span",{class:"note"},"→ lo que piensa "+(c.nombre||"")+" · ← lo que piensan de él"))),
+    el("div",{class:"gab-est-lista"},...est.pares.map(p=>el("div",{class:"gab-est-fila"},
+      av(p.id,p.nombre),
+      el("span",{class:"gab-est-nom"},p.nombre," ",gabConfEtq(p.conf)),
+      gabEstimaNumEl(p.hacia,"Lo que piensa "+(c.nombre||"")+" de "+p.nombre,"→"),
+      gabEstimaNumEl(p.desde,"Lo que piensa "+p.nombre+" de "+(c.nombre||""),"←")))),
+    est.nota?el("p",{class:"note gab-est-nota"},est.nota):null);
+}
 function gabTapisCartaSecs(cartaR,opts={}){
   const carta=cartaR&&!gabConflictoFuturo(cartaR.item)?cartaR.item.expediente?.carta:null;
   if(!carta)return [];
@@ -885,6 +920,8 @@ function gabTapisCartaSecs(cartaR,opts={}){
     bd?el("div",{class:"gab-tapis-carta gab-tapis-carta-partido"},
       el("span",{class:"gab-tapis-imp-lbl"},"Posición del partido · "+bd.nombre),
       cartaEl(cartaBd,cartaBd.membrete||bd.nombre)):null));
+  const est=opts.conMapa?gabEstimasEl(x.estimas):null;
+  if(est)out.push(el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},"Cómo se miran"),est));
   const lug=cartaR.item.expediente?.lugares;
   if(opts.conMapa&&Array.isArray(lug)&&lug.length)out.push(el("div",{class:"gab-tapis-sec gab-tapis-mapa"},
     el("span",{class:"gab-tapis-imp-lbl"},"Dónde ocurre"),gabMapaLugaresEl(lug)));

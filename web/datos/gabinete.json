@@ -16230,6 +16230,478 @@
                       }
                     ],
                     "conf": "licencia"
+                  },
+                  "estimas": {
+                    "titulo": "Cómo se miran Dubois y el resto del Consejo",
+                    "nota": "Dubois y Rohan aún no se sientan: sin el +0,12 de estar en el Consejo.",
+                    "centro": {
+                      "id": "p07",
+                      "nombre": "Dubois"
+                    },
+                    "pares": [
+                      {
+                        "id": "p03",
+                        "nombre": "Orleans",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Amistad",
+                            "v": 1
+                          },
+                          {
+                            "t": "Le debe todo: su criatura",
+                            "v": 1
+                          },
+                          {
+                            "t": "Planes comunes",
+                            "v": 0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por el Regente",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Amistad",
+                            "v": 1
+                          },
+                          {
+                            "t": "Su criatura",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes",
+                            "v": 0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p32",
+                        "nombre": "Rohan",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Aliado",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes: cardenales y Constitución",
+                            "v": 0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Aliado",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Le abre el Consejo",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p29",
+                        "nombre": "La Vrillière",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Se pliega a él",
+                            "v": 0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Busca su favor",
+                            "v": 0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p21",
+                        "nombre": "D'Antin",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Sigue a los duques",
+                            "v": -0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Le pasa por delante de los duques",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Cortesano que no rompe",
+                            "v": 0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p55",
+                        "nombre": "Saint-Aignan",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p160",
+                        "nombre": "Tallard",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Vieja corte",
+                            "v": -0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Vieja corte",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p159",
+                        "nombre": "Huxelles",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Crítica en voz baja",
+                            "v": -0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desplazado de Exteriores",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p141",
+                        "nombre": "D'Aguesseau",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Rival por los sellos y la precedencia",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Se opone a su entrada",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p12",
+                        "nombre": "Borbón",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Rival por suceder a Orleans",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p23",
+                        "nombre": "Villars",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Critica sus planes",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Critica sus planes",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p161",
+                        "nombre": "Torcy",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Rival en política exterior",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Vieja corte",
+                            "v": -0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Critica la alianza inglesa",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p24",
+                        "nombre": "Noailles",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Se opone a su entrada",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p22",
+                        "nombre": "Saint-Simon",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Rival por el oído de Orleans",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Se opone a su entrada",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Le pasa por delante de los duques",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p09",
+                        "nombre": "Villeroy",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Vieja corte",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Critica al favorito",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Desprecia su cuna",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Critica sus planes",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      }
+                    ]
                   }
                 }
               },
@@ -16679,6 +17151,188 @@
                       }
                     ],
                     "conf": "licencia"
+                  },
+                  "estimas": {
+                    "titulo": "Cómo se miran Orleans y los que dejan de venir",
+                    "nota": "Al marcharse pierden el +0,12 de estar en el Consejo.",
+                    "centro": {
+                      "id": "p03",
+                      "nombre": "Orleans"
+                    },
+                    "pares": [
+                      {
+                        "id": "p21",
+                        "nombre": "D'Antin",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Le sirvió en el Consejo del Interior",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica a su favorito",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Le sirvió en el Consejo del Interior",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Antepone los cardenales a los duques",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p23",
+                        "nombre": "Villars",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica sus planes",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Critica a su favorito",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica sus planes",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Antepone los cardenales a los duques",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p24",
+                        "nombre": "Noailles",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica sus planes (Law, 1718)",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Critica a su favorito",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica sus planes",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Antepone los cardenales a los duques",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p160",
+                        "nombre": "Tallard",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Vieja corte",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Crítica en voz baja",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Critica a su favorito",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Vieja corte",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Crítica en voz baja",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Antepone los cardenales a los duques",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      }
+                    ]
                   }
                 }
               },
@@ -17161,6 +17815,168 @@
                       }
                     ],
                     "conf": "licencia"
+                  },
+                  "estimas": {
+                    "titulo": "Cómo se miran d'Aguesseau y los que deciden sus sellos",
+                    "nota": "Desde el 22-02 no va al Consejo: pierde el +0,12.",
+                    "centro": {
+                      "id": "p141",
+                      "nombre": "D'Aguesseau"
+                    },
+                    "pares": [
+                      {
+                        "id": "p03",
+                        "nombre": "Orleans",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica sus planes (Law, cardenales)",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Le debe la vuelta de 1720",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Agravio: el destierro de 1718",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica sus planes",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Útil con el Parlamento (1720)",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Critica a su favorito",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p07",
+                        "nombre": "Dubois",
+                        "hacia": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Quiere quitarle los sellos",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Critica al favorito: no se sienta con él",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Rival",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p12",
+                        "nombre": "Borbón",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Se enriqueció con el Sistema de Law",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Se opuso a Law",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p25",
+                        "nombre": "Armenonville",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "De la misma toga",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Rival: heredero de los sellos",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "De la misma toga",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Codicia sus sellos",
+                            "v": -0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      }
+                    ]
                   }
                 }
               },
@@ -17539,6 +18355,175 @@
                       }
                     ],
                     "conf": "licencia"
+                  },
+                  "estimas": {
+                    "titulo": "Cómo se miran el padre de Linières y los que lo eligen",
+                    "centro": {
+                      "id": "p44",
+                      "nombre": "Linières"
+                    },
+                    "pares": [
+                      {
+                        "id": "p07",
+                        "nombre": "Dubois",
+                        "hacia": [
+                          {
+                            "t": "Ennoblecido, visto por un competidor",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Le debe el cargo",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes: Roma y la Constitución",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Su criatura",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes",
+                            "v": 0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p03",
+                        "nombre": "Orleans",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Lo nombra",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Confesor de Madame",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Confesor de su madre",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Devoto frente a libertino",
+                            "v": -0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p32",
+                        "nombre": "Rohan",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe de la capilla del Rey",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Aliado: los jesuitas",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Lo propone",
+                            "v": 0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe de la capilla del Rey",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Aliado: los jesuitas",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes",
+                            "v": 0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p01",
+                        "nombre": "Luis XV",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Su rey",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Cargo de su conciencia",
+                            "v": 0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Nuevo, sin trato aún",
+                            "v": 0
+                          },
+                          {
+                            "t": "No lo eligió Fleury",
+                            "v": -0.25
+                          }
+                        ],
+                        "conf": "licencia"
+                      }
+                    ]
                   }
                 }
               },
