@@ -920,7 +920,7 @@ function gabTapisCartaSecs(cartaR,opts={}){
     bd?el("div",{class:"gab-tapis-carta gab-tapis-carta-partido"},
       el("span",{class:"gab-tapis-imp-lbl"},"Posición del partido · "+bd.nombre),
       cartaEl(cartaBd,cartaBd.membrete||bd.nombre)):null));
-  const est=opts.conMapa?gabEstimasEl(x.estimas):null;
+  const est=opts.conMapa&&!opts.sinEstimas?gabEstimasEl(x.estimas):null;
   if(est)out.push(el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},"Cómo se miran"),est));
   const lug=cartaR.item.expediente?.lugares;
   if(opts.conMapa&&Array.isArray(lug)&&lug.length)out.push(el("div",{class:"gab-tapis-sec gab-tapis-mapa"},
@@ -1792,9 +1792,12 @@ function gabMesaRegenciaEl(sec){
       /* Mesa de trabajo: a la izquierda los asuntos del periodo; a la derecha, la carta del elegido, sus partidos y el mapa. */
       el("div",{class:"gab-reg-trabajo"},
         el("div",{class:"gab-reg-trab-izq"},
-          gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",sinAgentes:true,cartaAparte:true,alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null})),
+          gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",sinAgentes:true,cartaAparte:true,alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null}),
+          /* Bajo el tapete, cómo se miran los protagonistas del asunto (expediente.estimas). */
+          (()=>{const est=facActivo&&!gabConflictoFuturo(facActivo.item)?gabEstimasEl(facActivo.item.expediente?.estimas):null;
+            return est?el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},"Cómo se miran"),est):null;})()),
         el("div",{class:"gab-reg-trab-der"},
-          ...(facActivo?gabTapisCartaSecs(facActivo,{alElegirTema:elegirTema,alElegirBando:elegirBando,bandoActivo:facSel.bando,cerrarTxt:"× Cerrar el asunto",conMapa:true}):[]),
+          ...(facActivo?gabTapisCartaSecs(facActivo,{alElegirTema:elegirTema,alElegirBando:elegirBando,bandoActivo:facSel.bando,cerrarTxt:"× Cerrar el asunto",conMapa:true,sinEstimas:true}):[]),
           facActivo?null:el("div",{class:"gab-reg-trab-vacio"},
             el("span",{class:"gab-tapis-imp-lbl"},"Mesa de trabajo"),
             el("p",{class:"note"},"Elige un asunto ⚑ de la izquierda: aquí se abren su carta, los escritos de los partidos y el mapa de dónde ocurre."))))
