@@ -1566,3 +1566,26 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-fac-ef[data-signo="+"]{border-color:#4ade80;color:#bbf7d0}
 .gab-fac-ef[data-signo="-"]{border-color:#f87171;color:#fecaca}
 .gab-fac-ef-rasgo{border-style:dashed;font-style:italic}
+
+/* Estima entre personajes (expediente.estimas) con hoja de partidas al pasar el ratón */
+.gab-est{display:grid;gap:8px;padding:10px 12px;border-radius:10px;border:1px solid rgba(212,175,55,.4);background:rgba(11,21,42,.75);font-size:.86rem}
+.gab-est-cab{display:flex;gap:10px;align-items:center}
+.gab-est-cab>div{display:grid;gap:2px}
+.gab-est-av{padding:0;border:0;background:none;cursor:pointer;display:inline-flex}
+.gab-est-av img,.gab-est-av .retrato,.gab-est-av>*{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.gab-est-cab .gab-est-av>*{width:46px;height:46px}
+.gab-est-lista{display:grid;gap:4px}
+.gab-est-fila{display:grid;grid-template-columns:36px 1fr auto auto;gap:8px;align-items:center}
+.gab-est-nom{min-width:0}
+.gab-est-num{position:relative;display:inline-flex;gap:4px;align-items:baseline;padding:2px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.2);cursor:help;font-variant-numeric:tabular-nums;min-width:66px;justify-content:center}
+.gab-est-num[data-signo="+"]{border-color:rgba(110,200,140,.6);color:#bfe8c9}
+.gab-est-num[data-signo="-"]{border-color:rgba(220,110,110,.6);color:#f0c0c0}
+.gab-est-flecha{opacity:.7;font-size:.8em}
+.gab-est-hoja{display:none;position:absolute;right:0;top:calc(100% + 4px);z-index:50;min-width:260px;padding:8px 10px;border-radius:8px;background:#f4ecd8;color:#2a2016;box-shadow:0 6px 18px rgba(0,0,0,.45);font-size:.8rem;text-align:left}
+.gab-est-num:hover .gab-est-hoja,.gab-est-num:focus .gab-est-hoja{display:block}
+.gab-est-hoja-tit{display:block;font-weight:600;margin-bottom:4px;border-bottom:1px solid rgba(42,32,22,.3);padding-bottom:3px}
+.gab-est-hoja table{width:100%;border-collapse:collapse}
+.gab-est-hoja td{padding:1px 0;vertical-align:top}
+.gab-est-hoja td.n{text-align:right;padding-left:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gab-est-hoja tfoot td{border-top:1px solid rgba(42,32,22,.5);font-weight:700;padding-top:3px}
+.gab-est-nota{margin:0}
