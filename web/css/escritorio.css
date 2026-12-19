@@ -1607,3 +1607,4 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .car-chip{border:1px solid var(--line);border-radius:12px;padding:1px 9px;font-size:.84rem}
 .car-chip.fuerte{border-color:var(--accent);font-weight:700}
 .car-chip.persona{font-style:italic}
+.car-chip.vicio{border-style:dashed}

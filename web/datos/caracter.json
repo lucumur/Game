@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla.",
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles.",
   "escala": [
     -2,
     -1,
@@ -122,11 +122,13 @@
       "neg": "Inexperto",
       "pos": "Experto",
       "grados": [
-        "Inexperto",
-        "Aprendiz",
-        "Competente",
-        "Experto"
-      ]
+        "Inepto",
+        "Novato",
+        "Funcional",
+        "Experto",
+        "Especialista"
+      ],
+      "nota": "Pericia en el oficio principal (el primero de caracter.oficios); +3 especialista"
     }
   ],
   "rejillas": [
@@ -265,6 +267,12 @@
       "y": "pericia",
       "casillas": [
         [
+          "Sabio ingenuo",
+          "Especialista probo",
+          "Gran especialista",
+          "Genio"
+        ],
+        [
           "Erudito ingenuo",
           "Magistrado probo",
           "Hombre de Estado",
@@ -292,6 +300,16 @@
     }
   ],
   "objetos": [
+    {
+      "id": "demas",
+      "nombre": "Los demás",
+      "desc": "La gente en general: trato, mando, negociación"
+    },
+    {
+      "id": "propio",
+      "nombre": "Uno mismo",
+      "desc": "Cultivo propio: estudio, ciencia, arte"
+    },
     {
       "id": "dios",
       "nombre": "Dios",
@@ -641,13 +659,6 @@
       }
     },
     {
-      "id": "perito",
-      "nombre": "Perito",
-      "cond": {
-        "pericia": 2
-      }
-    },
-    {
       "id": "manipulable",
       "nombre": "Manipulable",
       "cond": {
@@ -662,67 +673,10 @@
         "astucia": 2,
         "escrupulo": -1
       }
-    },
-    {
-      "id": "cabeza_religiosa",
-      "nombre": "Cabeza religiosa",
-      "cond": {
-        "astucia": 1,
-        "obj:dios": 2
-      },
-      "desc": "Candidato al capelo"
-    },
-    {
-      "id": "consejero_regio",
-      "nombre": "Consejero regio",
-      "cond": {
-        "astucia": 1,
-        "obj:rey": 2
-      }
-    },
-    {
-      "id": "cabeza_linaje",
-      "nombre": "Cabeza de linaje",
-      "cond": {
-        "astucia": 1,
-        "obj:casa": 2
-      }
-    },
-    {
-      "id": "hombre_negocios",
-      "nombre": "Hombre de negocios",
-      "cond": {
-        "astucia": 1,
-        "obj:riqueza": 2
-      }
-    },
-    {
-      "id": "cazador_honores",
-      "nombre": "Cazador de honores",
-      "cond": {
-        "astucia": 1,
-        "obj:gloria": 2
-      }
-    },
-    {
-      "id": "seductor",
-      "nombre": "Seductor",
-      "cond": {
-        "astucia": 1,
-        "obj:amor": 2
-      }
-    },
-    {
-      "id": "arbitro_placeres",
-      "nombre": "Árbitro de placeres",
-      "cond": {
-        "astucia": 1,
-        "obj:placer": 2
-      }
     }
   ],
   "activacion": {
-    "regla": "Con un objeto en juego: eje efectivo = eje + peso × valor del objeto, redondeado hacia cero y acotado a ±2; si da 0, toma el signo del objeto. Peso 0.5 = «un poco» (solo mueve con el objeto en ±2). Personas: hacia esa persona el eje vale su v (señor → deferencia; amigo → confianza y benevolencia; amante → las tres). Aún sin motor: lo leerán los requisitos de las opciones con expediente.objetos_en_juego.",
+    "regla": "Con un objeto en juego: eje efectivo = eje + peso × valor del objeto, redondeado hacia cero y acotado a ±2; si da 0, toma el signo del objeto. Peso 0.5 = «un poco» (solo mueve con el objeto en ±2) y la astucia así movida no cruza el cero. Personas: hacia esa persona el eje vale su v (señor → deferencia; amigo → confianza y benevolencia; amante → las tres). Aún sin motor: lo leerán los requisitos de las opciones con expediente.objetos_en_juego.",
     "objetos": {
       "dios": {
         "en": "bula, beneficios, jansenistas, sacramentos, obispados",
@@ -777,6 +731,20 @@
           "constancia": -1,
           "astucia": 0.5
         }
+      },
+      "demas": {
+        "en": "audiencias, negociaciones, banquetes, mando de tropas",
+        "pesos": {
+          "confianza": 1,
+          "astucia": 0.5
+        }
+      },
+      "propio": {
+        "en": "estudio, retiro, enfermedad, examen de conciencia",
+        "pesos": {
+          "constancia": 1,
+          "astucia": 0.5
+        }
       }
     },
     "personas": {
@@ -793,5 +761,514 @@
         "benevolencia"
       ]
     }
-  }
+  },
+  "pericia_grados": {
+    "-2": "inepto",
+    "-1": "novato",
+    "1": "funcional",
+    "2": "experto",
+    "3": "especialista"
+  },
+  "especies": [
+    {
+      "id": "mando",
+      "objeto": "demas",
+      "nombre": "Militar",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Héroe",
+          "cond": {
+            "obj:gloria": 2
+          }
+        },
+        {
+          "nombre": "Soldado temido",
+          "cond": {
+            "benevolencia": -1
+          }
+        },
+        {
+          "nombre": "Disciplinado",
+          "cond": {
+            "escrupulo": 1,
+            "deferencia": 1
+          }
+        },
+        {
+          "nombre": "Estratega",
+          "cond": {
+            "astucia": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "negociacion",
+      "objeto": "demas",
+      "nombre": "Diplomático",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Negociador",
+          "cond": {
+            "astucia": 2,
+            "constancia": 1
+          }
+        },
+        {
+          "nombre": "Cortés",
+          "cond": {
+            "benevolencia": 1,
+            "deferencia": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "administracion",
+      "objeto": "demas",
+      "nombre": "Administrador",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Intendente riguroso",
+          "cond": {
+            "escrupulo": 1
+          }
+        },
+        {
+          "nombre": "Concusionario",
+          "cond": {
+            "escrupulo": -1,
+            "obj:riqueza": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "trato",
+      "objeto": "demas",
+      "nombre": "Cortesano",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Cortesano consumado",
+          "cond": {
+            "deferencia": 1,
+            "escrupulo": 1
+          }
+        },
+        {
+          "nombre": "Intrigante de corte",
+          "cond": {
+            "astucia": 2,
+            "escrupulo": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "informacion",
+      "objeto": "demas",
+      "nombre": "Agente",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Espía",
+          "cond": {
+            "confianza": -1,
+            "astucia": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "derecho",
+      "objeto": "propio",
+      "nombre": "Abogado",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Jurisconsulto",
+          "cond": {
+            "escrupulo": 1
+          }
+        },
+        {
+          "nombre": "Leguleyo",
+          "cond": {
+            "escrupulo": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "medicina",
+      "objeto": "propio",
+      "nombre": "Médico",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Charlatán sincero",
+          "cond": {
+            "astucia": -1
+          }
+        },
+        {
+          "nombre": "Charlatán",
+          "cond": {
+            "escrupulo": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "letras",
+      "objeto": "propio",
+      "nombre": "Escritor",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Bel esprit",
+          "cond": {
+            "reactividad": 1,
+            "obj:placer": 1
+          }
+        },
+        {
+          "nombre": "Libelista",
+          "cond": {
+            "escrupulo": -1
+          }
+        },
+        {
+          "nombre": "Moralista",
+          "cond": {
+            "escrupulo": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "ciencias",
+      "objeto": "propio",
+      "nombre": "Curioso",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Académico",
+          "cond": {
+            "constancia": 1,
+            "escrupulo": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "historia",
+      "objeto": "propio",
+      "nombre": "Erudito",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Anticuario",
+          "cond": {
+            "constancia": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "artes",
+      "objeto": "propio",
+      "nombre": "Artista",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "teologia",
+      "objeto": "dios",
+      "nombre": "Teólogo",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Rigorista",
+          "cond": {
+            "escrupulo": 2
+          }
+        },
+        {
+          "nombre": "Casuista",
+          "cond": {
+            "escrupulo": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "pulpito",
+      "objeto": "dios",
+      "nombre": "Predicador",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Elocuente",
+          "cond": {
+            "reactividad": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "gobierno_ecl",
+      "objeto": "dios",
+      "nombre": "Prelado",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Cabeza religiosa",
+          "cond": {
+            "astucia": 2
+          }
+        },
+        {
+          "nombre": "Prelado cortesano",
+          "cond": {
+            "obj:rey": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "devocion",
+      "objeto": "dios",
+      "nombre": "Director de conciencias",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Tartufo",
+          "cond": {
+            "escrupulo": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "servicio",
+      "objeto": "rey",
+      "nombre": "Servidor del rey",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Consejero regio",
+          "cond": {
+            "astucia": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "comercio",
+      "objeto": "riqueza",
+      "nombre": "Negociante",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "banca",
+      "objeto": "riqueza",
+      "nombre": "Financiero",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Especulador",
+          "cond": {
+            "escrupulo": -1
+          }
+        },
+        {
+          "nombre": "Banquero prudente",
+          "cond": {
+            "constancia": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "tierras",
+      "objeto": "riqueza",
+      "nombre": "Administrador de dominios",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "armas",
+      "objeto": "gloria",
+      "nombre": "Espadachín",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Duelista",
+          "cond": {
+            "reactividad": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "honores",
+      "objeto": "gloria",
+      "nombre": "Cazador de honores",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "mecenazgo",
+      "objeto": "gloria",
+      "nombre": "Mecenas",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "genealogia",
+      "objeto": "casa",
+      "nombre": "Genealogista",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "alianzas",
+      "objeto": "casa",
+      "nombre": "Casamentero",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "precedencia",
+      "objeto": "casa",
+      "nombre": "Pleiteante",
+      "tipo": "oficio",
+      "estilos": []
+    },
+    {
+      "id": "galanteo",
+      "objeto": "amor",
+      "nombre": "Galante",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Seductor",
+          "cond": {
+            "astucia": 1
+          }
+        },
+        {
+          "nombre": "Libertino frío",
+          "cond": {
+            "obj:amor": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "fiestas",
+      "objeto": "placer",
+      "nombre": "Anfitrión",
+      "tipo": "oficio",
+      "estilos": [
+        {
+          "nombre": "Árbitro de placeres",
+          "cond": {
+            "astucia": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "vino",
+      "objeto": "placer",
+      "nombre": "Bebedor",
+      "tipo": "vicio",
+      "estilos": [
+        {
+          "nombre": "Bebedor violento",
+          "cond": {
+            "v": 2,
+            "reactividad": 2
+          }
+        },
+        {
+          "nombre": "Borracho",
+          "cond": {
+            "v": 2,
+            "constancia": -1
+          }
+        },
+        {
+          "nombre": "Buen bebedor",
+          "cond": {
+            "constancia": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "juego",
+      "objeto": "placer",
+      "nombre": "Jugador",
+      "tipo": "vicio",
+      "estilos": [
+        {
+          "nombre": "Tahúr",
+          "cond": {
+            "per": 2,
+            "escrupulo": -1
+          }
+        },
+        {
+          "nombre": "Jugador temerario",
+          "cond": {
+            "v": 2,
+            "reactividad": 1
+          }
+        },
+        {
+          "nombre": "Jugador codicioso",
+          "cond": {
+            "v": 2,
+            "obj:riqueza": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "mesa",
+      "objeto": "placer",
+      "nombre": "Gourmet",
+      "tipo": "vicio",
+      "estilos": []
+    },
+    {
+      "id": "caza",
+      "objeto": "placer",
+      "nombre": "Cazador",
+      "tipo": "vicio",
+      "estilos": [
+        {
+          "nombre": "Montero",
+          "cond": {
+            "per": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "espectaculos",
+      "objeto": "placer",
+      "nombre": "Aficionado al teatro",
+      "tipo": "vicio",
+      "estilos": []
+    }
+  ]
 }

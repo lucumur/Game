@@ -806,8 +806,7 @@
         "escrupulo": -2,
         "reactividad": -1,
         "constancia": -1,
-        "astucia": 1,
-        "pericia": 2
+        "astucia": 1
       },
       "objetos": {
         "dios": -2,
@@ -817,7 +816,9 @@
         "gloria": 1,
         "amor": -1,
         "placer": 2,
-        "personas": []
+        "personas": [],
+        "demas": 2,
+        "propio": 2
       },
       "doc": [
         "libertino",
@@ -866,9 +867,41 @@
           "pericia": {
             "conf": "probable",
             "nota": "Experiencia militar (Turín, España) y de gobierno"
+          },
+          "oficios": {
+            "conf": "confirmado",
+            "nota": "Mando en Italia (Turín, 1706) y España (1707–1708); química con Homberg; pintura y música"
+          },
+          "vicios": {
+            "conf": "probable",
+            "nota": "Cenas del Palais-Royal (Saint-Simon, hostil a la vida del Regente)"
           }
         }
-      }
+      },
+      "oficios": [
+        {
+          "especie": "mando",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "ciencias",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "artes",
+          "pericia": 2,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [
+        {
+          "especie": "vino",
+          "v": 1,
+          "conf": "probable"
+        }
+      ]
     }
   },
   {
@@ -1648,8 +1681,7 @@
         "escrupulo": -2,
         "reactividad": 2,
         "constancia": 2,
-        "astucia": 2,
-        "pericia": 2
+        "astucia": 2
       },
       "objetos": {
         "dios": -1,
@@ -1667,7 +1699,9 @@
             "tipo": "señor",
             "doc": true
           }
-        ]
+        ],
+        "demas": 1,
+        "propio": 1
       },
       "doc": [
         "ambicion",
@@ -1727,9 +1761,26 @@
           "pericia": {
             "conf": "confirmado",
             "nota": "Diplomacia (habilidad 9)"
+          },
+          "oficios": {
+            "conf": "confirmado",
+            "nota": "Negociador de la Triple (1717) y la Cuádruple Alianza (1718); arzobispo de Cambrai desde 1720"
           }
         }
-      }
+      },
+      "oficios": [
+        {
+          "especie": "negociacion",
+          "pericia": 3,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "gobierno_ecl",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": []
     }
   },
   {
@@ -2676,8 +2727,7 @@
         "escrupulo": -1,
         "reactividad": 1,
         "constancia": -1,
-        "astucia": -1,
-        "pericia": -1
+        "astucia": -1
       },
       "objetos": {
         "dios": null,
@@ -2694,7 +2744,9 @@
             "tipo": "amante",
             "doc": true
           }
-        ]
+        ],
+        "demas": 1,
+        "propio": -1
       },
       "doc": [
         "orgullo_sangre",
@@ -2731,9 +2783,32 @@
           },
           "pericia": {
             "conf": "probable"
+          },
+          "oficios": {
+            "conf": "probable",
+            "nota": "Ganancias con el Sistema de Law, asesorado por los Pâris"
+          },
+          "vicios": {
+            "conf": "probable",
+            "nota": "Gran cazador; perdió un ojo en un accidente de caza (1712, fecha sin verificar)"
           }
         }
-      }
+      },
+      "oficios": [
+        {
+          "especie": "banca",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [
+        {
+          "especie": "caza",
+          "v": 2,
+          "pericia": 2,
+          "conf": "probable"
+        }
+      ]
     }
   },
   {
