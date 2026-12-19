@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran.",
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla.",
   "escala": [
     -2,
     -1,
@@ -12,61 +12,121 @@
       "id": "amor_propio",
       "nombre": "Amor propio",
       "neg": "Modesto",
-      "pos": "Soberbio"
+      "pos": "Soberbio",
+      "grados": [
+        "Humilde",
+        "Modesto",
+        "Digno",
+        "Soberbio"
+      ]
     },
     {
       "id": "apetito",
       "nombre": "Apetito",
       "neg": "Contento",
-      "pos": "Ambicioso"
+      "pos": "Ambicioso",
+      "grados": [
+        "Desinteresado",
+        "Contento",
+        "Aspirante",
+        "Ambicioso"
+      ]
     },
     {
       "id": "confianza",
       "nombre": "Confianza",
       "neg": "Receloso",
-      "pos": "Confiado"
+      "pos": "Confiado",
+      "grados": [
+        "Suspicaz",
+        "Receloso",
+        "Confiado",
+        "Crédulo"
+      ]
     },
     {
       "id": "benevolencia",
       "nombre": "Benevolencia",
       "neg": "Duro",
-      "pos": "Clemente"
+      "pos": "Clemente",
+      "grados": [
+        "Cruel",
+        "Duro",
+        "Benévolo",
+        "Clemente"
+      ]
     },
     {
       "id": "deferencia",
       "nombre": "Deferencia",
       "neg": "Insumiso",
-      "pos": "Sumiso"
+      "pos": "Sumiso",
+      "grados": [
+        "Rebelde",
+        "Insumiso",
+        "Respetuoso",
+        "Sumiso"
+      ]
     },
     {
       "id": "escrupulo",
       "nombre": "Escrúpulo",
       "neg": "Laxo",
-      "pos": "Riguroso"
+      "pos": "Riguroso",
+      "grados": [
+        "Sin escrúpulos",
+        "Laxo",
+        "Escrupuloso",
+        "Riguroso"
+      ]
     },
     {
       "id": "reactividad",
       "nombre": "Reactividad",
       "neg": "Lento",
-      "pos": "Vivo"
+      "pos": "Vivo",
+      "grados": [
+        "Impasible",
+        "Sosegado",
+        "Vivo",
+        "Arrebatado"
+      ]
     },
     {
       "id": "constancia",
       "nombre": "Constancia",
       "neg": "Voluble",
-      "pos": "Tenaz"
+      "pos": "Tenaz",
+      "grados": [
+        "Veleta",
+        "Voluble",
+        "Constante",
+        "Tenaz"
+      ]
     },
     {
       "id": "astucia",
       "nombre": "Astucia",
       "neg": "Cándido",
-      "pos": "Astuto"
+      "pos": "Astuto",
+      "grados": [
+        "Cándido",
+        "Ingenuo",
+        "Avisado",
+        "Astuto"
+      ]
     },
     {
       "id": "pericia",
       "nombre": "Pericia",
       "neg": "Inexperto",
-      "pos": "Experto"
+      "pos": "Experto",
+      "grados": [
+        "Inexperto",
+        "Aprendiz",
+        "Competente",
+        "Experto"
+      ]
     }
   ],
   "rejillas": [
@@ -577,7 +637,7 @@
       "id": "astuto",
       "nombre": "Astuto",
       "cond": {
-        "astucia": 1
+        "astucia": 2
       }
     },
     {

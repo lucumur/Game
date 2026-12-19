@@ -215,7 +215,8 @@ function carRejillaEl(r,c){
     el("div",{class:"car-box"},el("span",{class:"car-y"},ey.nombre),g),
     el("span",{class:"car-x"},ex.nombre),
     el("span",{class:"car-nom"+(nombre?"":" vacio")},nombre||"sin dato"));
-  w.title=ex.nombre+": "+ex.neg+" ↔ "+ex.pos+" · "+ey.nombre+": "+ey.neg+" ↔ "+ey.pos;
+  const gr=(e,v)=>v==null?"sin dato":((e.grados||[])[carCasilla(v)]||"")+" ("+(v>0?"+":"")+v+")";
+  w.title=ex.nombre+": "+gr(ex,c.ejes?.[r.x])+" · "+ey.nombre+": "+gr(ey,c.ejes?.[r.y]);
   return w;
 }
 function caracterEl(c,body){
