@@ -1270,5 +1270,11 @@
       "tipo": "vicio",
       "estilos": []
     }
-  ]
+  ],
+  "interes_grados": {
+    "-2": "repulsión",
+    "-1": "desapego",
+    "1": "interés",
+    "2": "pasión"
+  }
 }
