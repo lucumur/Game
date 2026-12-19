@@ -17,6 +17,7 @@ ready.then(async()=>{
       fetchDato("datos/atributos.json").then(r=>r.ok?r.json():null).catch(()=>null)
     ]);
     if(typeof setAtributosData==="function")setAtributosData(atr);
+    await fetchDato("datos/caracter.json").then(r=>r.ok?r.json():null).then(d=>{if(typeof setCaracterData==="function")setCaracterData(d)}).catch(()=>{});
     LIBRO=per;
     SIMBOLOS=Array.isArray(sim)?sim:[];
     OCUP_DB=ocu||{};

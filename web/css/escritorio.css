@@ -1590,3 +1590,20 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-est-hoja tfoot td{border-top:1px solid rgba(42,32,22,.5);font-weight:700;padding-top:3px}
 .gab-est-nota{margin:0}
 .gab-reg-trab-izq>.gab-tapis-estimas{margin-top:12px;display:grid;gap:6px}
+/* Sistema cortesano: 4 minirrejillas de carácter en el Perfil */
+.car-rejillas{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin:4px 0 10px}
+.car-rej{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.8rem}
+.car-tit{font-size:.86rem}
+.car-box{display:flex;align-items:center;gap:3px}
+.car-y{writing-mode:vertical-rl;transform:rotate(180deg);color:var(--muted);font-size:.72rem}
+.car-x{color:var(--muted);font-size:.72rem}
+.car-grid{display:grid;grid-template-columns:repeat(4,18px);grid-template-rows:repeat(4,18px);gap:2px;border:1px solid var(--line);padding:2px;border-radius:4px}
+.car-cell{display:block;border-radius:3px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
+.car-cell.inner{background:rgba(255,255,255,.03)}
+.car-cell.on{background:var(--accent);border-color:var(--accent)}
+.car-nom{font-weight:600;text-align:center}
+.car-nom.vacio{color:var(--muted);font-weight:normal;font-style:italic}
+.car-chips{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 10px}
+.car-chip{border:1px solid var(--line);border-radius:12px;padding:1px 9px;font-size:.84rem}
+.car-chip.fuerte{border-color:var(--accent);font-weight:700}
+.car-chip.persona{font-style:italic}

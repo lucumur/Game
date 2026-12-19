@@ -152,7 +152,7 @@ function perfilV2El(c,body){
   });
   if(hdl.childElementCount)body.append(el("span",{class:"label"},"Habilidades (0–10)"),hdl);
   const rdl=el("dl",{});
-  (ATRIB.rasgos||[]).forEach(r=>{
+  if(!c.caracter)(ATRIB.rasgos||[]).forEach(r=>{
     const v=+a.rasgos?.[r.id]; if(!v)return;
     dlPair(rdl,r.nombre,dotsEl(v,v<3?r.bajo:v>3?r.alto:"",doc.includes(r.id)));
   });
@@ -165,6 +165,70 @@ function perfilV2El(c,body){
     });
     if(gdl.childElementCount)body.append(el("span",{class:"label"},tit),gdl);
   });
+}
+
+/* ---------- Sistema cortesano (datos/caracter.json) ----------
+   8 ejes en 4 rejillas 4×4 (−2, −1, +1, +2) + objetos. Los rasgos visibles son derivados. */
+let CARACTER=null;
+function setCaracterData(d){CARACTER=d&&d.version===1?d:null}
+function carValor(k,c){
+  if(k.startsWith("obj:"))return c.objetos?.[k.slice(4)];
+  return c.ejes?.[k];
+}
+function carCumple(v,want){
+  if(v==null)return false;
+  if(want===1)return v>0; if(want===-1)return v<0; return v===want;
+}
+function carDerivados(c){
+  const out=[];
+  (CARACTER.derivados||[]).forEach(d=>{
+    const ks=Object.keys(d.cond||{});
+    if(!ks.length||!ks.every(k=>carCumple(carValor(k,c),d.cond[k])))return;
+    if(d.excluye&&Object.keys(d.excluye).some(k=>carCumple(carValor(k,c),d.excluye[k])))return;
+    const ejes=ks.filter(k=>!k.startsWith("obj:"));
+    const muy=ejes.length>0&&ejes.every(k=>Math.abs(carValor(k,c))===2)&&ks.every(k=>Math.abs(d.cond[k])!==2);
+    out.push({id:d.id,nombre:d.nombre,fuerte:muy,desc:[d.desc,d.moderno?"Hoy: "+d.moderno:""].filter(Boolean).join(" · "),doc:(c.doc||[]).includes(d.id)});
+  });
+  (c.objetos?.personas||[]).forEach(p=>{
+    if(!p||p.v==null)return;
+    const esp=(CARACTER.personas_especiales||[]).find(e=>e.tipo===p.tipo&&e.v===p.v&&Object.keys(e.cond||{}).every(k=>carCumple(carValor(k,c),e.cond[k])));
+    const t=esp?esp.nombre:CARACTER.personas_tipos?.[p.tipo]?.[String(p.v)];
+    if(t)out.push({id:"persona",nombre:t.replace("{n}",p.nombre||p.id||"?"),persona:p.id||null,doc:!!p.doc});
+  });
+  return out;
+}
+function carCasilla(v){return v==null?null:(v<0?v+2:v+1)} /* −2,−1,+1,+2 → 0..3 */
+function carRejillaEl(r,c){
+  const ex=CARACTER.ejes.find(e=>e.id===r.x), ey=CARACTER.ejes.find(e=>e.id===r.y);
+  const cx=carCasilla(c.ejes?.[r.x]), cy=carCasilla(c.ejes?.[r.y]);
+  const g=el("div",{class:"car-grid",role:"img"});
+  let nombre="";
+  for(let row=0;row<4;row++)for(let col=0;col<4;col++){
+    const yIdx=3-row, on=cx===col&&cy===yIdx, n=r.casillas[row][col];
+    const cls="car-cell"+(on?" on":"")+((row===0||row===3)&&(col===0||col===3)?" corner":(row>0&&row<3&&col>0&&col<3)?" inner":"");
+    g.append(el("i",{class:cls,title:n}));
+    if(on)nombre=n;
+  }
+  g.setAttribute("aria-label",r.nombre+": "+(nombre||"sin dato"));
+  const w=el("div",{class:"car-rej"},
+    el("b",{class:"car-tit"},r.nombre),
+    el("div",{class:"car-box"},el("span",{class:"car-y"},ey.nombre),g),
+    el("span",{class:"car-x"},ex.nombre),
+    el("span",{class:"car-nom"+(nombre?"":" vacio")},nombre||"sin dato"));
+  w.title=ex.nombre+": "+ex.neg+" ↔ "+ex.pos+" · "+ey.nombre+": "+ey.neg+" ↔ "+ey.pos;
+  return w;
+}
+function caracterEl(c,body){
+  const k=c.caracter; if(!k||!CARACTER)return false;
+  body.append(el("span",{class:"label"},"Carácter"));
+  body.append(el("div",{class:"car-rejillas"},...CARACTER.rejillas.map(r=>carRejillaEl(r,k))));
+  const ds=carDerivados(k);
+  if(ds.length){
+    const chips=el("div",{class:"car-chips"});
+    ds.forEach(d=>{const ch=el("span",{class:"car-chip"+(d.persona!==undefined?" persona":"")+(d.fuerte?" fuerte":""),title:[d.fuerte?"Intenso":"",d.desc||""].filter(Boolean).join(" · ")},d.nombre);if(d.doc)ch.append(docMark());chips.append(ch)});
+    body.append(el("span",{class:"label"},"Rasgos"),chips);
+  }
+  return true;
 }
 
 /* Marca de dato documentado: ✅ como en el resto del juego (la clase "doc" es la de los papeles del escritorio). */
@@ -634,6 +698,7 @@ function renderFichaPersonaje5Tabs(c,container){
     if(t==="perfil"){
       let algo=false;
       const v2=!!(c.atributos&&ATRIB);
+      if(caracterEl(c,body))algo=true;
       if(v2){algo=true;perfilV2El(c,body)}
       if(!v2&&c.habilidades){
         algo=true;
@@ -647,7 +712,7 @@ function renderFichaPersonaje5Tabs(c,container){
         });
         body.append(el("div",{class:"pane-h"},el("span",{class:"label"},"Habilidades (0–10)"),el("button",{type:"button",class:"btn sm",onclick:()=>abrirGuiaHab("erudicion")},"? Guía 0–10")),hdl);
       }
-      if(!v2&&c.rasgos&&Object.keys(c.rasgos).length){
+      if(!v2&&!(c.caracter&&CARACTER)&&c.rasgos&&Object.keys(c.rasgos).length){
         const rdl=el("dl",{}), rd=c.rasgos_doc||[];
         RAS.forEach(([k,n,a,b])=>{const v=+c.rasgos[k];if(!v||v===3)return;dlPair(rdl,n,dotsEl(v,v<3?a:b,rd.includes(k)))});
         if(rdl.childElementCount){algo=true;body.append(el("span",{class:"label"},"Rasgos (1–5 · los demás, neutros)"),rdl)}
