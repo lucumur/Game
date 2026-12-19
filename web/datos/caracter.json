@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes en 4 rejillas 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran.",
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran.",
   "escala": [
     -2,
     -1,
@@ -55,6 +55,18 @@
       "nombre": "Constancia",
       "neg": "Voluble",
       "pos": "Tenaz"
+    },
+    {
+      "id": "astucia",
+      "nombre": "Astucia",
+      "neg": "Cándido",
+      "pos": "Astuto"
+    },
+    {
+      "id": "pericia",
+      "nombre": "Pericia",
+      "neg": "Inexperto",
+      "pos": "Experto"
     }
   ],
   "rejillas": [
@@ -183,6 +195,38 @@
           "Indolente",
           "Veleidoso",
           "Sanguíneo"
+        ]
+      ]
+    },
+    {
+      "id": "oficio",
+      "nombre": "El oficio",
+      "x": "astucia",
+      "y": "pericia",
+      "casillas": [
+        [
+          "Erudito ingenuo",
+          "Magistrado probo",
+          "Hombre de Estado",
+          "Consumado"
+        ],
+        [
+          "Técnico",
+          "Oficial capaz",
+          "Hábil",
+          "Político"
+        ],
+        [
+          "Ingenuo",
+          "Mediocre",
+          "Despierto",
+          "Intrigante"
+        ],
+        [
+          "Inocente",
+          "Novicio",
+          "Listo sin oficio",
+          "Aventurero"
         ]
       ]
     }
@@ -336,7 +380,7 @@
       "nombre": "Discreción",
       "cond": {
         "confianza": -1,
-        "reactividad": -1
+        "astucia": 1
       }
     },
     {
@@ -527,6 +571,36 @@
       "nombre": "Austero",
       "cond": {
         "obj:placer": -2
+      }
+    },
+    {
+      "id": "astuto",
+      "nombre": "Astuto",
+      "cond": {
+        "astucia": 1
+      }
+    },
+    {
+      "id": "perito",
+      "nombre": "Perito",
+      "cond": {
+        "pericia": 2
+      }
+    },
+    {
+      "id": "manipulable",
+      "nombre": "Manipulable",
+      "cond": {
+        "astucia": -1,
+        "confianza": 1
+      }
+    },
+    {
+      "id": "intrigante",
+      "nombre": "Intrigante",
+      "cond": {
+        "astucia": 2,
+        "escrupulo": -1
       }
     }
   ]

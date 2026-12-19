@@ -805,7 +805,9 @@
         "deferencia": -2,
         "escrupulo": -2,
         "reactividad": -1,
-        "constancia": -1
+        "constancia": -1,
+        "astucia": 1,
+        "pericia": 2
       },
       "objetos": {
         "dios": -2,
@@ -856,6 +858,14 @@
           "rey": {
             "conf": "confirmado",
             "nota": "Protección y cuidado de Luis XV durante la Regencia"
+          },
+          "astucia": {
+            "conf": "probable",
+            "nota": "Inteligencia viva, pero Dubois lo maneja"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Experiencia militar (Turín, España) y de gobierno"
           }
         }
       }
@@ -1637,7 +1647,9 @@
         "deferencia": -1,
         "escrupulo": -2,
         "reactividad": 2,
-        "constancia": 2
+        "constancia": 2,
+        "astucia": 2,
+        "pericia": 2
       },
       "objetos": {
         "dios": -1,
@@ -1707,6 +1719,14 @@
           "casa": {
             "conf": "probable",
             "nota": "Hijo de boticario de Brive; oculta su origen"
+          },
+          "astucia": {
+            "conf": "confirmado",
+            "nota": "Negociador de la Triple y la Cuádruple Alianza"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "Diplomacia (habilidad 9)"
           }
         }
       }
@@ -2655,7 +2675,9 @@
         "deferencia": -1,
         "escrupulo": -1,
         "reactividad": 1,
-        "constancia": -1
+        "constancia": -1,
+        "astucia": -1,
+        "pericia": -1
       },
       "objetos": {
         "dios": null,
@@ -2702,6 +2724,13 @@
           "personas": {
             "conf": "probable",
             "nota": "Mme de Prie, amante; fecha de inicio de la relación sin verificar"
+          },
+          "astucia": {
+            "conf": "probable",
+            "nota": "Saint-Simon (hostil) le niega luces; lo manejan Mme de Prie y los Pâris"
+          },
+          "pericia": {
+            "conf": "probable"
           }
         }
       }
