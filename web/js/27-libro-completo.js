@@ -197,15 +197,25 @@ function carDerivados(c){
   });
   return out;
 }
-function carCasilla(v){return v==null?null:(v<0?v+2:v+1)} /* −2,−1,+1,+2 → 0..3 */
+function carCasilla(v){return v==null?null:(v<0?v+2:v+1)} /* −2,−1,+1,+2(,+3) → 0..3(4) */
+function carConEntrada(cond,c,e){
+  return Object.keys(cond||{}).every(k=>k==="per"?(e?.pericia??-9)>=cond[k]:k==="v"?(e?.v??-9)>=cond[k]:carCumple(carValor(k,c),cond[k]));
+}
+function carEspecieTxt(e,c){
+  const sp=(CARACTER.especies||[]).find(x=>x.id===e.especie); if(!sp)return null;
+  const est=(sp.estilos||[]).find(x=>carConEntrada(x.cond,c,e));
+  const g=e.pericia!=null?(CARACTER.pericia_grados||{})[String(e.pericia)]||"":"";
+  return {txt:sp.nombre+(g?" "+g:"")+(est?" · "+est.nombre:""),obj:sp.objeto};
+}
 function carRejillaEl(r,c){
   const ex=CARACTER.ejes.find(e=>e.id===r.x), ey=CARACTER.ejes.find(e=>e.id===r.y);
   const cx=carCasilla(c.ejes?.[r.x]), cy=carCasilla(c.ejes?.[r.y]);
-  const g=el("div",{class:"car-grid",role:"img"});
+  const g=el("div",{class:"car-grid",role:"img"}), R=r.casillas.length;
+  g.style.gridTemplateRows="repeat("+R+",18px)";
   let nombre="";
-  for(let row=0;row<4;row++)for(let col=0;col<4;col++){
-    const yIdx=3-row, on=cx===col&&cy===yIdx, n=r.casillas[row][col];
-    const cls="car-cell"+(on?" on":"")+((row===0||row===3)&&(col===0||col===3)?" corner":(row>0&&row<3&&col>0&&col<3)?" inner":"");
+  for(let row=0;row<R;row++)for(let col=0;col<4;col++){
+    const yIdx=R-1-row, on=cx===col&&cy===yIdx, n=r.casillas[row][col];
+    const cls="car-cell"+(on?" on":"")+((row===0||row===R-1)&&(col===0||col===3)?" corner":(row>0&&row<R-1&&col>0&&col<3)?" inner":"");
     g.append(el("i",{class:cls,title:n}));
     if(on)nombre=n;
   }
@@ -220,7 +230,9 @@ function carRejillaEl(r,c){
   return w;
 }
 function caracterEl(c,body){
-  const k=c.caracter; if(!k||!CARACTER)return false;
+  const k0=c.caracter; if(!k0||!CARACTER)return false;
+  const k={...k0,ejes:{...k0.ejes}};
+  if(k0.oficios?.length&&k0.oficios[0].pericia!=null)k.ejes.pericia=k0.oficios[0].pericia;
   body.append(el("span",{class:"label"},"Carácter"));
   body.append(el("div",{class:"car-rejillas"},...CARACTER.rejillas.map(r=>carRejillaEl(r,k))));
   const ds=carDerivados(k);
@@ -228,6 +240,19 @@ function caracterEl(c,body){
     const chips=el("div",{class:"car-chips"});
     ds.forEach(d=>{const ch=el("span",{class:"car-chip"+(d.persona!==undefined?" persona":"")+(d.fuerte?" fuerte":""),title:[d.fuerte?"Intenso":"",d.desc||""].filter(Boolean).join(" · ")},d.nombre);if(d.doc)ch.append(docMark());chips.append(ch)});
     body.append(el("span",{class:"label"},"Rasgos"),chips);
+  }
+  const ofs=(k0.oficios||[]).map(e=>carEspecieTxt(e,k)).filter(Boolean);
+  if(ofs.length){
+    const ch=el("div",{class:"car-chips"});
+    ofs.slice(0,3).forEach((o,i)=>ch.append(el("span",{class:"car-chip oficio"+(i===0?" fuerte":""),title:i===0?"Oficio principal":""},o.txt)));
+    if(ofs.length>3)ch.append(el("span",{class:"car-chip",title:ofs.slice(3).map(o=>o.txt).join(" · ")},"+"+(ofs.length-3)));
+    body.append(el("span",{class:"label"},"Oficio"),ch);
+  }
+  const vis=(k0.vicios||[]).filter(e=>e.v>0).map(e=>carEspecieTxt(e,k)).filter(Boolean);
+  if(vis.length){
+    const ch=el("div",{class:"car-chips"});
+    vis.forEach(o=>ch.append(el("span",{class:"car-chip vicio"},o.txt)));
+    body.append(el("span",{class:"label"},"Vicios"),ch);
   }
   return true;
 }
