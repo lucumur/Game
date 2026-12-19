@@ -795,6 +795,70 @@
           }
         }
       }
+    },
+    "caracter": {
+      "ejes": {
+        "amor_propio": -1,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": 2,
+        "deferencia": -2,
+        "escrupulo": -2,
+        "reactividad": -1,
+        "constancia": -1
+      },
+      "objetos": {
+        "dios": -2,
+        "rey": 2,
+        "casa": 1,
+        "riqueza": -1,
+        "gloria": 1,
+        "amor": -1,
+        "placer": 2,
+        "personas": []
+      },
+      "doc": [
+        "libertino",
+        "voluptuoso",
+        "fiel_trono"
+      ],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires",
+          "Petitfils, Le Régent (1986)",
+          "Dupilet, La Régence absolue (2011)"
+        ],
+        "valores": {
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Débonnaireté y clemencia (Cellamare); contrapeso: ejecuciones de Pontcallec en 1720"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Saint-Simon insiste en su falta de ambición personal"
+          },
+          "escrupulo": {
+            "conf": "confirmado",
+            "nota": "Libertinaje y soupers del Palais-Royal"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Irreverencia religiosa y social; pero respeto escrupuloso por Luis XV (objeto rey)"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Irresolución y hastío, según Saint-Simon"
+          },
+          "amor": {
+            "conf": "probable",
+            "nota": "Muchas amantes; regla atribuida de no dejarlas intervenir en asuntos de Estado"
+          },
+          "rey": {
+            "conf": "confirmado",
+            "nota": "Protección y cuidado de Luis XV durante la Regencia"
+          }
+        }
+      }
     }
   },
   {
@@ -1561,6 +1625,89 @@
         "erudicion": {
           "conf": "confirmado",
           "nota": "Doctor en teología; preceptor del Regente; Académie française (1722)"
+        }
+      }
+    },
+    "caracter": {
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 2,
+        "confianza": -2,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": -2,
+        "reactividad": 2,
+        "constancia": 2
+      },
+      "objetos": {
+        "dios": -1,
+        "rey": null,
+        "casa": -1,
+        "riqueza": 2,
+        "gloria": 1,
+        "amor": null,
+        "placer": null,
+        "personas": [
+          {
+            "id": "p03",
+            "nombre": "Orleans",
+            "v": 2,
+            "tipo": "señor",
+            "doc": true
+          }
+        ]
+      },
+      "doc": [
+        "ambicion",
+        "laboriosidad",
+        "reactividad"
+      ],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires (muy hostil)",
+          "Dupilet, Le cardinal Dubois (2015)",
+          "Chaussinand-Nogaret, Le cardinal Dubois (2000)"
+        ],
+        "valores": {
+          "apetito": {
+            "conf": "confirmado",
+            "nota": "Ascenso de preceptor a cardenal y primer ministro"
+          },
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Vanidad del capelo, no de cuna: oculta su origen"
+          },
+          "confianza": {
+            "conf": "probable",
+            "nota": "Red propia de agentes; desconfía de la vieja corte"
+          },
+          "benevolencia": {
+            "conf": "probable"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Desdén por jerarquías y Parlamento; deferencia solo hacia Orleans (personas)"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "Fama de impío y licencioso, sobre todo por Saint-Simon (hostil)"
+          },
+          "reactividad": {
+            "conf": "confirmado",
+            "nota": "Arrebatos de cólera; Saint-Simon los exagera"
+          },
+          "constancia": {
+            "conf": "confirmado",
+            "nota": "Trabajador infatigable; 35 años de servicio a Orleans"
+          },
+          "riqueza": {
+            "conf": "probable",
+            "nota": "Acumulación de beneficios eclesiásticos; cifras sin verificar"
+          },
+          "casa": {
+            "conf": "probable",
+            "nota": "Hijo de boticario de Brive; oculta su origen"
+          }
         }
       }
     }
@@ -2496,6 +2643,66 @@
         },
         "erudicion": {
           "conf": "probable"
+        }
+      }
+    },
+    "caracter": {
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": 1,
+        "confianza": 1,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": -1,
+        "reactividad": 1,
+        "constancia": -1
+      },
+      "objetos": {
+        "dios": null,
+        "rey": 1,
+        "casa": 2,
+        "riqueza": 2,
+        "gloria": 1,
+        "amor": 1,
+        "placer": null,
+        "personas": [
+          {
+            "nombre": "Mme de Prie",
+            "v": 2,
+            "tipo": "amante",
+            "doc": true
+          }
+        ]
+      },
+      "doc": [
+        "orgullo_sangre",
+        "codicia"
+      ],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires (hostil)",
+          "Marais, Journal"
+        ],
+        "valores": {
+          "casa": {
+            "conf": "confirmado",
+            "nota": "Campaña de los príncipes de la sangre contra los legitimados (1716–1718)"
+          },
+          "riqueza": {
+            "conf": "confirmado",
+            "nota": "Fortuna hecha con el Sistema de Law"
+          },
+          "amor_propio": {
+            "conf": "probable"
+          },
+          "confianza": {
+            "conf": "probable",
+            "nota": "Manejable por Mme de Prie y los Pâris"
+          },
+          "personas": {
+            "conf": "probable",
+            "nota": "Mme de Prie, amante; fecha de inicio de la relación sin verificar"
+          }
         }
       }
     }

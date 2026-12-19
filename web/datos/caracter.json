@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes en 4 rejillas 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran.",
+  "escala": [
+    -2,
+    -1,
+    1,
+    2
+  ],
+  "ejes": [
+    {
+      "id": "amor_propio",
+      "nombre": "Amor propio",
+      "neg": "Modesto",
+      "pos": "Soberbio"
+    },
+    {
+      "id": "apetito",
+      "nombre": "Apetito",
+      "neg": "Contento",
+      "pos": "Ambicioso"
+    },
+    {
+      "id": "confianza",
+      "nombre": "Confianza",
+      "neg": "Receloso",
+      "pos": "Confiado"
+    },
+    {
+      "id": "benevolencia",
+      "nombre": "Benevolencia",
+      "neg": "Duro",
+      "pos": "Clemente"
+    },
+    {
+      "id": "deferencia",
+      "nombre": "Deferencia",
+      "neg": "Insumiso",
+      "pos": "Sumiso"
+    },
+    {
+      "id": "escrupulo",
+      "nombre": "Escrúpulo",
+      "neg": "Laxo",
+      "pos": "Riguroso"
+    },
+    {
+      "id": "reactividad",
+      "nombre": "Reactividad",
+      "neg": "Lento",
+      "pos": "Vivo"
+    },
+    {
+      "id": "constancia",
+      "nombre": "Constancia",
+      "neg": "Voluble",
+      "pos": "Tenaz"
+    }
+  ],
+  "rejillas": [
+    {
+      "id": "yo",
+      "nombre": "El yo",
+      "x": "amor_propio",
+      "y": "apetito",
+      "casillas": [
+        [
+          "Apóstol",
+          "Servidor ávido",
+          "Arribista",
+          "Usurpador"
+        ],
+        [
+          "Fámulo celoso",
+          "Trabajador",
+          "Pretendiente",
+          "Faccioso"
+        ],
+        [
+          "Desprendido",
+          "Sencillo",
+          "Pagado de sí",
+          "Vanidoso"
+        ],
+        [
+          "Asceta",
+          "Retirado",
+          "Rentista ufano",
+          "Grand seigneur"
+        ]
+      ]
+    },
+    {
+      "id": "otros",
+      "nombre": "Los otros",
+      "x": "confianza",
+      "y": "benevolencia",
+      "casillas": [
+        [
+          "Padre vigilante",
+          "Caritativo cauto",
+          "Bondadoso",
+          "Alma cándida"
+        ],
+        [
+          "Reservado justo",
+          "Discreto amable",
+          "Afable",
+          "Franco"
+        ],
+        [
+          "Desconfiado",
+          "Frío",
+          "Llano",
+          "Rudo"
+        ],
+        [
+          "Vengativo",
+          "Implacable",
+          "Duro",
+          "Brutal"
+        ]
+      ]
+    },
+    {
+      "id": "orden",
+      "nombre": "El orden",
+      "x": "deferencia",
+      "y": "escrupulo",
+      "casillas": [
+        [
+          "Rigorista rebelde",
+          "Censor",
+          "Observante",
+          "Ritualista"
+        ],
+        [
+          "Frondeur",
+          "Independiente",
+          "Cumplidor",
+          "Fiel súbdito"
+        ],
+        [
+          "Indócil",
+          "Desenvuelto",
+          "Acomodaticio",
+          "Cortesano dócil"
+        ],
+        [
+          "Libertino",
+          "Esprit fort",
+          "Complaciente",
+          "Servil"
+        ]
+      ]
+    },
+    {
+      "id": "temple",
+      "nombre": "El temple",
+      "x": "reactividad",
+      "y": "constancia",
+      "casillas": [
+        [
+          "Melancólico",
+          "Perseverante",
+          "Obstinado",
+          "Colérico"
+        ],
+        [
+          "Paciente",
+          "Constante",
+          "Resuelto",
+          "Apasionado"
+        ],
+        [
+          "Plácido",
+          "Sosegado",
+          "Animado",
+          "Impulsivo"
+        ],
+        [
+          "Flemático",
+          "Indolente",
+          "Veleidoso",
+          "Sanguíneo"
+        ]
+      ]
+    }
+  ],
+  "objetos": [
+    {
+      "id": "dios",
+      "nombre": "Dios",
+      "desc": "Devoción hacia Dios y la Iglesia"
+    },
+    {
+      "id": "rey",
+      "nombre": "Rey",
+      "desc": "Apego al trono y a la persona del rey"
+    },
+    {
+      "id": "casa",
+      "nombre": "Casa",
+      "desc": "Orgullo de linaje"
+    },
+    {
+      "id": "riqueza",
+      "nombre": "Riqueza",
+      "desc": "Deseo de dinero y bienes"
+    },
+    {
+      "id": "gloria",
+      "nombre": "Gloria",
+      "desc": "Celo por la reputación y el honor (la gloire)"
+    },
+    {
+      "id": "amor",
+      "nombre": "Amor",
+      "desc": "Disposición amorosa en general; las personas amadas van en personas"
+    },
+    {
+      "id": "placer",
+      "nombre": "Placer",
+      "desc": "Busca del placer y en qué lo encuentra"
+    }
+  ],
+  "personas_tipos": {
+    "señor": {
+      "2": "Criatura de {n}",
+      "1": "Leal a {n}",
+      "-1": "Desafecto a {n}",
+      "-2": "Enemigo de {n}"
+    },
+    "amigo": {
+      "2": "Íntimo de {n}",
+      "1": "Amigo de {n}",
+      "-1": "Distante de {n}",
+      "-2": "Enemigo de {n}"
+    },
+    "amante": {
+      "2": "Rendido a {n}",
+      "1": "Amante de {n}",
+      "-1": "Cansado de {n}",
+      "-2": "Harto de {n}"
+    }
+  },
+  "personas_especiales": [
+    {
+      "tipo": "amante",
+      "v": 2,
+      "cond": {
+        "confianza": 1
+      },
+      "nombre": "Dominado por {n}"
+    },
+    {
+      "tipo": "amante",
+      "v": 1,
+      "cond": {
+        "confianza": -1
+      },
+      "nombre": "Celoso de {n}"
+    },
+    {
+      "tipo": "amante",
+      "v": 2,
+      "cond": {
+        "confianza": -1
+      },
+      "nombre": "Celoso de {n}"
+    }
+  ],
+  "derivados": [
+    {
+      "id": "ambicion",
+      "nombre": "Ambición",
+      "cond": {
+        "apetito": 1
+      }
+    },
+    {
+      "id": "vanidad",
+      "nombre": "Vanidad",
+      "cond": {
+        "amor_propio": 1
+      }
+    },
+    {
+      "id": "orgullo_sangre",
+      "nombre": "Orgullo de sangre",
+      "cond": {
+        "amor_propio": 1,
+        "obj:casa": 1
+      }
+    },
+    {
+      "id": "generosidad",
+      "nombre": "Generosidad",
+      "cond": {
+        "apetito": -1,
+        "benevolencia": 1
+      }
+    },
+    {
+      "id": "laboriosidad",
+      "nombre": "Laboriosidad",
+      "cond": {
+        "apetito": 1,
+        "constancia": 1
+      }
+    },
+    {
+      "id": "compasion",
+      "nombre": "Compasión",
+      "cond": {
+        "benevolencia": 1
+      }
+    },
+    {
+      "id": "credulidad",
+      "nombre": "Credulidad",
+      "cond": {
+        "confianza": 2
+      }
+    },
+    {
+      "id": "franqueza",
+      "nombre": "Franqueza",
+      "cond": {
+        "confianza": 1,
+        "reactividad": 1
+      }
+    },
+    {
+      "id": "discrecion",
+      "nombre": "Discreción",
+      "cond": {
+        "confianza": -1,
+        "reactividad": -1
+      }
+    },
+    {
+      "id": "prudencia",
+      "nombre": "Prudencia",
+      "cond": {
+        "reactividad": -1,
+        "constancia": 1
+      }
+    },
+    {
+      "id": "rencor",
+      "nombre": "Rencor",
+      "cond": {
+        "benevolencia": -1,
+        "confianza": -1,
+        "constancia": 1
+      }
+    },
+    {
+      "id": "obediencia",
+      "nombre": "Obediencia",
+      "cond": {
+        "deferencia": 1
+      }
+    },
+    {
+      "id": "ceremonia",
+      "nombre": "Ceremonia",
+      "cond": {
+        "deferencia": 1,
+        "escrupulo": 1
+      }
+    },
+    {
+      "id": "rigor",
+      "nombre": "Rigor",
+      "cond": {
+        "escrupulo": 1
+      }
+    },
+    {
+      "id": "piedad",
+      "nombre": "Piedad",
+      "cond": {
+        "obj:dios": 1
+      }
+    },
+    {
+      "id": "lealtad",
+      "nombre": "Lealtad",
+      "cond": {
+        "deferencia": 1,
+        "constancia": 1
+      }
+    },
+    {
+      "id": "reactividad",
+      "nombre": "Reactividad",
+      "cond": {
+        "reactividad": 1
+      }
+    },
+    {
+      "id": "constancia",
+      "nombre": "Constancia",
+      "cond": {
+        "constancia": 1
+      }
+    },
+    {
+      "id": "fiel_trono",
+      "nombre": "Fiel al trono",
+      "cond": {
+        "obj:rey": 1
+      }
+    },
+    {
+      "id": "frondeur",
+      "nombre": "Frondeur",
+      "cond": {
+        "obj:rey": -1
+      }
+    },
+    {
+      "id": "codicia",
+      "nombre": "Codicioso",
+      "cond": {
+        "obj:riqueza": 1
+      }
+    },
+    {
+      "id": "venal",
+      "nombre": "Venal",
+      "cond": {
+        "obj:riqueza": 1,
+        "escrupulo": -1
+      }
+    },
+    {
+      "id": "avaro",
+      "nombre": "Avaro",
+      "cond": {
+        "obj:riqueza": 1,
+        "apetito": -1
+      }
+    },
+    {
+      "id": "desprendido",
+      "nombre": "Desprendido",
+      "cond": {
+        "obj:riqueza": -1
+      }
+    },
+    {
+      "id": "gloria",
+      "nombre": "Celoso de su gloria",
+      "cond": {
+        "obj:gloria": 1
+      }
+    },
+    {
+      "id": "enamoradizo",
+      "nombre": "Enamoradizo",
+      "cond": {
+        "obj:amor": 1
+      }
+    },
+    {
+      "id": "libertino",
+      "nombre": "Libertino",
+      "cond": {
+        "obj:amor": -1,
+        "escrupulo": -1
+      }
+    },
+    {
+      "id": "voluptuoso",
+      "nombre": "Voluptuoso",
+      "cond": {
+        "obj:placer": 2
+      }
+    },
+    {
+      "id": "cruel_por_gusto",
+      "nombre": "Cruel por gusto",
+      "cond": {
+        "obj:placer": 1,
+        "benevolencia": -1
+      },
+      "moderno": "sadismo"
+    },
+    {
+      "id": "penitente",
+      "nombre": "Penitente",
+      "cond": {
+        "obj:placer": 1,
+        "amor_propio": -1,
+        "escrupulo": 1
+      },
+      "moderno": "masoquismo; con Dios +, mortificación"
+    },
+    {
+      "id": "singular",
+      "nombre": "Singular",
+      "cond": {
+        "obj:placer": 1,
+        "deferencia": -1,
+        "escrupulo": -1
+      },
+      "moderno": "excentricidad"
+    },
+    {
+      "id": "pacifico",
+      "nombre": "Pacífico",
+      "cond": {
+        "obj:placer": 1,
+        "benevolencia": 1,
+        "reactividad": -1
+      },
+      "excluye": {
+        "obj:gloria": 1
+      },
+      "moderno": "pacifismo"
+    },
+    {
+      "id": "austero",
+      "nombre": "Austero",
+      "cond": {
+        "obj:placer": -2
+      }
+    }
+  ]
+}
