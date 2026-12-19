@@ -157,14 +157,7 @@ function perfilV2El(c,body){
     dlPair(rdl,r.nombre,dotsEl(v,v<3?r.bajo:v>3?r.alto:"",doc.includes(r.id)));
   });
   if(rdl.childElementCount)body.append(el("span",{class:"label"},"Rasgos (1–5)"),rdl);
-  [["corporal","Corporal"],["intelectos","Intelecto"]].forEach(([g,tit])=>{
-    const vals=a[g]||{}, notas=a[g+"_notas"]||{}, gdl=el("dl",{});
-    (ATRIB[g]||[]).forEach(x=>{
-      const v=+vals[x.id]; if(!v)return;
-      dlPair(gdl,x.nombre,dotsEl(v,notas[x.id]||"",doc.includes(x.id)));
-    });
-    if(gdl.childElementCount)body.append(el("span",{class:"label"},tit),gdl);
-  });
+  /* Corporal va en «Cualidades innatas» en palabras; intelecto retirado (lo cubre la rejilla El oficio). */
 }
 
 /* ---------- Sistema cortesano (datos/caracter.json) ----------
@@ -257,6 +250,20 @@ function caracterEl(c,body){
   return true;
 }
 
+/* Palabras en lugar de puntos y barras (Perfil) */
+const CUAL_PAL={belleza:["ninguna","escasa","corriente","notable","extraordinaria"],constitucion:["débil","frágil","regular","robusta","férrea"],
+  fertilidad:["nula","baja","media","alta","muy alta"],voz:["pobre","débil","correcta","buena","excepcional"],_:["muy pobre","pobre","normal","buena","excelente"]};
+const NIVEL_PAL={idiomas:["nociones","básico","competente","fluido","perfecto"],talentos:["escaso","discreto","notable","brillante","excepcional"],
+  aficiones:["ocasional","frecuente","asidua","apasionada","absorbente"]};
+function nivelPalabra(k,v){const n=+v||0;return (NIVEL_PAL[k]||NIVEL_PAL.talentos)[Math.max(0,Math.min(4,Math.ceil(n/2)-1))]}
+function perfilCorporalPalabras(c,dl){
+  const a=c.atributos||{}, vals=a.corporal||{}, notas=a.corporal_notas||{}, doc=a.doc||[];
+  (ATRIB?.corporal||[]).forEach(x=>{
+    const v=+vals[x.id]; if(!v)return;
+    const t=notas[x.id]||(x.id==="cara"?CUAL_PAL.belleza:CUAL_PAL._)[Math.max(1,Math.min(5,v))-1];
+    dlPair(dl,x.nombre,el("span",{},t,doc.includes(x.id)?docMark():null));
+  });
+}
 /* Marca de dato documentado: ✅ como en el resto del juego (la clase "doc" es la de los papeles del escritorio). */
 function docMark(){return el("span",{class:"conf-ok doc-mark",title:"Documentado en fuentes","aria-label":"Documentado en fuentes"},"✅")}
 function dotsEl(v,word,doc){
@@ -743,23 +750,34 @@ function renderFichaPersonaje5Tabs(c,container){
         RAS.forEach(([k,n,a,b])=>{const v=+c.rasgos[k];if(!v||v===3)return;dlPair(rdl,n,dotsEl(v,v<3?a:b,rd.includes(k)))});
         if(rdl.childElementCount){algo=true;body.append(el("span",{class:"label"},"Rasgos (1–5 · los demás, neutros)"),rdl)}
       }
-      if(!v2&&c.cualidades){
-        const cd=c.cualidades_doc||[], cdl=el("dl",{});
-        CUAL.forEach(([k,l])=>{
-          const v=c.cualidades[k]; if(v==null||v==="")return;
-          if(typeof v==="number")dlPair(cdl,l,dotsEl(v,"",cd.includes(k)));
-          else dlPair(cdl,l,el("span",{},v===true?"Sí":String(v),cd.includes(k)?docMark():null));
-        });
+      {
+        /* Cualidades innatas en palabras (sin gráficos): belleza, constitución, estatura, salud, aspecto… */
+        const cdl=el("dl",{}), cd=c.cualidades_doc||[];
+        const word=(t,v,doc)=>el("span",{},t,doc?docMark():null);
+        if(v2)perfilCorporalPalabras(c,cdl);
+        else if(c.cualidades){
+          CUAL.forEach(([k,l])=>{
+            if(k==="intelecto"||k==="memoria")return;
+            const v=c.cualidades[k]; if(v==null||v==="")return;
+            const t=typeof v==="number"?(CUAL_PAL[k]||CUAL_PAL._)[Math.max(1,Math.min(5,v))-1]:v===true?"Sí":String(v);
+            dlPair(cdl,l,word(t,v,cd.includes(k)));
+          });
+        }
+        if(c.innatos){
+          dlPair(cdl,"Salud",c.innatos.salud);
+          dlPair(cdl,"Aspecto",c.innatos.aspecto);
+          if(!(c.caracter&&CARACTER))dlPair(cdl,"Temperamento",c.innatos.temperamento);
+        }
         if(cdl.childElementCount){algo=true;body.append(el("span",{class:"label"},"Cualidades innatas"),cdl)}
-      }
-      if(!v2&&c.innatos){
-        const idl=el("dl",{}); INN.forEach(([k,l])=>dlPair(idl,l,c.innatos[k]));
-        if(idl.childElementCount){algo=true;body.append(el("span",{class:"label"},"Innatos (resumen)"),idl)}
       }
       [["aficiones","Aficiones"],["talentos","Talentos"],["idiomas","Idiomas"]].forEach(([k,tit])=>{
         const xs=c[k]||[]; if(!xs.length)return; algo=true;
-        const ldl=el("dl",{}); xs.forEach(x=>dlPair(ldl,x.n,nivelBarEl(x)));
-        body.append(el("span",{class:"label"},tit),ldl);
+        const ldl=el("dl",{});
+        xs.forEach(x=>{
+          if(typeof x==="string"){ldl.append(el("dt",{},x.charAt(0).toUpperCase()+x.slice(1)),el("dd",{},""));return}
+          dlPair(ldl,x.n,el("span",{},nivelPalabra(k,x.v),x.doc?docMark():null));
+        });
+        if(ldl.childElementCount)body.append(el("span",{class:"label"},tit),ldl);
       });
       if(!algo)body.append(el("p",{class:"note"},"Sin perfil de habilidades ni rasgos cargado."));
       return;
