@@ -602,6 +602,136 @@
         "astucia": 2,
         "escrupulo": -1
       }
+    },
+    {
+      "id": "cabeza_religiosa",
+      "nombre": "Cabeza religiosa",
+      "cond": {
+        "astucia": 1,
+        "obj:dios": 2
+      },
+      "desc": "Candidato al capelo"
+    },
+    {
+      "id": "consejero_regio",
+      "nombre": "Consejero regio",
+      "cond": {
+        "astucia": 1,
+        "obj:rey": 2
+      }
+    },
+    {
+      "id": "cabeza_linaje",
+      "nombre": "Cabeza de linaje",
+      "cond": {
+        "astucia": 1,
+        "obj:casa": 2
+      }
+    },
+    {
+      "id": "hombre_negocios",
+      "nombre": "Hombre de negocios",
+      "cond": {
+        "astucia": 1,
+        "obj:riqueza": 2
+      }
+    },
+    {
+      "id": "cazador_honores",
+      "nombre": "Cazador de honores",
+      "cond": {
+        "astucia": 1,
+        "obj:gloria": 2
+      }
+    },
+    {
+      "id": "seductor",
+      "nombre": "Seductor",
+      "cond": {
+        "astucia": 1,
+        "obj:amor": 2
+      }
+    },
+    {
+      "id": "arbitro_placeres",
+      "nombre": "Árbitro de placeres",
+      "cond": {
+        "astucia": 1,
+        "obj:placer": 2
+      }
     }
-  ]
+  ],
+  "activacion": {
+    "regla": "Con un objeto en juego: eje efectivo = eje + peso × valor del objeto, redondeado hacia cero y acotado a ±2; si da 0, toma el signo del objeto. Peso 0.5 = «un poco» (solo mueve con el objeto en ±2). Personas: hacia esa persona el eje vale su v (señor → deferencia; amigo → confianza y benevolencia; amante → las tres). Aún sin motor: lo leerán los requisitos de las opciones con expediente.objetos_en_juego.",
+    "objetos": {
+      "dios": {
+        "en": "bula, beneficios, jansenistas, sacramentos, obispados",
+        "pesos": {
+          "escrupulo": 1,
+          "deferencia": 1,
+          "astucia": 0.5
+        }
+      },
+      "rey": {
+        "en": "persona, salud o autoridad de Luis XV",
+        "pesos": {
+          "deferencia": 1,
+          "astucia": 0.5
+        }
+      },
+      "casa": {
+        "en": "precedencia, rango, bodas, legitimados, herencias",
+        "pesos": {
+          "amor_propio": 1,
+          "astucia": 0.5
+        }
+      },
+      "riqueza": {
+        "en": "dinero, cargos venales, Compañía, pensiones, sobornos",
+        "pesos": {
+          "apetito": 1,
+          "escrupulo": -1,
+          "astucia": 0.5
+        }
+      },
+      "gloria": {
+        "en": "desaires, honores, mando, duelos",
+        "pesos": {
+          "amor_propio": 1,
+          "reactividad": 1,
+          "astucia": 0.5
+        }
+      },
+      "amor": {
+        "en": "galanteos, intervención de la persona amada",
+        "pesos": {
+          "benevolencia": 1,
+          "confianza": 1,
+          "astucia": 0.5
+        }
+      },
+      "placer": {
+        "en": "fiestas, cenas, juego, caza, ocio frente al deber",
+        "pesos": {
+          "reactividad": 1,
+          "constancia": -1,
+          "astucia": 0.5
+        }
+      }
+    },
+    "personas": {
+      "señor": [
+        "deferencia"
+      ],
+      "amigo": [
+        "confianza",
+        "benevolencia"
+      ],
+      "amante": [
+        "deferencia",
+        "confianza",
+        "benevolencia"
+      ]
+    }
+  }
 }
