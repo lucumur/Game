@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto.",
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto. Un valor de cond en lista ([\"1\",\"-1\"]) se cumple con cualquiera de ellos.",
   "escala": [
     -2,
     -1,
@@ -495,6 +495,19 @@
         "confianza": -1,
         "constancia": 1
       }
+    },
+    {
+      "id": "paciente",
+      "nombre": "Paciente",
+      "cond": {
+        "reactividad": -2,
+        "constancia": [
+          "1",
+          "-1"
+        ],
+        "obj:demas": 1
+      },
+      "desc": "El temple: impasible, constante o voluble, con Los demás +"
     },
     {
       "id": "obediencia",
