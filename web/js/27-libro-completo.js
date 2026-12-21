@@ -180,7 +180,7 @@ function carDerivados(c){
     if(d.excluye&&Object.keys(d.excluye).some(k=>carCumple(carValor(k,c),d.excluye[k])))return;
     const ejes=ks.filter(k=>!k.startsWith("obj:"));
     const muy=ejes.length>0&&ejes.every(k=>Math.abs(carValor(k,c))===2)&&ks.every(k=>Math.abs(d.cond[k])!==2);
-    out.push({id:d.id,nombre:d.nombre,fuerte:muy,desc:[d.desc,d.moderno?"Hoy: "+d.moderno:""].filter(Boolean).join(" · "),doc:(c.doc||[]).includes(d.id)});
+    out.push({id:d.id,nombre:(c.sexo==="F"&&d.nombre_f)||d.nombre,fuerte:muy,desc:[d.desc,d.moderno?"Hoy: "+d.moderno:""].filter(Boolean).join(" · "),doc:(c.doc||[]).includes(d.id)});
   });
   const sust=new Set((CARACTER.derivados||[]).filter(d=>d.sustituye&&out.some(o=>o.id===d.id)).flatMap(d=>d.sustituye));
   for(let i=out.length-1;i>=0;i--)if(sust.has(out[i].id))out.splice(i,1);
@@ -226,7 +226,7 @@ function carRejillaEl(r,c){
 }
 function caracterEl(c,body){
   const k0=c.caracter; if(!k0||!CARACTER)return false;
-  const k={...k0,ejes:{...k0.ejes}};
+  const k={...k0,ejes:{...k0.ejes},sexo:c.sexo};
   if(k0.oficios?.length&&k0.oficios[0].pericia!=null)k.ejes.pericia=k0.oficios[0].pericia;
   body.append(el("span",{class:"label"},"Carácter"));
   body.append(el("div",{class:"car-rejillas"},...CARACTER.rejillas.map(r=>carRejillaEl(r,k))));
