@@ -691,7 +691,21 @@
       "nombre": "Austero",
       "cond": {
         "obj:placer": -2
-      }
+      },
+      "desc": "Placer −2"
+    },
+    {
+      "id": "austero_riqueza",
+      "nombre": "Austero",
+      "cond": {
+        "amor_propio": "1",
+        "apetito": "-1",
+        "obj:riqueza": -2
+      },
+      "sustituye": [
+        "austero"
+      ],
+      "desc": "El yo: digno y contento, con Riqueza −2"
     },
     {
       "id": "astuto",
