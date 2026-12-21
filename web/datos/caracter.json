@@ -489,12 +489,28 @@
     },
     {
       "id": "rencor",
-      "nombre": "Rencor",
+      "nombre": "Rencoroso",
       "cond": {
         "benevolencia": -1,
         "confianza": -1,
         "constancia": 1
-      }
+      },
+      "nombre_f": "Rencorosa",
+      "desc": "Los otros: receloso y duro; El temple: constante"
+    },
+    {
+      "id": "rencor_gloria",
+      "nombre": "Rencoroso",
+      "nombre_f": "Rencorosa",
+      "cond": {
+        "reactividad": -2,
+        "constancia": 2,
+        "obj:gloria": 1
+      },
+      "sustituye": [
+        "rencor"
+      ],
+      "desc": "El temple: impasible y tenaz, con Gloria +; guarda el agravio a su gloria"
     },
     {
       "id": "paciente",
