@@ -417,11 +417,29 @@
     },
     {
       "id": "generosidad",
-      "nombre": "Generosidad",
+      "nombre": "Generoso",
       "cond": {
-        "apetito": -1,
-        "benevolencia": 1
-      }
+        "confianza": 1,
+        "benevolencia": 1,
+        "obj:riqueza": -1
+      },
+      "nombre_f": "Generosa",
+      "desc": "Los otros: confiado y benévolo o clemente, con Riqueza −"
+    },
+    {
+      "id": "padre_pobres",
+      "nombre": "Padre de los pobres",
+      "nombre_f": "Madre de los pobres",
+      "cond": {
+        "confianza": 1,
+        "benevolencia": 1,
+        "obj:riqueza": -2
+      },
+      "sustituye": [
+        "generosidad",
+        "desprendido"
+      ],
+      "desc": "Da su fortuna a la caridad"
     },
     {
       "id": "laboriosidad",
