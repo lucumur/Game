@@ -170,6 +170,7 @@ function carValor(k,c){
 }
 function carCumple(v,want){
   if(v==null)return false;
+  if(typeof want==="string")return v===Number(want);
   if(want===1)return v>0; if(want===-1)return v<0; return v===want;
 }
 function carDerivados(c){
@@ -179,7 +180,7 @@ function carDerivados(c){
     if(!ks.length||!ks.every(k=>carCumple(carValor(k,c),d.cond[k])))return;
     if(d.excluye&&Object.keys(d.excluye).some(k=>carCumple(carValor(k,c),d.excluye[k])))return;
     const ejes=ks.filter(k=>!k.startsWith("obj:"));
-    const muy=ejes.length>0&&ejes.every(k=>Math.abs(carValor(k,c))===2)&&ks.every(k=>Math.abs(d.cond[k])!==2);
+    const muy=ejes.length>0&&ejes.every(k=>Math.abs(carValor(k,c))===2)&&ks.every(k=>typeof d.cond[k]!=="string"&&Math.abs(d.cond[k])!==2);
     out.push({id:d.id,nombre:(c.sexo==="F"&&d.nombre_f)||d.nombre,fuerte:muy,desc:[d.desc,d.moderno?"Hoy: "+d.moderno:""].filter(Boolean).join(" · "),doc:(c.doc||[]).includes(d.id)});
   });
   const sust=new Set((CARACTER.derivados||[]).filter(d=>d.sustituye&&out.some(o=>o.id===d.id)).flatMap(d=>d.sustituye));
