@@ -182,6 +182,8 @@ function carDerivados(c){
     const muy=ejes.length>0&&ejes.every(k=>Math.abs(carValor(k,c))===2)&&ks.every(k=>Math.abs(d.cond[k])!==2);
     out.push({id:d.id,nombre:d.nombre,fuerte:muy,desc:[d.desc,d.moderno?"Hoy: "+d.moderno:""].filter(Boolean).join(" · "),doc:(c.doc||[]).includes(d.id)});
   });
+  const sust=new Set((CARACTER.derivados||[]).filter(d=>d.sustituye&&out.some(o=>o.id===d.id)).flatMap(d=>d.sustituye));
+  for(let i=out.length-1;i>=0;i--)if(sust.has(out[i].id))out.splice(i,1);
   (c.objetos?.personas||[]).forEach(p=>{
     if(!p||p.v==null)return;
     const esp=(CARACTER.personas_especiales||[]).find(e=>e.tipo===p.tipo&&e.v===p.v&&Object.keys(e.cond||{}).every(k=>carCumple(carValor(k,c),e.cond[k])));
