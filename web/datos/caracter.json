@@ -446,6 +446,102 @@
       }
     },
     {
+      "id": "abnegado",
+      "nombre": "Abnegado",
+      "familia": "ambicion",
+      "nombre_f": "Abnegada",
+      "cond": {
+        "apetito": 1,
+        "amor_propio": -2,
+        "obj:propio": "-1"
+      },
+      "fuerte_si": {
+        "apetito": 2
+      },
+      "desc": "El yo: humilde y con ambición, Uno mismo −1: ambiciona para otros o para una causa"
+    },
+    {
+      "id": "sacrificado",
+      "nombre": "Sacrificado",
+      "familia": "ambicion",
+      "nombre_f": "Sacrificada",
+      "cond": {
+        "apetito": 1,
+        "amor_propio": -2,
+        "obj:propio": -2
+      },
+      "fuerte_si": {
+        "apetito": 2
+      },
+      "desc": "El yo: humilde y con ambición, Uno mismo −2: se consume por la causa"
+    },
+    {
+      "id": "medrador",
+      "nombre": "Medrador",
+      "familia": "ambicion",
+      "nombre_f": "Medradora",
+      "cond": {
+        "apetito": 1,
+        "amor_propio": [
+          "-1",
+          "1"
+        ],
+        "obj:propio": "-1"
+      },
+      "fuerte_si": {
+        "apetito": 2
+      },
+      "desc": "El yo: modesto o digno y con ambición, Uno mismo −1: sube por favor y antecámara, no por mérito"
+    },
+    {
+      "id": "envidioso",
+      "nombre": "Envidioso",
+      "familia": "ambicion",
+      "nombre_f": "Envidiosa",
+      "cond": {
+        "apetito": 1,
+        "amor_propio": [
+          "-1",
+          "1"
+        ],
+        "obj:propio": -2
+      },
+      "fuerte_si": {
+        "apetito": 2
+      },
+      "desc": "El yo: modesto o digno y con ambición, Uno mismo −2: quiere lo que otros tienen y se desprecia"
+    },
+    {
+      "id": "presuntuoso",
+      "nombre": "Presuntuoso",
+      "familia": "ambicion",
+      "nombre_f": "Presuntuosa",
+      "cond": {
+        "apetito": 1,
+        "amor_propio": 2,
+        "obj:propio": "-1"
+      },
+      "fuerte_si": {
+        "apetito": 2
+      },
+      "desc": "El yo: soberbio y con ambición, Uno mismo −1: reclama lo que no se ha ganado"
+    },
+    {
+      "id": "quimerico",
+      "nombre": "Quimérico",
+      "familia": "ambicion",
+      "nombre_f": "Quimérica",
+      "cond": {
+        "apetito": 1,
+        "amor_propio": 2,
+        "obj:propio": -2
+      },
+      "fuerte_si": {
+        "apetito": 2
+      },
+      "desc": "El yo: soberbio y con ambición, Uno mismo −2: grandes designios sin fundamento, proyectista"
+    },
+    {
       "id": "vanidad",
       "nombre": "Vanidad",
       "familia": "orgullo",
