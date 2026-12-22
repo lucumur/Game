@@ -467,6 +467,26 @@
       }
     },
     {
+      "id": "desidioso",
+      "nombre": "Desidioso",
+      "nombre_f": "Desidiosa",
+      "cond": {
+        "apetito": -1,
+        "amor_propio": [
+          "-1",
+          "1"
+        ],
+        "obj:propio": -2
+      },
+      "fuerte_si": {
+        "apetito": -2
+      },
+      "sustituye": [
+        "perezoso"
+      ],
+      "desc": "El yo: contento o desinteresado y modesto o digno, con Uno mismo −2: se abandona y deja perderse lo suyo (la acidia de los moralistas)"
+    },
+    {
       "id": "compasion",
       "nombre": "Compasión",
       "cond": {
