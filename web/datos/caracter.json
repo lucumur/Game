@@ -539,6 +539,85 @@
       "desc": "El yo: contento o desinteresado y modesto o digno, con Uno mismo −2: se abandona y deja perderse lo suyo (la acidia de los moralistas)"
     },
     {
+      "id": "resignado",
+      "nombre": "Resignado",
+      "familia": "trabajo",
+      "nombre_f": "Resignada",
+      "cond": {
+        "apetito": -1,
+        "amor_propio": -2,
+        "obj:propio": "-1"
+      },
+      "fuerte_si": {
+        "apetito": -2
+      },
+      "desc": "El yo: humilde y contento o desinteresado, con Uno mismo −1: no pide nada, se deja llevar"
+    },
+    {
+      "id": "quietista",
+      "nombre": "Quietista",
+      "familia": "trabajo",
+      "nombre_f": "Quietista",
+      "cond": {
+        "apetito": -1,
+        "amor_propio": -2,
+        "obj:propio": "-1",
+        "obj:dios": 1
+      },
+      "fuerte_si": {
+        "apetito": -2
+      },
+      "desc": "Resignado con Dios +: abandono en Dios (Molinos, Mme Guyon)",
+      "sustituye": [
+        "resignado"
+      ]
+    },
+    {
+      "id": "pusilanime",
+      "nombre": "Pusilánime",
+      "familia": "trabajo",
+      "nombre_f": "Pusilánime",
+      "cond": {
+        "apetito": -1,
+        "amor_propio": -2,
+        "obj:propio": -2
+      },
+      "fuerte_si": {
+        "apetito": -2
+      },
+      "desc": "El yo: humilde y contento o desinteresado, con Uno mismo −2: se desprecia, no se atreve a nada"
+    },
+    {
+      "id": "ocioso",
+      "nombre": "Ocioso",
+      "familia": "trabajo",
+      "nombre_f": "Ociosa",
+      "cond": {
+        "apetito": -1,
+        "amor_propio": 2,
+        "obj:propio": "-1"
+      },
+      "fuerte_si": {
+        "apetito": -2
+      },
+      "desc": "El yo: soberbio y contento o desinteresado, con Uno mismo −1: el trabajo está por debajo de él"
+    },
+    {
+      "id": "fatuo",
+      "nombre": "Fatuo",
+      "familia": "trabajo",
+      "nombre_f": "Fatua",
+      "cond": {
+        "apetito": -1,
+        "amor_propio": 2,
+        "obj:propio": -2
+      },
+      "fuerte_si": {
+        "apetito": -2
+      },
+      "desc": "El yo: soberbio y contento o desinteresado, con Uno mismo −2: vanidad hueca, no cultiva nada"
+    },
+    {
       "id": "compasion",
       "nombre": "Compasión",
       "familia": "trato",
