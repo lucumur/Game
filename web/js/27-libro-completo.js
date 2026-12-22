@@ -182,7 +182,7 @@ function carDerivados(c){
     if(d.excluye&&Object.keys(d.excluye).some(k=>carCumple(carValor(k,c),d.excluye[k])))return;
     const ejes=ks.filter(k=>!k.startsWith("obj:"));
     const muy=d.fuerte_si?Object.keys(d.fuerte_si).every(k=>carCumple(carValor(k,c),d.fuerte_si[k])):ejes.length>0&&ejes.every(k=>Math.abs(carValor(k,c))===2)&&ks.every(k=>typeof d.cond[k]==="number"&&Math.abs(d.cond[k])!==2);
-    out.push({id:d.id,nombre:(c.sexo==="F"&&d.nombre_f)||d.nombre,fuerte:muy,desc:[d.desc,d.moderno?"Hoy: "+d.moderno:""].filter(Boolean).join(" · "),doc:(c.doc||[]).includes(d.id)});
+    out.push({id:d.id,nombre:(c.sexo==="F"&&d.nombre_f)||d.nombre,fuerte:muy,familia:CARACTER.familias?.[d.familia]?.nombre||"",desc:[d.desc,d.moderno?"Hoy: "+d.moderno:""].filter(Boolean).join(" · "),doc:(c.doc||[]).includes(d.id)});
   });
   const sust=new Set((CARACTER.derivados||[]).filter(d=>d.sustituye&&out.some(o=>o.id===d.id)).flatMap(d=>d.sustituye));
   for(let i=out.length-1;i>=0;i--)if(sust.has(out[i].id))out.splice(i,1);
@@ -235,7 +235,7 @@ function caracterEl(c,body){
   const ds=carDerivados(k);
   if(ds.length){
     const chips=el("div",{class:"car-chips"});
-    ds.forEach(d=>{const ch=el("span",{class:"car-chip"+(d.persona!==undefined?" persona":"")+(d.fuerte?" fuerte":""),title:[d.fuerte?"Intenso":"",d.desc||""].filter(Boolean).join(" · ")},d.nombre);if(d.doc)ch.append(docMark());chips.append(ch)});
+    ds.forEach(d=>{const ch=el("span",{class:"car-chip"+(d.persona!==undefined?" persona":"")+(d.fuerte?" fuerte":""),title:[d.fuerte?"Intenso":"",d.familia?"Familia: "+d.familia:"",d.desc||""].filter(Boolean).join(" · ")},d.nombre);if(d.doc)ch.append(docMark());chips.append(ch)});
     body.append(el("span",{class:"label"},"Rasgos"),chips);
   }
   /* Objetos en palabras: interés y, si tiene oficio en ese objeto, su pericia */
