@@ -450,6 +450,20 @@
       }
     },
     {
+      "id": "perezoso",
+      "nombre": "Perezoso",
+      "nombre_f": "Perezosa",
+      "cond": {
+        "apetito": -2,
+        "amor_propio": [
+          "-1",
+          "1"
+        ],
+        "obj:propio": "-1"
+      },
+      "desc": "El yo: desinteresado y modesto o digno, con Uno mismo −1: no se cuida ni se cultiva"
+    },
+    {
       "id": "compasion",
       "nombre": "Compasión",
       "cond": {
