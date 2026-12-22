@@ -19011,7 +19011,7 @@
               {
                 "id": "tema-reg-1722-02-conti",
                 "tema": "La querella de los Conti",
-                "detalle": "El príncipe de Conti ha intimado a su mujer a volver a su casa. Ella sigue en casa de su abuela, Madame la Princesa, donde da a luz a primeros de febrero. Dos ramas de la sangre real, frente a frente.",
+                "detalle": "La noche de Navidad el príncipe de Conti despertó a gritos a su mujer, encinta de siete meses, y la hirió con el fleco de una cortina. Ella se refugió en casa de Madame la Princesa, abuela de los dos, y se niega a volver.",
                 "conf": "probable",
                 "fecha": "Ene.–feb. 1722",
                 "fecha_iso": "1722-02-05",
@@ -19025,10 +19025,10 @@
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: la princesa de Conti, a la que nadie creía tan avanzada en su embarazo, ha dado a luz un hijo, el conde de Alais, en casa de su abuela, Madame la Princesa, y no en la de su marido. El canciller asistió al parto. El niño ha sido llevado al hôtel de Conti, donde el príncipe lo ha recibido bien; la madre se queda donde está «hasta que se haga la paz». El príncipe le había enviado en enero una intimación en regla para que volviera al domicilio conyugal.",
-                      "El fondo del asunto lo conoce todo París. El príncipe es celoso y violento; la princesa dice que ya no puede vivir con él sin peligro. Él dice que una mujer no abandona a su marido y que el niño ha de criarse en su casa. Los dos están dispuestos a llevar la causa al Parlamento, con abogados, memorias impresas y todo París leyéndolas.",
-                      "No es un pleito como los demás. La princesa es hermana del señor duque de Borbón, jefe del Consejo de Regencia. El príncipe es primo suyo y príncipe de la sangre como él. Si el Parlamento juzga, juzgará a dos ramas de la familia real, y las memorias de los abogados dirán de príncipes de la sangre cosas que nunca deberían imprimirse.",
-                      "Vuestra Alteza, como jefe de la familia durante la minoría, puede dejar que la justicia siga su curso, ordenar a la princesa que vuelva, protegerla con una separación de hecho o reunir a la familia y zanjar la querella sin jueces."
+                      "Monseñor: Vuestra Alteza conoce lo ocurrido en Navidad, pero conviene ponerlo en orden antes de que llegue al Consejo, porque las versiones ya no coinciden. Desde mediados de diciembre el príncipe de Conti atormentaba a su mujer con sus celos. Le preguntó si lo engañaba; ella respondió que sabía diez maneras de hacerlo sin que él se diera cuenta y que acabaría por hacerlo si la seguía tratando así. Él echó de su casa a un señor de Clermont del que sospechaba.",
+                      "La noche de Navidad le prohibió ir a la misa del gallo y cenar con ningún hombre. Ella obedeció. Él salió a divertirse y volvió a las siete de la mañana, no muy sereno; entró en su cuarto, la despertó, la acusó de haber ido a misa con hombres, la cubrió de injurias y le arrojó a la cara una cortina de la cama, cuyo fleco de oro la hirió. La princesa estaba encinta de siete meses. Esa tarde se fue a casa de Madame la Princesa, abuela de los dos esposos, despidió sus carruajes y no volvió.",
+                      "Desde entonces todos han ido a pedirla y todos han vuelto sin ella: la madre del príncipe, que vino a llorar ante Vuestra Alteza; el cardenal Dubois, al que se sacó de la cama esa misma noche; y el día 27 la princesa viuda de Conti, el cardenal de Noailles y el canciller. Ella dice en voz alta que su marido es un furioso y que dos veces le ha pegado un mal del que la tuvieron que curar cirujanos, y los nombra. Él dice que la quiere, que la recibirá, que le dejará el palacio o se encerrará en un rincón de él para no verla. París la compadece, pero también dice que ella lo provoca con su coquetería. El 6 de enero el príncipe se fue a cazar a L'Isle-Adam con sesenta señores de la corte; a primeros de febrero ella dio a luz al conde de Alais, que fue llevado al hôtel de Conti.",
+                      "En Francia no hay divorcio. Lo que la princesa puede pedir es la separación de cuerpos y de bienes, por malos tratos y por ese mal, y lo que él puede pedir es que la justicia se la devuelva. Si eso llega al Parlamento, los abogados imprimirán memorias sobre dos príncipes de la sangre. Vuestra Alteza, jefe de la familia durante la minoría, puede dejar que la justicia siga su curso, ordenar a la princesa que vuelva, protegerla con una separación de hecho o reunir a la familia y zanjar la querella sin jueces."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -19041,10 +19041,15 @@
                           "nombre": "Luis Armando II de Borbón",
                           "id": "p17",
                           "papel": "Príncipe de Conti"
+                        },
+                        {
+                          "nombre": "María Teresa de Borbón-Condé",
+                          "id": "p94",
+                          "papel": "Princesa viuda de Conti, su madre"
                         }
                       ],
                       "quiere": "Que su mujer vuelva a su casa, donde ya está su hijo.",
-                      "teme": "Quedar en ridículo ante la corte.",
+                      "teme": "Que se le haga pasar por un bruto ante toda la corte.",
                       "conf": "probable",
                       "apoya": "b",
                       "fuerza": 2,
@@ -19053,9 +19058,9 @@
                         "membrete": "París, hôtel de Conti, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: mi mujer ha dejado mi casa sin permiso y ha dado a luz a mi hijo bajo otro techo. He recibido al niño como debía; ahora espero a su madre. Ninguna ley del reino permite a una mujer vivir fuera de la casa de su marido.",
-                          "Pido a Vuestra Alteza una orden del Rey que la devuelva a su casa. Si no, la pediré al Parlamento, y el Parlamento me la dará.",
-                          "No acepto que se me haga pasar por un tirano porque exijo lo que cualquier marido de Francia tiene derecho a exigir."
+                          "Monseñor: se cuenta por París que soy un furioso. Contaré lo que pasó. Mi mujer me dijo a la cara que estaría muy contenta de verse libre de mí y que sabía diez maneras de engañarme sin que yo me enterase. ¿Qué marido no habría tomado precauciones? Le pedí una sola cosa, que en Nochebuena no cenara con hombres. Cuando volví supe que no me había obedecido como decía y se lo reproché. Si la cortina la rozó, fue sin querer, y yo me retiré en cuanto me lo pidió.",
+                          "Ese mismo día se fue sin avisarme, con el hijo que llevaba en el vientre, a casa de nuestra abuela, que la esconde. Sus amigas y su hermano, el señor duque, la animan a no volver. Lo del mal es una calumnia de abogados: después de aquello hubo hijos y hubo paz entre nosotros.",
+                          "La quiero, Monseñor, y es mi mujer. He recibido a nuestro hijo como debía. Le ofrezco volver a mi palacio, que se lo dejaré entero si quiere, o retirarme a un rincón donde no me vea. Pido una orden del Rey que la devuelva; si no, la pediré al Parlamento."
                         ],
                         "firma": "Luis Armando de Borbón, príncipe de Conti",
                         "conf": "licencia"
@@ -19085,7 +19090,7 @@
                         }
                       ],
                       "quiere": "Que la princesa viva separada y protegida.",
-                      "teme": "Que el Rey la obligue a volver.",
+                      "teme": "Que el Rey la obligue a volver con un hombre que ya la ha herido.",
                       "conf": "probable",
                       "apoya": "c",
                       "fuerza": 4,
@@ -19093,9 +19098,9 @@
                         "membrete": "París, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: mi hija no ha abandonado a su marido. Ha huido de él, y su abuela la ha recogido. Los médicos que la han visitado saben por qué.",
-                          "No pido escándalo: pido que viva en paz, con los suyos o en un convento, con lo necesario para su rango, y que sus hijos no sean un arma contra ella.",
-                          "Vuestra Alteza es padre. Le ruego que no devuelva a una mujer a una casa de la que ha salido con miedo."
+                          "Monseñor: mi hija no ha abandonado a su marido; ha huido de él. Durante quince días la acosó con sus celos, le registraba las palabras y los silencios, echó de casa a quien se le antojó. En Nochebuena le prohibió la misa del gallo, y ella se quedó en su cuarto. Él se fue a cenar fuera, volvió borracho al amanecer, la sacó del sueño a gritos y le tiró a la cara la cortina de la cama: el fleco de oro la hirió, y estaba encinta de siete meses. Ella solo le dijo que la iba a matar.",
+                          "No es la primera vez. Dos veces le ha pegado un mal vergonzoso que tuvieron que curarle cirujanos, y esos cirujanos tienen nombre y declararán. Sí, mi hija tiene la lengua viva y a veces lo provoca: eso no da a ningún marido derecho a maltratarla.",
+                          "Madame la Princesa la ha recogido porque es su abuela, y también la de él. No pido escándalo: pido que viva en paz, con los suyos o en un convento, con lo necesario para su rango, y que sus hijos no sean un arma contra ella. Vuestra Alteza es padre: no devuelva a una mujer a la casa de la que salió con miedo."
                         ],
                         "firma": "Luisa Francisca de Borbón, duquesa viuda de Borbón",
                         "conf": "licencia"
@@ -19118,9 +19123,9 @@
                         "membrete": "París, Palacio de Justicia, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: el matrimonio de los príncipes de la sangre está sometido a las mismas leyes que el de los demás súbditos del Rey. El Parlamento tiene jueces para ello.",
-                          "Una orden del Rey en un pleito entre esposos sería una novedad que el Parlamento tendría que recordar respetuosamente a Vuestra Alteza.",
-                          "Juzgaremos con la discreción que exige el rango de las partes."
+                          "Monseñor: los hechos, tal como los cuentan las dos partes, son estos. La princesa alega malos tratos de palabra y de obra la noche de Navidad, una herida leve y dos contagios de un mal venéreo, con cirujanos por testigos. El príncipe alega el abandono del domicilio conyugal, palabras de su mujer que ofenden su honor y una reconciliación posterior, probada por los hijos nacidos después.",
+                          "En derecho, la mujer solo puede obtener la separación si prueba sevicias graves, y una reconciliación borra las injurias anteriores. Al marido le basta con pedir que se le devuelva su mujer. Ninguno de los dos tiene la causa ganada, y los dos tienen mucho que perder si se pleitea en público.",
+                          "El matrimonio de los príncipes de la sangre está sometido a las mismas leyes que el de los demás súbditos. El Parlamento puede juzgar a puerta cerrada y con la discreción que exige el rango de las partes. Una orden del Rey en un pleito entre esposos sería una novedad que tendríamos que recordar respetuosamente a Vuestra Alteza."
                         ],
                         "firma": "De Mesmes, primer presidente",
                         "conf": "licencia"
@@ -19205,7 +19210,7 @@
                       ],
                       "calificacion": "F",
                       "calificacion_nota": "Pone al Regente contra el jefe del Consejo por un marido que nadie defiende, y en un asunto donde la fuerza no arregla nada.",
-                      "origen": "La pide el príncipe de Conti.",
+                      "origen": "La pide el príncipe de Conti, apoyado por su madre.",
                       "requisitos": {
                         "texto": "un Regente dispuesto a enfrentarse al duque de Borbón.",
                         "situacion": [
@@ -19374,16 +19379,16 @@
                     }
                   ],
                   "pieza": {
-                    "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 6 de febrero de 1722",
-                    "resumen": "«On l'a porté à l'hôtel de Conti, chez le prince de Conti, son père, qui l'a bien reçu. La mère reste toujours chez Mme la Princesse, jusqu'à ce que la paix se fasse. M. le Chancelier a assisté aux couches.»",
-                    "sesgo": "Abogado del Parlamento, atento a los pleitos de los grandes.",
+                    "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 25 y 27 de diciembre de 1721",
+                    "resumen": "Marais cuenta la escena de Navidad: el príncipe «lui jette un des rideaux sur le visage ; il y avoit une frange d'or qui la blesse. La princesse, grosse de sept mois, lui dit qu'en l'état où elle est il la va faire mourir». Ella dice que «son mari est un furieux, et qui lui a déjà donné deux fois du mal»; París añade que «elle prend plaisir à le fâcher».",
+                    "sesgo": "Abogado del Parlamento; compadece a la princesa sin ocultar las críticas a su conducta.",
                     "conf": "confirmado",
                     "verificar_literal": false
                   },
                   "decision": "El Regente no interviene y la querella sigue ante el Parlamento.",
                   "consecuencias": [],
                   "fuentes": [
-                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 6 de febrero de 1722",
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 25 y 27 de diciembre de 1721, 6 de enero y 6 de febrero de 1722",
                     "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857): «Sommation du prince de Conti à la princesse» (enero de 1722), «Accouchement de la princesse de Conti» (febrero de 1722)",
                     "Charles de Bourbon, conde de Alais, nacido a primeros de febrero de 1722 (las genealogías dan el 5)"
                   ],
