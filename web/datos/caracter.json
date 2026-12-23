@@ -947,36 +947,6 @@
       }
     },
     {
-      "id": "amoroso",
-      "nombre": "Amoroso",
-      "nombre_f": "Amorosa",
-      "familia": "amor",
-      "cond": {
-        "confianza": 1,
-        "benevolencia": 1,
-        "obj:amor": "1"
-      },
-      "sustituye": [
-        "enamoradizo"
-      ],
-      "desc": "Los otros: confiado y benévolo, Amor +1: es feliz al amar, y por eso ama mucho"
-    },
-    {
-      "id": "entregado",
-      "nombre": "Entregado",
-      "nombre_f": "Entregada",
-      "familia": "amor",
-      "cond": {
-        "confianza": 1,
-        "benevolencia": 1,
-        "obj:amor": 2
-      },
-      "sustituye": [
-        "enamoradizo"
-      ],
-      "desc": "Los otros: confiado y benévolo, Amor +2: no sabe vivir sin amar; lo demás le interesa menos"
-    },
-    {
       "id": "libertino",
       "nombre": "Libertino",
       "familia": "amor",
