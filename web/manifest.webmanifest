@@ -1,0 +1,20 @@
+{
+  "name": "Escritorio de Versalles",
+  "short_name": "Versalles",
+  "description": "La corte de Versalles en 1722: el mundo y la partida.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b152a",
+  "theme_color": "#0b152a",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Mundo", "url": "./#mundo", "icons": [{ "src": "icono-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Partida", "url": "./#partida", "icons": [{ "src": "icono-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}
