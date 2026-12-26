@@ -20044,27 +20044,29 @@
               {
                 "id": "tema-reg-1722-02-feria",
                 "tema": "Juego y cafés en la feria de Saint-Germain",
-                "detalle": "La feria abre el 3 de febrero hasta Pasión. Con ella vuelven las mesas de faraón y de biribí, los cafés abiertos toda la noche y las riñas.",
-                "conf": "probable",
+                "detalle": "La feria abrió el 3 de febrero sin permiso para tocar un cubilete ni un dado. A los cuatro días está casi a oscuras: solo hay luz en los cafés, y los tenderos no pueden pagar el alquiler.",
+                "conf": "confirmado",
                 "fecha": "Feb. 1722",
                 "fecha_iso": "1722-02-03",
-                "decision_corta": "Juego prohibido en la feria",
-                "decision_fecha_iso": "1722-02-20",
+                "decision_corta": "Se juega, pero solo por la mercancía",
+                "decision_fecha_iso": "1722-02-07",
                 "mesa_facciones": true,
                 "expediente": {
                   "codigo": "F7",
-                  "fecha_iso": "1722-02-08",
-                  "membrete": "París, Châtelet, febrero de 1722",
+                  "fecha_iso": "1722-02-06",
+                  "membrete": "París, Châtelet, 6 de febrero de 1722",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: la feria de Saint-Germain se abrió el 3 de febrero, como cada año, y durará hasta el domingo de Pasión. Hay en ella teatros de marionetas, volatineros, vendedores de todo el reino y, este año como los anteriores, mesas de juego y cafés que no cierran.",
-                      "El juego es el problema. El faraón, el biribí y los dados están prohibidos por las ordenanzas, pero en la feria se juega a la vista de todos, y la gente que perdió su fortuna en papel hace dos años la pierde ahora en las mesas. Hay deudas, riñas de espada y robos; las bandas que trabajaban con Cartouche no han desaparecido con él. Y algunos grandes señores tienen sus propias bancas en sus palacios, que la policía no puede tocar.",
-                      "Los cafés son el otro problema. Se habla en ellos de todo, del cardenal, de los duques, del Sistema, y se leen en voz alta los libelos que corren. Cerrarlos temprano es fácil; impedir que se hable en ellos, no.",
-                      "El teniente general de policía pide instrucciones: renovar y aplicar la prohibición, tolerar lo que no se puede impedir o sacar provecho del juego dándolo en privilegio y destinando la renta al Hospital General."
+                      "Monseñor: la feria de Saint-Germain se abrió el 3 de febrero y durará hasta la semana de Pasión. Este año abrió sin permiso para jugar. En cuatro días no se ha tocado un cubilete ni un dado en ella.",
+                      "La razón es conocida. Otros años había en la feria cuatro o cinco tiendas que ganaban quinientas libras diarias, o más, con las apuestas. Allí se arruinaban los burgueses, y alrededor de cada mesa había más fulleros que jugadores.",
+                      "Ahora la feria está muerta. De noche solo hay luz en los cafés. Los mercaderes alquilaron sus tiendas a precio de mesa de juego y dicen que no podrán pagarlas. Piden que se les deje sortear al menos su mercancía.",
+                      "Los cafés son lo otro. Como no hay dados, la gente se sienta en ellos y habla: del cardenal, de los duques, del papel que perdió. Cerrarlos temprano es fácil. Hacer que callen, no.",
+                      "Yo mantendría la prohibición. Pero hay cuatro peticiones sobre mi mesa y no soy yo quien debe elegir. Espero las órdenes de Vuestra Alteza Real."
                     ],
                     "firma": "Taschereau de Baudry, teniente general de policía",
-                    "conf": "licencia"
+                    "conf": "licencia",
+                    "membrete": "París, Châtelet, 6 de febrero de 1722"
                   },
                   "bandos": [
                     {
@@ -20072,15 +20074,16 @@
                       "miembros": [
                         {
                           "nombre": "Gabriel Taschereau de Baudry",
-                          "papel": "Teniente general de policía de París"
+                          "papel": "Teniente general de policía de París",
+                          "id": "p168"
                         },
                         {
                           "nombre": "Louis Phélypeaux (La Vrillière)",
                           "id": "p29"
                         }
                       ],
-                      "quiere": "Una ordenanza clara y los medios para aplicarla.",
-                      "teme": "Las riñas, los robos y los libelos.",
+                      "quiere": "Mantener los dados fuera de la feria y cerrar los cafés a las diez.",
+                      "teme": "Que una excepción en la feria sea una excepción en todo París.",
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 3,
@@ -20088,16 +20091,43 @@
                         "membrete": "París, Châtelet, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: la ordenanza existe; lo que falta es que se cumpla. Pido que se renueve con todo su rigor para la feria: multas para los banqueros, cierre de los cafés a las diez de la noche y patrullas de la guardia.",
-                          "Si se tolera el juego en la feria, se tolerará en todo París. Cada noche hay heridos, y la mitad de los robos del barrio empiezan en una mesa de juego.",
-                          "No pido tocar las casas de los grandes. Pido que la calle sea del Rey."
+                          "Monseñor: cuatro noches sin dados, y en esas cuatro noches el comisario del barrio no me ha traído ningún herido de la feria. No tengo mejor argumento.",
+                          "Sé lo que dirán los mercaderes: que se juega por una tabaquera y no por dinero. Conozco el truco. El tendero vende la tabaquera por veinte libras y la vuelve a comprar por dieciocho. Al tercer día ya nadie se molesta en sacarla del escaparate.",
+                          "El fullero vive del corro, no de la mesa. Donde hay corro hay apuestas entre los que miran, y donde hay apuestas hay cuchillo. Desde Cartouche, mis hombres saben bien dónde empieza un robo.",
+                          "Pido dos cosas: que la prohibición siga hasta el último día de feria y que los cafés cierren a las diez. No pido entrar en las casas de los príncipes. Vuestra Alteza Real sabe cuáles son, y yo también."
                         ],
-                        "firma": "Taschereau de Baudry",
+                        "firma": "Taschereau de Baudry, teniente general de policía",
                         "conf": "licencia"
                       }
                     },
                     {
-                      "nombre": "Los que juegan",
+                      "nombre": "Los mercaderes de la feria",
+                      "miembros": [
+                        {
+                          "nombre": "Los tenderos de la halle de Saint-Germain",
+                          "papel": "Joyeros, merceros y vendedores de porcelana"
+                        }
+                      ],
+                      "quiere": "Que se pueda jugar por la mercancía: dados sí, dinero no.",
+                      "teme": "Cerrar la feria debiendo el alquiler.",
+                      "conf": "confirmado",
+                      "apoya": "d",
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "París, feria de Saint-Germain, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: somos los que venden en la feria espejos, cintas, porcelanas, cuchillos y tabaqueras. Llevamos cuatro días encendiendo velas para nadie, y ayer dejamos de encenderlas.",
+                          "Las tiendas se alquilan caras por una sola causa: porque se jugaba. Nosotros firmamos ese alquiler en enero. Nadie nos avisó de que en febrero no habría dados.",
+                          "No pedimos las mesas de dinero. Las tenían cuatro o cinco, siempre los mismos, y se llevaban al comprador antes de que llegara a nuestro mostrador. Pedimos lo de nuestros padres: el cliente paga su tirada, y si gana se lleva el espejo.",
+                          "Aceptamos que no haya apuestas entre los que miran. Aceptamos al comisario en la puerta. Lo que no podemos aceptar es volver a casa con toda la mercancía."
+                        ],
+                        "firma": "Los mercaderes de la feria de Saint-Germain",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Los señores que juegan",
                       "miembros": [
                         {
                           "nombre": "Carlos de Borbón",
@@ -20105,20 +20135,21 @@
                           "papel": "Conde de Charolais"
                         }
                       ],
-                      "quiere": "Que se deje jugar en paz.",
-                      "teme": "Que la policía entre donde no debe.",
+                      "quiere": "Volver a las mesas de siempre, con dinero sobre el tapete.",
+                      "teme": "Aburrirse, y que un comisario se atreva a pedirle el nombre.",
                       "conf": "probable",
                       "apoya": "b",
                       "fuerza": 2,
                       "carta": {
-                        "membrete": "París, febrero de 1722",
-                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "membrete": "París, hôtel de Condé, febrero de 1722",
+                        "destinatario": "Al señor duque de Orleans",
                         "parrafos": [
-                          "Monseñor: la feria ha tenido siempre su juego, y el Rey no ha perdido nada con ello.",
-                          "Prohibir lo que todo el mundo hace solo sirve para que los comisarios cobren por no ver. Mejor tolerarlo y vigilarlo.",
-                          "La corte se aburre en París. Que al menos se divierta."
+                          "Monsieur: fui el miércoles a la feria. Había una mona vestida de marqués y un hombre que tragaba piedras. Me marché.",
+                          "Me dicen que un tal Baudry ha prohibido los dados. Se juega en vuestra casa, se juega en la mía y se juega en la de cualquier mujer de París que tenga una mesa y dos velas. ¿Y no se puede jugar en la feria, donde al menos hay aire?",
+                          "Que los burgueses se arruinan. Pues que no jueguen. Nadie los lleva atados, y yo no he visto a ningún comisario impedirles comprar papel de Law.",
+                          "Dejad las mesas y poned guardias en la puerta para los ladrones, que para eso cobran. A mi gente, que no la toquen. Ya se conoce mi librea."
                         ],
-                        "firma": "Por los jugadores de la feria",
+                        "firma": "Charles de Bourbon, conde de Charolais",
                         "conf": "licencia"
                       }
                     },
@@ -20130,8 +20161,8 @@
                           "id": "p73"
                         }
                       ],
-                      "quiere": "Que, si hay juego, pague a los pobres.",
-                      "teme": "Un invierno sin fondos.",
+                      "quiere": "Que ninguna mesa se abra sin pagar su parte a los enfermos y a los pobres.",
+                      "teme": "Tener razón en los números y no en el confesionario.",
                       "conf": "probable",
                       "apoya": "c",
                       "fuerza": 2,
@@ -20140,36 +20171,36 @@
                         "membrete": "París, arzobispado, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: el Hospital General tiene este invierno más pobres que nunca: los arruinados del Sistema se han sumado a los de siempre.",
-                          "No me corresponde aprobar el juego. Pero si se tolera, que pague. Ya la ópera y los espectáculos de la feria pagan su cuarto de los pobres; no veo por qué las mesas de faraón no habrían de hacerlo.",
-                          "Lo que se pierde en el juego, al menos, alimentaría a alguien."
+                          "Monseñor: he empezado esta carta tres veces. En la primera pedía que no se jugara en ninguna parte, y todavía creo que es lo que Dios quiere.",
+                          "Después me trajeron las cuentas del Hospital General. Hay hombres en la Salpêtrière y en Bicêtre que hace dos años tenían casa y criado. Lo perdieron todo en la calle Quincampoix, sin tocar un dado. Falta pan para ellos, y faltan mantas.",
+                          "La Ópera y las comedias pagan ya un derecho para los pobres, y nadie ha dicho que por ello la Iglesia bendiga las comedias. Si Vuestra Alteza Real ha de permitir el juego, y me temo que lo permitirá, que haya una sola casa, con puerta, horario y guardia, y que pague más que un teatro.",
+                          "No quiero que se diga que el arzobispo ha pedido un garito. Pido que lo que se va a perder de todos modos no se pierda entero. Si os parece mal, olvidad esta carta y quedaos con la primera."
                         ],
-                        "firma": "El cardenal de Noailles, arzobispo de París",
+                        "firma": "Louis-Antoine, cardenal de Noailles, arzobispo de París",
                         "conf": "licencia"
                       }
                     }
                   ],
-                  "pregunta": "¿Qué se hace con el juego y los cafés de la feria?",
+                  "pregunta": "¿Se juega en la feria, y a qué?",
                   "opciones": [
                     {
                       "id": "a",
-                      "opcion": "Renovar la prohibición",
-                      "resumen": "Ordenanza contra los juegos de azar y cierre temprano de los cafés.",
+                      "opcion": "Mantener la prohibición",
+                      "resumen": "Ni un dado hasta el último día de feria, y los cafés cerrados a las diez.",
                       "quien": "La policía",
-                      "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "Se publica de nuevo la prohibición de los juegos de azar.",
-                          "conf": "probable"
+                          "texto": "La feria queda tranquila y vacía; varios mercaderes no pagan el alquiler.",
+                          "conf": "licencia"
                         },
                         {
-                          "texto": "El juego se refugia en los palacios y en las trastiendas.",
+                          "texto": "El juego se muda a las casas particulares, donde la policía no entra.",
                           "conf": "probable"
                         }
                       ],
-                      "calificacion": "B",
-                      "calificacion_nota": "Sostiene el orden en la calle con los medios que hay, sin enfrentarse a los grandes. No acaba con el juego, solo lo esconde.",
-                      "origen": "La pide la policía: es la ordenanza de siempre, renovada para la feria.",
+                      "calificacion": "C",
+                      "calificacion_nota": "Es la ley y funciona en la calle, pero arruina a los que no jugaban y no toca a los que juegan de verdad.",
+                      "origen": "Es lo que se hizo los cuatro primeros días de la feria.",
                       "requisitos": {
                         "texto": "ninguno.",
                         "situacion": [],
@@ -20203,26 +20234,27 @@
                         "papel": "Secretario de Estado; lleva los asuntos de policía de París",
                         "conf": "probable"
                       },
-                      "desean": "Que la calle sea del Rey y que se acaben las riñas de la feria."
+                      "desean": "Que la calle sea del Rey y que se acaben las riñas de la feria.",
+                      "conf": "confirmado"
                     },
                     {
                       "id": "b",
-                      "opcion": "Tolerar y vigilar",
-                      "resumen": "Dejar jugar, con comisarios atentos.",
-                      "quien": "Los que juegan",
+                      "opcion": "Dejar jugar como siempre",
+                      "resumen": "Vuelven las mesas de dinero, con comisarios en la puerta.",
+                      "quien": "Los señores que juegan",
                       "consecuencias": [
                         {
-                          "texto": "Más riñas y más robos.",
+                          "texto": "La feria se llena, y con ella los fulleros.",
                           "conf": "licencia"
                         },
                         {
-                          "texto": "Los comisarios cobran por no ver.",
-                          "conf": "licencia"
+                          "texto": "Cuatro o cinco tiendas se quedan con el dinero de todos.",
+                          "conf": "probable"
                         }
                       ],
                       "calificacion": "D",
-                      "calificacion_nota": "Renuncia a la ley sin sacar nada a cambio y deja a la policía en manos de los sobornos.",
-                      "origen": "La piden los jugadores y algunos señores con banca propia.",
+                      "calificacion_nota": "Renuncia a la ley sin sacar nada a cambio. Gana la banca, pierden los burgueses, y los comisarios cobran por no ver.",
+                      "origen": "Así fue la feria en los años anteriores.",
                       "requisitos": {
                         "texto": "ninguno.",
                         "situacion": [],
@@ -20262,7 +20294,7 @@
                       "id": "c",
                       "opcion": "Dar el juego en privilegio",
                       "conf": "licencia",
-                      "resumen": "Un solo privilegio de banca para la feria, con horario y guardia, y un tanto de lo jugado para el Hospital General.",
+                      "resumen": "Una sola casa de juego en la feria, con horario y guardia, que paga una parte de su ganancia al Hospital General.",
                       "quien": "El Hospital General",
                       "consecuencias": [
                         {
@@ -20276,7 +20308,7 @@
                       ],
                       "calificacion": "A",
                       "calificacion_nota": "Convierte lo que no se puede impedir en algo vigilado y útil para los pobres, como ya se hace con el cuarto de los pobres sobre los espectáculos. El coste es el escándalo de los devotos.",
-                      "origen": "Los espectáculos de París ya pagan un derecho a los pobres. Un privilegio único concentra el juego donde la policía lo ve, en vez de dispersarlo por todo el barrio.",
+                      "origen": "Los espectáculos de París ya pagan un derecho a los pobres. Una sola casa concentra el juego donde la policía lo ve.",
                       "requisitos": {
                         "texto": "un Regente al que no le asuste el qué dirán.",
                         "situacion": [],
@@ -20331,36 +20363,126 @@
                         "conf": "licencia"
                       },
                       "desean": "Que el juego, si existe, pague a los pobres."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Jugar solo por la mercancía",
+                      "resumen": "Los mercaderes pueden sortear lo que venden. Nada de dinero sobre la mesa ni de apuestas entre los que miran.",
+                      "quien": "Los mercaderes de la feria",
+                      "historica": true,
+                      "conf": "confirmado",
+                      "consecuencias": [
+                        {
+                          "texto": "Se vuelve a jugar en la feria, por espejos y tabaqueras.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Las cuatro o cinco mesas que vivían de las apuestas se quedan sin negocio.",
+                          "conf": "probable"
+                        },
+                        {
+                          "texto": "Los jugadores de verdad se van a otra parte.",
+                          "conf": "probable"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Salva a los tenderos y deja fuera a los fulleros. Exige vigilar cada mostrador, porque una tabaquera se convierte en dinero con mucha facilidad.",
+                      "origen": "La piden los mercaderes después de cuatro días sin clientes.",
+                      "requisitos": {
+                        "texto": "ninguno.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Orden público",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "desean": "Vender, pagar el alquiler y no volver a ver a los fulleros."
                     }
                   ],
                   "pieza": {
-                    "fuente": "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722: «La foire Saint-Germain; les jeux et les cafés»",
-                    "resumen": "Barbier anota el juego y los cafés de la feria.",
-                    "sesgo": "Abogado parisino, moralista y atento a la policía.",
-                    "conf": "probable",
-                    "verificar_literal": true
+                    "fuente": "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I, febrero de 1722",
+                    "resumen": "«Cette année, la foire est mal en pied, on a été les quatre premiers jours sans permission de toucher un cornet et des dés.» Este año la feria anda mal: los cuatro primeros días no se pudo tocar un cubilete ni un dado.",
+                    "sesgo": "Abogado parisino. Le interesan el dinero, la calle y los fulleros, y no quiere a los grandes señores.",
+                    "conf": "confirmado"
                   },
-                  "decision": "La policía renueva la prohibición de los juegos de azar en la feria.",
+                  "decision": "Los mercaderes obtienen permiso para dar juego por su mercancía, sin apostadores.",
                   "consecuencias": [],
                   "fuentes": [
-                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), febrero de 1722",
-                    "Gabriel Taschereau de Baudry, teniente general de policía de París del 1 de julio de 1720 al 26 de abril de 1722",
-                    "Nicolas Delamare, Traité de la police, t. I (1705), sobre las ordenanzas contra el juego"
+                    "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier), febrero de 1722: los cuatro días sin dados, el permiso a los mercaderes y las tiendas de 500 libras diarias",
+                    "Encyclopédie, t. XII, «Pharaon»: reglas del faraón",
+                    "Jean-Louis Harouel, «De François Ier au pari en ligne», Pouvoirs 139 (2011): declaración de 1611 y ordenanza del 7 de diciembre de 1717",
+                    "Saint-Simon, Mémoires, t. XIII: retratos de La Vrillière y de Noailles",
+                    "Gabriel Taschereau de Baudry, teniente general de policía de París desde el 1 de julio de 1720"
                   ],
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
                   "lugares": [
                     {
-                      "nombre": "París, feria de Saint-Germain",
-                      "lat": 48.852,
+                      "nombre": "Feria de Saint-Germain",
+                      "lat": 48.8517,
                       "lon": 2.335,
-                      "papel": "Feria, del 3 de febrero a Pasión",
+                      "papel": "La halle de los mercaderes. Cuatro noches sin un dado.",
                       "principal": true
                     },
                     {
-                      "nombre": "París, Châtelet",
-                      "lat": 48.858,
-                      "lon": 2.347,
-                      "papel": "Teniente general de policía"
+                      "nombre": "Café Procope",
+                      "lat": 48.8531,
+                      "lon": 2.3388,
+                      "papel": "Frente a la Comedia Francesa. Aquí se habla mientras no se juega."
+                    },
+                    {
+                      "nombre": "Hôtel de Condé",
+                      "lat": 48.8497,
+                      "lon": 2.3389,
+                      "papel": "Casa de la familia de Charolais, a un paseo de la feria."
+                    },
+                    {
+                      "nombre": "Châtelet",
+                      "lat": 48.8581,
+                      "lon": 2.3474,
+                      "papel": "El teniente de policía, Baudry, con sus comisarios."
+                    },
+                    {
+                      "nombre": "Palais-Royal",
+                      "lat": 48.8637,
+                      "lon": 2.3371,
+                      "papel": "El Regente. Aquí se decide."
+                    },
+                    {
+                      "nombre": "Arzobispado",
+                      "lat": 48.8523,
+                      "lon": 2.3507,
+                      "papel": "El cardenal de Noailles, junto a Notre-Dame."
+                    },
+                    {
+                      "nombre": "La Salpêtrière",
+                      "lat": 48.8386,
+                      "lon": 2.3648,
+                      "papel": "Hospital General: los pobres que cobrarían su parte."
+                    },
+                    {
+                      "nombre": "Hôtel de Transylvanie",
+                      "lat": 48.8579,
+                      "lon": 2.3339,
+                      "papel": "Casa de juego de otros años, en el muelle Malaquais."
                     }
                   ],
                   "informe": {
@@ -20371,28 +20493,142 @@
                       "papel": "Secretario de Estado; despacha con la policía de París"
                     },
                     "parrafos": [
-                      "Las ordenanzas prohíben los juegos de azar desde hace más de un siglo, y se renuevan casi cada año. Las multas son altas, pero los banqueros las pagan con lo que ganan en una noche.",
-                      "En la feria hay unos cuantos cientos de tiendas y barracas. La guardia de París no tiene hombres para vigilarlas todas a la vez, y menos de noche.",
-                      "Los cafés se han multiplicado desde el Sistema. Son lugares tranquilos de día; de noche, son donde se leen los libelos. Cerrarlos a las diez no cuesta nada y quita a la policía la mitad de sus problemas."
+                      "Las tiendas de la feria están bajo una gran halle de madera de dos naves, con calles de mercaderes que se cruzan. La guardia puede cerrar las puertas, pero dentro hay cientos de mostradores y cada uno puede esconder un cubilete.",
+                      "El dinero de otros años lo hacían cuatro o cinco tiendas. No vendían nada: tenían una mesa, un banquero y varios amigos que fingían ganar.",
+                      "Prohibir en la feria no es prohibir en París. Se juega en palacios y en casas de damas con apellido. Allí un comisario no entra sin una orden que nadie quiere firmar.",
+                      "Los cafés están llenos porque no hay otra cosa. Procope, junto a la Comedia, y sus vecinos no cierran hasta que se va el último."
                     ],
                     "cifras": [
                       {
-                        "t": "Feria de Saint-Germain",
-                        "v": "del 3 de febrero al domingo de Pasión",
+                        "t": "Días sin dados",
+                        "v": "cuatro, desde la apertura",
                         "conf": "confirmado"
                       },
                       {
-                        "t": "Juegos prohibidos",
-                        "v": "faraón, biribí, bacará, dados",
-                        "conf": "probable"
+                        "t": "Tiendas que vivían de las apuestas",
+                        "v": "cuatro o cinco",
+                        "conf": "confirmado"
                       },
                       {
-                        "t": "Teniente de policía",
-                        "v": "Taschereau de Baudry, desde julio de 1720",
+                        "t": "Ganancia de cada una",
+                        "v": "500 libras al día, o más",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Última ordenanza contra el azar",
+                        "v": "7 de diciembre de 1717",
                         "conf": "confirmado"
                       }
                     ],
                     "conf": "licencia"
+                  },
+                  "nota_interna": "Barbier fecha su nota el 15-02-1722; el 6 y el 7 de febrero son deducción (abre el 3, cuatro días sin dados). La opción c se hizo casi igual el 16-04-1722: ocho academias de juego por 200.000 libras para los pobres vergonzantes (Leclercq, Histoire de la Régence, t. III, cap. 60). No mostrar en febrero. El 21-03-1722 el Parlamento prohíbe hoca, baceta, faraón, lansquenete, dupe y biribí con penas nuevas (Marais): posterior al asunto, tampoco se muestra.",
+                  "mapa": {
+                    "base": "paris-1722",
+                    "marco": [
+                      2.3155,
+                      48.8365,
+                      2.3715,
+                      48.8685
+                    ],
+                    "numeros": true
+                  },
+                  "juego": {
+                    "juegos": [
+                      {
+                        "nombre": "Biribí",
+                        "ventaja": "la banca se queda 9 de cada 100",
+                        "como": "Hay un tablero con setenta casillas. Se saca una bola de una bolsa y el acierto se paga a 64 en lugar de a 70.",
+                        "conf": "probable"
+                      },
+                      {
+                        "nombre": "Hoca",
+                        "ventaja": "la banca se queda 7 de cada 100",
+                        "como": "Es el abuelo del biribí: treinta números y un papelito sacado de un saco. El acierto se paga a 28.",
+                        "conf": "probable"
+                      },
+                      {
+                        "nombre": "Faraón",
+                        "ventaja": "la banca se queda de 1 a 2 de cada 100",
+                        "como": "El banquier saca las cartas de dos en dos: la primera es suya, la segunda del jugador. Si salen dos iguales, la banca cobra la mitad. Parece justo, y por eso arruina más despacio y a gente más rica.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Dados con cubilete",
+                        "ventaja": "depende de quién trajo los dados",
+                        "como": "Es el juego de la feria: rápido y barato. También es el más fácil de trucar.",
+                        "conf": "probable"
+                      },
+                      {
+                        "nombre": "Rifa de mercancía",
+                        "ventaja": "la banca gana al vender",
+                        "como": "Se paga una tirada y el premio es un espejo o una tabaquera. El tendero cobra las tiradas y calcula para no perder.",
+                        "conf": "probable"
+                      }
+                    ],
+                    "caja": {
+                      "por_mesa": 500,
+                      "mesas": 5,
+                      "dias": 44,
+                      "partes": [
+                        {
+                          "t": "un noveno",
+                          "v": 0.1111111111111111
+                        },
+                        {
+                          "t": "un sexto",
+                          "v": 0.16666666666666666
+                        },
+                        {
+                          "t": "un cuarto",
+                          "v": 0.25
+                        }
+                      ],
+                      "reparto": {
+                        "a": {
+                          "t": "En la feria no gana nadie. Se juega en casas particulares y nadie lleva la cuenta."
+                        },
+                        "b": {
+                          "banca": 1,
+                          "t": "Todo para la banca."
+                        },
+                        "c": {
+                          "banca": 1,
+                          "pobres": true,
+                          "t": "Una sola casa paga su parte al Hospital General."
+                        },
+                        "d": {
+                          "t": "Las apuestas en dinero desaparecen. Los tenderos venden y pagan su alquiler."
+                        }
+                      },
+                      "nota": "500 libras diarias por mesa es lo que ganaban las tiendas en otras ferias. Se cuentan los 44 días que quedan hasta el domingo de Pasión."
+                    },
+                    "ley": [
+                      {
+                        "fecha": "30 mayo 1611",
+                        "fecha_iso": "1611-05-30",
+                        "texto": "Una declaración real anula las deudas de juego: nadie puede cobrarlas ante un juez.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "fecha": "28 nov. 1664",
+                        "fecha_iso": "1664-11-28",
+                        "texto": "El Parlamento de París prohíbe el hoca.",
+                        "conf": "probable"
+                      },
+                      {
+                        "fecha": "7 dic. 1717",
+                        "fecha_iso": "1717-12-07",
+                        "texto": "Una ordenanza del Rey repite la prohibición de los juegos de azar.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "fecha": "3 feb. 1722",
+                        "fecha_iso": "1722-02-03",
+                        "texto": "La feria abre sin permiso para tocar un dado.",
+                        "conf": "confirmado"
+                      }
+                    ]
                   }
                 }
               },

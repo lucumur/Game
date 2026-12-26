@@ -1697,3 +1697,39 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .ras-reglas table{border-collapse:collapse;min-width:640px;width:100%;font-size:.86rem;line-height:1.4}
 .ras-reglas th,.ras-reglas td{border-bottom:1px solid var(--line);padding:6px 10px 6px 0;text-align:left;vertical-align:top}
 .ras-reglas .pp{font-size:.75rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:4px;font-weight:400}
+/* Plano de ciudad (paris-1722) y lugares numerados */
+.gab-mapa-tierra path.gab-plano-ciudad{fill:#dcc79a;stroke:#8a6d3b;stroke-width:1}
+.gab-mapa-tierra path.gab-plano-rio{fill:#8fb0bd;stroke:#5b7c8a;stroke-width:1}
+.gab-mapa-tierra path.gab-plano-jardin{fill:#a9bd84;stroke:#74874f;stroke-width:.8}
+.gab-mapa-tierra path.gab-plano-edificio{fill:#b86b4b;stroke:#5a2b18;stroke-width:1}
+.gab-mapa-tierra path.gab-plano-calle{fill:none;stroke:#f6ecd2;stroke-width:3.5;stroke-linecap:round}
+.gab-mapa-tierra path.gab-plano-puente{fill:none;stroke:#7a5c33;stroke-width:4}
+.gab-mapa-rot.plano{font-size:14px}
+.gab-mapa-pt text.gab-mapa-num{font:700 16px Georgia,serif;fill:#fff8e7;stroke:none}
+.gab-mapa figcaption.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:6px 14px;font-size:.8rem}
+.gab-mapa figcaption.numeros .gab-mapa-ley{display:flex;gap:7px;align-items:baseline;line-height:1.3}
+.gab-mapa-n{flex:none;width:19px;height:19px;border-radius:50%;background:#8b1e1e;color:#fff8e7;font-size:.72rem;line-height:19px;text-align:center}
+.gab-mapa-n.principal{background:#b8860b}
+@media (max-width:480px){.gab-mapa-rot.plano{display:inline;font-size:19px}.gab-mapa-pt text.gab-mapa-num{font-size:21px}.gab-mapa-pt:has(.gab-mapa-num) circle{r:18px}}
+/* Mesa de juego */
+.gab-jue .gab-ali-tabs{justify-content:flex-start;gap:14px;font-size:.8rem}
+.gab-jue-panel{display:grid;gap:9px;min-width:0}
+.gab-jue p{margin:0;line-height:1.35}
+.gab-jue .gab-jue-nota{font-size:.78rem}
+.gab-jue-lista{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.gab-jue-lista summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;list-style:none;position:relative;padding-right:18px}
+.gab-jue-lista summary::-webkit-details-marker{display:none}
+.gab-jue-lista summary::after{content:"▾";position:absolute;right:0;top:0;color:var(--muted)}
+.gab-jue-lista details[open] summary::after{content:"▴"}
+.gab-jue-lista details p{margin:4px 0 2px;font-size:.8rem;opacity:.9}
+.gab-jue-ven,.gab-jue-nota{font-size:.78rem;color:var(--muted)}
+.gab-jue-lista.ley li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:8px;line-height:1.35}
+.gab-jue-ctl{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:.82rem}
+.gab-jue-ctl input{flex:1 1 140px;min-width:0;accent-color:#d4af37}
+.gab-jue-chip{padding:4px 9px;border:1px solid rgba(212,175,55,.45);border-radius:999px;background:none;color:inherit;font:inherit;font-size:.78rem;cursor:pointer}
+.gab-jue-chip[aria-pressed="true"]{background:rgba(212,175,55,.28);border-color:var(--gold,#d9b36a)}
+.gab-jue-filas{display:grid;gap:9px}
+.gab-jue-fila{display:grid;gap:3px;line-height:1.3}
+.gab-jue-barra{display:flex;height:9px;border-radius:3px;overflow:hidden;background:rgba(255,255,255,.12)}
+.gab-jue-barra .ban{background:#c8553d}
+.gab-jue-barra .pob{background:#6fb98f;box-shadow:-2px 0 0 #0b152a}

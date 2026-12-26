@@ -938,9 +938,60 @@ function gabAlianzasEl(x){
     panel);
 }
 /* El cuadro que acompaña al asunto: tratados entre cortes o, si no los hay, cómo se miran los personajes. */
+/* Mesa de juego (expediente.juego): qué se juega, quién se queda el dinero con cada opción y qué dice la ley.
+   {titulo, juegos:[{nombre,como,ventaja,de_cien,conf}], caja:{por_mesa,mesas,dias,partes:[{t,v}],nota,reparto:{opcion:{t,banca,pobres}}},
+    ley:[{fecha,fecha_iso,texto,conf}]}. La ley se filtra por la fecha de la partida. */
+function gabJuegoEl(x){
+  const j=x&&x.juego;
+  if(!j)return null;
+  const hoyF=gabHoyIso(), ley=(j.ley||[]).filter(l=>!l.fecha_iso||l.fecha_iso<=hoyF);
+  const lib=n=>Math.round(n).toLocaleString("es-ES",{useGrouping:"always"})+" lb";
+  const c=j.caja||{};
+  let tab="juegos", mesas=c.mesas||5, parte=c.partes?.[0]?.v||0;
+  const panel=el("div",{class:"gab-jue-panel"});
+  const cuentas=()=>{
+    const sal=el("div",{class:"gab-jue-filas"});
+    const calc=()=>{
+      const t=mesas*c.por_mesa*c.dias;
+      sal.replaceChildren(...(x.opciones||[]).map((o,i)=>{
+        const r=c.reparto?.[o.id]; if(!r)return null;
+        const pob=r.pobres?t*parte:0, ban=t*(r.banca||0)-pob;
+        return el("div",{class:"gab-jue-fila"},
+          el("span",{},el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" "),el("strong",{},o.opcion)),
+          el("div",{class:"gab-jue-barra",role:"img","aria-label":"Banqueros "+lib(ban)+", pobres "+lib(pob)},
+            el("i",{class:"ban",style:"width:"+(ban/t*100)+"%"}),el("i",{class:"pob",style:"width:"+(pob/t*100)+"%"})),
+          el("span",{class:"gab-jue-nota"},(ban?"Banqueros "+lib(ban):"")+(pob?" · Pobres "+lib(pob):"")+(ban?". ":"")+r.t));
+      }).filter(Boolean));
+      vm.textContent=mesas; vt.textContent=lib(t);
+    };
+    const vm=el("b",{}), vt=el("b",{});
+    const rng=el("input",{type:"range",min:"1",max:"20",value:String(mesas),"aria-label":"Mesas de juego en la feria",oninput:e=>{mesas=+e.target.value;calc()}});
+    const bp=(c.partes||[]).map(p=>el("button",{type:"button",class:"gab-jue-chip","aria-pressed":String(p.v===parte),onclick:()=>{parte=p.v;bp.forEach((b,i)=>b.setAttribute("aria-pressed",String(c.partes[i].v===parte)));calc()}},p.t));
+    calc();
+    return [el("label",{class:"gab-jue-ctl"},el("span",{},"Mesas: ",vm),rng),
+      el("div",{class:"gab-jue-ctl"},el("span",{},"Para los pobres:"),...bp),
+      el("p",{class:"gab-jue-total"},"Lo que se pierde en toda la feria: ",vt),
+      sal, c.nota?el("p",{class:"gab-jue-nota"},c.nota):null];
+  };
+  const vistas={
+    juegos:()=>[el("ul",{class:"gab-jue-lista"},...(j.juegos||[]).map(g=>el("li",{},el("details",{},
+      el("summary",{},el("strong",{},g.nombre),el("span",{class:"gab-jue-ven"},g.ventaja)),
+      el("p",{},g.como," ",gabConfEtq(g.conf)))))),
+      j.nota_juegos?el("p",{class:"gab-jue-nota"},j.nota_juegos):null],
+    caja:cuentas,
+    ley:()=>[el("ul",{class:"gab-jue-lista ley"},...ley.map(l=>el("li",{},el("strong",{},l.fecha),el("span",{},l.texto," ",gabConfEtq(l.conf)))))]
+  };
+  const tabs=[["juegos","Qué se juega"],["caja","Quién gana"],["ley","La norma"]].filter(([k])=>k!=="caja"||c.por_mesa);
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]().filter(Boolean))};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue"},j.titulo?el("strong",{},j.titulo):null,el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
 function gabMiradasEl(x){
   const ali=gabAlianzasEl(x);
   if(ali)return {tit:"Alianzas y ligas",el:ali};
+  const jue=gabJuegoEl(x);
+  if(jue)return {tit:"La mesa de juego",el:jue};
   const est=gabEstimasEl(x?.estimas);
   return est?{tit:"Cómo se miran",el:est}:null;
 }
@@ -985,7 +1036,9 @@ function gabTapisCartaSecs(cartaR,opts={}){
    Costas de Natural Earth 1:50 m (datos/mapas/costas-atlantico.json, del golfo de México a Viena).
    Proyección equirrectangular con el coseno de la latitud media; el encuadre sale de los puntos.
    Con expediente.mapa {base, marco:[oeste,sur,este,norte], resalta:[ids]} se usa datos/mapas/<base>.json, que además
-   trae los estados de la época: se dibujan todas las fronteras y se colorean los resaltados. */
+   trae los estados de la época: se dibujan todas las fronteras y se colorean los resaltados.
+   Un plano de ciudad (paris-1722) trae capas [{clase, anillos|lineas}] y rotulos [{t,lon,lat,giro?}]; con mapa.numeros
+   los lugares se marcan con un número y la lista de debajo los explica. */
 let gabCostasProm=null;
 const gabMapaBases={};
 function gabMapaBase(id){
@@ -1010,7 +1063,7 @@ function gabMapaLugaresEl(lugares,mapa){
   const latm=(la0+la1)/2,k=Math.cos(latm*Math.PI/180);
   /* Margen y tamaño mínimo (unos 9° de ancho) para que un solo punto deje ver la región. */
   const mg=mapa?.marco?[1,1]:[1.35,1.45];
-  let w=Math.max((lo1-lo0)*k,9*k)*mg[0], h=Math.max(la1-la0,3)*mg[1];
+  let w=Math.max((lo1-lo0)*k,mapa?.marco?0:9*k)*mg[0], h=Math.max(la1-la0,mapa?.marco?0:3)*mg[1];
   if(w/h<W/H)w=h*W/H;else h=w*H/W;
   const cx=(lo0+lo1)/2*k, cy=(la0+la1)/2;
   const X=lon=>(lon*k-(cx-w/2))/w*W, Y=lat=>((cy+h/2)-lat)/h*H;
@@ -1026,13 +1079,20 @@ function gabMapaLugaresEl(lugares,mapa){
     const x=X(p.lon),y=Y(p.lat), izq=x>W*0.72;
     const g=mk("g",{class:"gab-mapa-pt"+(p.principal?" principal":"")});
     const t=mk("title",{});t.textContent=p.nombre+(p.papel?" · "+p.papel:"");g.append(t);
+    if(mapa?.numeros){
+      g.append(mk("circle",{cx:x,cy:y,r:p.principal?15:12.5}));
+      const n=mk("text",{x,y:y+5.5,"text-anchor":"middle",class:"gab-mapa-num"});n.textContent=i+1;g.append(n);
+      gPts.append(g);return;
+    }
     g.append(mk("circle",{cx:x,cy:y,r:p.principal?6.5:4.5}));
     const tx=mk("text",{x:izq?x-9:x+9,y:y+4,"text-anchor":izq?"end":"start"});tx.textContent=p.nombre;g.append(tx);
     gPts.append(g);
   });
   box.append(svg);
   const cap=pts.filter(p=>p.papel);
-  if(cap.length)box.append(el("figcaption",{},...cap.map(p=>el("span",{class:"gab-mapa-ley"},el("strong",{},p.nombre),": "+p.papel))));
+  if(cap.length)box.append(el("figcaption",mapa?.numeros?{class:"numeros"}:{},...cap.map(p=>el("span",{class:"gab-mapa-ley"},
+    mapa?.numeros?el("b",{class:"gab-mapa-n"+(p.principal?" principal":"")},String(pts.indexOf(p)+1)):null,
+    el("span",{},el("strong",{},p.nombre),": "+p.papel," ",gabConfEtq(p.conf))))));
   (mapa?.base?gabMapaBase(mapa.base):gabCostas()).then(d=>{
     if(!d)return;
     const path=r=>"M"+r.map(([lon,lat])=>X(lon).toFixed(1)+","+Y(lat).toFixed(1)).join("L")+"Z";
@@ -1046,6 +1106,12 @@ function gabMapaLugaresEl(lugares,mapa){
         const r=mk("text",{x:X(e.rotulo[0]),y:Y(e.rotulo[1]),"text-anchor":"middle",class:"gab-mapa-rot"+(res.has(e.id)?" resalta":"")});
         r.textContent=e.nombre;gRot.append(r);
       }
+    }
+    const linea=r=>"M"+r.map(([lon,lat])=>X(lon).toFixed(1)+","+Y(lat).toFixed(1)).join("L");
+    for(const c of d.capas||[])gTierra.append(mk("path",{d:c.lineas?c.lineas.map(linea).join(""):c.anillos.map(path).join(""),class:"gab-plano-"+c.clase}));
+    for(const r of d.rotulos||[]){
+      const x=X(r.lon),y=Y(r.lat),t=mk("text",{x,y,"text-anchor":"middle",class:"gab-mapa-rot plano",...(r.giro?{transform:`rotate(${r.giro} ${x} ${y})`}:{})});
+      t.textContent=r.t;gRot.append(t);
     }
     if((d.lagos||[]).length)gTierra.append(mk("path",{d:d.lagos.map(path).join(""),class:"gab-mapa-lago"}));
   });
