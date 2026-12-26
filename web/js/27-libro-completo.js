@@ -231,29 +231,32 @@ function carRejillaEl(r,c){
       c.explica?.[r.id]?el("p",{class:"car-exp"},c.explica[r.id]):null));
 }
 const CAR_RASGO={cu:["🟢","Cualidad"],am:["🟡","Ambigua"],de:["🔴","Defecto"]};
-const CAR_ROL={basal:"Basal",favor:"A favor",contra:"Contrapeso"};
+const CAR_ROL={axial:"Axial",favor:"A favor",contra:"Contrapeso"};
 function carObjNombre(o,v2){return (v2&&o.nombre_v2)||o.nombre}
 /* Sistema 2: las diez pasiones y los rasgos que dan */
 function carPasionesEl(k,body){
+  const SIG={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"};
   const obj=(CARACTER.objetos||[]), ul=el("ul",{class:"car-pasiones"});
   obj.map(o=>[o,k.objetos?.[o.id]]).filter(x=>x[1]!=null).sort((a,b)=>(b[0].id===k.eje)-(a[0].id===k.eje)||b[1]-a[1]).forEach(([o,v])=>{
-    const sig={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"}[v];
+    const sig=SIG[v];
     ul.append(el("li",{class:o.id===k.eje?"eje":null,title:o.desc||""},el("span",{class:"car-emo","aria-hidden":"true"},o.emojis?.[v]||"·"),el("b",{},carObjNombre(o,true)),el("span",{},sig+" "+((CARACTER.interes_v2||{})[v]||""))));
   });
   body.append(el("span",{class:"label"},"Pasiones"),ul);
-  /* Quince rasgos propios: en cada rejilla, el basal de su eje, uno que le favorece y uno de contrapeso. */
+  /* Quince rasgos propios: el rasgo es quién es (nombre de su casilla); en cada rejilla, el axial (su eje),
+     uno que le favorece y uno de contrapeso. Su efecto va debajo. */
   const rs=k.rasgos_v2||[]; if(!rs.length)return;
-  body.append(el("span",{class:"label"},"Rasgos ("+rs.length+")"),el("p",{class:"note car-ley"},"🟢 cualidad · 🟡 ambigua · 🔴 defecto"));
+  body.append(el("span",{class:"label"},"Rasgos ("+rs.length+")"),el("p",{class:"note car-ley"},"Efecto de cada rasgo: 🟢 cualidad · 🟡 ambiguo · 🔴 defecto"));
   (CARACTER.rejillas||[]).forEach(g=>{
     const xs=rs.filter(r=>r.rejilla===g.id); if(!xs.length)return;
     const u=el("ul",{class:"car-rasgos"});
     xs.forEach(r=>{
-      const m=CAR_RASGO[r.c]||["",""], o=obj.find(x=>x.id===r.objeto);
-      u.append(el("li",{"data-rol":r.rol||null},
-        el("span",{class:"car-emo",role:"img","aria-label":m[1],title:m[1]},m[0]),
+      const m=CAR_RASGO[r.c]||["",""], o=obj.find(x=>x.id===r.objeto), v=k.objetos?.[r.objeto];
+      u.append(el("li",{class:r.rol==="axial"?"axial":null},
+        el("span",{class:"car-emo","aria-hidden":"true"},o?.emojis?.[v]||"·"),
         el("span",{},
-          el("small",{class:"car-rol"},(CAR_ROL[r.rol]||"")+(o?" · "+(o.emojis?.[k.objetos?.[o.id]]||"")+" "+carObjNombre(o,true):"")),
-          el("b",{},r.n),". "+r.d+".")));
+          el("b",{},r.n),
+          el("small",{class:"car-rol"},(CAR_ROL[r.rol]||"")+(o?" · "+carObjNombre(o,true)+" "+(SIG[v]||""):"")),
+          el("small",{class:"car-efecto"},el("span",{role:"img","aria-label":m[1],title:m[1]},m[0])," "+r.efecto+": "+r.d.charAt(0).toLowerCase()+r.d.slice(1)+"."))));
     });
     body.append(el("h4",{class:"car-rg-tit"},g.nombre),u);
   });

@@ -1607,7 +1607,10 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .car-rasgos{display:grid;gap:6px;margin:2px 0 12px;line-height:1.4}
 .car-ley{margin:2px 0 6px}
 .car-rg-tit{margin:10px 0 4px}
-.car-rol{display:block;color:var(--muted)}
+.car-rasgos b{font-size:1.08em}
+.car-rasgos .axial b{color:var(--gold,#d9b36a)}
+.car-rol,.car-efecto{display:block}
+.car-rol{color:var(--muted)}
 .car-box{display:flex;align-items:center;gap:3px}
 .car-y{writing-mode:vertical-rl;transform:rotate(180deg);color:var(--muted);font-size:.72rem}
 .car-x{color:var(--muted);font-size:.72rem}
