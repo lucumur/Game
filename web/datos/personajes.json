@@ -2931,13 +2931,13 @@
           "d": "Una vez al mes resuelve un asunto sin aplicar el castigo"
         },
         {
-          "n": "Amante de paso",
+          "n": "Goloso",
           "rejilla": "orden",
           "rol": "contra",
-          "objeto": "amor",
-          "efecto": "Anillo ausente",
-          "c": "de",
-          "d": "−0,10 con la familia de quien quiere"
+          "objeto": "placer",
+          "efecto": "Fiesta en regla",
+          "c": "am",
+          "d": "Nadie sale mal parado de una noche con él; en contra, quien se excede le sube el estrés +0,10"
         },
         {
           "n": "Aficionado a los torneos",
@@ -3516,13 +3516,13 @@
           "d": "Una vez al mes evita una decisión tomada con ira"
         },
         {
-          "n": "Amante tranquila",
+          "n": "Jugadora serena",
           "rejilla": "temple",
           "rol": "contra",
-          "objeto": "amor",
-          "efecto": "Cita olvidada",
+          "objeto": "gloria",
+          "efecto": "Bostezo en el desfile",
           "c": "de",
-          "d": "Una vez al mes no aparece, −0,10 con quien la esperaba"
+          "d": "−0,10 con quien organiza un acto en su honor"
         },
         {
           "n": "Ensayista de sí",
@@ -13527,13 +13527,13 @@
           "d": "Una vez al mes un secreto de familia le resuelve un trabajo; en contra, no acepta que un extraño lo mejore"
         },
         {
-          "n": "Curadora de rasguños",
+          "n": "Cantante de cocina",
           "rejilla": "oficio",
           "rol": "favor",
-          "objeto": "vida",
-          "efecto": "Improvisar un remedio",
+          "objeto": "placer",
+          "efecto": "Ambiente",
           "c": "cu",
-          "d": "Una vez al mes cura con lo que tiene a mano"
+          "d": "Una vez al mes levanta una velada que iba mal"
         },
         {
           "n": "Imitadora",
