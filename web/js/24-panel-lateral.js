@@ -24,7 +24,7 @@
       el("span",{class:"label"},"⚜ Barra lateral · Versalles 1722"),
       el("h3",{class:"ficha-idle-tit"},"Ficha de detalle"),
       el("p",{class:"note"},"Pulsa cualquier personaje, silla, consejo, conflicto o tema para consultar su ficha completa aquí sin mover la sala."),
-      secMesa&&typeof openFichaMesa==="function"?el("button",{type:"button",class:"btn sm",onclick:()=>openFichaMesa(secMesa.id,true)},`▸ Abrir ficha: ${secMesa.nombre}`):null
+      secMesa&&typeof openFichaMesa==="function"?el("button",{type:"button",class:"btn sm",onclick:()=>openFichaMesa(secMesa.id,true)},`▸ Abrir ficha: ${secMesa.nombre}`):""
     );
   };
 

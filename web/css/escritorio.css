@@ -585,6 +585,9 @@ button.ficha-esc-item:hover,button.ficha-esc-item:focus-visible{border-color:var
 .tipo-fr{margin:-4px 0 0;color:var(--gilt);font-size:1.02rem}
 
 /* ---------- Libro de caras unificado (Casas, Símbolos, 5 pestañas en ficha) ---------- */
+#game:has(> .view[data-view="personajes"]:not([hidden])){grid-template-columns:minmax(0,1fr)}
+.view[data-view="personajes"]{min-width:0;grid-template-columns:minmax(0,1fr)}
+.per-subbar .tabs{min-width:0;max-width:100%}
 .per-subbar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
 .otros-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
 .otro-personaje{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:.92rem}
@@ -1625,3 +1628,35 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .car-chip.persona{font-style:italic}
 .car-chip.vicio{border-style:dashed}
 .car-muted{color:var(--muted);font-style:italic}
+/* Personajes › Rasgos */
+#vista-rasgos{grid-template-columns:minmax(0,1fr)}
+#vista-rasgos>*,#ras-cuerpo>*{min-width:0}
+.ras-grupo{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ras-b[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--paper);font-weight:700}
+.ras-fem{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.ras-nivel h3{margin:14px 0 2px}
+.ras-comun,.ras-cel ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:4px}
+.ras-comun li,.ras-cel li{display:flex;gap:6px;align-items:baseline;line-height:1.35}
+.ras-comun{margin-bottom:8px}
+.ras-scroll{overflow-x:auto;margin-top:12px}
+.ras-tabla{display:grid;grid-template-columns:minmax(92px,auto) repeat(4,minmax(165px,1fr));gap:6px;min-width:790px}
+.ras-cab,.ras-fila,.ras-esq{color:var(--muted);font-size:.82rem;display:flex;align-items:center;gap:4px}
+.ras-cab{justify-content:center}.ras-esq{display:block}
+.ras-fila{position:sticky;left:0;background:var(--paper);z-index:1;padding-right:6px}
+.ras-cab b,.ras-fila b{margin-left:4px;color:var(--ink)}
+.ras-cel{border:1px solid var(--line);border-radius:6px;padding:9px 10px;display:grid;gap:3px;align-content:start;background:rgba(255,255,255,.03)}
+.ras-cel.sel{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.ras-cel small{color:var(--muted)}
+.ras-cel strong{color:var(--accent);font-size:1.02rem;line-height:1.2}
+.ras-cel li{font-size:.8rem}
+.ras-quien{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.ras-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px}
+.ras-res{text-align:left;display:grid;gap:2px;border:1px solid var(--line);border-radius:6px;background:none;padding:8px 10px;color:var(--ink);cursor:pointer}
+.ras-res:hover{border-color:var(--accent)}.ras-res small{color:var(--muted)}
+.ras-reglas details{border-top:1px solid var(--line);padding:8px 0}
+.ras-reglas summary{cursor:pointer;font-weight:700;font-size:1.05rem}
+.ras-reglas h3{margin:16px 0 4px}
+.ras-reglas .scroll{overflow-x:auto;margin:8px 0}
+.ras-reglas table{border-collapse:collapse;min-width:640px;width:100%;font-size:.86rem;line-height:1.4}
+.ras-reglas th,.ras-reglas td{border-bottom:1px solid var(--line);padding:6px 10px 6px 0;text-align:left;vertical-align:top}
+.ras-reglas .pp{font-size:.75rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:4px;font-weight:400}

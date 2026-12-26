@@ -36,7 +36,7 @@ ready.then(async()=>{
     if(typeof setEscudosDucados==="function")setEscudosDucados(ducMap);
     const sedMap={};(idx.sedes||[]).forEach(f=>{sedMap[f.replace(/\.\w+$/,"")]="datos/sedes/"+f});
     if(typeof setEscudosSedesPropios==="function")setEscudosSedesPropios(sedMap);
-    try{drawFaces();if(!$("#game").hidden&&current==="gabinete"&&typeof drawGabinete==="function")drawGabinete();if(!$("#game").hidden&&current==="personajes"&&typeof perSubVista!=="undefined"){if(perSubVista==="cas")renderCasas();if(perSubVista==="sim")renderSimbolos()}}catch(e){}
+    try{drawFaces();if(!$("#game").hidden&&current==="gabinete"&&typeof drawGabinete==="function")drawGabinete();if(!$("#game").hidden&&current==="personajes"&&typeof perSubVista!=="undefined"){if(perSubVista==="cas")renderCasas();if(perSubVista==="sim")renderSimbolos();if(perSubVista==="ras")renderRasgos()}}catch(e){}
     fetchDato("datos/escudos.json").then(r=>r.ok?r.json():null).then(esc=>{
       if(esc&&esc.files&&typeof Heraldica!=="undefined"){
         Heraldica.setEscudos(esc.files);

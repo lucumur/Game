@@ -43,4 +43,4 @@ En GitHub no hay base de datos en vivo: todo se edita en `web/datos/`. El dueño
 
 `herramientas/empaquetar.py` sigue generando un archivo único (`dist/escritorio.html`) por si se quiere volver a publicar en Claude.
 
-Los rasgos del Perfil se consultan en `web/datos/rasgos.json`, que es una copia de las tablas del artefacto «Sistema cortesano». No se edita a mano: se cambia el artefacto y se corre `node herramientas/exportar_rasgos.cjs <artefacto.html>` (necesita Playwright). Los personajes solo guardan sus grados, sus pasiones, su eje y qué objetos los favorecen o compensan (`caracter.compensa`).
+Los rasgos viven en `web/datos/rasgos.json`, única fuente de la pestaña Personajes › Rasgos y de la ficha de Perfil. Se cambian con `node herramientas/rasgos.cjs` (`nombre`, `efecto`, `revisar`); las reglas del sistema, en `web/datos/rasgos-reglas.html`. Los personajes solo guardan sus grados, sus pasiones, su eje y qué objetos los favorecen o compensan (`caracter.compensa`).

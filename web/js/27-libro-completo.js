@@ -164,7 +164,7 @@ function perfilV2El(c,body){
    8 ejes en 4 rejillas 4×4 (−2, −1, +1, +2) + objetos. Los rasgos visibles son derivados. */
 let CARACTER=null;
 function setCaracterData(d){CARACTER=d&&d.version===1?d:null}
-/* Tablas de rasgos (datos/rasgos.json): copia generada del artefacto Sistema cortesano */
+/* Tablas de rasgos (datos/rasgos.json); la pestaña que las muestra está en 29-rasgos.js */
 let RASGOS=null;
 function setRasgosData(d){RASGOS=d&&d.version===1?d:null}
 function carValor(k,c){
@@ -379,6 +379,9 @@ function setPerSubVista(v){
   if($("#vista-casas"))$("#vista-casas").hidden=v!=="cas";
   if($("#vista-simbolos"))$("#vista-simbolos").hidden=v!=="sim";
   if($("#vista-otros"))$("#vista-otros").hidden=v!=="otros";
+  if($("#vista-rasgos"))$("#vista-rasgos").hidden=v!=="ras";
+  $("#sub-ras")?.setAttribute("aria-selected",String(v==="ras"));
+  if(v==="ras"&&typeof renderRasgos==="function")renderRasgos();
   $("#sub-per")?.setAttribute("aria-selected",String(v==="per"));
   $("#sub-cas")?.setAttribute("aria-selected",String(v==="cas"));
   $("#sub-sim")?.setAttribute("aria-selected",String(v==="sim"));
