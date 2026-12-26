@@ -2745,28 +2745,31 @@
         "pericia": -1
       },
       "objetos": {
-        "dios": null,
+        "demas": -1,
+        "propio": -1,
+        "dios": -1,
         "rey": 1,
-        "casa": 2,
+        "casa": 1,
         "riqueza": 2,
         "gloria": 1,
-        "amor": 1,
+        "amor": 0,
         "placer": 1,
+        "vida": -2,
         "personas": [
           {
             "nombre": "Mme de Prie",
             "v": 2,
             "tipo": "amante",
             "doc": true
+          },
+          {
+            "id": "p01",
+            "nombre": "Luis XV",
+            "v": 1,
+            "tipo": "señor"
           }
-        ],
-        "demas": 1,
-        "propio": -1
+        ]
       },
-      "doc": [
-        "orgullo_sangre",
-        "codicia"
-      ],
       "perfil_fuentes": {
         "fuentes": [
           "Saint-Simon, Mémoires (hostil)",
@@ -2811,6 +2814,22 @@
           "inventiva": {
             "conf": "probable",
             "nota": "Rutinario y novato en gobierno; valoración propia"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto, sin fuente directa"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "«Fait le maître et veut régenter le Régent» (Marais, ene. 1721)"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Protege a Law y luego lo culpa ante el Regente; dispuesto a dejar el partido de la Compañía (Marais, 1721)"
           }
         }
       },
@@ -2827,6 +2846,241 @@
           "v": 2,
           "pericia": 2,
           "conf": "probable"
+        }
+      ],
+      "sistema": 2,
+      "eje": "gloria",
+      "explica": {
+        "yo": "Es la cabeza de los Condé y se comporta como tal. Hace valer su rango incluso ante el Regente.",
+        "otros": "Se fía de quien tiene cerca, sobre todo de Madame de Prie. Con los demás es seco y brusco.",
+        "orden": "Solo obedece cuando le conviene. Hizo fortuna con el Sistema y no se disculpa por ello.",
+        "temple": "Se enciende pronto y se cansa pronto. Defiende una causa a gritos y luego la suelta.",
+        "oficio": "Hace lo que le aconsejan y repite lo que ya sabe. Para gobernar le falta casi todo."
+      },
+      "rasgos_v2": [
+        {
+          "n": "Lealtad de bando",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "+0,10 con su jefe y con los suyos, y su jefe lo defiende si lo acusan"
+        },
+        {
+          "n": "Bandería",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "Si queda un puesto libre, su jefe lo propone; en contra, −0,10 con el bando contrario, y si su jefe cae, cae con él"
+        },
+        {
+          "n": "Olfato de mando",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "Sabe quién decide de verdad, diga lo que diga el cargo; en contra, se le nota que mide a la gente por su poder, −0,10 con quien no tiene ninguno"
+        },
+        {
+          "n": "Mando a gritos",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "Da órdenes hasta a sus iguales, −0,10 con ellos"
+        },
+        {
+          "n": "Buena boda",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Una vez al mes recibe una propuesta de alianza"
+        },
+        {
+          "n": "Sangre azul",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Su presencia impone, +0,10 con los inferiores; en contra, −0,10 con quien tiene mejor cuna"
+        },
+        {
+          "n": "Orgullo de casa",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "+0,10 con los de buena cuna; en contra, −0,10 con los recién llegados"
+        },
+        {
+          "n": "Trabajo bien pagado",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "riqueza",
+          "d": "Dos veces al mes le pagan más de lo que pidió"
+        },
+        {
+          "n": "Olfato de negocio",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "riqueza",
+          "d": "Una vez al mes ve una ganancia antes que nadie"
+        },
+        {
+          "n": "Lujo a la vista",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "riqueza",
+          "d": "Deslumbra con lo que gasta, +0,25 con los inferiores; en contra, −0,25 con los iguales"
+        },
+        {
+          "n": "Subir por mérito",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Una vez al mes una prueba superada le abre un puesto"
+        },
+        {
+          "n": "Aire de vencedor",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Entra como si hubiera ganado, y una vez al mes le ceden el paso; en contra, −0,10 con sus rivales"
+        },
+        {
+          "n": "Afán de lucirse",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Si un acto público le sale bien, +0,10 más; en contra, si le sale mal, −0,10 más"
+        },
+        {
+          "n": "Juego limpio",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "gloria",
+          "d": "Una vez al mes nadie le discute una victoria"
+        },
+        {
+          "n": "Causa común",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "gloria",
+          "d": "+0,10 con quien compite a su lado"
+        },
+        {
+          "n": "Rivalidad sana",
+          "c": "am",
+          "rejilla": "otros",
+          "objeto": "gloria",
+          "d": "Su rival y él mejoran juntos, +0,10 con él; en contra, −0,10 con quien no quiere competir"
+        },
+        {
+          "n": "Reto aplazado",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "gloria",
+          "d": "Una vez al mes evita un duelo sin quedar por cobarde"
+        },
+        {
+          "n": "Iniciativa",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "gloria",
+          "d": "Una vez al mes se adelanta a una orden y acierta"
+        },
+        {
+          "n": "Punto de honra",
+          "c": "am",
+          "rejilla": "orden",
+          "objeto": "gloria",
+          "d": "Nadie se atreve a insultarlo dos veces; en contra, no puede dejar pasar la primera"
+        },
+        {
+          "n": "Mano al rival",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "gloria",
+          "d": "Una vez al mes termina una pelea sin rencor, +0,10 con él"
+        },
+        {
+          "n": "Arranque",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "gloria",
+          "d": "Una vez al mes golpea primero"
+        },
+        {
+          "n": "Fuego de competir",
+          "c": "am",
+          "rejilla": "temple",
+          "objeto": "gloria",
+          "d": "Un rival le quita el aburrimiento y la pereza; en contra, perder ante él le sube el estrés +0,25"
+        },
+        {
+          "n": "Hambre de triunfo",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "gloria",
+          "d": "Aprende el doble de rápido con un rival delante; en contra, una vez al mes se mide con quien no debe"
+        },
+        {
+          "n": "Golpe conocido",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "gloria",
+          "d": "Lo que sabe hacer no le falla nunca; en contra, quien ya lo ha visto sabe cómo ganarle"
+        },
+        {
+          "n": "Oficio premiado",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "gloria",
+          "d": "Un buen trabajo le da +0,10 con quien lo ve; en contra, si no se lo reconocen, le sube el estrés +0,10"
+        },
+        {
+          "n": "Ilusión de pretendiente",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Cortejar le baja el estrés −0,10 una vez al mes"
+        },
+        {
+          "n": "Fuera de su alcance",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Nadie se atreve a pretenderlo; en contra, −0,25 con quien lo intenta"
+        },
+        {
+          "n": "Amor libre",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Quiere sin atar, y no tiene celos; en contra, nadie sabe si va en serio"
+        },
+        {
+          "n": "Compromiso flojo",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Una vez al mes falta a una promesa, −0,10 con quien lo quiere"
+        },
+        {
+          "n": "Gusto por aprender a gozar",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Una vez al mes lo invitan a algo que no conocía"
+        },
+        {
+          "n": "Árbitro del gusto",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Lo que elige se pone de moda, +0,10 con los jóvenes; en contra, −0,10 con quien eligió otra cosa"
+        },
+        {
+          "n": "Buen vivir",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Un gusto al mes le baja el estrés −0,25; en contra, un mes sin gustos se lo sube +0,10"
         }
       ]
     }
@@ -3959,7 +4213,320 @@
     ],
     "casa_id": "borbon-conti",
     "casa_materna_id": "borbon-conde",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "caracter": {
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marais, Journal et mémoires, T2 (1720–1723)"
+        ],
+        "valores": {
+          "apetito": {
+            "conf": "probable",
+            "nota": "Intenta entrar en un consejo sin estar en la lista y se enfada al ser rechazado (Marais, 1721)"
+          },
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Se queja al mariscal de Villars por esa negativa (Marais, 1721)"
+          },
+          "confianza": {
+            "conf": "confirmado",
+            "nota": "Celos notorios (Marais, dic. 1721; sátira de feb. 1722 dedicada a él sobre los celos)"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Injurias y la cortina de Navidad (Marais); en contra: ofrece dejarle el palacio a su mujer"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Se opone al Regente en el Visa (1721) y en el asunto de Saint-Malo (3 feb. 1722), según Marais"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "Toma una amante mientras reclama a su mujer (Marais, 6 ene. 1722)"
+          },
+          "reactividad": {
+            "conf": "confirmado",
+            "nota": "Escena de Navidad de 1721 (Marais)"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Reclama a su mujer una y otra vez (Marais, dic. 1721 y ene. 1722)"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "Hace añadir una cláusula al decreto del proceso de La Force (Marais, 1721); réplicas ingeniosas"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: cacerías y banquetes en L'Isle-Adam (Marais)"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "vicios": {
+            "conf": "probable",
+            "nota": "Caza en L'Isle-Adam con sesenta señores (Marais, 6 ene. 1722)"
+          }
+        }
+      },
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": 1,
+        "confianza": -2,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": -1,
+        "reactividad": 2,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": -1
+      },
+      "sistema": 2,
+      "eje": "placer",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": -1,
+        "rey": -1,
+        "casa": 0,
+        "riqueza": 1,
+        "gloria": 1,
+        "amor": 1,
+        "placer": 2,
+        "vida": -1
+      },
+      "vicios": [
+        {
+          "especie": "caza",
+          "v": 1,
+          "conf": "probable"
+        }
+      ],
+      "explica": {
+        "yo": "Es príncipe de la sangre y exige que se note. Si le cierran una puerta, lo vive como un desaire.",
+        "otros": "Ve rivales en todas partes, sobre todo en torno a su mujer. Cuando sospecha, hiere.",
+        "orden": "No se resigna cuando el Regente le cierra una puerta. Las reglas que impone en su casa no las cumple fuera.",
+        "temple": "Estalla por una sospecha. Después suplica, promete y vuelve a insistir, sin soltar nunca el asunto.",
+        "oficio": "Es agudo y tiene la réplica rápida, pero le falta práctica en los negocios."
+      },
+      "rasgos_v2": [
+        {
+          "n": "Moda propia",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "Su grupo lo imita, +0,10; en contra, fuera se ríen de él, −0,10"
+        },
+        {
+          "n": "Complicidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "Con su grupo los favores valen el doble y nadie revela sus secretos; en contra, a su grupo no puede negarle un favor"
+        },
+        {
+          "n": "Exclusividad",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "−0,10 con quien tiene sus objetos en contra"
+        },
+        {
+          "n": "Originalidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Hace las cosas a su manera; si gusta, +0,10 con los presentes; en contra, si no gusta, se ríen de él, −0,10"
+        },
+        {
+          "n": "Naturalidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Un desaire no le sube el estrés; en contra, no se da cuenta de que lo desairan, y se repite"
+        },
+        {
+          "n": "Informalidad",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "En un acto solemne no da la talla"
+        },
+        {
+          "n": "Desplante",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Rompe la etiqueta para que lo vean, −0,10 con los superiores presentes"
+        },
+        {
+          "n": "Buena boda",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Una vez al mes recibe una propuesta de alianza"
+        },
+        {
+          "n": "Desprecio de blasones",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Se burla de un título, +0,10 con los plebeyos; en contra, −0,25 con quien lo lleva"
+        },
+        {
+          "n": "Nombre ligero",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Trata con cualquiera sin sentirse rebajado; en contra, los suyos no saben si contar con él"
+        },
+        {
+          "n": "Descastado",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Falta a los actos de familia, −0,10 con sus parientes"
+        },
+        {
+          "n": "Trabajo bien pagado",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "riqueza",
+          "d": "Una vez al mes le pagan más de lo que pidió"
+        },
+        {
+          "n": "Lujo a la vista",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "riqueza",
+          "d": "Deslumbra con lo que gasta, +0,10 con los inferiores; en contra, −0,10 con los iguales"
+        },
+        {
+          "n": "Mano prieta",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "riqueza",
+          "d": "Siempre tiene algo guardado para un apuro; en contra, se nota lo que le cuesta soltarlo, −0,10 con quien le pide"
+        },
+        {
+          "n": "Subir por mérito",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Una vez al mes una prueba superada le abre un puesto"
+        },
+        {
+          "n": "Aire de vencedor",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Entra como si hubiera ganado, y una vez al mes le ceden el paso; en contra, −0,10 con sus rivales"
+        },
+        {
+          "n": "Afán de lucirse",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Si un acto público le sale bien, +0,10 más; en contra, si le sale mal, −0,10 más"
+        },
+        {
+          "n": "Ilusión de pretendiente",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Cortejar le baja el estrés −0,10 una vez al mes"
+        },
+        {
+          "n": "Corazón ocupado",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Ver a quien quiere le baja el estrés −0,25; en contra, un mes sin verlo se lo sube +0,25"
+        },
+        {
+          "n": "Gusto por aprender a gozar",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Dos veces al mes lo invitan a algo que no conocía"
+        },
+        {
+          "n": "Alegría",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Quien se divierte con él baja −0,25 de estrés"
+        },
+        {
+          "n": "Árbitro del gusto",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Lo que elige se pone de moda, +0,25 con los jóvenes; en contra, −0,25 con quien eligió otra cosa"
+        },
+        {
+          "n": "Fiesta viva",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "placer",
+          "d": "Donde él está nadie se aburre, +0,10 con los presentes"
+        },
+        {
+          "n": "Noche perdonada",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "placer",
+          "d": "Dos veces al mes un exceso suyo no se comenta"
+        },
+        {
+          "n": "Gusto sin amo",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "placer",
+          "d": "Dos veces al mes rechaza una moda y otros lo siguen"
+        },
+        {
+          "n": "Gusto diario",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "placer",
+          "d": "Dos veces al mes un placer pequeño le basta, estrés −0,25"
+        },
+        {
+          "n": "Noche sin freno",
+          "c": "am",
+          "rejilla": "temple",
+          "objeto": "placer",
+          "d": "Una noche sin freno le baja el estrés −0,50; en contra, dos veces al mes ofende a alguien en ella, −0,50"
+        },
+        {
+          "n": "Ambiente",
+          "c": "cu",
+          "rejilla": "oficio",
+          "objeto": "placer",
+          "d": "Dos veces al mes levanta una velada que iba mal"
+        },
+        {
+          "n": "Alegría de taller",
+          "c": "cu",
+          "rejilla": "oficio",
+          "objeto": "placer",
+          "d": "Quien trabaja con él baja −0,10 de estrés"
+        },
+        {
+          "n": "Aprender probando",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "placer",
+          "d": "Aprende el doble de rápido lo que le gusta; en contra, dos veces al mes prueba de más"
+        }
+      ]
+    }
   },
   {
     "aficiones": [
