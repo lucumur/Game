@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto. Un valor de cond en lista ([\"1\",\"-1\"]) se cumple con cualquiera de ellos. `fuerte_si` fija cuándo el rasgo se muestra como intenso. `familia` agrupa las variantes de un rasgo (familias{id:{nombre}}). 2026-12-26 (usuario): la rejilla 5 pasa a inventiva × pericia; la astucia queda como dato oculto. Nombres de casilla del artefacto «Sistema cortesano: lecturas», con casillas_f para mujeres. caracter.parcial = solo casillas, sin rasgos ni objetos todavía; caracter.eje = objeto principal propuesto.",
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto. Un valor de cond en lista ([\"1\",\"-1\"]) se cumple con cualquiera de ellos. `fuerte_si` fija cuándo el rasgo se muestra como intenso. `familia` agrupa las variantes de un rasgo (familias{id:{nombre}}). 2026-12-26 (usuario): la rejilla 5 pasa a inventiva × pericia; la astucia queda como dato oculto. Nombres de casilla del artefacto «Sistema cortesano: lecturas», con casillas_f para mujeres. caracter.sistema 2 = pasiones con 5 niveles (0 = ±, a la vez a favor y en contra), caracter.eje = objeto principal, caracter.explica = texto por rejilla, caracter.rasgos_v2 = rasgos del artefacto (c: cu cualidad, am ambigua, de defecto): los del eje en las cinco rejillas y los de El yo en los demás objetos en ++, + o ±.",
   "escala": [
     -2,
     -1,
@@ -18,6 +18,18 @@
         "Modesto",
         "Digno",
         "Soberbio"
+      ],
+      "grados_f": [
+        "Humilde",
+        "Modesta",
+        "Digna",
+        "Soberbia"
+      ],
+      "emojis": [
+        "🙇",
+        "🌾",
+        "🎖️",
+        "🦚"
       ]
     },
     {
@@ -30,6 +42,18 @@
         "Contento",
         "Aspirante",
         "Ambicioso"
+      ],
+      "grados_f": [
+        "Desinteresada",
+        "Contenta",
+        "Aspirante",
+        "Ambiciosa"
+      ],
+      "emojis": [
+        "🍃",
+        "☕",
+        "🪜",
+        "🦅"
       ]
     },
     {
@@ -42,6 +66,18 @@
         "Receloso",
         "Confiado",
         "Crédulo"
+      ],
+      "grados_f": [
+        "Suspicaz",
+        "Recelosa",
+        "Confiada",
+        "Crédula"
+      ],
+      "emojis": [
+        "👀",
+        "🛡️",
+        "🤝",
+        "🐑"
       ]
     },
     {
@@ -54,6 +90,18 @@
         "Duro",
         "Benévolo",
         "Clemente"
+      ],
+      "grados_f": [
+        "Cruel",
+        "Dura",
+        "Benévola",
+        "Clemente"
+      ],
+      "emojis": [
+        "😈",
+        "🧱",
+        "😊",
+        "🕊️"
       ]
     },
     {
@@ -66,6 +114,18 @@
         "Insumiso",
         "Respetuoso",
         "Sumiso"
+      ],
+      "grados_f": [
+        "Rebelde",
+        "Insumisa",
+        "Respetuosa",
+        "Sumisa"
+      ],
+      "emojis": [
+        "✊",
+        "🙄",
+        "🫡",
+        "🐕"
       ]
     },
     {
@@ -78,6 +138,18 @@
         "Laxo",
         "Escrupuloso",
         "Riguroso"
+      ],
+      "grados_f": [
+        "Sin escrúpulos",
+        "Laxa",
+        "Escrupulosa",
+        "Rigurosa"
+      ],
+      "emojis": [
+        "🐍",
+        "🤷",
+        "⚖️",
+        "📏"
       ]
     },
     {
@@ -90,6 +162,18 @@
         "Sosegado",
         "Vivo",
         "Arrebatado"
+      ],
+      "grados_f": [
+        "Impasible",
+        "Sosegada",
+        "Viva",
+        "Arrebatada"
+      ],
+      "emojis": [
+        "🗿",
+        "🍵",
+        "⚡",
+        "🌋"
       ]
     },
     {
@@ -102,6 +186,18 @@
         "Voluble",
         "Constante",
         "Tenaz"
+      ],
+      "grados_f": [
+        "Veleta",
+        "Voluble",
+        "Constante",
+        "Tenaz"
+      ],
+      "emojis": [
+        "🪁",
+        "🎐",
+        "🐢",
+        "⚓"
       ]
     },
     {
@@ -114,6 +210,18 @@
         "Metódico",
         "Ingenioso",
         "Inventivo"
+      ],
+      "grados_f": [
+        "Rutinaria",
+        "Metódica",
+        "Ingeniosa",
+        "Inventiva"
+      ],
+      "emojis": [
+        "🐂",
+        "📋",
+        "💡",
+        "🎆"
       ]
     },
     {
@@ -141,7 +249,21 @@
         "Experto",
         "Especialista"
       ],
-      "nota": "ejes.pericia si está puntuada; si falta, la del oficio principal (el primero de caracter.oficios); +3 especialista"
+      "nota": "ejes.pericia si está puntuada; si falta, la del oficio principal (el primero de caracter.oficios); +3 especialista",
+      "grados_f": [
+        "Inepta",
+        "Novata",
+        "Funcional",
+        "Experta",
+        "Especialista"
+      ],
+      "emojis": [
+        "🪵",
+        "🔰",
+        "🔧",
+        "🛠️",
+        "🧠"
+      ]
     }
   ],
   "rejillas": [
@@ -452,47 +574,133 @@
     {
       "id": "demas",
       "nombre": "Los demás",
-      "desc": "La gente en general: trato, mando, negociación"
+      "desc": "La gente en general: trato, mando, negociación",
+      "nombre_v2": "Altro",
+      "emojis": {
+        "0": "🪟",
+        "1": "💬",
+        "2": "👥",
+        "-1": "🧍",
+        "-2": "🐚"
+      }
     },
     {
       "id": "propio",
       "nombre": "Uno mismo",
-      "desc": "Cultivo propio: estudio, ciencia, arte"
+      "desc": "Cultivo propio: estudio, ciencia, arte",
+      "nombre_v2": "Ego",
+      "emojis": {
+        "0": "🎭",
+        "1": "🌱",
+        "2": "🪞",
+        "-1": "🥀",
+        "-2": "🥊"
+      }
     },
     {
       "id": "dios",
       "nombre": "Dios",
-      "desc": "Devoción hacia Dios y la Iglesia"
+      "desc": "Devoción hacia Dios y la Iglesia",
+      "nombre_v2": "Dios",
+      "emojis": {
+        "0": "🌗",
+        "1": "🕯️",
+        "2": "📿",
+        "-1": "🌍",
+        "-2": "⛓️‍💥"
+      }
     },
     {
       "id": "rey",
       "nombre": "Rey",
-      "desc": "Apego al trono y a la persona del rey"
+      "desc": "Apego al trono y a la persona del rey",
+      "nombre_v2": "Poder",
+      "emojis": {
+        "0": "♟️",
+        "1": "🗝️",
+        "2": "👑",
+        "-1": "🪑",
+        "-2": "🏴"
+      }
     },
     {
       "id": "casa",
       "nombre": "Casa",
-      "desc": "Orgullo de linaje"
+      "desc": "Orgullo de linaje",
+      "nombre_v2": "Linaje",
+      "emojis": {
+        "0": "🐈",
+        "1": "🏡",
+        "2": "🌳",
+        "-1": "🧳",
+        "-2": "🐺"
+      }
     },
     {
       "id": "riqueza",
       "nombre": "Riqueza",
-      "desc": "Deseo de dinero y bienes"
+      "desc": "Deseo de dinero y bienes",
+      "nombre_v2": "Riqueza",
+      "emojis": {
+        "0": "💸",
+        "1": "🤑",
+        "2": "💎",
+        "-1": "🪶",
+        "-2": "🦋"
+      }
     },
     {
       "id": "gloria",
       "nombre": "Gloria",
-      "desc": "Celo por la reputación y el honor (la gloire)"
+      "desc": "Celo por la reputación y el honor (la gloire)",
+      "nombre_v2": "Gloria",
+      "emojis": {
+        "0": "🎩",
+        "1": "🥇",
+        "2": "🏆",
+        "-1": "🙈",
+        "-2": "🥷"
+      }
     },
     {
       "id": "amor",
       "nombre": "Amor",
-      "desc": "Disposición amorosa en general; las personas amadas van en personas"
+      "desc": "Disposición amorosa en general; las personas amadas van en personas",
+      "nombre_v2": "Amor",
+      "emojis": {
+        "0": "❤️‍🩹",
+        "1": "❤️",
+        "2": "💞",
+        "-1": "💔",
+        "-2": "♠️"
+      }
     },
     {
       "id": "placer",
       "nombre": "Placer",
-      "desc": "Busca del placer y en qué lo encuentra"
+      "desc": "Busca del placer y en qué lo encuentra",
+      "nombre_v2": "Placer",
+      "emojis": {
+        "0": "🌀",
+        "1": "🎯",
+        "2": "🥵",
+        "-1": "🤍",
+        "-2": "🧘"
+      }
+    },
+    {
+      "id": "vida",
+      "nombre": "Vida",
+      "nombre_v2": "Vida",
+      "desc": "Salud, cuerpo y miedo a la muerte",
+      "solo_v2": true,
+      "emojis": {
+        "0": "🧪",
+        "1": "🍎",
+        "2": "🩺",
+        "-1": "⚔️",
+        "-2": "💀"
+      }
     }
   ],
   "personas_tipos": {
@@ -1809,5 +2017,12 @@
     "-1": "desapego",
     "1": "interés",
     "2": "pasión"
+  },
+  "interes_v2": {
+    "2": "pasión",
+    "1": "interés",
+    "0": "ambivalencia",
+    "-1": "desapego",
+    "-2": "repulsión"
   }
 }

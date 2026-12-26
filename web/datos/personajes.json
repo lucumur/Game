@@ -1792,7 +1792,8 @@
           "conf": "probable"
         }
       ],
-      "vicios": []
+      "vicios": [],
+      "eje": "rey"
     }
   },
   {
@@ -3160,7 +3161,6 @@
     "casa_materna_id": "rochechouart-mortemart",
     "casa_alianza_id": "borbon-conde",
     "caracter": {
-      "parcial": true,
       "eje": "propio",
       "ejes": {
         "amor_propio": 2,
@@ -3223,9 +3223,294 @@
           "eje": {
             "conf": "dudoso",
             "nota": "Objeto principal propuesto, sin fuente directa"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto (apetito incluido en el total); en parte conjetura"
           }
         }
-      }
+      },
+      "sistema": 2,
+      "objetos": {
+        "demas": 0,
+        "propio": 2,
+        "dios": -1,
+        "rey": 1,
+        "casa": 1,
+        "riqueza": -1,
+        "gloria": 0,
+        "amor": 0,
+        "placer": 1,
+        "vida": -1
+      },
+      "explica": {
+        "yo": "Es hija de Luis XIV y no lo olvida. Quiere más, sobre todo para sus hijos.",
+        "otros": "Encanta a todos y no se fía de nadie. Su burla no perdona.",
+        "orden": "Respeta las formas cuando le sirven. Se ríe de las reglas y de quien las defiende.",
+        "temple": "No se altera ni en los peores momentos. Tampoco olvida una ofensa.",
+        "oficio": "Una canción suya hace más daño que un pleito, y ella sabe cuándo soltarla."
+      },
+      "rasgos_v2": [
+        {
+          "n": "Moda propia",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "Su grupo la imita, +0,10; en contra, fuera se ríen de ella, −0,10"
+        },
+        {
+          "n": "Complicidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "Con su grupo los favores valen el doble y nadie revela sus secretos; en contra, a su grupo no puede negarle un favor"
+        },
+        {
+          "n": "Exclusividad",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "−0,10 con quien tiene sus objetos en contra"
+        },
+        {
+          "n": "Influenciadora +1",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "+1 en influencia; trabaja activamente su imagen y contagia su manera a otros"
+        },
+        {
+          "n": "Excelencia",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "+1 en su mejor habilidad"
+        },
+        {
+          "n": "Fanfarronería",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Exagera lo que es y lo que hizo; si la desmienten, −0,25 con los presentes"
+        },
+        {
+          "n": "Egolatría",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Su opinión de cualquier igual empieza en −0,25, y a los superiores los ve como iguales"
+        },
+        {
+          "n": "Buen criterio",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "propio",
+          "d": "Dos veces al mes le dice a alguien qué le sienta mal, y le evita un ridículo"
+        },
+        {
+          "n": "Vanidad callada",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "propio",
+          "d": "Dos veces al mes oculta que algo le ha dolido"
+        },
+        {
+          "n": "Magnetismo",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "propio",
+          "d": "Todos la miran al entrar, +0,25 con los desconocidos"
+        },
+        {
+          "n": "Perdón propio",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "propio",
+          "d": "Dos veces al mes olvida una falta suya, estrés −0,25"
+        },
+        {
+          "n": "Juicio propio",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "propio",
+          "d": "Dos veces al mes acierta por no seguir el consejo de todos"
+        },
+        {
+          "n": "Dominio de sí",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "propio",
+          "d": "Una provocación no le hace romper sus propias reglas"
+        },
+        {
+          "n": "Buenos hábitos",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "propio",
+          "d": "Dos veces al mes su rutina le baja el estrés −0,25"
+        },
+        {
+          "n": "Juicio sereno",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "propio",
+          "d": "Dos veces al mes espera un día y decide mejor"
+        },
+        {
+          "n": "Ánimo entero",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "propio",
+          "d": "Una derrota le sube el estrés la mitad que a los demás"
+        },
+        {
+          "n": "Estudio diario",
+          "c": "cu",
+          "rejilla": "oficio",
+          "objeto": "propio",
+          "d": "Dos veces al mes sabe una respuesta que nadie esperaba de ella"
+        },
+        {
+          "n": "Talento natural",
+          "c": "cu",
+          "rejilla": "oficio",
+          "objeto": "propio",
+          "d": "Dos veces al mes le sale bien algo que no había hecho nunca"
+        },
+        {
+          "n": "Afán de mejorar",
+          "c": "cu",
+          "rejilla": "oficio",
+          "objeto": "propio",
+          "d": "Sube de pericia en la mitad de tiempo"
+        },
+        {
+          "n": "Lealtad de bando",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "+0,10 con su jefe y con los suyos, y su jefe la defiende si la acusan"
+        },
+        {
+          "n": "Bandería",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "Si queda un puesto libre, su jefe la propone; en contra, −0,10 con el bando contrario, y si su jefe cae, cae con él"
+        },
+        {
+          "n": "Olfato de mando",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "Sabe quién decide de verdad, diga lo que diga el cargo; en contra, se le nota que mide a la gente por su poder, −0,10 con quien no tiene ninguno"
+        },
+        {
+          "n": "Mando a gritos",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "rey",
+          "d": "Da órdenes hasta a sus iguales, −0,10 con ellos"
+        },
+        {
+          "n": "Buena boda",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Una vez al mes recibe una propuesta de alianza"
+        },
+        {
+          "n": "Sangre azul",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Su presencia impone, +0,10 con los inferiores; en contra, −0,10 con quien tiene mejor cuna"
+        },
+        {
+          "n": "Orgullo de casa",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "+0,10 con los de buena cuna; en contra, −0,10 con los recién llegados"
+        },
+        {
+          "n": "Subir por mérito",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Una vez al mes una prueba superada le abre un puesto"
+        },
+        {
+          "n": "Desprecio del laurel",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Rechaza competir, y nadie sabe si perdería; en contra, −0,25 con el organizador"
+        },
+        {
+          "n": "Mérito callado",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Gana sin presumir, y nadie la envidia; en contra, otro puede contar su victoria como propia"
+        },
+        {
+          "n": "Falsa modestia",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "−0,10 con quien descubre que sí quería el aplauso"
+        },
+        {
+          "n": "Ilusión de pretendiente",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Cortejar le baja el estrés −0,10 una vez al mes"
+        },
+        {
+          "n": "Fuera de su alcance",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Nadie se atreve a pretenderla; en contra, −0,25 con quien lo intenta"
+        },
+        {
+          "n": "Amor libre",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Quiere sin atar, y no tiene celos; en contra, nadie sabe si va en serio"
+        },
+        {
+          "n": "Compromiso flojo",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Una vez al mes falta a una promesa, −0,10 con quien la quiere"
+        },
+        {
+          "n": "Gusto por aprender a gozar",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Una vez al mes la invitan a algo que no conocía"
+        },
+        {
+          "n": "Árbitra del gusto",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Lo que elige se pone de moda, +0,10 con los jóvenes; en contra, −0,10 con quien eligió otra cosa"
+        },
+        {
+          "n": "Buen vivir",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Un gusto al mes le baja el estrés −0,25; en contra, un mes sin gustos se lo sube +0,10"
+        }
+      ]
     }
   },
   {
@@ -12756,7 +13041,6 @@
     "casa_materna_id": "borbon-legitimados",
     "casa_alianza_id": "borbon-conti",
     "caracter": {
-      "parcial": true,
       "eje": "casa",
       "ejes": {
         "amor_propio": 1,
@@ -12818,9 +13102,301 @@
           "eje": {
             "conf": "dudoso",
             "nota": "Objeto principal propuesto, sin fuente directa"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto (apetito incluido en el total); en parte conjetura"
           }
         }
-      }
+      },
+      "sistema": 2,
+      "objetos": {
+        "demas": 0,
+        "propio": 1,
+        "dios": 0,
+        "rey": -1,
+        "casa": 1,
+        "riqueza": -1,
+        "gloria": 1,
+        "amor": 0,
+        "placer": 1,
+        "vida": 1
+      },
+      "explica": {
+        "yo": "Sabe lo que vale una Condé y no acepta menos. Aspira a una vida mejor que la que le dio su matrimonio.",
+        "otros": "Desconfía de su marido y de quien le habla en su nombre. Cuando hiere, lo hace a propósito y con palabras.",
+        "orden": "Ni el marido ni los ministros la hacen volver. Las reglas del matrimonio le pesan poco.",
+        "temple": "Responde en el acto y en voz alta. Una vez que toma partido, no da marcha atrás.",
+        "oficio": "Tiene ingenio para salirse con la suya, pero poca práctica en los negocios de la corte."
+      },
+      "rasgos_v2": [
+        {
+          "n": "Madrina",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "A quien ella presenta, el grupo lo recibe con +0,10"
+        },
+        {
+          "n": "Complicidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "Con su grupo los favores valen el doble y nadie revela sus secretos; en contra, a su grupo no puede negarle un favor"
+        },
+        {
+          "n": "Exclusividad",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "−0,10 con quien tiene sus objetos en contra"
+        },
+        {
+          "n": "Empeño",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Una vez al mes reintenta algo que le salió mal"
+        },
+        {
+          "n": "Seguidora",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Adopta pronto lo que marca un Influenciador, +0,10 con él y con quienes lo siguen; en contra, si el Influenciador cae en desgracia, ella también queda en evidencia, −0,10"
+        },
+        {
+          "n": "Buena presencia",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Opinión +0,10, solo la primera vez que la ven"
+        },
+        {
+          "n": "Cuidado de sí",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "propio",
+          "d": "Cuando tiene un rato a solas, el estrés le baja −0,25; en contra, si le quitan ese rato, le sube +0,10"
+        },
+        {
+          "n": "Conciencia",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "Cuando se niega a algo por principio, no pierde opinión con quien se lo pidió"
+        },
+        {
+          "n": "Libre examen",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "Estudia y compara por su cuenta, y una vez al mes da con un argumento que nadie esperaba; en contra, cambia de parecer, y nadie sabe bien qué cree"
+        },
+        {
+          "n": "Fe propia",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "Una censura de la Iglesia no le sube el estrés; en contra, en una desgracia no tiene a quién acudir"
+        },
+        {
+          "n": "Irregularidad",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "No cumple los ritos; en una ceremonia religiosa, −0,10 con los devotos presentes"
+        },
+        {
+          "n": "Buena boda",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Una vez al mes recibe una propuesta de alianza"
+        },
+        {
+          "n": "Rango defendido",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Una vez al mes nadie le quita su sitio en una ceremonia"
+        },
+        {
+          "n": "Orgullo de casa",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "+0,10 con los de buena cuna; en contra, −0,10 con los recién llegados"
+        },
+        {
+          "n": "Cada uno en su sitio",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "casa",
+          "d": "Una vez al mes resuelve un pleito de rango"
+        },
+        {
+          "n": "Secreto de familia",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "casa",
+          "d": "Una vez al mes tapa un escándalo de los suyos"
+        },
+        {
+          "n": "Trato de cuna",
+          "c": "am",
+          "rejilla": "otros",
+          "objeto": "casa",
+          "d": "Cada cual recibe el trato que le toca, +0,10 con los de buena casa; en contra, −0,10 con quien no tiene apellido"
+        },
+        {
+          "n": "Boda arreglada",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "casa",
+          "d": "Una vez al mes acerca a dos familias"
+        },
+        {
+          "n": "Hija díscola",
+          "c": "am",
+          "rejilla": "orden",
+          "objeto": "casa",
+          "d": "Rompe un mandato de familia, y le baja el estrés −0,10; en contra, −0,10 con sus mayores"
+        },
+        {
+          "n": "Usos de familia",
+          "c": "am",
+          "rejilla": "orden",
+          "objeto": "casa",
+          "d": "Sabe qué corresponde en cada boda, luto o herencia, +0,10 con los suyos; en contra, quien falta a ellos le sube el estrés +0,10"
+        },
+        {
+          "n": "Presencia en cada duelo",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "casa",
+          "d": "Una vez al mes está donde su familia la necesita, +0,10"
+        },
+        {
+          "n": "Alegría de casa",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "casa",
+          "d": "+0,10 con los niños y los jóvenes de su familia"
+        },
+        {
+          "n": "Calor de hogar",
+          "c": "am",
+          "rejilla": "temple",
+          "objeto": "casa",
+          "d": "Dormir en su casa le baja el estrés −0,10; en contra, una pelea de familia se lo sube +0,25"
+        },
+        {
+          "n": "Enlace hábil",
+          "c": "cu",
+          "rejilla": "oficio",
+          "objeto": "casa",
+          "d": "Una vez al mes encuentra una salida que contenta a dos ramas"
+        },
+        {
+          "n": "Heredera impaciente",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "casa",
+          "d": "Aprende el doble de rápido lo que será suyo; en contra, una vez al mes manda antes de tiempo, −0,10 con el cabeza de familia"
+        },
+        {
+          "n": "Oficio heredado",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "casa",
+          "d": "Una vez al mes un secreto de familia le resuelve un trabajo; en contra, no acepta que un extraño lo mejore"
+        },
+        {
+          "n": "Subir por mérito",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Una vez al mes una prueba superada le abre un puesto"
+        },
+        {
+          "n": "Honor intacto",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Una vez al mes un rumor contra ella no prende"
+        },
+        {
+          "n": "Afán de lucirse",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "gloria",
+          "d": "Si un acto público le sale bien, +0,10 más; en contra, si le sale mal, −0,10 más"
+        },
+        {
+          "n": "Ilusión de pretendiente",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Cortejar le baja el estrés −0,10 una vez al mes"
+        },
+        {
+          "n": "Amor libre",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Quiere sin atar, y no tiene celos; en contra, nadie sabe si va en serio"
+        },
+        {
+          "n": "Compromiso flojo",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "amor",
+          "d": "Una vez al mes falta a una promesa, −0,10 con quien la quiere"
+        },
+        {
+          "n": "Gusto por aprender a gozar",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Una vez al mes la invitan a algo que no conocía"
+        },
+        {
+          "n": "Goce elegante",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Una vez al mes un exceso suyo parece de buen gusto"
+        },
+        {
+          "n": "Buen vivir",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "placer",
+          "d": "Un gusto al mes le baja el estrés −0,25; en contra, un mes sin gustos se lo sube +0,10"
+        },
+        {
+          "n": "Fuerza en aumento",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "vida",
+          "d": "Una vez al mes aguanta un esfuerzo que antes no podía"
+        },
+        {
+          "n": "Enferma digna",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "vida",
+          "d": "Estar enferma no le cuesta opinión"
+        },
+        {
+          "n": "Sanidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "vida",
+          "d": "Se recupera antes de una enfermedad; en contra, evita visitar a un enfermo, aunque sea su deber"
+        }
+      ]
     }
   },
   {
@@ -13225,7 +13801,6 @@
     "casa_materna_id": "gonzaga",
     "casa_alianza_id": "borbon-conde",
     "caracter": {
-      "parcial": true,
       "eje": "dios",
       "ejes": {
         "amor_propio": -2,
@@ -13288,9 +13863,217 @@
           "eje": {
             "conf": "probable",
             "nota": "Piedad (Saint-Simon); «dévote» (Marais)"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto (apetito incluido en el total); en parte conjetura"
           }
         }
-      }
+      },
+      "sistema": 2,
+      "objetos": {
+        "demas": 0,
+        "propio": -2,
+        "dios": 2,
+        "rey": -1,
+        "casa": 2,
+        "riqueza": -1,
+        "gloria": -1,
+        "amor": -1,
+        "placer": -2,
+        "vida": 1
+      },
+      "explica": {
+        "yo": "Se tiene por poca cosa y no pide nada para sí.",
+        "otros": "Ha aprendido a temer a los hombres, pero no le cierra la puerta a quien sufre.",
+        "orden": "Obedece por costumbre y cumple por conciencia. Solo le cuesta obedecer cuando le piden a su nieta.",
+        "temple": "Aguantó durante décadas el mal genio de su marido sin responder. Lo que empieza, lo sostiene en silencio.",
+        "oficio": "Hace lo de siempre, como siempre, y lo hace bien. No improvisa."
+      },
+      "rasgos_v2": [
+        {
+          "n": "Consejo",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "Quien la consulta baja 0,25 de estrés"
+        },
+        {
+          "n": "Ausencia",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "A veces no recibe ni a los suyos, −0,10"
+        },
+        {
+          "n": "Complicidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "Con su grupo los favores valen el doble y nadie revela sus secretos; en contra, a su grupo no puede negarle un favor"
+        },
+        {
+          "n": "Exclusividad",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "demas",
+          "d": "−0,10 con quien tiene sus objetos en contra"
+        },
+        {
+          "n": "Bendición",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "Una vez al mes bendice a alguien; le baja el estrés −0,25 y gana +0,10 con él"
+        },
+        {
+          "n": "Arrobamiento",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "A solas con Dios, el estrés le baja −0,50; en contra, esos días no atiende a nadie, y un asunto suyo se retrasa un mes"
+        },
+        {
+          "n": "Desdén del mundo",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "Lo terrenal le parece vano; una vez al mes rechaza una invitación, −0,10 con quien la hizo"
+        },
+        {
+          "n": "Penitencia",
+          "c": "de",
+          "rejilla": "yo",
+          "objeto": "dios",
+          "d": "Tras una falta se castiga, y durante un mes el estrés no le baja"
+        },
+        {
+          "n": "Sigilo",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "dios",
+          "d": "Dos veces al mes guarda una confesión que otros pagarían por saber"
+        },
+        {
+          "n": "Autoridad de fe",
+          "c": "cu",
+          "rejilla": "otros",
+          "objeto": "dios",
+          "d": "Los devotos le creen a ella antes que a cualquier otro"
+        },
+        {
+          "n": "Caridad",
+          "c": "am",
+          "rejilla": "otros",
+          "objeto": "dios",
+          "d": "Socorre a un necesitado, +0,25 con los devotos; en contra, le pide a cambio que vuelva a la iglesia, −0,25 con él si es descreído"
+        },
+        {
+          "n": "Examen de conciencia",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "dios",
+          "d": "Dos veces al mes repara una falta antes de que se sepa"
+        },
+        {
+          "n": "Conciencia firme",
+          "c": "cu",
+          "rejilla": "orden",
+          "objeto": "dios",
+          "d": "Ni una orden ni un soborno la hacen faltar a su fe"
+        },
+        {
+          "n": "Fe del carbonero",
+          "c": "am",
+          "rejilla": "orden",
+          "objeto": "dios",
+          "d": "No duda nunca, y le baja el estrés −0,25; en contra, dos veces al mes un clérigo decide por ella"
+        },
+        {
+          "n": "Rezo diario",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "dios",
+          "d": "Dos veces al mes el rezo le baja el estrés −0,25"
+        },
+        {
+          "n": "Esperanza",
+          "c": "cu",
+          "rejilla": "temple",
+          "objeto": "dios",
+          "d": "La peor noticia no le quita las ganas de seguir"
+        },
+        {
+          "n": "Paciencia de mártir",
+          "c": "am",
+          "rejilla": "temple",
+          "objeto": "dios",
+          "d": "Una injusticia no le sube el estrés; en contra, no se defiende de ella"
+        },
+        {
+          "n": "Vocación",
+          "c": "cu",
+          "rejilla": "oficio",
+          "objeto": "dios",
+          "d": "Su trabajo le baja el estrés −0,25 una vez al mes"
+        },
+        {
+          "n": "Oficio de parroquia",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "dios",
+          "d": "Todos los de su barrio la conocen, +0,25 con ellos; en contra, en la corte nadie la escucha"
+        },
+        {
+          "n": "Letanía",
+          "c": "am",
+          "rejilla": "oficio",
+          "objeto": "dios",
+          "d": "Cumple cada rito sin un fallo; en contra, nadie se conmueve"
+        },
+        {
+          "n": "Raíces",
+          "c": "cu",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Su apellido le abre cualquier puerta la primera vez"
+        },
+        {
+          "n": "Herencia cedida",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Renuncia a su parte, +0,25 con sus parientes; en contra, dos veces al mes le falta lo que cedió"
+        },
+        {
+          "n": "Hija menor",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "casa",
+          "d": "Obedece a su casa, +0,25 con los mayores; en contra, los suyos deciden por ella dos veces al mes"
+        },
+        {
+          "n": "Salud para otros",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "vida",
+          "d": "Se cuida para no ser una carga, +0,10 con los suyos; en contra, una vez al mes esconde un mal"
+        },
+        {
+          "n": "No quiero molestar",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "vida",
+          "d": "Soporta la cama sin quejarse, +0,10 con quien la cuida; en contra, una vez al mes avisa tarde"
+        },
+        {
+          "n": "Sanidad",
+          "c": "am",
+          "rejilla": "yo",
+          "objeto": "vida",
+          "d": "Se recupera antes de una enfermedad; en contra, evita visitar a un enfermo, aunque sea su deber"
+        }
+      ]
     }
   },
   {
