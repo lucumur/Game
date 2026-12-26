@@ -5764,7 +5764,8 @@
       "conf": "confirmado",
       "fuera_de_corte": true,
       "nacimiento": "1678",
-      "nota": "Esposa del canciller Henri François d'Aguesseau"
+      "nota": "Esposa del canciller Henri François d'Aguesseau",
+      "casa_id": "lefevre-dormesson"
     },
     "francoise-de-mailly": {
       "nombre": "Françoise de Mailly",
@@ -6652,6 +6653,53 @@
       "conf": "confirmado",
       "fuera_de_corte": true,
       "fuente": "https://en.wikipedia.org/wiki/Philippe_II,_Duke_of_Orl%C3%A9ans"
+    },
+    "andre-lefevre-dormesson": {
+      "nombre": "André Lefèvre d'Ormesson",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "lefevre-dormesson",
+      "nota": "Relator e intendente de Lyon; suegro del canciller d'Aguesseau"
+    },
+    "eleonore-le-maistre-bellejamme": {
+      "nombre": "Éléonore Le Maistre de Bellejamme",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de Henri François de Paule d'Ormesson"
+    },
+    "olivier-lefevre-dormesson": {
+      "nombre": "Olivier Lefèvre d'Ormesson",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nacimiento": "1616",
+      "muerte": "1686",
+      "casa_id": "lefevre-dormesson",
+      "nota": "Ponente en el proceso de Fouquet; se negó a pedir su muerte"
+    },
+    "catherine-de-la-bourdonnaye": {
+      "nombre": "Catherine de La Bourdonnaye",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Esposa de Henri François de Paule d'Ormesson; hija de un consejero de Estado"
+    },
+    "renault-marais": {
+      "nombre": "Renault Marais",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "marais",
+      "nota": "Procurador en el Grand Châtelet"
+    },
+    "catherine-francoise-billon": {
+      "nombre": "Catherine-Françoise Billon",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Madre de Mathieu Marais"
     }
   },
   "padres": {
@@ -8634,6 +8682,22 @@
     "louis-ii-bouchet-sourches": [
       "louis-bouchet-sourches",
       "jeanne-agnes-pocholles"
+    ],
+    "mathieu-marais": [
+      "renault-marais",
+      "catherine-francoise-billon"
+    ],
+    "henri-francois-de-paule-dormesson": [
+      "andre-lefevre-dormesson",
+      "eleonore-le-maistre-bellejamme"
+    ],
+    "anne-francoise-lefevre-dormesson": [
+      "andre-lefevre-dormesson",
+      "eleonore-le-maistre-bellejamme"
+    ],
+    "andre-lefevre-dormesson": [
+      "olivier-lefevre-dormesson",
+      null
     ]
   },
   "consortes": [
@@ -9243,6 +9307,13 @@
       "a": "louis-bouchet-sourches",
       "b": "jeanne-agnes-pocholles",
       "desde": "1706",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "henri-francois-de-paule-dormesson",
+      "b": "catherine-de-la-bourdonnaye",
+      "desde": "1705",
       "hasta": null,
       "estado": "vigente"
     }

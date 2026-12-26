@@ -20668,7 +20668,8 @@
                         },
                         {
                           "nombre": "Mathieu Marais",
-                          "papel": "Abogado del Parlamento; les escribe la memoria"
+                          "papel": "Abogado del Parlamento; les escribe la memoria",
+                          "id": "p170"
                         }
                       ],
                       "quiere": "Su barco, su carga y lo que habrían ganado con ella.",
@@ -20707,7 +20708,8 @@
                         },
                         {
                           "nombre": "Monsieur d'Ormesson",
-                          "papel": "Comisario de finanzas"
+                          "papel": "Comisario de finanzas; cuñado del canciller",
+                          "id": "p171"
                         }
                       ],
                       "quiere": "Dar la razón a los negociantes.",
@@ -21204,7 +21206,8 @@
                             },
                             {
                               "nombre": "D’Ormesson",
-                              "nota": "Comisario de finanzas"
+                              "nota": "Cuñado del canciller",
+                              "id": "p171"
                             }
                           ]
                         },
@@ -24163,7 +24166,7 @@
               "fuente": "Historia institucional / Michel Antoine"
             },
             {
-              "id": null,
+              "id": "p171",
               "nombre": "Henri François de Paule Lefèvre d'Ormesson",
               "confianza": "probable",
               "nota": "Decano técnico entre los Intendants des finances restablecidos en 1722.",
@@ -24241,12 +24244,12 @@
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
-          "titular_id": null,
+          "titular_id": "p171",
           "titular_nombre": "Henri François de Paule Lefèvre d'Ormesson",
           "tipo_asiento": "titular",
           "titulares": [
             {
-              "id": null,
+              "id": "p171",
               "nombre": "Henri François de Paule Lefèvre d'Ormesson",
               "nota": "Restablecido en marzo de 1722 (ejerce 1722–1756)",
               "confianza": "confirmado",
