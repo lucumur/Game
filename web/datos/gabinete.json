@@ -19061,7 +19061,21 @@
                       "url": "https://www.vestnik.mgimo.ru/jour/article/download/3022/2405"
                     },
                     "Robert K. Massie, Peter the Great: His Life and World (Knopf, 1980), última parte",
-                    "Albert Vandal, Louis XV et Élisabeth de Russie (1882), sin cotejar"
+                    "Albert Vandal, Louis XV et Élisabeth de Russie (1882), sin cotejar",
+                    {
+                      "titulo": "L. R. Lewitter, sobre Polonia, Rusia y el tratado de Viena de 1719",
+                      "url": "https://sgecr.co.uk/lewitter/chapter3.html",
+                      "nota": "Alianza de Viena, su abandono y el acuerdo ruso-prusiano de 1720."
+                    },
+                    {
+                      "titulo": "Universidad de Marburgo, contratos matrimoniales dinásticos, n.º 177",
+                      "url": "https://dynastische-ehevertraege.online.uni-marburg.de/en/vertraege/177.pdf",
+                      "nota": "Alianzas de Madrid de 1721 y contrato de la Infanta."
+                    },
+                    {
+                      "titulo": "Institute of Advanced Legal Studies, Londres: tratado de Madrid del 13 de junio de 1721",
+                      "url": "https://resources.ials.sas.ac.uk/node/733226"
+                    }
                   ],
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0). Quién propone primero la boda con Chartres se discute: Desjardins y los despachos dicen que el zar sondea; Bantysh-Kamenski, que la propone Campredon en la audiencia del 22-10-1721 (juliano). La respuesta de Dubois es del 14-10-1722 (Desjardins): asunto para octubre de 1722. En marzo de 1722 Campredon dice que la boda queda «para otro tiempo» (Biocrónica, Bantysh-Kamenski IV, 93). Opción e: anticipa la idea de Dubois de octubre.",
                   "lugares": [
@@ -19300,6 +19314,258 @@
                           }
                         ],
                         "conf": "probable"
+                      }
+                    ]
+                  },
+                  "alianzas": {
+                    "titulo": "Europa en febrero de 1722: quién ha firmado con quién",
+                    "paises": [
+                      {
+                        "id": "francia",
+                        "nombre": "Francia"
+                      },
+                      {
+                        "id": "gran-bretana",
+                        "nombre": "Gran Bretaña y Hannover"
+                      },
+                      {
+                        "id": "holanda",
+                        "nombre": "Holanda"
+                      },
+                      {
+                        "id": "espana",
+                        "nombre": "España"
+                      },
+                      {
+                        "id": "imperio",
+                        "nombre": "El Emperador"
+                      },
+                      {
+                        "id": "saboya",
+                        "nombre": "Saboya"
+                      },
+                      {
+                        "id": "rusia",
+                        "nombre": "Rusia"
+                      },
+                      {
+                        "id": "prusia",
+                        "nombre": "Prusia"
+                      },
+                      {
+                        "id": "suecia",
+                        "nombre": "Suecia"
+                      },
+                      {
+                        "id": "polonia",
+                        "nombre": "Polonia y Sajonia"
+                      }
+                    ],
+                    "firmados": [
+                      {
+                        "nombre": "Triple Alianza de La Haya",
+                        "fecha": "4 de enero de 1717",
+                        "paises": [
+                          "francia",
+                          "gran-bretana",
+                          "holanda"
+                        ],
+                        "texto": "Si atacan a uno, los otros le mandan tropas. Garantiza la paz de Utrecht y, con ella, el derecho de los Orleans a la corona.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Convención de Ámsterdam",
+                        "fecha": "15 de agosto de 1717",
+                        "paises": [
+                          "francia",
+                          "rusia",
+                          "prusia"
+                        ],
+                        "texto": "Amistad y mediación francesa en el Norte. Prometía un tratado de comercio y otro de alianza, que nunca se hicieron.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Cuádruple Alianza",
+                        "fecha": "2 de agosto de 1718",
+                        "paises": [
+                          "francia",
+                          "gran-bretana",
+                          "imperio",
+                          "saboya",
+                          "holanda",
+                          "espana"
+                        ],
+                        "texto": "Hizo la guerra a España por Italia. España, vencida, se sumó en febrero de 1720.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Acuerdo sobre Polonia",
+                        "fecha": "Febrero de 1720",
+                        "paises": [
+                          "rusia",
+                          "prusia"
+                        ],
+                        "texto": "Los dos se comprometen a que Polonia siga como está, con rey elegido y Dieta débil. Un rey francés en Varsovia tendría que contar también con Berlín.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Alianza de Madrid",
+                        "fecha": "27 de marzo de 1721",
+                        "paises": [
+                          "francia",
+                          "espana"
+                        ],
+                        "texto": "Alianza defensiva. La siguió el contrato de boda del Rey con la Infanta, el 25 de noviembre.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Triple alianza de Madrid",
+                        "fecha": "13 de junio de 1721",
+                        "paises": [
+                          "francia",
+                          "espana",
+                          "gran-bretana"
+                        ],
+                        "texto": "Suma a Inglaterra a la alianza defensiva entre Francia y España.",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "rotas": [
+                      {
+                        "nombre": "Rusia y Gran Bretaña, sin relaciones",
+                        "fecha": "Desde noviembre de 1720",
+                        "paises": [
+                          "rusia",
+                          "gran-bretana"
+                        ],
+                        "texto": "Londres despidió al ministro ruso. Aquí está el nudo del asunto.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Paz de Nystad",
+                        "fecha": "10 de septiembre de 1721",
+                        "paises": [
+                          "rusia",
+                          "suecia"
+                        ],
+                        "texto": "Paz, no alianza. Suecia pierde sus provincias del Báltico.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Alianza de Viena contra el zar",
+                        "fecha": "5 de enero de 1719",
+                        "paises": [
+                          "imperio",
+                          "gran-bretana",
+                          "polonia"
+                        ],
+                        "texto": "La firmó Jorge como elector de Hannover. Polonia no la aprobó y el Emperador la dejó en octubre de 1720: ya no obliga, pero puede volver.",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "ligas": [
+                      {
+                        "nombre": "La liga de Occidente",
+                        "paises": [
+                          "francia",
+                          "gran-bretana",
+                          "holanda",
+                          "espana",
+                          "imperio",
+                          "saboya"
+                        ],
+                        "texto": "Unida por la Cuádruple Alianza. España y el Emperador siguen sin fiarse uno del otro."
+                      },
+                      {
+                        "nombre": "El Norte del zar",
+                        "paises": [
+                          "rusia",
+                          "prusia"
+                        ],
+                        "texto": "Vencedores de Suecia, y de acuerdo sobre Polonia."
+                      },
+                      {
+                        "nombre": "Los que quedan en medio",
+                        "paises": [
+                          "suecia",
+                          "polonia"
+                        ],
+                        "texto": "Suecia, vencida, se apoya en Londres. Augusto necesita al zar y le teme."
+                      }
+                    ],
+                    "hipoteticas": [
+                      {
+                        "opcion": "a",
+                        "nombre": "La liga de Occidente, igual que hoy",
+                        "paises": [
+                          "francia",
+                          "gran-bretana",
+                          "holanda",
+                          "espana",
+                          "imperio",
+                          "saboya"
+                        ],
+                        "texto": "Francia no se mueve. El zar espera, y puede cansarse."
+                      },
+                      {
+                        "opcion": "b",
+                        "nombre": "Francia, Rusia y una Polonia francesa",
+                        "paises": [
+                          "francia",
+                          "rusia",
+                          "polonia"
+                        ],
+                        "contra": [
+                          "gran-bretana",
+                          "imperio"
+                        ],
+                        "texto": "Con Chartres en Varsovia, el Emperador queda entre dos fuegos. Londres y Viena tendrían motivo para rehacer su alianza de 1719."
+                      },
+                      {
+                        "opcion": "c",
+                        "nombre": "Francia y Rusia, sin España",
+                        "paises": [
+                          "francia",
+                          "rusia"
+                        ],
+                        "contra": [
+                          "espana",
+                          "gran-bretana"
+                        ],
+                        "texto": "Devolver a la Infanta rompe las dos alianzas de Madrid."
+                      },
+                      {
+                        "opcion": "d",
+                        "nombre": "Francia y Rusia, solo comercio",
+                        "paises": [
+                          "francia",
+                          "rusia"
+                        ],
+                        "contra": [
+                          "imperio"
+                        ],
+                        "texto": "Cumple lo prometido en Ámsterdam. Nadie se obliga a pelear, pero Viena protesta por el título."
+                      },
+                      {
+                        "opcion": "e",
+                        "nombre": "Alianza a tres",
+                        "paises": [
+                          "francia",
+                          "gran-bretana",
+                          "rusia"
+                        ],
+                        "texto": "Primero se reconcilian el zar y Jorge. Prusia, amiga de Rusia y de Francia, podría sumarse. Viena la vería con recelo."
+                      },
+                      {
+                        "nombre": "Rusia y el Emperador",
+                        "paises": [
+                          "rusia",
+                          "imperio"
+                        ],
+                        "contra": [
+                          "francia"
+                        ],
+                        "texto": "Lo que Francia arriesga si ofende al zar: que busque en Viena lo que París le niega."
                       }
                     ]
                   }

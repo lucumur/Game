@@ -500,7 +500,7 @@ function gabExpContemporaneoNodes(item,opts={}){
       c.firma?el("p",{class:"gab-exp-firma"},c.firma):null
     ));
   }
-  if(!opts.compacto&&x.estimas){const est=gabEstimasEl(x.estimas);if(est)out.push(blk("Cómo se miran",est));}
+  if(!opts.compacto){const mir=gabMiradasEl(x);if(mir)out.push(blk(mir.tit,mir.el));}
   if(!opts.compacto&&Array.isArray(x.lugares)&&x.lugares.length)out.push(blk("Dónde ocurre",gabMapaLugaresEl(x.lugares)));
   if(!opts.compacto&&x.informe){const inf=gabInformeEl(x.informe);if(inf)out.push(blk("El consejero que más sabe",inf));}
   if(!opts.compacto&&Array.isArray(x.bandos)&&x.bandos.length){
@@ -897,6 +897,50 @@ function gabEstimasEl(est){
       gabEstimaNumEl(p.desde,"Lo que piensa "+p.nombre+" de "+(c.nombre||""),"←")))),
     est.nota?el("p",{class:"note gab-est-nota"},est.nota):null);
 }
+/* Tratados entre cortes (expediente.alianzas): sustituye a las estimas cuando el asunto es entre países.
+   Banderas en datos/banderas/<id>.svg; al pulsar un país se apagan los tratados en los que no está. */
+function gabAlianzasEl(x){
+  const a=x&&x.alianzas;
+  if(!a||!Array.isArray(a.paises)||!a.paises.length)return null;
+  const P={};a.paises.forEach(p=>{P[p.id]=p.nombre});
+  const ban=id=>el("img",{class:"gab-ali-ban",src:"datos/banderas/"+id+".svg",alt:""});
+  const lista=ids=>(ids||[]).map(id=>P[id]||id).join(" · ");
+  const fichas=[];
+  let sel=null;
+  const ficha=(t,clase)=>{
+    const oi=t.opcion?(x.opciones||[]).findIndex(o=>o&&o.id===t.opcion):-1;
+    const f=el("li",{class:"gab-ali-ficha"+(clase?" "+clase:"")},
+      el("div",{class:"gab-ali-bans"},...(t.paises||[]).map(ban),
+        ...((t.contra||[]).length?[el("span",{class:"gab-ali-contra"},"contra"),...t.contra.map(ban)]:[])),
+      el("strong",{},oi>=0?el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,oi)+" "):null,t.nombre," ",gabConfEtq(t.conf)),
+      t.fecha?el("span",{class:"gab-ali-fecha"},t.fecha):null,
+      el("span",{class:"note"},lista(t.paises)+((t.contra||[]).length?" / enfrente: "+lista(t.contra):"")),
+      t.texto?el("p",{},t.texto):null);
+    fichas.push([f,[...(t.paises||[]),...(t.contra||[])]]);
+    return f;
+  };
+  const bots=a.paises.map(p=>el("button",{type:"button",class:"gab-ali-pais","aria-pressed":"false",onclick:()=>{
+    sel=sel===p.id?null:p.id;
+    bots.forEach((b,i)=>b.setAttribute("aria-pressed",String(a.paises[i].id===sel)));
+    fichas.forEach(([f,ids])=>f.classList.toggle("apagada",!!sel&&!ids.includes(sel)));
+  }},ban(p.id),el("span",{},p.nombre)));
+  const sec=(tit,ts,clase)=>Array.isArray(ts)&&ts.length?[el("h4",{},tit),el("ul",{class:"gab-ali-lista"},...ts.map(t=>ficha(t,clase)))]:[];
+  return el("div",{class:"gab-ali"},
+    a.titulo?el("strong",{},a.titulo):null,
+    el("span",{class:"note"},"Pulsa una bandera para ver solo sus tratados."),
+    el("div",{class:"gab-ali-paises"},...bots),
+    ...sec("En qué liga está cada uno",a.ligas,"liga"),
+    ...sec("Alianzas firmadas",a.firmados,""),
+    ...sec("Paces, rupturas y pactos caídos",a.rotas,"rota"),
+    ...sec("Alianzas posibles según lo que se decida",a.hipoteticas,"hipo"));
+}
+/* El cuadro que acompaña al asunto: tratados entre cortes o, si no los hay, cómo se miran los personajes. */
+function gabMiradasEl(x){
+  const ali=gabAlianzasEl(x);
+  if(ali)return {tit:"Alianzas y ligas",el:ali};
+  const est=gabEstimasEl(x?.estimas);
+  return est?{tit:"Cómo se miran",el:est}:null;
+}
 function gabTapisCartaSecs(cartaR,opts={}){
   const carta=cartaR&&!gabConflictoFuturo(cartaR.item)?cartaR.item.expediente?.carta:null;
   if(!carta)return [];
@@ -925,8 +969,8 @@ function gabTapisCartaSecs(cartaR,opts={}){
     bd?el("div",{class:"gab-tapis-carta gab-tapis-carta-partido"},
       el("span",{class:"gab-tapis-imp-lbl"},"Posición del partido · "+bd.nombre),
       cartaEl(cartaBd,cartaBd.membrete||bd.nombre)):null));
-  const est=opts.conMapa&&!opts.sinEstimas?gabEstimasEl(x.estimas):null;
-  if(est)out.push(el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},"Cómo se miran"),est));
+  const mir=opts.conMapa&&!opts.sinEstimas?gabMiradasEl(x):null;
+  if(mir)out.push(el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},mir.tit),mir.el));
   const lug=cartaR.item.expediente?.lugares;
   if(opts.conMapa&&Array.isArray(lug)&&lug.length)out.push(el("div",{class:"gab-tapis-sec gab-tapis-mapa"},
     el("span",{class:"gab-tapis-imp-lbl"},"Dónde ocurre"),gabMapaLugaresEl(lug)));
@@ -1209,7 +1253,7 @@ function gabHubFichaEl(sec,c0,f,cab,tipo){
   let ps=Array.isArray(c.preside_personas)?c.preside_personas:[];
   const esRegRey=p=>p&&(p.id==="p03"||p.id==="p01")&&!p.papel;
   ps=ps.map(p=>esRegRey(p)?{...p,papel:p.id==="p01"?"Rey":"Regente"}:p);
-  const icono=c.sello?el("img",{class:"gab-hub-ico-img",src:c.sello,alt:"",loading:"lazy"}):el("span",{"aria-hidden":"true"},c.insignia||(tipo==="secretaria"?"📜":"🏛"));
+  const icono=c.sello?el("img",{class:"gab-hub-ico-img",src:c.sello,alt:""}):el("span",{"aria-hidden":"true"},c.insignia||(tipo==="secretaria"?"📜":"🏛"));
   const abrir=()=>openFichaConsejo(sec,c0,f);
   const flecha=dest?el("button",{type:"button",class:"gab-hub-ir",title:"Ir a "+dest.nombre,"aria-label":"Ir a "+dest.nombre,
     onclick:e=>{e.stopPropagation();gabIrA(dest.id,c.asiento_id)},onkeydown:e=>e.stopPropagation()},"→"):null;
@@ -1797,9 +1841,9 @@ function gabMesaRegenciaEl(sec){
       el("div",{class:"gab-reg-trabajo"},
         el("div",{class:"gab-reg-trab-izq"},
           gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",sinAgentes:true,cartaAparte:true,alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null}),
-          /* Bajo el tapete, cómo se miran los protagonistas del asunto (expediente.estimas). */
-          (()=>{const est=facActivo&&!gabConflictoFuturo(facActivo.item)?gabEstimasEl(facActivo.item.expediente?.estimas):null;
-            return est?el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},"Cómo se miran"),est):null;})()),
+          /* Bajo el tapete, los tratados entre cortes (expediente.alianzas) o cómo se miran los protagonistas (expediente.estimas). */
+          (()=>{const mir=facActivo&&!gabConflictoFuturo(facActivo.item)?gabMiradasEl(facActivo.item.expediente):null;
+            return mir?el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},mir.tit),mir.el):null;})()),
         el("div",{class:"gab-reg-trab-der"},
           ...(facActivo?gabTapisCartaSecs(facActivo,{alElegirTema:elegirTema,alElegirBando:elegirBando,bandoActivo:facSel.bando,cerrarTxt:"× Cerrar el asunto",conMapa:true,sinEstimas:true}):[]),
           facActivo?null:el("div",{class:"gab-reg-trab-vacio"},
