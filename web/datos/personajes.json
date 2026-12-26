@@ -16860,7 +16860,14 @@
     },
     "cuna": "espada",
     "cuna_conf": "confirmado",
-    "cuna_nota": "Príncipe (kniaz) de la casa Dolgorúkov."
+    "cuna_nota": "Príncipe (kniaz) de la casa Dolgorúkov.",
+    "simbolos_fechados": [
+      {
+        "id": "orden-san-andres",
+        "conf": "dudoso",
+        "nota": "Pedido del dueño del juego. No figura en la lista de caballeros de P. A. Druzhinin; se le atestiguan el Elefante (Dinamarca) y el Águila Blanca (Polonia), imha.ru."
+      }
+    ]
   },
   {
     "id": "p132",
@@ -20046,7 +20053,15 @@
           "contra": "casa"
         }
       }
-    }
+    },
+    "simbolos_fechados": [
+      {
+        "id": "orden-san-andres",
+        "desde_iso": "1703-05-21",
+        "conf": "confirmado",
+        "nota": "Caballero n.º 6, 10-05-1703 (juliano). Biocrónica de Pedro I (HSE); lista de caballeros de P. A. Druzhinin."
+      }
+    ]
   },
   {
     "id": "p167",
