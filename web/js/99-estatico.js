@@ -18,6 +18,7 @@ ready.then(async()=>{
     ]);
     if(typeof setAtributosData==="function")setAtributosData(atr);
     await fetchDato("datos/caracter.json").then(r=>r.ok?r.json():null).then(d=>{if(typeof setCaracterData==="function")setCaracterData(d)}).catch(()=>{});
+    await fetchDato("datos/rasgos.json").then(r=>r.ok?r.json():null).then(d=>{if(typeof setRasgosData==="function")setRasgosData(d)}).catch(()=>{});
     LIBRO=per;
     SIMBOLOS=Array.isArray(sim)?sim:[];
     OCUP_DB=ocu||{};
