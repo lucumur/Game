@@ -1591,9 +1591,24 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-est-nota{margin:0}
 .gab-reg-trab-izq>.gab-tapis-estimas{margin-top:12px;display:grid;gap:6px}
 /* Sistema cortesano: 4 minirrejillas de carácter en el Perfil */
-.car-rejillas{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin:4px 0 10px}
-.car-rej{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.8rem}
-.car-tit{font-size:.86rem}
+.car-eje{display:flex;gap:8px;align-items:center;margin:4px 0 12px;padding:7px 11px;border:1px solid var(--accent);border-radius:6px}
+.car-rejillas{display:grid;gap:16px;margin:4px 0 16px}
+.car-rej{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.car-fig{display:flex;flex-direction:column;align-items:center;gap:2px}
+.car-txt{display:grid;gap:3px;min-width:0}
+.car-tit{color:var(--muted)}
+.car-grados,.car-pasiones,.car-rasgos{list-style:none;margin:0;padding:0}
+.car-grados li,.car-rasgos li{display:flex;gap:6px;align-items:baseline}
+.car-emo{flex:none;width:1.5em;text-align:center;font-style:normal}
+.car-exp{margin:3px 0 0;line-height:1.4}
+.car-pasiones{display:grid;gap:2px;margin:2px 0 14px}
+.car-pasiones li{display:grid;grid-template-columns:1.5em 6em 1fr;gap:8px;align-items:baseline;padding:2px 4px}
+.car-pasiones li.eje{outline:1px solid var(--accent);border-radius:4px}
+.car-rasgos{display:grid;gap:6px;margin:2px 0 12px;line-height:1.4}
+.car-ley{margin:2px 0 6px}
+.car-mas{margin:0 0 14px}
+.car-mas summary{cursor:pointer;padding:6px 0}
+.car-mas h4{margin:10px 0 4px}
 .car-box{display:flex;align-items:center;gap:3px}
 .car-y{writing-mode:vertical-rl;transform:rotate(180deg);color:var(--muted);font-size:.72rem}
 .car-x{color:var(--muted);font-size:.72rem}
@@ -1601,7 +1616,7 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .car-cell{display:block;border-radius:3px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
 .car-cell.inner{background:rgba(255,255,255,.03)}
 .car-cell.on{background:var(--accent);border-color:var(--accent)}
-.car-nom{font-weight:600;text-align:center}
+.car-nom{font-weight:600;font-size:1.08em}
 .car-nom.vacio{color:var(--muted);font-weight:normal;font-style:italic}
 .car-chips{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 10px}
 .car-chip{border:1px solid var(--line);border-radius:12px;padding:1px 9px;font-size:.84rem}
