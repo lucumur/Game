@@ -19083,8 +19083,14 @@
                       "nombre": "San Petersburgo",
                       "lat": 59.939,
                       "lon": 30.316,
-                      "papel": "La ciudad nueva del zar, sobre el Báltico; este invierno él y Campredon están en Moscú, más al sureste",
+                      "papel": "La ciudad nueva del zar, sobre el Báltico",
                       "principal": true
+                    },
+                    {
+                      "nombre": "Moscú",
+                      "lat": 55.756,
+                      "lon": 37.617,
+                      "papel": "El zar y Campredon, este invierno"
                     },
                     {
                       "nombre": "París",
@@ -19570,6 +19576,28 @@
                         ],
                         "texto": "Lo que Francia arriesga si ofende al zar: que busque en Viena lo que París le niega."
                       }
+                    ]
+                  },
+                  "mapa": {
+                    "base": "europa-1722",
+                    "marco": [
+                      -10,
+                      36,
+                      43,
+                      62
+                    ],
+                    "resalta": [
+                      "francia",
+                      "gran-bretana",
+                      "hannover",
+                      "holanda",
+                      "espana",
+                      "imperio",
+                      "saboya",
+                      "rusia",
+                      "prusia",
+                      "suecia",
+                      "polonia"
                     ]
                   }
                 }
