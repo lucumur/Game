@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto. Un valor de cond en lista ([\"1\",\"-1\"]) se cumple con cualquiera de ellos. `fuerte_si` fija cuándo el rasgo se muestra como intenso. `familia` agrupa las variantes de un rasgo (familias{id:{nombre}}).",
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto. Un valor de cond en lista ([\"1\",\"-1\"]) se cumple con cualquiera de ellos. `fuerte_si` fija cuándo el rasgo se muestra como intenso. `familia` agrupa las variantes de un rasgo (familias{id:{nombre}}). 2026-12-26 (usuario): la rejilla 5 pasa a inventiva × pericia; la astucia queda como dato oculto. Nombres de casilla del artefacto «Sistema cortesano: lecturas», con casillas_f para mujeres. caracter.parcial = solo casillas, sin rasgos ni objetos todavía; caracter.eje = objeto principal propuesto.",
   "escala": [
     -2,
     -1,
@@ -105,6 +105,18 @@
       ]
     },
     {
+      "id": "inventiva",
+      "nombre": "Inventiva",
+      "neg": "Metódico",
+      "pos": "Ingenioso",
+      "grados": [
+        "Rutinario",
+        "Metódico",
+        "Ingenioso",
+        "Inventivo"
+      ]
+    },
+    {
       "id": "astucia",
       "nombre": "Astucia",
       "neg": "Cándido",
@@ -114,7 +126,8 @@
         "Ingenuo",
         "Avisado",
         "Astuto"
-      ]
+      ],
+      "nota": "Fuera de las rejillas desde el 2026-12-26: solo alimenta rasgos derivados y estilos de oficio"
     },
     {
       "id": "pericia",
@@ -128,7 +141,7 @@
         "Experto",
         "Especialista"
       ],
-      "nota": "Pericia en el oficio principal (el primero de caracter.oficios); +3 especialista"
+      "nota": "ejes.pericia si está puntuada; si falta, la del oficio principal (el primero de caracter.oficios); +3 especialista"
     }
   ],
   "rejillas": [
@@ -139,28 +152,54 @@
       "y": "apetito",
       "casillas": [
         [
-          "Apóstol",
-          "Servidor ávido",
-          "Arribista",
-          "Usurpador"
+          "Entregado",
+          "Servidor",
+          "Pretendiente",
+          "Conquistador"
         ],
         [
-          "Fámulo celoso",
-          "Trabajador",
-          "Pretendiente",
-          "Faccioso"
+          "Fiel",
+          "Obrero",
+          "Buscador",
+          "Competidor"
         ],
         [
           "Desprendido",
-          "Sencillo",
-          "Pagado de sí",
-          "Vanidoso"
+          "Conforme",
+          "Satisfecho",
+          "Dueño"
         ],
         [
-          "Asceta",
-          "Retirado",
-          "Rentista ufano",
-          "Grand seigneur"
+          "Renunciante",
+          "Ajeno",
+          "Heredero",
+          "Señor"
+        ]
+      ],
+      "casillas_f": [
+        [
+          "Entregada",
+          "Servidora",
+          "Pretendiente",
+          "Conquistadora"
+        ],
+        [
+          "Fiel",
+          "Obrera",
+          "Buscadora",
+          "Competidora"
+        ],
+        [
+          "Desprendida",
+          "Conforme",
+          "Satisfecha",
+          "Dueña"
+        ],
+        [
+          "Renunciante",
+          "Ajena",
+          "Heredera",
+          "Señora"
         ]
       ]
     },
@@ -171,27 +210,53 @@
       "y": "benevolencia",
       "casillas": [
         [
-          "Padre vigilante",
-          "Caritativo cauto",
-          "Bondadoso",
-          "Alma cándida"
+          "Guardián",
+          "Protector",
+          "Valedor",
+          "Enamorado"
         ],
         [
-          "Reservado justo",
-          "Discreto amable",
-          "Afable",
-          "Franco"
+          "Vigilante",
+          "Custodio",
+          "Partidario",
+          "Creyente"
         ],
         [
           "Desconfiado",
           "Frío",
           "Llano",
-          "Rudo"
+          "Franco"
         ],
         [
-          "Vengativo",
+          "Enemigo",
           "Implacable",
           "Duro",
+          "Brutal"
+        ]
+      ],
+      "casillas_f": [
+        [
+          "Guardiana",
+          "Protectora",
+          "Valedora",
+          "Enamorada"
+        ],
+        [
+          "Vigilante",
+          "Custodia",
+          "Partidaria",
+          "Creyente"
+        ],
+        [
+          "Desconfiada",
+          "Fría",
+          "Llana",
+          "Franca"
+        ],
+        [
+          "Enemiga",
+          "Implacable",
+          "Dura",
           "Brutal"
         ]
       ]
@@ -203,26 +268,52 @@
       "y": "escrupulo",
       "casillas": [
         [
-          "Rigorista rebelde",
+          "Reformador",
           "Censor",
           "Observante",
           "Ritualista"
         ],
         [
-          "Frondeur",
+          "Crítico",
           "Independiente",
           "Cumplidor",
-          "Fiel súbdito"
+          "Leal"
         ],
         [
           "Indócil",
           "Desenvuelto",
           "Acomodaticio",
-          "Cortesano dócil"
+          "Dócil"
         ],
         [
-          "Libertino",
-          "Esprit fort",
+          "Rebelde",
+          "Burlón",
+          "Complaciente",
+          "Servil"
+        ]
+      ],
+      "casillas_f": [
+        [
+          "Reformadora",
+          "Censora",
+          "Observante",
+          "Ritualista"
+        ],
+        [
+          "Crítica",
+          "Independiente",
+          "Cumplidora",
+          "Leal"
+        ],
+        [
+          "Indócil",
+          "Desenvuelta",
+          "Acomodaticia",
+          "Dócil"
+        ],
+        [
+          "Rebelde",
+          "Burlona",
           "Complaciente",
           "Servil"
         ]
@@ -235,14 +326,14 @@
       "y": "constancia",
       "casillas": [
         [
-          "Melancólico",
-          "Perseverante",
+          "Rumiador",
+          "Constante",
           "Obstinado",
           "Colérico"
         ],
         [
           "Paciente",
-          "Constante",
+          "Firme",
           "Resuelto",
           "Apasionado"
         ],
@@ -253,48 +344,106 @@
           "Impulsivo"
         ],
         [
-          "Flemático",
+          "Apático",
           "Indolente",
           "Veleidoso",
-          "Sanguíneo"
+          "Caprichoso"
+        ]
+      ],
+      "casillas_f": [
+        [
+          "Rumiadora",
+          "Constante",
+          "Obstinada",
+          "Colérica"
+        ],
+        [
+          "Paciente",
+          "Firme",
+          "Resuelta",
+          "Apasionada"
+        ],
+        [
+          "Plácida",
+          "Sosegada",
+          "Animada",
+          "Impulsiva"
+        ],
+        [
+          "Apática",
+          "Indolente",
+          "Veleidosa",
+          "Caprichosa"
         ]
       ]
     },
     {
       "id": "oficio",
       "nombre": "El oficio",
-      "x": "astucia",
+      "x": "inventiva",
       "y": "pericia",
       "casillas": [
         [
-          "Sabio ingenuo",
-          "Especialista probo",
-          "Gran especialista",
+          "Decano",
+          "Maestro",
+          "Virtuoso",
           "Genio"
         ],
         [
-          "Erudito ingenuo",
-          "Magistrado probo",
-          "Hombre de Estado",
-          "Consumado"
+          "Veterano",
+          "Perito",
+          "Artífice",
+          "Innovador"
         ],
         [
-          "Técnico",
-          "Oficial capaz",
-          "Hábil",
-          "Político"
+          "Artesano",
+          "Oficial",
+          "Mañoso",
+          "Experimentador"
         ],
         [
-          "Ingenuo",
-          "Mediocre",
+          "Imitador",
+          "Aprendiz",
           "Despierto",
-          "Intrigante"
+          "Improvisador"
         ],
         [
-          "Inocente",
-          "Novicio",
-          "Listo sin oficio",
-          "Aventurero"
+          "Chupatintas",
+          "Torpe",
+          "Enredador",
+          "Arbitrista"
+        ]
+      ],
+      "casillas_f": [
+        [
+          "Decana",
+          "Maestra",
+          "Virtuosa",
+          "Genio"
+        ],
+        [
+          "Veterana",
+          "Perita",
+          "Artífice",
+          "Innovadora"
+        ],
+        [
+          "Artesana",
+          "Oficiala",
+          "Mañosa",
+          "Experimentadora"
+        ],
+        [
+          "Imitadora",
+          "Aprendiza",
+          "Despierta",
+          "Improvisadora"
+        ],
+        [
+          "Chupatintas",
+          "Torpe",
+          "Enredadora",
+          "Arbitrista"
         ]
       ]
     }

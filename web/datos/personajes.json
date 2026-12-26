@@ -806,7 +806,9 @@
         "escrupulo": -2,
         "reactividad": -1,
         "constancia": -1,
-        "astucia": 1
+        "astucia": 1,
+        "inventiva": 2,
+        "pericia": 2
       },
       "objetos": {
         "dios": -2,
@@ -875,6 +877,10 @@
           "vicios": {
             "conf": "probable",
             "nota": "Cenas del Palais-Royal (Saint-Simon, hostil a la vida del Regente)"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "Inventivo y experto en gobierno; valoración propia"
           }
         }
       },
@@ -1681,7 +1687,9 @@
         "escrupulo": -2,
         "reactividad": 2,
         "constancia": 2,
-        "astucia": 2
+        "astucia": 2,
+        "inventiva": 1,
+        "pericia": 3
       },
       "objetos": {
         "dios": -1,
@@ -1765,6 +1773,10 @@
           "oficios": {
             "conf": "confirmado",
             "nota": "Negociador de la Triple (1717) y la Cuádruple Alianza (1718); arzobispo de Cambrai desde 1720"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "Ingenioso y especialista en gobierno y negociación; valoración propia"
           }
         }
       },
@@ -2727,7 +2739,9 @@
         "escrupulo": -1,
         "reactividad": 1,
         "constancia": -1,
-        "astucia": -1
+        "astucia": -1,
+        "inventiva": -2,
+        "pericia": -1
       },
       "objetos": {
         "dios": null,
@@ -2782,7 +2796,8 @@
             "nota": "Saint-Simon (hostil) le niega luces; lo manejan Mme de Prie y los Pâris"
           },
           "pericia": {
-            "conf": "probable"
+            "conf": "probable",
+            "nota": "Novato en gobierno; en banca, funcional (oficios)"
           },
           "oficios": {
             "conf": "probable",
@@ -2791,6 +2806,10 @@
           "vicios": {
             "conf": "probable",
             "nota": "Gran cazador; perdió un ojo en un accidente de caza (1712, fecha sin verificar)"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "Rutinario y novato en gobierno; valoración propia"
           }
         }
       },
@@ -3139,7 +3158,75 @@
     ],
     "casa_id": "borbon-legitimados",
     "casa_materna_id": "rochechouart-mortemart",
-    "casa_alianza_id": "borbon-conde"
+    "casa_alianza_id": "borbon-conde",
+    "caracter": {
+      "parcial": true,
+      "eje": "propio",
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": -1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 2
+      },
+      "perfil_fuentes": {
+        "fuentes": [
+          "Retrato de Saint-Simon (hostil) leído a través de Dumas, Louis XIV et son siècle, cap. XLIII; sin cotejar con el original",
+          "Marais, Journal et mémoires, 13 jun. 1722"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "«Méprisante… fière» (retrato citado por Dumas)"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "«Moqueuse, piquante», «chansons cruelles» (retrato citado por Dumas)"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "Amantes, entre ellos Lassay (Marais)"
+          },
+          "reactividad": {
+            "conf": "probable",
+            "nota": "«Invulnérable aux surprises» (retrato citado por Dumas)"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "«Implacable» en el odio (retrato citado por Dumas)"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "Autora de canciones satíricas (retrato citado por Dumas)"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto, sin fuente directa"
+          }
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -12667,7 +12754,74 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": "borbon-conti"
+    "casa_alianza_id": "borbon-conti",
+    "caracter": {
+      "parcial": true,
+      "eje": "casa",
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": -2,
+        "escrupulo": -1,
+        "reactividad": 1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": -1
+      },
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marais, Journal et mémoires, 25–27 dic. 1721"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Disfruta diciéndole «des choses piquantes» a su marido (Marais)"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "No vuelve con su marido; en contra: en Navidad obedeció la prohibición de ir a misa (Marais)"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "Dice saber «dix manières» de engañarlo (Marais)"
+          },
+          "reactividad": {
+            "conf": "probable",
+            "nota": "«Fort inconsidérée» (Marais)"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Toma su partido, se va y no vuelve (Marais)"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto, sin fuente directa"
+          }
+        }
+      }
+    }
   },
   {
     "id": "p94",
@@ -13069,7 +13223,75 @@
     ],
     "casa_id": "wittelsbach-palatinado",
     "casa_materna_id": "gonzaga",
-    "casa_alianza_id": "borbon-conde"
+    "casa_alianza_id": "borbon-conde",
+    "caracter": {
+      "parcial": true,
+      "eje": "dios",
+      "ejes": {
+        "amor_propio": -2,
+        "apetito": -2,
+        "confianza": -1,
+        "benevolencia": 2,
+        "deferencia": 2,
+        "escrupulo": 1,
+        "reactividad": -2,
+        "constancia": 1,
+        "inventiva": -2,
+        "pericia": 1
+      },
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, tomo 7, cap. 9 (Wikisource)",
+          "Marais, Journal et mémoires, 25–27 dic. 1721"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "«Soumission de novice» (Saint-Simon)"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "No se atrevía a pedir ni proponer nada (Saint-Simon)"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Dulzura, según Saint-Simon; acoge a su nieta (Marais)"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "«Soumission de novice» (Saint-Simon); en contra: niega la entrega de su nieta (Marais)"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "Piadosa y virtuosa (Saint-Simon); «dévote» (Marais)"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Soportó injurias y golpes de su marido (Saint-Simon); en contra: Marais la pinta «timide»"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "probable",
+            "nota": "Piedad (Saint-Simon); «dévote» (Marais)"
+          }
+        }
+      }
+    }
   },
   {
     "id": "p99",
