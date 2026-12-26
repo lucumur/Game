@@ -20634,8 +20634,8 @@
               },
               {
                 "id": "tema-reg-1722-02-saint-malo",
-                "tema": "Los navíos de Saint-Malo contra la Compañía",
-                "detalle": "La Compañía de las Indias embargó en las Indias barcos y mercancías de negociantes de Saint-Malo. El pleito llega al Consejo el 3 de febrero.",
+                "tema": "Los negociantes de Saint-Malo contra la Compañía",
+                "detalle": "La Compañía de las Indias embargó en las Indias un barco de Saint-Malo con toda su carga. Sus dueños piden justicia, y el pleito llega al Consejo el 3 de febrero.",
                 "conf": "confirmado",
                 "fecha": "3 feb. 1722",
                 "fecha_iso": "1722-02-03",
@@ -20645,16 +20645,17 @@
                 "expediente": {
                   "codigo": "F8",
                   "fecha_iso": "1722-02-01",
-                  "membrete": "París, Louvre, febrero de 1722",
+                  "membrete": "París, 1 de febrero de 1722",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: el martes Monsieur Fagon dará cuenta en el Consejo del pleito entre los negociantes de Saint-Malo y la Compañía de las Indias. Conviene que Vuestra Alteza conozca el fondo antes de la sesión.",
-                      "Durante la última guerra y los años que siguieron, los armadores de Saint-Malo hicieron el comercio de las Indias con permisos de la antigua Compañía, que no tenía barcos para hacerlo. Cuando el señor Law reunió todas las compañías en una sola, en 1719, la nueva Compañía de las Indias recibió el monopolio entero. Barcos malouinos que estaban en las Indias o volvían de ellas fueron embargados con sus cargamentos en nombre de ese monopolio.",
-                      "Los malouinos dicen que salieron de buena fe, con papeles en regla, antes de que existiera el monopolio, y piden que se les devuelva todo. La Compañía dice que su privilegio es la base de su comercio y que, si cede una vez, todos los puertos del reino mandarán barcos a las Indias. Y la Compañía, después de la caída del Sistema, no tiene dinero: si paga, paga con lo que no tiene.",
-                      "Detrás de los dos hay algo más. Saint-Malo es el primer puerto de armadores del reino y ha prestado mucho al Rey en las guerras. La Compañía es la que debe reconstruir el comercio de Oriente y sostener la deuda que heredó del Sistema. Vuestra Alteza tendrá que decidir a quién da la razón y cómo se paga."
+                      "Monseñor: el martes informaré en el Louvre del pleito de Saint-Malo. Adelanto a Vuestra Alteza Real lo esencial, porque el asunto es corto y las memorias son largas.",
+                      "Unos negociantes de Saint-Malo enviaron un barco a las Indias. Durante diez años su ciudad hizo ese comercio con permiso de la antigua Compañía, que no tenía con qué hacerlo. En mayo de 1719 el señor Law juntó todas las compañías en una y se quedó con el privilegio entero. Los agentes de la nueva Compañía embargaron el barco y la carga allí mismo, en las Indias.",
+                      "Los negociantes quieren lo suyo: el barco, las mercancías y la ganancia. La Compañía contesta que, sin privilegio, no es nada. Las dos cosas son ciertas.",
+                      "Debo recordar a Vuestra Alteza Real dónde estoy sentado. Desde abril soy uno de los comisarios que administran la Compañía en nombre del Rey. También soy quien habló hora y media contra ella en vuestro propio gabinete. Unos me recusarán por lo primero y otros por lo segundo.",
+                      "Daré los hechos y nada más. Quedan dos preguntas: si el embargo fue justo, y en qué moneda se paga. La segunda importa más de lo que parece. Todo el mundo tiene papel, y nadie lo quiere."
                     ],
-                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "firma": "Louis Fagon, consejero de Estado, ponente",
                     "conf": "licencia"
                   },
                   "bandos": [
@@ -20667,11 +20668,11 @@
                         },
                         {
                           "nombre": "Mathieu Marais",
-                          "papel": "Abogado del Parlamento; escribe su memoria"
+                          "papel": "Abogado del Parlamento; les escribe la memoria"
                         }
                       ],
-                      "quiere": "Que se les devuelvan barcos y mercancías.",
-                      "teme": "Que la Compañía se quede con todo.",
+                      "quiere": "Su barco, su carga y lo que habrían ganado con ella.",
+                      "teme": "Que les paguen en papel.",
                       "conf": "probable",
                       "apoya": "c",
                       "fuerza": 2,
@@ -20679,9 +20680,10 @@
                         "membrete": "Saint-Malo, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: nuestros barcos salieron con permisos del Rey y de la antigua Compañía, años antes de que se diera a nadie el monopolio de las Indias. Nadie puede ser castigado por una ley que no existía.",
-                          "Hemos perdido barcos, mercancías, fletes y seguros. Muchas de nuestras casas no se levantarán si no se nos hace justicia.",
-                          "Saint-Malo ha dado al Rey hombres, barcos y dinero en todas sus guerras. Pedimos que no se nos trate peor que a un enemigo."
+                          "Monseñor: nuestro barco salió con la carga pagada, la tripulación pagada y el seguro pagado. Volvió la noticia. El barco, no.",
+                          "Nos dicen que violamos un privilegio. Cuando la antigua Compañía no tenía ni una chalupa, vino a buscarnos y nos vendió ese mismo privilegio por una décima parte de las ventas. Entonces éramos buenos franceses. Fuimos por café hasta Moka, donde ningún barco del reino había cargado antes por su cuenta.",
+                          "La nueva Compañía no nos venció en el mercado. Nos esperó en un puerto lejano, donde no hay juez, y se quedó con todo. Si lo hubiera hecho un inglés, lo llamaríamos presa.",
+                          "No pedimos limosna ni billetes. De esos ya tenemos los armarios llenos. Pedimos la ganancia que otros están haciendo con nuestra mercancía, y la pedimos en plata."
                         ],
                         "firma": "Los negociantes de Saint-Malo",
                         "conf": "licencia"
@@ -20705,23 +20707,24 @@
                         },
                         {
                           "nombre": "Monsieur d'Ormesson",
-                          "papel": "Intendente de finanzas"
+                          "papel": "Comisario de finanzas"
                         }
                       ],
                       "quiere": "Dar la razón a los negociantes.",
-                      "teme": "Que el monopolio sirva para despojar a quien obró de buena fe.",
+                      "teme": "Que un permiso del Rey deje de valer cuando le conviene a un tercero.",
                       "conf": "probable",
                       "apoya": "c",
                       "fuerza": 3,
                       "carta": {
-                        "membrete": "París, febrero de 1722",
+                        "membrete": "París, cancillería, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: hemos leído las piezas. Los barcos salieron con papeles en regla antes del edicto que dio el monopolio a la Compañía. La ley no tiene efecto retroactivo.",
-                          "Si el Consejo del Rey confisca lo que se adquirió de buena fe, ningún armador del reino volverá a arriesgar un barco con un permiso del Rey.",
-                          "Nuestro parecer es que se devuelva a los negociantes lo embargado, o su valor entero."
+                          "Monseñor: he leído todas las piezas, y las he leído dos veces, porque la primera me convencieron las dos partes.",
+                          "La segunda vez me quedé con una regla que ya conocían los romanos: la ley mira hacia delante. Quien comerció bajo un permiso no se vuelve contrabandista porque el permiso cambie de dueño mientras su barco está en el mar. Nadie puede obedecer en Pondichéry un edicto que se firmó en París ayer.",
+                          "El señor mariscal de Villeroy es de mi parecer y lo dice con más fuerza que yo. Recuerda que los malouinos prestaron al difunto Rey cuando nadie le prestaba. El señor príncipe de Conti también lo es. No le he preguntado por qué.",
+                          "No quisiera debilitar a la Compañía, y tampoco sabría decir a Vuestra Alteza Real qué será de ella. Pero no creo que se la salve con un barco ajeno."
                         ],
-                        "firma": "El canciller d'Aguesseau, por los consejeros de su parecer",
+                        "firma": "D'Aguesseau, canciller de Francia",
                         "conf": "licencia"
                       }
                     },
@@ -20741,8 +20744,8 @@
                           "id": "p139"
                         }
                       ],
-                      "quiere": "Que se respete el monopolio.",
-                      "teme": "Que todos los puertos manden barcos a las Indias.",
+                      "quiere": "Que nadie comercie en las Indias sin su permiso.",
+                      "teme": "Que mañana lleguen Nantes, Burdeos y La Rochelle con la misma historia.",
                       "conf": "probable",
                       "apoya": "b",
                       "fuerza": 4,
@@ -20751,11 +20754,39 @@
                         "membrete": "París, Compañía de las Indias, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: el privilegio de las Indias es la única riqueza que le queda a la Compañía después de la caída del Sistema. Sin él no hay comercio de Oriente, ni dividendos, ni manera de pagar lo que la Compañía debe.",
-                          "Si se da la razón a Saint-Malo, mañana Nantes, Burdeos y La Rochelle enviarán barcos y dirán que también tenían permisos.",
-                          "Pedimos que se mantengan los embargos. Si el Consejo quiere indemnizar a los negociantes, que no sea en moneda fuerte, que la Compañía no tiene."
+                          "Monseñor: a la Compañía le han quitado en un año la Moneda, el afinado de los metales y el crédito. Le queda un mapa. Ese mapa es el privilegio de las Indias, y Saint-Malo pide que se le haga un agujero.",
+                          "Los malouinos hablan de su barco. Yo hablo de los que vendrán detrás. Un comercio que tarda veinte meses en ir y volver no vive de aventuras sueltas. Necesita factorías, almacenes, soldados y un gobernador, y todo eso lo paga una sola casa o no lo paga nadie.",
+                          "Hacían falta diez años para que Pondichéry diera fruto. Saint-Malo recogía la fruta y nos dejaba el riego.",
+                          "Si Vuestra Alteza Real quiere ser generosa con ellos, puede serlo. Que lo sea con el barco y no con el principio. Y que no sea en plata: la caja no la tiene, y quien firma esto ha visto la caja."
                         ],
-                        "firma": "Los directores de la Compañía de las Indias",
+                        "firma": "Antoine-Denis Raudot, por los directores de la Compañía",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Los que buscan un arreglo",
+                      "miembros": [
+                        {
+                          "nombre": "Luis Alejandro de Borbón",
+                          "id": "p20",
+                          "papel": "Conde de Toulouse; almirante de Francia"
+                        }
+                      ],
+                      "quiere": "Que los barcos de Saint-Malo naveguen para la Compañía.",
+                      "teme": "Ganar el pleito y perder a los marinos.",
+                      "conf": "licencia",
+                      "apoya": "d",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, Consejo de Marina, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: soy almirante y gobernador de Bretaña. Los dos pleiteantes son míos, así que seré breve.",
+                          "La Compañía tiene el privilegio y el puerto de Lorient. No tiene dinero para armar. Saint-Malo tiene los barcos, el dinero y los pilotos que conocen el Cabo. No tiene el privilegio.",
+                          "Durante diez años esto se arregló con un contrato: ellos navegaban y pagaban un tanto de lo vendido. Funcionó con la guerra encima. No veo por qué no habría de funcionar en paz.",
+                          "Páguese lo embargado. Después, que la Compañía les venda permisos. No sé si es una idea brillante. Es la que ya dio resultado."
+                        ],
+                        "firma": "Louis-Alexandre de Bourbon, conde de Toulouse",
                         "conf": "licencia"
                       }
                     }
@@ -20765,7 +20796,7 @@
                     {
                       "id": "a",
                       "opcion": "Monopolio intacto, reembolso en moneda fuerte",
-                      "resumen": "La Compañía conserva su privilegio y paga a los malouinos mercancías, barco, flete y seguros en especie fuerte.",
+                      "resumen": "La Compañía conserva su privilegio. A los malouinos se les paga lo que gastaron: mercancías, barco, flete y seguro, en especie fuerte.",
                       "quien": "El Consejo",
                       "historica": true,
                       "consecuencias": [
@@ -20833,7 +20864,7 @@
                     {
                       "id": "b",
                       "opcion": "Dar la razón a la Compañía",
-                      "resumen": "Se mantienen los embargos; a lo sumo, una indemnización en papel.",
+                      "resumen": "El embargo es legal. A lo sumo, una indemnización en papel.",
                       "quien": "La Compañía",
                       "consecuencias": [
                         {
@@ -20896,7 +20927,7 @@
                     {
                       "id": "c",
                       "opcion": "Dar la razón a Saint-Malo",
-                      "resumen": "Restitución completa y reconocimiento de los permisos anteriores al monopolio.",
+                      "resumen": "El embargo fue injusto. Se devuelve todo, con la ganancia, y se reconocen los permisos anteriores a 1719.",
                       "quien": "El canciller",
                       "consecuencias": [
                         {
@@ -20956,7 +20987,7 @@
                       "opcion": "Licencias de la Compañía para Saint-Malo",
                       "conf": "licencia",
                       "resumen": "Reembolso, y además permisos de la Compañía para que los malouinos sigan comerciando en las Indias pagándole un derecho por barco.",
-                      "quien": "El Regente",
+                      "quien": "Los que buscan un arreglo",
                       "consecuencias": [
                         {
                           "texto": "La Compañía cobra sin arriesgar barcos propios.",
@@ -21023,7 +21054,7 @@
                   ],
                   "pieza": {
                     "fuente": "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 2 y 3 de febrero de 1722",
-                    "resumen": "Marais, que escribió la memoria de los negociantes, cuenta la sesión: «Le Régent a pris parti pour la Compagnie, et s'est presque fâché… il a été ordonné qu'ils seront remboursés de leurs marchandises et vaisseau saisis aux Indes, fret et assurances en espèces fortes».",
+                    "resumen": "Marais escribió la memoria de los negociantes y cuenta la sesión: «Le Régent a pris parti pour la Compagnie, et s’est presque fâché. On a dit beaucoup de bien des Malouins, et enfin, il a été ordonné qu’ils seront remboursés de leurs marchandises et vaisseau saisis aux Indes, fret et assurances en espèces fortes». Añade que no es justicia entera: vendiendo ellos la carga habrían ganado mucho más.",
                     "sesgo": "Parte interesada: es el abogado de los malouinos.",
                     "conf": "confirmado",
                     "verificar_literal": false
@@ -21031,30 +21062,76 @@
                   "decision": "El 3 de febrero de 1722 el Consejo ordena reembolsar a los negociantes de Saint-Malo sus mercancías y su barco, con flete y seguros, en moneda fuerte.",
                   "consecuencias": [],
                   "fuentes": [
-                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1863), 2 y 3 de febrero de 1722",
-                    "André Lespagnol, Messieurs de Saint-Malo. Une élite négociante au temps de Louis XIV (PUR, 1997), sin cotejar",
-                    "Philippe Haudrère, La Compagnie française des Indes au XVIIIe siècle (Les Indes savantes, 2005), sin cotejar"
+                    "Mathieu Marais, Journal et mémoires, t. II (ed. Lescure, Didot, 1864), abril de 1721, enero y 2–3 de febrero de 1722",
+                    "René Estienne, «Lorient et les Compagnies des Indes, 1666–1794», Ici et là 29 (1997): los malouinos ejercen el monopolio de 1708 a 1719; edicto de unión, 23 de mayo de 1719",
+                    "La Bourdonnais, un navigateur malouin au service de la Compagnie des Indes (Association La Bourdonnais): derecho del 10 % sobre las ventas",
+                    "Dictionnaire biographique du Canada, «Raudot, Antoine-Denis»",
+                    "Saint-Simon, Mémoires, t. VI (Toulouse) y t. XIV (d’Aguesseau)",
+                    "André Lespagnol, Messieurs de Saint-Malo (PUR, 1997), sin cotejar",
+                    "Philippe Haudrère, La Compagnie française des Indes au XVIIIe siècle (2005), sin cotejar"
                   ],
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
                   "lugares": [
                     {
                       "nombre": "Saint-Malo",
-                      "lat": 48.649,
-                      "lon": -2.026,
-                      "papel": "Puerto de los armadores",
-                      "principal": true
+                      "lat": 48.65,
+                      "lon": -2.03,
+                      "papel": "El puerto de los armadores que pleitean.",
+                      "principal": true,
+                      "marca": [
+                        -13,
+                        54
+                      ]
                     },
                     {
                       "nombre": "Lorient",
-                      "lat": 47.748,
-                      "lon": -3.366,
-                      "papel": "Puerto de la Compañía de las Indias"
+                      "lat": 47.75,
+                      "lon": -3.37,
+                      "papel": "El puerto de la Compañía.",
+                      "marca": [
+                        -15,
+                        45
+                      ]
                     },
                     {
-                      "nombre": "París, Louvre",
-                      "lat": 48.861,
-                      "lon": 2.336,
-                      "papel": "Donde se juzga el pleito"
+                      "nombre": "París",
+                      "lat": 48.86,
+                      "lon": 2.34,
+                      "papel": "El Louvre, donde se juzga el pleito.",
+                      "marca": [
+                        13,
+                        51
+                      ]
+                    },
+                    {
+                      "nombre": "Cabo de Buena Esperanza",
+                      "lat": -34.4,
+                      "lon": 18.5,
+                      "papel": "Paso obligado. Aquí se hace media ruta."
+                    },
+                    {
+                      "nombre": "Isla de Borbón",
+                      "lat": -21.1,
+                      "lon": 55.5,
+                      "papel": "Escala francesa para tomar agua y víveres."
+                    },
+                    {
+                      "nombre": "Moka",
+                      "lat": 13.3,
+                      "lon": 43.25,
+                      "papel": "El café. Saint-Malo abrió esta ruta."
+                    },
+                    {
+                      "nombre": "Pondichéry",
+                      "lat": 11.93,
+                      "lon": 79.83,
+                      "papel": "La factoría principal. Los agentes de la Compañía mandan aquí."
+                    },
+                    {
+                      "nombre": "Bengala",
+                      "lat": 22.87,
+                      "lon": 88.38,
+                      "papel": "Las telas de algodón y seda."
                     }
                   ],
                   "informe": {
@@ -21065,28 +21142,150 @@
                       "papel": "Almirante de Francia y gobernador de Bretaña"
                     },
                     "parrafos": [
-                      "Saint-Malo es el primer puerto de armadores del reino. En la última guerra sus corsarios y sus barcos de la mar del Sur trajeron más plata a Francia que ninguna flota del Rey, y sus negociantes prestaron al Tesoro cuando nadie más lo hacía.",
-                      "Desde 1708 la antigua Compañía de las Indias Orientales, sin barcos ni dinero, cedía su privilegio a los malouinos a cambio de un tanto sobre las ventas. Así se mantuvo el comercio de Oriente durante la guerra.",
-                      "La Compañía de Law heredó el privilegio en 1719 y quiso hacerlo todo ella. Hoy tiene barcos en Lorient, pero no tiene dinero para armarlos. Los malouinos tienen las dos cosas que le faltan: capital y práctica de la ruta."
+                      "Entre 1708 y 1719 el comercio francés con las Indias lo hizo Saint-Malo. La antigua Compañía cobraba una parte de las ventas y miraba salir los barcos.",
+                      "Los malouinos abrieron la ruta directa del café de Moka. También tomaron para el Rey la isla que los holandeses habían abandonado junto a la de Borbón. Eso no lo hace un contrabandista.",
+                      "Desde 1719 el privilegio es de la nueva Compañía, y desde abril de 1721 la administran comisarios del Rey. Quien pierda este pleito pagará al otro con dinero del Rey, o casi."
                     ],
                     "cifras": [
                       {
-                        "t": "Monopolio de las Indias",
-                        "v": "Compañía de las Indias, desde mayo de 1719",
+                        "t": "Saint-Malo comercia con las Indias",
+                        "v": "de 1708 a 1719, con permiso",
                         "conf": "confirmado"
                       },
                       {
-                        "t": "Permisos a los malouinos",
-                        "v": "desde 1708, de la antigua Compañía",
+                        "t": "Lo que pagaba por el permiso",
+                        "v": "el 10 % de las ventas",
                         "conf": "probable"
                       },
                       {
-                        "t": "Ponente del pleito",
-                        "v": "Monsieur Fagon",
+                        "t": "Privilegio de la nueva Compañía",
+                        "v": "mayo de 1719",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Ponente",
+                        "v": "Louis Fagon, que también la administra",
                         "conf": "confirmado"
                       }
                     ],
                     "conf": "licencia"
+                  },
+                  "nota_interna": "Marais habla de «vaisseau» en singular y no dice el nombre del barco, el puerto del embargo ni la fecha. No consta el voto de Fagon ni si Toulouse estuvo en la sesión. La opción d es contrafactual.",
+                  "mapa": {
+                    "base": "ruta-indias-1722",
+                    "marco": [
+                      -36,
+                      -44,
+                      100,
+                      58
+                    ],
+                    "numeros": true
+                  },
+                  "pleito": {
+                    "votos": {
+                      "lados": [
+                        {
+                          "t": "Con Saint-Malo",
+                          "quien": [
+                            {
+                              "id": "p141",
+                              "nombre": "D’Aguesseau",
+                              "nota": "Canciller"
+                            },
+                            {
+                              "id": "p17",
+                              "nombre": "Conti",
+                              "nota": "Príncipe de la sangre"
+                            },
+                            {
+                              "id": "p09",
+                              "nombre": "Villeroy",
+                              "nota": "Gobernador del Rey"
+                            },
+                            {
+                              "nombre": "D’Ormesson",
+                              "nota": "Comisario de finanzas"
+                            }
+                          ]
+                        },
+                        {
+                          "t": "Con la Compañía",
+                          "quien": [
+                            {
+                              "id": "p03",
+                              "nombre": "El Regente",
+                              "nota": "Decide"
+                            }
+                          ]
+                        }
+                      ],
+                      "aparte": [
+                        {
+                          "id": "p169",
+                          "nombre": "Fagon",
+                          "nota": "Ponente, y comisario de la Compañía"
+                        }
+                      ],
+                      "nota": "Cuatro contra uno. Pero el uno es el Regente."
+                    },
+                    "cuenta": {
+                      "coste": 100,
+                      "gastos": 30,
+                      "derecho": 0.1,
+                      "venta": 2.5,
+                      "entrada": "Por cada 100 libras de mercancía comprada en las Indias, pon 30 de barco, flete y seguro. La raya dorada marca esas 130 libras gastadas.",
+                      "opciones": {
+                        "a": {
+                          "modo": "reembolso",
+                          "t": "Recupera su gasto en buena moneda. La ganancia se la queda la Compañía."
+                        },
+                        "b": {
+                          "modo": "nada",
+                          "t": "Si le dan algo, es papel."
+                        },
+                        "c": {
+                          "modo": "venta",
+                          "t": "Cobra lo que habría cobrado en el muelle."
+                        },
+                        "d": {
+                          "modo": "licencia",
+                          "t": "Recupera su gasto y puede volver a las Indias pagando un 10 %."
+                        }
+                      },
+                      "nota": "Mueve el precio de venta. Cuanto más alto, más injusto parece el reembolso."
+                    },
+                    "ley": [
+                      {
+                        "fecha": "1664",
+                        "fecha_iso": "1664-08-01",
+                        "texto": "Colbert crea la Compañía de las Indias Orientales, con privilegio exclusivo.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "fecha": "1708",
+                        "fecha_iso": "1708-01-01",
+                        "texto": "Sin barcos ni dinero, la Compañía cede su comercio a los armadores de Saint-Malo.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "fecha": "Mayo 1719",
+                        "fecha_iso": "1719-05-23",
+                        "texto": "Law une las compañías en una sola. Saint-Malo pierde el permiso.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "fecha": "7 abril 1721",
+                        "fecha_iso": "1721-04-07",
+                        "texto": "El Consejo pone la Compañía en manos de comisarios del Rey. Fagon es uno de ellos.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "fecha": "Enero 1722",
+                        "fecha_iso": "1722-01-18",
+                        "texto": "La Compañía pierde el afinado del oro y la plata. Le quedan las Indias.",
+                        "conf": "confirmado"
+                      }
+                    ]
                   }
                 }
               }
@@ -24008,12 +24207,12 @@
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
-          "titular_id": null,
+          "titular_id": "p169",
           "titular_nombre": "Louis Fagon",
           "tipo_asiento": "titular",
           "titulares": [
             {
-              "id": null,
+              "id": "p169",
               "nombre": "Louis Fagon",
               "nota": "Restablecido en marzo de 1722 (ejerce hasta 1744)",
               "confianza": "confirmado",
@@ -24110,12 +24309,12 @@
           "subgabinete_id": null,
           "enlace_gabinete_id": null,
           "enlace_mapa": null,
-          "titular_id": null,
+          "titular_id": "p168",
           "titular_nombre": "Gabriel Taschereau de Baudry",
           "tipo_asiento": "titular",
           "titulares": [
             {
-              "id": null,
+              "id": "p168",
               "nombre": "Gabriel Taschereau de Baudry",
               "nota": "Restablecido en marzo de 1722 (ejerce 1722–1755)",
               "confianza": "confirmado",

@@ -987,9 +987,59 @@ function gabJuegoEl(x){
   pinta();
   return el("div",{class:"gab-ali gab-jue"},j.titulo?el("strong",{},j.titulo):null,el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
+/* Pleito ante el Consejo (expediente.pleito): quién se inclina por quién, qué cobra el demandante y de dónde sale el privilegio.
+   {titulo, votos:{lados:[{t,quien:[{id?,nombre,nota}]}],aparte:[{id?,nombre,nota}],nota},
+    cuenta:{coste,gastos,derecho,venta,texto:{opcion}},ley:[{fecha,fecha_iso,texto,conf}]}. */
+function gabPleitoEl(x){
+  const j=x&&x.pleito;
+  if(!j)return null;
+  const hoyF=gabHoyIso(), c=j.cuenta||{};
+  let tab="votos", venta=c.venta||2.5;
+  const panel=el("div",{class:"gab-jue-panel"});
+  const quien=q=>{
+    const ab=q.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(q.id):null;
+    return el(ab?"button":"div",{class:"gab-ple-voto",...(ab?{type:"button",title:"Ficha de "+q.nombre,onclick:ab}:{})},
+      gabRetratoEl(q.id,q.nombre),el("span",{},el("strong",{},q.nombre),q.nota?el("small",{},q.nota):null));
+  };
+  const votos=()=>[el("div",{class:"gab-ple-lados"},...(j.votos?.lados||[]).map(l=>el("div",{class:"gab-ple-lado"},
+      el("span",{class:"gab-exp-k"},l.t),...l.quien.map(quien)))),
+    j.votos?.aparte?.length?el("div",{class:"gab-ple-lado"},el("span",{class:"gab-exp-k"},"Informa"),...j.votos.aparte.map(quien)):null,
+    j.votos?.nota?el("p",{class:"gab-jue-nota"},j.votos.nota):null];
+  const cuenta=()=>{
+    const sal=el("div",{class:"gab-jue-filas"}), vv=el("b",{});
+    const calc=()=>{
+      const vende=c.coste*venta, gasto=c.coste+c.gastos, tope=Math.max(vende,gasto);
+      const r={reembolso:gasto,nada:0,venta:vende,licencia:gasto};
+      vv.textContent=Math.round(vende)+" lb";
+      sal.replaceChildren(...(x.opciones||[]).map((o,i)=>{
+        const t=c.opciones?.[o.id]; if(!t)return null;
+        const cobra=r[t.modo], neto=Math.round(cobra-gasto);
+        const extra=t.modo==="licencia"?" Si envía otro barco igual, le quedan "+Math.round(vende*(1-c.derecho)-gasto)+" lb más.":"";
+        return el("div",{class:"gab-jue-fila"},
+          el("span",{},el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" "),el("strong",{},o.opcion)),
+          el("div",{class:"gab-jue-barra gab-ple-barra",role:"img","aria-label":"Cobra "+Math.round(cobra)+" libras"},
+            el("i",{class:"pob",style:"width:"+(cobra/tope*100)+"%"}),el("b",{style:"left:"+(gasto/tope*100)+"%"})),
+          el("span",{class:"gab-jue-nota"},"Cobra "+Math.round(cobra)+" lb: "+(neto>0?"gana "+neto:neto<0?"pierde "+(-neto):"ni gana ni pierde")+". "+t.t+extra));
+      }).filter(Boolean));
+    };
+    const rng=el("input",{type:"range",min:"1.3",max:"4",step:"0.1",value:String(venta),"aria-label":"Precio de venta en Francia",oninput:e=>{venta=+e.target.value;calc()}});
+    calc();
+    return [el("p",{},c.entrada),el("label",{class:"gab-jue-ctl"},el("span",{},"Se habría vendido en: ",vv),rng),sal,
+      c.nota?el("p",{class:"gab-jue-nota"},c.nota):null];
+  };
+  const ley=()=>[el("ul",{class:"gab-jue-lista ley"},...(j.ley||[]).filter(l=>!l.fecha_iso||l.fecha_iso<=hoyF).map(l=>
+    el("li",{},el("strong",{},l.fecha),el("span",{},l.texto," ",gabConfEtq(l.conf)))))];
+  const vistas={votos,cuenta,ley}, tabs=[["votos","Quién con quién"],["cuenta","Quién cobra"],["ley","El privilegio"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]().filter(Boolean))};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-ple"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
 function gabMiradasEl(x){
   const ali=gabAlianzasEl(x);
   if(ali)return {tit:"Alianzas y ligas",el:ali};
+  const ple=gabPleitoEl(x);
+  if(ple)return {tit:"El pleito",el:ple};
   const jue=gabJuegoEl(x);
   if(jue)return {tit:"La mesa de juego",el:jue};
   const est=gabEstimasEl(x?.estimas);
@@ -1038,7 +1088,8 @@ function gabTapisCartaSecs(cartaR,opts={}){
    Con expediente.mapa {base, marco:[oeste,sur,este,norte], resalta:[ids]} se usa datos/mapas/<base>.json, que además
    trae los estados de la época: se dibujan todas las fronteras y se colorean los resaltados.
    Un plano de ciudad (paris-1722) trae capas [{clase, anillos|lineas}] y rotulos [{t,lon,lat,giro?}]; con mapa.numeros
-   los lugares se marcan con un número y la lista de debajo los explica. */
+   los lugares se marcan con un número y la lista de debajo los explica. Un lugar con marca:[lon,lat] lleva su número
+   a ese punto, unido por una línea al sitio real (para lugares que se pisan). */
 let gabCostasProm=null;
 const gabMapaBases={};
 function gabMapaBase(id){
@@ -1080,8 +1131,10 @@ function gabMapaLugaresEl(lugares,mapa){
     const g=mk("g",{class:"gab-mapa-pt"+(p.principal?" principal":"")});
     const t=mk("title",{});t.textContent=p.nombre+(p.papel?" · "+p.papel:"");g.append(t);
     if(mapa?.numeros){
-      g.append(mk("circle",{cx:x,cy:y,r:p.principal?15:12.5}));
-      const n=mk("text",{x,y:y+5.5,"text-anchor":"middle",class:"gab-mapa-num"});n.textContent=i+1;g.append(n);
+      const mx=p.marca?X(p.marca[0]):x, my=p.marca?Y(p.marca[1]):y;
+      if(p.marca)g.append(mk("line",{x1:x,y1:y,x2:mx,y2:my,class:"gab-mapa-guia"}));
+      g.append(mk("circle",{cx:mx,cy:my,r:p.principal?15:12.5}));
+      const n=mk("text",{x:mx,y:my+5.5,"text-anchor":"middle",class:"gab-mapa-num"});n.textContent=i+1;g.append(n);
       gPts.append(g);return;
     }
     g.append(mk("circle",{cx:x,cy:y,r:p.principal?6.5:4.5}));
