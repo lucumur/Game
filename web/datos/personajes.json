@@ -1274,7 +1274,7 @@
     ],
     "cargo": "Coronel general de la infantería",
     "casa": "Orleans",
-    "conyuge": "Soltero (casará en 1724 con Augusta de Baden-Baden)",
+    "conyuge": "Soltero",
     "cualidades": {
       "belleza": 2,
       "constitucion": 2,
@@ -1298,7 +1298,7 @@
       "intriga": 2
     },
     "hijos": "—",
-    "hitos": "—",
+    "hitos": "Coronel general de la infantería, 11 de mayo de 1721 [confirmado]. Enero de 1722: enferma de fiebre; su amante, la actriz Marie-Anne Quinault, está encinta de él, y es despedida con mil pistolas y una pensión de mil escudos (Marais) [probable].",
     "idiomas": [
       {
         "doc": false,
@@ -1310,7 +1310,7 @@
       "aspecto": "Delgado, pálido",
       "intelecto": "Estudioso",
       "salud": "Delicada",
-      "temperamento": "Tímido, escrupuloso, cada vez más devoto"
+      "temperamento": "Enamoradizo, estudioso, poco constante"
     },
     "lengua": "Francés",
     "llegada_corte": "Nacido en la corte",
@@ -1320,12 +1320,12 @@
     "nacimiento": "04/08/1703, Versalles",
     "nombre": "Luis de Orleans",
     "nombre_nac": "Louis d'Orléans",
-    "oculta": "Timidez y devoción religiosa creciente",
+    "oculta": "Sus amores con la actriz Quinault, encinta de él a principios de 1722",
     "orden": 6,
     "padre": "Felipe II de Orleans, el regente",
     "prompt": "Louis d'Orléans, Duke of Chartres, a thin 18-year-old prince, 1722, long pale face, downcast eyes. Timid, pious expression, clean shaven. Light-brown powdered Regency wig, dark blue velvet coat, steel gorget, the wide light-blue moiré sash of the Order of the Holy Spirit. Strict 3/4 view facing slightly right, centered head and shoulders, warm light from upper right, solid dark charcoal background, no frame:: painterly realism, photorealistic oil painting, subtle visible brushwork, faint canvas texture, cinematic period film still like Barry Lyndon, candlelit chiaroscuro::1.2 18th-century court portrait by Hyacinthe Rigaud::0.6 --ar 1:1 --s 250 --no beard, modern photograph, studio flash, modern clothing, text, watermark",
     "puesto": "Coronel general de la infantería",
-    "quiere": "Escapar de la sombra de su padre",
+    "quiere": "Hacerse un sitio propio, sin la sombra de su padre",
     "rango": 85,
     "rasgos": {
       "amb": 1,
@@ -1411,7 +1411,131 @@
     ],
     "casa_id": "borbon-orleans",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "caracter": {
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marais, Journal et mémoires, T2 (1720–1723)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Primer príncipe de la sangre; coronel general de la infantería desde el 11 de mayo de 1721"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura: Confiado, como corresponde a su eje"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Toma amante a la vista de todos; el Regente solo le pide mesura (Marais, enero de 1722)"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "La actriz Quinault, embarazada de él, es despedida con dinero y una pensión (Marais, 1722)"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Joven y enamoradizo: antes de la actriz se le atribuye la condesa de Saint-Maure (Marais)"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Dos amores conocidos en poco tiempo (Marais)"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Tiene dieciocho años y un cargo militar sin campañas"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje, la casa de Orleans frente a los Condé"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido. Dios en ±: su devoción conocida es posterior"
+          },
+          "oficios": {
+            "conf": "probable",
+            "nota": "Coronel general por comisión, sin mando en guerra"
+          }
+        }
+      },
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": 1,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": -1,
+        "reactividad": 1,
+        "constancia": -1,
+        "inventiva": -1,
+        "pericia": -1
+      },
+      "sistema": 2,
+      "eje": "casa",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": -1,
+        "casa": 2,
+        "riqueza": -1,
+        "gloria": 1,
+        "amor": 1,
+        "placer": 1,
+        "vida": -2
+      },
+      "oficios": [
+        {
+          "especie": "mando",
+          "pericia": -1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "explica": {
+        "yo": "Es el heredero de los Orleans y lo sabe. Todavía busca un sitio propio al lado de su padre.",
+        "otros": "Se fía de los suyos y es brusco con los demás. A los Condé los mira como rivales.",
+        "orden": "Hace su gusto a la vista de la corte. Cuando hay consecuencias, su casa las paga.",
+        "temple": "Se enciende pronto y cambia pronto. Una fiebre lo dejó en cama a principios de 1722 y su padre le pidió mesura.",
+        "oficio": "Manda la infantería sin haber hecho una campaña. Tiene estudios, pero aún no ha gobernado nada."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "amor",
+          "contra": "vida"
+        },
+        "otros": {
+          "favor": "gloria",
+          "contra": "amor"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "amor",
+          "contra": "dios"
+        },
+        "oficio": {
+          "favor": "gloria",
+          "contra": "rey"
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -1678,65 +1802,29 @@
       }
     },
     "caracter": {
-      "ejes": {
-        "amor_propio": 1,
-        "apetito": 2,
-        "confianza": -2,
-        "benevolencia": -1,
-        "deferencia": -1,
-        "escrupulo": -2,
-        "reactividad": 2,
-        "constancia": 2,
-        "astucia": 2,
-        "inventiva": 1,
-        "pericia": 3
-      },
-      "objetos": {
-        "dios": -1,
-        "rey": null,
-        "casa": -1,
-        "riqueza": 2,
-        "gloria": 1,
-        "amor": null,
-        "placer": null,
-        "personas": [
-          {
-            "id": "p03",
-            "nombre": "Orleans",
-            "v": 2,
-            "tipo": "señor",
-            "doc": true
-          }
-        ],
-        "demas": 1,
-        "propio": 1
-      },
-      "doc": [
-        "ambicion",
-        "laboriosidad",
-        "reactividad"
-      ],
       "perfil_fuentes": {
         "fuentes": [
           "Saint-Simon, Mémoires (muy hostil)",
           "Dupilet, Le cardinal Dubois (2015)",
-          "Chaussinand-Nogaret, Le cardinal Dubois (2000)"
+          "Chaussinand-Nogaret, Le cardinal Dubois (2000)",
+          "Marais, Journal et mémoires, T2 (1720–1723)"
         ],
         "valores": {
-          "apetito": {
-            "conf": "confirmado",
-            "nota": "Ascenso de preceptor a cardenal y primer ministro"
-          },
           "amor_propio": {
             "conf": "probable",
             "nota": "Vanidad del capelo, no de cuna: oculta su origen"
+          },
+          "apetito": {
+            "conf": "confirmado",
+            "nota": "Ascenso de preceptor a cardenal y primer ministro"
           },
           "confianza": {
             "conf": "probable",
             "nota": "Red propia de agentes; desconfía de la vieja corte"
           },
           "benevolencia": {
-            "conf": "probable"
+            "conf": "probable",
+            "nota": "Cruel por arrebatado; Saint-Simon, muy hostil, carga las tintas"
           },
           "deferencia": {
             "conf": "probable",
@@ -1754,6 +1842,26 @@
             "conf": "confirmado",
             "nota": "Trabajador infatigable; 35 años de servicio a Orleans"
           },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "Ingenioso y especialista en gobierno y negociación; valoración propia"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "Diplomacia (habilidad 9)"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal: Poder"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "oficios": {
+            "conf": "confirmado",
+            "nota": "Negociador de la Triple (1717) y la Cuádruple Alianza (1718); arzobispo de Cambrai desde 1720"
+          },
           "riqueza": {
             "conf": "probable",
             "nota": "Acumulación de beneficios eclesiásticos; cifras sin verificar"
@@ -1765,20 +1873,44 @@
           "astucia": {
             "conf": "confirmado",
             "nota": "Negociador de la Triple y la Cuádruple Alianza"
-          },
-          "pericia": {
-            "conf": "confirmado",
-            "nota": "Diplomacia (habilidad 9)"
-          },
-          "oficios": {
-            "conf": "confirmado",
-            "nota": "Negociador de la Triple (1717) y la Cuádruple Alianza (1718); arzobispo de Cambrai desde 1720"
-          },
-          "inventiva": {
-            "conf": "probable",
-            "nota": "Ingenioso y especialista en gobierno y negociación; valoración propia"
           }
         }
+      },
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 2,
+        "confianza": -2,
+        "benevolencia": -2,
+        "deferencia": -1,
+        "escrupulo": -2,
+        "reactividad": 2,
+        "constancia": 2,
+        "inventiva": 1,
+        "pericia": 3,
+        "astucia": 2
+      },
+      "sistema": 2,
+      "eje": "rey",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": -1,
+        "rey": 2,
+        "casa": -1,
+        "riqueza": 2,
+        "gloria": 1,
+        "amor": -1,
+        "placer": 0,
+        "vida": -2,
+        "personas": [
+          {
+            "id": "p03",
+            "nombre": "Orleans",
+            "v": 2,
+            "tipo": "señor",
+            "doc": true
+          }
+        ]
       },
       "oficios": [
         {
@@ -1793,7 +1925,40 @@
         }
       ],
       "vicios": [],
-      "eje": "rey"
+      "explica": {
+        "yo": "Ha subido de criado de colegio a cardenal y todavía quiere más. Su orgullo es lo conseguido, no la cuna.",
+        "otros": "Piensa que todos conspiran, porque él lo hace. Cuando se enfurece, hiere sin medir el daño.",
+        "orden": "Solo se inclina de verdad ante el Regente. Las demás reglas las usa o las rodea según convenga.",
+        "temple": "Grita, insulta y sigue trabajando. Ni la cólera ni la mala salud lo apartan de su despacho.",
+        "oficio": "Es el mejor negociador de Francia: hizo la alianza con Londres. Encuentra una salida cuando otros solo ven un no."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "dios"
+        },
+        "otros": {
+          "favor": "riqueza",
+          "contra": "gloria"
+        },
+        "orden": {
+          "favor": "dios",
+          "contra": "propio"
+        },
+        "temple": {
+          "favor": "riqueza",
+          "contra": "propio"
+        },
+        "oficio": {
+          "favor": "riqueza",
+          "contra": "placer"
+        }
+      },
+      "doc": [
+        "ambicion",
+        "laboriosidad",
+        "reactividad"
+      ]
     }
   },
   {
@@ -7390,7 +7555,7 @@
       "intriga": 7
     },
     "hijos": "—",
-    "hitos": "—",
+    "hitos": "Derecho en Basilea (1707–1711). Encargado de negocios británico en Viena en 1715 y secretario de Stanhope desde 1717. Mediador entre Francia y Basilea en 1719; armado caballero en 1720 [confirmado].",
     "idiomas": [
       {
         "doc": true,
@@ -7421,7 +7586,7 @@
     },
     "lengua": "Alemán y francés; habla inglés",
     "llegada_corte": "Embajador en París desde 1721",
-    "lugar_familia": "Hijo",
+    "lugar_familia": "Cuarto de seis hijos",
     "madre": "Barbara Ketterlin",
     "muerte": "1758, Londres",
     "nacimiento": "1690, Basilea",
@@ -7489,6 +7654,7 @@
       "habitante_paris"
     ],
     "simbolos": [
+      "burguesia",
       "embajador",
       "parisino",
       "extranjero"
@@ -7504,7 +7670,139 @@
     ],
     "casa_id": "schaub",
     "casa_materna_id": "ketterlin",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "caracter": {
+      "perfil_fuentes": {
+        "fuentes": [
+          "Dictionnaire historique de la Suisse, «Schaub, Luke» (hls-dhs-dss.ch, 019277)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Hijo de un notario de Basilea, armado caballero en 1720"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "De secretario a embajador en unos seis años"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura por oficio"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Se le encarga mediar entre Francia y Basilea (1719)"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura por oficio"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Fama de hombre pulido e inescrutable; sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Secretario de Stanhope en la Cuádruple Alianza (1718)"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Riqueza; no tiene casa ni patrimonio que lo sostengan"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "oficios": {
+            "conf": "confirmado",
+            "nota": "Encargado de negocios en Viena (1715), mediador (1719), embajador en París"
+          }
+        }
+      },
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": -2,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 2
+      },
+      "sistema": 2,
+      "eje": "riqueza",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": -1,
+        "rey": 1,
+        "casa": 0,
+        "riqueza": 2,
+        "gloria": 1,
+        "amor": 1,
+        "placer": 1,
+        "vida": 0
+      },
+      "oficios": [
+        {
+          "especie": "negociacion",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "informacion",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "explica": {
+        "yo": "Es hijo de un notario de Basilea y ha llegado a embajador de otro rey. Vive de su carrera y la cuida.",
+        "otros": "Trata bien a todo el mundo y no enseña sus cartas. Prefiere un arreglo a una pelea.",
+        "orden": "Sirve al rey Jorge con puntualidad. Por un buen acuerdo admite caminos poco limpios.",
+        "temple": "Nada le cambia la cara. Aguanta la espera y vuelve a la negociación en el punto en que quedó.",
+        "oficio": "Aprendió el oficio al lado de lord Stanhope. Sabe redactar, mediar y averiguar lo que otros callan."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "placer",
+          "contra": "casa"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "gloria"
+        },
+        "orden": {
+          "favor": "demas",
+          "contra": "rey"
+        },
+        "temple": {
+          "favor": "gloria",
+          "contra": "rey"
+        },
+        "oficio": {
+          "favor": "demas",
+          "contra": "casa"
+        }
+      }
+    },
+    "cuna": "burguesia",
+    "cuna_conf": "confirmado",
+    "cuna_nota": "Cuarto de los seis hijos de un notario de Basilea."
   },
   {
     "aficiones": [
@@ -16385,7 +16683,7 @@
     "educacion": "Formado en París en la juventud y misiones diplomáticas en Varsovia y Copenhague",
     "vocacion": "Diplomacia imperial rusa",
     "llegada_corte": "Acreditado en París entre 1720 y 1722 (retratado por Hyacinthe Rigaud en 1722)",
-    "faccion": "Neutral",
+    "faccion": "Rusia",
     "ubicacion": "París (relevo exacto dentro de 1722 por verificar)",
     "quiere": "Lograr el reconocimiento francés del título imperial de Pedro I y una alianza franco-rusa",
     "oculta": "Desconfianza mutua con la diplomacia británica aliada de Dubois",
@@ -16413,6 +16711,7 @@
       "por_verificar"
     ],
     "simbolos": [
+      "noble-espada",
       "embajador",
       "parisino",
       "extranjero"
@@ -16428,7 +16727,140 @@
     ],
     "casa_id": "dolgorukov",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "caracter": {
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marais, Journal et mémoires, T2 (1720–1723)",
+          "Wikipedia (en), «Vasily Lukich Dolgorukov», consultada como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Príncipe de vieja casa; recibe a treinta y cinco damas (Marais, dic. 1721)"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Encadena embajadas: Varsovia, Copenhague, París"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Diplomático de oficio frente a Londres y a Dubois"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Más de una docena de años en Copenhague y luego París"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Trajo a Dinamarca a la coalición contra Suecia"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje, por su casa principesca"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "oficios": {
+            "conf": "probable",
+            "nota": "Enviado en Varsovia (1706–1707), Copenhague (1708–1720) y París"
+          }
+        }
+      },
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": -1,
+        "constancia": 2,
+        "inventiva": 1,
+        "pericia": 2
+      },
+      "sistema": 2,
+      "eje": "casa",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": -1,
+        "rey": 1,
+        "casa": 2,
+        "riqueza": 1,
+        "gloria": 1,
+        "amor": 0,
+        "placer": 1,
+        "vida": 0
+      },
+      "oficios": [
+        {
+          "especie": "negociacion",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "trato",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "explica": {
+        "yo": "Es príncipe de una casa antigua y recibe como tal. Celebra la paz con Suecia con una fiesta de tres días.",
+        "otros": "Es cortés con todos y no se confía a nadie. Sabe que Londres trabaja contra su amo.",
+        "orden": "Cumple las órdenes del zar. Para lograrlas, cede en las formas y no pregunta demasiado.",
+        "temple": "No se altera ante una negativa. Espera, vuelve a visitar y repite la petición.",
+        "oficio": "Lleva más de quince años de embajadas y se educó en París. Conoce bien a la gente con la que trata."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "placer",
+          "contra": "dios"
+        },
+        "otros": {
+          "favor": "gloria",
+          "contra": "demas"
+        },
+        "orden": {
+          "favor": "demas",
+          "contra": "rey"
+        },
+        "temple": {
+          "favor": "riqueza",
+          "contra": "gloria"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "riqueza"
+        }
+      }
+    },
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "cuna_nota": "Príncipe (kniaz) de la casa Dolgorúkov."
   },
   {
     "id": "p132",
@@ -19473,7 +19905,148 @@
         }
       }
     },
-    "prompt": "Peter I of Russia, 50-year-old emperor, 1722. Period film still, photorealistic, not an oil painting. Very tall, broad-shouldered, round weathered face, short dark moustache, dark hair worn natural and short, no wig, piercing dark eyes, a slight nervous tension in the face. Dark green Preobrazhensky-style coat with red facings, plain waistcoat, blue sash of the Order of Saint Andrew across the chest, sword at the hip. Standing in a timber-panelled room by a window over the Neva with ships, a ship model and naval charts on the table. Cold northern light. Natural, Rigaud-like restraint. --no oil painting texture, powdered wig, crown, ermine robe, clown blush, heavy makeup, modern clothing, fur hat"
+    "prompt": "Peter I of Russia, 50-year-old emperor, 1722. Period film still, photorealistic, not an oil painting. Very tall, broad-shouldered, round weathered face, short dark moustache, dark hair worn natural and short, no wig, piercing dark eyes, a slight nervous tension in the face. Dark green Preobrazhensky-style coat with red facings, plain waistcoat, blue sash of the Order of Saint Andrew across the chest, sword at the hip. Standing in a timber-panelled room by a window over the Neva with ships, a ship model and naval charts on the table. Cold northern light. Natural, Rigaud-like restraint. --no oil painting texture, powdered wig, crown, ermine robe, clown blush, heavy makeup, modern clothing, fur hat",
+    "caracter": {
+      "perfil_fuentes": {
+        "fuentes": [
+          "Massie, Peter the Great: His Life and World (1980)",
+          "Desjardins, Revue des Deux Mondes, t. 119 (1893)",
+          "Wikipedia (en), «Peter the Great», consultada como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Emperador y Padre de la Patria desde noviembre de 1721; trabajó como carpintero en un astillero holandés (1697)"
+          },
+          "apetito": {
+            "conf": "confirmado",
+            "nota": "Título imperial, Nystad, astilleros, capital nueva"
+          },
+          "confianza": {
+            "conf": "probable",
+            "nota": "Vio de niño las matanzas de la revuelta de los streltsý (1682); nuevas conjuras en 1698 y 1718"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Más de mil streltsý torturados y ejecutados en 1698; el zarévich Alejo muere preso tras el tormento (1718)"
+          },
+          "deferencia": {
+            "conf": "confirmado",
+            "nota": "Suprime el patriarcado (Santo Sínodo, 1721) y no guarda la etiqueta"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Impone el servicio al Estado y la Tabla de rangos (1722); no se aplica a los medios que usa"
+          },
+          "reactividad": {
+            "conf": "probable",
+            "nota": "Cóleras y tics faciales, descritos por muchos testigos"
+          },
+          "constancia": {
+            "conf": "confirmado",
+            "nota": "Veintiún años de guerra del Norte"
+          },
+          "inventiva": {
+            "conf": "confirmado",
+            "nota": "Construye barcos, reloj y torno; reforma el Estado"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Mando militar y naval, y gobierno"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Poder, entendido como el Estado que manda"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "oficios": {
+            "conf": "probable",
+            "nota": "Mando de tierra y mar; aprendió construcción naval en 1697"
+          },
+          "vicios": {
+            "conf": "probable",
+            "nota": "El «sínodo de los borrachos», desde hacia 1690"
+          }
+        }
+      },
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 2,
+        "confianza": -1,
+        "benevolencia": -2,
+        "deferencia": -2,
+        "escrupulo": 1,
+        "reactividad": 2,
+        "constancia": 2,
+        "inventiva": 2,
+        "pericia": 2
+      },
+      "sistema": 2,
+      "eje": "rey",
+      "objetos": {
+        "demas": 1,
+        "propio": -1,
+        "dios": 0,
+        "rey": 2,
+        "casa": 0,
+        "riqueza": -1,
+        "gloria": 1,
+        "amor": 0,
+        "placer": 1,
+        "vida": 0
+      },
+      "oficios": [
+        {
+          "especie": "mando",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "ciencias",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [
+        {
+          "especie": "vino",
+          "v": 2,
+          "conf": "probable"
+        }
+      ],
+      "explica": {
+        "yo": "Manda sobre todo y quiere que se le reconozca como emperador. En cambio le estorban el lujo y la etiqueta.",
+        "otros": "Vio matar a los suyos de niño y no se fía de nadie. A quien lo traiciona lo destruye, aunque sea su hijo.",
+        "orden": "No obedece ni a la costumbre ni a la Iglesia. Exige que todos sirvan al Estado y lo escribe en leyes.",
+        "temple": "Estalla con facilidad y mete miedo. Pero no abandona lo que empieza: la guerra con Suecia le llevó veintiún años.",
+        "oficio": "Aprende con las manos y copia lo que ve fuera. Con eso levanta barcos, talleres y un gobierno nuevo."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "vida",
+          "contra": "casa"
+        },
+        "otros": {
+          "favor": "propio",
+          "contra": "vida"
+        },
+        "orden": {
+          "favor": "riqueza",
+          "contra": "casa"
+        },
+        "temple": {
+          "favor": "gloria",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "vida",
+          "contra": "casa"
+        }
+      }
+    }
   },
   {
     "id": "p167",
@@ -19616,6 +20189,137 @@
         }
       }
     },
-    "prompt": "Jacques de Campredon, 50-year-old French diplomat, minister plenipotentiary in Saint Petersburg, winter 1722. Period film still, photorealistic, not an oil painting. Shrewd, composed face, clean shaven, attentive grey eyes, medium powdered full-bottomed wig. Dark brown wool coat lined against the cold, plain silk waistcoat, white cravat, no orders. Seated at a writing table by a frosted window, a cipher table and a sealed dispatch with the arms of France before him, candlelight mixing with snow light. Natural, Rigaud-like restraint. --no oil painting texture, clown blush, heavy makeup, armour, military uniform, ermine, modern clothing, fur hat"
+    "prompt": "Jacques de Campredon, 50-year-old French diplomat, minister plenipotentiary in Saint Petersburg, winter 1722. Period film still, photorealistic, not an oil painting. Shrewd, composed face, clean shaven, attentive grey eyes, medium powdered full-bottomed wig. Dark brown wool coat lined against the cold, plain silk waistcoat, white cravat, no orders. Seated at a writing table by a frosted window, a cipher table and a sealed dispatch with the arms of France before him, candlelight mixing with snow light. Natural, Rigaud-like restraint. --no oil painting texture, clown blush, heavy makeup, armour, military uniform, ermine, modern clothing, fur hat",
+    "caracter": {
+      "perfil_fuentes": {
+        "fuentes": [
+          "Desjardins, Revue des Deux Mondes, t. 119 (1893)",
+          "Biocrónica de Pedro I, Escuela Superior de Economía de San Petersburgo (spb.hse.ru)",
+          "Massie, Peter the Great: His Life and World (1980)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Quiere ser el autor de la alianza y de la boda"
+          },
+          "confianza": {
+            "conf": "probable",
+            "nota": "Da por sinceras las ofertas del zar en sus despachos (Desjardins)"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Escribe y pide órdenes antes de comprometerse"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Insiste en la alianza despacho tras despacho (Desjardins)"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Unos veinte años en los asuntos del Norte"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Gloria, la de firmar un gran tratado"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "oficios": {
+            "conf": "probable",
+            "nota": "Enviado en Suecia; mediador en Nystad; ministro ante el zar"
+          }
+        }
+      },
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": 1,
+        "confianza": 1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": 1,
+        "constancia": 2,
+        "inventiva": 1,
+        "pericia": 2
+      },
+      "sistema": 2,
+      "eje": "gloria",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": -1,
+        "rey": 1,
+        "casa": -1,
+        "riqueza": 1,
+        "gloria": 2,
+        "amor": -1,
+        "placer": 0,
+        "vida": 0
+      },
+      "oficios": [
+        {
+          "especie": "negociacion",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "informacion",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "explica": {
+        "yo": "Quiere que la alianza con Rusia lleve su nombre. Se siente el hombre que de verdad entiende el Norte.",
+        "otros": "Cree en la palabra del zar más de lo que cree París. Dice lo que piensa y puede sonar seco.",
+        "orden": "Pide órdenes y las cumple. Si le parecen un error, lo escribe.",
+        "temple": "Se impacienta cuando París no contesta. Vuelve a escribir y no suelta el asunto.",
+        "oficio": "Lleva veinte años en el Norte y sabe tratar con suecos y rusos. Busca siempre otra fórmula para el acuerdo."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "rey"
+        },
+        "otros": {
+          "favor": "dios",
+          "contra": "demas"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "riqueza"
+        },
+        "temple": {
+          "favor": "rey",
+          "contra": "casa"
+        },
+        "oficio": {
+          "favor": "demas",
+          "contra": "rey"
+        }
+      }
+    }
   }
 ]
