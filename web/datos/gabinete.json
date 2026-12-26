@@ -18531,8 +18531,8 @@
               {
                 "id": "tema-reg-1722-02-rusia",
                 "tema": "El zar quiere una boda francesa",
-                "detalle": "Pedro I, vencedor de Suecia y proclamado emperador, ofrece a su hija Isabel para el Rey o para un príncipe francés, y pide que Francia reconozca su título.",
-                "conf": "probable",
+                "detalle": "Pedro I, vencedor de Suecia y proclamado emperador, busca un príncipe francés para su hija Isabel y lo haría rey de Polonia. Francia tiene que elegir entre el nuevo amo del Norte y su aliada, Inglaterra.",
+                "conf": "confirmado",
                 "fecha": "Invierno de 1722",
                 "fecha_iso": "1722-02-10",
                 "decision_corta": "Dar largas al zar",
@@ -18545,10 +18545,11 @@
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: el zar Pedro ha ganado su guerra. Por la paz de Nystad, firmada con Suecia en septiembre, se queda con Livonia, Estonia e Ingria, y con ellas con el Báltico entero desde Riga hasta su nueva ciudad de San Petersburgo. En noviembre su Senado lo proclamó Emperador de toda Rusia. Ninguna corte de Europa ha reconocido todavía ese título.",
-                      "Ahora el zar se vuelve hacia nosotros. Ya en su visita de 1717 propuso una alianza y una boda. Hoy su ministro en París, el príncipe Dolgoruki, y nuestro ministro en San Petersburgo, Monsieur de Campredon, hablan de lo mismo: la princesa Isabel, hija del zar, de doce años, para el Rey. Y si el Rey no está libre, para un príncipe de la casa de Francia que el zar ayudaría a ser elegido rey de Polonia a la muerte del rey Augusto.",
-                      "El Rey no está libre: está prometido a la Infanta, que llega a París dentro de unos días. La pregunta es la otra. El duque de Chartres, hijo de Vuestra Alteza, tiene dieciocho años y está soltero. Una corona para la casa de Orleans y la amistad del nuevo amo del Norte no se ofrecen todos los días.",
-                      "Pero hay obstáculos serios. Inglaterra, nuestra aliada desde 1717, ve al zar como un enemigo en el Báltico y en Alemania, donde el rey Jorge tiene su Hannover. Viena no quiere un francés en Varsovia. Y la princesa nació antes de que el zar se casara con su madre, lo que en Europa no se olvida. Hay que decidir qué se responde al zar."
+                      "Monseñor: el zar Pedro ha ganado su guerra. Por la paz de Nystad, firmada en septiembre, Suecia le deja Livonia, Estonia e Ingria, y con ellas la costa del Báltico desde Riga hasta su nueva ciudad de San Petersburgo. En noviembre su Senado lo proclamó Emperador de toda Rusia. Prusia ya le da ese título. Holanda lo piensa. Las demás cortes callan.",
+                      "París lo sabe mejor que nadie: su embajador, el príncipe Dolgoruki, celebró esa paz en diciembre con tres días de fiesta, un gran baile para la corte y un buey asado entero para el pueblo.",
+                      "El zar nos quiere a su lado. En 1717 ya ofreció ocupar el lugar de Suecia como aliado de Francia. Ahora sus ministros han sondeado a Monsieur de Campredon, nuestro ministro en Rusia, sobre una boda: su hija menor, Isabel, de doce años, con algún príncipe francés «del que se haría después muy fácilmente un rey de Polonia». El Rey está prometido a la Infanta, que llega en tres semanas. Queda el duque de Chartres, hijo de Vuestra Alteza, de dieciocho años y soltero.",
+                      "Aquí está el conflicto. El zar y el rey Jorge están reñidos: hace más de un año que no se tratan. Jorge es rey de Inglaterra, nuestra aliada, y también elector de Hannover, vecino de las tropas rusas en Alemania. Casar a Chartres con Isabel es escoger al zar contra él. Rechazarla es empujar al zar hacia Viena.",
+                      "Además, el rey Augusto de Polonia está vivo, su corona es electiva, y la princesa nació antes de que sus padres se casaran en público. Campredon espera instrucciones desde noviembre. ¿Qué se le contesta?"
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -18563,22 +18564,24 @@
                         },
                         {
                           "nombre": "Príncipe Vasili Dolgoruki",
-                          "papel": "Ministro del zar en París"
+                          "id": "p131",
+                          "papel": "Embajador del zar en París"
                         }
                       ],
-                      "quiere": "Una boda francesa y el reconocimiento del título imperial.",
-                      "teme": "Que Francia lo trate como a un bárbaro útil.",
+                      "quiere": "Una boda francesa, una alianza y el reconocimiento de su título de emperador.",
+                      "teme": "Que Francia lo entretenga con buenas palabras mientras consulta a Londres.",
                       "conf": "probable",
                       "apoya": "b",
                       "fuerza": 3,
                       "estamento": "extranjero",
                       "carta": {
-                        "membrete": "San Petersburgo, invierno de 1722",
+                        "membrete": "Moscú, enero de 1722",
                         "destinatario": "A Su Alteza Real el duque de Orleans",
                         "parrafos": [
-                          "Monseñor: Nos hemos dado la paz al Norte y no tenemos ya enemigos que nos impidan ser amigos de Francia. Lo dijimos en París hace cinco años y lo repetimos hoy.",
-                          "Nuestra hija Isabel tiene la edad, la belleza y la salud. Si el Rey Cristianísimo está comprometido, un príncipe de su sangre sería recibido en nuestra casa como un hijo, y Nos sabríamos ayudarle a una corona vecina.",
-                          "Pedimos además que Francia nos dé el título que nuestro Senado nos ha dado. Quien nos reconozca el primero será nuestro primer amigo."
+                          "Monseñor: Suecia era vuestra amiga en el Norte porque era fuerte. Ya no lo es. En 1717 os ofrecimos ocupar su lugar, y vuestros ministros hicieron como que no entendían. Hoy la paz está firmada y la oferta sigue en pie.",
+                          "Nuestra hija Isabel tiene doce años, salud y belleza. Dadle un príncipe de vuestra sangre y Nos lo haremos rey de Polonia: nuestras tropas están al lado. Francia tendría entonces a Rusia y a Polonia a la espalda del Emperador.",
+                          "Se murmura que nació antes de nuestra boda. Es nuestra hija, la hemos reconocido, y su madre es emperatriz. Quien lo discute no busca la verdad, busca una excusa.",
+                          "No aceptamos que Inglaterra tenga voz en esto. El rey Jorge quiso quitarnos con sus barcos lo que ganamos con nuestras armas. Si Francia necesita su permiso para casar a un príncipe, que lo diga, y no hablaremos más."
                         ],
                         "firma": "Pedro, por la gracia de Dios Emperador de toda Rusia (traducción del despacho del príncipe Dolgoruki)",
                         "conf": "licencia"
@@ -18594,7 +18597,7 @@
                         {
                           "nombre": "Luis de Orleans",
                           "id": "p06",
-                          "papel": "Duque de Chartres"
+                          "papel": "Duque de Chartres; el novio propuesto"
                         }
                       ],
                       "quiere": "Aceptar la boda para Chartres y una alianza con el zar.",
@@ -18603,12 +18606,13 @@
                       "apoya": "b",
                       "fuerza": 2,
                       "carta": {
-                        "membrete": "San Petersburgo, enero de 1722",
+                        "membrete": "Moscú, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: he visto a la princesa Isabel. Es hermosa, viva, alegre, y habla francés mejor que muchas damas de París. Su padre la adora.",
-                          "El zar es hoy el príncipe más fuerte del Norte. Suecia ya no cuenta. Si no lo tenemos con nosotros, lo tendrán Viena o Londres. Una boda con el duque de Chartres y la corona de Polonia a la muerte del rey Augusto harían de él nuestro aliado durante una generación.",
-                          "Sé lo que piensa Inglaterra. Pero Inglaterra no nos dará nunca lo que el zar nos ofrece."
+                          "Monseñor: escribí a la corte el 8 y el 24 de noviembre y no tengo respuesta. Aquí la esperan todos los días, y yo no sé ya qué decir.",
+                          "Los hechos son estos. Entré en Cronstadt en octubre, y el zar en persona me enseñó sus diecinueve navíos de línea, uno por uno. No es el príncipe bárbaro que se imagina en París. Es el dueño del Báltico, y quiere ser nuestro amigo antes que el de nadie.",
+                          "La princesa Isabel es hermosa de talle, de tez, de ojos y de manos. Si algo le falta es educación, y a su edad eso se enseña. El rey Augusto está gastado por sus placeres; el trono de Polonia no tardará en quedar libre, y conviene llegar antes que Viena.",
+                          "Lo que temo es la lentitud. El zar hace las cosas deprisa y toma el silencio por una negativa."
                         ],
                         "firma": "Campredon",
                         "conf": "licencia"
@@ -18622,7 +18626,7 @@
                           "id": "p07"
                         }
                       ],
-                      "quiere": "Dar largas sin cerrar la puerta.",
+                      "quiere": "No contestar todavía, y que Londres sepa por nosotros lo que el zar ofrece.",
                       "teme": "Perder a Inglaterra por una boda en el fin del mundo.",
                       "conf": "probable",
                       "apoya": "a",
@@ -18632,11 +18636,38 @@
                         "membrete": "París, Asuntos Exteriores, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: todo lo que hemos conseguido desde 1717 descansa en la alianza con Inglaterra. El rey Jorge no perdonaría una boda que pusiera al zar en Polonia, a las puertas de su Hannover.",
-                          "No digamos que no. Digamos que la cosa merece estudio, que Polonia tiene rey, que la princesa es muy joven. El zar prepara una campaña contra Persia y puede esperar.",
-                          "Mientras tanto, mantengamos a Monsieur de Campredon en San Petersburgo para que el zar no busque amigos en Viena."
+                          "Monseñor: el zar no nos ofrece una alianza, nos ofrece su pleito con el rey Jorge. Todo lo que tenemos desde 1717, la paz, vuestra Regencia reconocida, las bodas de España, descansa en la amistad de Inglaterra. No la cambio por una corona que otro lleva puesta.",
+                          "He enseñado en Londres los despachos de Campredon. Es mejor que el rey Jorge los lea de nuestra mano que por la de un espía. Verá que no le ocultamos nada, y nosotros veremos en sus notas hasta dónde está dispuesto a ceder.",
+                          "No digamos que no. A Campredon, que espere órdenes. Al príncipe Dolgoruki, que el asunto es grave y se estudia. El zar mira ya hacia Persia; un año de paciencia no nos cuesta nada."
                         ],
                         "firma": "El cardenal Dubois",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "Londres",
+                      "miembros": [
+                        {
+                          "nombre": "Luke Schaub",
+                          "id": "p39",
+                          "papel": "Ministro del rey Jorge en París"
+                        }
+                      ],
+                      "quiere": "Que no haya boda, ni alianza, ni príncipe francés en Polonia.",
+                      "teme": "Una escuadra rusa en el Báltico con amigos en París.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 4,
+                      "estamento": "extranjero",
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Eminencia el cardenal Dubois",
+                        "parrafos": [
+                          "Monseñor: el Rey mi señor ha leído los papeles que Vuestra Eminencia tuvo la bondad de comunicarle, y se los devuelve con algunas notas de su mano.",
+                          "El zar se presenta como un amigo desairado. Recuerde Vuestra Eminencia que instaló sus tropas en Mecklemburgo, a un día de marcha de Hannover, y que acogió a los enemigos de la casa de mi señor. Con un yerno en Varsovia, mandaría desde el Elba hasta Asia.",
+                          "Inglaterra no pide a Francia que ofenda al zar. Le pide que no firme nada con él sin nosotros. Un aliado al que se avisa después ya no es un aliado."
+                        ],
+                        "firma": "Schaub",
                         "conf": "licencia"
                       }
                     }
@@ -18645,13 +18676,17 @@
                   "opciones": [
                     {
                       "id": "a",
-                      "opcion": "Dar largas",
-                      "resumen": "Ni sí ni no: estudiar, esperar, no ofender.",
+                      "opcion": "Dar largas y enseñar los despachos a Londres",
+                      "resumen": "Ni sí ni no al zar. Campredon espera, y el rey Jorge lee lo que el zar ofrece.",
                       "quien": "Dubois",
                       "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "Campredon sigue negociando en San Petersburgo sin instrucciones para cerrar.",
+                          "texto": "Los despachos de Campredon van a Londres y vuelven anotados por el propio rey Jorge.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Campredon sigue en Rusia sin instrucciones y pierde crédito ante el zar.",
                           "conf": "probable"
                         },
                         {
@@ -18659,8 +18694,8 @@
                           "conf": "probable"
                         }
                       ],
-                      "calificacion": "B",
-                      "calificacion_nota": "Protege la alianza inglesa, que es la base de toda la política de la Regencia, sin ofender al zar. Pero deja pasar la ocasión de tener al Norte de su lado.",
+                      "calificacion": "C",
+                      "calificacion_nota": "Protege la alianza inglesa, base de toda la política de la Regencia, pero solo gana tiempo. No le pide nada a Londres a cambio de la confidencia, y si el zar se entera de que sus propuestas se leen allí, la ofensa será doble.",
                       "origen": "Es la línea de Dubois: nada que pueda inquietar a Londres mientras dure la alianza.",
                       "requisitos": {
                         "texto": "ninguno.",
@@ -18673,7 +18708,12 @@
                           "efectos": [
                             {
                               "contador": "Francia–Inglaterra",
-                              "delta": 1,
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": -1,
                               "eje": "lealtad"
                             }
                           ]
@@ -18683,7 +18723,7 @@
                           "efectos": [
                             {
                               "contador": "Francia–Rusia",
-                              "delta": -1,
+                              "delta": -2,
                               "eje": "lealtad"
                             }
                           ]
@@ -18714,7 +18754,7 @@
                       ],
                       "calificacion": "D",
                       "calificacion_nota": "Cambia una alianza segura por una corona incierta: Polonia tiene rey y elige al siguiente, y la boda ofende a Londres y a Viena a la vez. Además pone al Regente bajo sospecha de casar a su hijo por interés de familia.",
-                      "origen": "La empuja Campredon desde San Petersburgo; el Regente la mira con interés por su hijo.",
+                      "origen": "La idea sale de la corte del zar, que la sondea con Campredon en noviembre. Él la apoya, y el Regente piensa en su propio hijo.",
                       "requisitos": {
                         "texto": "una corte que acepte enfrentarse a Inglaterra.",
                         "situacion": [
@@ -18837,11 +18877,11 @@
                       "id": "d",
                       "opcion": "Tratado sin boda",
                       "conf": "licencia",
-                      "resumen": "Dar al zar el título imperial a cambio de un tratado de comercio y de la mediación francesa entre Rusia y Suecia, sin boda.",
+                      "resumen": "Reconocer al zar como emperador a cambio de un tratado de comercio, sin boda ni Polonia.",
                       "quien": "El Regente",
                       "consecuencias": [
                         {
-                          "texto": "El zar obtiene lo que más le importa, el título, de la primera gran corte.",
+                          "texto": "El zar obtiene el título de la primera corona de Europa.",
                           "conf": "licencia"
                         },
                         {
@@ -18849,13 +18889,13 @@
                           "conf": "licencia"
                         },
                         {
-                          "texto": "Londres refunfuña pero no rompe: no hay boda ni Polonia.",
+                          "texto": "Viena protesta: emperador, dice, no hay más que uno.",
                           "conf": "licencia"
                         }
                       ],
-                      "calificacion": "A",
-                      "calificacion_nota": "Separa lo que cuesta poco, un título, de lo que cuesta mucho, una boda y Polonia, y gana al zar sin dar a Inglaterra motivo de ruptura.",
-                      "origen": "El zar quiere sobre todo que se le reconozca como emperador; Francia puede darle ese título sin boda ni corona de Polonia, y pedirle a cambio comercio y la mediación en el Norte, donde Campredon ya hace de intermediario con Suecia.",
+                      "calificacion": "B",
+                      "calificacion_nota": "Separa lo barato, un título, de lo caro, una boda y Polonia. Pero gasta de una vez la mejor carta que Francia tiene ante el zar, y ofende a Viena mientras se prepara el congreso de Cambrai.",
+                      "origen": "Francia y Rusia se prometieron un tratado de comercio en Ámsterdam, en 1717, y nunca se hizo. El título de emperador es lo que el zar pide a todas las cortes, y Prusia ya se lo da.",
                       "requisitos": {
                         "texto": "un ministro capaz de negociar con Londres al mismo tiempo.",
                         "situacion": [],
@@ -18884,6 +18924,11 @@
                               "contador": "Comercio",
                               "delta": 1,
                               "eje": "orden"
+                            },
+                            {
+                              "contador": "Francia–Imperio",
+                              "delta": 1,
+                              "eje": "hostilidad"
                             }
                           ]
                         },
@@ -18910,36 +18955,134 @@
                         "conf": "licencia"
                       },
                       "desean": "Al zar como amigo sin perder a Inglaterra."
+                    },
+                    {
+                      "id": "e",
+                      "opcion": "Reconciliar al zar con el rey Jorge",
+                      "conf": "licencia",
+                      "resumen": "Francia media entre los dos. Primero la paz entre ellos, luego una alianza a tres, y la boda queda como premio.",
+                      "quien": "El Regente",
+                      "consecuencias": [
+                        {
+                          "texto": "Campredon recibe por fin algo que decir.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Londres y el zar se tantean por medio de Versalles, y Francia es necesaria a los dos.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El zar se impacienta: no quería a Inglaterra en la mesa.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Ataca la causa del problema, la riña entre el zar y Jorge, en vez de escoger entre ellos. No cuesta dinero ni compromete a Chartres. Su punto débil es que los dos tienen que querer.",
+                      "origen": "Francia ya fue mediadora entre Rusia y Suecia, y Campredon conoce las dos cortes. Lo mismo puede intentarse entre Rusia e Inglaterra.",
+                      "requisitos": {
+                        "texto": "la confianza de Londres y un ministro que sepa negociar con los dos a la vez.",
+                        "situacion": [
+                          "Francia–Inglaterra lealtad ≥ 2"
+                        ],
+                        "agente": {
+                          "via": "decisor",
+                          "min": {
+                            "diplomacia": 7
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Rusia",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Francia–Imperio",
+                              "delta": 1,
+                              "eje": "hostilidad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p03",
+                        "nombre": "Felipe de Orleans",
+                        "papel": "Regente del reino",
+                        "conf": "licencia"
+                      },
+                      "desean": "Al zar y a Inglaterra a la vez, y Polonia sin guerra."
                     }
                   ],
                   "pieza": {
-                    "fuente": "Despachos de Campredon, en Sbornik Imperatorskago Russkago Istoricheskago Obshchestva, t. XL y XLIX (San Petersburgo, 1884–1885)",
-                    "resumen": "Campredon informa de las propuestas del zar y elogia a la princesa Isabel.",
-                    "sesgo": "Campredon defiende su propia negociación.",
-                    "conf": "probable",
-                    "verificar_literal": true
+                    "fuente": "Despachos de Campredon del 8 y el 24 de noviembre de 1721, citados por Arthur Desjardins, «Comment la Russie prit sa place en Europe», Revue des Deux Mondes, t. 119 (1893)",
+                    "resumen": "El zar sondea una boda de su hija menor con un príncipe francés «dont on ferait ensuite très facilement un roi de Pologne» («del que se haría después muy fácilmente un rey de Polonia»).",
+                    "sesgo": "Campredon defiende su propia negociación: si hay boda, es su éxito.",
+                    "conf": "confirmado",
+                    "verificar_literal": false
                   },
-                  "decision": "Dubois da largas al zar: ni boda ni título por ahora, y Campredon sigue en San Petersburgo.",
+                  "decision": "No se contesta al zar. Campredon queda a la espera, y sus despachos se comunican a Londres, donde el rey Jorge los anota de su mano.",
                   "consecuencias": [],
                   "fuentes": [
-                    "Robert K. Massie, Peter the Great: His Life and World (Knopf, 1980), cap. sobre la boda francesa",
-                    "Biocrónica de Pedro I, Escuela Superior de Economía de San Petersburgo (spb.hse.ru), sobre Campredon y la paz del Norte",
-                    "Sbornik Imperatorskago Russkago Istoricheskago Obshchestva, t. XL y XLIX (despachos de Campredon), sin cotejar"
+                    {
+                      "titulo": "Arthur Desjardins, «Comment la Russie prit sa place en Europe», Revue des Deux Mondes, t. 119 (1893)",
+                      "url": "https://fr.wikisource.org/wiki/Comment_la_Russie_prit_sa_place_en_Europe",
+                      "nota": "Oferta de 1717, despachos de Campredon y su comunicación a Londres."
+                    },
+                    {
+                      "titulo": "Mathieu Marais, Journal et mémoires, t. II, 21–23 de diciembre de 1721",
+                      "nota": "La fiesta del príncipe Dolgoruki."
+                    },
+                    {
+                      "titulo": "Biocrónica de Pedro el Grande, HSE de San Petersburgo, 22 de octubre de 1721 (calendario juliano)",
+                      "url": "https://spb.hse.ru/humart/history/peter/biochronic/245534419",
+                      "nota": "Audiencia de Campredon y proyecto de boda con Chartres; según Bantysh-Kamenski, lo propone él."
+                    },
+                    {
+                      "titulo": "Vestnik MGIMO-Universiteta (2021), sobre el reconocimiento del título imperial ruso",
+                      "url": "https://www.vestnik.mgimo.ru/jour/article/download/3022/2405"
+                    },
+                    "Robert K. Massie, Peter the Great: His Life and World (Knopf, 1980), última parte",
+                    "Albert Vandal, Louis XV et Élisabeth de Russie (1882), sin cotejar"
                   ],
-                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0). Quién propone primero la boda con Chartres se discute: Desjardins y los despachos dicen que el zar sondea; Bantysh-Kamenski, que la propone Campredon en la audiencia del 22-10-1721 (juliano). La respuesta de Dubois es del 14-10-1722 (Desjardins): asunto para octubre de 1722. En marzo de 1722 Campredon dice que la boda queda «para otro tiempo» (Biocrónica, Bantysh-Kamenski IV, 93). Opción e: anticipa la idea de Dubois de octubre.",
                   "lugares": [
+                    {
+                      "nombre": "Moscú",
+                      "lat": 55.755,
+                      "lon": 37.617,
+                      "papel": "El zar pasa aquí el invierno; Campredon",
+                      "principal": true
+                    },
                     {
                       "nombre": "San Petersburgo",
                       "lat": 59.939,
                       "lon": 30.316,
-                      "papel": "Corte del zar; Campredon",
-                      "principal": true
+                      "papel": "La ciudad nueva del zar, sobre el Báltico"
                     },
                     {
                       "nombre": "París",
                       "lat": 48.857,
                       "lon": 2.352,
-                      "papel": "El Regente; el príncipe Dolgoruki"
+                      "papel": "El Regente; el príncipe Dolgoruki; Schaub"
                     },
                     {
                       "nombre": "Varsovia",
@@ -18975,8 +19118,8 @@
                     },
                     "parrafos": [
                       "Durante cincuenta años nuestro aliado en el Norte fue Suecia, que mantenía ocupados al Emperador y a los príncipes alemanes. Esa Suecia ya no existe: Nystad la ha dejado sin sus provincias del Báltico, y el zar ocupa su lugar.",
-                      "Polonia es una corona electiva. El rey Augusto, elector de Sajonia, está viejo y enfermo; a su muerte la Dieta elegirá, y el que tenga dinero y tropas cerca pesará más que el que tenga derechos. El zar tiene tropas cerca.",
-                      "Todo depende de lo que valga la alianza inglesa. Mientras sea la base de nuestra política, no podemos casar a un príncipe francés con Rusia. Pero un título no es una boda: se puede dar uno sin la otra."
+                      "Polonia es una corona electiva. El rey Augusto, elector de Sajonia, tiene cincuenta y un años y mala salud; a su muerte la Dieta elegirá, y el que tenga dinero y tropas cerca pesará más que el que tenga derechos. El zar tiene tropas cerca.",
+                      "El nudo es la riña del zar con el rey Jorge. Mientras dure, cada paso hacia uno nos aleja del otro. Un título se puede dar sin boda; una boda no se puede dar sin escoger."
                     ],
                     "cifras": [
                       {
@@ -18987,6 +19130,16 @@
                       {
                         "t": "Título de Emperador",
                         "v": "2 de noviembre de 1721 (22 de octubre, calendario juliano)",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Quién le da ya el título",
+                        "v": "Prusia, desde diciembre de 1721",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Convención de Ámsterdam",
+                        "v": "15 de agosto de 1717: Francia, Rusia y Prusia",
                         "conf": "confirmado"
                       },
                       {
@@ -19006,6 +19159,155 @@
                       }
                     ],
                     "conf": "licencia"
+                  },
+                  "estimas": {
+                    "titulo": "Cómo se miran Dubois y los que tratan con el zar",
+                    "centro": {
+                      "id": "p07",
+                      "nombre": "Dubois"
+                    },
+                    "pares": [
+                      {
+                        "id": "p03",
+                        "nombre": "Orleans",
+                        "hacia": [
+                          {
+                            "t": "Noble francés",
+                            "v": 1
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Le debe toda su carrera",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Se deja tentar por la boda de su hijo",
+                            "v": -0.25
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido, visto por el Regente",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Su antiguo preceptor",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes: Inglaterra",
+                            "v": 0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p167",
+                        "nombre": "Campredon",
+                        "hacia": [
+                          {
+                            "t": "Diplomático sin nobleza",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Servicio leal",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Empuja contra sus planes",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ennoblecido",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Jefe y subordinado",
+                            "v": 0.25
+                          },
+                          {
+                            "t": "Lo deja sin respuesta",
+                            "v": -0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p39",
+                        "nombre": "Schaub",
+                        "hacia": [
+                          {
+                            "t": "Ministro extranjero",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Aliado: Inglaterra",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Planes comunes",
+                            "v": 0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ministro extranjero",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Aliado: Francia",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Le enseña los despachos",
+                            "v": 0.5
+                          }
+                        ],
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "p131",
+                        "nombre": "Dolgoruki",
+                        "hacia": [
+                          {
+                            "t": "Príncipe extranjero",
+                            "v": 1
+                          },
+                          {
+                            "t": "Quiere otra alianza",
+                            "v": -0.5
+                          }
+                        ],
+                        "desde": [
+                          {
+                            "t": "Ministro de una gran corona",
+                            "v": 0.5
+                          },
+                          {
+                            "t": "Le da largas",
+                            "v": -0.5
+                          },
+                          {
+                            "t": "Lo sabe amigo de Londres",
+                            "v": -0.25
+                          }
+                        ],
+                        "conf": "probable"
+                      }
+                    ]
                   }
                 }
               },
