@@ -7582,7 +7582,7 @@
       "aspecto": "Rostro estrecho, ojos agudos",
       "intelecto": "Agudo",
       "salud": "Buena",
-      "temperamento": "Pulido, inescrutable"
+      "temperamento": "Vivo, atrevido, cortés por interés"
     },
     "lengua": "Alemán y francés; habla inglés",
     "llegada_corte": "Embajador en París desde 1721",
@@ -7674,7 +7674,8 @@
     "caracter": {
       "perfil_fuentes": {
         "fuentes": [
-          "Dictionnaire historique de la Suisse, «Schaub, Luke» (hls-dhs-dss.ch, 019277)"
+          "Dictionnaire historique de la Suisse, «Schaub, Luke» (hls-dhs-dss.ch, 019277)",
+          "Saint-Simon, Mémoires, t. 19, cap. 19 (muy hostil)"
         ],
         "valores": {
           "amor_propio": {
@@ -7683,15 +7684,15 @@
           },
           "apetito": {
             "conf": "probable",
-            "nota": "De secretario a embajador en unos seis años"
+            "nota": "De hijo de notario a embajador; «avide d’écumer partout» (Saint-Simon)"
           },
           "confianza": {
             "conf": "dudoso",
-            "nota": "Conjetura por oficio"
+            "nota": "Fijado por el usuario"
           },
           "benevolencia": {
-            "conf": "probable",
-            "nota": "Se le encarga mediar entre Francia y Basilea (1719)"
+            "conf": "dudoso",
+            "nota": "Conjetura: punto de partida del eje Poder"
           },
           "deferencia": {
             "conf": "dudoso",
@@ -7699,31 +7700,31 @@
           },
           "escrupulo": {
             "conf": "dudoso",
-            "nota": "Conjetura por oficio"
+            "nota": "«Insigne fripon, audacieux menteur» (Saint-Simon, en boca del Regente; fuente hostil)"
           },
           "reactividad": {
-            "conf": "dudoso",
-            "nota": "Fama de hombre pulido e inescrutable; sin fuente directa"
+            "conf": "probable",
+            "nota": "Fijado por el usuario. «Fort entrant», audaz (Saint-Simon)"
           },
           "constancia": {
-            "conf": "dudoso",
-            "nota": "Conjetura de juego, sin fuente directa"
+            "conf": "probable",
+            "nota": "Fijado por el usuario. «Revint à la charge» (Saint-Simon)"
           },
           "inventiva": {
-            "conf": "dudoso",
-            "nota": "Conjetura de juego, sin fuente directa"
+            "conf": "probable",
+            "nota": "Fijado por el usuario. «Plein d’esprit, d’adresse, de souplesses» (Saint-Simon, en boca del Regente)"
           },
           "pericia": {
             "conf": "probable",
-            "nota": "Secretario de Stanhope en la Cuádruple Alianza (1718)"
+            "nota": "Fijado por el usuario. Secretario de Stanhope en la Cuádruple Alianza (1718)"
           },
           "eje": {
-            "conf": "dudoso",
-            "nota": "Objeto principal propuesto: Riqueza; no tiene casa ni patrimonio que lo sostengan"
+            "conf": "probable",
+            "nota": "Fijado por el usuario: Poder. Ejerce gran influencia sobre Dubois, según Saint-Simon"
           },
           "objetos": {
             "conf": "dudoso",
-            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+            "nota": "Poder, Amor y Placer, fijados por el usuario; los demás, propuestos para completar 8,5 puntos"
           },
           "oficios": {
             "conf": "confirmado",
@@ -7733,25 +7734,25 @@
       },
       "ejes": {
         "amor_propio": 1,
-        "apetito": 1,
-        "confianza": -1,
-        "benevolencia": 1,
+        "apetito": 2,
+        "confianza": -2,
+        "benevolencia": -1,
         "deferencia": 1,
-        "escrupulo": -1,
-        "reactividad": -2,
-        "constancia": 1,
+        "escrupulo": -2,
+        "reactividad": 1,
+        "constancia": 2,
         "inventiva": 1,
         "pericia": 2
       },
       "sistema": 2,
-      "eje": "riqueza",
+      "eje": "rey",
       "objetos": {
-        "demas": 1,
-        "propio": 0,
+        "demas": 0,
+        "propio": 1,
         "dios": -1,
         "rey": 1,
         "casa": 0,
-        "riqueza": 2,
+        "riqueza": 1,
         "gloria": 1,
         "amor": 1,
         "placer": 1,
@@ -7771,31 +7772,31 @@
       ],
       "vicios": [],
       "explica": {
-        "yo": "Es hijo de un notario de Basilea y ha llegado a embajador de otro rey. Vive de su carrera y la cuida.",
-        "otros": "Trata bien a todo el mundo y no enseña sus cartas. Prefiere un arreglo a una pelea.",
-        "orden": "Sirve al rey Jorge con puntualidad. Por un buen acuerdo admite caminos poco limpios.",
-        "temple": "Nada le cambia la cara. Aguanta la espera y vuelve a la negociación en el punto en que quedó.",
-        "oficio": "Aprendió el oficio al lado de lord Stanhope. Sabe redactar, mediar y averiguar lo que otros callan."
+        "yo": "Es hijo de un notario de Basilea y ha llegado a embajador de otro rey. Le gusta estar donde se decide, y quiere subir más.",
+        "otros": "Entra en todas las casas y sonríe a todos. No se fía de nadie y vigila a quien le sirve.",
+        "orden": "Sirve al rey Jorge con buenas formas. Para salirse con la suya miente sin que se le note.",
+        "temple": "Es rápido y atrevido. Si le dicen que no, vuelve a la carga al día siguiente.",
+        "oficio": "Aprendió el oficio al lado de lord Stanhope. Tiene ingenio, encuentra el argumento justo y se hace indispensable."
       },
       "compensa": {
         "yo": {
-          "favor": "placer",
-          "contra": "casa"
+          "favor": "amor",
+          "contra": "propio"
         },
         "otros": {
-          "favor": "rey",
-          "contra": "gloria"
+          "favor": "gloria",
+          "contra": "amor"
         },
         "orden": {
-          "favor": "demas",
-          "contra": "rey"
+          "favor": "placer",
+          "contra": "demas"
         },
         "temple": {
-          "favor": "gloria",
-          "contra": "rey"
+          "favor": "amor",
+          "contra": "riqueza"
         },
         "oficio": {
-          "favor": "demas",
+          "favor": "amor",
           "contra": "casa"
         }
       }
@@ -16732,7 +16733,9 @@
       "perfil_fuentes": {
         "fuentes": [
           "Marais, Journal et mémoires, T2 (1720–1723)",
-          "Wikipedia (en), «Vasily Lukich Dolgorukov», consultada como punto de partida"
+          "Wikipedia (en), «Vasily Lukich Dolgorukov», consultada como punto de partida",
+          "Duque de Liria, embajador español en Rusia (1728–1731), citado en el Russki biografícheski slovar, t. 6",
+          "Encyclopædia Britannica (1911), citada en Wikipedia"
         ],
         "valores": {
           "amor_propio": {
@@ -16741,7 +16744,7 @@
           },
           "apetito": {
             "conf": "dudoso",
-            "nota": "Encadena embajadas: Varsovia, Copenhague, París"
+            "nota": "Fijado por el usuario"
           },
           "confianza": {
             "conf": "dudoso",
@@ -16753,11 +16756,11 @@
           },
           "deferencia": {
             "conf": "dudoso",
-            "nota": "Conjetura de juego, sin fuente directa"
+            "nota": "Fijado por el usuario"
           },
           "escrupulo": {
-            "conf": "dudoso",
-            "nota": "Conjetura de juego, sin fuente directa"
+            "conf": "probable",
+            "nota": "Fijado por el usuario. Liria lo juzga peor: sobornos, «ni honor ni conciencia»"
           },
           "reactividad": {
             "conf": "dudoso",
@@ -16773,15 +16776,15 @@
           },
           "pericia": {
             "conf": "probable",
-            "nota": "Trajo a Dinamarca a la coalición contra Suecia"
+            "nota": "Fijado por el usuario. Trajo a Dinamarca a la coalición contra Suecia"
           },
           "eje": {
-            "conf": "dudoso",
-            "nota": "Objeto principal propuesto: Linaje, por su casa principesca"
+            "conf": "probable",
+            "nota": "Fijado por el usuario: Riqueza. Liria insiste en su codicia"
           },
           "objetos": {
             "conf": "dudoso",
-            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+            "nota": "Fijados por el usuario, salvo Poder (++) y Vida (−), propuestos para completar 7 puntos"
           },
           "oficios": {
             "conf": "probable",
@@ -16802,18 +16805,18 @@
         "pericia": 2
       },
       "sistema": 2,
-      "eje": "casa",
+      "eje": "riqueza",
       "objetos": {
         "demas": 1,
         "propio": 0,
         "dios": -1,
-        "rey": 1,
-        "casa": 2,
+        "rey": 2,
+        "casa": 0,
         "riqueza": 1,
-        "gloria": 1,
-        "amor": 0,
+        "gloria": 0,
+        "amor": -1,
         "placer": 1,
-        "vida": 0
+        "vida": -1
       },
       "oficios": [
         {
@@ -16829,32 +16832,32 @@
       ],
       "vicios": [],
       "explica": {
-        "yo": "Es príncipe de una casa antigua y recibe como tal. Celebra la paz con Suecia con una fiesta de tres días.",
-        "otros": "Es cortés con todos y no se confía a nadie. Sabe que Londres trabaja contra su amo.",
-        "orden": "Cumple las órdenes del zar. Para lograrlas, cede en las formas y no pregunta demasiado.",
+        "yo": "Le gusta el dinero y vive como un gran señor. El apellido le abre puertas, pero no es lo que persigue.",
+        "otros": "Su conversación es agradable y habla muchas lenguas. Por dentro calcula y no se fía.",
+        "orden": "Respeta al zar y cumple sus órdenes. Si hay un regalo de por medio, no hace preguntas.",
         "temple": "No se altera ante una negativa. Espera, vuelve a visitar y repite la petición.",
         "oficio": "Lleva más de quince años de embajadas y se educó en París. Conoce bien a la gente con la que trata."
       },
       "compensa": {
         "yo": {
           "favor": "placer",
-          "contra": "dios"
+          "contra": "casa"
         },
         "otros": {
-          "favor": "gloria",
-          "contra": "demas"
+          "favor": "rey",
+          "contra": "gloria"
         },
         "orden": {
-          "favor": "demas",
-          "contra": "rey"
+          "favor": "rey",
+          "contra": "demas"
         },
         "temple": {
-          "favor": "riqueza",
-          "contra": "gloria"
+          "favor": "rey",
+          "contra": "dios"
         },
         "oficio": {
           "favor": "rey",
-          "contra": "riqueza"
+          "contra": "demas"
         }
       }
     },
