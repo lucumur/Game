@@ -228,38 +228,37 @@ function carRejillaEl(r,c){
       el("small",{class:"car-tit"},r.nombre),
       el("strong",{class:"car-nom"+(nombre?"":" vacio")},nombre||"sin dato"),
       el("ul",{class:"car-grados"},gr(ex,c.ejes?.[r.x]),gr(ey,c.ejes?.[r.y])),
-      c.explica?.[r.id]?el("p",{class:"car-exp"},c.explica[r.id]):null));
+      c.explica?.[r.id]?el("p",{class:"car-exp"},c.explica[r.id]):null,
+      carRasgosEl(c,r.id)));
 }
 const CAR_RASGO={cu:["🟢","Cualidad"],am:["🟡","Ambigua"],de:["🔴","Defecto"]};
+const CAR_SIG={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"};
 const CAR_ROL={axial:"Axial",favor:"A favor",contra:"Contrapeso"};
 function carObjNombre(o,v2){return (v2&&o.nombre_v2)||o.nombre}
-/* Sistema 2: las diez pasiones y los rasgos que dan */
+/* Tres rasgos por rejilla, junto a su cuadrícula. El rasgo es quién es (nombre de su casilla): el axial
+   (su eje), el más favorable y el contrapeso (ambiguo o negativo). Su efecto va debajo. */
+function carRasgosEl(k,rejilla){
+  const rs=(k.rasgos_v2||[]).filter(r=>r.rejilla===rejilla); if(!rs.length)return null;
+  const u=el("ul",{class:"car-rasgos"});
+  rs.forEach(r=>{
+    const m=CAR_RASGO[r.c]||["",""], o=(CARACTER.objetos||[]).find(x=>x.id===r.objeto), v=k.objetos?.[r.objeto];
+    u.append(el("li",{class:r.rol==="axial"?"axial":null},
+      el("span",{class:"car-emo","aria-hidden":"true"},o?.emojis?.[v]||"·"),
+      el("span",{},
+        el("b",{},r.n),
+        el("small",{class:"car-rol"},(CAR_ROL[r.rol]||"")+(o?" · "+carObjNombre(o,true)+" "+(CAR_SIG[v]||""):"")),
+        el("small",{class:"car-efecto"},el("span",{role:"img","aria-label":m[1],title:m[1]},m[0])," "+r.efecto+": "+r.d.charAt(0).toLowerCase()+r.d.slice(1)+"."))));
+  });
+  return u;
+}
+/* Sistema 2: las diez pasiones */
 function carPasionesEl(k,body){
-  const SIG={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"};
   const obj=(CARACTER.objetos||[]), ul=el("ul",{class:"car-pasiones"});
   obj.map(o=>[o,k.objetos?.[o.id]]).filter(x=>x[1]!=null).sort((a,b)=>(b[0].id===k.eje)-(a[0].id===k.eje)||b[1]-a[1]).forEach(([o,v])=>{
-    const sig=SIG[v];
+    const sig=CAR_SIG[v];
     ul.append(el("li",{class:o.id===k.eje?"eje":null,title:o.desc||""},el("span",{class:"car-emo","aria-hidden":"true"},o.emojis?.[v]||"·"),el("b",{},carObjNombre(o,true)),el("span",{},sig+" "+((CARACTER.interes_v2||{})[v]||""))));
   });
   body.append(el("span",{class:"label"},"Pasiones"),ul);
-  /* Quince rasgos propios: el rasgo es quién es (nombre de su casilla); en cada rejilla, el axial (su eje),
-     uno que le favorece y uno de contrapeso. Su efecto va debajo. */
-  const rs=k.rasgos_v2||[]; if(!rs.length)return;
-  body.append(el("span",{class:"label"},"Rasgos ("+rs.length+")"),el("p",{class:"note car-ley"},"Efecto de cada rasgo: 🟢 cualidad · 🟡 ambiguo · 🔴 defecto"));
-  (CARACTER.rejillas||[]).forEach(g=>{
-    const xs=rs.filter(r=>r.rejilla===g.id); if(!xs.length)return;
-    const u=el("ul",{class:"car-rasgos"});
-    xs.forEach(r=>{
-      const m=CAR_RASGO[r.c]||["",""], o=obj.find(x=>x.id===r.objeto), v=k.objetos?.[r.objeto];
-      u.append(el("li",{class:r.rol==="axial"?"axial":null},
-        el("span",{class:"car-emo","aria-hidden":"true"},o?.emojis?.[v]||"·"),
-        el("span",{},
-          el("b",{},r.n),
-          el("small",{class:"car-rol"},(CAR_ROL[r.rol]||"")+(o?" · "+carObjNombre(o,true)+" "+(SIG[v]||""):"")),
-          el("small",{class:"car-efecto"},el("span",{role:"img","aria-label":m[1],title:m[1]},m[0])," "+r.efecto+": "+r.d.charAt(0).toLowerCase()+r.d.slice(1)+"."))));
-    });
-    body.append(el("h4",{class:"car-rg-tit"},g.nombre),u);
-  });
 }
 function caracterEl(c,body){
   const k0=c.caracter; if(!k0||!CARACTER)return false;
@@ -269,6 +268,7 @@ function caracterEl(c,body){
   const eje=k0.eje&&(CARACTER.objetos||[]).find(o=>o.id===k0.eje);
   if(eje)body.append(el("p",{class:"car-eje"},el("span",{class:"car-emo","aria-hidden":"true"},eje.emojis?.[v2?k0.objetos?.[eje.id]??1:2]||""),el("span",{},"Eje principal: ",el("b",{},carObjNombre(eje,true)))));
   body.append(el("div",{class:"car-rejillas"},...CARACTER.rejillas.map(r=>carRejillaEl(r,k))));
+  if(k.rasgos_v2?.length)body.append(el("p",{class:"note car-ley"},"Efecto de cada rasgo: 🟢 cualidad · 🟡 ambiguo · 🔴 defecto"));
   if(v2)carPasionesEl(k,body);
   const ds=v2?[]:carDerivados(k);
   if(ds.length){
