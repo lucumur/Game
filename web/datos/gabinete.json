@@ -19318,7 +19318,7 @@
                     ]
                   },
                   "alianzas": {
-                    "titulo": "Europa en febrero de 1722: quién ha firmado con quién",
+                    "titulo": "Europa en febrero de 1722",
                     "paises": [
                       {
                         "id": "francia",
@@ -19326,7 +19326,8 @@
                       },
                       {
                         "id": "gran-bretana",
-                        "nombre": "Gran Bretaña y Hannover"
+                        "nombre": "Gran Bretaña y Hannover",
+                        "corto": "G. Bretaña"
                       },
                       {
                         "id": "holanda",
@@ -19338,7 +19339,8 @@
                       },
                       {
                         "id": "imperio",
-                        "nombre": "El Emperador"
+                        "nombre": "El Emperador",
+                        "corto": "Imperio"
                       },
                       {
                         "id": "saboya",
@@ -19358,7 +19360,8 @@
                       },
                       {
                         "id": "polonia",
-                        "nombre": "Polonia y Sajonia"
+                        "nombre": "Polonia y Sajonia",
+                        "corto": "Polonia"
                       }
                     ],
                     "firmados": [
