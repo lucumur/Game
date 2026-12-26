@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 680" width="460" height="680" role="img" aria-label="Armoiries SCHAUB (Bâle) - B. Meyer-Knaus 1880">
+  <defs>
+    
+    <radialGradient id="argentField" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </radialGradient>
+
+    
+    <linearGradient id="azureGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563A8" />
+      <stop offset="55%" stop-color="#194B82" />
+      <stop offset="100%" stop-color="#0F3057" />
+    </linearGradient>
+
+    
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C99214" />
+      <stop offset="35%" stop-color="#F8D860" />
+      <stop offset="65%" stop-color="#E5B22A" />
+      <stop offset="100%" stop-color="#A87610" />
+    </linearGradient>
+
+    
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="50%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+
+    
+    <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6CBB0" />
+      <stop offset="100%" stop-color="#DDA27C" />
+    </linearGradient>
+
+    
+    <polygon id="star5" points="0,-16 4.1,-5.3 15.2,-4.9 6.5,2.2 9.4,12.9 0,6.6 -9.4,12.9 -6.5,2.2 -15.2,-4.9 -4.1,-5.3" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.2" stroke-linejoin="round" />
+
+    
+    <g id="epiBare" stroke="#5A3E0A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 0,46 L 0,-2" fill="none" stroke="#B88214" stroke-width="3.2" />
+      <path d="M 0,46 L 0,-2" fill="none" stroke="#5A3E0A" stroke-width="0.9" />
+      <path d="M 0,-4 C -7,-10 -8,-20 -2,-26 C -1,-18 0,-10 0,-4 Z" fill="url(#goldGrad)" />
+      <path d="M 0,-4 C 7,-10 8,-20 2,-26 C 1,-18 0,-10 0,-4 Z" fill="url(#goldGrad)" />
+      <path d="M 0,-16 C -7,-22 -8,-32 -2,-38 C -1,-30 0,-22 0,-16 Z" fill="url(#goldGrad)" />
+      <path d="M 0,-16 C 7,-22 8,-32 2,-38 C 1,-30 0,-22 0,-16 Z" fill="url(#goldGrad)" />
+      <path d="M 0,-28 C -6,-34 -7,-44 -2,-49 C -1,-42 0,-34 0,-28 Z" fill="url(#goldGrad)" />
+      <path d="M 0,-28 C 6,-34 7,-44 2,-49 C 1,-42 0,-34 0,-28 Z" fill="url(#goldGrad)" />
+      <path d="M 0,-38 C -4,-44 -3,-54 0,-59 C 3,-54 4,-44 0,-38 Z" fill="url(#goldGrad)" />
+    </g>
+
+    
+    <g id="epiLeafy">
+      <path d="M 0,34 C -16,28 -28,14 -30,-4 C -22,6 -12,16 0,24 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.3" stroke-linejoin="round" />
+      <path d="M 0,34 C 16,28 28,14 30,-4 C 22,6 12,16 0,24 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.3" stroke-linejoin="round" />
+      <use href="#epiBare" />
+    </g>
+
+    
+    <g id="epiLeafyBent" stroke="#5A3E0A" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M -22,48 C -26,24 -16,4 4,-4 C -4,10 -12,26 -14,42 Z" fill="url(#goldGrad)" />
+      <path d="M -18,46 C -2,40 16,28 28,12 C 14,22 -4,30 -16,38 Z" fill="url(#goldGrad)" />
+      <path d="M -26,56 C -16,24 2,2 30,-16" fill="none" stroke="#B88214" stroke-width="3.6" />
+      <path d="M -26,56 C -16,24 2,2 30,-16" fill="none" stroke="#5A3E0A" stroke-width="1" />
+      <path d="M -2,10 C -4,0 2,-10 10,-12 C 6,-2 2,4 -2,10 Z" fill="url(#goldGrad)" />
+      <path d="M 0,12 C 10,12 18,4 18,-4 C 10,2 4,8 0,12 Z" fill="url(#goldGrad)" />
+      <path d="M 8,0 C 8,-10 14,-18 22,-20 C 18,-10 14,-4 8,0 Z" fill="url(#goldGrad)" />
+      <path d="M 10,2 C 20,2 28,-6 28,-14 C 20,-8 14,-2 10,2 Z" fill="url(#goldGrad)" />
+      <path d="M 19,-10 C 21,-19 27,-26 34,-27 C 29,-19 24,-14 19,-10 Z" fill="url(#goldGrad)" />
+      <path d="M 21,-8 C 30,-8 38,-14 40,-21 C 32,-16 26,-11 21,-8 Z" fill="url(#goldGrad)" />
+      <path d="M 28,-15 C 34,-22 42,-26 48,-27 C 44,-20 36,-16 28,-15 Z" fill="url(#goldGrad)" />
+    </g>
+
+    
+    <g id="gerbe" stroke="#5A3E0A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 0,2 C -6,-14 -16,-30 -28,-40 C -22,-28 -12,-16 -6,2 Z" fill="url(#goldGrad)" />
+      <path d="M 0,2 C 6,-14 16,-30 28,-40 C 22,-28 12,-16 6,2 Z" fill="url(#goldGrad)" />
+      <path d="M 0,2 C -3,-18 -8,-34 -15,-48 C -11,-32 -6,-16 -2,2 Z" fill="url(#goldGrad)" />
+      <path d="M 0,2 C 3,-18 8,-34 15,-48 C 11,-32 6,-16 2,2 Z" fill="url(#goldGrad)" />
+      <path d="M -3,2 L -3,-44 C -2,-52 0,-56 0,-56 C 0,-56 2,-52 3,-44 L 3,2 Z" fill="url(#goldGrad)" />
+      <path d="M -10,8 L -22,42 C -14,45 -6,46 0,46 C 6,46 14,45 22,42 L 10,8 Z" fill="url(#goldGrad)" />
+      <path d="M -6,10 L -13,43 M 0,10 L 0,46 M 6,10 L 13,43" fill="none" stroke="#7A560F" stroke-width="1.1" />
+      <path d="M -12,0 C -5,-2 5,-2 12,0 L 13,9 C 5,11 -5,11 -13,9 Z" fill="url(#goldGrad)" />
+    </g>
+
+    
+    <clipPath id="shieldClip">
+      <path d="M 80,264 H 380 V 470 C 380,560 302,612 230,642 C 158,612 80,560 80,470 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <g stroke="#0F3057" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M 192,196 C 126,188 68,214 42,266 C 28,292 34,318 54,328 C 44,342 40,364 54,382 C 42,402 52,434 78,448 L 84,416 C 68,406 66,388 78,374 C 62,358 64,336 80,322 C 66,308 64,284 86,264 C 110,242 150,232 192,238 Z" fill="url(#azureGrad)" />
+    <path d="M 186,210 C 134,208 88,230 68,268 C 58,286 62,304 78,312 C 64,328 62,346 78,360 L 86,344 C 74,334 76,320 88,310 C 74,300 74,282 88,264 C 108,238 144,224 186,228 Z" fill="url(#argentField)" />
+
+    <path d="M 268,196 C 334,188 392,214 418,266 C 432,292 426,318 406,328 C 416,342 420,364 406,382 C 418,402 408,434 382,448 L 376,416 C 392,406 394,388 382,374 C 398,358 396,336 380,322 C 394,308 396,284 374,264 C 350,242 310,232 268,238 Z" fill="url(#azureGrad)" />
+    <path d="M 274,210 C 326,208 372,230 392,268 C 402,286 398,304 382,312 C 396,328 398,346 382,360 L 374,344 C 386,334 384,320 372,310 C 386,300 386,282 372,264 C 352,238 316,224 274,228 Z" fill="url(#argentField)" />
+  </g>
+
+  
+  <g id="crest">
+    
+    <g transform="translate(142, 86)">
+      <use href="#epiBare" transform="rotate(-24) scale(0.92)" />
+      <use href="#epiBare" transform="rotate(0) scale(0.98)" />
+      <use href="#epiBare" transform="rotate(22) scale(0.9)" />
+    </g>
+
+    
+    <path d="M 198,130 L 154,122 L 144,94" fill="none" stroke="#0F3057" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 198,130 L 154,122 L 144,94" fill="none" stroke="url(#azureGrad)" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="143" cy="90" r="6.5" fill="url(#skin)" stroke="#7A4F30" stroke-width="1.3" />
+
+    
+    <use href="#gerbe" transform="translate(274, 134) rotate(22) scale(0.88)" />
+
+    
+    <path d="M 208,74 C 204,50 256,50 252,74 C 256,96 258,116 248,120 L 212,120 C 202,116 204,96 208,74 Z" fill="#5C3D28" stroke="#2E1E13" stroke-width="1.5" />
+
+    
+    <path d="M 198,168 L 194,126 C 194,116 206,112 216,110 Q 230,124 244,110 C 254,112 266,116 266,126 L 262,168 Z" fill="url(#azureGrad)" stroke="#0F3057" stroke-width="2.4" stroke-linejoin="round" />
+
+    
+    <path d="M 196,148 Q 230,154 264,148 L 263,157 Q 230,163 197,157 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.4" stroke-linejoin="round" />
+
+    
+    <path d="M 220,90 L 240,90 L 243,110 Q 230,124 217,110 Z" fill="url(#skin)" stroke="#7A4F30" stroke-width="1.2" stroke-linejoin="round" />
+
+    
+    <path d="M 213,110 Q 230,126 247,110" fill="none" stroke="url(#goldGrad)" stroke-width="5.2" stroke-linecap="round" />
+    <path d="M 213,110 Q 230,126 247,110" fill="none" stroke="#5A3E0A" stroke-width="0.9" stroke-linecap="round" />
+
+    
+    <path d="M 262,124 C 282,132 288,144 274,154" fill="none" stroke="#0F3057" stroke-width="15" stroke-linecap="round" />
+    <path d="M 262,124 C 282,132 288,144 274,154" fill="none" stroke="url(#azureGrad)" stroke-width="10.5" stroke-linecap="round" />
+    <circle cx="271" cy="154" r="6" fill="url(#skin)" stroke="#7A4F30" stroke-width="1.3" />
+
+    
+    <ellipse cx="230" cy="74" rx="15.5" ry="18.5" fill="url(#skin)" stroke="#7A4F30" stroke-width="1.5" />
+    
+    <path d="M 214,70 C 216,56 228,54 230,60 C 232,54 244,56 246,70 C 242,62 234,60 230,63 C 226,60 218,62 214,70 Z" fill="#5C3D28" />
+
+    
+    <g stroke="#5A3E0A" stroke-width="1" stroke-linejoin="round">
+      <path d="M 211,64 Q 230,52 249,64" fill="none" stroke="#B88214" stroke-width="2.6" />
+      <ellipse cx="215" cy="60" rx="3" ry="5.5" transform="rotate(-48 215 60)" fill="url(#goldGrad)" />
+      <ellipse cx="221" cy="57" rx="3" ry="5.8" transform="rotate(-28 221 57)" fill="url(#goldGrad)" />
+      <ellipse cx="227" cy="55.5" rx="3" ry="6" transform="rotate(-10 227 55.5)" fill="url(#goldGrad)" />
+      <ellipse cx="233" cy="55.5" rx="3" ry="6" transform="rotate(10 233 55.5)" fill="url(#goldGrad)" />
+      <ellipse cx="239" cy="57" rx="3" ry="5.8" transform="rotate(28 239 57)" fill="url(#goldGrad)" />
+      <ellipse cx="245" cy="60" rx="3" ry="5.5" transform="rotate(48 245 60)" fill="url(#goldGrad)" />
+      <path d="M 213,58 L 207,52 M 216,56 L 212,49 M 247,58 L 253,52 M 244,56 L 248,49" stroke="#C99214" stroke-width="1.3" stroke-linecap="round" />
+    </g>
+
+    
+    <circle cx="224.5" cy="74" r="1.5" fill="#2E1E13" />
+    <circle cx="235.5" cy="74" r="1.5" fill="#2E1E13" />
+    <path d="M 226,83.5 Q 230,86.5 234,83.5" fill="none" stroke="#9B5B4A" stroke-width="1.4" stroke-linecap="round" />
+  </g>
+
+  
+  <g stroke="#0F3057" stroke-width="1.8">
+    <path d="M 184,168 Q 194,158 204,168 Q 194,178 184,168 Z" fill="url(#argentField)" />
+    <path d="M 200,168 Q 210,158 220,168 Q 210,178 200,168 Z" fill="url(#azureGrad)" />
+    <path d="M 216,168 Q 226,158 236,168 Q 226,178 216,168 Z" fill="url(#argentField)" />
+    <path d="M 232,168 Q 242,158 252,168 Q 242,178 232,168 Z" fill="url(#azureGrad)" />
+    <path d="M 248,168 Q 258,158 268,168 Q 258,178 248,168 Z" fill="url(#argentField)" />
+    <path d="M 264,168 Q 272,159 278,168 Q 272,177 264,168 Z" fill="url(#azureGrad)" />
+  </g>
+
+  
+  <g id="helmet" stroke="#1E293B" stroke-width="2" stroke-linejoin="round">
+    
+    <path d="M 176,256 C 194,244 266,244 284,256 L 280,264 C 260,256 200,256 180,264 Z" fill="#991B1B" stroke="#450A0A" stroke-width="1.6" />
+    <path d="M 180,252 C 198,266 262,266 280,252 L 266,230 H 194 Z" fill="url(#steel)" />
+    
+    <path d="M 177,253 C 196,267 264,267 283,253" fill="none" stroke="url(#goldGrad)" stroke-width="3.2" stroke-linecap="round" />
+    
+    <circle cx="230" cy="246" r="8.5" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.4" />
+
+    
+    <path d="M 184,222 C 184,180 202,166 230,166 C 258,166 276,180 276,222 C 266,236 194,236 184,222 Z" fill="url(#steel)" />
+    
+    <g fill="none" stroke="#475569" stroke-width="1.5" stroke-linecap="round">
+      <path d="M 218,176 C 208,180 198,186 194,196" />
+      <path d="M 222,181 C 212,184 203,190 199,198" />
+      <path d="M 242,176 C 252,180 262,186 266,196" />
+      <path d="M 238,181 C 248,184 257,190 261,198" />
+    </g>
+
+    
+    <path d="M 230,173
+             L 234.5,180 C 239,179 242,182 238,186 L 236,187 L 236,195
+             L 258,195 L 263,200 L 270,204 L 263,208 L 258,213
+             L 236,213 L 236,221 L 238,222 C 243,226 239,230 234.5,228 L 230,235
+             L 225.5,228 C 221,230 217,226 222,222 L 224,221 L 224,213
+             L 202,213 L 197,208 L 190,204 L 197,200 L 202,195
+             L 224,195 L 224,187 L 222,186 C 218,182 221,179 225.5,180 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.5" stroke-linejoin="round" />
+
+    
+    <path d="M 224,190 C 217,187 215,182 220,180 C 223,182 224,186 225,189 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.1" />
+    <path d="M 236,190 C 243,187 245,182 240,180 C 237,182 236,186 235,189 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.1" />
+    
+    <path d="M 224,219 C 217,221 215,227 220,229 C 223,227 224,223 225,220 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.1" />
+    <path d="M 236,219 C 243,221 245,227 240,229 C 237,227 236,223 235,220 Z" fill="url(#goldGrad)" stroke="#5A3E0A" stroke-width="1.1" />
+
+    
+    <rect x="206" y="199.5" width="48" height="9" rx="1.2" fill="#450A0A" stroke="#2D0707" stroke-width="1.2" />
+    
+    <g stroke="#B45309" stroke-width="1.1">
+      <line x1="212" y1="200" x2="212" y2="208" />
+      <line x1="218" y1="200" x2="218" y2="208" />
+      <line x1="224" y1="200" x2="224" y2="208" />
+      <line x1="230" y1="200" x2="230" y2="208" />
+      <line x1="236" y1="200" x2="236" y2="208" />
+      <line x1="242" y1="200" x2="242" y2="208" />
+      <line x1="248" y1="200" x2="248" y2="208" />
+    </g>
+  </g>
+
+  
+  <path d="M 80,264 H 380 V 470 C 380,560 302,612 230,642 C 158,612 80,560 80,470 Z" fill="url(#argentField)" stroke="#1E293B" stroke-width="5.5" stroke-linejoin="round" />
+
+  <g clip-path="url(#shieldClip)">
+    
+    <path d="M 55,462 Q 148,384 230,264 Q 312,384 405,462 L 405,568 Q 312,486 230,378 Q 148,486 55,568 Z" fill="url(#azureGrad)" stroke="#0F3057" stroke-width="2.5" stroke-linejoin="round" />
+
+    
+    <use href="#star5" transform="translate(230, 326) scale(1.42)" />
+    <use href="#star5" transform="translate(132, 456) scale(1.45)" />
+    <use href="#star5" transform="translate(328, 456) scale(1.45)" />
+
+    
+    <use href="#epiLeafyBent" transform="translate(134, 330) scale(1.22)" />
+    <use href="#epiLeafyBent" transform="translate(326, 330) scale(-1.22, 1.22)" />
+
+    
+    <use href="#epiLeafy" transform="translate(230, 548) scale(1.28)" />
+  </g>
+
+  
+  <path d="M 80,264 H 380 V 470 C 380,560 302,612 230,642 C 158,612 80,560 80,470 Z" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" />
+</svg>
