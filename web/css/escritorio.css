@@ -1526,6 +1526,20 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-mapa-mar{fill:#b9c9c4}
 .gab-mapa-tierra path{fill:#efe3c4;stroke:#8a6d3b;stroke-width:.8;stroke-linejoin:round}
 .gab-mapa-tierra path.gab-mapa-lago{fill:#b9c9c4}
+.gab-mapa-tierra path.gab-mapa-estado{stroke:#5a4322;stroke-width:1}
+.gab-mapa-estado.e-francia{fill:#8fa9d6}
+.gab-mapa-estado.e-gran-bretana,.gab-mapa-estado.e-hannover{fill:#d99a90}
+.gab-mapa-estado.e-holanda{fill:#e8b072}
+.gab-mapa-estado.e-espana{fill:#e9e286}
+.gab-mapa-estado.e-imperio{fill:#cfa63c}
+.gab-mapa-estado.e-saboya{fill:#c77d9b}
+.gab-mapa-estado.e-rusia{fill:#a9c48f}
+.gab-mapa-estado.e-prusia{fill:#8d93a3}
+.gab-mapa-estado.e-suecia{fill:#8cc3cf}
+.gab-mapa-estado.e-polonia{fill:#c9a0c9}
+.gab-mapa-rot{font:italic 400 11px Georgia,serif;fill:#4a3a20;paint-order:stroke;stroke:#fff8e7;stroke-width:2px;stroke-linejoin:round;pointer-events:none}
+.gab-mapa-rot.resalta{font:700 14px Georgia,serif;letter-spacing:1px;fill:#2a1d0c}
+@media (max-width:480px){.gab-mapa-rot{display:none}.gab-mapa-rot.resalta{display:inline;font-size:19px;letter-spacing:0}}
 .gab-mapa-pt circle{fill:#8b1e1e;stroke:#fff8e7;stroke-width:1.5}
 .gab-mapa-pt.principal circle{fill:#b8860b;stroke:#3b2a0a}
 .gab-mapa-pt text{font:600 13px Georgia,serif;fill:#2a1d0c;paint-order:stroke;stroke:#fff8e7;stroke-width:3px;stroke-linejoin:round}

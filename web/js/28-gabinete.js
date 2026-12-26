@@ -501,7 +501,7 @@ function gabExpContemporaneoNodes(item,opts={}){
     ));
   }
   if(!opts.compacto){const mir=gabMiradasEl(x);if(mir)out.push(blk(mir.tit,mir.el));}
-  if(!opts.compacto&&Array.isArray(x.lugares)&&x.lugares.length)out.push(blk("Dónde ocurre",gabMapaLugaresEl(x.lugares)));
+  if(!opts.compacto&&Array.isArray(x.lugares)&&x.lugares.length)out.push(blk("Dónde ocurre",gabMapaLugaresEl(x.lugares,x.mapa)));
   if(!opts.compacto&&x.informe){const inf=gabInformeEl(x.informe);if(inf)out.push(blk("El consejero que más sabe",inf));}
   if(!opts.compacto&&Array.isArray(x.bandos)&&x.bandos.length){
     out.push(blk("Los partidos",el("div",{class:"gab-exp-bandos"},...x.bandos.map(b=>el("div",{class:"gab-exp-bando"},
@@ -976,15 +976,22 @@ function gabTapisCartaSecs(cartaR,opts={}){
   if(mir)out.push(el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},mir.tit),mir.el));
   const lug=cartaR.item.expediente?.lugares;
   if(opts.conMapa&&Array.isArray(lug)&&lug.length)out.push(el("div",{class:"gab-tapis-sec gab-tapis-mapa"},
-    el("span",{class:"gab-tapis-imp-lbl"},"Dónde ocurre"),gabMapaLugaresEl(lug)));
+    el("span",{class:"gab-tapis-imp-lbl"},"Dónde ocurre"),gabMapaLugaresEl(lug,cartaR.item.expediente.mapa)));
   const inf=opts.conMapa?gabInformeEl(cartaR.item.expediente?.informe):null;
   if(inf)out.push(el("div",{class:"gab-tapis-sec gab-tapis-informe"},el("span",{class:"gab-tapis-imp-lbl"},"El consejero que más sabe"),inf));
   return out;
 }
 /* ---------- Mapa de lugares de un expediente ----------
    Costas de Natural Earth 1:50 m (datos/mapas/costas-atlantico.json, del golfo de México a Viena).
-   Proyección equirrectangular con el coseno de la latitud media; el encuadre sale de los puntos. */
+   Proyección equirrectangular con el coseno de la latitud media; el encuadre sale de los puntos.
+   Con expediente.mapa {base, marco:[oeste,sur,este,norte], resalta:[ids]} se usa datos/mapas/<base>.json, que además
+   trae los estados de la época: se dibujan todas las fronteras y se colorean los resaltados. */
 let gabCostasProm=null;
+const gabMapaBases={};
+function gabMapaBase(id){
+  const v=typeof DATOS_V!=="undefined"?DATOS_V:"";
+  return gabMapaBases[id]??=fetch("datos/mapas/"+id+".json"+v).then(r=>r.ok?r.json():null).catch(()=>null);
+}
 function gabCostas(){
   if(!gabCostasProm){
     const v=typeof DATOS_V!=="undefined"?DATOS_V:"";
@@ -992,16 +999,18 @@ function gabCostas(){
   }
   return gabCostasProm;
 }
-function gabMapaLugaresEl(lugares){
+function gabMapaLugaresEl(lugares,mapa){
   const pts=(lugares||[]).filter(l=>Number.isFinite(l.lat)&&Number.isFinite(l.lon));
   const box=el("figure",{class:"gab-mapa"});
   if(!pts.length)return box;
-  const W=640,H=400,NS="http://www.w3.org/2000/svg";
+  const W=640,H=mapa?.marco?500:400,NS="http://www.w3.org/2000/svg";
   let lo0=Math.min(...pts.map(p=>p.lon)),lo1=Math.max(...pts.map(p=>p.lon));
   let la0=Math.min(...pts.map(p=>p.lat)),la1=Math.max(...pts.map(p=>p.lat));
+  if(mapa?.marco)[lo0,la0,lo1,la1]=mapa.marco;
   const latm=(la0+la1)/2,k=Math.cos(latm*Math.PI/180);
   /* Margen y tamaño mínimo (unos 9° de ancho) para que un solo punto deje ver la región. */
-  let w=Math.max((lo1-lo0)*k,9*k)*1.35, h=Math.max(la1-la0,3)*1.45;
+  const mg=mapa?.marco?[1,1]:[1.35,1.45];
+  let w=Math.max((lo1-lo0)*k,9*k)*mg[0], h=Math.max(la1-la0,3)*mg[1];
   if(w/h<W/H)w=h*W/H;else h=w*H/W;
   const cx=(lo0+lo1)/2*k, cy=(la0+la1)/2;
   const X=lon=>(lon*k-(cx-w/2))/w*W, Y=lat=>((cy+h/2)-lat)/h*H;
@@ -1011,6 +1020,7 @@ function gabMapaLugaresEl(lugares){
   const mk=(tag,at)=>{const n=document.createElementNS(NS,tag);for(const[a,v]of Object.entries(at))n.setAttribute(a,v);return n;};
   svg.append(mk("rect",{x:0,y:0,width:W,height:H,class:"gab-mapa-mar"}));
   const gTierra=mk("g",{class:"gab-mapa-tierra"}); svg.append(gTierra);
+  const gRot=mk("g",{class:"gab-mapa-rots"}); svg.append(gRot);
   const gPts=mk("g",{class:"gab-mapa-pts"}); svg.append(gPts);
   pts.forEach((p,i)=>{
     const x=X(p.lon),y=Y(p.lat), izq=x>W*0.72;
@@ -1023,10 +1033,20 @@ function gabMapaLugaresEl(lugares){
   box.append(svg);
   const cap=pts.filter(p=>p.papel);
   if(cap.length)box.append(el("figcaption",{},...cap.map(p=>el("span",{class:"gab-mapa-ley"},el("strong",{},p.nombre),": "+p.papel))));
-  gabCostas().then(d=>{
+  (mapa?.base?gabMapaBase(mapa.base):gabCostas()).then(d=>{
     if(!d)return;
     const path=r=>"M"+r.map(([lon,lat])=>X(lon).toFixed(1)+","+Y(lat).toFixed(1)).join("L")+"Z";
     gTierra.append(mk("path",{d:(d.tierra||[]).map(path).join(""),"fill-rule":"evenodd"}));
+    const res=new Set(mapa?.resalta||[]);
+    for(const e of d.estados||[]){
+      const p=mk("path",{d:e.anillos.map(path).join(""),"fill-rule":"evenodd",class:"gab-mapa-estado"+(res.has(e.id)?" e-"+e.id:"")});
+      if(e.nombre){const t=mk("title",{});t.textContent=e.nombre;p.append(t);}
+      gTierra.append(p);
+      if(e.rotulo){
+        const r=mk("text",{x:X(e.rotulo[0]),y:Y(e.rotulo[1]),"text-anchor":"middle",class:"gab-mapa-rot"+(res.has(e.id)?" resalta":"")});
+        r.textContent=e.nombre;gRot.append(r);
+      }
+    }
     if((d.lagos||[]).length)gTierra.append(mk("path",{d:d.lagos.map(path).join(""),class:"gab-mapa-lago"}));
   });
   return box;
