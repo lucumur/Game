@@ -1738,8 +1738,8 @@ function gabMesaRegenciaEl(sec){
   const vistos=sec.asientos.map(a0=>({id:a0.id,a:gabAsientoEnFecha(sec,a0,fOrden)}));
   const est=v=>gabEstamentoDeAsiento(v.a);
   const porPrec=(x,y)=>(ordEst[est(x)]??9)-(ordEst[est(y)]??9)||(precIdx[x.id]??99)-(precIdx[y.id]??99);
+  /* Solo quien asiste en la fecha: apartados y desterrados no salen en la lista. */
   const gDentro=vistos.filter(v=>!v.a._fuera&&v.a.estado!=="exilio").sort(porPrec);
-  const gExilio=vistos.filter(v=>v.a.estado==="exilio").sort(porPrec);
   let nPrec=0;
   const tarjeta=(v,num)=>el("div",{class:"gab-comp-card","data-est":est(v)},mk(v.id,"prec",v.id==="cr-orleans",num));
   const grupoPrec=(tit,lista,numerar)=>lista.length?el("div",{class:"gab-prec-grupo"},
@@ -1786,7 +1786,6 @@ function gabMesaRegenciaEl(sec){
           el("span",{class:"label"},`Consejo de Regencia${lbl?" en "+lbl:" en 1722"}: quién sigue sentado, por precedencia`),
           el("span",{class:"gab-rel-ley"},...EST.map(([k,v])=>el("span",{class:"gab-rel-ley-it"},el("span",{class:"gab-comp-sw","data-est":k,"aria-hidden":"true"}),v)))),
         grupoPrec("En sesión",gDentro,true),
-        grupoPrec("Apartados o desterrados",gExilio,false),
         el("p",{class:"note"},"Por estamento (sangre real, cardenales, duques y pares, mariscales, ministros) y, dentro de cada uno, por el orden de asiento de Saint-Simon (t. XIII). La Vrillière se cuenta como secretario del consejo.")),
       facActivo?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo),{vista:gabFacVista[sec.id]||"partidos",alVista:v=>{gabFacVista[sec.id]=v;repintar();}}):gabFacVacioEl(),
       /* Mesa de trabajo: a la izquierda los asuntos del periodo; a la derecha, la carta del elegido, sus partidos y el mapa. */
@@ -1882,7 +1881,7 @@ function gabFacStageEl(sec,r,fRef,cerrar,opts={}){
       el("div",{class:"gab-fac-cards"},...cards.map(gabFacCardEl))
     );
   });
-  const neutros=[...enConsejo.entries()].filter(([id])=>!usados.has(id)).map(([id,c])=>({id,nombre:c.a.titular_nombre,lado:"consejo",sub:c.sub,bando:null}));
+  const neutros=[...enConsejo.entries()].filter(([id,c])=>!usados.has(id)&&!c.a._fuera&&c.a.estado!=="exilio").map(([id,c])=>({id,nombre:c.a.titular_nombre,lado:"consejo",sub:c.sub,bando:null}));
   /* Opciones que ningún bando apoya: van con los consejeros sin partido. */
   const ops=Array.isArray(x.opciones)?x.opciones:[];
   const apoyadas=new Set(bandos.map(b=>b.apoya).filter(Boolean));
@@ -2785,13 +2784,14 @@ function drawGabinete(){
   }
 
   /* 2. Si estamos en la raíz de la rama y hay múltiples secciones de nivel 1, mostrarlas en bloques */
-  const seccionesN1=(GAB_DATA.gabinetes||[]).filter(g=>g.rama===rama.id&&g.nivel===1);
+  const seccionesN1=(GAB_DATA.gabinetes||[]).filter(g=>g.rama===rama.id&&g.nivel===1).sort((a,b)=>(a.orden_seccion??1)-(b.orden_seccion??1));
   const autoAbrirMesa=()=>{
     const esDesktop=typeof window!=="undefined"&&window.matchMedia("(min-width: 1120px)").matches;
     const enGab=typeof current!=="undefined"&&current==="gabinete";
     if(esDesktop&&enGab&&gabAutoFichaVista!==rama.id){
       gabAutoFichaVista=rama.id;
-      const target=gab?.ficha_mesa?gab:seccionesN1.find(s=>s.ficha_mesa);
+      /* En la raíz de la rama se abre la ficha de la primera mesa que se ve. */
+      const target=gab?.id!==rama.raiz_id&&gab?.ficha_mesa?gab:seccionesN1.find(s=>s.ficha_mesa);
       if(target&&$("#ficha")?.hidden)openFichaMesa(target.id,true,{noFocus:true});
     }
     if(typeof window.syncFichaIdle==="function")window.syncFichaIdle();
