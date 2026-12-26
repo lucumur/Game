@@ -16863,9 +16863,14 @@
     "cuna_nota": "Príncipe (kniaz) de la casa Dolgorúkov.",
     "simbolos_fechados": [
       {
-        "id": "orden-san-andres",
-        "conf": "dudoso",
-        "nota": "Pedido del dueño del juego. No figura en la lista de caballeros de P. A. Druzhinin; se le atestiguan el Elefante (Dinamarca) y el Águila Blanca (Polonia), imha.ru."
+        "id": "orden-elefante",
+        "conf": "confirmado",
+        "nota": "Recibida como embajador en Dinamarca (1707–1720), año exacto sin localizar. Diccionario biográfico ruso, t. 6; imha.ru."
+      },
+      {
+        "id": "orden-aguila-blanca",
+        "conf": "probable",
+        "nota": "Una sola fuente (imha.ru), sin fecha: pudo recibirla en Polonia en 1705–1707 o en su embajada de 1724–1725. Se muestra en 1722 por decisión del dueño."
       }
     ]
   },

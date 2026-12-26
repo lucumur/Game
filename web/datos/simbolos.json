@@ -1084,6 +1084,62 @@
     }
   },
   {
+    "id": "orden-elefante",
+    "nombre": "Ordre de l’Éléphant",
+    "grupo": "Condecoraciones",
+    "desc": "Orden danesa del Elefante; la más alta del rey de Dinamarca.",
+    "svg": "<path d='M5 19v-8q0-3 3-3h8q4 0 4 4v7h-3v-4h-5v4H9v-4q-3 0-4 4-1 2-3 1'/><path d='M12 8V4h4v4'/>",
+    "ficha": {
+      "significado": "Primera orden de Dinamarca. Tiene raíces en una cofradía del siglo XV y sus estatutos son de 1693, obra de Cristián V. El rey la reserva a su familia, a otros soberanos y a unos pocos ministros y embajadores.",
+      "motivo": "Un elefante de oro esmaltado en blanco, con gualdrapa azul y una torre sobre el lomo.",
+      "color": {
+        "nombre": "Azul celeste, blanco y oro",
+        "muestra": "#8fc0e0",
+        "texto": "Cuelga de una banda de muaré azul celeste que baja del hombro izquierdo a la cadera derecha. La estrella de plata va en el lado izquierdo del pecho."
+      },
+      "contexto": "El príncipe Vasili Dolgorúkov la recibió de Federico IV mientras era embajador del zar en Copenhague, entre 1707 y 1720. Con ella llega a París.",
+      "confianza": "confirmado",
+      "fuentes": [
+        {
+          "nombre": "Casa Real de Dinamarca · Historia de la orden del Elefante",
+          "url": "https://kongehuset.dk/en/menu/news/the-history-behind-the-order-of-the-elephant"
+        },
+        {
+          "nombre": "Diccionario biográfico ruso, t. 6 · Dolgorúkov, Vasili Lúkich",
+          "url": "https://azbyka.ru/otechnik/Spravochniki/russkij-biograficheskij-slovar-tom-6/397"
+        }
+      ]
+    }
+  },
+  {
+    "id": "orden-aguila-blanca",
+    "nombre": "Ordre de l’Aigle blanc",
+    "grupo": "Condecoraciones",
+    "desc": "Orden polaca del Águila Blanca, creada por Augusto II.",
+    "svg": "<path d='M12 5l2 3 7-2-3 6-4 1 2 5-4-2-4 2 2-5-4-1-3-6 7 2z'/>",
+    "ficha": {
+      "significado": "La más alta orden de Polonia. Augusto II la instituyó en Tykocin el 1 de noviembre de 1705, en plena guerra con Suecia, para premiar a sus partidarios y a los aliados extranjeros.",
+      "motivo": "Una cruz de ocho puntas esmaltada en rojo con borde blanco. En el centro, el águila blanca de Polonia.",
+      "color": {
+        "nombre": "Rojo, blanco y azul celeste",
+        "muestra": "#b3151c",
+        "texto": "La cruz pende de una cinta azul celeste. La divisa es Pro Fide, Rege et Lege: por la fe, el rey y la ley."
+      },
+      "contexto": "Entre sus caballeros hay casi tantos extranjeros como polacos. El príncipe Vasili Dolgorúkov, que sirvió al zar en Polonia de 1700 a 1707, figura entre ellos.",
+      "confianza": "confirmado",
+      "fuentes": [
+        {
+          "nombre": "Wikipedia (polaco) · Orden del Águila Blanca",
+          "url": "https://pl.wikipedia.org/wiki/Order_Or%C5%82a_Bia%C5%82ego"
+        },
+        {
+          "nombre": "Asociación Histórico-Militar Internacional · Dolgorúkov, Vasili Lúkich",
+          "url": "https://imha.ru/1144547636-dolgorukov-vasilij-lukich-knjaz.html"
+        }
+      ]
+    }
+  },
+  {
     "id": "academia-francesa",
     "nombre": "Académie française",
     "grupo": "Círculos y partidos",
