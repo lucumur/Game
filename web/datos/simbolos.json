@@ -1052,6 +1052,38 @@
     }
   },
   {
+    "id": "orden-san-andres",
+    "nombre": "Ordre de Saint-André",
+    "grupo": "Condecoraciones",
+    "desc": "Orden rusa de San Andrés, el Primer Llamado; la más alta del zar.",
+    "svg": "<path d='M5 7l14 14M19 7L5 21'/><path d='M9 6h6l1-3-2.5 1.2L12 2l-1.5 2.2L8 3z'/><circle cx='12' cy='14' r='2'/>",
+    "ficha": {
+      "significado": "Primera y más alta orden de Rusia, creada por Pedro I hacia 1698, a la vuelta de su viaje por Europa. La reciben generales, ministros y embajadores de primer orden.",
+      "motivo": "Un aspa de esmalte azul con san Andrés crucificado, bajo una corona. En los brazos, las letras S A P R: Sanctus Andreas Patronus Russiae.",
+      "color": {
+        "nombre": "Azul celeste, oro y esmalte",
+        "muestra": "#7fb2d6",
+        "texto": "La insignia cuelga de una banda azul celeste cruzada desde el hombro derecho. En el pecho, a la izquierda, va la estrella de plata de ocho puntas."
+      },
+      "contexto": "El primer caballero fue Fiódor Golovín, en marzo de 1699. Pedro I solo la recibió en mayo de 1703, como capitán de bombarderos, por la captura de dos barcos suecos en la boca del Neva; se la impuso Golovín.",
+      "confianza": "confirmado",
+      "fuentes": [
+        {
+          "nombre": "Escuela Superior de Economía de San Petersburgo · Biocrónica de Pedro I, mayo de 1703",
+          "url": "https://spb.hse.ru/humart/history/peter/biochronic/228417379"
+        },
+        {
+          "nombre": "Enciclopedia Ortodoxa · Orden de San Andrés",
+          "url": "https://www.pravenc.ru/text/115368.html"
+        },
+        {
+          "nombre": "Cultura.RF · La orden de San Andrés",
+          "url": "https://www.culture.ru/materials/71125/orden-andreya-pervozvannogo"
+        }
+      ]
+    }
+  },
+  {
     "id": "academia-francesa",
     "nombre": "Académie française",
     "grupo": "Círculos y partidos",
