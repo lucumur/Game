@@ -898,41 +898,44 @@ function gabEstimasEl(est){
     est.nota?el("p",{class:"note gab-est-nota"},est.nota):null);
 }
 /* Tratados entre cortes (expediente.alianzas): sustituye a las estimas cuando el asunto es entre países.
-   Banderas en datos/banderas/<id>.svg; al pulsar un país se apagan los tratados en los que no está. */
+   Cuatro pestañas; al pulsar una bandera quedan solo los tratados de ese país y cada pestaña dice cuántos hay.
+   La explicación de cada tratado se despliega al pulsarlo.
+   Banderas en datos/banderas/<id>.svg. */
+const GAB_ALI_TABS=[["ligas","Ligas"],["firmados","Alianzas"],["rotas","Rupturas"],["hipoteticas","Hipotéticas"]];
 function gabAlianzasEl(x){
   const a=x&&x.alianzas;
   if(!a||!Array.isArray(a.paises)||!a.paises.length)return null;
+  const tabs=GAB_ALI_TABS.filter(([k])=>Array.isArray(a[k])&&a[k].length);
+  if(!tabs.length)return null;
   const P={};a.paises.forEach(p=>{P[p.id]=p.nombre});
-  const ban=id=>el("img",{class:"gab-ali-ban",src:"datos/banderas/"+id+".svg",alt:""});
-  const lista=ids=>(ids||[]).map(id=>P[id]||id).join(" · ");
-  const fichas=[];
-  let sel=null;
-  const ficha=(t,clase)=>{
+  const ban=id=>el("img",{class:"gab-ali-ban",src:"datos/banderas/"+id+".svg",alt:P[id]||id,title:P[id]||id});
+  let sel=null, tab=tabs[0][0];
+  const toca=t=>!sel||[...(t.paises||[]),...(t.contra||[])].includes(sel);
+  const ficha=t=>{
     const oi=t.opcion?(x.opciones||[]).findIndex(o=>o&&o.id===t.opcion):-1;
-    const f=el("li",{class:"gab-ali-ficha"+(clase?" "+clase:"")},
-      el("div",{class:"gab-ali-bans"},...(t.paises||[]).map(ban),
-        ...((t.contra||[]).length?[el("span",{class:"gab-ali-contra"},"contra"),...t.contra.map(ban)]:[])),
-      el("strong",{},oi>=0?el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,oi)+" "):null,t.nombre," ",gabConfEtq(t.conf)),
-      t.fecha?el("span",{class:"gab-ali-fecha"},t.fecha):null,
-      el("span",{class:"note"},lista(t.paises)+((t.contra||[]).length?" / enfrente: "+lista(t.contra):"")),
-      t.texto?el("p",{},t.texto):null);
-    fichas.push([f,[...(t.paises||[]),...(t.contra||[])]]);
-    return f;
+    return el("li",{class:"gab-ali-ficha "+tab},el("details",{},
+      el("summary",{},
+        el("span",{class:"gab-ali-bans"},...(t.paises||[]).map(ban),
+          ...((t.contra||[]).length?[el("span",{class:"gab-ali-contra"},"contra"),...t.contra.map(ban)]:[])),
+        el("strong",{},oi>=0?el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,oi)+" "):null,t.nombre," ",gabConfEtq(t.conf)),
+        t.fecha?el("span",{class:"gab-ali-fecha"},t.fecha):null),
+      t.texto?el("p",{},t.texto):null));
   };
-  const bots=a.paises.map(p=>el("button",{type:"button",class:"gab-ali-pais","aria-pressed":"false",onclick:()=>{
-    sel=sel===p.id?null:p.id;
-    bots.forEach((b,i)=>b.setAttribute("aria-pressed",String(a.paises[i].id===sel)));
-    fichas.forEach(([f,ids])=>f.classList.toggle("apagada",!!sel&&!ids.includes(sel)));
-  }},ban(p.id),el("span",{},p.nombre)));
-  const sec=(tit,ts,clase)=>Array.isArray(ts)&&ts.length?[el("h4",{},tit),el("ul",{class:"gab-ali-lista"},...ts.map(t=>ficha(t,clase)))]:[];
+  const panel=el("ul",{class:"gab-ali-lista"});
+  const bTabs=tabs.map(([k])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}}));
+  const bPais=a.paises.map(p=>el("button",{type:"button",class:"gab-ali-pais",title:p.nombre,onclick:()=>{sel=sel===p.id?null:p.id;pinta()}},ban(p.id),el("span",{},p.corto||p.nombre)));
+  const pinta=()=>{
+    bTabs.forEach((b,i)=>{const [k,t]=tabs[i];b.textContent=t+" "+a[k].filter(toca).length;b.setAttribute("aria-pressed",String(k===tab))});
+    bPais.forEach((b,i)=>b.setAttribute("aria-pressed",String(a.paises[i].id===sel)));
+    const ts=a[tab].filter(toca);
+    panel.replaceChildren(...(ts.length?ts.map(ficha):[el("li",{class:"note"},"Nada aquí para "+P[sel]+".")]));
+  };
+  pinta();
   return el("div",{class:"gab-ali"},
     a.titulo?el("strong",{},a.titulo):null,
-    el("span",{class:"note"},"Pulsa una bandera para ver solo sus tratados."),
-    el("div",{class:"gab-ali-paises"},...bots),
-    ...sec("En qué liga está cada uno",a.ligas,"liga"),
-    ...sec("Alianzas firmadas",a.firmados,""),
-    ...sec("Paces, rupturas y pactos caídos",a.rotas,"rota"),
-    ...sec("Alianzas posibles según lo que se decida",a.hipoteticas,"hipo"));
+    el("div",{class:"gab-ali-paises"},...bPais),
+    el("div",{class:"gab-ali-tabs"},...bTabs),
+    panel);
 }
 /* El cuadro que acompaña al asunto: tratados entre cortes o, si no los hay, cómo se miran los personajes. */
 function gabMiradasEl(x){

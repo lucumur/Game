@@ -1594,22 +1594,28 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-est-nota{margin:0}
 .gab-reg-trab-izq>.gab-tapis-estimas{margin-top:12px;display:grid;gap:6px}
 /* Tratados entre cortes (expediente.alianzas) */
-.gab-ali{display:grid;gap:8px;padding:12px;border-radius:10px;border:1px solid rgba(212,175,55,.4);background:rgba(11,21,42,.75);font-size:.88rem}
-.gab-ali h4{margin:10px 0 0;font-size:.95rem;color:var(--gold,#d9b36a)}
-.gab-ali-ban{width:33px;height:22px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.35);flex:none}
-.gab-ali-paises{display:flex;flex-wrap:wrap;gap:6px}
-.gab-ali-pais{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:4px 9px 4px 6px;border-radius:7px;border:1px solid rgba(255,255,255,.2);background:none;color:inherit;font:inherit;cursor:pointer}
+.gab-ali{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:10px 12px;border-radius:10px;border:1px solid rgba(212,175,55,.4);background:rgba(11,21,42,.75);font-size:.86rem}
+.gab-ali-ban{width:27px;height:18px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.35);flex:none}
+.gab-ali-paises{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.gab-ali-pais{display:grid;justify-items:center;gap:3px;padding:5px 2px;border-radius:6px;border:1px solid transparent;background:none;color:inherit;font:inherit;font-size:.72rem;line-height:1.1;cursor:pointer}
 .gab-ali-pais[aria-pressed="true"]{border-color:var(--accent);background:rgba(212,175,55,.18)}
-.gab-ali-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}
-.gab-ali-ficha{display:grid;gap:3px;align-content:start;padding:9px 10px;border-radius:8px;border:1px solid rgba(110,200,140,.5);transition:opacity .15s}
-.gab-ali-ficha.liga{border-color:rgba(212,175,55,.5)}
-.gab-ali-ficha.rota{border-color:rgba(220,110,110,.55)}
-.gab-ali-ficha.hipo{border:1px dashed rgba(255,255,255,.5)}
-.gab-ali-ficha.apagada{opacity:.25}
-.gab-ali-ficha p{margin:3px 0 0;line-height:1.4}
-.gab-ali-bans{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:3px}
-.gab-ali-contra{font-size:.82em;color:#f0c0c0}
-.gab-ali-fecha{font-size:.86em;color:var(--muted)}
+.gab-ali-tabs{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0;font-size:.74rem;border-bottom:1px solid rgba(212,175,55,.4)}
+.gab-ali-tab{padding:6px 3px;white-space:nowrap;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font:inherit;cursor:pointer}
+@media (max-width:480px){.gab-ali-tabs{font-size:.66rem}.gab-ali-tab{padding:9px 1px}}
+.gab-ali-tab[aria-pressed="true"]{color:var(--gold,#d9b36a);border-bottom-color:currentColor}
+.gab-ali-lista{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.gab-ali-ficha{padding:1px 0 1px 9px;border-left:3px solid rgba(110,200,140,.7)}
+.gab-ali-ficha.ligas{border-left-color:rgba(212,175,55,.8)}
+.gab-ali-ficha.rotas{border-left-color:rgba(220,110,110,.8)}
+.gab-ali-ficha.hipoteticas{border-left:3px dashed rgba(255,255,255,.5)}
+.gab-ali-ficha summary{position:relative;padding-right:18px;display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;cursor:pointer;line-height:1.25;list-style:none}
+.gab-ali-ficha summary::-webkit-details-marker{display:none}
+.gab-ali-ficha summary::after{content:"▾";position:absolute;right:0;top:0;color:var(--muted)}
+.gab-ali-ficha details[open] summary::after{content:"▴"}
+.gab-ali .gab-ali-ficha p{margin:4px 0 2px;line-height:1.35;font-size:.8rem;opacity:.88}
+.gab-ali-bans{display:inline-flex;flex-wrap:wrap;gap:3px;align-items:center}
+.gab-ali-contra{font-size:.78rem;color:#f0c0c0}
+.gab-ali-fecha{font-size:.78rem;color:var(--muted)}
 /* Sistema cortesano: 4 minirrejillas de carácter en el Perfil */
 .car-eje{display:flex;gap:8px;align-items:center;margin:4px 0 12px;padding:7px 11px;border:1px solid var(--accent);border-radius:6px}
 .car-rejillas{display:grid;gap:24px;margin:4px 0 16px}
