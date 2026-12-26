@@ -585,7 +585,7 @@ function gabTableroItemNodes(sec,tipo,item,opts={}){
     return [
       img?el("div",{class:"gab-exp-banner"},el("img",{src:img,alt:titulo,loading:"lazy"})):null,
       el("span",{class:"label"},tipoLbl),
-      el("h2",{class:"gab-ficha-title"},el("span",{},titulo)),
+      el("h2",{class:"gab-ficha-title"},el("span",{},gabAsuntoCodigoEl(item),titulo)),
       (tipo!=="vinculo"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
       ...(contemporaneo?gabExpContemporaneoNodes(item,opts):[
@@ -821,12 +821,17 @@ function gabTemaRefItem(sec,x,ym=null){
   }
   return {tipo:"tema",item:x};
 }
+/* Código del asunto en su mes (M2 = marzo, asunto 2): expediente.codigo o, en los temas breves, codigo. */
+function gabAsuntoCodigoEl(c){
+  const k=c&&(c.expediente?.codigo||c.codigo);
+  return k?el("span",{class:"gab-exp-op-cod"},k+" "):null;
+}
 function gabTapisItemBtn(sec,tipo,c,alPulsar=null){
   /* alPulsar: la mesa de Regencia reorganiza sus sillas por partidos en vez de abrir la ficha. */
   if(alPulsar)return el("button",{type:"button",class:"gab-tab-item "+tipo+" gab-tab-fac"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),
     title:"Abre la ficha y los partidos del asunto",onclick:alPulsar},
     gabConflictoFecha(c)||c.fecha?el("span",{class:"gab-tab-item-fecha"},tipo==="conflicto"?gabConflictoFecha(c):c.fecha):null,
-    el("span",{class:"gab-tab-item-tit"},el("strong",{},tipo==="conflicto"?gabConflictoTitulo(c):c.tema),
+    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),tipo==="conflicto"?gabConflictoTitulo(c):c.tema),
       el("span",{class:"gab-tab-item-dec gab-tab-fac-hint"},"⚑ Ficha y partidos del asunto")),
     gabConfEtq(c.conf));
   if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
@@ -837,7 +842,7 @@ function gabTapisItemBtn(sec,tipo,c,alPulsar=null){
   return el("button",{type:"button",class:"gab-tab-item tema"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"tema",c)},
     gabTabBannerEl(c),
     c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
-    el("span",{class:"gab-tab-item-tit"},el("strong",{},c.tema),c.detalle&&c.fecha?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
+    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),c.tema),c.detalle&&c.fecha?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
     gabConfEtq(c.conf));
 }
 /* Tapete único de una mesa con agenda: lo usan el Conseil du roi y el Consejo de Regencia.
