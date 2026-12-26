@@ -3173,10 +3173,10 @@
           },
           {
             "id": "conf-caida-villeroy",
-            "fecha": "13 ago. 1722",
+            "fecha": "10 ago. 1722",
             "titulo": "Caída de Villeroy",
             "decision_corta": "Arresto en Versalles y destierro a Lyon",
-            "decision_fecha_iso": "1722-08-13",
+            "decision_fecha_iso": "1722-08-10",
             "titulo_previo": "El gobernador del Rey",
             "fecha_previa": "1722",
             "previo": {
@@ -4152,7 +4152,7 @@
               "proximo_paso": "Decidir qué se hace con Villeroy.",
               "hitos": [
                 {
-                  "fecha_iso": "1722-08-13",
+                  "fecha_iso": "1722-08-10",
                   "texto": "Arresto de Villeroy; Charost, nuevo gobernador."
                 }
               ]
@@ -5095,7 +5095,7 @@
                 "nombre": "Villeroy",
                 "papel": "Arrestado y desterrado a Lyon",
                 "conf": "confirmado",
-                "fecha_iso": "1722-08-13"
+                "fecha_iso": "1722-08-10"
               },
               {
                 "id": "p08",
@@ -6026,7 +6026,7 @@
           ],
           "escalafon": null,
           "sello": "datos/sellos/regencia/mariscal-francia.svg",
-          "estado_desde": "1722-08-13",
+          "estado_desde": "1722-08-10",
           "estado_previo": "ejercicio",
           "estado_txt_previo": "Gobernador del Rey · en sesión",
           "resumen_previo": "Gobernador del Rey niño y consejero de Regencia; vigila cada encuentro del Rey con el Regente."
@@ -6094,10 +6094,10 @@
           "detalle": "D'Aguesseau a Fresnes; Armenonville recibe los sellos."
         },
         {
-          "fecha": "13 ago. 1722",
+          "fecha": "10 ago. 1722",
           "titulo": "Arresto de Villeroy",
           "detalle": "El gobernador del Rey es desterrado a Lyon.",
-          "fecha_iso": "1722-08-13"
+          "fecha_iso": "1722-08-10"
         },
         {
           "fecha": "16 feb. 1723",
@@ -6244,9 +6244,9 @@
             "conf": "establecido",
             "tramos": [
               {
-                "desde": "1722-08-13",
+                "desde": "1722-08-10",
                 "papel": "Desterrado",
-                "detalle": "Arrestado en Versalles el 13 de agosto de 1722 y enviado a Lyon."
+                "detalle": "Arrestado en Versalles el 10 de agosto de 1722 y enviado a Lyon."
               }
             ]
           },
@@ -7334,8 +7334,8 @@
               "decision": "El consejo sigue reuniéndose hasta la mayoría del Rey. El 16 de febrero de 1723 lo sustituye el Consejo de Estado.",
               "consecuencias": [
                 {
-                  "texto": "Villeroy es arrestado el 13 de agosto de 1722 y deja otra silla vacía.",
-                  "fecha_iso": "1722-08-13",
+                  "texto": "Villeroy es arrestado el 10 de agosto de 1722 y deja otra silla vacía.",
+                  "fecha_iso": "1722-08-10",
                   "conf": "confirmado"
                 },
                 {
@@ -19066,17 +19066,11 @@
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0). Quién propone primero la boda con Chartres se discute: Desjardins y los despachos dicen que el zar sondea; Bantysh-Kamenski, que la propone Campredon en la audiencia del 22-10-1721 (juliano). La respuesta de Dubois es del 14-10-1722 (Desjardins): asunto para octubre de 1722. En marzo de 1722 Campredon dice que la boda queda «para otro tiempo» (Biocrónica, Bantysh-Kamenski IV, 93). Opción e: anticipa la idea de Dubois de octubre.",
                   "lugares": [
                     {
-                      "nombre": "Moscú",
-                      "lat": 55.755,
-                      "lon": 37.617,
-                      "papel": "El zar pasa aquí el invierno; Campredon",
-                      "principal": true
-                    },
-                    {
                       "nombre": "San Petersburgo",
                       "lat": 59.939,
                       "lon": 30.316,
-                      "papel": "La ciudad nueva del zar, sobre el Báltico"
+                      "papel": "La ciudad nueva del zar, sobre el Báltico; este invierno él y Campredon están en Moscú, más al sureste",
+                      "principal": true
                     },
                     {
                       "nombre": "París",
@@ -20628,7 +20622,7 @@
           },
           {
             "mes": "1722-03",
-            "resumen": "La Infanta Mariana Victoria llega a París para ser criada como futura reina.",
+            "resumen": "La Infanta entra en París el 2 de marzo entre fuegos y bailes. Duques y cardenales siguen su guerra de rangos, y Hacienda vuelve a cobrar los impuestos que había suprimido.",
             "temas": [
               {
                 "id": "tema-reg-1722-03-infanta",
@@ -20743,34 +20737,369 @@
                   "fuentes": [
                     "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
                     "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)"
+                  ],
+                  "codigo": "M1"
+                },
+                "codigo": "M1"
+              },
+              {
+                "id": "tema-reg-1722-03-baile-duquesas",
+                "tema": "Duquesas y damas en el baile",
+                "detalle": "En el baile del Hôtel de Ville, las duquesas de Brissac y d'Olonne se sientan en los sitios de las princesas. Madame de Polignac y Madame de Sabran, de casas más antiguas, no les ceden el paso y se burlan de la abuela lionesa de la Brissac. ¿Vale más el título o la sangre?",
+                "conf": "confirmado",
+                "fecha": "10 mar. 1722",
+                "fecha_iso": "1722-03-10",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
-                }
+                },
+                "codigo": "M2"
+              },
+              {
+                "id": "tema-reg-1722-03-memoria-duques",
+                "tema": "La memoria de los duques contra los cardenales",
+                "detalle": "Corre manuscrita una memoria en nombre de los duques y de la nobleza contra el rango de Rohan y Dubois en el Consejo. Los juristas responden que un reglamento de 1673 pone a los cardenales delante. Contestar, prohibirla o negociar.",
+                "conf": "confirmado",
+                "fecha": "Mar. 1722",
+                "fecha_iso": "1722-03-27",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
+                  ]
+                },
+                "codigo": "M3"
+              },
+              {
+                "id": "tema-reg-1722-03-albani",
+                "tema": "Albani devuelve el cordón azul",
+                "detalle": "El cardenal Albani, sobrino del difunto papa, rechaza la Orden del Espíritu Santo que Rohan había negociado para él: es hombre del Emperador. Nunca había pasado. ¿Quién paga la afrenta?",
+                "conf": "confirmado",
+                "fecha": "Mar. 1722",
+                "fecha_iso": "1722-03-22",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
+                  ]
+                },
+                "codigo": "M4"
+              },
+              {
+                "id": "tema-reg-1722-03-intendentes",
+                "tema": "Cinco intendentes con el cargo comprado",
+                "detalle": "Hacienda crea cinco intendentes en título de oficio: Gaumont, d'Ormesson, Dodun, Pelletier de Signy y Baudry. Entra dinero hoy, pero quien compra su cargo ya no se puede despedir.",
+                "conf": "confirmado",
+                "fecha": "Mar. 1722",
+                "fecha_iso": "1722-03-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
+                  ]
+                },
+                "codigo": "M5"
+              },
+              {
+                "id": "tema-reg-1722-03-mesmes-discurso",
+                "tema": "El discurso del primer presidente",
+                "detalle": "De Mesmes saluda a la Infanta en nombre del Parlamento y deja caer un reproche: nadie consultó a la corte sobre la boda del Rey. En palacio cae muy mal. ¿Es una queja o un aviso?",
+                "conf": "confirmado",
+                "fecha": "5 mar. 1722",
+                "fecha_iso": "1722-03-05",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
+                  ]
+                },
+                "codigo": "M6"
+              },
+              {
+                "id": "tema-reg-1722-03-derechos",
+                "tema": "Vuelven los impuestos suprimidos",
+                "detalle": "Un decreto restablece derechos que el Regente había quitado para ganarse al pueblo. El Tesoro los necesita. París, arruinado por el Sistema, los paga en la comida y en la leña.",
+                "conf": "confirmado",
+                "fecha": "22 mar. 1722",
+                "fecha_iso": "1722-03-22",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
+                  ]
+                },
+                "codigo": "M7"
+              },
+              {
+                "id": "tema-reg-1722-03-marsella-puerto",
+                "tema": "¿Se reabre el puerto de Marsella?",
+                "detalle": "La peste parece acabada en Provenza y los comerciantes piden sacar sus barcos. Cada mes cerrado arruina a la ciudad; abrir demasiado pronto puede repartir el mal por todos los puertos.",
+                "conf": "confirmado",
+                "fecha": "14 mar. 1722",
+                "fecha_iso": "1722-03-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
+                  ]
+                },
+                "codigo": "M8"
               }
             ],
             "agentes": []
           },
           {
             "mes": "1722-04",
-            "documentado": false,
-            "temas": [],
-            "agentes": []
+            "temas": [
+              {
+                "id": "tema-reg-1722-04-confesor-licencias",
+                "tema": "El confesor sin licencias",
+                "detalle": "El padre de Linières es confesor del Rey, pero el cardenal de Noailles, arzobispo de París, no da licencias a los jesuitas. Llega la Pascua y el Rey se confiesa con un clérigo de su capilla. ¿Quién manda en la conciencia del Rey?",
+                "conf": "confirmado",
+                "fecha": "12 abr. 1722",
+                "fecha_iso": "1722-04-12",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A1"
+              },
+              {
+                "id": "tema-reg-1722-04-noce",
+                "tema": "Nocé contra Dubois",
+                "detalle": "Nocé, compañero de cenas del Regente, le dice que ha podido hacer un cardenal de Dubois, pero no un hombre honrado. Dubois responde que ningún embajador tratará con un ministro insultado. El Regente tiene que elegir entre el amigo y el ministro.",
+                "conf": "confirmado",
+                "fecha": "12 abr. 1722",
+                "fecha_iso": "1722-04-12",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A2"
+              },
+              {
+                "id": "tema-reg-1722-04-hacienda",
+                "tema": "¿Quién quiere Hacienda?",
+                "detalle": "La Houssaye deja el puesto de interventor general. Fagon lo rechaza. Dodun lo acepta: es el cuarto desde que empezó la Regencia, y hereda el Visa, las deudas y el odio.",
+                "conf": "confirmado",
+                "fecha": "21 abr. 1722",
+                "fecha_iso": "1722-04-21",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A3"
+              },
+              {
+                "id": "tema-reg-1722-04-siete-obispos",
+                "tema": "La carta de los siete obispos",
+                "detalle": "Siete obispos escribieron al Papa contra la bula Unigenitus. El Consejo declara la carta sediciosa y manda perseguir a quien la firmó y a quien la imprime. Roma queda contenta; el Parlamento nota que no se le ha pedido a él.",
+                "conf": "confirmado",
+                "fecha": "19 abr. 1722",
+                "fecha_iso": "1722-04-19",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A4"
+              },
+              {
+                "id": "tema-reg-1722-04-fecha-reims",
+                "tema": "¿Reims en septiembre o en octubre?",
+                "detalle": "La consagración se anuncia para septiembre. Champaña pide aplazarla: las tropas y el gentío perderían la vendimia. El Rey tiene prisa por ser consagrado; los viñadores, por cobrar.",
+                "conf": "confirmado",
+                "fecha": "Abr. 1722",
+                "fecha_iso": "1722-04-25",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A5"
+              },
+              {
+                "id": "tema-reg-1722-04-parlamento-derechos",
+                "tema": "Ni un voto para los impuestos",
+                "detalle": "Las cámaras del Parlamento se reúnen sobre los derechos restablecidos. Nadie vota por registrarlos: 67 piden protestar al Rey y 78 nombrar comisarios. La corte puede ceder, negociar o forzar.",
+                "conf": "confirmado",
+                "fecha": "Abr. 1722",
+                "fecha_iso": "1722-04-28",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A6"
+              },
+              {
+                "id": "tema-reg-1722-04-volver-versalles",
+                "tema": "¿Volver a Versalles?",
+                "detalle": "En Pascua corre el rumor de que el Rey deja París. Versalles da aire y saca al Rey de la calle y del Parlamento. París perdería a la corte, su mejor clienta.",
+                "conf": "confirmado",
+                "fecha": "Abr. 1722",
+                "fecha_iso": "1722-04-05",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A7"
+              },
+              {
+                "id": "tema-reg-1722-04-sandrier",
+                "tema": "La desaparición de Sandrier",
+                "detalle": "Sandrier de Mitry, recaudador general de Flandes, falta desde el 25 de marzo y nadie sabe dónde está. Manejaba dinero de la guerra. ¿Ha huido, se ha matado o lo han hecho callar?",
+                "conf": "confirmado",
+                "fecha": "14 abr. 1722",
+                "fecha_iso": "1722-04-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
+                  ]
+                },
+                "codigo": "A8"
+              }
+            ],
+            "agentes": [],
+            "resumen": "Dubois consigue el destierro de Nocé. Dodun toma Hacienda, el Parlamento no registra los impuestos, y se habla de Versalles y de Reims."
           },
           {
             "mes": "1722-05",
-            "resumen": "El duque de Noailles, que dejó el consejo en febrero, es desterrado a sus tierras.",
+            "resumen": "El Parlamento protesta, la peste vuelve a Marsella y la corte prepara la mudanza a Versalles y los papeles de la consagración.",
             "temas": [
               {
-                "id": "tema-reg-1722-05-noailles",
-                "tema": "Destierro de Noailles",
-                "detalle": "Noailles paga su retirada del consejo y su amistad con d'Aguesseau.",
-                "conf": "probable",
-                "fecha": "May. 1722",
-                "fecha_iso": "1722-05-01",
-                "decision_corta": "Destierro de Noailles",
-                "decision_fecha_iso": "1722-05-15",
+                "id": "tema-reg-1722-05-protestas",
+                "tema": "El Parlamento levanta la voz",
+                "detalle": "El Parlamento decide llevar al Rey protestas «muy vivas» contra los nuevos derechos, con la mayor delegación posible. Nadie esperaba ese vigor de un cuerpo que volvió humillado de Pontoise.",
+                "conf": "confirmado",
+                "fecha": "7 may. 1722",
+                "fecha_iso": "1722-05-07",
                 "expediente": {
-                  "fecha_iso": "1722-05-10",
-                  "membrete": "París, Palais-Royal, mayo de 1722",
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V1"
+              },
+              {
+                "id": "tema-reg-1722-05-juego",
+                "tema": "El juego, prohibido otra vez",
+                "detalle": "El Parlamento repite la prohibición de los juegos de azar con penas nuevas: hoca, faraón, biribí, lansquenete. Mientras, los grandes señores tienen mesa abierta en sus casas. ¿La ley es para todos?",
+                "conf": "confirmado",
+                "fecha": "7 may. 1722",
+                "fecha_iso": "1722-05-07",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V2"
+              },
+              {
+                "id": "tema-reg-1722-05-carroza",
+                "tema": "La carroza de la consagración",
+                "detalle": "El príncipe Carlos, Gran Escudero, y el Primer Escudero se disputan quién encarga y conduce la carroza del Rey en Reims. Se sacan de los archivos todas las carrozas desde que existen.",
+                "conf": "confirmado",
+                "fecha": "May. 1722",
+                "fecha_iso": "1722-05-04",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V3"
+              },
+              {
+                "id": "tema-reg-1722-05-peste-vuelve",
+                "tema": "La peste vuelve a Marsella",
+                "detalle": "El mal reaparece en la ciudad y en el campo. Se manda de nuevo a Langeron con plenos poderes. Los barcos que salieron al reabrirse el puerto están ya en el mar, y nadie sabe qué llevan.",
+                "conf": "confirmado",
+                "fecha": "May. 1722",
+                "fecha_iso": "1722-05-28",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V4"
+              },
+              {
+                "id": "tema-reg-1722-05-morgue",
+                "tema": "«Ir a la Morgue»",
+                "detalle": "Así llama París a consultar en el registro del Visa cuánto le han recortado. Los comisarios avanzan deprisa y cortan brazos y piernas. Hay quejas de favores, de insultos y de cuentas arregladas.",
+                "conf": "confirmado",
+                "fecha": "May. 1722",
+                "fecha_iso": "1722-05-18",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V5"
+              },
+              {
+                "id": "tema-reg-1722-05-althann",
+                "tema": "La carta del cardenal de Althann",
+                "detalle": "Se imprime en el Louvre una carta del ministro del Emperador en Roma: Viena acepta la bula, dice, y los que contaban con ella se engañan. Los jansenistas sospechan que se ha fabricado en París.",
+                "conf": "confirmado",
+                "fecha": "May. 1722",
+                "fecha_iso": "1722-05-07",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V6"
+              },
+              {
+                "id": "tema-reg-1722-05-pares-reims",
+                "tema": "¿Quién hace de quién en Reims?",
+                "detalle": "Villeroy llevará la espada de condestable. Seis príncipes de la sangre harán de pares laicos. El marqués de Prie, marido de la amante de Monsieur le Duc, acompañará la Santa Ampolla junto a casas mucho más antiguas.",
+                "conf": "confirmado",
+                "fecha": "May. 1722",
+                "fecha_iso": "1722-05-12",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V7"
+              },
+              {
+                "id": "tema-reg-1722-05-alojamientos",
+                "tema": "Los alquileres de Versalles",
+                "detalle": "Un decreto anula todos los contratos de casas y pisos de Versalles desde el 1 de mayo. La corte necesita camas. Los vecinos tienen quince días para irse, y los dueños ponen precio nuevo.",
+                "conf": "confirmado",
+                "fecha": "1 may. 1722",
+                "fecha_iso": "1722-05-01",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
+                  ]
+                },
+                "codigo": "V8"
+              }
+            ],
+            "agentes": []
+          },
+          {
+            "mes": "1722-06",
+            "resumen": "La corte vuelve a Versalles el 15 de junio. El consejo sigue reuniéndose, pero lo decisivo se trata entre el Regente y Dubois. Noailles y Canillac son desterrados el mismo día 15.",
+            "temas": [
+              {
+                "ref": "tema-reg-vuelta-versalles"
+              },
+              {
+                "id": "tema-reg-1722-05-noailles",
+                "tema": "Destierro de Noailles y Canillac",
+                "detalle": "La mañana en que el Rey sale hacia Versalles, Noailles y Canillac reciben orden de irse. Noailles paga su retirada del Consejo, su amistad con d'Aguesseau y lo bien que cae al Rey.",
+                "conf": "confirmado",
+                "fecha": "15 jun. 1722",
+                "fecha_iso": "1722-06-15",
+                "decision_corta": "Destierro de Noailles",
+                "decision_fecha_iso": "1722-06-15",
+                "expediente": {
+                  "fecha_iso": "1722-06-10",
+                  "membrete": "París, Palais-Royal, junio de 1722",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -20871,40 +21200,230 @@
                   "consecuencias": [],
                   "fuentes": [
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
-                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)"
-                  ]
-                }
-              }
-            ],
-            "agentes": [
-              {
-                "asiento_id": "cr-noailles",
-                "papel": "Desterrado a sus tierras",
-                "conf": "probable"
-              }
-            ]
-          },
-          {
-            "mes": "1722-06",
-            "resumen": "La corte vuelve a Versalles el 15 de junio. El consejo sigue reuniéndose, pero lo decisivo se trata entre el Regente y Dubois.",
-            "temas": [
-              {
-                "ref": "tema-reg-vuelta-versalles"
+                    "Jean-Christian Petitfils, Le Régent (Fayard, 1986)",
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), 15 de junio de 1722"
+                  ],
+                  "codigo": "J2"
+                },
+                "codigo": "J2"
               },
               {
                 "ref": "conf-reg-sin-voces"
               },
               {
                 "ref": "tema-reg-preparar-mayoria"
+              },
+              {
+                "id": "tema-reg-1722-06-conti-sentencia",
+                "tema": "La princesa de Conti pierde su pleito",
+                "detalle": "Los jueces rechazan la separación. Podrá quedarse seis meses en Port-Royal, donde su marido la verá por la reja, y después tendrá que volver con él. Una princesa que puede dar herederos al trono, dicen, no deja a su marido.",
+                "conf": "confirmado",
+                "fecha": "Jun. 1722",
+                "fecha_iso": "1722-06-26",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
+                  ]
+                },
+                "codigo": "J5"
+              },
+              {
+                "id": "tema-reg-1722-06-comercio",
+                "tema": "Se suprime el Consejo de Comercio",
+                "detalle": "Lo sustituye una oficina de ocho personas con el interventor general, bajo el jefe del Consejo de Hacienda, Villeroy. Cae el último de los consejos de grandes señores de 1715, y con él el duque de La Force.",
+                "conf": "confirmado",
+                "fecha": "22 jun. 1722",
+                "fecha_iso": "1722-06-22",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
+                  ]
+                },
+                "codigo": "J6"
+              },
+              {
+                "id": "tema-reg-1722-06-conjura-londres",
+                "tema": "Una conjura en Londres",
+                "detalle": "El rey Jorge anuncia que se quería tomar la Torre y prenderlo a él, y jura que ninguna potencia extranjera está detrás. Otros dicen que es un cuento para que no viaje a Hannover. En Saint-Germain viven todavía muchos jacobitas.",
+                "conf": "confirmado",
+                "fecha": "Jun. 1722",
+                "fecha_iso": "1722-06-04",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
+                  ]
+                },
+                "codigo": "J7"
+              },
+              {
+                "id": "tema-reg-1722-06-galeria",
+                "tema": "¿De quién es la galería?",
+                "detalle": "El Rey juega en la Gran Galería. Los gentileshombres de la Cámara echan de ella a los oficiales de la Guardia: donde el Rey vive en privado, dicen, es cámara. La Guardia responde que el cuerpo del Rey es suyo.",
+                "conf": "confirmado",
+                "fecha": "Jun. 1722",
+                "fecha_iso": "1722-06-19",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
+                  ]
+                },
+                "codigo": "J8"
+              },
+              {
+                "id": "tema-reg-1722-06-cartouche",
+                "tema": "Los cómplices de Cartouche",
+                "detalle": "Cada condenado pasa su última noche delatando a otros, y la lista no termina. El soldado que entregó a Cartouche resulta ser un asesino con perdón firmado. ¿Se sigue tirando del hilo?",
+                "conf": "confirmado",
+                "fecha": "Jun. 1722",
+                "fecha_iso": "1722-06-21",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
+                  ]
+                },
+                "codigo": "J9"
               }
             ],
-            "agentes": []
+            "agentes": [
+              {
+                "asiento_id": "cr-noailles",
+                "papel": "Desterrado a sus tierras",
+                "conf": "confirmado"
+              }
+            ]
           },
           {
             "mes": "1722-07",
-            "documentado": false,
-            "temas": [],
-            "agentes": []
+            "temas": [
+              {
+                "id": "tema-reg-1722-07-du-maine",
+                "tema": "El duque du Maine vuelve a la corte",
+                "detalle": "El hijo bastardo de Luis XIV visita al Regente, no al Rey. Se dice que la idea es del duque de Chartres: si los Borbón-Condé se vuelven contra Orleans en la mayoría, los du Maine serían aliados.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-06",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K1"
+              },
+              {
+                "id": "tema-reg-1722-07-voltaire",
+                "tema": "Los palos de Voltaire",
+                "detalle": "En el puente de Sèvres un oficial apalea al poeta Arouet, que le había llamado espía en Versalles. Se dice que Le Blanc, ministro de la Guerra, lo sabía y solo pidió que no se viera. El poeta quiere justicia.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-10",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K2"
+              },
+              {
+                "id": "tema-reg-1722-07-breves",
+                "tema": "Los breves del Papa sin registrar",
+                "detalle": "Se publican dos breves de Inocencio XIII a favor de la bula, solo en latín, sin cartas patentes y sin pasar por el Parlamento. Nunca se había hecho así en Francia.",
+                "conf": "confirmado",
+                "fecha": "15 jul. 1722",
+                "fecha_iso": "1722-07-15",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K3"
+              },
+              {
+                "id": "tema-reg-1722-07-philotanus",
+                "tema": "El poema que ofende a Roma",
+                "detalle": "Los grabadores y vendedores del Philotanus, sátira contra la bula, son condenados a pedir perdón en público y a tres años de destierro. El autor sigue libre. París lo recita de memoria.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-20",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K4"
+              },
+              {
+                "id": "tema-reg-1722-07-rohan-dubois",
+                "tema": "Rohan llama ingrato a Dubois",
+                "detalle": "Rohan le abrió la puerta de Roma y del Consejo. Dubois contesta que no le debe nada y que antes echaría su birrete al fuego que reconciliarse. Rohan se acerca a Monsieur le Duc.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-05",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K5"
+              },
+              {
+                "id": "tema-reg-1722-07-noches-versalles",
+                "tema": "Las noches de Versalles",
+                "detalle": "Juego sin freno, galanteos y escándalos de jóvenes señores en los jardines. Villeroy manda a París a su propia nieta. Los devotos dicen que el Rey vive en medio de todo eso; los libertinos, que siempre fue así.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-28",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K6"
+              },
+              {
+                "id": "tema-reg-1722-07-malta",
+                "tema": "¿Malta sitiada?",
+                "detalle": "Corre la voz de que los turcos rodean Malta y de que el Gran Maestre ha muerto. A los caballeros franceses no se les llama, por miedo a la peste. Francia comercia con el Sultán y no quiere elegir en voz alta.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-24",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K7"
+              },
+              {
+                "id": "tema-reg-1722-07-napoles",
+                "tema": "El Papa da Nápoles al Emperador",
+                "detalle": "El 6 de junio Inocencio XIII concedió a Carlos VI la investidura de Nápoles. España lo toma como una bofetada, justo cuando el congreso de Cambrai tiene que arreglar Italia.",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-03",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K8"
+              },
+              {
+                "id": "tema-reg-1722-07-picardia",
+                "tema": "Los ladrones de Picardía",
+                "detalle": "Una banda armada pelea contra la gendarmería y se mandan tres batallones. Son soldados sin paga y gente arruinada por el Sistema. ¿Es asunto de jueces o de guerra?",
+                "conf": "confirmado",
+                "fecha": "Jul. 1722",
+                "fecha_iso": "1722-07-30",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
+                  ]
+                },
+                "codigo": "K9"
+              }
+            ],
+            "agentes": [],
+            "resumen": "El primer verano en Versalles: juego, escándalos y dos partidos que se forman, el de Dubois y el de Monsieur le Duc."
           },
           {
             "mes": "1722-08",
@@ -20915,12 +21434,12 @@
                 "tema": "Arresto de Villeroy",
                 "detalle": "El gobernador, que no dejaba al Rey a solas con el Regente, es sacado de Versalles.",
                 "conf": "confirmado",
-                "fecha": "13 ago. 1722",
-                "fecha_iso": "1722-08-13",
+                "fecha": "10 ago. 1722",
+                "fecha_iso": "1722-08-10",
                 "decision_corta": "Arresto de Villeroy",
-                "decision_fecha_iso": "1722-08-13",
+                "decision_fecha_iso": "1722-08-10",
                 "expediente": {
-                  "fecha_iso": "1722-08-10",
+                  "fecha_iso": "1722-08-08",
                   "membrete": "Versalles, agosto de 1722",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
@@ -20981,7 +21500,7 @@
                       "historica": true,
                       "consecuencias": [
                         {
-                          "texto": "Arresto del 13 de agosto de 1722; destierro a Lyon.",
+                          "texto": "Arresto del 10 de agosto de 1722; destierro a Lyon.",
                           "conf": "confirmado"
                         },
                         {
@@ -21022,13 +21541,16 @@
                     "conf": "probable",
                     "verificar_literal": true
                   },
-                  "decision": "Villeroy es arrestado el 13 de agosto de 1722.",
+                  "decision": "Villeroy es arrestado el 10 de agosto de 1722.",
                   "consecuencias": [],
                   "fuentes": [
                     "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
-                    "Michel Antoine, Louis XV (Fayard, 1989)"
-                  ]
-                }
+                    "Michel Antoine, Louis XV (Fayard, 1989)",
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), 10 de agosto de 1722"
+                  ],
+                  "codigo": "R1"
+                },
+                "codigo": "R1"
               },
               {
                 "id": "tema-reg-1722-08-primer-ministro",
@@ -21143,8 +21665,108 @@
                   "fuentes": [
                     "Alexandre Dupilet, Le cardinal Dubois (Tallandier, 2015)",
                     "Guy Chaussinand-Nogaret, Le cardinal Dubois (Perrin, 2000)"
+                  ],
+                  "codigo": "R2"
+                },
+                "codigo": "R2"
+              },
+              {
+                "id": "tema-reg-1722-08-frejus",
+                "tema": "Fréjus se va de noche",
+                "detalle": "El obispo de Fréjus, preceptor del Rey, sale a las cuatro de la mañana sin avisar y deja dos cartas. Unos lo creen preso y otros huido por lealtad a Villeroy. El Rey, sin gobernador y sin preceptor, llora.",
+                "conf": "confirmado",
+                "fecha": "17 ago. 1722",
+                "fecha_iso": "1722-08-17",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
                   ]
-                }
+                },
+                "codigo": "R3"
+              },
+              {
+                "id": "tema-reg-1722-08-gobernador",
+                "tema": "Un gobernador para seis meses",
+                "detalle": "El Rey necesita gobernador hasta su mayoría. Suenan el príncipe de Rohan, Tallard y el duque de Charost. Quien duerma en su cámara le hablará cuando nadie escuche.",
+                "conf": "confirmado",
+                "fecha": "13 ago. 1722",
+                "fecha_iso": "1722-08-13",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
+                  ]
+                },
+                "codigo": "R4"
+              },
+              {
+                "id": "tema-reg-1722-08-beaujolais",
+                "tema": "Una hija para don Carlos",
+                "detalle": "Se declara la boda de Mademoiselle de Beaujolais, de ocho años, con el infante don Carlos, de seis, destinado a Parma y a Toscana. Es la tercera boda con España. Isabel de Farnesio gana para su hijo; Viena mira a Italia.",
+                "conf": "confirmado",
+                "fecha": "12 ago. 1722",
+                "fecha_iso": "1722-08-12",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
+                  ]
+                },
+                "codigo": "R5"
+              },
+              {
+                "id": "tema-reg-1722-08-alcaldias",
+                "tema": "Alcaldías en venta",
+                "detalle": "Hacienda resucita los cargos municipales y los vende a cambio de papel del Visa. El Rey se quita deuda sin gastar; las ciudades pagarán los sueldos con sus propias rentas.",
+                "conf": "confirmado",
+                "fecha": "Ago. 1722",
+                "fecha_iso": "1722-08-11",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
+                  ]
+                },
+                "codigo": "R6"
+              },
+              {
+                "id": "tema-reg-1722-08-feliz-advenimiento",
+                "tema": "El impuesto del feliz advenimiento",
+                "detalle": "En el Louvre buscan lo que se cobró al subir al trono Luis XIV para cobrárselo ahora a gremios y ciudades. Serían unos 80 millones, pagaderos en papel. El Rey empezaría su reinado con una factura.",
+                "conf": "confirmado",
+                "fecha": "Ago. 1722",
+                "fecha_iso": "1722-08-11",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
+                  ]
+                },
+                "codigo": "R7"
+              },
+              {
+                "id": "tema-reg-1722-08-gran-consejo",
+                "tema": "El Gran Consejo no entiende las cartas",
+                "detalle": "Dubois quiere que se verifiquen sus cartas de primer ministro. El tribunal responde que no entiende nada de eso y que le pregunten a su presidente. A Richelieu, recuerdan, nadie se las registró.",
+                "conf": "confirmado",
+                "fecha": "28 ago. 1722",
+                "fecha_iso": "1722-08-28",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
+                  ]
+                },
+                "codigo": "R8"
+              },
+              {
+                "id": "tema-reg-1722-08-laon",
+                "tema": "La pastoral de Laon",
+                "detalle": "El obispo de Laon, hijo natural del Regente, publica una pastoral a favor de la bula que choca con las libertades de la Iglesia de Francia. Condenarlo es ofender al Regente; callar, darle la razón a Roma.",
+                "conf": "confirmado",
+                "fecha": "Ago. 1722",
+                "fecha_iso": "1722-08-19",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
+                  ]
+                },
+                "codigo": "R9"
               }
             ],
             "agentes": [
@@ -21168,9 +21790,122 @@
           },
           {
             "mes": "1722-09",
-            "documentado": false,
-            "temas": [],
-            "agentes": []
+            "temas": [
+              {
+                "id": "tema-reg-1722-09-jusion",
+                "tema": "Orden de registrar",
+                "detalle": "El Parlamento insiste en sus protestas contra los nuevos edictos. El Rey las recibe «en buena parte, pero quiere ser obedecido», y manda una orden formal. Se habla de un lecho de justicia en Versalles.",
+                "conf": "confirmado",
+                "fecha": "5 sept. 1722",
+                "fecha_iso": "1722-09-05",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S1"
+              },
+              {
+                "id": "tema-reg-1722-09-evreux",
+                "tema": "¿Ante quién despacha la caballería?",
+                "detalle": "El conde de Évreux, coronel general, no quiere llevar sus papeles a Dubois. El Regente le dice que nada ha cambiado para él. Dubois entiende que con un primer ministro ha cambiado todo.",
+                "conf": "confirmado",
+                "fecha": "5 sept. 1722",
+                "fecha_iso": "1722-09-05",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S2"
+              },
+              {
+                "id": "tema-reg-1722-09-quema-visa",
+                "tema": "Quemar los papeles del Visa",
+                "detalle": "Un decreto manda revisar y quemar todos los registros del Visa. Dicen que es para dar paz a las familias. Otros ven que con el humo se van las pruebas de los favores.",
+                "conf": "confirmado",
+                "fecha": "21 sept. 1722",
+                "fecha_iso": "1722-09-21",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S3"
+              },
+              {
+                "id": "tema-reg-1722-09-universidades",
+                "tema": "Dos universidades para los jesuitas",
+                "detalle": "Dijon y Pau piden universidad, y detrás están los jesuitas. París y otras ocho universidades se oponen. El rector consigue dos horas a solas con el Regente.",
+                "conf": "confirmado",
+                "fecha": "Sept. 1722",
+                "fecha_iso": "1722-09-15",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S4"
+              },
+              {
+                "id": "tema-reg-1722-09-fuerte",
+                "tema": "El fuerte de Montreuil",
+                "detalle": "El regimiento del Rey ataca y defiende durante diez días un fuerte de verdad, con minas y cañones, para enseñarle la guerra. Cuesta caro, y al ensayar la horca de un espía de paja se fuerza a un artesano a hacer de verdugo.",
+                "conf": "confirmado",
+                "fecha": "20 sept. 1722",
+                "fecha_iso": "1722-09-20",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S5"
+              },
+              {
+                "id": "tema-reg-1722-09-embajadores-reims",
+                "tema": "Una palabra en la puerta: «Pour»",
+                "detalle": "Los embajadores no irán a Reims si en su alojamiento no se escribe con tiza «Para el embajador de…». Sin ese «Pour», dicen, se les trata como a cualquiera. Los príncipes no quieren compartirlo.",
+                "conf": "confirmado",
+                "fecha": "Sept. 1722",
+                "fecha_iso": "1722-09-12",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S6"
+              },
+              {
+                "id": "tema-reg-1722-09-perdones",
+                "tema": "Los perdones de la consagración",
+                "detalle": "Quien quiera el perdón del Rey debe entregarse preso en Reims con su expediente. El Gran Limosnero, Rohan, decide quién sale. Los asesinos con amigos ya están en camino.",
+                "conf": "confirmado",
+                "fecha": "Sept. 1722",
+                "fecha_iso": "1722-09-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S7"
+              },
+              {
+                "id": "tema-reg-1722-09-dubois-armenonville",
+                "tema": "Dubois regaña al guardasellos",
+                "detalle": "Armenonville iba a preguntar al Regente qué magistrados van a Reims. Dubois le dice que antes se lo pregunte a él. ¿El primer ministro es jefe de los demás ministros o uno entre ellos?",
+                "conf": "confirmado",
+                "fecha": "7 sept. 1722",
+                "fecha_iso": "1722-09-07",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
+                  ]
+                },
+                "codigo": "S8"
+              }
+            ],
+            "agentes": [],
+            "resumen": "Dubois estrena su título: choca con el guardasellos y con la caballería. El Parlamento registra por orden, y todo se prepara para Reims."
           },
           {
             "mes": "1722-10",
@@ -21293,23 +22028,363 @@
                   "fuentes": [
                     "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
                     "Michel Antoine, Louis XV (Fayard, 1989)"
+                  ],
+                  "codigo": "O1"
+                },
+                "codigo": "O1"
+              },
+              {
+                "id": "tema-reg-1722-10-contrato-actos",
+                "tema": "El control de los contratos",
+                "detalle": "Todo acto ante notario pagará un impuesto, también en París, que siempre estuvo exento. Es mucho dinero, y pone los testamentos y las dotes de las familias en manos de los recaudadores.",
+                "conf": "confirmado",
+                "fecha": "10 oct. 1722",
+                "fecha_iso": "1722-10-10",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), octubre de 1722"
                   ]
-                }
+                },
+                "codigo": "O2"
+              },
+              {
+                "id": "tema-reg-1722-10-taxados",
+                "tema": "Los nuevos ricos pagan",
+                "detalle": "Se gravan las fortunas hechas con el Sistema, y se deja pagar en acciones contadas a 5.000 libras. Los gravados se encogen de hombros: tampoco se pagó del todo a la Cámara de Justicia.",
+                "conf": "confirmado",
+                "fecha": "3 oct. 1722",
+                "fecha_iso": "1722-10-03",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), octubre de 1722"
+                  ]
+                },
+                "codigo": "O3"
+              },
+              {
+                "id": "tema-reg-1722-10-caza",
+                "tema": "La caza no se alquila",
+                "detalle": "Se prohíbe arrendar el derecho de caza: es un placer de reyes y de nobles, no un negocio. Muchos hidalgos pobres vivían de ese alquiler.",
+                "conf": "confirmado",
+                "fecha": "3 oct. 1722",
+                "fecha_iso": "1722-10-03",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), octubre de 1722"
+                  ]
+                },
+                "codigo": "O4"
+              },
+              {
+                "id": "tema-reg-1722-10-respuesta-zar",
+                "tema": "Por fin se contesta al zar",
+                "detalle": "Campredon lleva once meses esperando. Dubois le envía instrucciones: Francia quiere ganar a Rusia sin perder a Inglaterra. El zar pide rapidez y no quiere oír hablar de Londres.",
+                "conf": "confirmado",
+                "fecha": "14 oct. 1722",
+                "fecha_iso": "1722-10-14",
+                "expediente": {
+                  "fuentes": [
+                    "Arthur Desjardins, «Comment la Russie prit sa place en Europe», Revue des Deux Mondes, t. 119 (1893)"
+                  ]
+                },
+                "codigo": "O5"
+              },
+              {
+                "id": "tema-reg-1722-10-cartouche-cien",
+                "tema": "Ciento dos acusados en un solo decreto",
+                "detalle": "La cámara de vacaciones juzga de una vez a 102 cómplices de Cartouche. Vaciar las cárceles o mirar caso por caso: París tiene miedo a los ladrones, y también a los jueces con prisa.",
+                "conf": "confirmado",
+                "fecha": "14 oct. 1722",
+                "fecha_iso": "1722-10-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), octubre de 1722"
+                  ]
+                },
+                "codigo": "O6"
+              },
+              {
+                "id": "tema-reg-1722-10-noce-vuelve",
+                "tema": "Nocé vuelve durante la consagración",
+                "detalle": "Con la corte en Reims, el desterrado Nocé reaparece en París y trata a Madame d'Averne, la amante del Regente. Dubois lo sabe. ¿Se cierra los ojos o se le echa otra vez?",
+                "conf": "confirmado",
+                "fecha": "Oct. 1722",
+                "fecha_iso": "1722-10-27",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), octubre de 1722"
+                  ]
+                },
+                "codigo": "O7"
+              },
+              {
+                "id": "tema-reg-1722-10-oficios-ciudades",
+                "tema": "Nadie puja por las alcaldías",
+                "detalle": "Los cargos municipales salen a subasta para absorber el papel del Visa, y el papel no sube ni un dinero. Las ciudades piden comprarlos ellas mismas para no tener amo.",
+                "conf": "confirmado",
+                "fecha": "Oct. 1722",
+                "fecha_iso": "1722-10-20",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), octubre de 1722"
+                  ]
+                },
+                "codigo": "O8"
               }
             ],
             "agentes": []
           },
           {
             "mes": "1722-11",
-            "documentado": false,
-            "temas": [],
-            "agentes": []
+            "temas": [
+              {
+                "id": "tema-reg-1722-11-villers-chantilly",
+                "tema": "Villers-Cotterêts contra Chantilly",
+                "detalle": "De vuelta de Reims, el Regente y Monsieur le Duc reciben al Rey uno tras otro. Cada fiesta dice quién manda, y quién quiere mandar. Hay caídas de caballo, música y cuentas enormes.",
+                "conf": "confirmado",
+                "fecha": "Nov. 1722",
+                "fecha_iso": "1722-11-04",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722; relación de la consagración"
+                  ]
+                },
+                "codigo": "N1"
+              },
+              {
+                "id": "tema-reg-1722-11-averne",
+                "tema": "El Regente despide a Madame d'Averne",
+                "detalle": "Dice que su presencia en Versalles es mal ejemplo para el Rey. Otros ven la mano de Dubois, por su amistad con Nocé, o la del duque de Richelieu. El Regente vuelve a cenar con su mujer.",
+                "conf": "confirmado",
+                "fecha": "10 nov. 1722",
+                "fecha_iso": "1722-11-10",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
+                  ]
+                },
+                "codigo": "N2"
+              },
+              {
+                "id": "tema-reg-1722-11-yo-quiero",
+                "tema": "El Rey dice «quiero»",
+                "detalle": "Desde la consagración el Rey dice que su voluntad hace la ley. No quiere estudiar, se burla de Charost y manda salir a todos, también a Fréjus. Tiene doce años, y en tres meses será mayor de edad.",
+                "conf": "confirmado",
+                "fecha": "Nov. 1722",
+                "fecha_iso": "1722-11-16",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
+                  ]
+                },
+                "codigo": "N3"
+              },
+              {
+                "id": "tema-reg-1722-11-le-blanc",
+                "tema": "Las cuentas de La Jonchère",
+                "detalle": "Se nombran comisarios para revisar la caja de la guerra: oficiales pagados a medias, billetes en vez de dinero. Le Blanc, el ministro, dice que tenía órdenes del Regente. Sandrier, el cajero desaparecido en marzo, ha salido ahogado.",
+                "conf": "confirmado",
+                "fecha": "Nov. 1722",
+                "fecha_iso": "1722-11-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
+                  ]
+                },
+                "codigo": "N4"
+              },
+              {
+                "id": "tema-reg-1722-11-indiana",
+                "tema": "Un vestido prohibido en el teatro",
+                "detalle": "La actriz Dangeville sale a escena con una tela de la India, que está prohibida. Mil escudos de multa, aunque la protege el duque d'Aumont. Las damas de la corte las llevan en su casa.",
+                "conf": "confirmado",
+                "fecha": "Nov. 1722",
+                "fecha_iso": "1722-11-12",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
+                  ]
+                },
+                "codigo": "N5"
+              },
+              {
+                "id": "tema-reg-1722-11-testamento",
+                "tema": "El testamento que nadie quiere enseñar",
+                "detalle": "Con el nuevo control, abrir el testamento de la duquesa de Luynes es pagar y dejar que los recaudadores lo lean. Las grandes familias descubren que la ley también es para ellas.",
+                "conf": "confirmado",
+                "fecha": "Nov. 1722",
+                "fecha_iso": "1722-11-15",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
+                  ]
+                },
+                "codigo": "N6"
+              },
+              {
+                "id": "tema-reg-1722-11-madame-enferma",
+                "tema": "Madame se muere y lo sabe",
+                "detalle": "La madre del Regente volvió enferma de Reims. Acuden curanderos con remedios seguros, y ella los llama charlatanes. Al hijo que llora le pregunta: «¿No hay que morir?»",
+                "conf": "confirmado",
+                "fecha": "Nov. 1722",
+                "fecha_iso": "1722-11-25",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
+                  ]
+                },
+                "codigo": "N7"
+              },
+              {
+                "id": "tema-reg-1722-11-rohan-caballeria",
+                "tema": "Évreux espera órdenes",
+                "detalle": "El conde de Évreux va al Palacio Real y el Regente no tiene nada que decirle. Se nombran dos coroneles de caballería sin contar con él. O va a casa de Dubois o vende su cargo.",
+                "conf": "confirmado",
+                "fecha": "14 nov. 1722",
+                "fecha_iso": "1722-11-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
+                  ]
+                },
+                "codigo": "N8"
+              }
+            ],
+            "agentes": [],
+            "resumen": "La corte vuelve de Reims. El Rey dice «quiero», el Regente despide a su amante y se abren las cuentas de la guerra."
           },
           {
             "mes": "1722-12",
-            "documentado": false,
-            "temas": [],
-            "agentes": []
+            "temas": [
+              {
+                "id": "tema-reg-1722-12-madame",
+                "tema": "Muere Madame",
+                "detalle": "Isabel Carlota del Palatinado, madre del Regente, muere en Saint-Cloud. Hay que decidir el luto, el funeral y qué se hace con la gente de su casa. La corte pierde a la única que decía lo que pensaba.",
+                "conf": "confirmado",
+                "fecha": "8 dic. 1722",
+                "fecha_iso": "1722-12-08",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D1"
+              },
+              {
+                "id": "tema-reg-1722-12-almohadon",
+                "tema": "El almohadón de la duquesa",
+                "detalle": "En el entierro de Madame, la duquesa de Humières pone su almohadón a la altura del de Mademoiselle de Charolais, princesa de la sangre. La princesa escribe furiosa al Regente. Su hermano promete tirar duques por la ventana.",
+                "conf": "confirmado",
+                "fecha": "Dic. 1722",
+                "fecha_iso": "1722-12-12",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D2"
+              },
+              {
+                "id": "tema-reg-1722-12-duques-privilegios",
+                "tema": "¿Qué se quita a los duques?",
+                "detalle": "Humières pide excusas por orden del Rey, y lo hace con ligereza. La nobleza sin título aprovecha para pedir que se recorten los honores de los duques. Ellos buscan papeles viejos.",
+                "conf": "confirmado",
+                "fecha": "20 dic. 1722",
+                "fecha_iso": "1722-12-20",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D3"
+              },
+              {
+                "id": "tema-reg-1722-12-beaujolais-viaje",
+                "tema": "Beaujolais sale hacia España",
+                "detalle": "Firmado el contrato en el Louvre el 27 de noviembre, la hija del Regente, de ocho años, viaja a Madrid para criarse junto a don Carlos. Otra niña que cruza la frontera como prenda de un tratado.",
+                "conf": "probable",
+                "fecha": "1 dic. 1722",
+                "fecha_iso": "1722-12-01",
+                "expediente": {
+                  "fuentes": [
+                    "Philippine-Élisabeth d'Orléans, viaje a España; fecha de salida sin cotejar en fuente primaria"
+                  ]
+                },
+                "codigo": "D4"
+              },
+              {
+                "id": "tema-reg-1722-12-acciones",
+                "tema": "Las acciones suben un solo día",
+                "detalle": "Las acciones de la Compañía saltan a 2.000 libras el día en que Monsieur le Duc quiere vender las suyas, y caen después. Alguien maneja todavía el precio del papel.",
+                "conf": "confirmado",
+                "fecha": "Dic. 1722",
+                "fecha_iso": "1722-12-10",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D5"
+              },
+              {
+                "id": "tema-reg-1722-12-academia",
+                "tema": "Dubois en la Academia",
+                "detalle": "Fontenelle recibe al cardenal entre los cuarenta y lo trata de «Monseñor», contra la costumbre de la casa, donde todos son iguales. A nadie le gusta el discurso. ¿Se compra la gloria de las letras con un ministerio?",
+                "conf": "confirmado",
+                "fecha": "4 dic. 1722",
+                "fecha_iso": "1722-12-04",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D6"
+              },
+              {
+                "id": "tema-reg-1722-12-bissy",
+                "tema": "Los tres tomos del cardenal de Bissy",
+                "detalle": "Bissy publica sus escritos a favor de la bula. Una denuncia anónima encuentra en ellos ataques al Rey, al Parlamento y hasta al Papa. El fiscal general no quiere tocarla.",
+                "conf": "confirmado",
+                "fecha": "15 dic. 1722",
+                "fecha_iso": "1722-12-15",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D7"
+              },
+              {
+                "id": "tema-reg-1722-12-le-blanc-chartres",
+                "tema": "Le Blanc resiste",
+                "detalle": "El duque de Chartres dice que no trabajará con otro ministro de la Guerra. Monsieur le Duc quiere su caída, y detrás está Madame de Prie, enemiga de su propia madre, a la que Le Blanc ama.",
+                "conf": "confirmado",
+                "fecha": "Dic. 1722",
+                "fecha_iso": "1722-12-14",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D8"
+              },
+              {
+                "id": "tema-reg-1722-12-florencia",
+                "tema": "Florencia no quiere ser feudo",
+                "detalle": "Toscana y Parma se resisten al tratado que las declara feudos del Imperio y las promete a don Carlos. El arreglo de Europa que Dubois da por inmóvil empieza a moverse.",
+                "conf": "confirmado",
+                "fecha": "Dic. 1722",
+                "fecha_iso": "1722-12-28",
+                "expediente": {
+                  "fuentes": [
+                    "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
+                  ]
+                },
+                "codigo": "D9"
+              }
+            ],
+            "agentes": [],
+            "resumen": "Muere Madame el 8 de diciembre. Duques y príncipes riñen hasta en su entierro, y todos miran ya hacia la mayoría de febrero."
           },
           {
             "mes": "1723-01",
@@ -21954,7 +23029,7 @@
               "resumen": "No acude al Consejo del 22 de febrero de 1722, el de la entrada de Dubois, con el canciller, los duques y los mariscales (Marais)."
             },
             {
-              "desde": "1722-08-13",
+              "desde": "1722-08-10",
               "estado": "exilio",
               "titular": {
                 "id": "p09",
@@ -27962,7 +29037,7 @@
               "nota": "Gobernador del Rey (hasta agosto de 1722)",
               "confianza": "confirmado",
               "fuente": "Base de personajes / Almanach royal 1722",
-              "nota_desde": "1722-08-13",
+              "nota_desde": "1722-08-10",
               "nota_previa": "Gobernador del Rey"
             },
             {
