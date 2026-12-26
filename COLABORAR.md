@@ -42,3 +42,5 @@ Con GitHub Pages activado (Settings → Pages → rama `main`, carpeta raíz) qu
 En GitHub no hay base de datos en vivo: todo se edita en `web/datos/`. El dueño puede subir retratos, imágenes de estancias y ocupantes desde la propia página pegando su llave de GitHub en *Partida → Llave de GitHub* (`js/github.js` hace los commits). A mano: Un retrato nuevo va en `web/datos/retratos/<id>.jpg` y su nombre de archivo se añade a `web/datos/indice.json`; igual para `estancias/`. Las partidas se guardan solo en el navegador de quien juega (exportables a archivo).
 
 `herramientas/empaquetar.py` sigue generando un archivo único (`dist/escritorio.html`) por si se quiere volver a publicar en Claude.
+
+Los rasgos del Perfil se consultan en `web/datos/rasgos.json`, que es una copia de las tablas del artefacto «Sistema cortesano». No se edita a mano: se cambia el artefacto y se corre `node herramientas/exportar_rasgos.cjs <artefacto.html>` (necesita Playwright). Los personajes solo guardan sus grados, sus pasiones, su eje y qué objetos los favorecen o compensan (`caracter.compensa`).

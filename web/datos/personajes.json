@@ -2857,143 +2857,28 @@
         "temple": "Se enciende pronto y se cansa pronto. Defiende una causa a gritos y luego la suelta.",
         "oficio": "Hace lo que le aconsejan y repite lo que ya sabe. Para gobernar le falta casi todo."
       },
-      "rasgos_v2": [
-        {
-          "n": "Presumido de victorias",
-          "rejilla": "yo",
-          "rol": "axial",
-          "objeto": "gloria",
-          "efecto": "Afán de lucirse",
-          "c": "am",
-          "d": "Si un acto público le sale bien, +0,10 más; en contra, si le sale mal, −0,10 más"
+      "compensa": {
+        "yo": {
+          "favor": "riqueza",
+          "contra": "casa"
         },
-        {
-          "n": "Especulador con suerte",
-          "rejilla": "yo",
-          "rol": "favor",
-          "objeto": "riqueza",
-          "efecto": "Olfato de negocio",
-          "c": "cu",
-          "d": "Una vez al mes ve una ganancia antes que nadie"
+        "otros": {
+          "favor": "riqueza",
+          "contra": "vida"
         },
-        {
-          "n": "Presumido de abuelos",
-          "rejilla": "yo",
-          "rol": "contra",
-          "objeto": "casa",
-          "efecto": "Sangre azul",
-          "c": "am",
-          "d": "Su presencia impone, +0,10 con los inferiores; en contra, −0,10 con quien tiene mejor cuna"
+        "orden": {
+          "favor": "rey",
+          "contra": "placer"
         },
-        {
-          "n": "Retador franco",
-          "rejilla": "otros",
-          "rol": "axial",
-          "objeto": "gloria",
-          "efecto": "Rivalidad sana",
-          "c": "am",
-          "d": "Su rival y él mejoran juntos, +0,10 con él; en contra, −0,10 con quien no quiere competir"
+        "temple": {
+          "favor": "placer",
+          "contra": "rey"
         },
-        {
-          "n": "Negociante",
-          "rejilla": "otros",
-          "rol": "favor",
-          "objeto": "riqueza",
-          "efecto": "Cuenta clara",
-          "c": "cu",
-          "d": "Dos veces al mes cierra un trato sin pleito"
-        },
-        {
-          "n": "Arrastrador al peligro",
-          "rejilla": "otros",
-          "rol": "contra",
-          "objeto": "vida",
-          "efecto": "Riesgo ajeno",
-          "c": "de",
-          "d": "Quien va con él corre su mismo peligro"
-        },
-        {
-          "n": "Competidor relajado",
-          "rejilla": "orden",
-          "rol": "axial",
-          "objeto": "gloria",
-          "efecto": "Punto de honra",
-          "c": "am",
-          "d": "Nadie se atreve a insultarlo dos veces; en contra, no puede dejar pasar la primera"
-        },
-        {
-          "n": "Atajador de trámites",
-          "rejilla": "orden",
-          "rol": "favor",
-          "objeto": "rey",
-          "efecto": "Salida negociada",
-          "c": "cu",
-          "d": "Una vez al mes resuelve un asunto sin aplicar el castigo"
-        },
-        {
-          "n": "Goloso",
-          "rejilla": "orden",
-          "rol": "contra",
-          "objeto": "placer",
-          "efecto": "Fiesta en regla",
-          "c": "am",
-          "d": "Nadie sale mal parado de una noche con él; en contra, quien se excede le sube el estrés +0,10"
-        },
-        {
-          "n": "Aficionado a los torneos",
-          "rejilla": "temple",
-          "rol": "axial",
-          "objeto": "gloria",
-          "efecto": "Fuego de competir",
-          "c": "am",
-          "d": "Un rival le quita el aburrimiento y la pereza; en contra, perder ante él le sube el estrés +0,25"
-        },
-        {
-          "n": "Probador de todo",
-          "rejilla": "temple",
-          "rol": "favor",
-          "objeto": "placer",
-          "efecto": "Risa contagiosa",
-          "c": "cu",
-          "d": "+0,10 con los presentes en una fiesta"
-        },
-        {
-          "n": "Cambiador de bando",
-          "rejilla": "temple",
-          "rol": "contra",
-          "objeto": "rey",
-          "efecto": "Nervio de gobierno",
-          "c": "am",
-          "d": "La presión le hace rendir más; en contra, un mes sin nada que decidir le sube el estrés +0,10"
-        },
-        {
-          "n": "Soldado de desfile",
-          "rejilla": "oficio",
-          "rol": "axial",
-          "objeto": "gloria",
-          "efecto": "Oficio premiado",
-          "c": "am",
-          "d": "Un buen trabajo le da +0,10 con quien lo ve; en contra, si no se lo reconocen, le sube el estrés +0,10"
-        },
-        {
-          "n": "Aprendiz de cambista",
-          "rejilla": "oficio",
-          "rol": "favor",
-          "objeto": "riqueza",
-          "efecto": "Precio puesto",
-          "c": "cu",
-          "d": "Siempre cobra lo que hace, aunque salga mal"
-        },
-        {
-          "n": "Aprendiz de ministro",
-          "rejilla": "oficio",
-          "rol": "contra",
-          "objeto": "rey",
-          "efecto": "Prisa por mandar",
-          "c": "am",
-          "d": "Aprende el doble de rápido junto a un poderoso; en contra, una vez al mes se toma una autoridad que no tiene"
+        "oficio": {
+          "favor": "riqueza",
+          "contra": "rey"
         }
-      ]
+      }
     }
   },
   {
@@ -3415,143 +3300,28 @@
         "temple": "No se altera ni en los peores momentos. Tampoco olvida una ofensa.",
         "oficio": "Una canción suya hace más daño que un pleito, y ella sabe cuándo soltarla."
       },
-      "rasgos_v2": [
-        {
-          "n": "Fanfarrona",
-          "rejilla": "yo",
-          "rol": "axial",
-          "objeto": "propio",
-          "efecto": "Excelencia",
-          "c": "cu",
-          "d": "+1 en su mejor habilidad"
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "demas"
         },
-        {
-          "n": "Presumida de abuelos",
-          "rejilla": "yo",
-          "rol": "favor",
-          "objeto": "casa",
-          "efecto": "Buena boda",
-          "c": "cu",
-          "d": "Una vez al mes recibe una propuesta de alianza"
+        "otros": {
+          "favor": "casa",
+          "contra": "gloria"
         },
-        {
-          "n": "Dama de moda",
-          "rejilla": "yo",
-          "rol": "contra",
-          "objeto": "demas",
-          "efecto": "Exclusividad",
-          "c": "de",
-          "d": "−0,10 con quien tiene sus objetos en contra"
+        "orden": {
+          "favor": "rey",
+          "contra": "demas"
         },
-        {
-          "n": "Distante",
-          "rejilla": "otros",
-          "rol": "axial",
-          "objeto": "propio",
-          "efecto": "Magnetismo",
-          "c": "cu",
-          "d": "Todos la miran al entrar, +0,25 con los desconocidos"
+        "temple": {
+          "favor": "rey",
+          "contra": "gloria"
         },
-        {
-          "n": "Guardadora de rangos",
-          "rejilla": "otros",
-          "rol": "favor",
-          "objeto": "casa",
-          "efecto": "Secreto de familia",
-          "c": "cu",
-          "d": "Una vez al mes tapa un escándalo de los suyos"
-        },
-        {
-          "n": "Jueza de héroes",
-          "rejilla": "otros",
-          "rol": "contra",
-          "objeto": "gloria",
-          "efecto": "Guante en el suelo",
-          "c": "de",
-          "d": "No responde a un desafío, −0,10 con los presentes"
-        },
-        {
-          "n": "Mujer a su aire",
-          "rejilla": "orden",
-          "rol": "axial",
-          "objeto": "propio",
-          "efecto": "Dominio de sí",
-          "c": "cu",
-          "d": "Una provocación no le hace romper sus propias reglas"
-        },
-        {
-          "n": "Atajadora de trámites",
-          "rejilla": "orden",
-          "rol": "favor",
-          "objeto": "rey",
-          "efecto": "Salida negociada",
-          "c": "cu",
-          "d": "Una vez al mes resuelve un asunto sin aplicar el castigo"
-        },
-        {
-          "n": "Invitada incómoda",
-          "rejilla": "orden",
-          "rol": "contra",
-          "objeto": "demas",
-          "efecto": "Trato desigual",
-          "c": "de",
-          "d": "−0,10 con quien descubre que con otros se porta mejor"
-        },
-        {
-          "n": "Serena en su mérito",
-          "rejilla": "temple",
-          "rol": "axial",
-          "objeto": "propio",
-          "efecto": "Ánimo entero",
-          "c": "cu",
-          "d": "Una derrota le sube el estrés la mitad que a los demás"
-        },
-        {
-          "n": "Consejera serena",
-          "rejilla": "temple",
-          "rol": "favor",
-          "objeto": "rey",
-          "efecto": "Consejo frío",
-          "c": "cu",
-          "d": "Una vez al mes evita una decisión tomada con ira"
-        },
-        {
-          "n": "Jugadora serena",
-          "rejilla": "temple",
-          "rol": "contra",
-          "objeto": "gloria",
-          "efecto": "Bostezo en el desfile",
-          "c": "de",
-          "d": "−0,10 con quien organiza un acto en su honor"
-        },
-        {
-          "n": "Ensayista de sí",
-          "rejilla": "oficio",
-          "rol": "axial",
-          "objeto": "propio",
-          "efecto": "Afán de mejorar",
-          "c": "cu",
-          "d": "Sube de pericia en la mitad de tiempo"
-        },
-        {
-          "n": "Caricaturista",
-          "rejilla": "oficio",
-          "rol": "favor",
-          "objeto": "demas",
-          "efecto": "Trato ensayado",
-          "c": "cu",
-          "d": "Una vez al mes una reunión difícil le sale bien"
-        },
-        {
-          "n": "Jugadora de estrategia",
-          "rejilla": "oficio",
-          "rol": "contra",
-          "objeto": "gloria",
-          "efecto": "Encargo a medias",
-          "c": "de",
-          "d": "Abandona lo que ya no le divierte, −0,10 con quien lo encargó"
+        "oficio": {
+          "favor": "demas",
+          "contra": "gloria"
         }
-      ]
+      }
     }
   },
   {
@@ -4101,143 +3871,28 @@
         "temple": "Estalla por una sospecha. Después suplica, promete y vuelve a insistir, sin soltar nunca el asunto.",
         "oficio": "Es agudo y tiene la réplica rápida, pero le falta práctica en los negocios."
       },
-      "rasgos_v2": [
-        {
-          "n": "Libertino en ciernes",
-          "rejilla": "yo",
-          "rol": "axial",
-          "objeto": "placer",
-          "efecto": "Alegría",
-          "c": "cu",
-          "d": "Quien se divierte con él baja −0,25 de estrés"
+      "compensa": {
+        "yo": {
+          "favor": "amor",
+          "contra": "casa"
         },
-        {
-          "n": "Presumido de amores",
-          "rejilla": "yo",
-          "rol": "favor",
-          "objeto": "amor",
-          "efecto": "Ilusión de pretendiente",
-          "c": "cu",
-          "d": "Cortejar le baja el estrés −0,10 una vez al mes"
+        "otros": {
+          "favor": "riqueza",
+          "contra": "amor"
         },
-        {
-          "n": "Heredero rebelde",
-          "rejilla": "yo",
-          "rol": "contra",
-          "objeto": "casa",
-          "efecto": "Descastado",
-          "c": "de",
-          "d": "Falta a los actos de familia, −0,10 con sus parientes"
+        "orden": {
+          "favor": "riqueza",
+          "contra": "casa"
         },
-        {
-          "n": "Catador severo",
-          "rejilla": "otros",
-          "rol": "axial",
-          "objeto": "placer",
-          "efecto": "Fiesta viva",
-          "c": "cu",
-          "d": "Donde él está nadie se aburre, +0,10 con los presentes"
+        "temple": {
+          "favor": "vida",
+          "contra": "amor"
         },
-        {
-          "n": "Revisor de cuentas",
-          "rejilla": "otros",
-          "rol": "favor",
-          "objeto": "riqueza",
-          "efecto": "Cuenta clara",
-          "c": "cu",
-          "d": "Una vez al mes cierra un trato sin pleito"
-        },
-        {
-          "n": "Celoso",
-          "rejilla": "otros",
-          "rol": "contra",
-          "objeto": "amor",
-          "efecto": "Celos",
-          "c": "am",
-          "d": "Una vez al mes descubre a un rival de amor; en contra, acusa sin motivo, −0,10 con quien quiere"
-        },
-        {
-          "n": "Hedonista",
-          "rejilla": "orden",
-          "rol": "axial",
-          "objeto": "placer",
-          "efecto": "Gusto sin amo",
-          "c": "cu",
-          "d": "Dos veces al mes rechaza una moda y otros lo siguen"
-        },
-        {
-          "n": "Apostador prudente",
-          "rejilla": "orden",
-          "rol": "favor",
-          "objeto": "riqueza",
-          "efecto": "Redondeo",
-          "c": "cu",
-          "d": "Una vez al mes cierra un trato cediendo un poco, +0,10 con el otro"
-        },
-        {
-          "n": "Bígamo sentimental",
-          "rejilla": "orden",
-          "rol": "contra",
-          "objeto": "casa",
-          "efecto": "Luto sin guardar",
-          "c": "de",
-          "d": "−0,10 con la familia en cada ceremonia"
-        },
-        {
-          "n": "Bebedor bravo",
-          "rejilla": "temple",
-          "rol": "axial",
-          "objeto": "placer",
-          "efecto": "Buen humor",
-          "c": "cu",
-          "d": "Ninguna pena le quita el sueño más de una noche"
-        },
-        {
-          "n": "Peleador herido",
-          "rejilla": "temple",
-          "rol": "favor",
-          "objeto": "vida",
-          "efecto": "Buen pulso en el riesgo",
-          "c": "cu",
-          "d": "Un peligro conocido no le sube el estrés"
-        },
-        {
-          "n": "Marido de mucho genio",
-          "rejilla": "temple",
-          "rol": "contra",
-          "objeto": "amor",
-          "efecto": "Escena de celos",
-          "c": "am",
-          "d": "Una vez al mes descubre una mentira de amor; en contra, −0,25 con quien quiere si no la había"
-        },
-        {
-          "n": "Cómico principiante",
-          "rejilla": "oficio",
-          "rol": "axial",
-          "objeto": "placer",
-          "efecto": "Alegría de taller",
-          "c": "cu",
-          "d": "Quien trabaja con él baja −0,10 de estrés"
-        },
-        {
-          "n": "Vendedor simpático",
-          "rejilla": "oficio",
-          "rol": "favor",
-          "objeto": "riqueza",
-          "efecto": "Trato ingenioso",
-          "c": "cu",
-          "d": "Una vez al mes cierra un negocio que parecía perdido"
-        },
-        {
-          "n": "Aficionado distraído",
-          "rejilla": "oficio",
-          "rol": "contra",
-          "objeto": "propio",
-          "efecto": "Estudio a medias",
-          "c": "de",
-          "d": "Una vez al año no sabe algo que se le supone"
+        "oficio": {
+          "favor": "riqueza",
+          "contra": "propio"
         }
-      ]
+      }
     }
   },
   {
@@ -13408,143 +13063,28 @@
         "temple": "Responde en el acto y en voz alta. Una vez que toma partido, no da marcha atrás.",
         "oficio": "Tiene ingenio para salirse con la suya, pero poca práctica en los negocios de la corte."
       },
-      "rasgos_v2": [
-        {
-          "n": "Noble con aspiraciones",
-          "rejilla": "yo",
-          "rol": "axial",
-          "objeto": "casa",
-          "efecto": "Orgullo de casa",
-          "c": "am",
-          "d": "+0,10 con los de buena cuna; en contra, −0,10 con los recién llegados"
+      "compensa": {
+        "yo": {
+          "favor": "propio",
+          "contra": "amor"
         },
-        {
-          "n": "Mujer de gusto",
-          "rejilla": "yo",
-          "rol": "favor",
-          "objeto": "propio",
-          "efecto": "Buena presencia",
-          "c": "cu",
-          "d": "Opinión +0,10, solo la primera vez que la ven"
+        "otros": {
+          "favor": "gloria",
+          "contra": "propio"
         },
-        {
-          "n": "Casada codiciada",
-          "rejilla": "yo",
-          "rol": "contra",
-          "objeto": "amor",
-          "efecto": "Compromiso flojo",
-          "c": "de",
-          "d": "Una vez al mes falta a una promesa, −0,10 con quien la quiere"
+        "orden": {
+          "favor": "gloria",
+          "contra": "demas"
         },
-        {
-          "n": "Guardadora de rangos",
-          "rejilla": "otros",
-          "rol": "axial",
-          "objeto": "casa",
-          "efecto": "Trato de cuna",
-          "c": "am",
-          "d": "Cada cual recibe el trato que le toca, +0,10 con los de buena casa; en contra, −0,10 con quien no tiene apellido"
+        "temple": {
+          "favor": "demas",
+          "contra": "amor"
         },
-        {
-          "n": "Rival seria",
-          "rejilla": "otros",
-          "rol": "favor",
-          "objeto": "gloria",
-          "efecto": "Golpe guardado",
-          "c": "cu",
-          "d": "Una vez al mes sorprende cuando nadie lo espera"
-        },
-        {
-          "n": "Criticona",
-          "rejilla": "otros",
-          "rol": "contra",
-          "objeto": "propio",
-          "efecto": "Vara propia",
-          "c": "am",
-          "d": "Acierta con quien se esfuerza, +0,10 con él; en contra, −0,10 con quien se descuida"
-        },
-        {
-          "n": "Heredera relajada",
-          "rejilla": "orden",
-          "rol": "axial",
-          "objeto": "casa",
-          "efecto": "Usos de familia",
-          "c": "am",
-          "d": "Sabe qué corresponde en cada boda, luto o herencia, +0,10 con los suyos; en contra, quien falta a ellos le sube el estrés +0,10"
-        },
-        {
-          "n": "Fanfarrona simpática",
-          "rejilla": "orden",
-          "rol": "favor",
-          "objeto": "gloria",
-          "efecto": "Reto aplazado",
-          "c": "cu",
-          "d": "Una vez al mes evita un duelo sin quedar por cobarde"
-        },
-        {
-          "n": "Provocadora de salón",
-          "rejilla": "orden",
-          "rol": "contra",
-          "objeto": "demas",
-          "efecto": "Plante",
-          "c": "am",
-          "d": "Se niega a saludar a quien desprecia, y le baja el estrés −0,10; en contra, −0,10 con los presentes"
-        },
-        {
-          "n": "Tía alegre",
-          "rejilla": "temple",
-          "rol": "axial",
-          "objeto": "casa",
-          "efecto": "Calor de hogar",
-          "c": "am",
-          "d": "Dormir en su casa le baja el estrés −0,10; en contra, una pelea de familia se lo sube +0,25"
-        },
-        {
-          "n": "Alma de su círculo",
-          "rejilla": "temple",
-          "rol": "favor",
-          "objeto": "demas",
-          "efecto": "Respuesta rápida",
-          "c": "cu",
-          "d": "Una vez al mes corta a un pesado sin ofender a los demás"
-        },
-        {
-          "n": "Coqueta alegre",
-          "rejilla": "temple",
-          "rol": "contra",
-          "objeto": "amor",
-          "efecto": "Cita olvidada",
-          "c": "de",
-          "d": "Una vez al mes no aparece, −0,10 con quien la esperaba"
-        },
-        {
-          "n": "Dibujante de escudos",
-          "rejilla": "oficio",
-          "rol": "axial",
-          "objeto": "casa",
-          "efecto": "Oficio heredado",
-          "c": "am",
-          "d": "Una vez al mes un secreto de familia le resuelve un trabajo; en contra, no acepta que un extraño lo mejore"
-        },
-        {
-          "n": "Cantante de cocina",
-          "rejilla": "oficio",
-          "rol": "favor",
-          "objeto": "placer",
-          "efecto": "Ambiente",
-          "c": "cu",
-          "d": "Una vez al mes levanta una velada que iba mal"
-        },
-        {
-          "n": "Imitadora",
-          "rejilla": "oficio",
-          "rol": "contra",
-          "objeto": "demas",
-          "efecto": "Cliente ignorado",
-          "c": "de",
-          "d": "−0,10 con quien no es de su grupo y espera su trabajo"
+        "oficio": {
+          "favor": "placer",
+          "contra": "demas"
         }
-      ]
+      }
     }
   },
   {
@@ -14038,143 +13578,28 @@
         "temple": "Aguantó durante décadas el mal genio de su marido sin responder. Lo que empieza, lo sostiene en silencio.",
         "oficio": "Hace lo de siempre, como siempre, y lo hace bien. No improvisa."
       },
-      "rasgos_v2": [
-        {
-          "n": "Sierva de Dios",
-          "rejilla": "yo",
-          "rol": "axial",
-          "objeto": "dios",
-          "efecto": "Amparo",
-          "c": "cu",
-          "d": "Solo teme a Dios; la amenaza de un hombre no le sube el estrés"
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "propio"
         },
-        {
-          "n": "Sirvienta de su sangre",
-          "rejilla": "yo",
-          "rol": "favor",
-          "objeto": "casa",
-          "efecto": "Raíces",
-          "c": "cu",
-          "d": "Su apellido le abre cualquier puerta la primera vez"
+        "otros": {
+          "favor": "vida",
+          "contra": "placer"
         },
-        {
-          "n": "Sin voz",
-          "rejilla": "yo",
-          "rol": "contra",
-          "objeto": "propio",
-          "efecto": "Vergüenza",
-          "c": "de",
-          "d": "Ser el centro de las miradas le sube el estrés +0,25"
+        "orden": {
+          "favor": "casa",
+          "contra": "propio"
         },
-        {
-          "n": "Confidente espiritual",
-          "rejilla": "otros",
-          "rol": "axial",
-          "objeto": "dios",
-          "efecto": "Autoridad de fe",
-          "c": "cu",
-          "d": "Los devotos le creen a ella antes que a cualquier otro"
+        "temple": {
+          "favor": "casa",
+          "contra": "placer"
         },
-        {
-          "n": "Cuidadora discreta",
-          "rejilla": "otros",
-          "rol": "favor",
-          "objeto": "vida",
-          "efecto": "Mal callado",
-          "c": "cu",
-          "d": "Una vez al mes oculta que está enferma"
-        },
-        {
-          "n": "Asceta amable",
-          "rejilla": "otros",
-          "rol": "contra",
-          "objeto": "placer",
-          "efecto": "Ambiente helado",
-          "c": "de",
-          "d": "Nadie se divierte si ella está delante"
-        },
-        {
-          "n": "Hija de la Iglesia",
-          "rejilla": "orden",
-          "rol": "axial",
-          "objeto": "dios",
-          "efecto": "Conciencia firme",
-          "c": "cu",
-          "d": "Ni una orden ni un soborno la hacen faltar a su fe"
-        },
-        {
-          "n": "Hija obediente",
-          "rejilla": "orden",
-          "rol": "favor",
-          "objeto": "casa",
-          "efecto": "Deber de sangre",
-          "c": "cu",
-          "d": "Cumple lo que su casa espera de ella aunque le cueste"
-        },
-        {
-          "n": "Humillada por deber",
-          "rejilla": "orden",
-          "rol": "contra",
-          "objeto": "propio",
-          "efecto": "Culpa fácil",
-          "c": "de",
-          "d": "Se cree culpable, y le echan culpas ajenas"
-        },
-        {
-          "n": "Orante de quietud",
-          "rejilla": "temple",
-          "rol": "axial",
-          "objeto": "dios",
-          "efecto": "Esperanza",
-          "c": "cu",
-          "d": "La peor noticia no le quita las ganas de seguir"
-        },
-        {
-          "n": "Matriarca imperturbable",
-          "rejilla": "temple",
-          "rol": "favor",
-          "objeto": "casa",
-          "efecto": "Fuerza de los suyos",
-          "c": "cu",
-          "d": "Un peligro para su familia le borra el cansancio y el miedo"
-        },
-        {
-          "n": "Abstinente serena",
-          "rejilla": "temple",
-          "rol": "contra",
-          "objeto": "placer",
-          "efecto": "Nervios de fiesta",
-          "c": "de",
-          "d": "Una fiesta le sube el estrés +0,25"
-        },
-        {
-          "n": "Catequista de aldea",
-          "rejilla": "oficio",
-          "rol": "axial",
-          "objeto": "dios",
-          "efecto": "Vocación",
-          "c": "cu",
-          "d": "Su trabajo le baja el estrés −0,25 una vez al mes"
-        },
-        {
-          "n": "Ama de llaves",
-          "rejilla": "oficio",
-          "rol": "favor",
-          "objeto": "casa",
-          "efecto": "Trabajo por los suyos",
-          "c": "cu",
-          "d": "Su familia le perdona cualquier error de oficio"
-        },
-        {
-          "n": "Bordadora sin firma",
-          "rejilla": "oficio",
-          "rol": "contra",
-          "objeto": "propio",
-          "efecto": "Talento negado",
-          "c": "de",
-          "d": "No se presenta a un puesto que podría ganar"
+        "oficio": {
+          "favor": "casa",
+          "contra": "propio"
         }
-      ]
+      }
     }
   },
   {

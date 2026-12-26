@@ -164,6 +164,9 @@ function perfilV2El(c,body){
    8 ejes en 4 rejillas 4×4 (−2, −1, +1, +2) + objetos. Los rasgos visibles son derivados. */
 let CARACTER=null;
 function setCaracterData(d){CARACTER=d&&d.version===1?d:null}
+/* Tablas de rasgos (datos/rasgos.json): copia generada del artefacto Sistema cortesano */
+let RASGOS=null;
+function setRasgosData(d){RASGOS=d&&d.version===1?d:null}
 function carValor(k,c){
   if(k.startsWith("obj:"))return c.objetos?.[k.slice(4)];
   return c.ejes?.[k];
@@ -236,18 +239,34 @@ const CAR_SIG={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"};
 const CAR_ROL={axial:"Axial",favor:"A favor",contra:"Contrapeso"};
 function carObjNombre(o,v2){return (v2&&o.nombre_v2)||o.nombre}
 /* Tres rasgos por rejilla, junto a su cuadrícula. El rasgo es quién es (nombre de su casilla): el axial
-   (su eje), el más favorable y el contrapeso (ambiguo o negativo). Su efecto va debajo. */
+   (su eje), el más favorable y el contrapeso (ambiguo o negativo). Nada de esto se escribe en el personaje:
+   se consulta en RASGOS con sus grados y pasiones; él solo dice qué objetos lo favorecen y cuáles lo compensan. */
+const CAR_ELIGE={ /* [campo de la casilla, color] por orden de preferencia; 1 = propios, 2 = del nivel */
+  axial:[[2,"cu"],[2,"am"],[2,"de"],[1,"cu"],[1,"am"],[1,"de"]],
+  favor:[[1,"cu"],[2,"cu"],[1,"am"],[2,"am"]],
+  contra:[[1,"de"],[2,"de"],[1,"am"],[2,"am"]]};
+function carRasgos(k,rejilla){
+  const g=(CARACTER.rejillas||[]).find(r=>r.id===rejilla), T=RASGOS?.casillas?.[rejilla]; if(!g||!T||!k.eje)return [];
+  const c=carCasilla(k.ejes?.[g.x]), f=carCasilla(k.ejes?.[g.y]); if(c==null||f==null)return [];
+  const q=k.compensa?.[rejilla]||{}, F=k.sexo==="F";
+  return [["axial",k.eje],["favor",q.favor],["contra",q.contra]].map(([rol,o])=>{
+    const z=T[o]?.[k.objetos?.[o]]?.[f*4+c]; if(!z)return null;
+    let e=null;
+    for(const [campo,color] of CAR_ELIGE[rol]){e=z[campo].map(i=>RASGOS.efectos[i]).find(x=>x[0]===color);if(e)break}
+    return {rol,objeto:o,n:F&&z[3]||z[0],efecto:e?{c:e[0],n:e[1],d:F&&e[3]||e[2]}:null};
+  }).filter(Boolean);
+}
 function carRasgosEl(k,rejilla){
-  const rs=(k.rasgos_v2||[]).filter(r=>r.rejilla===rejilla); if(!rs.length)return null;
+  const rs=carRasgos(k,rejilla); if(!rs.length)return null;
   const u=el("ul",{class:"car-rasgos"});
   rs.forEach(r=>{
-    const m=CAR_RASGO[r.c]||["",""], o=(CARACTER.objetos||[]).find(x=>x.id===r.objeto), v=k.objetos?.[r.objeto];
+    const e=r.efecto, m=CAR_RASGO[e?.c]||["",""], o=(CARACTER.objetos||[]).find(x=>x.id===r.objeto), v=k.objetos?.[r.objeto];
     u.append(el("li",{class:r.rol==="axial"?"axial":null},
       el("span",{class:"car-emo","aria-hidden":"true"},o?.emojis?.[v]||"·"),
       el("span",{},
         el("b",{},r.n),
-        el("small",{class:"car-rol"},(CAR_ROL[r.rol]||"")+(o?" · "+carObjNombre(o,true)+" "+(CAR_SIG[v]||""):"")),
-        el("small",{class:"car-efecto"},el("span",{role:"img","aria-label":m[1],title:m[1]},m[0])," "+r.efecto+": "+r.d.charAt(0).toLowerCase()+r.d.slice(1)+"."))));
+        el("small",{class:"car-rol"},CAR_ROL[r.rol]+(o?" · "+carObjNombre(o,true)+" "+(CAR_SIG[v]||""):"")),
+        e?el("small",{class:"car-efecto"},el("span",{role:"img","aria-label":m[1],title:m[1]},m[0])," "+e.n+": "+e.d+"."):null)));
   });
   return u;
 }
@@ -268,7 +287,7 @@ function caracterEl(c,body){
   const eje=k0.eje&&(CARACTER.objetos||[]).find(o=>o.id===k0.eje);
   if(eje)body.append(el("p",{class:"car-eje"},el("span",{class:"car-emo","aria-hidden":"true"},eje.emojis?.[v2?k0.objetos?.[eje.id]??1:2]||""),el("span",{},"Eje principal: ",el("b",{},carObjNombre(eje,true)))));
   body.append(el("div",{class:"car-rejillas"},...CARACTER.rejillas.map(r=>carRejillaEl(r,k))));
-  if(k.rasgos_v2?.length)body.append(el("p",{class:"note car-ley"},"Efecto de cada rasgo: 🟢 cualidad · 🟡 ambiguo · 🔴 defecto"));
+  if(v2&&RASGOS)body.append(el("p",{class:"note car-ley"},"Efecto de cada rasgo: 🟢 cualidad · 🟡 ambiguo · 🔴 defecto"));
   if(v2)carPasionesEl(k,body);
   const ds=v2?[]:carDerivados(k);
   if(ds.length){
