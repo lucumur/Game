@@ -1,10 +1,12 @@
-/* Copia las tablas del artefacto «Sistema cortesano» a web/datos/rasgos.json, que es lo que consulta el Perfil.
-   Uso:  node herramientas/exportar_rasgos.cjs <artefacto.html>      (necesita Playwright con Chromium)
-   No edites rasgos.json a mano: cambia el artefacto y vuelve a correr esto.
-   El artefacto expone window.SISTEMA_RASGOS = {rejillas, nombre(g,o,i,x,y), rasgos(g,o,i,x,y)}. */
-const fs=require("fs"), path=require("path"), {pathToFileURL}=require("url");
-const {chromium}=require("playwright");
-const SALIDA=path.join(__dirname,"..","web","datos","rasgos.json");
+/* Edita y revisa web/datos/rasgos.json, la única fuente de los rasgos (pestaña Personajes › Rasgos y ficha de Perfil).
+   Uso:  node herramientas/rasgos.cjs nombre "<nombre actual>" "<nuevo>" ["<femenino>"]
+         node herramientas/rasgos.cjs efecto "<rasgo>" "<texto actual>" "<texto nuevo>" ["<rasgo nuevo>"] [cu|am|de]
+         node herramientas/rasgos.cjs revisar
+   Casilla: [nombre, efectos propios, efectos del nivel, femenino o null, números o null]; índice = fila*4+columna, desde −2.
+   Efecto: [cu cualidad | am ambigua | de defecto, nombre, texto, texto en femenino si cambia].
+   El femenino se propone solo; si no suena bien, se da a mano. */
+const fs=require("fs"), path=require("path");
+const RUTA=path.join(__dirname,"..","web","datos","rasgos.json");
 
 /* ---------- Femenino de los nombres ---------- */
 const FRASES={"Figurín":"Dama de moda","Galán codiciado":"Dama codiciada","Marido sereno":"Esposa serena"};
@@ -55,37 +57,39 @@ function efectoF(t){
     .replace(/\bsí mismo\b/g,"sí misma").replace(/\bser el primero\b/g,"ser la primera").replace(/\bes honrado\b/g,"es honrada");
 }
 
-(async()=>{
-  const src=process.argv[2]; if(!src){console.error("Falta la ruta del artefacto");process.exit(1)}
-  const nav=await chromium.launch(), pag=await nav.newPage();
-  await pag.goto(pathToFileURL(path.resolve(src)).href);
-  const datos=await pag.evaluate(()=>{
-    const S=window.SISTEMA_RASGOS, OB=["demas","propio","dios","rey","casa","riqueza","gloria","amor","placer","vida"], out=[];
-    for(const g of S.rejillas)for(const o of OB)for(const i of [2,1,0,-1,-2])
-      (g.id==="oficio"?[-2,-1,1,2,3]:[-2,-1,1,2]).forEach((y,fi)=>[-2,-1,1,2].forEach((x,ci)=>
-        out.push({g:g.id,o,i,k:fi*4+ci,n:S.nombre(g,o,i,x,y),r:S.rasgos(g,o,i,x,y).map(r=>({c:r.c,n:r.n,d:r.d||"",f:r.f||"",e:r.e||"",niv:/^Del nivel/.test(r.w||"")}))})));
-    return out;
-  });
-  await nav.close();
-  const efectos=[], ix=new Map(), casillas={};
-  const id=r=>{
-    const d=r.d?r.d.slice(r.d.indexOf(": ")+2):r.f+"; en contra, "+r.e, f=efectoF(d), e=f===d?[r.c,r.n,d]:[r.c,r.n,d,f], q=JSON.stringify(e);
-    if(!ix.has(q)){ix.set(q,efectos.length);efectos.push(e)}
-    return ix.get(q);
-  };
-  for(const z of datos){
-    if(!z.n||!z.r.length)throw new Error("Casilla vacía: "+[z.g,z.o,z.i,z.k]);
-    const F=femenino(z.n), t=((casillas[z.g]??={})[z.o]??={})[z.i]??=[];
-    /* [nombre, efectos propios de la casilla, efectos del nivel, femenino si cambia] */
-    t[z.k]=[z.n,z.r.filter(r=>!r.niv).map(id),z.r.filter(r=>r.niv).map(id),...(F===z.n?[]:[F])];
-  }
-  const vistos=new Map(); datos.forEach(z=>vistos.set(z.g+z.n,(vistos.get(z.g+z.n)||0)+1));
-  const rep=[...vistos].filter(v=>v[1]>1); if(rep.length)console.warn("Nombres repetidos en una rejilla:",rep);
+const D=JSON.parse(fs.readFileSync(RUTA,"utf8")), J=JSON.stringify;
+function guardar(){
   /* Una línea por nivel y por efecto, para que los cambios se lean en el PR */
-  const J=JSON.stringify;
-  const txt='{\n"version":1,\n"nota":"Generado por herramientas/exportar_rasgos.cjs desde el artefacto Sistema cortesano. No editar a mano.",\n"casillas":{\n'
-    +Object.entries(casillas).map(([g,os])=>J(g)+":{\n"+Object.entries(os).map(([o,ns])=>J(o)+":{\n"+["2","1","0","-1","-2"].map(i=>J(i)+":"+J(ns[i])).join(",\n")+"}").join(",\n")+"}").join(",\n")
-    +'},\n"efectos":[\n'+efectos.map(e=>J(e)).join(",\n")+"\n]}\n";
-  JSON.parse(txt); fs.writeFileSync(SALIDA,txt);
-  console.log(datos.length+" casillas, "+efectos.length+" efectos, "+Math.round(Buffer.byteLength(txt)/1024)+" KB → web/datos/rasgos.json");
-})().catch(e=>{console.error(e);process.exit(1)});
+  const txt='{\n"version":1,\n"nota":'+J(D.nota)+',\n"casillas":{\n'
+    +Object.entries(D.casillas).map(([g,os])=>J(g)+":{\n"+Object.entries(os).map(([o,ns])=>J(o)+":{\n"+["2","1","0","-1","-2"].map(i=>J(i)+":"+J(ns[i])).join(",\n")+"}").join(",\n")+"}").join(",\n")
+    +'},\n"efectos":[\n'+D.efectos.map(e=>J(e)).join(",\n")+"\n]}\n";
+  JSON.parse(txt); fs.writeFileSync(RUTA,txt);
+}
+const casillas=()=>Object.entries(D.casillas).flatMap(([g,os])=>Object.entries(os).flatMap(([o,ns])=>Object.entries(ns).flatMap(([i,zs])=>zs.map((z,k)=>({g,o,i,k,z})))));
+function revisar(){
+  const mal=[], vistos=new Map();
+  for(const {g,o,i,k,z} of casillas()){
+    const d=[g,o,i,k].join("/");
+    if(!z?.[0])mal.push("Sin nombre: "+d);
+    if(!z[1].length&&!z[2].length)mal.push("Sin efectos: "+d);
+    if([...z[1],...z[2]].some(x=>!D.efectos[x]))mal.push("Efecto inexistente: "+d);
+    const q=g+"|"+z[0]; if(vistos.has(q))mal.push("Nombre repetido en la rejilla: "+z[0]+" ("+vistos.get(q)+" y "+d+")"); vistos.set(q,d);
+  }
+  console.log(mal.length?mal.join("\n"):"Bien: "+casillas().length+" casillas y "+D.efectos.length+" efectos."); return !mal.length;
+}
+const salir=m=>{console.error(m);process.exit(1)};
+const [orden,...a]=process.argv.slice(2);
+if(orden==="nombre"){
+  const hay=casillas().filter(c=>c.z[0]===a[0]);
+  if(hay.length!==1||!a[1])salir(hay.length+" casillas se llaman «"+a[0]+"»; tiene que ser una, y hace falta el nombre nuevo.");
+  const f=a[2]||femenino(a[1]), z=hay[0].z; z[0]=a[1]; z[3]=f===a[1]?null:f;
+  if(revisar()){guardar();console.log(a[0]+" → "+a[1]+" / "+f)}else process.exit(1);
+}else if(orden==="efecto"){
+  const hay=D.efectos.filter(e=>e[1]===a[0]&&e[2]===a[1]);
+  if(hay.length!==1||!a[2])salir(hay.length+" efectos coinciden; tiene que ser uno, y hace falta el texto nuevo.");
+  if(a[4]&&!["cu","am","de"].includes(a[4]))salir("El tipo es cu, am o de.");
+  const e=hay[0], f=efectoF(a[2]), n=casillas().filter(c=>[...c.z[1],...c.z[2]].includes(D.efectos.indexOf(e))).length;
+  e.length=3; e[2]=a[2]; if(a[3])e[1]=a[3]; if(a[4])e[0]=a[4]; if(f!==a[2])e[3]=f;
+  guardar(); console.log("Cambia en "+n+" casillas: "+J(e));
+}else if(orden==="revisar"){if(!revisar())process.exit(1)}
+else salir("Uso: nombre | efecto | revisar (ver el comienzo del archivo)");
