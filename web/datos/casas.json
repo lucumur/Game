@@ -2839,5 +2839,35 @@
     "plebeya_diseno": null,
     "confianza": "por_verificar",
     "fuente": "Por verificar (armorial)"
+  },
+  {
+    "id": "marais",
+    "nombre": "Marais",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#1e2024",
+      "c2": "#f5f3ec",
+      "c3": "#7a2e2a",
+      "lectura": "Foro (negro) y papel (lino) con lacre (rojo): familia de procuradores y abogados de París"
+    },
+    "confianza": "probable",
+    "fuente": "Sin armas propias localizadas; diseño temporal (burguesía de toga menor de París)"
+  },
+  {
+    "id": "lefevre-dormesson",
+    "nombre": "Lefèvre d'Ormesson",
+    "rama_de": null,
+    "categoria": "toga",
+    "escudo_estado": "por_verificar",
+    "escudo_ref": null,
+    "blason": null,
+    "plebeya_diseno": null,
+    "confianza": "por_verificar",
+    "fuente": "Por verificar (armorial)"
   }
 ]
