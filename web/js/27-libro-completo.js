@@ -260,8 +260,8 @@ function caracterEl(c,body){
   const eje=k0.eje&&(CARACTER.objetos||[]).find(o=>o.id===k0.eje);
   if(eje)body.append(el("p",{class:"car-eje"},el("span",{class:"car-emo","aria-hidden":"true"},eje.emojis?.[v2?k0.objetos?.[eje.id]??1:2]||""),el("span",{},"Eje principal: ",el("b",{},carObjNombre(eje,true)))));
   body.append(el("div",{class:"car-rejillas"},...CARACTER.rejillas.map(r=>carRejillaEl(r,k))));
-  if(v2){carPasionesEl(k,body);return true}
-  const ds=carDerivados(k);
+  if(v2)carPasionesEl(k,body);
+  const ds=v2?[]:carDerivados(k);
   if(ds.length){
     const chips=el("div",{class:"car-chips"});
     ds.forEach(d=>{const ch=el("span",{class:"car-chip"+(d.persona!==undefined?" persona":"")+(d.fuerte?" fuerte":""),title:[d.fuerte?"Intenso":"",d.familia?"Familia: "+d.familia:"",d.desc||""].filter(Boolean).join(" · ")},d.nombre);if(d.doc)ch.append(docMark());chips.append(ch)});
@@ -269,7 +269,7 @@ function caracterEl(c,body){
   }
   /* Objetos en palabras: interés y, si tiene oficio en ese objeto, su pericia */
   const odl=el("dl",{});
-  (CARACTER.objetos||[]).filter(o=>!o.solo_v2).forEach(o=>{
+  (v2?[]:CARACTER.objetos||[]).filter(o=>!o.solo_v2).forEach(o=>{
     const v=k0.objetos?.[o.id];
     const ofo=(k0.oficios||[]).concat(k0.vicios||[]).filter(e=>(CARACTER.especies||[]).find(x=>x.id===e.especie)?.objeto===o.id&&e.pericia!=null);
     const best=ofo.sort((a,b)=>b.pericia-a.pericia)[0];
@@ -281,7 +281,7 @@ function caracterEl(c,body){
   });
   const vin=(k0.objetos?.personas||[]).filter(p=>p&&p.nombre);
   if(vin.length)odl.append(el("dt",{},"Vínculos"),el("dd",{},vin.map(p=>((CARACTER.personas_tipos?.[p.tipo]?.[String(p.v)])||"{n}").replace("{n}",p.nombre)+" ("+p.tipo+")").join(" · ")));
-  body.append(el("span",{class:"label"},"Objetos"),odl);
+  if(odl.childElementCount)body.append(el("span",{class:"label"},v2?"Personas":"Objetos"),odl);
   const ofs=(k0.oficios||[]).map(e=>carEspecieTxt(e,k)).filter(Boolean);
   if(ofs.length){
     const ch=el("div",{class:"car-chips"});
