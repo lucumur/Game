@@ -2424,6 +2424,146 @@
           "conf": "probable"
         }
       }
+    },
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": 1,
+        "confianza": -2,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": 2,
+        "constancia": 1,
+        "inventiva": -2,
+        "pericia": -1
+      },
+      "eje": "gloria",
+      "objetos": {
+        "demas": 1,
+        "propio": 1,
+        "dios": 0,
+        "rey": 1,
+        "casa": 1,
+        "riqueza": -1,
+        "gloria": 2,
+        "amor": 0,
+        "placer": 1,
+        "vida": -1,
+        "personas": [
+          {
+            "id": "p01",
+            "nombre": "Luis XV",
+            "v": 2,
+            "tipo": "señor",
+            "doc": true
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Se crio con Luis XIV y nadie ha conseguido que lo olvide. Entra en una sala como si la inaugurase.",
+        "otros": "Sospecha del Regente en cada vaso y en cada pañuelo. Lo dice en voz baja, para que se oiga.",
+        "orden": "Adora la ceremonia y la cumple entera. Al Rey niño lo sirve con llave, literalmente.",
+        "temple": "Se ofende en un instante y tarda años en dejarlo. Sus enfados tienen público.",
+        "oficio": "Repite lo que se hacía en tiempos del difunto Rey. En la guerra le costó caro."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "propio"
+        },
+        "otros": {
+          "favor": "demas",
+          "contra": "propio"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "dios"
+        },
+        "temple": {
+          "favor": "demas",
+          "contra": "rey"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "propio"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "trato",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "precedencia",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "mando",
+          "pericia": -1,
+          "conf": "confirmado"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, tabla analítica, «Villeroy» (muy hostil)",
+          "Marais, Journal et Mémoires, t. II"
+        ],
+        "valores": {
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Gloria"
+          },
+          "amor_propio": {
+            "conf": "confirmado",
+            "nota": "Vanidad y «fatuité» en Saint-Simon, hostil"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "confirmado",
+            "nota": "Vigila lo que come y toca el Rey"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura por eje y arrebato"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Cortesano perfecto con el Rey; altivo con el Regente"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "probable",
+            "nota": "«Scènes ridicules» con Tallard por sus altiveces"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "Saint-Simon señala su «ineptie» en el Consejo de Estado"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Ramillies y Cremona; «ineptie»"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
     }
   },
   {
@@ -4721,7 +4861,152 @@
     ],
     "casa_id": "borbon-toulouse",
     "casa_materna_id": "rochechouart-mortemart",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 2,
+        "escrupulo": 2,
+        "reactividad": -2,
+        "constancia": 1,
+        "inventiva": -2,
+        "pericia": 2
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": -1,
+        "propio": -1,
+        "dios": 1,
+        "rey": 0,
+        "casa": 2,
+        "riqueza": 0,
+        "gloria": 0,
+        "amor": 1,
+        "placer": 1,
+        "vida": 0,
+        "personas": [
+          {
+            "id": "p03",
+            "nombre": "El Regente",
+            "v": 1,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Fue príncipe de la sangre por voluntad de su padre y dejó de serlo sin quejarse. Su apellido le basta.",
+        "otros": "Recibe bien y habla poco. Su cortesía hiela, pero no hace daño a nadie.",
+        "orden": "Cumple la norma aunque le perjudique. Cuando a su hermano lo detuvieron, él se quedó en su puesto.",
+        "temple": "No se le ha visto perder la calma, ni en Vélez-Málaga ni en el Consejo.",
+        "oficio": "No es brillante y lo sabe. Conoce la Marina porque la ha estudiado, no porque la adivine."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "dios",
+          "contra": "propio"
+        },
+        "otros": {
+          "favor": "dios",
+          "contra": "gloria"
+        },
+        "orden": {
+          "favor": "dios",
+          "contra": "gloria"
+        },
+        "temple": {
+          "favor": "dios",
+          "contra": "gloria"
+        },
+        "oficio": {
+          "favor": "dios",
+          "contra": "gloria"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "mando",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "administracion",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [
+        {
+          "especie": "caza",
+          "v": 2,
+          "conf": "confirmado"
+        }
+      ],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, t. 6, cap. 1",
+          "Saint-Simon, Mémoires, t. 17 (lecho de justicia de 1718)",
+          "Marais, Journal et Mémoires, t. II (hostil a su trato con los oficiales, 1723)"
+        ],
+        "valores": {
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje, por su rango de legitimado"
+          },
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Digno: regla de su eje"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Conserva su estado sin reclamar más en 1718"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura: «silencieux, mesuré» (Saint-Simon, Mémoires, t. 6, cap. 1)"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "«Accueil gracieux» y «un froid naturel, mais glacial» (Saint-Simon, Mémoires, t. 6, cap. 1)"
+          },
+          "demas": {
+            "conf": "probable",
+            "nota": "Frialdad (Saint-Simon, Mémoires, t. 6, cap. 1)"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Fiel al Regente durante la prisión de su hermano"
+          },
+          "escrupulo": {
+            "conf": "confirmado",
+            "nota": "«L’honneur, la vertu, la droiture, la vérité, l’équité même» (Saint-Simon, Mémoires, t. 6, cap. 1)"
+          },
+          "reactividad": {
+            "conf": "confirmado",
+            "nota": "«Sage, silencieux, mesuré» (Saint-Simon, Mémoires, t. 6, cap. 1)"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "«Un homme fort court» (Saint-Simon, Mémoires, t. 6, cap. 1)"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Aplicación a la Marina; preside su consejo desde 1715"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido. Su relación con Marie-Victoire de Noailles no se puntúa"
+          }
+        }
+      }
+    }
   },
   {
     "aficiones": [
@@ -18105,7 +18390,157 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
-    ]
+    ],
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": -2,
+        "apetito": -1,
+        "confianza": 1,
+        "benevolencia": 2,
+        "deferencia": 1,
+        "escrupulo": 2,
+        "reactividad": -2,
+        "constancia": -2,
+        "inventiva": 1,
+        "pericia": 3
+      },
+      "eje": "dios",
+      "objetos": {
+        "demas": 1,
+        "propio": -1,
+        "dios": 2,
+        "rey": 0,
+        "casa": 1,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": 0,
+        "placer": -1,
+        "vida": 0,
+        "personas": [
+          {
+            "nombre": "El Parlamento de París",
+            "v": 2,
+            "tipo": "señor",
+            "doc": true
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Es canciller de Francia y sigue hablando como un magistrado que pide permiso. No busca nada para sí.",
+        "otros": "Es dulce y de trato fácil. Bromea en privado y nunca hiere a nadie.",
+        "orden": "No se le puede comprar. Donde ve una ley antigua se para, y donde ve al Parlamento casi se arrodilla.",
+        "temple": "No se enfada y no se decide. Ve tan bien las dos razones que no sabe cuál firmar.",
+        "oficio": "Lo ha leído todo y lo recuerda todo. Habla mejor que nadie en el Consejo."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "gloria"
+        },
+        "otros": {
+          "favor": "demas",
+          "contra": "rey"
+        },
+        "orden": {
+          "favor": "demas",
+          "contra": "rey"
+        },
+        "temple": {
+          "favor": "demas",
+          "contra": "rey"
+        },
+        "oficio": {
+          "favor": "demas",
+          "contra": "casa"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "derecho",
+          "pericia": 3,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "letras",
+          "pericia": 2,
+          "conf": "confirmado"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, t. 14, cap. 8",
+          "Marais, Journal et Mémoires, t. II, 2 y 3 de febrero de 1722"
+        ],
+        "valores": {
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Dios, por «piété» e «innocence de mœurs» (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "«Poli sans orgueil» (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "confirmado",
+            "nota": "«Doux, bon, humain, d’un accès facile et agréable» (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Culto al Parlamento; flojo ante él (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "escrupulo": {
+            "conf": "confirmado",
+            "nota": "«Un homme incorruptible», salvo el asunto Bouillon (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "reactividad": {
+            "conf": "probable",
+            "nota": "«Naturellement paresseux», lento (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "constancia": {
+            "conf": "confirmado",
+            "nota": "Irresolución (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "inventiva": {
+            "conf": "probable",
+            "nota": "«Un bel esprit» (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "«Savoir en tout genre» (Saint-Simon, Mémoires, t. 14, cap. 8)"
+          },
+          "riqueza": {
+            "conf": "probable",
+            "nota": "«Noble sans la moindre avarice»"
+          },
+          "placer": {
+            "conf": "probable",
+            "nota": "«Extrêmement sobre»"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "innatos": {
+      "aspecto": "De talla media, grueso, rostro lleno y agradable; un ojo más pequeño que el otro",
+      "intelecto": "Enorme memoria y lectura",
+      "salud": "Buena",
+      "temperamento": "Dulce, grave, lento para decidir"
+    },
+    "quiere": "Que la ley sea la misma para todos, y que el Parlamento lo apruebe",
+    "oculta": "Ve los errores del Parlamento y los tapa"
   },
   {
     "id": "p142",
@@ -20348,7 +20783,146 @@
         }
       }
     },
-    "prompt": "Antoine-Denis Raudot, 43-year-old French colonial administrator and director of the Compagnie des Indes, Paris, 1722. Period film still, photorealistic, not an oil painting. Intelligent, pale, slightly long face, attentive dark eyes, clean shaven. Medium full-bottomed powdered wig, not exaggerated. Sober black silk coat and waistcoat of a high official of the robe, white linen bands or plain cravat, no orders. Seated at a desk in a panelled office with ledgers, a manuscript map of the Mississippi and the Gulf coast spread open, quill and sand-shaker. Cool northern window light. Natural, Rigaud-like restraint. --no oil painting texture, clown blush, heavy makeup, sword, armour, military uniform, red judge's robe, ermine, modern clothing, exaggerated wig"
+    "prompt": "Antoine-Denis Raudot, 43-year-old French colonial administrator and director of the Compagnie des Indes, Paris, 1722. Period film still, photorealistic, not an oil painting. Intelligent, pale, slightly long face, attentive dark eyes, clean shaven. Medium full-bottomed powdered wig, not exaggerated. Sober black silk coat and waistcoat of a high official of the robe, white linen bands or plain cravat, no orders. Seated at a desk in a panelled office with ledgers, a manuscript map of the Mississippi and the Gulf coast spread open, quill and sand-shaker. Cool northern window light. Natural, Rigaud-like restraint. --no oil painting texture, clown blush, heavy makeup, sword, armour, military uniform, red judge's robe, ermine, modern clothing, exaggerated wig",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 2,
+        "pericia": 2
+      },
+      "eje": "rey",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": 0,
+        "rey": 2,
+        "casa": 0,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -1,
+        "vida": 0,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Quiere que sus ideas gobiernen, aunque las firme otro. Ha subido de despacho en despacho sin hacer ruido.",
+        "otros": "Ayuda a los sabios que le escriben y contesta sus cartas. De los negociantes se fía menos.",
+        "orden": "Sirve al ministro que toque, con informes en regla. Cree que una colonia se gobierna con un buen plan.",
+        "temple": "Trabaja con calma y vuelve sobre un proyecto durante años.",
+        "oficio": "Imagina puertos, pesquerías y rutas que aún no existen. A veces acierta por treinta años."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "gloria",
+          "contra": "casa"
+        },
+        "otros": {
+          "favor": "gloria",
+          "contra": "casa"
+        },
+        "orden": {
+          "favor": "gloria",
+          "contra": "casa"
+        },
+        "temple": {
+          "favor": "gloria",
+          "contra": "casa"
+        },
+        "oficio": {
+          "favor": "gloria",
+          "contra": "casa"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "administracion",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "comercio",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "ciencias",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Dictionnaire biographique du Canada, «Raudot, Antoine-Denis»"
+        ],
+        "valores": {
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Poder, por su carrera en la Marina y la Casa del Rey"
+          },
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Digno: regla de su eje"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Ascensos de 1710, 1711, 1713 y 1717"
+          },
+          "inventiva": {
+            "conf": "confirmado",
+            "nota": "Teórico económico imaginativo; ideó la fortaleza de la isla Royale (Louisbourg)"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "Intendente en Quebec y consejero de colonias (Dictionnaire biographique du Canada, «Raudot, Antoine-Denis»)"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura; dejará su fortuna a sus criados (1737)"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura por oficio"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "innatos": {
+      "aspecto": "Oficial de despacho, sobrio y bien vestido",
+      "intelecto": "Imaginativo y metódico",
+      "salud": "Buena",
+      "temperamento": "Tranquilo, curioso, reservado"
+    },
+    "quiere": "Que el Rey tenga colonias que den dinero, según su plan",
+    "oculta": "—"
   },
   {
     "id": "p166",
@@ -21139,6 +21713,225 @@
           "pericia": {
             "conf": "probable",
             "nota": "Relator del Consejo e intendente"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "p169",
+    "escritorio_id": "louis-fagon",
+    "orden": 169,
+    "nombre": "Louis Fagon",
+    "nombre_nac": "Louis Fagon",
+    "sexo": "M",
+    "anio": 1680,
+    "edad": "41",
+    "nacimiento": "c. 1680",
+    "muerte": "",
+    "casa": "Fagon",
+    "casa_id": "fagon",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "Guy-Crescent Fagon, primer médico de Luis XIV",
+    "madre": "Marie Nozereau",
+    "conyuge": "Soltero",
+    "titulo_nob": "Señor de Voré",
+    "cargo": "Consejero de Estado; consejero en el Consejo real de Finanzas (enero de 1722); comisario en la administración de la Compañía de las Indias",
+    "puesto": "Conseiller au Conseil royal des finances",
+    "faccion": "Orleans",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "robe"
+    ],
+    "cuna": "nuevo",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo del primer médico del rey; cartas de honor en 1709.",
+    "simbolos": [
+      "ennoblecido",
+      "parisino"
+    ],
+    "hitos": "Consejero del Parlamento de París (1702); relator del Consejo (1709); intendente de finanzas (1714); consejero de Estado (1715). En abril de 1721 habla hora y media contra la Compañía de las Indias y queda como uno de los comisarios que la administran. En enero de 1722 entra en el Consejo real de Finanzas.",
+    "apodos": [
+      "Monsieur Fagon"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1709",
+        "texto": "Monsieur Fagon",
+        "nota": "Así lo nombra Marais.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Magistrado cuidado, peluca larga, vestido de negro",
+      "intelecto": "De los hombres más instruidos del Consejo",
+      "salud": "Se queja de ella",
+      "temperamento": "Cortés, prudente, claro"
+    },
+    "quiere": "Una vida ordenada: sus papeles, sus libros y su música",
+    "oculta": "Pudo ser interventor general y no quiso",
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 7,
+      "intriga": 4,
+      "diplomacia": 5,
+      "armas": 0,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Marais, Journal et Mémoires, t. II (abril y mayo de 1721; enero de 1722)",
+        "Wikipedia (fr), «Louis Fagon», como punto de partida"
+      ],
+      "valores": {},
+      "nota": "Muere en París el 8/05/1744. En abril de 1722 rechaza de nuevo la intervención general (Marais). Protector de Oudry; biblioteca vendida en 1744. Escudo sin verificar. Retrato sin localizar."
+    },
+    "prompt": "Louis Fagon, Councillor of State and royal finance councillor of France, 41-year-old French magistrate, February 1722, Paris. Intelligent, calm, slightly pale refined face, clean shaven, natural complexion. Full-bottomed powdered Regency wig parted in the middle, falling below the shoulders. Black silk magistrate's coat, white lace jabot and cuffs, no sash, no orders. A study with shelves of leather-bound books, a bass viol leaning against the wall, ledgers and a nautical chart on the desk, soft grey winter window light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, heavy rouge, armor, military uniform, medals, blue sash, beard, mustache, text, watermark, frame",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": -1,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 3
+      },
+      "eje": "vida",
+      "objetos": {
+        "demas": 1,
+        "propio": -1,
+        "dios": 0,
+        "rey": 1,
+        "casa": -1,
+        "riqueza": 1,
+        "gloria": -1,
+        "amor": -1,
+        "placer": 1,
+        "vida": 2,
+        "personas": [
+          {
+            "id": "p03",
+            "nombre": "El Regente",
+            "v": 1,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Le ofrecieron las Finanzas del reino y contestó que no tenía ni mérito ni salud. No lamenta haberlo dicho.",
+        "otros": "Es amable con todos y escucha hasta el final. Lo que piensa lo guarda para el informe.",
+        "orden": "Dice su parecer en conciencia, aunque delante esté un príncipe. Después obedece.",
+        "temple": "Puede hablar hora y media sin levantar la voz. No tiene prisa.",
+        "oficio": "Es de los que más saben en el Consejo. Encuentra en un registro lo que otros buscan en un discurso."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "riqueza",
+          "contra": "propio"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "dios"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "dios"
+        },
+        "temple": {
+          "favor": "rey",
+          "contra": "dios"
+        },
+        "oficio": {
+          "favor": "placer",
+          "contra": "demas"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "banca",
+          "pericia": 3,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "administracion",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "mecenazgo",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marais, Journal et Mémoires, t. II",
+          "Wikipedia (fr), «Louis Fagon»"
+        ],
+        "valores": {
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Vida, porque alega su salud para no ser interventor general (Marais, abril de 1721)"
+          },
+          "amor_propio": {
+            "conf": "confirmado",
+            "nota": "«Il n’avoit ni le mérite ni la santé nécessaires pour une telle charge» (Marais, Journal et Mémoires, t. II)"
+          },
+          "apetito": {
+            "conf": "confirmado",
+            "nota": "Rechaza la intervención general"
+          },
+          "escrupulo": {
+            "conf": "confirmado",
+            "nota": "Da su parecer «en honneur et en conscience» (Marais, Journal et Mémoires, t. II)"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Habla hora y media contra la Compañía"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "«Un des hommes du conseil les plus instruits» (Marais, Journal et Mémoires, t. II)"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Regala libros y contesta con gracia a Marais, que es amigo suyo"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "«Homme d’esprit et de capacité» (Saint-Simon, según Wikipedia)"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "placer": {
+            "conf": "probable",
+            "nota": "Música, pintura y casa de campo"
           },
           "objetos": {
             "conf": "dudoso",

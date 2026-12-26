@@ -1733,3 +1733,18 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-jue-barra{display:flex;height:9px;border-radius:3px;overflow:hidden;background:rgba(255,255,255,.12)}
 .gab-jue-barra .ban{background:#c8553d}
 .gab-jue-barra .pob{background:#6fb98f;box-shadow:-2px 0 0 #0b152a}
+/* Ruta marítima y pleito */
+.gab-mapa-tierra path.gab-plano-ruta{fill:none;stroke:#8b1e1e;stroke-width:2;stroke-dasharray:7 5;stroke-linecap:round}
+.gab-mapa-pt line.gab-mapa-guia{stroke:#3b2a0a;stroke-width:1.5}
+.gab-ple-lados{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gab-ple-lado{display:grid;gap:6px;align-content:start}
+.gab-ple-voto{display:flex;gap:8px;align-items:center;padding:3px;border:0;background:none;color:inherit;font:inherit;font-size:.8rem;line-height:1.2;text-align:left;min-width:0}
+button.gab-ple-voto{cursor:pointer}
+.gab-ple-voto small{display:block;color:var(--muted);font-size:.72rem}
+.gab-ple-voto>:first-child{width:38px;height:38px;flex:none;border-radius:50%;object-fit:cover;overflow:hidden}
+.gab-ple-barra{position:relative;overflow:visible}
+.gab-ple-barra i{border-radius:3px;box-shadow:none!important}
+.gab-ple-barra b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--gold,#d9b36a)}
+@media (max-width:480px){.gab-ple .gab-ali-tabs{gap:6px;font-size:.7rem;justify-content:space-between}}
+.gab-ple .gab-av:empty{display:none}
+.gab-jue p.gab-jue-nota.gab-jue-nota{font-size:.78rem}
