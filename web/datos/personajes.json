@@ -798,29 +798,45 @@
     },
     "caracter": {
       "ejes": {
-        "amor_propio": -1,
+        "amor_propio": -2,
         "apetito": -1,
         "confianza": -1,
         "benevolencia": 2,
-        "deferencia": -2,
-        "escrupulo": -2,
+        "deferencia": -1,
+        "escrupulo": -1,
         "reactividad": -1,
         "constancia": -1,
-        "astucia": 1,
         "inventiva": 2,
-        "pericia": 2
+        "pericia": 2,
+        "astucia": 1
       },
       "objetos": {
+        "demas": 2,
+        "propio": 1,
         "dios": -2,
-        "rey": 2,
+        "rey": -1,
         "casa": 1,
-        "riqueza": -1,
+        "riqueza": 0,
         "gloria": 1,
         "amor": -1,
         "placer": 2,
-        "personas": [],
-        "demas": 2,
-        "propio": 2
+        "vida": 0,
+        "personas": [
+          {
+            "id": "p01",
+            "nombre": "Luis XV",
+            "v": 2,
+            "tipo": "señor",
+            "doc": true
+          },
+          {
+            "id": "p07",
+            "nombre": "Dubois",
+            "v": 2,
+            "tipo": "amigo",
+            "doc": true
+          }
+        ]
       },
       "doc": [
         "libertino",
@@ -831,36 +847,33 @@
         "fuentes": [
           "Saint-Simon, Mémoires",
           "Petitfils, Le Régent (1986)",
-          "Dupilet, La Régence absolue (2011)"
+          "Dupilet, La Régence absolue (2011)",
+          "Saint-Simon, Mémoires, t. 12, cap. 5"
         ],
         "valores": {
           "benevolencia": {
-            "conf": "probable",
-            "nota": "Débonnaireté y clemencia (Cellamare); contrapeso: ejecuciones de Pontcallec en 1720"
+            "conf": "confirmado",
+            "nota": "«Débonnaire» y «sans fiel»; Cellamare. En contra: las ejecuciones de Pontcallec (1720)"
           },
           "apetito": {
             "conf": "probable",
-            "nota": "Saint-Simon insiste en su falta de ambición personal"
+            "nota": "«D’ambition de régner ni de gouverner n’en avoit-il aucune» (Saint-Simon, Mémoires, t. 12, cap. 5)"
           },
           "escrupulo": {
-            "conf": "confirmado",
-            "nota": "Libertinaje y soupers del Palais-Royal"
+            "conf": "probable",
+            "nota": "Libertinaje y cenas del Palais-Royal; Saint-Simon añade «fausseté»"
           },
           "deferencia": {
             "conf": "probable",
-            "nota": "Irreverencia religiosa y social; pero respeto escrupuloso por Luis XV (objeto rey)"
+            "nota": "Irreverencia religiosa y social; respeto escrupuloso por Luis XV"
           },
           "constancia": {
-            "conf": "probable",
-            "nota": "Irresolución y hastío, según Saint-Simon"
+            "conf": "confirmado",
+            "nota": "«Né ennuyé», incapaz de ocuparse a solas (Saint-Simon, Mémoires, t. 12, cap. 5)"
           },
           "amor": {
             "conf": "probable",
             "nota": "Muchas amantes; regla atribuida de no dejarlas intervenir en asuntos de Estado"
-          },
-          "rey": {
-            "conf": "confirmado",
-            "nota": "Protección y cuidado de Luis XV durante la Regencia"
           },
           "astucia": {
             "conf": "probable",
@@ -881,6 +894,26 @@
           "inventiva": {
             "conf": "probable",
             "nota": "Inventivo y experto en gobierno; valoración propia"
+          },
+          "personas": {
+            "conf": "confirmado",
+            "nota": "Protección y cuidado de Luis XV durante la Regencia"
+          },
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "«Il étoit timide à l’excès» (Saint-Simon, Mémoires, t. 12, cap. 5)"
+          },
+          "confianza": {
+            "conf": "confirmado",
+            "nota": "«Défiance sans exception», mezclada con confianza plena en las mismas personas (Saint-Simon, Mémoires, t. 12, cap. 5)"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Altro, por su trato, su clemencia y su necesidad de compañía"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido. Poder en −: no busca mandar; su lealtad al Rey va en personas"
           }
         }
       },
@@ -907,7 +940,38 @@
           "v": 1,
           "conf": "probable"
         }
-      ]
+      ],
+      "sistema": 2,
+      "eje": "demas",
+      "explica": {
+        "yo": "No le interesa mandar por mandar, y es más tímido de lo que aparenta. A solas se aburre: necesita gente alrededor.",
+        "otros": "Perdona a sus enemigos casi sin esfuerzo. Aun así, desconfía de todos, también de los que quiere.",
+        "orden": "Se burla de la etiqueta y de los ayunos. Con el Rey niño, en cambio, cumple hasta el último detalle.",
+        "temple": "No se enfada casi nunca y tampoco insiste. Empieza con entusiasmo y se cansa pronto.",
+        "oficio": "Entiende de guerra, química, pintura y música. Prueba ideas que nadie había probado, y otros tienen que terminarlas."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "placer",
+          "contra": "dios"
+        },
+        "otros": {
+          "favor": "gloria",
+          "contra": "dios"
+        },
+        "orden": {
+          "favor": "placer",
+          "contra": "dios"
+        },
+        "temple": {
+          "favor": "placer",
+          "contra": "riqueza"
+        },
+        "oficio": {
+          "favor": "propio",
+          "contra": "riqueza"
+        }
+      }
     }
   },
   {
@@ -19131,6 +19195,144 @@
         },
         "devocion": {
           "conf": "probable"
+        }
+      }
+    },
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -2,
+        "constancia": 1,
+        "inventiva": -1,
+        "pericia": 3
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": 1,
+        "rey": 1,
+        "casa": 2,
+        "riqueza": 0,
+        "gloria": 2,
+        "amor": 0,
+        "placer": -1,
+        "vida": -1,
+        "personas": [
+          {
+            "nombre": "Luis XIV, el difunto Rey",
+            "v": 2,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Es hijo, sobrino y yerno de ministros, y eso le basta. Perdió su puesto y no mendiga otro.",
+        "otros": "Es de carácter suave y no busca hacer daño. Pero ha leído demasiadas cartas ajenas para creer en todo el mundo.",
+        "orden": "Sirve a quien gobierna, aunque no le guste. Da su opinión en el Consejo y luego cumple.",
+        "temple": "No levanta la voz ni cuando lo apartan. Espera, toma notas y recuerda.",
+        "oficio": "Dirigió Exteriores casi veinte años y negoció la paz de Utrecht. Nadie en el Consejo conoce mejor los tratados."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "gloria",
+          "contra": "dios"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "riqueza"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "demas"
+        },
+        "temple": {
+          "favor": "gloria",
+          "contra": "dios"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "demas"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "negociacion",
+          "pericia": 3,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "informacion",
+          "pericia": 2,
+          "conf": "confirmado"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, t. 5, cap. 6",
+          "Torcy, Journal y Mémoires",
+          "Bély, Espions et ambassadeurs (1990)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Digno: regla de su eje"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Deja las Postas en 1721 sin resistencia abierta"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura por oficio: dirigió el gabinete que abría las cartas"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "«Caractère doux et rien moins que malfaisant» (Saint-Simon, t. 5, cap. 6)"
+          },
+          "deferencia": {
+            "conf": "confirmado",
+            "nota": "Servidor de la corona con Luis XIV y con el Regente"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "Reputación de probidad"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Carácter suave; no consta ningún arrebato"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Casi veinte años al frente de Exteriores"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura: método y archivo"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "La Haya (1709) y Utrecht (1713)"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje; Colbert por sangre y Pomponne por matrimonio"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido; en parte conjetura"
+          },
+          "oficios": {
+            "conf": "confirmado",
+            "nota": "Secretario de Estado de Exteriores (1696–1715) y superintendente de Postas"
+          }
         }
       }
     }
