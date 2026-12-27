@@ -122,21 +122,39 @@ function drawFacesLibro(){
   }
   if(!list.length)b.append(el("p",{class:"note"},"Nadie coincide con la búsqueda."));
 }
-function fichaEscudosFotoEl(c){
-  if(typeof Heraldica==="undefined"||!c.casa_id)return null;
-  const wrap=el("div",{class:"ficha-escudos"}), par=esPartida();
-  const addItem=(rol,cid,cls)=>{
-    const cas=cid?Heraldica.get(cid):null;
-    const nom=cas?cas.nombre:"Por verificar";
-    const tag=cas&&!par?"button":"div";
-    const attrs=cas&&!par
-      ?{type:"button",class:"ficha-esc-item",title:rol+": "+nom,onclick:()=>openFichaCasa(cid)}
-      :{class:"ficha-esc-item static",title:rol+": "+nom};
-    wrap.append(el(tag,attrs,Heraldica.escudoEl(cid,{size:42,rol,cls}),el("span",{class:"ficha-esc-nom"},nom)));
-  };
-  addItem("Casa paterna",c.casa_id,"esc-pat");
-  addItem("Casa materna",c.casa_materna_id,"esc-mat");
-  return wrap;
+/* Escudos sobre la foto de la ficha: paterno arriba y materno abajo, con su nombre en un recuadro.
+   Si falta la casa, el escudo y el recuadro quedan en blanco y, fuera de Partida, se pulsan para añadirla. */
+function fichaEscudoFotoEl(c,rol,campo,cls){
+  const par=esPartida(), cid=c[campo], cas=cid?Heraldica.get(cid):null;
+  const tit=rol+": "+(cas?cas.nombre:par?"sin identificar":"añadir");
+  const attrs={class:"ficha-esc "+cls+(cas?"":" vacio"),title:tit,"aria-label":tit};
+  if(!par)Object.assign(attrs,{type:"button",onclick:()=>cas?openFichaCasa(cid):abrirEditorCasa(c,rol,campo)});
+  return el(par?"div":"button",attrs,
+    cas?Heraldica.escudoEl(cid,{size:42,rol}):el("span",{class:"ficha-esc-hueco"}),
+    el("span",{class:"ficha-esc-nom"},cas?cas.nombre:""));
+}
+function fichaFotoEl(c){
+  const face=el("div",{class:"plate-face ficha-foto"},retratoEl(c));
+  if(typeof Heraldica!=="undefined"&&Heraldica.all().length)face.append(
+    fichaEscudoFotoEl(c,"Casa paterna","casa_id","esc-arriba"),
+    fichaEscudoFotoEl(c,"Casa materna","casa_materna_id","esc-abajo"));
+  return face;
+}
+/* Asignar la casa que falta: se elige del catálogo y se guarda en datos/personajes.json con la llave de GitHub. */
+function abrirEditorCasa(c,rol,campo){
+  const box=$("#ficha .ficha-casa-edit"); if(!box)return;
+  const msg=el("span",{class:"note","aria-live":"polite"});
+  const sel=el("select",{"aria-label":rol},el("option",{value:""},"Elige la casa…"),
+    ...Heraldica.all().slice().sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).map(x=>el("option",{value:x.id},x.nombre)));
+  const ok=el("button",{type:"button",class:"btn sm",onclick:async()=>{
+    const v=sel.value; if(!v){msg.textContent="Elige una casa.";return}
+    if(!GH_OK){msg.textContent="Para guardar, activa tu llave en Partida → Llave de GitHub.";return}
+    ok.disabled=true; msg.textContent="Guardando…";
+    try{await GH.doc("personajes/"+c.id).set({[campo]:v});c[campo]=v;try{drawFaces()}catch(e){}if(curFichaL===c&&box.isConnected)renderFichaLBody(c)}
+    catch(e){ok.disabled=false;msg.textContent="No se pudo guardar: "+(e&&e.message||e)}
+  }},"Guardar");
+  box.replaceChildren(el("span",{class:"label"},rol),sel,ok,el("button",{type:"button",class:"btn sm",onclick:()=>box.replaceChildren()},"Cancelar"),msg);
+  sel.focus();
 }
 function fichaCasasEl(c){
   if(typeof Heraldica==="undefined"||!c.casa_id)return null;
@@ -158,21 +176,21 @@ function renderFichaLBody(c){
   const par=esPartida();
   const nom=(c.nombre_nac||c.nombre)+((c.apodos||[]).length?" «"+c.apodos.join("» «")+"»":"");
   const subNom=[c.anterior?"(antes «"+c.anterior+"»)":"",c.anio?(c.anio+(c.edad?" ("+c.edad+" años)":"")):""].filter(Boolean).join(" · ");
+  const cab=el("div",{class:"ficha-cab-izq"},fichaFotoEl(c),el("div",{class:"ficha-casa-edit"}));
   f.append(
     typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
     el("span",{class:"label"},par?"Persona conocida":"Libro de caras"),
-    retratoEl(c),
-    fichaEscudosFotoEl(c)||""
+    el("div",{class:"ficha-cab"},cab,typeof simColumnaFichaEl==="function"?simColumnaFichaEl(c):null)
   );
   if(OWNER&&(db||GH_OK)&&!par){
     const msg=el("span",{class:"note","aria-live":"polite"}), inp=el("input",{type:"file",accept:"image/*",hidden:""});
     inp.onchange=async()=>{const fl=inp.files[0];inp.value="";if(!fl)return;msg.textContent="Guardando retrato…";
       try{const img=await achicarImg(fl,700);await (db||GH).doc("retratos/"+c.id).set({img});RETR[c.id]=img;renderFichaLBody(c);try{drawFaces()}catch(e){}}
       catch(e){msg.textContent="No se pudo guardar: "+(e&&e.message||e)}};
-    f.append(el("div",{class:"ficha-up"},inp,el("button",{class:"btn sm",onclick:()=>inp.click()},RETR[c.id]?"Cambiar retrato":"Subir retrato"),
+    cab.append(el("div",{class:"ficha-up"},inp,el("button",{class:"btn sm",onclick:()=>inp.click()},RETR[c.id]?"Cambiar retrato":"Subir retrato"),
       RETR[c.id]?el("button",{class:"btn sm danger",onclick:async()=>{try{await (db||GH).doc("retratos/"+c.id).delete();delete RETR[c.id];renderFichaLBody(c);try{drawFaces()}catch(e){}}catch(e){msg.textContent="No se pudo quitar."}}},"Quitar"):null,msg));
   }
-  f.append(el("h2",{},nom),subNom?el("p",{class:"note"},subNom):null);
+  cab.append(el("h2",{},nom),subNom?el("p",{class:"note"},subNom):null);
 
   if(!par&&typeof renderFichaPersonaje5Tabs==="function"){
     f.append(el("div",{class:"rule"}));
@@ -184,7 +202,7 @@ function renderFichaLBody(c){
     const dl=el("dl",{});
     [["Rango",(c.rangos||[]).length?rangosEl(c.rangos):""],["Cuna",cunaEl(c)],["Título",c.titulo_nob||c.titulo],["Puesto",c.puesto||c.cargo],["Nació",c.nacimiento],["Edad",c.edad?c.edad+" años":""],["Casa",!c.casa_id?c.casa:""],["Cónyuge",c.conyuge],["Facción",c.faccion],["Presencia",PRES[c.presencia_versalles]||""],["Dónde vive",c.ubicacion],["Con el rey",c.relacion_rey]]
       .forEach(([k,v])=>{if(v&&v!=="—")dl.append(el("dt",{},k),el("dd",{},v instanceof Node?v:String(v)))});
-    f.append(simbolosEl(c,"simbolos-row ficha-sims"),el("div",{class:"rule"}),dl);
+    f.append(el("div",{class:"rule"}),dl);
     if(c.escritorio_id&&LINAJE.padres)f.append(el("span",{class:"label"},"Familia"),familyBlock(c.escritorio_id));
     f.append(el("span",{class:"label"},"Lo que sabes"),el("p",{class:"note"},"Todavía no has observado nada de esta persona."),
       el("label",{class:"label",for:"nota-"+key},"Tus notas"),ta);

@@ -626,12 +626,14 @@ function simIcoEl(id){
   else{const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("aria-hidden","true");svg.innerHTML=s.svg||"<circle cx='12' cy='12' r='6'/>";sp.append(svg)}
   return sp;
 }
-function simMedallasFichaEl(c){
+/* Símbolos de la ficha: columna vertical a la derecha de la foto, solo el icono (el nombre va en title y aria-label). */
+function simColumnaFichaEl(c){
   const ids=simbolosDe(c); if(!ids.length)return null;
-  const w=el("div",{class:"ficha-sims-top"});
+  const par=esPartida(), w=el("div",{class:"ficha-sims-col","aria-label":"Símbolos"});
   ids.forEach(id=>{
-    const s=(SIMBOLOS||[]).find(x=>x.id===id)||{id,nombre:id,desc:""};
-    w.append(el("button",{type:"button",class:"ficha-sim-btn",title:s.desc?s.nombre+" — "+s.desc:s.nombre,onclick:e=>{e.stopPropagation();openFichaSimbolo(id)}},simIcoEl(id),el("span",{class:"ficha-sim-nom"},s.nombre)));
+    const s=(SIMBOLOS||[]).find(x=>x.id===id)||{id,nombre:id};
+    w.append(par?el("span",{class:"ficha-sim-btn"},simIcoEl(id))
+      :el("button",{type:"button",class:"ficha-sim-btn","aria-label":s.nombre,onclick:()=>openFichaSimbolo(id)},simIcoEl(id)));
   });
   return w;
 }
@@ -885,8 +887,6 @@ function renderFichaPersonaje5Tabs(c,container){
   };
 
   TABS.forEach(([k,tit])=>bar.append(el("button",{type:"button",role:"tab","data-tab":k,"aria-selected":String(k===fichaTab),onclick:()=>pintarTab(k)},tit)));
-  const simsTop=simMedallasFichaEl(c);
-  if(simsTop)container.append(simsTop);
   container.append(bar,body);
   pintarTab(TABS.some(([k])=>k===fichaTab)?fichaTab:"resumen");
 }

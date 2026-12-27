@@ -19,10 +19,10 @@ const GH=(()=>{
       throw new Error("GitHub "+r.status+(r.status===403||r.status===401?" (revisa la llave y su permiso de escritura)":r.status===409?" (el archivo cambió mientras se guardaba; vuelve a intentarlo)":""))}}
   async function borrar(ruta,msg){const prev=await leer(ruta);if(!prev)return;
     const r=await api("/contents/"+ruta,{method:"DELETE",body:JSON.stringify({message:msg,sha:prev.sha,branch:RAMA})});if(!r.ok)throw new Error("GitHub "+r.status)}
-  async function json(ruta,cambio,msg){ /* leer-modificar-escribir con el mismo sha; si otro cambió el archivo, rehacer */
+  async function json(ruta,cambio,msg,sangria=1){ /* leer-modificar-escribir con el mismo sha; si otro cambió el archivo, rehacer */
     for(let intento=0;intento<3;intento++){
       const prev=await leer(ruta);const v=prev?JSON.parse(unb64(prev.content)):{};cambio(v);
-      const r=await api("/contents/"+ruta,{method:"PUT",body:JSON.stringify({message:msg,content:b64(JSON.stringify(v,null,1)+"\n"),branch:RAMA,...(prev?{sha:prev.sha}:{})})});
+      const r=await api("/contents/"+ruta,{method:"PUT",body:JSON.stringify({message:msg,content:b64(JSON.stringify(v,null,sangria)+"\n"),branch:RAMA,...(prev?{sha:prev.sha}:{})})});
       if(r.ok)return;
       if((r.status===409||r.status===422)&&intento<2){await new Promise(z=>setTimeout(z,800*(intento+1)));continue}
       throw new Error("GitHub "+r.status)}}
@@ -46,6 +46,7 @@ const GH=(()=>{
           await json(RAIZ+"indice.json",v=>{prevF=(v[col]||[]).find(x=>x.replace(/\.\w+$/,"")===id);v[col]=(v[col]||[]).filter(x=>x.replace(/\.\w+$/,"")!==id);v[col].push(f);v[col].sort()},"Índice: "+col+"/"+f);
           if(prevF&&prevF!==f)await borrar(RAIZ+col+"/"+prevF,"Limpiar "+col+"/"+prevF)}
         else if(col==="ocupantes")await json(RAIZ+"ocupantes.json",v=>{v[id]=data},"Ocupantes de "+id);
+        else if(col==="personajes")await json(RAIZ+"personajes.json",v=>{const p=Array.isArray(v)&&v.find(x=>x.id===id);if(!p)throw new Error("No existe el personaje "+id);Object.assign(p,data)},"Personaje "+id+": "+Object.keys(data).join(", "),2); /* solo cambia los campos recibidos */
         else throw new Error("Colección no editable: "+col);
         avisar(col,id,data)}),
       delete:()=>enCola(async()=>{
