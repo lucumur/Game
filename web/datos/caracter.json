@@ -701,6 +701,97 @@
         "-1": "⚔️",
         "-2": "💀"
       }
+    },
+    {
+      "id": "arte",
+      "nombre": "Arte",
+      "nombre_v2": "Arte",
+      "desc": "La obra bien hecha, aunque nadie la vea",
+      "solo_v2": true,
+      "emojis": {
+        "2": "🎨",
+        "1": "🖼️",
+        "0": "🎭",
+        "-1": "🧱",
+        "-2": "🔨"
+      },
+      "clave": "{a}",
+      "generico": "su arte",
+      "ramas": [
+        {
+          "id": "pintura",
+          "nombre": "Pintura",
+          "txt": "la pintura"
+        },
+        {
+          "id": "letras",
+          "nombre": "Letras",
+          "txt": "las letras"
+        },
+        {
+          "id": "poesia",
+          "nombre": "Poesía",
+          "txt": "la poesía"
+        },
+        {
+          "id": "musica",
+          "nombre": "Música",
+          "txt": "la música"
+        },
+        {
+          "id": "opera",
+          "nombre": "Ópera",
+          "txt": "la ópera"
+        },
+        {
+          "id": "teatro",
+          "nombre": "Teatro",
+          "txt": "el teatro"
+        },
+        {
+          "id": "arquitectura",
+          "nombre": "Arquitectura",
+          "txt": "la arquitectura"
+        }
+      ]
+    },
+    {
+      "id": "vicio",
+      "nombre": "Vicio",
+      "nombre_v2": "Vicio",
+      "desc": "Lo que alivia al principio y manda al final",
+      "solo_v2": true,
+      "emojis": {
+        "2": "⛓️",
+        "1": "🪝",
+        "0": "🌗",
+        "-1": "🚪",
+        "-2": "⛔"
+      },
+      "clave": "{v}",
+      "generico": "su vicio",
+      "ramas": [
+        {
+          "id": "alcohol",
+          "nombre": "Alcohol",
+          "txt": "la botella"
+        },
+        {
+          "id": "juego",
+          "nombre": "Juego",
+          "txt": "los naipes"
+        },
+        {
+          "id": "adulterio",
+          "nombre": "Adulterio",
+          "txt": "la cama ajena"
+        },
+        {
+          "id": "hurto",
+          "nombre": "Hurto",
+          "txt": "lo ajeno"
+        }
+      ]
     }
   ],
   "personas_tipos": {

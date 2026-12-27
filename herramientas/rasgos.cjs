@@ -4,6 +4,7 @@
          node herramientas/rasgos.cjs revisar
    Casilla: [nombre, efectos propios, efectos del nivel, femenino o null, números o null]; índice = fila*4+columna, desde −2.
    Efecto: [cu cualidad | am ambigua | de defecto, nombre, texto, texto en femenino si cambia].
+   {a} y {v} en un nombre son la rama de cada persona (la pintura, los naipes…); ver «ramas» en caracter.json.
    El femenino se propone solo; si no suena bien, se da a mano. */
 const fs=require("fs"), path=require("path");
 const RUTA=path.join(__dirname,"..","web","datos","rasgos.json");
@@ -17,7 +18,7 @@ const PALABRAS={hombre:"mujer",padre:"madre",rey:"reina","príncipe":"princesa",
   "español":"española","francés":"francesa","inglés":"inglesa",donjuán:"seductora",intendente:"intendenta",infante:"infanta",varón:"mujer",conde:"condesa",duque:"duquesa"};
 /* Sustantivos que no cambian: ni ellos ni los adjetivos que los siguen. */
 const FIJAS=new Set("amor amparo azote bolsillo brazo cargo centro conejillo corazón correo cuerpo cuidado desastre desplante eco enlace escudo espíritu estorbo genio individuo instrumento juguete mando martillo mecenas miembro muro pilar poder portazo quijote rayo refugio régimen soldado talento testigo títere volcán voto nadie bien besamanos buenos manos".split(" "));
-const CORTE=new Set("de del a al en con sin por para contra entre ante tras hasta desde sobre según que hacia como el la los las su sus más menos fuera".split(" "));
+const CORTE=new Set("de del a al en con sin por para contra entre ante tras hasta desde sobre según que hacia como consigo el la los las su sus más menos fuera".split(" "));
 const mayus=(m,p)=>/^\p{Lu}/u.test(m)?p[0].toUpperCase()+p.slice(1):p;
 function palabraF(w){
   const m=w.match(/^(\P{L}*)(\p{L}+)(\P{L}*)$/u); if(!m)return w;

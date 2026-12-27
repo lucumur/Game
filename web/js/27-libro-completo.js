@@ -238,6 +238,13 @@ const CAR_RASGO={cu:["🟢","Cualidad"],am:["🟡","Ambigua"],de:["🔴","Defect
 const CAR_SIG={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"};
 const CAR_ROL={axial:"Axial",favor:"A favor",contra:"Contrapeso"};
 function carObjNombre(o,v2){return (v2&&o.nombre_v2)||o.nombre}
+/* Arte y Vicio son un solo objeto con una rama por persona (caracter.ramas.arte = "pintura"): la clave del nombre
+   de la casilla se cambia por esa rama, o por «su arte» y «su vicio» si no tiene. */
+function carRama(txt,objeto,rama){
+  const o=(CARACTER.objetos||[]).find(x=>x.id===objeto); if(!o?.clave)return txt;
+  const v=(o.ramas||[]).find(x=>x.id===rama)?.txt||o.generico;
+  return txt.replaceAll(o.clave,v).replace(/(^| )de el /g,"$1del ").replace(/(^| )a el /g,"$1al ");
+}
 /* Tres rasgos por rejilla, junto a su cuadrícula. El rasgo es quién es (nombre de su casilla): el axial
    (su eje), el más favorable y el contrapeso (ambiguo o negativo). Nada de esto se escribe en el personaje:
    se consulta en RASGOS con sus grados y pasiones; él solo dice qué objetos lo favorecen y cuáles lo compensan. */
@@ -253,7 +260,7 @@ function carRasgos(k,rejilla){
     const z=T[o]?.[k.objetos?.[o]]?.[f*4+c]; if(!z)return null;
     let e=null;
     for(const [campo,color] of CAR_ELIGE[rol]){e=z[campo].map(i=>RASGOS.efectos[i]).find(x=>x[0]===color);if(e)break}
-    return {rol,objeto:o,n:F&&z[3]||z[0],efecto:e?{c:e[0],n:e[1],d:F&&e[3]||e[2]}:null};
+    return {rol,objeto:o,n:carRama(F&&z[3]||z[0],o,k.ramas?.[o]),efecto:e?{c:e[0],n:e[1],d:F&&e[3]||e[2]}:null};
   }).filter(Boolean);
 }
 function carRasgosEl(k,rejilla){
@@ -270,12 +277,12 @@ function carRasgosEl(k,rejilla){
   });
   return u;
 }
-/* Sistema 2: las diez pasiones */
+/* Sistema 2: las pasiones */
 function carPasionesEl(k,body){
   const obj=(CARACTER.objetos||[]), ul=el("ul",{class:"car-pasiones"});
   obj.map(o=>[o,k.objetos?.[o.id]]).filter(x=>x[1]!=null).sort((a,b)=>(b[0].id===k.eje)-(a[0].id===k.eje)||b[1]-a[1]).forEach(([o,v])=>{
-    const sig=CAR_SIG[v];
-    ul.append(el("li",{class:o.id===k.eje?"eje":null,title:o.desc||""},el("span",{class:"car-emo","aria-hidden":"true"},o.emojis?.[v]||"·"),el("b",{},carObjNombre(o,true)),el("span",{},sig+" "+((CARACTER.interes_v2||{})[v]||""))));
+    const sig=CAR_SIG[v], rama=(o.ramas||[]).find(x=>x.id===k.ramas?.[o.id])?.nombre;
+    ul.append(el("li",{class:o.id===k.eje?"eje":null,title:o.desc||""},el("span",{class:"car-emo","aria-hidden":"true"},o.emojis?.[v]||"·"),el("b",{},carObjNombre(o,true)+(rama?" ("+rama.toLowerCase()+")":"")),el("span",{},sig+" "+((CARACTER.interes_v2||{})[v]||""))));
   });
   body.append(el("span",{class:"label"},"Pasiones"),ul);
 }
