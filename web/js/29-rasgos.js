@@ -2,7 +2,7 @@
    Tablas del sistema cortesano: rejilla × objeto × nivel. Se leen de RASGOS (datos/rasgos.json),
    lo mismo que consulta la ficha de Perfil, así que un cambio allí se ve en los dos sitios. */
 const RAS_NIVELES=["2","1","0","-1","-2"];
-const ras={modo:"tabla",g:"yo",o:"demas",i:"2",f:false,q:"",sel:null,rama:{}};
+const ras={modo:"tabla",g:"yo",o:"demas",i:"2",f:false,q:"",sel:null,rama:{},va:"humanitario"};
 let rasReglas=null;
 const rasObj=()=>(CARACTER.objetos||[]).filter(o=>RASGOS.casillas.yo[o.id]);
 const rasRej=id=>CARACTER.rejillas.find(r=>r.id===id);
@@ -58,9 +58,10 @@ function rasTabla(){
       nums?el("p",{class:"note"},nums):null),
     el("div",{class:"ras-scroll"},t)];
 }
-/* Rejilla sin objetos (El mundo): cada casilla suma lo que da su columna y lo que da su fila (ejes[].efectos) */
+/* Rejilla sin objetos (El mundo): cada casilla suma lo que da su columna y lo que da su fila (ejes[].efectos),
+   y tiene cuatro variantes según el eje principal (rejilla.variantes) */
 function rasSola(){
-  const r=rasRej(ras.g), ex=rasEje(r.x), ey=rasEje(r.y), filas=r.casillas.length, F=ras.f;
+  const r=rasRej(ras.g), ex=rasEje(r.x), ey=rasEje(r.y), filas=r.casillas.length, F=ras.f, va=(r.variantes||[]).find(v=>v.id===ras.va);
   const ef=(e,n)=>(F&&e.efectos_f||e.efectos||[])[n]||"", gr=(e,n)=>(F&&e.grados_f||e.grados)[n];
   const grado=(e,n)=>el("span",{},(e.emojis||[])[n]||"",el("b",{},gr(e,n)));
   const t=el("div",{class:"ras-tabla",role:"group","aria-label":r.nombre});
@@ -69,20 +70,27 @@ function rasSola(){
   for(let f=filas-1;f>=0;f--){
     t.append(el("div",{class:"ras-fila"},grado(ey,f)));
     for(let c=0;c<4;c++){
-      const k=f*4+c, quien=(LIBRO||[]).filter(p=>p.caracter?.sistema===2&&carCasilla(p.caracter.ejes?.[r.x])===c&&carCasilla(p.caracter.ejes?.[r.y])===f);
+      const k=f*4+c, quien=(LIBRO||[]).filter(p=>p.caracter?.sistema===2&&carCasilla(p.caracter.ejes?.[r.x])===c&&carCasilla(p.caracter.ejes?.[r.y])===f&&(!va||va.ejes.includes(p.caracter.eje))), base=(F&&r.casillas_f||r.casillas)[filas-1-f][c], z=va?.casillas[filas-1-f][c];
       t.append(el("div",{class:"ras-cel"+(ras.sel===k?" sel":""),"data-k":k},
-        el("strong",{},(F&&r.casillas_f||r.casillas)[filas-1-f][c]),
+        z?el("small",{},base):null,
+        el("strong",{},z?(F&&z.f||z.n):base),
+        z?el("p",{class:"ras-desc"},z.d):null,
         el("ul",{},...[[ex,c],[ey,f]].map(([e,n])=>el("li",{},el("span",{"aria-hidden":"true"},(e.emojis||[])[n]||""),el("span",{},el("b",{},gr(e,n)),": "+ef(e,n))))),
         quien.length?el("div",{class:"ras-quien"},...quien.map(p=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaL(p,true)},p.nombre))):null));
     }
   }
-  return [el("div",{class:"ras-nivel"},el("h3",{},r.nombre),el("p",{class:"note"},"Qué lo descansa y cuánto imagina. No gasta puntos ni se cruza con los objetos.")),el("div",{class:"ras-scroll"},t)];
+  return [el("div",{class:"ras-nivel"},el("h3",{},r.nombre),el("p",{class:"note"},"Qué lo descansa y cuánto imagina. No gasta puntos ni se cruza con los objetos."),
+    va?el("p",{},va.emoji+" ",el("b",{},va.nombre),": "+va.desc+". Eje en "+va.ejes.map(id=>carObjNombre(CARACTER.objetos.find(o=>o.id===id),true)).join(", ")+"."):null),el("div",{class:"ras-scroll"},t)];
 }
 function rasBusca(){
   const q=normTxt(ras.q).trim(), out=[]; let n=0;
   for(const r of CARACTER.rejillas.filter(r=>r.sin_objetos))(ras.f&&r.casillas_f||r.casillas).forEach((fila,j)=>fila.forEach((nom,c)=>{
     if(!normTxt(r.casillas[j][c]+" "+(r.casillas_f?.[j][c]||"")).includes(q))return;
     if(n++<60)out.push(el("button",{type:"button",class:"ras-res",onclick:()=>{ras.q="";rasPon({g:r.id,sel:(r.casillas.length-1-j)*4+c});document.querySelector(".ras-cel.sel")?.scrollIntoView({block:"center",inline:"center"})}},el("strong",{},nom),el("small",{},r.nombre)));
+  }));
+  for(const r of CARACTER.rejillas)for(const v of r.variantes||[])v.casillas.forEach((fila,j)=>fila.forEach((z,c)=>{
+    if(!normTxt([z.n,z.f||"",v.nombre].join(" ")).includes(q))return;
+    if(n++<60)out.push(el("button",{type:"button",class:"ras-res",onclick:()=>{ras.q="";rasPon({g:r.id,va:v.id,sel:(r.casillas.length-1-j)*4+c});document.querySelector(".ras-cel.sel")?.scrollIntoView({block:"center",inline:"center"})}},el("strong",{},ras.f&&z.f||z.n),el("small",{},r.nombre+" · "+v.emoji+" "+v.nombre)));
   }));
   for(const r of CARACTER.rejillas)for(const o of rasObj())for(const i of RAS_NIVELES)(RASGOS.casillas[r.id]?.[o.id]?.[i]||[]).forEach((z,k)=>{
     const ef=z[1].map(x=>RASGOS.efectos[x][1]);
@@ -121,7 +129,7 @@ function renderRasgos(){
     nodos.push(
       el("div",{class:"titulos-tools"},q,el("label",{class:"ras-fem"},fem," En femenino")),
       el("div",{class:"ras-grupo",role:"group","aria-label":"Rejilla"},...CARACTER.rejillas.map(r=>rasBoton(r.nombre,ras.g===r.id,()=>rasPon({g:r.id,q:""})))),
-      ...(rasRej(ras.g)?.sin_objetos?[]:[
+      ...(rasRej(ras.g)?.sin_objetos?[el("div",{class:"ras-grupo",role:"group","aria-label":"Variante"},...(rasRej(ras.g).variantes||[]).map(v=>rasBoton(v.emoji+" "+v.nombre,ras.va===v.id,()=>rasPon({va:v.id,q:""}))))]:[
       el("div",{class:"ras-grupo",role:"group","aria-label":"Objeto"},...rasObj().map(o=>rasBoton((o.emojis?.["2"]||"")+" "+carObjNombre(o,true),ras.o===o.id,()=>rasPon({o:o.id,q:""})))),
       el("div",{class:"ras-grupo",role:"group","aria-label":"Nivel"},...RAS_NIVELES.map(i=>rasBoton(CAR_SIG[i]+" "+(CARACTER.interes_v2?.[i]||""),ras.i===i,()=>rasPon({i,q:""})))),
       ...rasRamas(),
