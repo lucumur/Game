@@ -510,12 +510,30 @@ button.kin:hover{border-color:var(--gilt)}
 .casa-chip-meta{display:grid;gap:1px;min-width:0}
 .casa-chip-rol{font:10px var(--f-mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--gilt)}
 .casa-chip-nom{font-size:12px;font-weight:600;line-height:1.2;color:var(--ink);overflow-wrap:anywhere}
-.ficha-escudos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 4px}
-.ficha-esc-item{display:grid;justify-items:center;align-content:start;gap:5px;padding:7px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);text-align:center;color:var(--ink)}
-button.ficha-esc-item{cursor:pointer;transition:border-color .15s,background .15s}
-button.ficha-esc-item:hover,button.ficha-esc-item:focus-visible{border-color:var(--gilt);background:var(--chip)}
-.ficha-esc-nom{font-size:12px;font-weight:500;line-height:1.2;color:var(--ink);overflow-wrap:anywhere}
-.ficha-esc-item.static .ficha-esc-nom{color:var(--muted)}
+/* Ficha de personaje: foto con escudos encima y símbolos en columna a la derecha */
+.ficha-cab{display:flex;gap:8px;align-items:flex-start}
+.ficha-cab-izq{flex:1;min-width:0;display:grid;gap:10px}
+.ficha-cab-izq>*{min-width:0}
+#ficha .ficha-foto img.pt{max-width:none;border:0}
+.ficha-esc{all:unset;box-sizing:border-box;position:absolute;left:6px;z-index:1;display:grid;justify-items:center;gap:3px;width:84px}
+.ficha-esc.esc-arriba{top:6px}
+.ficha-esc.esc-abajo{bottom:6px}
+button.ficha-esc{cursor:pointer}
+.ficha-esc .esc-wrap{filter:drop-shadow(0 1px 2px rgb(0 0 0 / .45))}
+.ficha-esc-nom{box-sizing:border-box;width:100%;min-height:20px;padding:2px 4px;border:1px solid var(--line);border-radius:4px;background:rgba(11,21,42,.84);color:var(--ink);font-size:11px;line-height:1.2;text-align:center;overflow-wrap:break-word}
+.ficha-esc-hueco{width:42px;height:49px;border:1px dashed var(--gilt);border-radius:4px 4px 20px 20px;background:rgba(11,21,42,.45)}
+button.ficha-esc:hover .ficha-esc-nom,button.ficha-esc:focus-visible .ficha-esc-nom{border-color:var(--gilt)}
+button.ficha-esc:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.ficha-casa-edit{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ficha-casa-edit:empty{display:none}
+.ficha-casa-edit>.label,.ficha-casa-edit select,.ficha-casa-edit .note{flex:1 1 100%;min-width:0}
+.ficha-casa-edit select{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:.35rem}
+.ficha-sims-col{flex:none;display:grid;gap:6px;width:40px}
+.ficha-sim-btn{all:unset;display:block;line-height:0}
+button.ficha-sim-btn{cursor:pointer}
+.ficha-sim-btn .sim-ico{width:40px;height:40px}
+button.ficha-sim-btn:hover{filter:brightness(1.25)}
+button.ficha-sim-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:4px}
 
 /* ---------- Portada, Mundo y Partida ---------- */
 #portada{max-width:860px;margin-inline:auto;padding-block:48px 40px;display:grid;gap:28px}
@@ -632,12 +650,6 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .sim-ico svg,.sim-ico img{width:100%;height:100%;object-fit:contain;display:block}
 .sim-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 9px 3px 6px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:.85rem}
 .sim-pill:hover,.sim-pill:focus-visible{border-color:var(--gilt);background:var(--chip)}
-.ficha-sims-top{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-block:6px 10px;width:100%}
-.ficha-sim-btn{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;padding:7px 5px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer;font-family:inherit}
-.ficha-sim-btn:hover,.ficha-sim-btn:focus-visible{border-color:var(--gilt);background:var(--chip)}
-.ficha-sim-btn .sim-ico{width:50px;height:50px;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:4px}
-.ficha-sim-btn:hover .sim-ico,.ficha-sim-btn:focus-visible .sim-ico{border-color:var(--gilt)}
-.ficha-sim-nom{font-size:12px;line-height:1.18;color:var(--ink)}
 .sim-ficha-cabecera{display:flex;align-items:center;gap:14px}
 .sim-ficha-cabecera h2{margin:0}
 .sim-muestra{display:inline-block;width:12px;height:12px;border:1px solid var(--muted);border-radius:50%;vertical-align:middle;margin-right:6px}
