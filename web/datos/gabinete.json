@@ -2566,7 +2566,8 @@
                 ],
                 "conf": "licencia"
               }
-            }
+            },
+            "frase": "La hija del Regente va a España; la Infanta viene a Francia."
           },
           {
             "id": "conf-boda-lerma",
@@ -12951,7 +12952,8 @@
                 },
                 "decision_corta": "Casa francesa para la Infanta",
                 "decision_fecha_iso": "1722-03-02",
-                "mesa_facciones": true
+                "mesa_facciones": true,
+                "frase": "¿Francesas o españolas junto a la futura reina?"
               },
               {
                 "id": "tema-reg-1722-01-peste",
@@ -13357,7 +13359,8 @@
                 },
                 "decision_corta": "Se mantiene el cordón",
                 "decision_fecha_iso": "1722-01-31",
-                "mesa_facciones": true
+                "mesa_facciones": true,
+                "frase": "Remite en Marsella, pero sigue viva en el Gévaudan."
               },
               {
                 "id": "tema-reg-1722-01-finanzas",
@@ -13867,7 +13870,8 @@
                 },
                 "decision_corta": "Visa y reducción",
                 "decision_fecha_iso": "1722-01-31",
-                "mesa_facciones": true
+                "mesa_facciones": true,
+                "frase": "Se revisan los papeles de Law y se recortan las rentas."
               },
               {
                 "id": "tema-reg-1722-01-luisiana",
@@ -14200,7 +14204,8 @@
                 },
                 "decision_corta": "Nueva Orleans capital",
                 "decision_fecha_iso": "1722-01-31",
-                "mesa_facciones": true
+                "mesa_facciones": true,
+                "frase": "La colonia quiere cambiar de capital."
               },
               {
                 "id": "tema-reg-1722-01-unigenitus",
@@ -14658,7 +14663,8 @@
                 },
                 "decision_corta": "Se mantiene el acomodo",
                 "decision_fecha_iso": "1722-01-31",
-                "mesa_facciones": true
+                "mesa_facciones": true,
+                "frase": "Hay obispos que siguen sin aceptar la bula."
               },
               {
                 "id": "tema-reg-1722-01-precedencia",
@@ -15101,7 +15107,8 @@
                 },
                 "decision_corta": "Entrada de los cardenales",
                 "decision_fecha_iso": "1722-02-01",
-                "mesa_facciones": true
+                "mesa_facciones": true,
+                "frase": "El cardenal pide silla; los duques no ceden el paso."
               },
               {
                 "id": "tema-reg-1722-01-exteriores",
@@ -15587,7 +15594,8 @@
                 },
                 "decision_corta": "Cambrai se retrasa",
                 "decision_fecha_iso": "1722-01-31",
-                "mesa_facciones": true
+                "mesa_facciones": true,
+                "frase": "El congreso espera y Gibraltar pesa."
               }
             ],
             "agentes": [
@@ -16732,7 +16740,8 @@
                       }
                     ]
                   }
-                }
+                },
+                "frase": "¿Dónde se sienta un cardenal?"
               },
               {
                 "id": "tema-reg-1722-02-ausentes",
@@ -17363,7 +17372,8 @@
                       }
                     ]
                   }
-                }
+                },
+                "frase": "Trece sillas vacías desde que entró Dubois."
               },
               {
                 "id": "tema-reg-1722-02-daguesseau",
@@ -18007,7 +18017,8 @@
                       }
                     ]
                   }
-                }
+                },
+                "frase": "Dubois pide los sellos del canciller."
               },
               {
                 "id": "tema-reg-1722-02-confesor",
@@ -18554,7 +18565,8 @@
                       }
                     ]
                   }
-                }
+                },
+                "frase": "¿Quién confesará al Rey hasta su mayoría?"
               },
               {
                 "id": "tema-reg-1722-02-rusia",
@@ -19628,7 +19640,8 @@
                       "polonia"
                     ]
                   }
-                }
+                },
+                "frase": "Un yerno francés a cambio del trono de Polonia."
               },
               {
                 "id": "tema-reg-1722-02-conti",
@@ -20067,7 +20080,8 @@
                     ],
                     "conf": "licencia"
                   }
-                }
+                },
+                "frase": "La princesa huyó de su marido y no quiere volver."
               },
               {
                 "id": "tema-reg-1722-02-feria",
@@ -20658,7 +20672,8 @@
                       }
                     ]
                   }
-                }
+                },
+                "frase": "Sin dados, la feria está a oscuras."
               },
               {
                 "id": "tema-reg-1722-02-saint-malo",
@@ -21318,7 +21333,8 @@
                       }
                     ]
                   }
-                }
+                },
+                "frase": "Piden justicia por un barco embargado."
               }
             ],
             "agentes": [
@@ -21390,7 +21406,7 @@
               {
                 "id": "tema-reg-1722-03-infanta",
                 "tema": "La Infanta en París",
-                "detalle": "Entrada de la Infanta, de tres años. Se instala en el Louvre.",
+                "detalle": "La prometida del Rey llega a París sin haber cumplido los cuatro años. El Rey tiene doce. Hay que decidir bajo qué techo vive y qué trato recibe hasta que haya boda.",
                 "conf": "confirmado",
                 "fecha": "2 mar. 1722",
                 "fecha_iso": "1722-03-02",
@@ -21398,16 +21414,18 @@
                 "decision_fecha_iso": "1722-03-02",
                 "expediente": {
                   "fecha_iso": "1722-02-25",
-                  "membrete": "París, Palais-Royal, febrero de 1722",
+                  "membrete": "París, Dirección de los Edificios del Rey, 25 de febrero de 1722",
                   "carta": {
+                    "membrete": "París, Dirección de los Edificios del Rey, 25 de febrero de 1722",
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: la Infanta llegará a París la semana próxima. Hizo el viaje desde la frontera en pleno invierno con Madame de Ventadour y está bien, aunque cansada. Las ciudades del camino la han recibido con arcos de triunfo y fuegos.",
-                      "Hay que decidir dónde vivirá. En las Tullerías, junto al Rey, estaría en el centro de la corte y sería tratada como reina desde el primer día, pero el Rey tiene doce años y no parece muy interesado en una prometida de tres. En el Louvre tendría aposentos propios, cerca de las Tullerías pero aparte, con su casa y su ceremonial.",
-                      "El Louvre está medio abandonado y es húmedo. Habría que arreglarlo en pocos días. Madrid espera que su hija reciba honores de reina y que el Rey la visite con frecuencia, y la gobernanta quiere un alojamiento cómodo y sano para una niña pequeña.",
-                      "La entrada solemne en París, el ceremonial de la primera visita del Rey y la casa de la Infanta deben fijarse antes de su llegada. Espero las órdenes de Vuestra Alteza."
+                      "Monseñor: ya no me siento en vuestro Consejo, pero sigo cuidando las casas del Rey, y hay una que debo entregar en cinco días. La Infanta ha pasado Orleans. Dormirá en Berny el domingo y entrará en París el lunes por la puerta de Saint-Jacques.",
+                      "Trae tres años y once meses, una muñeca, una criada española de la que no se separa y el título de futura reina. El Rey tiene doce años. Habrá que esperar al menos ocho para casarlos, y más para tener un delfín. No busco, pues, un alojamiento para las fiestas. Busco una casa para media infancia.",
+                      "En las Tullerías vive el Rey, con su gobernador, su preceptor y su guardia. No sobra una habitación buena, y habría que desalojar a alguien que se ofendería. En el Louvre están las habitaciones bajas de la reina Ana de Austria, con jardín sobre el río. Son dignas de una reina porque fueron de una reina. Pero el palacio lleva medio siglo sin corte, y lo comparten las academias, los artistas y la humedad.",
+                      "Versalles tiene la verdadera cámara de la Reina. Está a cuatro leguas, y el Rey está aquí.",
+                      "Los tapiceros pueden trabajar de noche. Lo que no pueden hacer es adivinar para quién trabajan: si para una reina, para una hija de Francia o para una niña invitada. De eso dependen las guardias, los sillones y quién le besa la mano. Dígame Vuestra Alteza Real la casa y el trato, y el lunes habrá fuego en las chimeneas."
                     ],
-                    "firma": "De Vuestra Alteza Real el muy humilde servidor",
+                    "firma": "El duque de Antin, director general de los Edificios del Rey",
                     "conf": "licencia"
                   },
                   "bandos": [
@@ -21416,94 +21434,765 @@
                       "miembros": [
                         {
                           "nombre": "Charlotte de La Motte-Houdancourt",
-                          "id": "p11"
+                          "id": "p11",
+                          "papel": "Duquesa de Ventadour; viaja con la Infanta"
+                        },
+                        {
+                          "nombre": "Princesa de Soubise (Anne-Julie de Melun)",
+                          "id": "p122"
+                        },
+                        {
+                          "nombre": "Madame de La Lande",
+                          "id": "p123"
                         }
                       ],
-                      "quiere": "Un alojamiento cómodo.",
-                      "teme": "La humedad del Louvre.",
-                      "conf": "probable"
+                      "quiere": "Una casa entera para la niña, el Louvre, con una sola puerta y una sola llave: la suya.",
+                      "teme": "Compartir pasillo con Villeroy, y que la Infanta enferme en medio de una corte de hombres.",
+                      "razon": "Crió al Rey hasta los siete años y lo entregó a los hombres. No piensa entregar a esta niña antes de tiempo.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 4,
+                      "carta": {
+                        "membrete": "Camino de París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: escribo mientras la Infanta duerme, que es cuando se puede escribir. Llevamos semanas de caminos. Pasado Poitiers, el barro llegaba a los ejes. No ha llorado por eso. Lloró una vez que quisieron apartarla de su criada española, y desde entonces la criada viaja con nosotras.",
+                          "Es viva, pregunta por todo y se cree casada. Besa el retrato del Rey antes de dormir. Vuestra Alteza Real sonreirá, pero le pido que piense en ello: esta niña hará lo que vea hacer. Si vive entre pajes, soldados y un mariscal que da voces, lo aprenderá.",
+                          "Yo crié al Rey. Sé lo que cuesta una fiebre a esa edad y sé que la mitad se evita con una puerta cerrada. Quiero para ella el Louvre: las habitaciones bajas, el jardín para que corra y mi cama en la pieza de al lado. El Rey estará a un paseo, y los paseos se hacen de día.",
+                          "Me dicen que hay humedad. Que enciendan fuego desde hoy en todas las chimeneas y que no lo apaguen hasta mayo. La humedad se seca. Una casa con dos amos no tiene arreglo."
+                        ],
+                        "firma": "La duquesa de Ventadour",
+                        "conf": "licencia"
+                      }
                     },
                     {
                       "nombre": "Madrid",
                       "miembros": [
                         {
                           "nombre": "Felipe V",
-                          "id": "p40"
+                          "id": "p40",
+                          "papel": "Rey de España, padre de la Infanta"
+                        },
+                        {
+                          "nombre": "Duque de Osuna",
+                          "papel": "Embajador extraordinario de España"
+                        },
+                        {
+                          "nombre": "Patricio Laules",
+                          "id": "p104"
                         }
                       ],
-                      "quiere": "Honores de reina.",
-                      "teme": "Que la traten como niña.",
-                      "conf": "probable"
+                      "quiere": "Que la Infanta viva bajo el techo del Rey y que se le hable como a una reina desde el primer día.",
+                      "teme": "Que «mientras crece» signifique «mientras encontramos otra».",
+                      "razon": "Ya entregó a su hija y casó a su heredero con la del Regente. No le queda nada con que obligar a Francia, salvo que todo París la vea como reina.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3,
+                      "estamento": "extranjero",
+                      "carta": {
+                        "membrete": "París, embajada de España, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Señor: el Rey mi amo ha cumplido. Vuestra hija es princesa de Asturias, está casada y vive en palacio, al lado de su marido y de sus suegros. Nadie en Madrid le buscó una casa al otro lado de la calle.",
+                          "Ahora llega la Infanta y oigo hablar del Louvre. Es un palacio ilustre. También es un palacio donde no vive el Rey. ¿Qué dirán en Viena y en Londres cuando sepan que la reina de Francia tiene una casa y el Rey otra? Dirán que el matrimonio está en depósito, como un mueble.",
+                          "Se me contesta que es una niña. Ya lo era cuando se firmó, y nadie lo puso por escrito como un inconveniente. Pido que se aloje en las Tullerías, que las guardias le rindan los honores de la Reina y que en los papeles públicos se la llame como lo que va a ser.",
+                          "Tengo ocho pajes, cuatro carrozas y mucha pólvora para celebrar su entrada. Me gustaría no tener que escribir a Madrid otra cosa."
+                        ],
+                        "firma": "El duque de Osuna, embajador extraordinario de Su Majestad Católica",
+                        "conf": "licencia"
+                      }
                     },
                     {
-                      "nombre": "La corte",
+                      "nombre": "El gobernador del Rey",
                       "miembros": [
                         {
                           "nombre": "François de Neufville",
-                          "id": "p09"
+                          "id": "p09",
+                          "papel": "Mariscal de Villeroy, gobernador del Rey"
+                        },
+                        {
+                          "nombre": "André-Hercule de Fleury",
+                          "id": "p08",
+                          "papel": "Preceptor del Rey"
                         }
                       ],
-                      "quiere": "Un ceremonial claro.",
-                      "teme": "El desorden.",
-                      "conf": "probable"
+                      "quiere": "Que se escriba antes del lunes qué es la Infanta: su nombre, su guardia, su sillón y los días en que ve al Rey.",
+                      "teme": "Que el Regente deje todo en el aire para poder cambiarlo cuando le convenga.",
+                      "razon": "Dirige la jornada del Rey minuto a minuto. Una reina de tres años sin reglamento es una puerta abierta en la cámara del Rey.",
+                      "conf": "probable",
+                      "apoya": "d",
+                      "fuerza": 3,
+                      "carta": {
+                        "membrete": "Tullerías, cuarto del Rey, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: he visto dos entradas de reina, o he oído contarlas a quien las vio, que para el caso es lo mismo. En ninguna se preguntó la víspera cómo había que llamar a la señora. Esta vez he preguntado a cuatro personas y tengo cuatro respuestas.",
+                          "Unos escriben «la Infanta de España». Otros, «futura esposa y compañera del Rey». He oído decir «la Reina» en mi propia antecámara. Si es Reina, el Rey le debe un sillón igual al suyo. Si es Infanta, el Rey no es su señor. Si es hija de Francia, que lo diga un papel. El difunto Rey habría cerrado esto en una mañana.",
+                          "En las Tullerías no puede estar. Su Majestad estudia, reza, caza y duerme a horas fijas, y yo respondo de esas horas con mi cabeza. Que viva en el Louvre. Que el Rey la visite los días que se señalen, y conmigo.",
+                          "Añado una cosa, porque a mi edad ya no se guardan. Con esta boda el Rey no tendrá hijos en doce años. Todo el mundo sabe quién hereda mientras tanto. A Vuestra Alteza Real, más que a nadie, le conviene que la Infanta sea tratada como reina sin una sola duda."
+                        ],
+                        "firma": "El mariscal duque de Villeroy, gobernador del Rey",
+                        "conf": "licencia"
+                      }
+                    },
+                    {
+                      "nombre": "La ciudad de París",
+                      "miembros": [
+                        {
+                          "nombre": "Pierre-Antoine de Castagnère de Châteauneuf",
+                          "papel": "Preboste de los mercaderes"
+                        },
+                        {
+                          "nombre": "Duque de Tresmes",
+                          "papel": "Gobernador de París"
+                        }
+                      ],
+                      "quiere": "Que la corte nueva se quede en el centro de París, donde come, viste y paga.",
+                      "teme": "Pagar los arcos de triunfo y que la Infanta se vaya luego a otra parte.",
+                      "razon": "La ciudad paga la fiesta con las rentas atrasadas y las tiendas vacías. Una casa de reina en el Louvre es su único reembolso.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 2,
+                      "carta": {
+                        "membrete": "París, Casa de la Ciudad, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: los arcos están en pie. Son de tela pintada con un poco de oro, pero de lejos parecen mármol, y la Infanta pasará de lejos. Habrá tapices en las ventanas, tablados en las tiendas y luces en todas las casas desde Saint-Jacques hasta el Louvre.",
+                          "La gente ha puesto carteles para alquilar sus ventanas. Muchas siguen sin alquilar. El que tenía para una ventana lo tenía en papel, y el papel está en el Visa. Este Jueves Lardero no hubo ni buey ni máscaras. Lo digo para que Vuestra Alteza Real sepa con qué dinero se enciende cada vela.",
+                          "La ciudad acompañará a la Infanta con gusto hasta el Louvre, como es su derecho. Pide a cambio que se quede. Una casa de reina son panaderos, sastres, cereros, carroceros y doscientas personas que cenan todos los días.",
+                          "Si después de la fiesta se la llevan a Versalles, París habrá pagado la boda y otros se quedarán con la novia."
+                        ],
+                        "firma": "Castagnère de Châteauneuf, preboste de los mercaderes",
+                        "conf": "licencia"
+                      }
                     }
                   ],
-                  "pregunta": "¿Dónde vive la Infanta?",
+                  "pregunta": "¿Dónde vive la Infanta, y como qué?",
                   "opciones": [
                     {
                       "id": "a",
-                      "opcion": "En el Louvre",
-                      "resumen": "Aposentos propios.",
-                      "quien": "La gobernanta",
+                      "opcion": "En el Louvre, con casa propia",
+                      "resumen": "Ocupa las habitaciones de Ana de Austria, con su gobernanta y su jardín. El trato se irá viendo.",
+                      "quien": "La gobernanta y la ciudad",
                       "historica": true,
+                      "conf": "confirmado",
                       "consecuencias": [
                         {
-                          "texto": "La Infanta entra en París el 2 de marzo de 1722 y se instala en el Louvre.",
+                          "texto": "La Infanta duerme en el Louvre desde el 2 de marzo, a un paseo del Rey.",
                           "conf": "confirmado"
+                        },
+                        {
+                          "texto": "Nadie ha escrito qué honores le tocan, y cada cuerpo la saluda a su manera.",
+                          "conf": "confirmado"
+                        },
+                        {
+                          "texto": "El Rey la visita por obligación y habla poco.",
+                          "conf": "probable"
                         }
-                      ]
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "La casa está bien elegida: es real, está cerca y no molesta al Rey. Pero deja sin contestar la pregunta principal, que es el rango, y esa pregunta vuelve al día siguiente.",
+                      "origen": "Son las habitaciones de verano de la reina Ana de Austria, en la planta baja, bajo la galería de Apolo. Es la única casa de reina que hay en París.",
+                      "requisitos": {
+                        "texto": "una gobernanta que se haga cargo y cinco días de tapiceros.",
+                        "situacion": [
+                          "Gobernanta de los Hijos de Francia en el cargo"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p11",
+                        "nombre": "Madame de Ventadour",
+                        "papel": "Gobernanta de la Infanta",
+                        "conf": "probable"
+                      },
+                      "desean": "Criar a la niña en una casa tranquila y mandar en ella."
                     },
                     {
                       "id": "b",
-                      "opcion": "En las Tullerías",
-                      "resumen": "Con el Rey.",
+                      "opcion": "En las Tullerías, con el Rey",
+                      "resumen": "Vive bajo el mismo techo y recibe honores de reina desde el lunes.",
                       "quien": "Madrid",
                       "consecuencias": [
                         {
-                          "texto": "Problemas de precedencia.",
-                          "conf": "probable"
+                          "texto": "Madrid queda satisfecho y lo cuenta en todas las cortes.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Ventadour y Villeroy se disputan escaleras, guardias y horarios.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El Rey tiene que verla todos los días y se cansa de ella.",
+                          "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Es el mejor regalo a España y la peor vecindad. Mete dos casas en un palacio lleno y obliga a un Rey de doce años a convivir con una niña de tres.",
+                      "origen": "La princesa de Asturias ya vive en palacio con su marido. Madrid pide lo mismo para su hija.",
+                      "requisitos": {
+                        "texto": "desalojar un ala de las Tullerías y que Villeroy lo consienta.",
+                        "situacion": [
+                          "Rey residente en las Tullerías"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": -2,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p40",
+                        "nombre": "Felipe V",
+                        "papel": "Rey de España",
+                        "conf": "probable"
+                      },
+                      "desean": "Que nadie pueda decir que la boda está en suspenso."
                     },
                     {
                       "id": "c",
-                      "opcion": "En Versalles",
-                      "resumen": "Lejos de París.",
-                      "quien": "Los fieles de Versalles",
+                      "opcion": "En Versalles, en la cámara de la Reina",
+                      "resumen": "La Infanta se instala ya en el palacio de Luis XIV y espera allí a la corte.",
+                      "quien": "Nadie lo pide en voz alta",
+                      "conf": "licencia",
                       "consecuencias": [
                         {
-                          "texto": "París queda sin fiesta.",
+                          "texto": "La niña vive en un palacio cerrado, a cuatro leguas de su prometido.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "París se queda con los arcos de triunfo y sin corte.",
                           "conf": "licencia"
                         }
-                      ]
+                      ],
+                      "calificacion": "D",
+                      "calificacion_nota": "Las habitaciones son las que le corresponden, pero sin el Rey al lado parecen un destierro. Solo tendría sentido si la corte entera volviera con ella.",
+                      "origen": "La cámara de la Reina está en Versalles y sigue vacía. Darle la casa que le toca evita toda discusión sobre su rango.",
+                      "requisitos": {
+                        "texto": "abrir y calentar un palacio que lleva casi siete años sin corte.",
+                        "situacion": [
+                          "Corte fuera de Versalles"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": -1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Francia–España",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Orden público",
+                              "delta": -1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "desean": "Que la Reina viva donde vivieron las reinas."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "En el Louvre, con el trato por escrito",
+                      "resumen": "La misma casa, y un reglamento firmado antes del lunes: su nombre, su guardia, su rango y los días de visita. Una carta del Rey avisa a los tribunales.",
+                      "quien": "El gobernador del Rey",
+                      "conf": "licencia",
+                      "consecuencias": [
+                        {
+                          "texto": "Los soldados, los tribunales y las duquesas saben qué hacer cuando pasa la carroza.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Madrid discute dos palabras del texto y acepta el resto.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El Parlamento, avisado a tiempo, no puede decir que se enteró por la calle.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "Cuesta una hoja de papel y evita un mes de disputas. Da a España una garantía escrita sin meter a la niña en el cuarto del Rey. El Regente pierde libertad para cambiar de idea.",
+                      "origen": "El difunto Rey fijaba por escrito cada rango. Aquí la casa está clara y el rango no: se arregla lo que falta sin tocar lo que funciona.",
+                      "requisitos": {
+                        "texto": "alguien en la mesa que sepa de ceremonial y cinco días para escribirlo.",
+                        "situacion": [
+                          "Infanta aún no llegada a París"
+                        ],
+                        "agente": {
+                          "via": "decisor o consejero",
+                          "min": {
+                            "relaciones_publicas": 6
+                          }
+                        }
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–España",
+                              "delta": 2,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Parlamento",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 2,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Francia–España",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p09",
+                        "nombre": "Mariscal de Villeroy",
+                        "papel": "Gobernador del Rey",
+                        "conf": "licencia"
+                      },
+                      "desean": "Que nadie improvise delante del Rey."
                     }
                   ],
                   "pieza": {
-                    "fuente": "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
-                    "resumen": "Buvat describe la entrada de la Infanta en París.",
-                    "sesgo": "Eco de la calle.",
-                    "conf": "probable",
-                    "verificar_literal": true
+                    "fuente": "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I, marzo de 1722",
+                    "resumen": "«Quand le Roi a passé, on a battu aux champs, et tous les soldats avoient la baïonnette au bout du fusil ; quand l’Infante a passé, on a seulement appelé, point de baïonnette au bout du fusil.» Al pasar el Rey, tambores y bayoneta calada. Al pasar la Infanta, una simple llamada y ninguna bayoneta.",
+                    "sesgo": "Abogado parisino. Vio el cortejo desde la rue Saint-Honoré y la boda le parecía un disparate caro.",
+                    "conf": "confirmado"
                   },
-                  "decision": "La Infanta llega a París el 2 de marzo de 1722 y se instala en el Louvre.",
-                  "consecuencias": [],
-                  "fuentes": [
-                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
-                    "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)"
+                  "decision": "La Infanta entra en París el 2 de marzo de 1722 y se instala en el viejo Louvre. Sus honores quedan sin fijar: de momento se la trata como a una hija de Francia.",
+                  "consecuencias": [
+                    {
+                      "texto": "El Rey enrojece al recibirla y le dice que se alegra de que llegue con buena salud.",
+                      "conf": "confirmado",
+                      "fecha_iso": "1722-03-02"
+                    },
+                    {
+                      "texto": "Al día siguiente le regala una muñeca. Se dice que costó veinte mil libras.",
+                      "conf": "confirmado",
+                      "fecha_iso": "1722-03-03"
+                    },
+                    {
+                      "texto": "El Parlamento la saluda el jueves, cuando recibe por fin la carta del Rey.",
+                      "conf": "confirmado",
+                      "fecha_iso": "1722-03-05"
+                    }
                   ],
-                  "codigo": "M1"
+                  "fuentes": [
+                    {
+                      "titulo": "Mathieu Marais, Journal et mémoires, t. II, febrero y marzo de 1722",
+                      "url": "https://fr.wikisource.org/wiki/Journal_et_m%C3%A9moires_de_Mathieu_Marais,_T2/D%C3%A9cembre_1720_-_Ao%C3%BBt_1723",
+                      "nota": "itinerario, nombres que se le dan, recepción en el Louvre y honores sin regular"
+                    },
+                    {
+                      "titulo": "E.-J.-F. Barbier, Chronique de la Régence, t. I, marzo de 1722",
+                      "url": "https://fr.wikisource.org/wiki/Chronique_de_la_r%C3%A9gence_et_du_r%C3%A8gne_de_Louis_XV,_(Charpentier),_1858/1722/Mars",
+                      "nota": "arcos, cortejo, tropas, muñeca y audiencia del Parlamento"
+                    },
+                    {
+                      "titulo": "G. Lenôtre, Les Tuileries, cap. 6",
+                      "url": "https://fr.wikisource.org/wiki/Les_Tuileries_(Lenotre)/6",
+                      "nota": "las habitaciones de Ana de Austria, bajo la galería de Apolo"
+                    },
+                    {
+                      "titulo": "Dom H. Leclercq, Histoire de la Régence, t. III, cap. 53",
+                      "url": "https://www.mediterranee-antique.fr/Auteurs/Fichiers/JKL/Leclercq_H/Regence/T3/Regence_3_53.htm",
+                      "nota": "viaje y entrada"
+                    }
+                  ],
+                  "codigo": "M1",
+                  "explica": [
+                    "Todos quieren a la Infanta en París. Discuten qué es mientras espera: ¿una reina, una invitada o una niña que hay que criar? La casa que se le dé contesta por todos.",
+                    "Cerca del Rey, parece reina, y Madrid gana. Con casa propia, manda su gobernanta. Con reglas escritas, manda el ceremonial, que es el terreno de Villeroy. Entretanto no habrá delfín en muchos años, y si el Rey faltara el heredero es el Regente."
+                  ],
+                  "informe": {
+                    "titulo": "Una reina en espera",
+                    "autor": {
+                      "id": "p21",
+                      "nombre": "Duque de Antin",
+                      "papel": "Director general de los Edificios del Rey"
+                    },
+                    "parrafos": [
+                      "Las habitaciones son las bajas de la reina madre, en la pequeña galería, debajo de la de Apolo. Tienen techos pintados por Romanelli y ventanas al sur. En invierno son frías: se hicieron para el verano.",
+                      "El Rey irá de las Tullerías al Louvre en pocos minutos. Es la distancia justa para una visita y demasiada para una costumbre.",
+                      "La ley de la Iglesia pide doce años a la novia y catorce al novio. El Rey los tendrá en 1724. La Infanta, en marzo de 1730. Hasta entonces puede haber promesa, pero no matrimonio.",
+                      "El Parlamento dice que nadie le ha comunicado esta boda. Si los magistrados no reciben una carta del Rey, el lunes abrirán audiencia como cualquier otro día."
+                    ],
+                    "cifras": [
+                      {
+                        "t": "Edad de la Infanta",
+                        "v": "3 años y 11 meses",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Edad del Rey",
+                        "v": "12 años, cumplidos el 15 de febrero",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Del Louvre a las Tullerías",
+                        "v": "unos 500 metros",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Primera boda posible",
+                        "v": "marzo de 1730",
+                        "conf": "confirmado"
+                      }
+                    ],
+                    "conf": "licencia"
+                  },
+                  "lugares": [
+                    {
+                      "nombre": "Puerta de Saint-Jacques",
+                      "lat": 48.8458,
+                      "lon": 2.3437,
+                      "papel": "Entra por aquí, viniendo de Berny. Primer arco de triunfo.",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "nombre": "Petit-Châtelet",
+                      "lat": 48.8526,
+                      "lon": 2.3467,
+                      "papel": "Segundo arco. La carroza cruza la isla.",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "nombre": "Pont Notre-Dame",
+                      "lat": 48.8566,
+                      "lon": 2.3497,
+                      "papel": "Tercer arco, al final del puente.",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "nombre": "Rue de la Ferronnerie",
+                      "lat": 48.8606,
+                      "lon": 2.3472,
+                      "papel": "Cuarto arco: una granada pequeña que, «sin madurar aún, ya lleva corona».",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "nombre": "El Louvre",
+                      "lat": 48.86,
+                      "lon": 2.3376,
+                      "papel": "Final del camino. Habitaciones de Ana de Austria y jardín sobre el río.",
+                      "principal": true,
+                      "conf": "confirmado"
+                    },
+                    {
+                      "nombre": "Las Tullerías",
+                      "lat": 48.8626,
+                      "lon": 2.3307,
+                      "papel": "Aquí vive el Rey. Madrid la querría a este lado.",
+                      "conf": "confirmado"
+                    },
+                    {
+                      "nombre": "Palais-Royal",
+                      "lat": 48.864,
+                      "lon": 2.3372,
+                      "papel": "El Regente. Aquí se decide.",
+                      "conf": "confirmado"
+                    }
+                  ],
+                  "mapa": {
+                    "base": "paris-1722",
+                    "marco": [
+                      2.3215,
+                      48.844,
+                      2.359,
+                      48.866
+                    ],
+                    "numeros": true,
+                    "ruta": [
+                      [
+                        2.34,
+                        48.8375
+                      ],
+                      [
+                        2.3437,
+                        48.8458
+                      ],
+                      [
+                        2.3467,
+                        48.8526
+                      ],
+                      [
+                        2.3473,
+                        48.8534
+                      ],
+                      [
+                        2.3488,
+                        48.8557
+                      ],
+                      [
+                        2.3497,
+                        48.8566
+                      ],
+                      [
+                        2.351,
+                        48.8591
+                      ],
+                      [
+                        2.3483,
+                        48.8599
+                      ],
+                      [
+                        2.3485,
+                        48.8607
+                      ],
+                      [
+                        2.3472,
+                        48.8606
+                      ],
+                      [
+                        2.3425,
+                        48.8612
+                      ],
+                      [
+                        2.3385,
+                        48.8624
+                      ],
+                      [
+                        2.338,
+                        48.8611
+                      ],
+                      [
+                        2.3376,
+                        48.86
+                      ]
+                    ]
+                  },
+                  "espera": {
+                    "titulo": "Una boda para dentro de ocho años",
+                    "rey": {
+                      "nombre": "El Rey",
+                      "nace": 1710,
+                      "id": "p01"
+                    },
+                    "novia": {
+                      "nombre": "La Infanta",
+                      "nace": 1718,
+                      "id": "p02"
+                    },
+                    "desde": 1722,
+                    "hasta": 1734,
+                    "hitos": [
+                      {
+                        "quien": "rey",
+                        "edad": 13,
+                        "t": "El Rey es mayor de edad y acaba la Regencia"
+                      },
+                      {
+                        "quien": "rey",
+                        "edad": 14,
+                        "t": "El Rey puede casarse"
+                      },
+                      {
+                        "quien": "novia",
+                        "edad": 12,
+                        "t": "La Infanta puede casarse"
+                      },
+                      {
+                        "quien": "novia",
+                        "edad": 15,
+                        "t": "Se puede esperar un hijo"
+                      }
+                    ],
+                    "hereda": "Si el Rey faltara, hereda la casa de Orleans, porque Felipe V renunció a la corona de Francia en 1712. En Madrid no todos dan esa renuncia por buena.",
+                    "hereda_hijo": "Ya puede haber un hijo del Rey, y la casa de Orleans se aleja del trono.",
+                    "casas": [
+                      {
+                        "opcion": "a",
+                        "t": "Casa propia, a un paseo del Rey",
+                        "rey": 3,
+                        "reina": 2,
+                        "calma": 4
+                      },
+                      {
+                        "opcion": "b",
+                        "t": "El mismo techo y la misma escalera",
+                        "rey": 5,
+                        "reina": 5,
+                        "calma": 1
+                      },
+                      {
+                        "opcion": "c",
+                        "t": "La cámara de la Reina, sin Rey",
+                        "rey": 0,
+                        "reina": 3,
+                        "calma": 4
+                      },
+                      {
+                        "opcion": "d",
+                        "t": "Casa propia y un papel firmado",
+                        "rey": 3,
+                        "reina": 4,
+                        "calma": 4
+                      }
+                    ],
+                    "medidas": [
+                      [
+                        "rey",
+                        "Cerca del Rey"
+                      ],
+                      [
+                        "reina",
+                        "Parece reina"
+                      ],
+                      [
+                        "calma",
+                        "Vida de niña"
+                      ]
+                    ],
+                    "trato": [
+                      {
+                        "quien": "Bandos del preboste de París",
+                        "nombre": "«La Infanta de España, futura esposa y compañera del Rey»",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "quien": "Ordenanza del Rey",
+                        "nombre": "«La Infanta de España», sin más",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "quien": "Cartas a los tribunales",
+                        "nombre": "«Madame la Infanta»",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "quien": "El Parlamento de Burdeos",
+                        "nombre": "La recibe con los honores de la Reina",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "quien": "Las tropas, el día de la entrada",
+                        "nombre": "Bayoneta calada y tambores para el Rey; para ella, solo una llamada",
+                        "fecha_iso": "1722-03-02",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "quien": "El Parlamento de París",
+                        "nombre": "Abre audiencia como cualquier lunes: no es Reina, solo está destinada a serlo",
+                        "fecha_iso": "1722-03-02",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "quien": "La corte, los primeros días",
+                        "nombre": "La trata como hija de Francia, a falta de reglamento",
+                        "fecha_iso": "1722-03-04",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "quien": "La relación impresa de la entrada",
+                        "nombre": "«La Infanta Reina»",
+                        "fecha_iso": "1722-03-05",
+                        "conf": "confirmado"
+                      }
+                    ]
+                  },
+                  "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego. Opciones c y d (licencia): contrafactuales, nadie consta que las propusiera.",
+                  "nota_interna": "Lugar del encuentro del Rey y la Infanta: Barbier dice Grand-Montrouge; Leclercq, Bourg-la-Reine; Marais, Berny. No se afirma ninguno. Marais la sitúa la víspera en «Chartres»; por el camino de Orleans puede ser Châtres (hoy Arpajon): inferencia sin verificar. Ningún cronista cuenta un debate sobre el alojamiento: los partidos y sus escritos son ficción plausible. Trazado del cortejo según la ordenanza que copian Marais y Barbier; coordenadas a mano. Edades de 12 y 14 años: derecho canónico clásico. Romanelli decoró las habitaciones de verano de Ana de Austria (conocimiento general, no cotejado aquí)."
                 },
-                "codigo": "M1"
+                "codigo": "M1",
+                "frase": "La prometida del Rey tiene tres años. ¿Dónde vivirá?",
+                "mesa_facciones": true
               },
               {
                 "id": "tema-reg-1722-03-baile-duquesas",
@@ -21520,7 +22209,8 @@
                 "codigo": "M2",
                 "personas": [
                   "p110"
-                ]
+                ],
+                "frase": "¿Vale más el título o la sangre?"
               },
               {
                 "id": "tema-reg-1722-03-memoria-duques",
@@ -21538,7 +22228,8 @@
                 "personas": [
                   "p32",
                   "p07"
-                ]
+                ],
+                "frase": "Un escrito contra el rango de Rohan y Dubois."
               },
               {
                 "id": "tema-reg-1722-03-albani",
@@ -21555,7 +22246,8 @@
                 "codigo": "M4",
                 "personas": [
                   "p32"
-                ]
+                ],
+                "frase": "Un cardenal rechaza la orden del Rey."
               },
               {
                 "id": "tema-reg-1722-03-intendentes",
@@ -21574,7 +22266,8 @@
                   "p171",
                   "p26",
                   "p168"
-                ]
+                ],
+                "frase": "Dinero hoy, a cambio de cargos que no se podrán quitar."
               },
               {
                 "id": "tema-reg-1722-03-mesmes-discurso",
@@ -21592,7 +22285,8 @@
                 "personas": [
                   "p60",
                   "p02"
-                ]
+                ],
+                "frase": "Un saludo a la Infanta que suena a reproche."
               },
               {
                 "id": "tema-reg-1722-03-derechos",
@@ -21609,7 +22303,8 @@
                 "codigo": "M7",
                 "personas": [
                   "p03"
-                ]
+                ],
+                "frase": "París vuelve a pagar en la comida y en la leña."
               },
               {
                 "id": "tema-reg-1722-03-marsella-puerto",
@@ -21623,7 +22318,8 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
                 },
-                "codigo": "M8"
+                "codigo": "M8",
+                "frase": "Abrir salva a la ciudad o reparte la peste."
               }
             ],
             "agentes": []
