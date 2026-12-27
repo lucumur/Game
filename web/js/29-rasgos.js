@@ -11,7 +11,7 @@ const rasNom=(z,o=ras.o)=>carRama(ras.f&&z[3]||z[0],o,ras.rama[o]);
 /* Vicio: resistir la tentación se paga con estrés (ver Reglas › Vicio) */
 const rasResiste=(o,i)=>o==="vicio"?{"0":"0,05","-1":"0,10","-2":"0,25"}[i]:null;
 const rasTxt=e=>ras.f&&e[3]||e[2];
-const rasPrecio=(o,i)=>({dios:{"-1":"0","-2":"0,5"},vicio:{"0":"0","-1":"0","-2":"0"}}[o]||{})[i]??{"2":"2","1":"1","0":"0,5","-1":"0,25","-2":"0"}[i];
+const rasPrecio=(o,i)=>({dios:{"-1":"0","-2":"0,5"},vicio:{"0":"0","-1":"0","-2":"0"},arte:{"0":"0,25","-1":"0","-2":"0,25"}}[o]||{})[i]??{"2":"2","1":"1","0":"0,5","-1":"0,25","-2":"0"}[i];
 function rasEfecto(i,corto){
   const e=RASGOS.efectos[i], m=CAR_RASGO[e[0]]||["",""];
   return el("li",{title:corto?rasTxt(e):null},el("span",{role:"img","aria-label":m[1],title:m[1]},m[0]),el("span",{},el("b",{},e[1]),corto?"":": "+rasTxt(e)));
