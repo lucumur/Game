@@ -2,14 +2,16 @@
    Tablas del sistema cortesano: rejilla × objeto × nivel. Se leen de RASGOS (datos/rasgos.json),
    lo mismo que consulta la ficha de Perfil, así que un cambio allí se ve en los dos sitios. */
 const RAS_NIVELES=["2","1","0","-1","-2"];
-const ras={modo:"tabla",g:"yo",o:"demas",i:"2",f:false,q:"",sel:null};
+const ras={modo:"tabla",g:"yo",o:"demas",i:"2",f:false,q:"",sel:null,rama:{}};
 let rasReglas=null;
 const rasObj=()=>(CARACTER.objetos||[]).filter(o=>RASGOS.casillas.yo[o.id]);
 const rasRej=id=>CARACTER.rejillas.find(r=>r.id===id);
 const rasEje=id=>CARACTER.ejes.find(e=>e.id===id);
-const rasNom=z=>ras.f&&z[3]||z[0];
+const rasNom=(z,o=ras.o)=>carRama(ras.f&&z[3]||z[0],o,ras.rama[o]);
+/* Vicio: resistir la tentación se paga con estrés (ver Reglas › Vicio) */
+const rasResiste=(o,i)=>o==="vicio"?{"0":"0,05","-1":"0,10","-2":"0,25"}[i]:null;
 const rasTxt=e=>ras.f&&e[3]||e[2];
-const rasPrecio=(o,i)=>(o==="dios"?{"-1":"0","-2":"0,5"}:{})[i]??{"2":"2","1":"1","0":"0,5","-1":"0,25","-2":"0"}[i];
+const rasPrecio=(o,i)=>({dios:{"-1":"0","-2":"0,5"},vicio:{"0":"0","-1":"0","-2":"0"}}[o]||{})[i]??{"2":"2","1":"1","0":"0,5","-1":"0,25","-2":"0"}[i];
 function rasEfecto(i,corto){
   const e=RASGOS.efectos[i], m=CAR_RASGO[e[0]]||["",""];
   return el("li",{title:corto?rasTxt(e):null},el("span",{role:"img","aria-label":m[1],title:m[1]},m[0]),el("span",{},el("b",{},e[1]),corto?"":": "+rasTxt(e)));
@@ -26,7 +28,8 @@ function rasQuien(g,o,i,k){
 function rasBoton(txt,on,fn,extra){return el("button",{type:"button",class:"btn sm ras-b","aria-pressed":String(on),onclick:fn,...extra},txt)}
 function rasPon(cambio){Object.assign(ras,{sel:null},cambio);renderRasgos()}
 function rasTabla(){
-  const r=rasRej(ras.g), ex=rasEje(r.x), ey=rasEje(r.y), o=rasObj().find(x=>x.id===ras.o), T=RASGOS.casillas[ras.g][ras.o][ras.i], filas=r.casillas.length;
+  const r=rasRej(ras.g), ex=rasEje(r.x), ey=rasEje(r.y), o=rasObj().find(x=>x.id===ras.o), T=RASGOS.casillas[ras.g][ras.o]?.[ras.i], filas=r.casillas.length;
+  if(!T)return [el("p",{class:"note"},"Faltan las casillas de "+carObjNombre(o,true)+" en "+r.nombre+". Por ahora solo están las de El yo.")];
   const nivel=[...new Set(T.flatMap(z=>z[2]))].filter(x=>T.every(z=>z[2].includes(x)));
   const nums=T[0][4]&&T.every(z=>z[4]===T[0][4])?T[0][4]:null;
   const grado=(e,n)=>el("span",{},(e.emojis||[])[n]||"",el("b",{},(ras.f&&e.grados_f||e.grados)[n]));
@@ -48,20 +51,26 @@ function rasTabla(){
   return [
     el("div",{class:"ras-nivel"},
       el("h3",{},(o.emojis?.[ras.i]||"")+" "+carObjNombre(o,true)+" "+CAR_SIG[ras.i]+" · "+(CARACTER.interes_v2?.[ras.i]||"")),
-      el("p",{class:"note"},"Cuesta "+rasPrecio(ras.o,ras.i)+(rasPrecio(ras.o,ras.i)==="2"||rasPrecio(ras.o,ras.i).startsWith("0")?" puntos":" punto")+". "+(nivel.length?"Lo que comparten todas sus casillas:":"Sus casillas no comparten ningún efecto.")),
+      el("p",{class:"note"},"Cuesta "+rasPrecio(ras.o,ras.i)+(rasPrecio(ras.o,ras.i)==="2"||rasPrecio(ras.o,ras.i).startsWith("0")?" puntos":" punto")+(rasResiste(ras.o,ras.i)?" y "+rasResiste(ras.o,ras.i)+" de estrés cada vez que resiste la tentación":"")+". "+(nivel.length?"Lo que comparten todas sus casillas:":"Sus casillas no comparten ningún efecto.")),
       nivel.length?el("ul",{class:"ras-comun"},...nivel.map(x=>rasEfecto(x))):null,
       nums?el("p",{class:"note"},nums):null),
     el("div",{class:"ras-scroll"},t)];
 }
 function rasBusca(){
   const q=normTxt(ras.q).trim(), out=[]; let n=0;
-  for(const r of CARACTER.rejillas)for(const o of rasObj())for(const i of RAS_NIVELES)RASGOS.casillas[r.id][o.id][i].forEach((z,k)=>{
+  for(const r of CARACTER.rejillas)for(const o of rasObj())for(const i of RAS_NIVELES)(RASGOS.casillas[r.id][o.id]?.[i]||[]).forEach((z,k)=>{
     const ef=z[1].map(x=>RASGOS.efectos[x][1]);
-    if(!normTxt([z[0],z[3]||"",...ef].join(" ")).includes(q))return;
+    if(!normTxt([carRama(z[0],o.id,ras.rama[o.id]),carRama(z[3]||"",o.id,ras.rama[o.id]),...ef].join(" ")).includes(q))return;
     if(n++<60)out.push(el("button",{type:"button",class:"ras-res",onclick:()=>{ras.q="";rasPon({g:r.id,o:o.id,i,sel:k});document.querySelector(".ras-cel.sel")?.scrollIntoView({block:"center",inline:"center"})}},
-      el("strong",{},rasNom(z)),el("small",{},r.nombre+" · "+(o.emojis?.[i]||"")+" "+carObjNombre(o,true)+" "+CAR_SIG[i]+" · "+ef.join(", "))));
+      el("strong",{},rasNom(z,o.id)),el("small",{},r.nombre+" · "+(o.emojis?.[i]||"")+" "+carObjNombre(o,true)+" "+CAR_SIG[i]+" · "+ef.join(", "))));
   });
   return [el("p",{class:"note","aria-live":"polite"},n?n+(n===1?" rasgo":" rasgos")+(n>60?"; se muestran 60. Escribe algo más para acotar.":""):"Ningún rasgo coincide."),el("div",{class:"ras-lista"},...out)];
+}
+/* Rama de Arte o de Vicio con la que se leen los nombres */
+function rasRamas(){
+  const o=rasObj().find(x=>x.id===ras.o); if(!o?.ramas)return [];
+  const pon=id=>()=>rasPon({rama:{...ras.rama,[o.id]:id}}), hoy=ras.rama[o.id]||"";
+  return [el("div",{class:"ras-grupo",role:"group","aria-label":"Rama de "+carObjNombre(o,true)},rasBoton("Sin rama",!hoy,pon("")),...o.ramas.map(x=>rasBoton(x.nombre,hoy===x.id,pon(x.id))))];
 }
 function rasCuerpo(){
   const c=$("#ras-cuerpo"); if(!c)return;
@@ -88,6 +97,7 @@ function renderRasgos(){
       el("div",{class:"ras-grupo",role:"group","aria-label":"Rejilla"},...CARACTER.rejillas.map(r=>rasBoton(r.nombre,ras.g===r.id,()=>rasPon({g:r.id,q:""})))),
       el("div",{class:"ras-grupo",role:"group","aria-label":"Objeto"},...rasObj().map(o=>rasBoton((o.emojis?.["2"]||"")+" "+carObjNombre(o,true),ras.o===o.id,()=>rasPon({o:o.id,q:""})))),
       el("div",{class:"ras-grupo",role:"group","aria-label":"Nivel"},...RAS_NIVELES.map(i=>rasBoton(CAR_SIG[i]+" "+(CARACTER.interes_v2?.[i]||""),ras.i===i,()=>rasPon({i,q:""})))),
+      ...rasRamas(),
       el("p",{class:"note car-ley"},"🟢 cualidad · 🟡 ambiguo · 🔴 defecto"));
   }
   nodos.push(el("div",{id:"ras-cuerpo",class:tabla?null:"ras-reglas"}));
