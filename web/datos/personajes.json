@@ -812,14 +812,14 @@
       },
       "objetos": {
         "demas": 2,
-        "propio": 1,
+        "propio": 0,
         "dios": -2,
         "rey": -1,
         "casa": 1,
         "riqueza": 0,
-        "gloria": 1,
+        "gloria": 0,
         "amor": -1,
-        "placer": 2,
+        "placer": 1,
         "vida": 0,
         "personas": [
           {
@@ -836,7 +836,9 @@
             "tipo": "amigo",
             "doc": true
           }
-        ]
+        ],
+        "arte": 1,
+        "vicio": 1
       },
       "doc": [
         "libertino",
@@ -914,6 +916,18 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido. Poder en −: no busca mandar; su lealtad al Rey va en personas"
+          },
+          "arte": {
+            "conf": "confirmado",
+            "nota": "Pintura: «il peignoit presque toute l’après-dînée»; reunió una gran colección y compuso una ópera (Saint-Simon, Mémoires, t. 12, cap. 5). También Penthée y Suite d’Armide"
+          },
+          "vicio": {
+            "conf": "confirmado",
+            "nota": "Adulterio: amantes y «débauche» habitual (Saint-Simon, Mémoires, t. 12, cap. 5, hostil a esa vida). Que sea esta rama y no el alcohol es elección de juego"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 8,5: Placer de ++ a +, Ego y Gloria de + a ±"
           }
         }
       },
@@ -952,25 +966,29 @@
       },
       "compensa": {
         "yo": {
-          "favor": "placer",
+          "favor": "arte",
           "contra": "dios"
         },
         "otros": {
-          "favor": "gloria",
+          "favor": "vicio",
           "contra": "dios"
         },
         "orden": {
-          "favor": "placer",
+          "favor": "vicio",
           "contra": "dios"
         },
         "temple": {
-          "favor": "placer",
+          "favor": "arte",
           "contra": "riqueza"
         },
         "oficio": {
-          "favor": "propio",
+          "favor": "arte",
           "contra": "riqueza"
         }
+      },
+      "ramas": {
+        "arte": "pintura",
+        "vicio": "adulterio"
       }
     }
   },
@@ -3646,6 +3664,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto (apetito incluido en el total); en parte conjetura"
+          },
+          "arte": {
+            "conf": "confirmado",
+            "nota": "Poesía: versos y canciones satíricas (Saint-Simon)"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 7: Placer y Poder de + a ±"
           }
         }
       },
@@ -3654,13 +3680,14 @@
         "demas": 0,
         "propio": 2,
         "dios": -1,
-        "rey": 1,
+        "rey": 0,
         "casa": 1,
         "riqueza": -1,
         "gloria": 0,
         "amor": 0,
-        "placer": 1,
-        "vida": -1
+        "placer": 0,
+        "vida": -1,
+        "arte": 1
       },
       "explica": {
         "yo": "Es hija de Luis XIV y no lo olvida. Quiere más, sobre todo para sus hijos.",
@@ -3679,17 +3706,20 @@
           "contra": "gloria"
         },
         "orden": {
-          "favor": "rey",
+          "favor": "arte",
           "contra": "demas"
         },
         "temple": {
-          "favor": "rey",
+          "favor": "casa",
           "contra": "gloria"
         },
         "oficio": {
-          "favor": "demas",
+          "favor": "arte",
           "contra": "gloria"
         }
+      },
+      "ramas": {
+        "arte": "poesia"
       }
     }
   },
@@ -3866,7 +3896,7 @@
         "riqueza": 0,
         "gloria": 1,
         "amor": -1,
-        "placer": 2,
+        "placer": 1,
         "vida": -1,
         "personas": [
           {
@@ -3875,7 +3905,8 @@
             "v": 1,
             "tipo": "señor"
           }
-        ]
+        ],
+        "vicio": 1
       },
       "explica": {
         "yo": "Es príncipe de la sangre y no necesita demostrarlo. Se gasta lo que tiene sin pensar en mañana.",
@@ -3887,7 +3918,7 @@
       "compensa": {
         "yo": {
           "favor": "placer",
-          "contra": "dios"
+          "contra": "vicio"
         },
         "otros": {
           "favor": "casa",
@@ -3902,7 +3933,7 @@
           "contra": "rey"
         },
         "oficio": {
-          "favor": "placer",
+          "favor": "casa",
           "contra": "gloria"
         }
       },
@@ -3962,8 +3993,19 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "vicio": {
+            "conf": "probable",
+            "nota": "Adulterio, que incluye el trato con mujeres pagadas: libertinaje y Mlle Delisle, de la Ópera. Fecha anterior a 1722 sin verificar"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 7: Placer de ++ a +"
           }
         }
+      },
+      "ramas": {
+        "vicio": "adulterio"
       }
     }
   },
@@ -4885,13 +4927,13 @@
         "demas": -1,
         "propio": -1,
         "dios": 1,
-        "rey": 0,
+        "rey": -1,
         "casa": 2,
-        "riqueza": 0,
-        "gloria": 0,
+        "riqueza": -1,
+        "gloria": -1,
         "amor": 1,
         "placer": 1,
-        "vida": 0,
+        "vida": -1,
         "personas": [
           {
             "id": "p03",
@@ -4899,7 +4941,8 @@
             "v": 1,
             "tipo": "señor"
           }
-        ]
+        ],
+        "arte": 1
       },
       "explica": {
         "yo": "Fue príncipe de la sangre por voluntad de su padre y dejó de serlo sin quejarse. Su apellido le basta.",
@@ -4910,16 +4953,16 @@
       },
       "compensa": {
         "yo": {
-          "favor": "dios",
+          "favor": "arte",
           "contra": "propio"
         },
         "otros": {
           "favor": "dios",
-          "contra": "gloria"
+          "contra": "amor"
         },
         "orden": {
           "favor": "dios",
-          "contra": "gloria"
+          "contra": "arte"
         },
         "temple": {
           "favor": "dios",
@@ -4927,7 +4970,7 @@
         },
         "oficio": {
           "favor": "dios",
-          "contra": "gloria"
+          "contra": "rey"
         }
       },
       "oficios": [
@@ -5007,8 +5050,19 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido. Su relación con Marie-Victoire de Noailles no se puntúa"
+          },
+          "arte": {
+            "conf": "probable",
+            "nota": "Música: colección copiada por orden suya en 1703 (Toulouse-Philidor). Prueba el encargo, no el gusto"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 7: Poder, Riqueza, Gloria y Vida de ± a −"
           }
         }
+      },
+      "ramas": {
+        "arte": "musica"
       }
     }
   },
@@ -8340,6 +8394,14 @@
           "oficios": {
             "conf": "confirmado",
             "nota": "Encargado de negocios en Viena (1715), mediador (1719), embajador en París"
+          },
+          "arte": {
+            "conf": "probable",
+            "nota": "Pintura: dejó una colección de cuadros, subastada tras su muerte. No consta desde cuándo la reunía"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 8,5: Riqueza y Gloria de + a ±"
           }
         }
       },
@@ -8363,11 +8425,12 @@
         "dios": -1,
         "rey": 1,
         "casa": 0,
-        "riqueza": 1,
-        "gloria": 1,
+        "riqueza": 0,
+        "gloria": 0,
         "amor": 1,
         "placer": 1,
-        "vida": 0
+        "vida": 0,
+        "arte": 1
       },
       "oficios": [
         {
@@ -8395,7 +8458,7 @@
           "contra": "propio"
         },
         "otros": {
-          "favor": "gloria",
+          "favor": "arte",
           "contra": "amor"
         },
         "orden": {
@@ -8410,6 +8473,9 @@
           "favor": "amor",
           "contra": "casa"
         }
+      },
+      "ramas": {
+        "arte": "pintura"
       }
     },
     "cuna": "burguesia",
@@ -17524,6 +17590,14 @@
           "oficios": {
             "conf": "probable",
             "nota": "Enviado en Varsovia (1706–1707), Copenhague (1708–1720) y París"
+          },
+          "vicio": {
+            "conf": "probable",
+            "nota": "Hurto: amigo de sobornos, según el duque de Liria (embajador en 1728–1731, testimonio posterior)"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 7: Poder de ++ a +"
           }
         }
       },
@@ -17545,13 +17619,14 @@
         "demas": 1,
         "propio": 0,
         "dios": -1,
-        "rey": 2,
+        "rey": 1,
         "casa": 0,
         "riqueza": 1,
         "gloria": 0,
         "amor": -1,
         "placer": 1,
-        "vida": -1
+        "vida": -1,
+        "vicio": 1
       },
       "oficios": [
         {
@@ -17584,7 +17659,7 @@
         },
         "orden": {
           "favor": "rey",
-          "contra": "demas"
+          "contra": "vicio"
         },
         "temple": {
           "favor": "rey",
@@ -17594,6 +17669,9 @@
           "favor": "rey",
           "contra": "demas"
         }
+      },
+      "ramas": {
+        "vicio": "hurto"
       }
     },
     "cuna": "espada",
@@ -18415,9 +18493,9 @@
         "propio": -1,
         "dios": 2,
         "rey": 0,
-        "casa": 1,
+        "casa": 0,
         "riqueza": 0,
-        "gloria": 1,
+        "gloria": 0,
         "amor": 0,
         "placer": -1,
         "vida": 0,
@@ -18428,7 +18506,8 @@
             "tipo": "señor",
             "doc": true
           }
-        ]
+        ],
+        "arte": 1
       },
       "explica": {
         "yo": "Es canciller de Francia y sigue hablando como un magistrado que pide permiso. No busca nada para sí.",
@@ -18439,7 +18518,7 @@
       },
       "compensa": {
         "yo": {
-          "favor": "casa",
+          "favor": "arte",
           "contra": "gloria"
         },
         "otros": {
@@ -18533,8 +18612,19 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "arte": {
+            "conf": "confirmado",
+            "nota": "Poesía: leer a los poetas antiguos fue la pasión de su juventud, y Racine y Boileau aprobaron sus versos (Chalmers, General Biographical Dictionary)"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 7: Linaje y Gloria de + a ±"
           }
         }
+      },
+      "ramas": {
+        "arte": "poesia"
       }
     },
     "innatos": {
@@ -21146,6 +21236,14 @@
           "vicios": {
             "conf": "probable",
             "nota": "El «sínodo de los borrachos», desde hacia 1690"
+          },
+          "vicio": {
+            "conf": "probable",
+            "nota": "Alcohol: el sínodo de los borrachos y las asambleas; + y no ++ porque no le impide gobernar"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 8,5: Placer de + a ±, Amor y Vida de ± a −"
           }
         }
       },
@@ -21171,9 +21269,10 @@
         "casa": 0,
         "riqueza": -1,
         "gloria": 1,
-        "amor": 0,
-        "placer": 1,
-        "vida": 0
+        "amor": -1,
+        "placer": 0,
+        "vida": -1,
+        "vicio": 1
       },
       "oficios": [
         {
@@ -21216,12 +21315,15 @@
         },
         "temple": {
           "favor": "gloria",
-          "contra": "placer"
+          "contra": "vicio"
         },
         "oficio": {
-          "favor": "vida",
+          "favor": "demas",
           "contra": "casa"
         }
+      },
+      "ramas": {
+        "vicio": "alcohol"
       }
     },
     "simbolos_fechados": [
@@ -21822,10 +21924,10 @@
         "dios": 0,
         "rey": 1,
         "casa": -1,
-        "riqueza": 1,
+        "riqueza": 0,
         "gloria": -1,
         "amor": -1,
-        "placer": 1,
+        "placer": 0,
         "vida": 2,
         "personas": [
           {
@@ -21834,7 +21936,8 @@
             "v": 1,
             "tipo": "señor"
           }
-        ]
+        ],
+        "arte": 1
       },
       "explica": {
         "yo": "Le ofrecieron las Finanzas del reino y contestó que no tenía ni mérito ni salud. No lamenta haberlo dicho.",
@@ -21845,7 +21948,7 @@
       },
       "compensa": {
         "yo": {
-          "favor": "riqueza",
+          "favor": "arte",
           "contra": "propio"
         },
         "otros": {
@@ -21861,7 +21964,7 @@
           "contra": "dios"
         },
         "oficio": {
-          "favor": "placer",
+          "favor": "riqueza",
           "contra": "demas"
         }
       },
@@ -21940,8 +22043,19 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "arte": {
+            "conf": "probable",
+            "nota": "Pintura: protector de Oudry, a quien encarga lienzos para Voré hacia 1720–1723; también melómano (Wikipedia fr, punto de partida)"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 7: Riqueza y Placer de + a ±"
           }
         }
+      },
+      "ramas": {
+        "arte": "pintura"
       }
     }
   },
