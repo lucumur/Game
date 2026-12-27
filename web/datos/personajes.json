@@ -4311,8 +4311,8 @@
             "nota": "Conjetura de juego, sin fuente directa"
           },
           "eje": {
-            "conf": "dudoso",
-            "nota": "Objeto principal propuesto: cacerías y banquetes en L'Isle-Adam (Marais)"
+            "conf": "probable",
+            "nota": "Vicio (adulterio), por promiscuo. Confirmado por el usuario; sustituye a Placer. Marais (6 ene. 1722) atestigua una amante, no más"
           },
           "objetos": {
             "conf": "dudoso",
@@ -4337,7 +4337,7 @@
         "pericia": -1
       },
       "sistema": 2,
-      "eje": "placer",
+      "eje": "vicio",
       "objetos": {
         "demas": 0,
         "propio": 0,
@@ -4345,10 +4345,11 @@
         "rey": -1,
         "casa": 0,
         "riqueza": 1,
-        "gloria": 1,
+        "gloria": 0,
         "amor": 1,
-        "placer": 2,
-        "vida": -1
+        "placer": 0,
+        "vida": -1,
+        "vicio": 2
       },
       "vicios": [
         {
@@ -4385,6 +4386,9 @@
           "favor": "riqueza",
           "contra": "propio"
         }
+      },
+      "ramas": {
+        "vicio": "adulterio"
       }
     }
   },
@@ -22033,7 +22037,7 @@
         "inventiva": 1,
         "pericia": 3
       },
-      "eje": "gloria",
+      "eje": "arte",
       "objetos": {
         "demas": 1,
         "propio": 0,
@@ -22041,9 +22045,9 @@
         "rey": -1,
         "casa": -1,
         "riqueza": 0,
-        "gloria": 2,
+        "gloria": 0,
         "amor": 0,
-        "placer": 1,
+        "placer": 0,
         "vida": 0,
         "personas": [
           {
@@ -22059,7 +22063,8 @@
             "tipo": "amigo",
             "doc": true
           }
-        ]
+        ],
+        "arte": 2
       },
       "explica": {
         "yo": "Está orgulloso de su estilo y no lo disimula. Una memoria bien escrita le importa tanto como ganar el pleito.",
@@ -22074,19 +22079,19 @@
           "contra": "demas"
         },
         "otros": {
-          "favor": "placer",
+          "favor": "demas",
           "contra": "dios"
         },
         "orden": {
-          "favor": "placer",
+          "favor": "demas",
           "contra": "riqueza"
         },
         "temple": {
-          "favor": "placer",
+          "favor": "demas",
           "contra": "rey"
         },
         "oficio": {
-          "favor": "placer",
+          "favor": "demas",
           "contra": "riqueza"
         }
       },
@@ -22115,8 +22120,8 @@
         ],
         "valores": {
           "eje": {
-            "conf": "dudoso",
-            "nota": "Objeto principal propuesto: Gloria, la de las letras"
+            "conf": "probable",
+            "nota": "Arte (letras): vida y obras de La Fontaine, defensa de Boileau, colaboración con Bayle. Confirmado por el usuario; sustituye a Gloria"
           },
           "amor_propio": {
             "conf": "probable",
@@ -22167,6 +22172,9 @@
             "nota": "Reparto de puntos propuesto, apetito incluido"
           }
         }
+      },
+      "ramas": {
+        "arte": "letras"
       }
     }
   },
