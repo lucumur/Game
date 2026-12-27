@@ -752,7 +752,7 @@ function renderListaCorteEl(items,tipoMap){
   return dl;
 }
 function renderFichaPersonaje5Tabs(c,container){
-  const TABS=[["resumen","Resumen"],["familia","Familia"],["corte","Corte"],["perfil","Perfil"],["notas","Notas"]];
+  const TABS=[["resumen","Resumen"],["familia","Familia"],["corte","Corte"],["perfil","Perfil"],["expediente","Expediente"],["notas","Notas"]];
   const bar=el("div",{class:"tabs ficha-tabs",role:"tablist","aria-label":"Secciones de la ficha"});
   const body=el("div",{class:"ficha-tab-body"});
 
@@ -868,6 +868,10 @@ function renderFichaPersonaje5Tabs(c,container){
         if(ldl.childElementCount)body.append(el("span",{class:"label"},tit),ldl);
       });
       if(!algo)body.append(el("p",{class:"note"},"Sin perfil de habilidades ni rasgos cargado."));
+      return;
+    }
+    if(t==="expediente"){
+      body.append(typeof gabCasosPersonaEl==="function"&&GAB_DATA?gabCasosPersonaEl(c):el("p",{class:"note"},"Cargando los casos de gabinete…"));
       return;
     }
     if(t==="notas"){

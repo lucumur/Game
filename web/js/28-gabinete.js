@@ -596,6 +596,50 @@ function gabTableroItemNodes(sec,tipo,item,opts={}){
       ])
     ];
 }
+/* Casos de gabinete en que interviene un personaje (pestaña Expediente de su ficha).
+   Cuentan las personas enlazadas en el expediente (bandos, posturas, informe, valedores…) y las de item.personas,
+   no las que solo reciben efectos de una opción. En Partida no salen los asuntos posteriores a la fecha. */
+function gabPersonasDeItem(item){
+  const ids=new Set(item.personas||[]);
+  const ver=o=>{
+    if(Array.isArray(o))o.forEach(ver);
+    else if(o&&typeof o==="object")for(const k in o){if(k==="id"&&typeof o.id==="string")ids.add(o.id);else if(k!=="puntajes")ver(o[k]);}
+  };
+  ver(gabConflictoFuturo(item)?item.previo:item.expediente);
+  return ids;
+}
+function gabCasosDePersona(c){
+  const casos=[], tope=gabMesesLibres()?"9999-12-31":gabHoyIso();
+  const add=(sec,tipo,item,mes)=>{
+    const ids=gabPersonasDeItem(item);
+    if(!ids.has(c.id)&&!(c.escritorio_id&&ids.has(c.escritorio_id)))return;
+    const iso=item.fecha_iso||item.expediente?.fecha_iso||(mes?mes+"-01":"");
+    if(iso>tope)return;
+    const suya=tipo==="conflicto"?gabConflictoFecha(item):item.fecha;
+    casos.push({sec,tipo,item,iso,fecha:suya||(mes||iso?gabMesLargo(mes||iso.slice(0,7)):"")});
+  };
+  (GAB_DATA?.gabinetes||[]).forEach(sec=>{
+    const t=sec.tablero; if(!t)return;
+    (t.conflictos||[]).forEach(x=>add(sec,"conflicto",x));
+    (t.temas||[]).forEach(x=>add(sec,"tema",x));
+    (t.meses||[]).forEach(m=>(m.temas||[]).forEach(x=>{
+      if(x.ref&&!x.expediente)return; /* solo remite a un caso ya contado */
+      const r=gabTemaRefItem(sec,x,m.mes); if(r)add(r.sec||sec,r.tipo,r.item,m.mes);
+    }));
+  });
+  return casos.sort((a,b)=>a.iso.localeCompare(b.iso));
+}
+function gabCasosPersonaEl(c){
+  const casos=gabCasosDePersona(c);
+  if(!casos.length)return el("p",{class:"note"},"No aparece en ningún caso de gabinete.");
+  return el("div",{class:"ficha-casos"},
+    el("span",{class:"label"},casos.length+(casos.length===1?" caso":" casos")+" de gabinete"),
+    ...casos.map(({sec,tipo,item,fecha})=>el("button",{type:"button",class:"gab-tab-item ficha-caso "+tipo+(gabExpImg(item)?" con-img":""),style:gabTabImgStyle(item),onclick:()=>openFichaTableroItem(sec,tipo,item)},
+      el("span",{class:"gab-tab-item-tit"},
+        fecha?el("span",{class:"gab-tab-item-fecha"},fecha):null,
+        el("strong",{},gabAsuntoCodigoEl(item),tipo==="conflicto"?gabConflictoTitulo(item):item.tema),
+        el("span",{class:"gab-tab-item-dec"},sec.nombre)))));
+}
 /* Enlace público a un expediente: página suelta expediente.html, sin cargar el juego. */
 function gabEnlaceExpediente(item){
   if(!item||!item.id)return null;
@@ -641,7 +685,7 @@ function openFichaTableroItem(sec,tipo,item,reset=false,opts={}){
     const cp=tipo!=="vinculo"?gabCopiarEnlaceBtn(item):null;
     const ed=tipo!=="vinculo"?gabExpImgEditorEl(item,run):null;
 
-    f.append(
+    f.append(...[
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
       /* Compacta (abierta desde la mesa, que ya muestra carta y partidos): botón para la tarjeta completa. */
       opts.compacto?el("div",{class:"gab-exp-completa"},el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTableroItem(sec,tipo,item,false,{})},"▸ Ver tarjeta completa (carta y partidos)")):null,
@@ -649,7 +693,7 @@ function openFichaTableroItem(sec,tipo,item,reset=false,opts={}){
       cp?el("div",{class:"gab-exp-compartir"},cp):null,
       ed,
       btns.length?el("div",{class:"jer-subs"},...btns):null
-    );
+    ].filter(Boolean));
     f.hidden=false; f.querySelector(".x")?.focus();
   };
   if(typeof fichaIr==="function")fichaIr(run,reset); else run();
