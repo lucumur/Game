@@ -814,7 +814,7 @@
       },
       "objetos": {
         "demas": 2,
-        "propio": 0,
+        "propio": 1,
         "dios": -2,
         "rey": -1,
         "casa": 1,
@@ -929,7 +929,7 @@
           },
           "arte_vicio": {
             "conf": "dudoso",
-            "nota": "Para sumar 8,5: Placer de ++ a +, Ego y Gloria de + a ±"
+            "nota": "Para sumar 8,5: Placer de ++ a + y Gloria de + a ±. Ego vuelve a + por el precio de Arte del Imaginativo"
           },
           "trato": {
             "conf": "probable",
@@ -3732,7 +3732,7 @@
           },
           "arte_vicio": {
             "conf": "dudoso",
-            "nota": "Para sumar 7: Placer y Poder de + a ±"
+            "nota": "Para sumar 7: Poder de + a ±. Placer vuelve a + por el precio de Arte del Imaginativo"
           },
           "trato": {
             "conf": "dudoso",
@@ -3754,7 +3754,7 @@
         "riqueza": -1,
         "gloria": 0,
         "amor": 0,
-        "placer": 0,
+        "placer": 1,
         "vida": -1,
         "arte": 1
       },
@@ -8514,7 +8514,7 @@
           },
           "arte_vicio": {
             "conf": "dudoso",
-            "nota": "Para sumar 8,5: Riqueza y Gloria de + a ±"
+            "nota": "Para sumar 8,5: Riqueza de + a ±. Gloria vuelve a + por el precio de Arte del Imaginativo"
           },
           "trato": {
             "conf": "probable",
@@ -8549,7 +8549,7 @@
         "rey": 1,
         "casa": 0,
         "riqueza": 0,
-        "gloria": 0,
+        "gloria": 1,
         "amor": 1,
         "placer": 1,
         "vida": 0,
@@ -22412,7 +22412,7 @@
         "rey": -1,
         "casa": -1,
         "riqueza": 0,
-        "gloria": 0,
+        "gloria": 1,
         "amor": 0,
         "placer": 0,
         "vida": 0,
@@ -22546,6 +22546,10 @@
           "fantasia": {
             "conf": "dudoso",
             "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "arte_vicio": {
+            "conf": "dudoso",
+            "nota": "Para sumar 7: Placer a ±. Gloria vuelve a + por el precio de Arte del Imaginativo"
           }
         }
       }
