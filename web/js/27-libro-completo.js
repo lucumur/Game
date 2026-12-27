@@ -207,17 +207,19 @@ function carEspecieTxt(e,c){
   const g=e.pericia!=null?(CARACTER.pericia_grados||{})[String(e.pericia)]||"":"";
   return {txt:sp.nombre+(g?" "+g:"")+(est?" · "+est.nombre:""),obj:sp.objeto};
 }
+/* El mundo: el eje principal decide cuál de las cuatro variantes de la casilla es la suya */
+function carVariante(r,eje){return (r.variantes||[]).find(v=>v.ejes.includes(eje))||null}
 function carRejillaEl(r,c){
   const ex=CARACTER.ejes.find(e=>e.id===r.x), ey=CARACTER.ejes.find(e=>e.id===r.y);
   const cx=carCasilla(c.ejes?.[r.x]), cy=carCasilla(c.ejes?.[r.y]);
   const g=el("div",{class:"car-grid",role:"img"}), R=r.casillas.length;
   g.style.gridTemplateRows="repeat("+R+",18px)";
-  let nombre="";
+  let nombre="", base=""; const va=carVariante(r,c.eje);
   for(let row=0;row<R;row++)for(let col=0;col<4;col++){
     const yIdx=R-1-row, on=cx===col&&cy===yIdx, n=((c.sexo==="F"&&r.casillas_f)||r.casillas)[row][col];
     const cls="car-cell"+(on?" on":"")+((row===0||row===R-1)&&(col===0||col===3)?" corner":(row>0&&row<R-1&&col>0&&col<3)?" inner":"");
     g.append(el("i",{class:cls,title:n}));
-    if(on)nombre=n;
+    if(on){const z=va?.casillas[row][col]; nombre=z?(c.sexo==="F"&&z.f||z.n):n; if(z)base=[n,va,z]}
   }
   g.setAttribute("aria-label",r.nombre+": "+(nombre||"sin dato"));
   /* Cuánto tiene de cada característica, en palabras y con su emoji */
@@ -231,6 +233,7 @@ function carRejillaEl(r,c){
     el("div",{class:"car-txt"},
       el("small",{class:"car-tit"},r.nombre),
       el("strong",{class:"car-nom"+(nombre?"":" vacio")},nombre||"sin dato"),
+      base?el("small",{class:"car-efecto-eje"},base[1].emoji+" "+base[1].nombre+" · "+base[0]+". "+base[2].d):null,
       el("ul",{class:"car-grados"},gr(ex,c.ejes?.[r.x]),gr(ey,c.ejes?.[r.y])),
       c.explica?.[r.id]?el("p",{class:"car-exp"},c.explica[r.id]):null,
       carRasgosEl(c,r.id)));

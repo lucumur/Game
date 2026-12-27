@@ -692,6 +692,399 @@
           "Mujer de mundo",
           "Oradora"
         ]
+      ],
+      "variantes": [
+        {
+          "id": "humanitario",
+          "nombre": "Humanitario",
+          "emoji": "🕊️",
+          "ejes": [
+            "dios",
+            "demas"
+          ],
+          "desc": "Lo que imagina es para los demás",
+          "casillas": [
+            [
+              {
+                "n": "Santo escondido",
+                "f": "Santa escondida",
+                "d": "Sueña un mundo sin miseria y no se lo cuenta a nadie."
+              },
+              {
+                "n": "Autor de utopías",
+                "f": "Autora de utopías",
+                "d": "Escribe cómo sería un reino justo y lo guarda en un cajón."
+              },
+              {
+                "n": "Contador de parábolas",
+                "f": "Contadora de parábolas",
+                "d": "Cuenta historias en las que los pobres ganan."
+              },
+              {
+                "n": "Profeta de los pobres",
+                "f": "Profetisa de los pobres",
+                "d": "Anuncia en cada sala un mundo más justo."
+              }
+            ],
+            [
+              {
+                "n": "Inventor de remedios",
+                "f": "Inventora de remedios",
+                "d": "Busca a solas algo que alivie a los demás."
+              },
+              {
+                "n": "Lector de almas",
+                "f": "Lectora de almas",
+                "d": "Adivina lo que le duele a otro sin preguntárselo."
+              },
+              {
+                "n": "Compañero ingenioso",
+                "f": "Compañera ingeniosa",
+                "d": "Siempre encuentra cómo alegrar a quien tiene al lado."
+              },
+              {
+                "n": "Comediante de caridad",
+                "f": "Comedianta de caridad",
+                "d": "Monta una función y reparte la caja."
+              }
+            ],
+            [
+              {
+                "n": "Relojero de la parroquia",
+                "f": "Relojera de la parroquia",
+                "d": "Arregla gratis lo que otros rompen y no deja su nombre."
+              },
+              {
+                "n": "Limosnero discreto",
+                "f": "Limosnera discreta",
+                "d": "Da sin que se sepa quién."
+              },
+              {
+                "n": "Anfitrión de todos",
+                "f": "Anfitriona de todos",
+                "d": "En su mesa cabe cualquiera."
+              },
+              {
+                "n": "Recaudador de limosnas",
+                "f": "Recaudadora de limosnas",
+                "d": "Pide para otros a voces, y cuesta decirle que no."
+              }
+            ],
+            [
+              {
+                "n": "Contable de los pobres",
+                "d": "Cuenta cada moneda para que llegue a quien la necesita."
+              },
+              {
+                "n": "Testigo de la miseria",
+                "d": "Mira el dolor ajeno sin apartar la vista."
+              },
+              {
+                "n": "Hombre de buenas obras",
+                "f": "Mujer de buenas obras",
+                "d": "Conoce a quien puede dar y a quien necesita."
+              },
+              {
+                "n": "Tribuno del pueblo",
+                "f": "Defensora del pueblo",
+                "d": "Dice en voz alta lo que pasa en las calles."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "patrimonial",
+          "nombre": "Patrimonial",
+          "emoji": "🏡",
+          "ejes": [
+            "vida",
+            "casa",
+            "amor"
+          ],
+          "desc": "Lo que imagina es para los suyos",
+          "casillas": [
+            [
+              {
+                "n": "Soñador de su casa",
+                "f": "Soñadora de su casa",
+                "d": "Imagina a solas la casa que tendrán sus nietos."
+              },
+              {
+                "n": "Poeta de familia",
+                "d": "Escribe versos para los suyos y no los enseña fuera."
+              },
+              {
+                "n": "Cronista de la familia",
+                "d": "Cuenta a los niños quiénes fueron sus abuelos, y mejora la historia."
+              },
+              {
+                "n": "Fundador de dinastía",
+                "f": "Fundadora de dinastía",
+                "d": "Habla de su descendencia como de un reino."
+              }
+            ],
+            [
+              {
+                "n": "Inventor doméstico",
+                "f": "Inventora doméstica",
+                "d": "Llena la casa de ingenios que nadie le pidió."
+              },
+              {
+                "n": "Heredero entre libros",
+                "f": "Heredera entre libros",
+                "d": "Prefiere la biblioteca de su casa a los salones de otra."
+              },
+              {
+                "n": "Portavoz de la familia",
+                "d": "Habla por los suyos, y con gracia."
+              },
+              {
+                "n": "Comediante de familia",
+                "f": "Comedianta de familia",
+                "d": "Convierte cada boda y cada bautizo en una función."
+              }
+            ],
+            [
+              {
+                "n": "Guardián del hogar",
+                "f": "Guardiana del hogar",
+                "d": "Repara su casa con sus manos y apenas sale de ella."
+              },
+              {
+                "n": "Administrador de su casa",
+                "f": "Administradora de su casa",
+                "d": "Cuida la salud y la hacienda de los suyos sin alardes."
+              },
+              {
+                "n": "Cabeza de familia",
+                "d": "Reúne a los suyos y a cada uno le encuentra un sitio."
+              },
+              {
+                "n": "Casamentero de la corte",
+                "f": "Casamentera de la corte",
+                "d": "Coloca hijos y sobrinos en todas las casas."
+              }
+            ],
+            [
+              {
+                "n": "Contable de la herencia",
+                "d": "Sabe lo que vale cada tierra suya y lo que debe."
+              },
+              {
+                "n": "Custodio del apellido",
+                "f": "Custodia del apellido",
+                "d": "Observa, calla y protege el nombre que recibió."
+              },
+              {
+                "n": "Padrino de todos",
+                "f": "Madrina de todos",
+                "d": "Sabe que una familia se sostiene con visitas."
+              },
+              {
+                "n": "Defensor de su sangre",
+                "f": "Defensora de su sangre",
+                "d": "Cuando tocan a los suyos, habla ante quien sea."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "legado",
+          "nombre": "Legado",
+          "emoji": "🏛️",
+          "ejes": [
+            "gloria",
+            "riqueza",
+            "arte",
+            "rey"
+          ],
+          "desc": "Lo que imagina ha de quedar cuando falte",
+          "casillas": [
+            [
+              {
+                "n": "Arquitecto de imperios",
+                "f": "Arquitecta de imperios",
+                "d": "Traza a solas obras que verán otros."
+              },
+              {
+                "n": "Autor para la posteridad",
+                "f": "Autora para la posteridad",
+                "d": "Escribe para lectores que aún no han nacido."
+              },
+              {
+                "n": "Narrador de hazañas",
+                "f": "Narradora de hazañas",
+                "d": "Cuenta lo que hará como si ya estuviera hecho."
+              },
+              {
+                "n": "Heraldo de la grandeza",
+                "d": "Habla de gloria en cada sala, y la sala acaba por creer en ella."
+              }
+            ],
+            [
+              {
+                "n": "Inventor para la historia",
+                "f": "Inventora para la historia",
+                "d": "Trabaja a puerta cerrada en algo que lleve su nombre."
+              },
+              {
+                "n": "Estudioso de los grandes",
+                "f": "Estudiosa de los grandes",
+                "d": "Lee vidas ilustres y toma notas para la suya."
+              },
+              {
+                "n": "Cronista de su siglo",
+                "d": "Escucha, lo cuenta mejor y quiere que quede escrito."
+              },
+              {
+                "n": "Actor de la gran política",
+                "f": "Actriz de la gran política",
+                "d": "Cambia de papel según la sala, y en todas quiere dejar huella."
+              }
+            ],
+            [
+              {
+                "n": "Artesano de una sola obra",
+                "f": "Artesana de una sola obra",
+                "d": "Dedica la vida a una pieza, y la quiere perfecta."
+              },
+              {
+                "n": "Constructor paciente",
+                "f": "Constructora paciente",
+                "d": "Levanta su obra o su fortuna piedra a piedra, sin anunciarlo."
+              },
+              {
+                "n": "Mecenas de buena mesa",
+                "d": "Reúne a quien puede servir a lo que quiere dejar."
+              },
+              {
+                "n": "Negociador de altura",
+                "f": "Negociadora de altura",
+                "d": "En cada trato busca un resultado que dure."
+              }
+            ],
+            [
+              {
+                "n": "Contable de la gloria",
+                "d": "Mide a solas lo que ha conseguido y lo que falta."
+              },
+              {
+                "n": "Estratega callado",
+                "f": "Estratega callada",
+                "d": "Calcula en silencio cuánto durará cada victoria."
+              },
+              {
+                "n": "Hombre de carrera",
+                "f": "Mujer de carrera",
+                "d": "Sabe qué amistad abre la puerta siguiente."
+              },
+              {
+                "n": "Orador de Estado",
+                "f": "Oradora de Estado",
+                "d": "Habla para que conste."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ufania",
+          "nombre": "Ufanía",
+          "emoji": "🪞",
+          "ejes": [
+            "placer",
+            "propio",
+            "vicio"
+          ],
+          "desc": "Lo que imagina es para su propia persona",
+          "casillas": [
+            [
+              {
+                "n": "Rey de su isla",
+                "f": "Reina de su isla",
+                "d": "Se basta con un mundo propio en el que siempre gana."
+              },
+              {
+                "n": "Poeta de sí mismo",
+                "f": "Poeta de sí misma",
+                "d": "Escribe sobre lo único que le interesa: su persona."
+              },
+              {
+                "n": "Héroe de sus cuentos",
+                "f": "Heroína de sus cuentos",
+                "d": "En todas sus historias se guarda el mejor papel."
+              },
+              {
+                "n": "Estrella de salón",
+                "d": "Da por hecho que la reunión empieza cuando llega."
+              }
+            ],
+            [
+              {
+                "n": "Inventor de placeres",
+                "f": "Inventora de placeres",
+                "d": "Idea a solas nuevas maneras de darse gusto."
+              },
+              {
+                "n": "Novelista de sí mismo",
+                "f": "Novelista de sí misma",
+                "d": "Se imagina protagonista de cada libro que abre."
+              },
+              {
+                "n": "Seductor ingenioso",
+                "f": "Seductora ingeniosa",
+                "d": "Tiene réplica para todo, y la usa para conseguir lo que desea."
+              },
+              {
+                "n": "Primer actor",
+                "f": "Primera actriz",
+                "d": "Cualquier escena vale si el papel principal es suyo."
+              }
+            ],
+            [
+              {
+                "n": "Sibarita encerrado",
+                "f": "Sibarita encerrada",
+                "d": "Ha ordenado su casa para no necesitar a nadie."
+              },
+              {
+                "n": "Administrador de su gusto",
+                "f": "Administradora de su gusto",
+                "d": "No se priva de nada, y nadie lo nota."
+              },
+              {
+                "n": "Anfitrión de sí mismo",
+                "f": "Anfitriona de sí misma",
+                "d": "Invita para divertirse; los demás son la compañía."
+              },
+              {
+                "n": "Vendedor de sí mismo",
+                "f": "Vendedora de sí misma",
+                "d": "No cierra un trato sin salir ganando."
+              }
+            ],
+            [
+              {
+                "n": "Contable de agravios",
+                "d": "Lleva la cuenta de lo que le deben y no perdona una línea."
+              },
+              {
+                "n": "Observador interesado",
+                "f": "Observadora interesada",
+                "d": "Mira a los demás para saber qué puede sacarles."
+              },
+              {
+                "n": "Cínico de salón",
+                "f": "Cínica de salón",
+                "d": "Sabe que todos mienten y se sirve de ello."
+              },
+              {
+                "n": "Tribuno de su causa",
+                "f": "Abogada de su causa",
+                "d": "Habla de justicia cuando el perjuicio es suyo."
+              }
+            ]
+          ]
+        }
       ]
     }
   ],
