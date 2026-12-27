@@ -10,6 +10,8 @@ const rasEje=id=>CARACTER.ejes.find(e=>e.id===id);
 const rasNom=(z,o=ras.o)=>carRama(ras.f&&z[3]||z[0],o,ras.rama[o]);
 /* Vicio: resistir la tentación se paga con estrés (ver Reglas › Vicio) */
 const rasResiste=(o,i)=>o==="vicio"?{"0":"0,05","-1":"0,10","-2":"0,25"}[i]:null;
+/* Arte cuesta menos a los imaginativos */
+const rasImag=(o,i)=>o==="arte"?{"2":"1,5","1":"0,5","0":"0"}[i]:null;
 const rasTxt=e=>ras.f&&e[3]||e[2];
 const rasPrecio=(o,i)=>({dios:{"-1":"0","-2":"0,5"},vicio:{"0":"0","-1":"0","-2":"0"},arte:{"0":"0,25","-1":"0","-2":"0,25"}}[o]||{})[i]??{"2":"2","1":"1","0":"0,5","-1":"0,25","-2":"0"}[i];
 function rasEfecto(i,corto){
@@ -51,7 +53,7 @@ function rasTabla(){
   return [
     el("div",{class:"ras-nivel"},
       el("h3",{},(o.emojis?.[ras.i]||"")+" "+carObjNombre(o,true)+" "+CAR_SIG[ras.i]+" · "+(CARACTER.interes_v2?.[ras.i]||"")),
-      el("p",{class:"note"},"Cuesta "+rasPrecio(ras.o,ras.i)+(rasPrecio(ras.o,ras.i)==="2"||rasPrecio(ras.o,ras.i).startsWith("0")?" puntos":" punto")+(rasResiste(ras.o,ras.i)?" y "+rasResiste(ras.o,ras.i)+" de estrés cada vez que resiste la tentación":"")+". "+(nivel.length?"Lo que comparten todas sus casillas:":"Sus casillas no comparten ningún efecto.")),
+      el("p",{class:"note"},"Cuesta "+rasPrecio(ras.o,ras.i)+(rasPrecio(ras.o,ras.i)==="2"||rasPrecio(ras.o,ras.i).startsWith("0")?" puntos":" punto")+(rasResiste(ras.o,ras.i)?" y "+rasResiste(ras.o,ras.i)+" de estrés cada vez que resiste la tentación":"")+(rasImag(ras.o,ras.i)?" ("+rasImag(ras.o,ras.i)+" si es Imaginativo)":"")+". "+(nivel.length?"Lo que comparten todas sus casillas:":"Sus casillas no comparten ningún efecto.")),
       nivel.length?el("ul",{class:"ras-comun"},...nivel.map(x=>rasEfecto(x))):null,
       nums?el("p",{class:"note"},nums):null),
     el("div",{class:"ras-scroll"},t)];
