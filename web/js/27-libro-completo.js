@@ -238,8 +238,8 @@ const CAR_RASGO={cu:["🟢","Cualidad"],am:["🟡","Ambigua"],de:["🔴","Defect
 const CAR_SIG={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"};
 const CAR_ROL={axial:"Axial",favor:"A favor",contra:"Contrapeso"};
 function carObjNombre(o,v2){return (v2&&o.nombre_v2)||o.nombre}
-/* Arte y Vicio son un solo objeto con una rama por persona (caracter.ramas.arte = "pintura"): la clave del nombre
-   de la casilla se cambia por esa rama, o por «su arte» y «su vicio» si no tiene. */
+/* Vicio es un solo objeto con una rama por persona (caracter.ramas.vicio = "juego"): la clave del nombre
+   de la casilla se cambia por esa rama, o por «su vicio» si no tiene. */
 function carRama(txt,objeto,rama){
   const o=(CARACTER.objetos||[]).find(x=>x.id===objeto); if(!o?.clave)return txt;
   const v=(o.ramas||[]).find(x=>x.id===rama)?.txt||o.generico;

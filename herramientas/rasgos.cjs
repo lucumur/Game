@@ -4,7 +4,7 @@
          node herramientas/rasgos.cjs revisar
    Casilla: [nombre, efectos propios, efectos del nivel, femenino o null, números o null]; índice = fila*4+columna, desde −2.
    Efecto: [cu cualidad | am ambigua | de defecto, nombre, texto, texto en femenino si cambia].
-   {a} y {v} en un nombre son la rama de cada persona (la pintura, los naipes…); ver «ramas» en caracter.json.
+   {v} en un nombre es la rama del vicio de cada persona (la botella, los naipes…); ver «ramas» en caracter.json.
    El femenino se propone solo; si no suena bien, se da a mano. */
 const fs=require("fs"), path=require("path");
 const RUTA=path.join(__dirname,"..","web","datos","rasgos.json");
