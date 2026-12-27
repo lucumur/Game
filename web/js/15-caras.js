@@ -192,9 +192,9 @@ function renderFichaLBody(c){
   }
   cab.append(el("h2",{},nom),subNom?el("p",{class:"note"},subNom):null);
 
-  if(!par&&typeof renderFichaPersonaje5Tabs==="function"){
+  if(!par&&typeof renderFichaPersonajeTabs==="function"){
     f.append(el("div",{class:"rule"}));
-    renderFichaPersonaje5Tabs(c,f);
+    renderFichaPersonajeTabs(c,f);
   } else {
     const key=c.escritorio_id||c.id, notas=store.get("vg_notas",{});
     const ta=el("textarea",{id:"nota-"+key,placeholder:"Lo que piensas de esta persona. Solo tú lo ves."}); ta.value=notas[key]||"";

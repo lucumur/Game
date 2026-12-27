@@ -72,7 +72,6 @@ function rasSola(){
     for(let c=0;c<4;c++){
       const k=f*4+c, quien=(LIBRO||[]).filter(p=>p.caracter?.sistema===2&&carCasilla(p.caracter.ejes?.[r.x])===c&&carCasilla(p.caracter.ejes?.[r.y])===f&&(!va||va.ejes.includes(p.caracter.eje))), base=(F&&r.casillas_f||r.casillas)[filas-1-f][c], z=va?.casillas[filas-1-f][c];
       t.append(el("div",{class:"ras-cel"+(ras.sel===k?" sel":""),"data-k":k},
-        z?el("small",{},base):null,
         el("strong",{},z?(F&&z.f||z.n):base),
         z?el("p",{class:"ras-desc"},z.d):null,
         el("ul",{},...[[ex,c],[ey,f]].map(([e,n])=>el("li",{},el("span",{"aria-hidden":"true"},(e.emojis||[])[n]||""),el("span",{},el("b",{},gr(e,n)),": "+ef(e,n))))),
@@ -84,7 +83,7 @@ function rasSola(){
 }
 function rasBusca(){
   const q=normTxt(ras.q).trim(), out=[]; let n=0;
-  for(const r of CARACTER.rejillas.filter(r=>r.sin_objetos))(ras.f&&r.casillas_f||r.casillas).forEach((fila,j)=>fila.forEach((nom,c)=>{
+  for(const r of CARACTER.rejillas.filter(r=>r.sin_objetos&&!r.variantes))(ras.f&&r.casillas_f||r.casillas).forEach((fila,j)=>fila.forEach((nom,c)=>{
     if(!normTxt(r.casillas[j][c]+" "+(r.casillas_f?.[j][c]||"")).includes(q))return;
     if(n++<60)out.push(el("button",{type:"button",class:"ras-res",onclick:()=>{ras.q="";rasPon({g:r.id,sel:(r.casillas.length-1-j)*4+c});document.querySelector(".ras-cel.sel")?.scrollIntoView({block:"center",inline:"center"})}},el("strong",{},nom),el("small",{},r.nombre)));
   }));
