@@ -871,22 +871,25 @@ function gabAsuntoCodigoEl(c){
   return k?el("span",{class:"gab-exp-op-cod"},k+" "):null;
 }
 function gabTapisItemBtn(sec,tipo,c,alPulsar=null){
-  /* alPulsar: la mesa de Regencia reorganiza sus sillas por partidos en vez de abrir la ficha. */
+  /* alPulsar: la mesa de Regencia abre el asunto en la mesa de trabajo en vez de solo la ficha.
+     Con imagen, la tarjeta lleva solo fecha y título: el detalle taparía el banner y ya se lee al abrirla. */
+  const conImg=Boolean(gabExpImg(c));
   if(alPulsar)return el("button",{type:"button",class:"gab-tab-item "+tipo+" gab-tab-fac"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),
-    title:"Abre la ficha y los partidos del asunto",onclick:alPulsar},
+    title:gabFacBandos(c)?"Abre la ficha y los partidos del asunto":"Abre el asunto en la mesa de trabajo",onclick:alPulsar},
     gabConflictoFecha(c)||c.fecha?el("span",{class:"gab-tab-item-fecha"},tipo==="conflicto"?gabConflictoFecha(c):c.fecha):null,
     el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),tipo==="conflicto"?gabConflictoTitulo(c):c.tema),
-      el("span",{class:"gab-tab-item-dec gab-tab-fac-hint"},"⚑ Ficha y partidos del asunto")),
+      conImg?null:gabFacBandos(c)?el("span",{class:"gab-tab-item-dec gab-tab-fac-hint"},"⚑ Ficha y partidos del asunto")
+        :c.detalle&&c.fecha?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
     gabConfEtq(c.conf));
   if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
     gabTabBannerEl(c),
     gabConflictoFecha(c)?el("span",{class:"gab-tab-item-fecha"},gabConflictoFecha(c)):null,
-    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
+    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)&&!conImg?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
     gabConflictoFuturo(c)?null:gabConfEtq(c.conf));
   return el("button",{type:"button",class:"gab-tab-item tema"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"tema",c)},
     gabTabBannerEl(c),
     c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
-    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),c.tema),c.detalle&&c.fecha?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
+    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),c.tema),c.detalle&&c.fecha&&!conImg?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
     gabConfEtq(c.conf));
 }
 /* Tapete único de una mesa con agenda: lo usan el Conseil du roi y el Consejo de Regencia.
@@ -1089,9 +1092,31 @@ function gabMiradasEl(x){
   const est=gabEstimasEl(x?.estimas);
   return est?{tit:"Cómo se miran",el:est}:null;
 }
+/* Asunto sin carta todavía: en la mesa de trabajo van su imagen, el detalle, los implicados y lo que traiga el expediente. */
+function gabTapisBreveSecs(r,opts={}){
+  const c=r.item, futuro=gabConflictoFuturo(c), x=futuro?(c.previo||{}):(c.expediente||{});
+  const conf=r.tipo==="conflicto", fecha=conf?gabConflictoFecha(c):c.fecha;
+  const contemporaneo=Boolean(x.carta||x.bandos||x.opciones&&futuro);
+  const pers=futuro?[]:(Array.isArray(c.personas)?c.personas:[]).filter(Boolean);
+  const nodos=contemporaneo?gabExpContemporaneoNodes(c):gabExpedienteNodes(x);
+  /* Los dos primeros nodos son la regla y el rótulo «Expediente»: sobran si no hay nada debajo. */
+  const cuerpo=contemporaneo?nodos.slice(1):nodos.slice(2);
+  const H=gabHoyIso();
+  const fu=contemporaneo||!Array.isArray(x.fuentes)?[]:x.fuentes.filter(f=>typeof f==="string"||!f.fecha_iso||f.fecha_iso<=H);
+  return [el("div",{class:"gab-tapis-sec gab-tapis-breve"},
+    el("button",{type:"button",class:"btn sm",onclick:()=>opts.alElegirTema(r)},opts.cerrarTxt||"← Volver a los asuntos del mes"),
+    contemporaneo?null:gabExpCartaImgEl(c,conf?gabConflictoTitulo(c):c.tema),
+    fecha?el("span",{class:"gab-tapis-imp-lbl"},fecha):null,
+    el("strong",{class:"gab-mesa-tit"},gabAsuntoCodigoEl(c),conf?gabConflictoTitulo(c):c.tema," ",futuro?null:gabConfEtq(c.conf)),
+    c.detalle&&!futuro?el("p",{class:"gab-tapis-breve-det"},c.detalle):null,
+    pers.length?el("div",{class:"gab-tapis-breve-pers"},...pers.map(id=>gabPersonaBtn(id))):null,
+    ...cuerpo,
+    fu.length?el("details",{class:"gab-exp-fuentes"},el("summary",{},"Fuentes"),
+      el("ul",{class:"gab-poderes-list"},...fu.map(f=>typeof f==="string"?el("li",{},f):el("li",{},f.url?el("a",{href:f.url,target:"_blank",rel:"noopener"},f.titulo):f.titulo,f.nota?el("span",{class:"note"}," · "+f.nota):null)))):null)];
+}
 function gabTapisCartaSecs(cartaR,opts={}){
   const carta=cartaR&&!gabConflictoFuturo(cartaR.item)?cartaR.item.expediente?.carta:null;
-  if(!carta)return [];
+  if(!carta)return cartaR&&opts.conMapa?gabTapisBreveSecs(cartaR,opts):[];
   const out=[];
   const x=cartaR.item.expediente;
   /* Partido elegido: su escrito sustituye a la carta del asunto en el tapete. */
@@ -1232,8 +1257,9 @@ function gabMesaConsejoTapisEl(sec,ym,mes,opts={}){
       if(r.fac&&opts.temaActivo&&opts.temaActivo===(r.item.id||r.item.tema)){b.classList.add("cur");b.setAttribute("aria-pressed","true");}
       return b;
     }))):null;
-  /* {ref|id, mesa_facciones:true}: el tema puede reorganizar la mesa por partidos. */
-  const conFac=(x,ym)=>{const r=gabTemaRefItem(sec,x,ym);if(r&&x.mesa_facciones&&gabFacBandos(r.item))r.fac=true;return r;};
+  /* Con mesa de trabajo aparte (Regencia) todo asunto se abre en ella, tenga o no partidos;
+     en las demás mesas, solo el marcado con mesa_facciones. */
+  const conFac=(x,ym)=>{const r=gabTemaRefItem(sec,x,ym);if(r&&(opts.cartaAparte||(x.mesa_facciones&&gabFacBandos(r.item))))r.fac=true;return r;};
   const secs=[];
   if(mes){
     secs.push(el("div",{class:"gab-tapis-sec gab-tapis-mes"},
@@ -1270,10 +1296,8 @@ function gabMesaConsejoTapisEl(sec,ym,mes,opts={}){
     if(t.nota)secs.push(el("div",{class:"gab-tapis-sec"},
       el("span",{class:"gab-tapis-imp-lbl"},"Bajo esta mesa"),
       el("p",{class:"gab-tab-tapis-nota"},t.nota)));
-    if(Array.isArray(t.conflictos)&&t.conflictos.length)secs.push(lista("Conflictos",t.conflictos.map(c=>({tipo:"conflicto",item:c}))));
-    if(Array.isArray(t.temas)&&t.temas.length)secs.push(el("div",{class:"gab-tapis-sec"},
-      el("span",{class:"gab-tapis-imp-lbl"},`Temas en la mesa · ${anioLbl} (${t.temas.length})`),
-      el("div",{class:"gab-tapis-list"},...t.temas.map(m=>gabTapisItemBtn(sec,"tema",m)))));
+    if(Array.isArray(t.conflictos)&&t.conflictos.length)secs.push(lista("Conflictos",t.conflictos.map(c=>({tipo:"conflicto",item:c,fac:Boolean(opts.cartaAparte)}))));
+    if(Array.isArray(t.temas)&&t.temas.length)secs.push(lista("Temas en la mesa · "+anioLbl,t.temas.map(m=>({tipo:"tema",item:m,fac:Boolean(opts.cartaAparte)}))));
   }
   return el("div",{class:"gab-mesa-tapis gab-mesa-tapis-tablero gab-mesa-tapis-unica"+(opts.cls?" "+opts.cls:"")},
     el("div",{class:"gab-mesa-tapis-in"},cab,...secs.filter(Boolean)));
@@ -1997,7 +2021,12 @@ function gabMesaRegenciaEl(sec){
     else gabFacMesa[sec.id]={id:k,sel,r};
     repintar();
     /* El tema abre también su ficha en la barra lateral, como cualquier otro tema. */
-    if(gabFacMesa[sec.id]?.id===k)openFichaTableroItem(r.sec||sec,r.tipo,r.item,false,{compacto:true});
+    if(gabFacMesa[sec.id]?.id!==k)return;
+    /* Compacta solo si la mesa de trabajo ya muestra la carta. */
+    openFichaTableroItem(r.sec||sec,r.tipo,r.item,false,{compacto:Boolean(r.item.expediente?.carta)&&!gabConflictoFuturo(r.item)});
+    /* Lista larga: si la mesa de trabajo quedó fuera de la vista, se trae a la pantalla. */
+    const der=document.querySelector(".gab-mesa-reg .gab-reg-trab-der"), y=der?der.getBoundingClientRect().top:0;
+    if(der&&(y<0||y>innerHeight*.6))der.scrollIntoView({block:"start"});
   };
   const facActivo=facSel&&facSel.sel===sel?facSel.r:null;
   /* Partido del asunto cuyo escrito se lee en el tapete; pulsarlo otra vez vuelve a la carta. */
@@ -2022,7 +2051,7 @@ function gabMesaRegenciaEl(sec){
           el("span",{class:"gab-rel-ley"},...EST.map(([k,v])=>el("span",{class:"gab-rel-ley-it"},el("span",{class:"gab-comp-sw","data-est":k,"aria-hidden":"true"}),v)))),
         grupoPrec("En sesión",gDentro,true),
         el("p",{class:"note"},"Por estamento (sangre real, cardenales, duques y pares, mariscales, ministros) y, dentro de cada uno, por el orden de asiento de Saint-Simon (t. XIII). La Vrillière se cuenta como secretario del consejo.")),
-      facActivo?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo),{vista:gabFacVista[sec.id]||"partidos",alVista:v=>{gabFacVista[sec.id]=v;repintar();}}):gabFacVacioEl(),
+      facActivo&&gabFacBandos(facActivo.item)?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo),{vista:gabFacVista[sec.id]||"partidos",alVista:v=>{gabFacVista[sec.id]=v;repintar();}}):gabFacVacioEl(Boolean(facActivo)),
       /* Mesa de trabajo: a la izquierda los asuntos del periodo; a la derecha, la carta del elegido, sus partidos y el mapa. */
       el("div",{class:"gab-reg-trabajo"},
         el("div",{class:"gab-reg-trab-izq"},
@@ -2034,7 +2063,7 @@ function gabMesaRegenciaEl(sec){
           ...(facActivo?gabTapisCartaSecs(facActivo,{alElegirTema:elegirTema,alElegirBando:elegirBando,bandoActivo:facSel.bando,cerrarTxt:"× Cerrar el asunto",conMapa:true,sinEstimas:true}):[]),
           facActivo?null:el("div",{class:"gab-reg-trab-vacio"},
             el("span",{class:"gab-tapis-imp-lbl"},"Mesa de trabajo"),
-            el("p",{class:"note"},"Elige un asunto ⚑ de la izquierda: aquí se abren su carta, los escritos de los partidos y el mapa de dónde ocurre."))))
+            el("p",{class:"note"},"Elige un asunto de la izquierda: aquí se abren su carta, los escritos de los partidos y el mapa de dónde ocurre."))))
     )
   );
   return blk;
@@ -2216,10 +2245,10 @@ function gabFacOpcionPanelEl(x,o,i,item,enConsejo){
   );
 }
 /* Hueco de la franja cuando no hay asunto elegido: espera el clic en un tema marcado con ⚑. */
-function gabFacVacioEl(){
+function gabFacVacioEl(sinPartidos=false){
   return el("div",{class:"gab-fac-stage gab-fac-franja gab-fac-vacio"},
     el("span",{class:"gab-tapis-imp-lbl"},"Partidos en este asunto"),
-    el("p",{class:"note"},"Pulsa un asunto de la mesa marcado con ⚑ para ver aquí sus partidos: qué quiere y qué teme cada uno, y quién lo forma."));
+    el("p",{class:"note"},sinPartidos?"Nadie ha tomado partido todavía en este asunto. Los marcados con ⚑ sí tienen partidos.":"Pulsa un asunto de la mesa marcado con ⚑ para ver aquí sus partidos: qué quiere y qué teme cada uno, y quién lo forma."));
 }
 
 /* ---------- Consejo de Regencia: ficha de mesa, movimientos de 1722 y precedencia ---------- */

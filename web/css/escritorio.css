@@ -1531,6 +1531,13 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-reg-trab-izq .gab-mesa-tapis{position:static;width:auto;max-width:none;margin:0}
 .gab-reg-trab-der{display:grid;gap:10px;padding:12px;border-radius:14px;border:1px solid rgba(212,175,55,.35);background:rgba(2,6,23,.55);min-height:240px;align-content:start}
 .gab-reg-trab-vacio{display:grid;gap:6px;place-content:center;text-align:center;min-height:200px;opacity:.8}
+.gab-reg-trab-der{scroll-margin-top:130px}
+.gab-tapis-breve{gap:10px;justify-items:start}
+.gab-tapis-breve>.gab-exp-carta-img,.gab-tapis-breve>.gab-ficha-blk,.gab-tapis-breve>.gab-exp-carta{width:100%}
+.gab-tapis-breve-det{margin:0;font-size:.95rem;line-height:1.5;color:#f4ecda}
+.gab-tapis-breve-pers{display:flex;flex-wrap:wrap;gap:6px}
+.gab-tapis-breve-pers .gab-pers-btn{width:auto;display:inline-flex;align-items:center;gap:6px}
+.gab-tapis-breve-pers .gab-av{width:32px;height:32px;max-width:32px;border-radius:50%}
 @media(max-width:980px){.gab-reg-trabajo{grid-template-columns:1fr}}
 /* Mapa de lugares */
 .gab-mapa{margin:0;display:grid;gap:6px}
