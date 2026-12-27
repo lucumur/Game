@@ -4744,7 +4744,10 @@
                 "detalle": "Entrada de Mariana Victoria en París; se instala en el Louvre como futura reina.",
                 "conf": "confirmado",
                 "fecha": "2 mar. 1722",
-                "fecha_iso": "1722-03-02"
+                "fecha_iso": "1722-03-02",
+                "personas": [
+                  "p02"
+                ]
               },
               {
                 "ref": "tema-exteriores"
@@ -4809,7 +4812,11 @@
                 "detalle": "Sustituye a Le Peletier de La Houssaye al frente del Control General.",
                 "conf": "confirmado",
                 "fecha": "21 abr. 1722",
-                "fecha_iso": "1722-04-21"
+                "fecha_iso": "1722-04-21",
+                "personas": [
+                  "p26",
+                  "p162"
+                ]
               },
               {
                 "ref": "tema-finanzas"
@@ -4866,7 +4873,11 @@
                 "id": "tema-1722-05-regreso-versalles",
                 "tema": "Regreso a Versalles",
                 "detalle": "Obras y amueblamiento de los aposentos del Rey y de la Infanta antes del traslado de junio.",
-                "conf": "probable"
+                "conf": "probable",
+                "personas": [
+                  "p01",
+                  "p02"
+                ]
               },
               {
                 "ref": "tema-provenza"
@@ -4931,7 +4942,10 @@
                 "detalle": "Luis XV y la corte se instalan en el palacio tras siete años de Regencia en París.",
                 "conf": "confirmado",
                 "fecha": "15 jun. 1722",
-                "fecha_iso": "1722-06-15"
+                "fecha_iso": "1722-06-15",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "ref": "tema-consagracion"
@@ -5065,7 +5079,10 @@
                 "detalle": "Se restablece el cargo de principal ministro de Estado, vacante desde Mazarino.",
                 "conf": "confirmado",
                 "fecha": "22–23 ago. 1722",
-                "fecha_iso": "1722-08-22"
+                "fecha_iso": "1722-08-22",
+                "personas": [
+                  "p07"
+                ]
               },
               {
                 "ref": "tema-persona-rey"
@@ -5172,7 +5189,10 @@
                 "detalle": "Unción con la Santa Ampolla, coronación y juramentos del Rey.",
                 "conf": "confirmado",
                 "fecha": "25 oct. 1722",
-                "fecha_iso": "1722-10-25"
+                "fecha_iso": "1722-10-25",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "ref": "tema-consagracion"
@@ -5220,7 +5240,12 @@
                 "id": "tema-1722-11-fiestas-regreso",
                 "tema": "Fiestas del regreso",
                 "detalle": "El Regente y Monsieur le Duc reciben al Rey en sus castillos de camino a Versalles.",
-                "conf": "probable"
+                "conf": "probable",
+                "personas": [
+                  "p03",
+                  "p12",
+                  "p01"
+                ]
               },
               {
                 "ref": "tema-exteriores"
@@ -5267,7 +5292,10 @@
                 "detalle": "Isabel Carlota del Palatinado muere en Saint-Cloud; la corte toma el luto.",
                 "conf": "confirmado",
                 "fecha": "8 dic. 1722",
-                "fecha_iso": "1722-12-08"
+                "fecha_iso": "1722-12-08",
+                "personas": [
+                  "p05"
+                ]
               },
               {
                 "ref": "conf-destino-en-haut"
@@ -21489,7 +21517,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
                 },
-                "codigo": "M2"
+                "codigo": "M2",
+                "personas": [
+                  "p110"
+                ]
               },
               {
                 "id": "tema-reg-1722-03-memoria-duques",
@@ -21503,7 +21534,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
                 },
-                "codigo": "M3"
+                "codigo": "M3",
+                "personas": [
+                  "p32",
+                  "p07"
+                ]
               },
               {
                 "id": "tema-reg-1722-03-albani",
@@ -21517,7 +21552,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
                 },
-                "codigo": "M4"
+                "codigo": "M4",
+                "personas": [
+                  "p32"
+                ]
               },
               {
                 "id": "tema-reg-1722-03-intendentes",
@@ -21531,7 +21569,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
                 },
-                "codigo": "M5"
+                "codigo": "M5",
+                "personas": [
+                  "p171",
+                  "p26",
+                  "p168"
+                ]
               },
               {
                 "id": "tema-reg-1722-03-mesmes-discurso",
@@ -21545,7 +21588,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
                 },
-                "codigo": "M6"
+                "codigo": "M6",
+                "personas": [
+                  "p60",
+                  "p02"
+                ]
               },
               {
                 "id": "tema-reg-1722-03-derechos",
@@ -21559,7 +21606,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), marzo de 1722"
                   ]
                 },
-                "codigo": "M7"
+                "codigo": "M7",
+                "personas": [
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-03-marsella-puerto",
@@ -21593,7 +21643,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
                   ]
                 },
-                "codigo": "A1"
+                "codigo": "A1",
+                "personas": [
+                  "p44",
+                  "p73",
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-04-noce",
@@ -21607,7 +21662,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
                   ]
                 },
-                "codigo": "A2"
+                "codigo": "A2",
+                "personas": [
+                  "p07",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-04-hacienda",
@@ -21621,7 +21680,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
                   ]
                 },
-                "codigo": "A3"
+                "codigo": "A3",
+                "personas": [
+                  "p162",
+                  "p169",
+                  "p26"
+                ]
               },
               {
                 "id": "tema-reg-1722-04-siete-obispos",
@@ -21649,7 +21713,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
                   ]
                 },
-                "codigo": "A5"
+                "codigo": "A5",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-04-parlamento-derechos",
@@ -21677,7 +21744,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), abril de 1722"
                   ]
                 },
-                "codigo": "A7"
+                "codigo": "A7",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-04-sandrier",
@@ -21741,7 +21811,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
                   ]
                 },
-                "codigo": "V3"
+                "codigo": "V3",
+                "personas": [
+                  "p31",
+                  "p153"
+                ]
               },
               {
                 "id": "tema-reg-1722-05-peste-vuelve",
@@ -21797,7 +21871,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), mayo de 1722"
                   ]
                 },
-                "codigo": "V7"
+                "codigo": "V7",
+                "personas": [
+                  "p09",
+                  "p12"
+                ]
               },
               {
                 "id": "tema-reg-1722-05-alojamientos",
@@ -21960,7 +22038,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
                   ]
                 },
-                "codigo": "J5"
+                "codigo": "J5",
+                "personas": [
+                  "p93",
+                  "p17"
+                ]
               },
               {
                 "id": "tema-reg-1722-06-comercio",
@@ -21974,7 +22056,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
                   ]
                 },
-                "codigo": "J6"
+                "codigo": "J6",
+                "personas": [
+                  "p09",
+                  "p26"
+                ]
               },
               {
                 "id": "tema-reg-1722-06-conjura-londres",
@@ -22002,7 +22088,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), junio de 1722"
                   ]
                 },
-                "codigo": "J8"
+                "codigo": "J8",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-06-cartouche",
@@ -22042,7 +22131,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
                   ]
                 },
-                "codigo": "K1"
+                "codigo": "K1",
+                "personas": [
+                  "p18",
+                  "p03",
+                  "p06"
+                ]
               },
               {
                 "id": "tema-reg-1722-07-voltaire",
@@ -22056,7 +22150,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
                   ]
                 },
-                "codigo": "K2"
+                "codigo": "K2",
+                "personas": [
+                  "p120",
+                  "p27"
+                ]
               },
               {
                 "id": "tema-reg-1722-07-breves",
@@ -22098,7 +22196,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
                   ]
                 },
-                "codigo": "K5"
+                "codigo": "K5",
+                "personas": [
+                  "p32",
+                  "p07",
+                  "p12"
+                ]
               },
               {
                 "id": "tema-reg-1722-07-noches-versalles",
@@ -22112,7 +22215,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), julio de 1722"
                   ]
                 },
-                "codigo": "K6"
+                "codigo": "K6",
+                "personas": [
+                  "p09",
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-07-malta",
@@ -22417,7 +22524,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
                   ]
                 },
-                "codigo": "R3"
+                "codigo": "R3",
+                "personas": [
+                  "p08",
+                  "p01",
+                  "p09"
+                ]
               },
               {
                 "id": "tema-reg-1722-08-gobernador",
@@ -22431,7 +22543,13 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
                   ]
                 },
-                "codigo": "R4"
+                "codigo": "R4",
+                "personas": [
+                  "p01",
+                  "p54",
+                  "p160",
+                  "p10"
+                ]
               },
               {
                 "id": "tema-reg-1722-08-beaujolais",
@@ -22445,7 +22563,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
                   ]
                 },
-                "codigo": "R5"
+                "codigo": "R5",
+                "personas": [
+                  "p85"
+                ]
               },
               {
                 "id": "tema-reg-1722-08-alcaldias",
@@ -22473,7 +22594,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
                   ]
                 },
-                "codigo": "R7"
+                "codigo": "R7",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-08-gran-consejo",
@@ -22487,7 +22611,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
                   ]
                 },
-                "codigo": "R8"
+                "codigo": "R8",
+                "personas": [
+                  "p07"
+                ]
               },
               {
                 "id": "tema-reg-1722-08-laon",
@@ -22501,7 +22628,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), agosto de 1722"
                   ]
                 },
-                "codigo": "R9"
+                "codigo": "R9",
+                "personas": [
+                  "p03"
+                ]
               }
             ],
             "agentes": [
@@ -22538,7 +22668,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
                   ]
                 },
-                "codigo": "S1"
+                "codigo": "S1",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-09-evreux",
@@ -22552,7 +22685,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
                   ]
                 },
-                "codigo": "S2"
+                "codigo": "S2",
+                "personas": [
+                  "p49",
+                  "p07",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-09-quema-visa",
@@ -22580,7 +22718,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
                   ]
                 },
-                "codigo": "S4"
+                "codigo": "S4",
+                "personas": [
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-09-fuerte",
@@ -22594,7 +22735,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
                   ]
                 },
-                "codigo": "S5"
+                "codigo": "S5",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-09-embajadores-reims",
@@ -22622,7 +22766,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
                   ]
                 },
-                "codigo": "S7"
+                "codigo": "S7",
+                "personas": [
+                  "p32"
+                ]
               },
               {
                 "id": "tema-reg-1722-09-dubois-armenonville",
@@ -22636,7 +22783,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), septiembre de 1722"
                   ]
                 },
-                "codigo": "S8"
+                "codigo": "S8",
+                "personas": [
+                  "p07",
+                  "p25",
+                  "p03"
+                ]
               }
             ],
             "agentes": [],
@@ -22822,7 +22974,12 @@
                     "Arthur Desjardins, «Comment la Russie prit sa place en Europe», Revue des Deux Mondes, t. 119 (1893)"
                   ]
                 },
-                "codigo": "O5"
+                "codigo": "O5",
+                "personas": [
+                  "p166",
+                  "p167",
+                  "p07"
+                ]
               },
               {
                 "id": "tema-reg-1722-10-cartouche-cien",
@@ -22850,7 +23007,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), octubre de 1722"
                   ]
                 },
-                "codigo": "O7"
+                "codigo": "O7",
+                "personas": [
+                  "p07",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-10-oficios-ciudades",
@@ -22884,7 +23045,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722; relación de la consagración"
                   ]
                 },
-                "codigo": "N1"
+                "codigo": "N1",
+                "personas": [
+                  "p03",
+                  "p12",
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-11-averne",
@@ -22898,7 +23064,13 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
                   ]
                 },
-                "codigo": "N2"
+                "codigo": "N2",
+                "personas": [
+                  "p03",
+                  "p07",
+                  "p52",
+                  "p04"
+                ]
               },
               {
                 "id": "tema-reg-1722-11-yo-quiero",
@@ -22912,7 +23084,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
                   ]
                 },
-                "codigo": "N3"
+                "codigo": "N3",
+                "personas": [
+                  "p01",
+                  "p10",
+                  "p08"
+                ]
               },
               {
                 "id": "tema-reg-1722-11-le-blanc",
@@ -22926,7 +23103,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
                   ]
                 },
-                "codigo": "N4"
+                "codigo": "N4",
+                "personas": [
+                  "p27",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-11-indiana",
@@ -22940,7 +23121,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
                   ]
                 },
-                "codigo": "N5"
+                "codigo": "N5",
+                "personas": [
+                  "p150"
+                ]
               },
               {
                 "id": "tema-reg-1722-11-testamento",
@@ -22968,7 +23152,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
                   ]
                 },
-                "codigo": "N7"
+                "codigo": "N7",
+                "personas": [
+                  "p05",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-11-rohan-caballeria",
@@ -22982,7 +23170,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), noviembre de 1722"
                   ]
                 },
-                "codigo": "N8"
+                "codigo": "N8",
+                "personas": [
+                  "p49",
+                  "p03",
+                  "p07"
+                ]
               }
             ],
             "agentes": [],
@@ -23003,7 +23196,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D1"
+                "codigo": "D1",
+                "personas": [
+                  "p05",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-almohadon",
@@ -23017,7 +23214,12 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D2"
+                "codigo": "D2",
+                "personas": [
+                  "p90",
+                  "p05",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-duques-privilegios",
@@ -23031,7 +23233,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D3"
+                "codigo": "D3",
+                "personas": [
+                  "p01"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-beaujolais-viaje",
@@ -23045,7 +23250,11 @@
                     "Philippine-Élisabeth d'Orléans, viaje a España; fecha de salida sin cotejar en fuente primaria"
                   ]
                 },
-                "codigo": "D4"
+                "codigo": "D4",
+                "personas": [
+                  "p85",
+                  "p03"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-acciones",
@@ -23059,7 +23268,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D5"
+                "codigo": "D5",
+                "personas": [
+                  "p12"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-academia",
@@ -23073,7 +23285,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D6"
+                "codigo": "D6",
+                "personas": [
+                  "p118",
+                  "p07"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-bissy",
@@ -23087,7 +23303,11 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D7"
+                "codigo": "D7",
+                "personas": [
+                  "p75",
+                  "p144"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-le-blanc-chartres",
@@ -23101,7 +23321,13 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D8"
+                "codigo": "D8",
+                "personas": [
+                  "p27",
+                  "p06",
+                  "p12",
+                  "p13"
+                ]
               },
               {
                 "id": "tema-reg-1722-12-florencia",
@@ -23115,7 +23341,10 @@
                     "Mathieu Marais, Journal et mémoires, t. II (Didot, 1864), diciembre de 1722"
                   ]
                 },
-                "codigo": "D9"
+                "codigo": "D9",
+                "personas": [
+                  "p07"
+                ]
               }
             ],
             "agentes": [],
