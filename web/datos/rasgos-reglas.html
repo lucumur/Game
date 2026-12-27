@@ -93,7 +93,7 @@
 <div class="scroll"><table><thead><tr><th>Estrés</th><th>Estado</th><th>Puntos que ocupa</th><th>Qué hace</th></tr>
 </thead><tbody>
 <tr><td>Hasta +1</td><td><b>Lo soporta</b></td><td>0</td><td>Vida normal</td></tr>
-<tr><td>Más de +1</td><td><b>Estresado</b></td><td>1</td><td>Intenta compensar</td></tr>
+<tr><td>Más de +1 <span class="note">(Realista: más de +1,20)</span></td><td><b>Estresado</b></td><td>1</td><td>Intenta compensar</td></tr>
 <tr><td>Más de +2,5</td><td><b>Crisis</b></td><td>1</td><td>Hace algo por revertirlo</td></tr>
 <tr><td>Más de +3</td><td><b>Deprimido</b> o <b>Loco</b></td><td>2</td><td>Adquiere un rasgo negativo permanente, que se queda aunque se recupere</td></tr>
 </tbody></table></div>
@@ -134,6 +134,27 @@
 </ul>
 </details>
 <details>
+<summary>El mundo: trato y fantasía</summary>
+<p class="note">Sexta rejilla. No gasta puntos ni se cruza con los objetos. Altro dice cuánto le importa la gente; el trato, qué lo descansa.</p>
+<h3>Trato <span class="pp">Definido</span></h3>
+<div class="scroll"><table><thead><tr><th>Grado</th><th>Estrés a solas</th><th>Estrés en compañía</th></tr>
+</thead><tbody>
+<tr><td>🐚 <b>Retraído</b></td><td>−0,20</td><td>+0,20</td></tr>
+<tr><td>🚪 <b>Reservado</b></td><td>−0,10</td><td>+0,10</td></tr>
+<tr><td>🥂 <b>Sociable</b></td><td>+0,10</td><td>−0,10</td></tr>
+<tr><td>📣 <b>Expansivo</b></td><td>+0,20</td><td>−0,20</td></tr>
+</tbody></table></div>
+<h3>Fantasía <span class="pp">Definido</span></h3>
+<div class="scroll"><table><thead><tr><th>Grado</th><th>Qué da</th></tr>
+</thead><tbody>
+<tr><td>🌠 <b>Soñador</b></td><td>Más atrevido: ambición +1, confianza +1 y opinión +0,10</td></tr>
+<tr><td>🪄 <b>Imaginativo</b></td><td>0,25 puntos de Arte gratis. Con el estrés en −1 o menos, inventiva +1</td></tr>
+<tr><td>🔩 <b>Práctico</b></td><td>Es el punto de partida</td></tr>
+<tr><td>🧮 <b>Realista</b></td><td>Parte de Escrupuloso. Una mala noticia le sube el estrés 0,20 menos, y no se estresa hasta +1,20</td></tr>
+</tbody></table></div>
+<p><span class="pp">Propuesto</span> El paso de ambición del Soñador no gasta puntos. En quien ya tiene perfil, los ejes cargados son los finales: no se vuelven a mover.</p>
+</details>
+<details>
 <summary>Niveles de Arte</summary>
 <p class="note">Al que ama el arte le importa que la obra sea buena, aunque nadie la vea y no dé dinero. Es un solo objeto y no tiene ramas: engloba pintura, letras, poesía, música, ópera, teatro y arquitectura. El oficio dice si sabe hacerlo.</p>
 <div class="scroll"><table><thead><tr><th>Nivel</th><th>Precio</th><th>Qué significa</th><th>Rasgos de todos</th></tr>
@@ -145,7 +166,7 @@
 <tr><td>🔨 <b>−−</b></td><td>gratis</td><td>Vive para el trabajo, el estudio y la rectitud</td><td><b>Vida de trabajo</b></td></tr>
 </tbody></table></div>
 <p><span class="pp">Definido</span> <b>Arte −−</b>: oficio +1, estrés +0,25, introversión +1 y fantasía −1. Sus rasgos son positivos y cansan más.</p>
-<p><span class="pp">Propuesto</span> El oficio +1 es un paso de pericia. El estrés se paga cada mes sin descanso. Introversión y fantasía esperan a tener eje propio.</p>
+<p><span class="pp">Propuesto</span> El oficio +1 es un paso de pericia. El estrés se paga cada mes sin descanso. Introversión +1 es un paso hacia Retraído, y fantasía −1, un paso hacia Realista, en la rejilla El mundo.</p>
 <p><span class="pp">Propuesto</span> Si Arte es su eje, es <b>Soberbio</b> y empieza en <b>Duro</b>. Su ley: no firmar una obra mala ni alabarla. Su sueño: una obra que lo sobreviva.</p>
 </details>
 <details>
@@ -194,7 +215,7 @@
 <div class="scroll"><table><thead><tr><th>Efecto</th><th>Altro − sobrio</th><th>Altro −− sobrio</th><th>Bebido (como ++)</th></tr>
 </thead><tbody>
 <tr><td><b>Opinión al presentarlo</b></td><td>0</td><td>−0,10</td><td>+0,25</td></tr>
-<tr><td><b>Estrés en reunión</b></td><td>0</td><td>+0,50</td><td>−0,50</td></tr>
+<tr><td><b>Estrés en compañía</b> <span class="pp">Propuesto</span></td><td>el de su trato</td><td>el de su trato</td><td>−0,20, como un expansivo</td></tr>
 <tr><td><b>En público</b></td><td>no se juega nada</td><td>no se juega nada</td><td>opinión ±0,25 más; si fracasa, estrés +0,50</td></tr>
 <tr><td><b>Con otros Altro ++</b></td><td>0</td><td>0</td><td>0: no rivaliza con ellos</td></tr>
 </tbody></table></div>

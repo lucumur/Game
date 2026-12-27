@@ -223,7 +223,8 @@ function carRejillaEl(r,c){
   /* Cuánto tiene de cada característica, en palabras y con su emoji */
   const gr=(e,v)=>{
     const n=v==null?-1:carCasilla(v), t=v==null?"sin dato":((c.sexo==="F"&&e.grados_f)||e.grados||[])[n]||"";
-    return el("li",{},el("span",{class:"car-emo","aria-hidden":"true"},(e.emojis||[])[n]||"·"),el("span",{},e.nombre+": ",el("b",{},t),v==null?"":" ("+(v>0?"+":"−")+Math.abs(v)+")"));
+    const ef=v==null?"":((c.sexo==="F"&&e.efectos_f)||e.efectos||[])[n];
+    return el("li",{},el("span",{class:"car-emo","aria-hidden":"true"},(e.emojis||[])[n]||"·"),el("span",{},e.nombre+": ",el("b",{},t),v==null?"":" ("+(v>0?"+":"−")+Math.abs(v)+")",ef?el("small",{class:"car-efecto-eje"},ef):null));
   };
   return el("div",{class:"car-rej"},
     el("div",{class:"car-fig"},el("div",{class:"car-box"},el("span",{class:"car-y"},ey.nombre),g),el("span",{class:"car-x"},ex.nombre)),

@@ -264,6 +264,72 @@
         "🛠️",
         "🧠"
       ]
+    },
+    {
+      "id": "trato",
+      "nombre": "Trato",
+      "neg": "Reservado",
+      "pos": "Sociable",
+      "grados": [
+        "Retraído",
+        "Reservado",
+        "Sociable",
+        "Expansivo"
+      ],
+      "grados_f": [
+        "Retraída",
+        "Reservada",
+        "Sociable",
+        "Expansiva"
+      ],
+      "emojis": [
+        "🐚",
+        "🚪",
+        "🥂",
+        "📣"
+      ],
+      "efectos": [
+        "estrés a solas −0,20 · en compañía +0,20",
+        "estrés a solas −0,10 · en compañía +0,10",
+        "estrés a solas +0,10 · en compañía −0,10",
+        "estrés a solas +0,20 · en compañía −0,20"
+      ]
+    },
+    {
+      "id": "fantasia",
+      "nombre": "Fantasía",
+      "neg": "Práctico",
+      "pos": "Imaginativo",
+      "grados": [
+        "Realista",
+        "Práctico",
+        "Imaginativo",
+        "Soñador"
+      ],
+      "grados_f": [
+        "Realista",
+        "Práctica",
+        "Imaginativa",
+        "Soñadora"
+      ],
+      "emojis": [
+        "🧮",
+        "🔩",
+        "🪄",
+        "🌠"
+      ],
+      "efectos": [
+        "parte de Escrupuloso · una mala noticia le sube el estrés 0,20 menos · se estresa a partir de +1,20, no de +1",
+        "es el punto de partida: no cambia nada",
+        "0,25 puntos de Arte gratis · con el estrés en −1 o menos, su inventiva sube +1",
+        "su ambición sube +1 · su confianza sube +1 · opinión +0,10"
+      ],
+      "efectos_f": [
+        "parte de Escrupulosa · una mala noticia le sube el estrés 0,20 menos · se estresa a partir de +1,20, no de +1",
+        "es el punto de partida: no cambia nada",
+        "0,25 puntos de Arte gratis · con el estrés en −1 o menos, su inventiva sube +1",
+        "su ambición sube +1 · su confianza sube +1 · opinión +0,10"
+      ]
     }
   ],
   "rejillas": [
@@ -566,6 +632,65 @@
           "Torpe",
           "Enredadora",
           "Arbitrista"
+        ]
+      ]
+    },
+    {
+      "id": "mundo",
+      "nombre": "El mundo",
+      "x": "trato",
+      "y": "fantasia",
+      "sin_objetos": true,
+      "casillas": [
+        [
+          "Visionario solitario",
+          "Poeta callado",
+          "Contador de cuentos",
+          "Profeta de salón"
+        ],
+        [
+          "Inventor encerrado",
+          "Lector de novelas",
+          "Conversador ingenioso",
+          "Comediante"
+        ],
+        [
+          "Relojero",
+          "Buen administrador",
+          "Buen anfitrión",
+          "Negociante"
+        ],
+        [
+          "Contable",
+          "Observador frío",
+          "Hombre de mundo",
+          "Tribuno"
+        ]
+      ],
+      "casillas_f": [
+        [
+          "Visionaria solitaria",
+          "Poeta callada",
+          "Contadora de cuentos",
+          "Profetisa de salón"
+        ],
+        [
+          "Inventora encerrada",
+          "Lectora de novelas",
+          "Conversadora ingeniosa",
+          "Comedianta"
+        ],
+        [
+          "Relojera",
+          "Buena administradora",
+          "Buena anfitriona",
+          "Negociante"
+        ],
+        [
+          "Contable",
+          "Observadora fría",
+          "Mujer de mundo",
+          "Oradora"
         ]
       ]
     }
