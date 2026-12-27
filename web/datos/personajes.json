@@ -1569,6 +1569,10 @@
           "fantasia": {
             "conf": "dudoso",
             "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "arte": {
+            "conf": "dudoso",
+            "nota": "± gratis por ser Imaginativo; confirmado por el usuario, sin fuente directa"
           }
         }
       },
@@ -1598,7 +1602,8 @@
         "gloria": 1,
         "amor": 1,
         "placer": 1,
-        "vida": -2
+        "vida": -2,
+        "arte": 0
       },
       "oficios": [
         {
@@ -4444,6 +4449,10 @@
           "fantasia": {
             "conf": "dudoso",
             "nota": "Conjetura por sus celos (Marais)"
+          },
+          "arte": {
+            "conf": "dudoso",
+            "nota": "± gratis por ser Imaginativo; confirmado por el usuario, sin fuente directa"
           }
         }
       },
@@ -4474,7 +4483,8 @@
         "amor": 1,
         "placer": 0,
         "vida": -1,
-        "vicio": 2
+        "vicio": 2,
+        "arte": 0
       },
       "vicios": [
         {
@@ -14272,6 +14282,10 @@
           "fantasia": {
             "conf": "dudoso",
             "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "arte": {
+            "conf": "dudoso",
+            "nota": "± gratis por ser Imaginativo; confirmado por el usuario, sin fuente directa"
           }
         }
       },
@@ -14286,7 +14300,8 @@
         "gloria": 1,
         "amor": 0,
         "placer": 1,
-        "vida": 1
+        "vida": 1,
+        "arte": 0
       },
       "explica": {
         "yo": "Sabe lo que vale una Condé y no acepta menos. Aspira a una vida mejor que la que le dio su matrimonio.",
@@ -21437,6 +21452,10 @@
           "fantasia": {
             "conf": "probable",
             "nota": "El sínodo burlesco y sus oficios manuales"
+          },
+          "arte": {
+            "conf": "dudoso",
+            "nota": "± gratis por ser Imaginativo; confirmado por el usuario, sin fuente directa"
           }
         }
       },
@@ -21467,7 +21486,8 @@
         "amor": -1,
         "placer": 0,
         "vida": -1,
-        "vicio": 1
+        "vicio": 1,
+        "arte": 0
       },
       "oficios": [
         {
@@ -21740,6 +21760,10 @@
           "fantasia": {
             "conf": "dudoso",
             "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "arte": {
+            "conf": "dudoso",
+            "nota": "± gratis por ser Imaginativo; confirmado por el usuario, sin fuente directa"
           }
         }
       },
@@ -21769,7 +21793,8 @@
         "gloria": 2,
         "amor": -1,
         "placer": 0,
-        "vida": 0
+        "vida": 0,
+        "arte": 0
       },
       "oficios": [
         {
