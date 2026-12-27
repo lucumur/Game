@@ -808,7 +808,9 @@
         "constancia": -1,
         "inventiva": 2,
         "pericia": 2,
-        "astucia": 1
+        "astucia": 1,
+        "trato": 1,
+        "fantasia": 1
       },
       "objetos": {
         "demas": 2,
@@ -928,6 +930,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 8,5: Placer de ++ a +, Ego y Gloria de + a ±"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "«Né ennuyé», «timide à l’excès», incómodo en el gran mundo (Saint-Simon, Mémoires, t. 12, cap. 5)"
+          },
+          "fantasia": {
+            "conf": "probable",
+            "nota": "Pintura, música y química (Saint-Simon, Mémoires, t. 12, cap. 5)"
           }
         }
       },
@@ -962,7 +972,8 @@
         "otros": "Perdona a sus enemigos casi sin esfuerzo. Aun así, desconfía de todos, también de los que quiere.",
         "orden": "Se burla de la etiqueta y de los ayunos. Con el Rey niño, en cambio, cumple hasta el último detalle.",
         "temple": "No se enfada casi nunca y tampoco insiste. Empieza con entusiasmo y se cansa pronto.",
-        "oficio": "Entiende de guerra, química, pintura y música. Prueba ideas que nadie había probado, y otros tienen que terminarlas."
+        "oficio": "Entiende de guerra, química, pintura y música. Prueba ideas que nadie había probado, y otros tienen que terminarlas.",
+        "mundo": "A solas se aburre hasta sufrir, aunque en el gran mundo se siente incómodo. Pinta, compone y hace experimentos."
       },
       "compensa": {
         "yo": {
@@ -1550,6 +1561,14 @@
           "oficios": {
             "conf": "probable",
             "nota": "Coronel general por comisión, sin mando en guerra"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -1563,7 +1582,9 @@
         "reactividad": 1,
         "constancia": -1,
         "inventiva": -1,
-        "pericia": -1
+        "pericia": -1,
+        "trato": -1,
+        "fantasia": 1
       },
       "sistema": 2,
       "eje": "casa",
@@ -1592,7 +1613,8 @@
         "otros": "Se fía de los suyos y es brusco con los demás. A los Condé los mira como rivales.",
         "orden": "Hace su gusto a la vista de la corte. Cuando hay consecuencias, su casa las paga.",
         "temple": "Se enciende pronto y cambia pronto. Una fiebre lo dejó en cama a principios de 1722 y su padre le pidió mesura.",
-        "oficio": "Manda la infantería sin haber hecho una campaña. Tiene estudios, pero aún no ha gobernado nada."
+        "oficio": "Manda la infantería sin haber hecho una campaña. Tiene estudios, pero aún no ha gobernado nada.",
+        "mundo": "Prefiere los suyos y sus libros a una sala llena."
       },
       "compensa": {
         "yo": {
@@ -1954,6 +1976,14 @@
           "astucia": {
             "conf": "confirmado",
             "nota": "Negociador de la Triple y la Cuádruple Alianza"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -1968,7 +1998,9 @@
         "constancia": 2,
         "inventiva": 1,
         "pericia": 3,
-        "astucia": 2
+        "astucia": 2,
+        "trato": 2,
+        "fantasia": -1
       },
       "sistema": 2,
       "eje": "rey",
@@ -2011,7 +2043,8 @@
         "otros": "Piensa que todos conspiran, porque él lo hace. Cuando se enfurece, hiere sin medir el daño.",
         "orden": "Solo se inclina de verdad ante el Regente. Las demás reglas las usa o las rodea según convenga.",
         "temple": "Grita, insulta y sigue trabajando. Ni la cólera ni la mala salud lo apartan de su despacho.",
-        "oficio": "Es el mejor negociador de Francia: hizo la alianza con Londres. Encuentra una salida cuando otros solo ven un no."
+        "oficio": "Es el mejor negociador de Francia: hizo la alianza con Londres. Encuentra una salida cuando otros solo ven un no.",
+        "mundo": "Trata con todos y a voces. Solo le interesa lo que se puede firmar."
       },
       "compensa": {
         "yo": {
@@ -2454,7 +2487,9 @@
         "reactividad": 2,
         "constancia": 1,
         "inventiva": -2,
-        "pericia": -1
+        "pericia": -1,
+        "trato": 2,
+        "fantasia": 2
       },
       "eje": "gloria",
       "objetos": {
@@ -2483,7 +2518,8 @@
         "otros": "Sospecha del Regente en cada vaso y en cada pañuelo. Lo dice en voz baja, para que se oiga.",
         "orden": "Adora la ceremonia y la cumple entera. Al Rey niño lo sirve con llave, literalmente.",
         "temple": "Se ofende en un instante y tarda años en dejarlo. Sus enfados tienen público.",
-        "oficio": "Repite lo que se hacía en tiempos del difunto Rey. En la guerra le costó caro."
+        "oficio": "Repite lo que se hacía en tiempos del difunto Rey. En la guerra le costó caro.",
+        "mundo": "Vive para la sala llena. Todavía habita la corte de Luis XIV y quiere que los demás entren en ella."
       },
       "compensa": {
         "yo": {
@@ -2578,6 +2614,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -3128,7 +3172,9 @@
         "constancia": -1,
         "astucia": -1,
         "inventiva": -2,
-        "pericia": -1
+        "pericia": -1,
+        "trato": 1,
+        "fantasia": -1
       },
       "objetos": {
         "demas": -1,
@@ -3216,6 +3262,14 @@
           "constancia": {
             "conf": "probable",
             "nota": "Protege a Law y luego lo culpa ante el Regente; dispuesto a dejar el partido de la Compañía (Marais, 1721)"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -3241,7 +3295,8 @@
         "otros": "Se fía de quien tiene cerca, sobre todo de Madame de Prie. Con los demás es seco y brusco.",
         "orden": "Solo obedece cuando le conviene. Hizo fortuna con el Sistema y no se disculpa por ello.",
         "temple": "Se enciende pronto y se cansa pronto. Defiende una causa a gritos y luego la suelta.",
-        "oficio": "Hace lo que le aconsejan y repite lo que ya sabe. Para gobernar le falta casi todo."
+        "oficio": "Hace lo que le aconsejan y repite lo que ya sabe. Para gobernar le falta casi todo.",
+        "mundo": "Reúne gente para cazar y para comer. No se pierde en ideas."
       },
       "compensa": {
         "yo": {
@@ -3608,7 +3663,9 @@
         "reactividad": -1,
         "constancia": 1,
         "inventiva": 1,
-        "pericia": 2
+        "pericia": 2,
+        "trato": 2,
+        "fantasia": 1
       },
       "perfil_fuentes": {
         "fuentes": [
@@ -3671,6 +3728,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 7: Placer y Poder de + a ±"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "probable",
+            "nota": "Versos y canciones satíricas (Saint-Simon)"
           }
         }
       },
@@ -3693,7 +3758,8 @@
         "otros": "Encanta a todos y no se fía de nadie. Su burla no perdona.",
         "orden": "Respeta las formas cuando le sirven. Se ríe de las reglas y de quien las defiende.",
         "temple": "No se altera ni en los peores momentos. Tampoco olvida una ofensa.",
-        "oficio": "Una canción suya hace más daño que un pleito, y ella sabe cuándo soltarla."
+        "oficio": "Una canción suya hace más daño que un pleito, y ella sabe cuándo soltarla.",
+        "mundo": "Una reunión sin ella decae. Convierte cualquier noticia en una canción."
       },
       "compensa": {
         "yo": {
@@ -3880,7 +3946,9 @@
         "reactividad": 2,
         "constancia": -1,
         "inventiva": -2,
-        "pericia": -1
+        "pericia": -1,
+        "trato": 1,
+        "fantasia": -1
       },
       "eje": "propio",
       "objetos": {
@@ -3909,7 +3977,8 @@
         "otros": "No le importa lo que sienta el que tiene delante. La gente corriente le parece parte del decorado.",
         "orden": "Las órdenes son para los demás. Se marchó a la guerra de Hungría sin pedir permiso a nadie.",
         "temple": "Estalla por cualquier cosa. Una hora después ya está en otro asunto.",
-        "oficio": "Aprendió a montar, a cazar y a pelear. Lo demás no le interesó."
+        "oficio": "Aprendió a montar, a cazar y a pelear. Lo demás no le interesó.",
+        "mundo": "Necesita compañía para divertirse. Lo que no se toca no le interesa."
       },
       "compensa": {
         "yo": {
@@ -3997,6 +4066,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 7: Placer de ++ a +"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -4359,6 +4436,14 @@
           "vicios": {
             "conf": "probable",
             "nota": "Caza en L'Isle-Adam con sesenta señores (Marais, 6 ene. 1722)"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura por sus celos (Marais)"
           }
         }
       },
@@ -4372,7 +4457,9 @@
         "reactividad": 2,
         "constancia": 1,
         "inventiva": 1,
-        "pericia": -1
+        "pericia": -1,
+        "trato": 1,
+        "fantasia": 1
       },
       "sistema": 2,
       "eje": "vicio",
@@ -4401,7 +4488,8 @@
         "otros": "Ve rivales en todas partes, sobre todo en torno a su mujer. Cuando sospecha, hiere.",
         "orden": "No se resigna cuando el Regente le cierra una puerta. Las reglas que impone en su casa no las cumple fuera.",
         "temple": "Estalla por una sospecha. Después suplica, promete y vuelve a insistir, sin soltar nunca el asunto.",
-        "oficio": "Es agudo y tiene la réplica rápida, pero le falta práctica en los negocios."
+        "oficio": "Es agudo y tiene la réplica rápida, pero le falta práctica en los negocios.",
+        "mundo": "Busca gente y réplica. Imagina rivales donde no los hay."
       },
       "compensa": {
         "yo": {
@@ -4916,7 +5004,9 @@
         "reactividad": -2,
         "constancia": 1,
         "inventiva": -2,
-        "pericia": 2
+        "pericia": 2,
+        "trato": -1,
+        "fantasia": -2
       },
       "eje": "casa",
       "objetos": {
@@ -4945,7 +5035,8 @@
         "otros": "Recibe bien y habla poco. Su cortesía hiela, pero no hace daño a nadie.",
         "orden": "Cumple la norma aunque le perjudique. Cuando a su hermano lo detuvieron, él se quedó en su puesto.",
         "temple": "No se le ha visto perder la calma, ni en Vélez-Málaga ni en el Consejo.",
-        "oficio": "No es brillante y lo sabe. Conoce la Marina porque la ha estudiado, no porque la adivine."
+        "oficio": "No es brillante y lo sabe. Conoce la Marina porque la ha estudiado, no porque la adivine.",
+        "mundo": "Habla poco y se cansa de los corrillos. Mira las cosas como son, también cuando le perjudican."
       },
       "compensa": {
         "yo": {
@@ -5054,6 +5145,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 7: Poder, Riqueza, Gloria y Vida de ± a −"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "Frío y de pocas palabras (Saint-Simon)"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -6750,7 +6849,9 @@
         "reactividad": 1,
         "constancia": 2,
         "inventiva": -1,
-        "pericia": 2
+        "pericia": 2,
+        "trato": 1,
+        "fantasia": -1
       },
       "eje": "casa",
       "objetos": {
@@ -6778,7 +6879,8 @@
         "otros": "Hace favores a todo el mundo y recuerda a quién se los hizo. Le cuesta pensar mal de la gente de su mundo.",
         "orden": "Sirve a quien gobierna. Ha llevado la pluma a todos los consejos y nunca se le ha escapado una palabra.",
         "temple": "Es pequeño, vivo y está siempre en movimiento. No suelta un asunto hasta que lo ha despachado.",
-        "oficio": "Conoce la rutina de su oficina mejor que nadie. No le pidan inventar otra."
+        "oficio": "Conoce la rutina de su oficina mejor que nadie. No le pidan inventar otra.",
+        "mundo": "Recibe a todo el mundo y a todos les encuentra un favor. Los planes grandes se los deja a otros."
       },
       "compensa": {
         "yo": {
@@ -6868,6 +6970,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -8395,6 +8505,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 8,5: Riqueza y Gloria de + a ±"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "«Entrante» e intrigante (Saint-Simon, Mémoires, t. 19, cap. 19, muy hostil)"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -8408,7 +8526,9 @@
         "reactividad": 1,
         "constancia": 2,
         "inventiva": 1,
-        "pericia": 2
+        "pericia": 2,
+        "trato": 2,
+        "fantasia": 1
       },
       "sistema": 2,
       "eje": "rey",
@@ -8443,7 +8563,8 @@
         "otros": "Entra en todas las casas y sonríe a todos. No se fía de nadie y vigila a quien le sirve.",
         "orden": "Sirve al rey Jorge con buenas formas. Para salirse con la suya miente sin que se le note.",
         "temple": "Es rápido y atrevido. Si le dicen que no, vuelve a la carga al día siguiente.",
-        "oficio": "Aprendió el oficio al lado de lord Stanhope. Tiene ingenio, encuentra el argumento justo y se hace indispensable."
+        "oficio": "Aprendió el oficio al lado de lord Stanhope. Tiene ingenio, encuentra el argumento justo y se hace indispensable.",
+        "mundo": "Entra en todas las casas y sale sabiendo algo. Siempre se le ocurre otra manera."
       },
       "compensa": {
         "yo": {
@@ -12061,7 +12182,9 @@
         "reactividad": -1,
         "constancia": -2,
         "inventiva": -1,
-        "pericia": 1
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": -1
       },
       "eje": "dios",
       "objetos": {
@@ -12082,7 +12205,8 @@
         "otros": "Cree en la buena fe de todos, y por eso todos pasan por su despacho. No sabe negarse.",
         "orden": "Obedece a su conciencia antes que a Roma y antes que a la Corte. Nada de lo suyo se compra.",
         "temple": "Hoy firma, mañana lo lamenta. Reza, consulta y vuelve a empezar.",
-        "oficio": "Lleva su diócesis con orden y con limosnas. Entiende de almas; de política, menos."
+        "oficio": "Lleva su diócesis con orden y con limosnas. Entiende de almas; de política, menos.",
+        "mundo": "Su puerta está abierta y casi todos la cruzan. Atiende lo de cada día."
       },
       "compensa": {
         "yo": {
@@ -12169,6 +12293,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -14076,7 +14208,9 @@
         "reactividad": 1,
         "constancia": 1,
         "inventiva": 1,
-        "pericia": -1
+        "pericia": -1,
+        "trato": 1,
+        "fantasia": 1
       },
       "perfil_fuentes": {
         "fuentes": [
@@ -14130,6 +14264,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto (apetito incluido en el total); en parte conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -14151,7 +14293,8 @@
         "otros": "Desconfía de su marido y de quien le habla en su nombre. Cuando hiere, lo hace a propósito y con palabras.",
         "orden": "Ni el marido ni los ministros la hacen volver. Las reglas del matrimonio le pesan poco.",
         "temple": "Responde en el acto y en voz alta. Una vez que toma partido, no da marcha atrás.",
-        "oficio": "Tiene ingenio para salirse con la suya, pero poca práctica en los negocios de la corte."
+        "oficio": "Tiene ingenio para salirse con la suya, pero poca práctica en los negocios de la corte.",
+        "mundo": "Entre amigos recupera el humor. Tiene respuesta para todo."
       },
       "compensa": {
         "yo": {
@@ -14590,7 +14733,9 @@
         "reactividad": -2,
         "constancia": 1,
         "inventiva": -2,
-        "pericia": 1
+        "pericia": 1,
+        "trato": -1,
+        "fantasia": -1
       },
       "perfil_fuentes": {
         "fuentes": [
@@ -14645,6 +14790,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto (apetito incluido en el total); en parte conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -14666,7 +14819,8 @@
         "otros": "Ha aprendido a temer a los hombres, pero no le cierra la puerta a quien sufre.",
         "orden": "Obedece por costumbre y cumple por conciencia. Solo le cuesta obedecer cuando le piden a su nieta.",
         "temple": "Aguantó durante décadas el mal genio de su marido sin responder. Lo que empieza, lo sostiene en silencio.",
-        "oficio": "Hace lo de siempre, como siempre, y lo hace bien. No improvisa."
+        "oficio": "Hace lo de siempre, como siempre, y lo hace bien. No improvisa.",
+        "mundo": "Está mejor en su cuarto que en una sala. Lleva su casa sin soñar con otra."
       },
       "compensa": {
         "yo": {
@@ -17588,6 +17742,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 7: Poder de ++ a +"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -17601,7 +17763,9 @@
         "reactividad": -1,
         "constancia": 2,
         "inventiva": 1,
-        "pericia": 2
+        "pericia": 2,
+        "trato": 2,
+        "fantasia": -1
       },
       "sistema": 2,
       "eje": "riqueza",
@@ -17636,7 +17800,8 @@
         "otros": "Su conversación es agradable y habla muchas lenguas. Por dentro calcula y no se fía.",
         "orden": "Respeta al zar y cumple sus órdenes. Si hay un regalo de por medio, no hace preguntas.",
         "temple": "No se altera ante una negativa. Espera, vuelve a visitar y repite la petición.",
-        "oficio": "Lleva más de quince años de embajadas y se educó en París. Conoce bien a la gente con la que trata."
+        "oficio": "Lleva más de quince años de embajadas y se educó en París. Conoce bien a la gente con la que trata.",
+        "mundo": "Se mueve entre embajadores como en su casa. Toda conversación acaba en un trato."
       },
       "compensa": {
         "yo": {
@@ -18475,7 +18640,9 @@
         "reactividad": -2,
         "constancia": -2,
         "inventiva": 1,
-        "pericia": 3
+        "pericia": 3,
+        "trato": -1,
+        "fantasia": 2
       },
       "eje": "dios",
       "objetos": {
@@ -18504,7 +18671,8 @@
         "otros": "Es dulce y de trato fácil. Bromea en privado y nunca hiere a nadie.",
         "orden": "No se le puede comprar. Donde ve una ley antigua se para, y donde ve al Parlamento casi se arrodilla.",
         "temple": "No se enfada y no se decide. Ve tan bien las dos razones que no sabe cuál firmar.",
-        "oficio": "Lo ha leído todo y lo recuerda todo. Habla mejor que nadie en el Consejo."
+        "oficio": "Lo ha leído todo y lo recuerda todo. Habla mejor que nadie en el Consejo.",
+        "mundo": "Descansa con sus libros y sus versos. Cree en un reino más justo que el que administra."
       },
       "compensa": {
         "yo": {
@@ -18610,6 +18778,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 7: Linaje y Gloria de + a ±"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "Racine y Boileau, casi su única compañía en el ocio (Chalmers)"
+          },
+          "fantasia": {
+            "conf": "probable",
+            "nota": "La poesía, pasión de su juventud (Chalmers)"
           }
         }
       }
@@ -20108,7 +20284,9 @@
         "reactividad": -2,
         "constancia": 1,
         "inventiva": -1,
-        "pericia": 3
+        "pericia": 3,
+        "trato": -1,
+        "fantasia": -2
       },
       "eje": "casa",
       "objetos": {
@@ -20135,7 +20313,8 @@
         "otros": "Es de carácter suave y no busca hacer daño. Pero ha leído demasiadas cartas ajenas para creer en todo el mundo.",
         "orden": "Sirve a quien gobierna, aunque no le guste. Da su opinión en el Consejo y luego cumple.",
         "temple": "No levanta la voz ni cuando lo apartan. Espera, toma notas y recuerda.",
-        "oficio": "Dirigió Exteriores casi veinte años y negoció la paz de Utrecht. Nadie en el Consejo conoce mejor los tratados."
+        "oficio": "Dirigió Exteriores casi veinte años y negoció la paz de Utrecht. Nadie en el Consejo conoce mejor los tratados.",
+        "mundo": "Escucha más de lo que habla. Ha visto demasiados despachos para hacerse ilusiones."
       },
       "compensa": {
         "yo": {
@@ -20230,6 +20409,14 @@
           "oficios": {
             "conf": "confirmado",
             "nota": "Secretario de Estado de Exteriores (1696–1715) y superintendente de Postas"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -20877,7 +21064,9 @@
         "reactividad": -1,
         "constancia": 1,
         "inventiva": 2,
-        "pericia": 2
+        "pericia": 2,
+        "trato": -2,
+        "fantasia": 2
       },
       "eje": "rey",
       "objetos": {
@@ -20898,7 +21087,8 @@
         "otros": "Ayuda a los sabios que le escriben y contesta sus cartas. De los negociantes se fía menos.",
         "orden": "Sirve al ministro que toque, con informes en regla. Cree que una colonia se gobierna con un buen plan.",
         "temple": "Trabaja con calma y vuelve sobre un proyecto durante años.",
-        "oficio": "Imagina puertos, pesquerías y rutas que aún no existen. A veces acierta por treinta años."
+        "oficio": "Imagina puertos, pesquerías y rutas que aún no existen. A veces acierta por treinta años.",
+        "mundo": "Trabaja mejor solo. Ve puertos donde hay costa vacía."
       },
       "compensa": {
         "yo": {
@@ -20992,6 +21182,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "probable",
+            "nota": "Proyectos coloniales adelantados a su tiempo"
           }
         }
       }
@@ -21231,6 +21429,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 8,5: Placer de + a ±, Amor y Vida de ± a −"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "Las asambleas y el sínodo de los borrachos"
+          },
+          "fantasia": {
+            "conf": "probable",
+            "nota": "El sínodo burlesco y sus oficios manuales"
           }
         }
       },
@@ -21244,7 +21450,9 @@
         "reactividad": 2,
         "constancia": 2,
         "inventiva": 2,
-        "pericia": 2
+        "pericia": 2,
+        "trato": 2,
+        "fantasia": 1
       },
       "sistema": 2,
       "eje": "rey",
@@ -21285,7 +21493,8 @@
         "otros": "Vio matar a los suyos de niño y no se fía de nadie. A quien lo traiciona lo destruye, aunque sea su hijo.",
         "orden": "No obedece ni a la costumbre ni a la Iglesia. Exige que todos sirvan al Estado y lo escribe en leyes.",
         "temple": "Estalla con facilidad y mete miedo. Pero no abandona lo que empieza: la guerra con Suecia le llevó veintiún años.",
-        "oficio": "Aprende con las manos y copia lo que ve fuera. Con eso levanta barcos, talleres y un gobierno nuevo."
+        "oficio": "Aprende con las manos y copia lo que ve fuera. Con eso levanta barcos, talleres y un gobierno nuevo.",
+        "mundo": "Llena una sala y la obliga a beber. Inventa hasta sus propias burlas."
       },
       "compensa": {
         "yo": {
@@ -21523,6 +21732,14 @@
           "oficios": {
             "conf": "probable",
             "nota": "Enviado en Suecia; mediador en Nystad; ministro ante el zar"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       },
@@ -21536,7 +21753,9 @@
         "reactividad": 1,
         "constancia": 2,
         "inventiva": 1,
-        "pericia": 2
+        "pericia": 2,
+        "trato": 1,
+        "fantasia": 1
       },
       "sistema": 2,
       "eje": "gloria",
@@ -21570,7 +21789,8 @@
         "otros": "Cree en la palabra del zar más de lo que cree París. Dice lo que piensa y puede sonar seco.",
         "orden": "Pide órdenes y las cumple. Si le parecen un error, lo escribe.",
         "temple": "Se impacienta cuando París no contesta. Vuelve a escribir y no suelta el asunto.",
-        "oficio": "Lleva veinte años en el Norte y sabe tratar con suecos y rusos. Busca siempre otra fórmula para el acuerdo."
+        "oficio": "Lleva veinte años en el Norte y sabe tratar con suecos y rusos. Busca siempre otra fórmula para el acuerdo.",
+        "mundo": "Vive de visitas y conversaciones. Busca la frase que desatasque el tratado."
       },
       "compensa": {
         "yo": {
@@ -21689,7 +21909,9 @@
         "reactividad": -1,
         "constancia": 1,
         "inventiva": -1,
-        "pericia": 2
+        "pericia": 2,
+        "trato": -1,
+        "fantasia": -1
       },
       "eje": "riqueza",
       "objetos": {
@@ -21717,7 +21939,8 @@
         "otros": "Escucha con cortesía y no se cree casi nada. Si concede algo, anota lo que cuesta.",
         "orden": "Obedece las órdenes y encuentra en ellas su margen. No roba: administra.",
         "temple": "No levanta la voz en los interrogatorios. Espera a que el otro se canse.",
-        "oficio": "Aplica el reglamento que recibió, y lo aplica bien. Los números no se le escapan."
+        "oficio": "Aplica el reglamento que recibió, y lo aplica bien. Los números no se le escapan.",
+        "mundo": "Prefiere el expediente a la visita. Lo que no cuadra en un libro no existe."
       },
       "compensa": {
         "yo": {
@@ -21810,6 +22033,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -21902,7 +22133,9 @@
         "reactividad": -1,
         "constancia": 1,
         "inventiva": 1,
-        "pericia": 3
+        "pericia": 3,
+        "trato": -1,
+        "fantasia": -1
       },
       "eje": "vida",
       "objetos": {
@@ -21931,7 +22164,8 @@
         "otros": "Es amable con todos y escucha hasta el final. Lo que piensa lo guarda para el informe.",
         "orden": "Dice su parecer en conciencia, aunque delante esté un príncipe. Después obedece.",
         "temple": "Puede hablar hora y media sin levantar la voz. No tiene prisa.",
-        "oficio": "Es de los que más saben en el Consejo. Encuentra en un registro lo que otros buscan en un discurso."
+        "oficio": "Es de los que más saben en el Consejo. Encuentra en un registro lo que otros buscan en un discurso.",
+        "mundo": "Evita el ruido y cuida sus horas. Resuelve lo que tiene delante."
       },
       "compensa": {
         "yo": {
@@ -22038,6 +22272,14 @@
           "arte_vicio": {
             "conf": "dudoso",
             "nota": "Para sumar 7: Riqueza y Placer de + a ±"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -22133,7 +22375,9 @@
         "reactividad": 1,
         "constancia": 2,
         "inventiva": 1,
-        "pericia": 3
+        "pericia": 3,
+        "trato": 1,
+        "fantasia": 1
       },
       "eje": "arte",
       "objetos": {
@@ -22169,7 +22413,8 @@
         "otros": "Escucha a todos y no se fía de casi nadie. Un verso malo o un ministro nuevo le bastan para afilar la pluma.",
         "orden": "Respeta al canciller y las leyes del reino. Al Regente le obedece, y luego lo anota.",
         "temple": "Se enciende con una injusticia o con un mal libro. Defiende a Boileau y a La Fontaine desde hace treinta años.",
-        "oficio": "Conoce el derecho, los libros y los chismes, y los cita de memoria. Escribe con fuerza y precisión."
+        "oficio": "Conoce el derecho, los libros y los chismes, y los cita de memoria. Escribe con fuerza y precisión.",
+        "mundo": "Vive de lo que le cuentan y lo cuenta mejor. Le basta un rumor para una buena página."
       },
       "compensa": {
         "yo": {
@@ -22268,6 +22513,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "El diario se nutre de conversaciones y noticias (Marais)"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
@@ -22363,7 +22616,9 @@
         "reactividad": -1,
         "constancia": 2,
         "inventiva": -1,
-        "pericia": 2
+        "pericia": 2,
+        "trato": -2,
+        "fantasia": -2
       },
       "eje": "casa",
       "objetos": {
@@ -22392,7 +22647,8 @@
         "otros": "Confía en los suyos, que son media magistratura. A los demás los trata con corrección y sin calor.",
         "orden": "Cumple la regla hasta la última línea. Si un papel no está en orden, no lo firma.",
         "temple": "No se altera y no se cansa. Vuelve al mismo expediente hasta cerrarlo.",
-        "oficio": "Conoce las cuentas del reino por haberlas hecho. No inventa nada: ordena."
+        "oficio": "Conoce las cuentas del reino por haberlas hecho. No inventa nada: ordena.",
+        "mundo": "Pasa el día entre cuentas y no lo lamenta. Una mala cifra no lo asusta: la apunta."
       },
       "compensa": {
         "yo": {
@@ -22488,6 +22744,14 @@
           "objetos": {
             "conf": "dudoso",
             "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
           }
         }
       }
