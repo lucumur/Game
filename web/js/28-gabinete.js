@@ -870,26 +870,31 @@ function gabAsuntoCodigoEl(c){
   const k=c&&(c.expediente?.codigo||c.codigo);
   return k?el("span",{class:"gab-exp-op-cod"},k+" "):null;
 }
+/* Frase breve de la tarjeta: la del dato (item.frase) o, si falta, la primera oración del detalle. El detalle entero se lee al abrirla. */
+function gabTabFrase(c){
+  if(c.frase)return c.frase;
+  const m=String(c.detalle||"").match(/^.*?[.?!…](?=\s|$)/);
+  return m?m[0]:(c.detalle||null);
+}
+function gabTabFraseEl(c){const f=gabTabFrase(c);return f?el("span",{class:"gab-tab-item-dec"},f):null;}
 function gabTapisItemBtn(sec,tipo,c,alPulsar=null){
   /* alPulsar: la mesa de Regencia abre el asunto en la mesa de trabajo en vez de solo la ficha.
-     Con imagen, la tarjeta lleva solo fecha y título: el detalle taparía el banner y ya se lee al abrirla. */
-  const conImg=Boolean(gabExpImg(c));
+     La tarjeta lleva fecha, título y una frase: el detalle entero taparía el banner. */
   if(alPulsar)return el("button",{type:"button",class:"gab-tab-item "+tipo+" gab-tab-fac"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),
     title:gabFacBandos(c)?"Abre la ficha y los partidos del asunto":"Abre el asunto en la mesa de trabajo",onclick:alPulsar},
     gabConflictoFecha(c)||c.fecha?el("span",{class:"gab-tab-item-fecha"},tipo==="conflicto"?gabConflictoFecha(c):c.fecha):null,
     el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),tipo==="conflicto"?gabConflictoTitulo(c):c.tema),
-      conImg?null:gabFacBandos(c)?el("span",{class:"gab-tab-item-dec gab-tab-fac-hint"},"⚑ Ficha y partidos del asunto")
-        :c.detalle&&c.fecha?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
+      gabConflictoFuturo(c)?null:gabTabFraseEl(c)),
     gabConfEtq(c.conf));
   if(tipo==="conflicto")return el("button",{type:"button",class:"gab-tab-item conflicto"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"conflicto",c)},
     gabTabBannerEl(c),
     gabConflictoFecha(c)?el("span",{class:"gab-tab-item-fecha"},gabConflictoFecha(c)):null,
-    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)&&!conImg?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
+    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabConflictoTitulo(c)),gabDecisionVisible(c)?el("span",{class:"gab-tab-item-dec"},c.decision_corta):null),
     gabConflictoFuturo(c)?null:gabConfEtq(c.conf));
   return el("button",{type:"button",class:"gab-tab-item tema"+(gabExpImg(c)?" con-img":""),style:gabTabImgStyle(c),onclick:()=>openFichaTableroItem(sec,"tema",c)},
     gabTabBannerEl(c),
     c.fecha?el("span",{class:"gab-tab-item-fecha"},c.fecha):null,
-    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),c.tema),c.detalle&&c.fecha&&!conImg?el("span",{class:"gab-tab-item-dec"},c.detalle):null),
+    el("span",{class:"gab-tab-item-tit"},el("strong",{},gabAsuntoCodigoEl(c),c.tema),c.fecha?gabTabFraseEl(c):null),
     gabConfEtq(c.conf));
 }
 /* Tapete único de una mesa con agenda: lo usan el Conseil du roi y el Consejo de Regencia.
@@ -1082,7 +1087,53 @@ function gabPleitoEl(x){
   pinta();
   return el("div",{class:"gab-ali gab-jue gab-ple"},el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
+/* Una boda que espera (expediente.espera): línea de años con las edades de los novios, comparación de casas y trato que recibe ella.
+   {titulo, rey:{nombre,nace,id}, novia:{…}, desde, hasta, hitos:[{quien,edad,t}], hereda, hereda_hijo,
+    casas:[{opcion,t,<medida>:0-5}], medidas:[[clave,rótulo]], trato:[{quien,nombre,fecha_iso,conf}]}.
+   Las edades son las de abril de cada año. El último hito (un hijo posible) cambia quién hereda. El trato se filtra por fecha. */
+function gabEsperaEl(x){
+  const j=x&&x.espera;
+  if(!j)return null;
+  const hoyF=gabHoyIso(), P={rey:j.rey,novia:j.novia}, tope=j.hasta-Math.min(j.rey.nace,j.novia.nace);
+  let tab="espera", anio=j.desde;
+  const panel=el("div",{class:"gab-jue-panel"});
+  const espera=()=>{
+    const va=el("b",{}), sal=el("div",{class:"gab-jue-filas"}), pie=el("p",{class:"gab-esp-hereda"});
+    const calc=()=>{
+      va.textContent=anio;
+      const ed=k=>anio-P[k].nace;
+      sal.replaceChildren(
+        ...["rey","novia"].map(k=>el("div",{class:"gab-esp-novio"},gabRetratoEl(P[k].id,P[k].nombre),
+          el("div",{class:"gab-jue-fila"},el("span",{},el("strong",{},P[k].nombre),": "+ed(k)+" años"),
+            el("div",{class:"gab-jue-barra",role:"img","aria-label":P[k].nombre+", "+ed(k)+" años"},el("i",{class:k==="rey"?"rey":"pob",style:"width:"+(ed(k)/tope*100)+"%"}))))),
+        el("ul",{class:"gab-esp-hitos"},...j.hitos.map(h=>{const a=P[h.quien].nace+h.edad, ya=anio>=a;
+          return el("li",{"data-ya":String(ya)},el("span",{"aria-hidden":"true"},ya?"✓":"·"),h.t,el("small",{},ya?"desde "+a:"en "+a));})));
+      const u=j.hitos[j.hitos.length-1];
+      pie.textContent=ed(u.quien)>=u.edad?j.hereda_hijo:j.hereda;
+    };
+    const rng=el("input",{type:"range",min:String(j.desde),max:String(j.hasta),step:"1",value:String(anio),"aria-label":"Año",oninput:e=>{anio=+e.target.value;calc()}});
+    calc();
+    return [el("label",{class:"gab-jue-ctl"},el("span",{},"Abril de ",va),rng),sal,pie];
+  };
+  const casas=()=>(j.casas||[]).map(c=>{
+    const i=(x.opciones||[]).findIndex(o=>o.id===c.opcion); if(i<0)return null;
+    return el("div",{class:"gab-jue-fila gab-esp-casa"},
+      el("span",{},el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" "),el("strong",{},x.opciones[i].opcion)),
+      el("span",{class:"gab-jue-nota"},c.t),
+      el("div",{class:"gab-esp-meds"},...j.medidas.map(([k,t])=>el("div",{},el("span",{},t),
+        el("span",{class:"gab-esp-puntos",role:"img","aria-label":c[k]+" de 5"},...[1,2,3,4,5].map(n=>el("i",{class:n<=c[k]?"on":""})))))));
+  });
+  const trato=()=>[el("ul",{class:"gab-jue-lista gab-esp-trato"},...(j.trato||[]).filter(l=>!l.fecha_iso||l.fecha_iso<=hoyF).map(l=>
+    el("li",{},el("strong",{},l.quien),el("span",{},l.nombre," ",gabConfEtq(l.conf)))))];
+  const vistas={espera,casas,trato}, tabs=[["espera","La espera"],["casas","Las casas"],["trato","Cómo la llaman"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]().filter(Boolean))};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-esp"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
 function gabMiradasEl(x){
+  const esp=gabEsperaEl(x);
+  if(esp)return {tit:x.espera.titulo||"La espera",el:esp};
   const ali=gabAlianzasEl(x);
   if(ali)return {tit:"Alianzas y ligas",el:ali};
   const ple=gabPleitoEl(x);
@@ -1155,7 +1206,7 @@ function gabTapisCartaSecs(cartaR,opts={}){
    Costas de Natural Earth 1:50 m (datos/mapas/costas-atlantico.json, del golfo de México a Viena).
    Proyección equirrectangular con el coseno de la latitud media; el encuadre sale de los puntos.
    Con expediente.mapa {base, marco:[oeste,sur,este,norte], resalta:[ids]} se usa datos/mapas/<base>.json, que además
-   trae los estados de la época: se dibujan todas las fronteras y se colorean los resaltados.
+   trae los estados de la época (mapa.ruta:[[lon,lat],…] dibuja encima un camino): se dibujan todas las fronteras y se colorean los resaltados.
    Un plano de ciudad (paris-1722) trae capas [{clase, anillos|lineas}] y rotulos [{t,lon,lat,giro?}]; con mapa.numeros
    los lugares se marcan con un número y la lista de debajo los explica. Un lugar con marca:[lon,lat] lleva su número
    a ese punto, unido por una línea al sitio real (para lugares que se pisan). */
@@ -1235,6 +1286,8 @@ function gabMapaLugaresEl(lugares,mapa){
       const x=X(r.lon),y=Y(r.lat),t=mk("text",{x,y,"text-anchor":"middle",class:"gab-mapa-rot plano",...(r.giro?{transform:`rotate(${r.giro} ${x} ${y})`}:{})});
       t.textContent=r.t;gRot.append(t);
     }
+    /* mapa.ruta: el camino de un cortejo o un viaje, sobre cualquier base. */
+    if(Array.isArray(mapa?.ruta))gTierra.append(mk("path",{d:linea(mapa.ruta),class:"gab-plano-ruta gab-mapa-ruta"}));
     if((d.lagos||[]).length)gTierra.append(mk("path",{d:d.lagos.map(path).join(""),class:"gab-mapa-lago"}));
   });
   return box;
@@ -2141,6 +2194,7 @@ function gabFacStageEl(sec,r,fRef,cerrar,opts={}){
       el("div",{class:"gab-hub-top"},el("strong",{class:"gab-fac-bando-nom"},b.nombre),gabConfEtq(b.conf)),
       b.quiere?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Quiere: "),b.quiere):null,
       b.teme?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Teme: "),b.teme):null,
+      b.razon?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Por qué: "),b.razon):null,
       gabFacApoyoEl(x,b,item),
       el("div",{class:"gab-fac-cards"},...cards.map(gabFacCardEl))
     );
@@ -2177,7 +2231,8 @@ function gabFacStageEl(sec,r,fRef,cerrar,opts={}){
       el("div",{class:"gab-fac-cab-txt"},
         el("span",{class:"gab-tapis-imp-lbl"},(verOps?"Opciones en este asunto":"Partidos en este asunto")+(fecha?" · "+fecha:"")),
         el("strong",{class:"gab-mesa-tit"},titulo),
-        x.pregunta?el("p",{class:"gab-tab-tapis-nota"},x.pregunta):null
+        x.pregunta?el("p",{class:"gab-tab-tapis-nota"},x.pregunta):null,
+        ...(Array.isArray(x.explica)?x.explica:[]).map(t=>el("p",{class:"gab-fac-explica"},t))
       ),
       el("div",{class:"gab-fac-cab-btns"},
         ops.length&&opts.alVista?el("div",{class:"gab-fac-vista",role:"group","aria-label":"Ver por partidos o por opciones"},
