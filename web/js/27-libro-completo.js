@@ -219,7 +219,7 @@ function carRejillaEl(r,c){
     const yIdx=R-1-row, on=cx===col&&cy===yIdx, n=((c.sexo==="F"&&r.casillas_f)||r.casillas)[row][col];
     const cls="car-cell"+(on?" on":"")+((row===0||row===R-1)&&(col===0||col===3)?" corner":(row>0&&row<R-1&&col>0&&col<3)?" inner":"");
     g.append(el("i",{class:cls,title:n}));
-    if(on){const z=va?.casillas[row][col]; nombre=z?(c.sexo==="F"&&z.f||z.n):n; if(z)base=[n,va,z]}
+    if(on){const z=va?.casillas[row][col]; nombre=z?(c.sexo==="F"&&z.f||z.n):n; if(z)base=[va,z]}
   }
   g.setAttribute("aria-label",r.nombre+": "+(nombre||"sin dato"));
   /* Cuánto tiene de cada característica, en palabras y con su emoji */
@@ -233,7 +233,7 @@ function carRejillaEl(r,c){
     el("div",{class:"car-txt"},
       el("small",{class:"car-tit"},r.nombre),
       el("strong",{class:"car-nom"+(nombre?"":" vacio")},nombre||"sin dato"),
-      base?el("small",{class:"car-efecto-eje"},base[1].emoji+" "+base[1].nombre+" · "+base[0]+". "+base[2].d):null,
+      base?el("small",{class:"car-efecto-eje"},base[0].emoji+" "+base[0].nombre+". "+base[1].d):null,
       el("ul",{class:"car-grados"},gr(ex,c.ejes?.[r.x]),gr(ey,c.ejes?.[r.y])),
       c.explica?.[r.id]?el("p",{class:"car-exp"},c.explica[r.id]):null,
       carRasgosEl(c,r.id)));
