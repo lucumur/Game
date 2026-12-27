@@ -1,4 +1,4 @@
-/* ---------- Libro de caras unificado (Casas, Símbolos, Habilidades, Ficha con 5 pestañas e historial) ---------- */
+/* ---------- Libro de caras unificado (Casas, Símbolos, Habilidades, Ficha con pestañas e historial) ---------- */
 const fichaHist=[];
 let fichaActual=null, perSubVista="per", facFiltro="Todas", fichaTab="resumen", guiaHab="erudicion", SIM_LOCAL={}, ESCUDOS_IMG={}, ESCUDOS_LOCAL={};
 
@@ -738,7 +738,7 @@ function openFichaSimbolo(sid,reset=false){
   },reset);
 }
 
-/* ---------- Ficha de personaje unificada: 5 pestañas en Mundo ---------- */
+/* ---------- Ficha de personaje unificada: pestañas en Mundo ---------- */
 const NOMB_TIPO={orden:"Orden",titulo_secundario:"Título",cargo:"Cargo",grado:"Grado",privilegio:"Privilegio"};
 const PATR_TIPO={tierra:"Tierra",residencia:"Residencia",renta:"Renta",bien:"Bien"};
 function renderListaCorteEl(items,tipoMap){
@@ -755,8 +755,8 @@ function renderListaCorteEl(items,tipoMap){
   });
   return dl;
 }
-function renderFichaPersonaje5Tabs(c,container){
-  const TABS=[["resumen","Resumen"],["familia","Familia"],["corte","Corte"],["perfil","Perfil"],["expediente","Expediente"],["notas","Notas"]];
+function renderFichaPersonajeTabs(c,container){
+  const TABS=[["resumen","Resumen"],["familia","Familia"],["perfil","Perfil"],["expediente","Expediente"]];
   const bar=el("div",{class:"tabs ficha-tabs",role:"tablist","aria-label":"Secciones de la ficha"});
   const body=el("div",{class:"ficha-tab-body"});
 
@@ -799,6 +799,15 @@ function renderFichaPersonaje5Tabs(c,container){
         });
         body.append(el("span",{class:"label"},"Apelaciones"),adl);
       }
+      {
+        /* Corte: debajo del resumen, en la misma pestaña */
+        const dl=el("dl",{});
+        [["Presencia",PRES[c.presencia_versalles]||""],["Dónde vive",c.ubicacion],["En la corte",c.llegada_corte],["Estudios",c.educacion],["Vocación",c.vocacion],["Religión",c.religion],["Lengua",c.lengua],["Riqueza",c.riqueza!=null?c.riqueza+"/10":""],["Favor",c.favor!=null?String(c.favor):""],["Quiere",c.quiere],["Oculta",c.oculta],["1722–23",c.hitos]]
+          .forEach(([k,v])=>dlPair(dl,k,v));
+        if(dl.childElementCount)body.append(el("span",{class:"label"},"Corte"),dl);
+        if(c.nombramientos?.length)body.append(el("span",{class:"label"},"Nombramientos"),renderListaCorteEl(c.nombramientos,NOMB_TIPO));
+        if(c.patrimonio?.length)body.append(el("span",{class:"label"},"Patrimonio"),renderListaCorteEl(c.patrimonio,PATR_TIPO));
+      }
       return;
     }
     if(t==="familia"){
@@ -808,16 +817,6 @@ function renderFichaPersonaje5Tabs(c,container){
       if(dl.childElementCount)body.append(dl);
       if(c.escritorio_id&&LINAJE.padres)body.append(el("span",{class:"label"},"Árbol genealógico"),familyBlock(c.escritorio_id));
       else if(!dl.childElementCount)body.append(el("p",{class:"note"},"Sin datos familiares registrados."));
-      return;
-    }
-    if(t==="corte"){
-      const dl=el("dl",{});
-      [["Presencia",PRES[c.presencia_versalles]||""],["Dónde vive",c.ubicacion],["En la corte",c.llegada_corte],["Estudios",c.educacion],["Vocación",c.vocacion],["Religión",c.religion],["Lengua",c.lengua],["Riqueza",c.riqueza!=null?c.riqueza+"/10":""],["Favor",c.favor!=null?String(c.favor):""],["Quiere",c.quiere],["Oculta",c.oculta],["1722–23",c.hitos]]
-        .forEach(([k,v])=>dlPair(dl,k,v));
-      if(dl.childElementCount)body.append(dl);
-      if(c.nombramientos?.length)body.append(el("span",{class:"label"},"Nombramientos"),renderListaCorteEl(c.nombramientos,NOMB_TIPO));
-      if(c.patrimonio?.length)body.append(el("span",{class:"label"},"Patrimonio"),renderListaCorteEl(c.patrimonio,PATR_TIPO));
-      if(!body.childElementCount)body.append(el("p",{class:"note"},"Sin datos cortesanos registrados."));
       return;
     }
     if(t==="perfil"){
@@ -877,20 +876,6 @@ function renderFichaPersonaje5Tabs(c,container){
     if(t==="expediente"){
       body.append(typeof gabCasosPersonaEl==="function"&&GAB_DATA?gabCasosPersonaEl(c):el("p",{class:"note"},"Cargando los casos de gabinete…"));
       return;
-    }
-    if(t==="notas"){
-      const key=c.escritorio_id||c.id, notas=store.get("vg_notas",{});
-      const ta=el("textarea",{id:"nota-"+key,placeholder:"Lo que piensas de esta persona. Solo tú lo ves."}); ta.value=notas[key]||"";
-      ta.addEventListener("input",()=>{const n=store.get("vg_notas",{});n[key]=ta.value;store.set("vg_notas",n)});
-      body.append(el("label",{class:"label",for:"nota-"+key},"Tus notas"),ta);
-      if(OWNER){
-        const msg=el("span",{class:"note","aria-live":"polite"});
-        const cp=el("button",{type:"button",class:"btn sm",onclick:async()=>{
-          try{await navigator.clipboard.writeText(c.prompt||"");msg.textContent="Prompt copiado."}
-          catch{msg.textContent="Copia manual desde el recuadro."}
-        }},"Copiar prompt");
-        body.append(el("div",{class:"pane-h"},el("span",{class:"label"},"Prompt del retrato"),cp),msg,el("div",{class:"prompt"},c.prompt||"Sin prompt."));
-      }
     }
   };
 

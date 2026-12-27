@@ -602,7 +602,7 @@ button.ficha-sim-btn:focus-visible{outline:2px solid var(--accent);outline-offse
 .gab-exp-fuentes{margin-top:8px}.gab-exp-fuentes summary{cursor:pointer;color:var(--muted);font-size:.85rem}.gab-exp-fuentes li{font-size:.84rem}
 .tipo-fr{margin:-4px 0 0;color:var(--gilt);font-size:1.02rem}
 
-/* ---------- Libro de caras unificado (Casas, Símbolos, 5 pestañas en ficha) ---------- */
+/* ---------- Libro de caras unificado (Casas, Símbolos, pestañas en ficha) ---------- */
 #game:has(> .view[data-view="personajes"]:not([hidden])){grid-template-columns:minmax(0,1fr)}
 .view[data-view="personajes"]{min-width:0;grid-template-columns:minmax(0,1fr)}
 .per-subbar .tabs{min-width:0;max-width:100%}
@@ -1778,7 +1778,7 @@ button.gab-ple-voto{cursor:pointer}
 #ficha .label{font-size:.66rem}
 #ficha dl{grid-template-columns:6.5rem minmax(0,1fr);gap:4px 8px}
 #ficha .ficha-tabs{gap:0;justify-content:space-between}
-#ficha .ficha-tabs button{padding:.35rem .18rem}
+#ficha .ficha-tabs button{padding:.35rem .4rem}
 #ficha .trow.g4 :is(.kin,.kin-nm){font-size:.64rem}
 #ficha .trow.g4 .kin{padding:4px}
 /* Pestaña Expediente: casos de gabinete del personaje */
