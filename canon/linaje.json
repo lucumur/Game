@@ -6700,6 +6700,39 @@
       "conf": "confirmado",
       "fuera_de_corte": true,
       "nota": "Madre de Mathieu Marais"
+    },
+    "gaspar-tellez-giron": {
+      "nombre": "Gaspar Téllez-Girón, 5.º duque de Osuna",
+      "origen": "España",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1694",
+      "casa_id": "tellez-giron",
+      "nota": "Gobernador de Milán y consejero de Estado; padre del embajador"
+    },
+    "ana-antonia-benavides": {
+      "nombre": "Ana Antonia de Benavides, marquesa de Caracena",
+      "origen": "España",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "benavides",
+      "nota": "Madre del 7.º duque de Osuna"
+    },
+    "francisco-tellez-giron": {
+      "nombre": "Francisco Téllez-Girón, 6.º duque de Osuna",
+      "origen": "España",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1716",
+      "casa_id": "tellez-giron",
+      "nota": "Plenipotenciario de España en Utrecht; muere en París sin hijos varones"
+    },
+    "francisca-perez-de-guzman": {
+      "nombre": "Francisca Bibiana Pérez de Guzmán",
+      "origen": "España",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "nota": "Duquesa de Osuna; hija del duque de Medina Sidonia"
     }
   },
   "padres": {
@@ -8698,6 +8731,14 @@
     "andre-lefevre-dormesson": [
       "olivier-lefevre-dormesson",
       null
+    ],
+    "jose-maria-tellez-giron": [
+      "gaspar-tellez-giron",
+      "ana-antonia-benavides"
+    ],
+    "francisco-tellez-giron": [
+      "gaspar-tellez-giron",
+      "ana-antonia-benavides"
     ]
   },
   "consortes": [
@@ -9314,6 +9355,13 @@
       "a": "henri-francois-de-paule-dormesson",
       "b": "catherine-de-la-bourdonnaye",
       "desde": "1705",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "jose-maria-tellez-giron",
+      "b": "francisca-perez-de-guzman",
+      "desde": "1721",
       "hasta": null,
       "estado": "vigente"
     }

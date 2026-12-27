@@ -19034,11 +19034,13 @@
     "sexo": "M",
     "anio": 1644,
     "edad": "77",
-    "nacimiento": "1644 (fecha exacta por verificar)",
-    "muerte": "1728 (fecha exacta por verificar)",
+    "nacimiento": "1644, Chambéry (Saboya)",
+    "muerte": "1728",
     "casa": "Castagnère de Châteauneuf",
+    "padre": "Jacques-Louis de Castagnéry, barón de Châteauneuf",
+    "madre": "Françoise-Marie de Regard",
     "titulo_nob": "Marqués de Châteauneuf",
-    "cargo": "Preboste de los Mercaderes de París (1720–1725)",
+    "cargo": "Preboste de los Mercaderes de París (desde 1720) · Consejero de Estado",
     "puesto": "Prévôt des marchands al frente del Hôtel de Ville de París",
     "faccion": "Regencia",
     "presencia_versalles": "ocasional",
@@ -19050,8 +19052,8 @@
       "robe"
     ],
     "cuna": "toga",
-    "cuna_conf": "probable",
-    "hitos": "Antiguo embajador en Constantinopla, Lisboa y La Haya; preboste de los mercaderes de París en 1720–1725 [confirmado en cargo; año 1644 probable]",
+    "cuna_conf": "confirmado",
+    "hitos": "Saboyano: durante la guerra dejó a su duque por Luis XIV, que lo hizo primer presidente del senado de Chambéry; después, consejero del Parlamento de París. Embajador en Constantinopla, en Portugal y en La Haya, donde firma en 1717 el tratado con el zar y Prusia. Consejero de Estado en 1719. Preside la comisión de Nantes que condena a muerte a Pontcallec (1720). Preboste de los mercaderes desde 1720: por haber nacido en Saboya, el Rey tuvo que dispensarlo por carta.",
     "escritorio_id": "pierre-antoine-chateauneuf",
     "casa_id": "castagnere-chateauneuf",
     "casa_materna_id": null,
@@ -19059,6 +19061,7 @@
     "simbolos": [
       "noble-toga",
       "marques-conde",
+      "extranjero",
       "parisino"
     ],
     "apodos": [
@@ -19072,7 +19075,198 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
-    ]
+    ],
+    "innatos": {
+      "aspecto": "Anciano erguido, peluca larga, toga de terciopelo de la Ciudad",
+      "intelecto": "Muchísimo ingenio y buenas letras",
+      "salud": "Resistente para su edad",
+      "temperamento": "Agradable, hábil, frío"
+    },
+    "quiere": "Que la Ciudad quede a la altura de las cortes que conoció",
+    "oculta": "En Bretaña todavía hay casas donde no se dice su nombre",
+    "habilidades": {
+      "galanteria": 6,
+      "erudicion": 8,
+      "intriga": 8,
+      "diplomacia": 9,
+      "armas": 1,
+      "devocion": 2
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires, t. 4, cap. 17, y tabla analítica del t. 20",
+        "Wikipedia (fr), «Pierre-Antoine de Châteauneuf», como punto de partida",
+        "Barbier, Chronique de la Régence, marzo de 1722"
+      ],
+      "valores": {
+        "nacimiento": {
+          "conf": "probable",
+          "nota": "1644 en Chambéry según Wikipedia (fr); Biblissima da 1647"
+        }
+      },
+      "nota": "Deja la prebostía en 1725; por su edad solo ejerce el primer año del tercer mandato. Sin esposa ni hijos localizados. El abate de Châteauneuf, padrino de Voltaire, es su hermano. Retrato sin localizar."
+    },
+    "prompt": "Pierre-Antoine de Castagnère, marquis de Châteauneuf, Provost of the Merchants of Paris and former ambassador to Constantinople, 77-year-old Savoyard-born magistrate, March 1722, Hôtel de Ville, Paris. Lean lined old face, bright witty eyes, thin amused mouth, clean shaven, age spots, natural pale complexion. Full-bottomed white powdered Regency wig parted in the middle. Ceremonial robe of the Paris city provost, half crimson and half tan velvet, white linen bands, black sash. Upright on a chair by a tall window, city keys on a cushion, a small Ottoman carpet on the table, letters with wax seals, grey winter light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, heavy rouge, armor, beard, mustache, text, watermark, frame, blue sash, medals, military uniform, young face, turban",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 2,
+        "pericia": 2,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "rey",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": -1,
+        "rey": 2,
+        "casa": 0,
+        "riqueza": 1,
+        "gloria": 0,
+        "amor": -1,
+        "placer": 0,
+        "vida": -1,
+        "personas": [
+          {
+            "id": "p03",
+            "nombre": "El Regente",
+            "v": 1,
+            "tipo": "señor"
+          }
+        ],
+        "arte": 1
+      },
+      "explica": {
+        "yo": "Ha tratado con visires, con reyes y con el zar. Cree que se ganó cada puesto y suele tener razón.",
+        "otros": "Encanta en la conversación y se fija en lo que callan los demás. No confunde el agrado con la amistad.",
+        "orden": "Cambió de señor una vez y le fue bien. Desde entonces ejecuta lo que le mandan, también en Nantes.",
+        "temple": "Tiene setenta y siete años y ninguna prisa. Deja pasar el enojo ajeno y vuelve al asunto.",
+        "oficio": "Siempre encuentra una puerta que nadie había visto. Medio siglo de cargos le enseñó dónde buscar.",
+        "mundo": "Le gusta la buena compañía y la charla con ingenio. Habla de lo que ha visto, no de lo que sueña."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "arte",
+          "contra": "gloria"
+        },
+        "otros": {
+          "favor": "riqueza",
+          "contra": "demas"
+        },
+        "orden": {
+          "favor": "riqueza",
+          "contra": "dios"
+        },
+        "temple": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "arte",
+          "contra": "casa"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "negociacion",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "derecho",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, t. 4, cap. 17, y tabla analítica del t. 20",
+          "Wikipedia (fr), «Pierre-Antoine de Châteauneuf», como punto de partida",
+          "Barbier, Chronique de la Régence, marzo de 1722"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Digno: regla de su eje"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Pide y obtiene aumento de pensión y plaza de consejero honorario (Saint-Simon, tabla)"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Duro: regla de su eje; preside la comisión de Nantes"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Embajador y comisario del Rey"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "«Avoit quitté son maître» (Saint-Simon, t. 4, cap. 17); los ingleses lo acusan de prevaricar en La Haya (tabla)"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "confirmado",
+            "nota": "«Infiniment d’esprit» (Saint-Simon, t. 4, cap. 17)"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "En Constantinopla «avoit très bien fait les affaires du roi» (Saint-Simon, t. 4, cap. 17)"
+          },
+          "trato": {
+            "conf": "confirmado",
+            "nota": "«Beaucoup d’agrément»; «savoit se manier» (Saint-Simon, t. 4, cap. 17)"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Poder, por su carrera al servicio de quien manda"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "arte": {
+            "conf": "confirmado",
+            "nota": "Él y su hermano, «gens de lettres» (Saint-Simon, t. 4, cap. 17)"
+          },
+          "oficios": {
+            "conf": "confirmado",
+            "nota": "Tres embajadas, senado de Chambéry y Parlamento de París"
+          }
+        }
+      }
+    }
   },
   {
     "id": "p147",
@@ -19325,6 +19519,9 @@
     "nacimiento": "15/07/1655, París",
     "muerte": "12/04/1739, París",
     "casa": "Potier de Gesvres",
+    "padre": "Léon Potier, primer duque de Gesvres",
+    "madre": "Marie-Françoise-Angélique du Val de Fontenay-Mareuil",
+    "conyuge": "Marie-Madeleine-Geneviève-Louise de Seiglière (1690; muere en 1702)",
     "titulo_nob": "Duque de Tresmes (tratamiento cortesano)",
     "cargo": "Primer Gentilhombre de la Cámara del Rey · Gobernador de París",
     "puesto": "Uno de los 4 Premiers Gentilshommes de la Chambre y Gobernador de París",
@@ -19341,7 +19538,7 @@
     ],
     "cuna": "espada",
     "cuna_conf": "probable",
-    "hitos": "Acumula el cargo de Primer Gentilhombre de la Cámara con el gobierno militar de París desde 1704 [confirmado]",
+    "hitos": "Hijo del viejo duque de Gesvres, que se volvió a casar a los ochenta años para contrariarlo. Primer Gentilhombre de la Cámara y, desde 1704, gobernador de París: la Ciudad lo recibió con gran pompa. En 1711 obtuvo de Luis XIV que se diera el pésame también a los hijos del duque del Maine. Pagó de su bolsillo el festín de la paz en el Ayuntamiento. El 2 de marzo de 1722 lleva el cortejo más lujoso en la entrada de la Infanta: doce caballos de mano con terciopelo carmesí y sesenta guardias de rojo y plata.",
     "escritorio_id": "francois-potier-gesvres",
     "casa_id": "potier-gesvres",
     "casa_materna_id": null,
@@ -19371,7 +19568,194 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
-    ]
+    ],
+    "innatos": {
+      "aspecto": "Gran señor mayor, impecable, cubierto de galones",
+      "intelecto": "Escaso; se sabe la corte de memoria",
+      "salud": "Buena para su edad",
+      "temperamento": "Honrado, servicial, fastuoso"
+    },
+    "quiere": "Que el Rey lo mire y que su hijo conserve los cargos",
+    "oculta": "Paga su esplendor con las gracias que pide a la Corona",
+    "habilidades": {
+      "galanteria": 5,
+      "erudicion": 0,
+      "intriga": 3,
+      "diplomacia": 3,
+      "armas": 3,
+      "devocion": 4
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires, t. 9, cap. 8, y tabla analítica del t. 20 (hostil)",
+        "Marais, Journal et Mémoires, t. II, marzo y mayo de 1722",
+        "Barbier, Chronique de la Régence, marzo de 1722"
+      ],
+      "valores": {},
+      "nota": "Saint-Simon es hostil: lo pinta como hombre del duque del Maine. Marais y Barbier lo llaman también duque de Gesvres; el 4/05/1722 su hijo es recibido duque y par por su renuncia (Marais). La supervivencia del gobierno de París para el hijo consta en Saint-Simon (t. 19), sin fecha cotejada."
+    },
+    "prompt": "François-Bernard Potier, duc de Tresmes, Governor of Paris and First Gentleman of the King's Bedchamber, 66-year-old French duke, March 1722, Paris. Broad dignified ageing face, eager courteous expression, clean shaven, natural complexion. Full-bottomed white powdered Regency wig parted in the middle. Scarlet velvet justaucorps covered with silver braid, silver brocade waistcoat, lace cravat, plumed tricorne under the arm. On horseback at the head of his guards in new red coats with silver braid, led horses with crimson velvet covers behind, a decorated Paris street, cold March daylight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, heavy rouge, armor, beard, mustache, text, watermark, frame, blue sash, young face, bicorne, Napoleonic uniform",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": 1,
+        "benevolencia": -1,
+        "deferencia": 2,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": -2,
+        "pericia": -1,
+        "trato": 2,
+        "fantasia": -1
+      },
+      "eje": "rey",
+      "objetos": {
+        "demas": 1,
+        "propio": -1,
+        "dios": 0,
+        "rey": 2,
+        "casa": 1,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -1,
+        "vida": -1,
+        "personas": [
+          {
+            "id": "p01",
+            "nombre": "Luis XV",
+            "v": 2,
+            "tipo": "señor"
+          },
+          {
+            "id": "p18",
+            "nombre": "Duque del Maine",
+            "v": 1,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Su orgullo es servir al Rey más de cerca que nadie. Quiere que todo París vea el galón de sus guardias.",
+        "otros": "Cree lo que le dicen los príncipes. Hace un favor con gusto si se lo pide alguien de más rango.",
+        "orden": "Una orden del Rey no se discute, se anuncia. En dinero y en palabra es hombre de honor.",
+        "temple": "No se enfada con quien puede ayudarlo. Lleva dieciocho años en el mismo gobierno y no piensa soltarlo.",
+        "oficio": "No ha leído un libro y no lo echa en falta. Lo que se hizo la última vez es lo que hay que hacer.",
+        "mundo": "Vive en público y se apaga a solas. Le interesan los asientos, los trajes y los caballos."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "propio"
+        },
+        "otros": {
+          "favor": "demas",
+          "contra": "amor"
+        },
+        "orden": {
+          "favor": "gloria",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "casa",
+          "contra": "vida"
+        },
+        "oficio": {
+          "favor": "demas",
+          "contra": "riqueza"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "servicio",
+          "pericia": 1,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "trato",
+          "pericia": 1,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "fiestas",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, t. 9, cap. 8, y tabla analítica del t. 20 (hostil)",
+          "Marais, Journal et Mémoires, t. II, marzo y mayo de 1722",
+          "Barbier, Chronique de la Régence, marzo de 1722"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Digno: regla de su eje; Saint-Simon, hostil, lo ve servil"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Brevets de 400.000 y 300.000 libras y 80.000 de compensación (Saint-Simon, tabla)"
+          },
+          "confianza": {
+            "conf": "probable",
+            "nota": "Se deja llevar por el duque del Maine (Saint-Simon, t. 9, cap. 8)"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Duro: regla de su eje, sin documento"
+          },
+          "deferencia": {
+            "conf": "confirmado",
+            "nota": "«Plus valet que nul valet» (Saint-Simon, t. 9, cap. 8, hostil)"
+          },
+          "escrupulo": {
+            "conf": "confirmado",
+            "nota": "«Beaucoup d’honneur et de probité» (Saint-Simon, t. 9, cap. 8)"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "confirmado",
+            "nota": "«Sans le moindre rayon d’esprit que l’usage de la cour» (Saint-Simon, t. 9, cap. 8)"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "«L’ignorance la plus universelle» (Saint-Simon, t. 9, cap. 8, hostil)"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "Conoce «l’usage de la cour et du grand monde» (Saint-Simon, t. 9, cap. 8)"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "probable",
+            "nota": "Objeto principal propuesto: Poder. «Plus avide de faire sa cour et de plaire» que nadie (Saint-Simon, t. 9, cap. 8, hostil)"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "oficios": {
+            "conf": "probable",
+            "nota": "Cámara del Rey; festín de la paz a su costa (Saint-Simon, tabla)"
+          }
+        }
+      }
+    }
   },
   {
     "id": "p152",
@@ -22781,6 +23165,263 @@
           "fantasia": {
             "conf": "dudoso",
             "nota": "Conjetura de juego, sin fuente directa"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "p172",
+    "escritorio_id": "jose-maria-tellez-giron",
+    "orden": 172,
+    "nombre": "José María Téllez-Girón, duque de Osuna",
+    "nombre_nac": "José María Téllez-Girón y Benavides",
+    "sexo": "M",
+    "anio": 1685,
+    "edad": "37",
+    "nacimiento": "25/05/1685, Madrid",
+    "muerte": "",
+    "casa": "Téllez-Girón",
+    "casa_id": "tellez-giron",
+    "casa_materna_id": "benavides",
+    "casa_alianza_id": null,
+    "padre": "Gaspar Téllez-Girón, 5.º duque de Osuna",
+    "madre": "Ana Antonia de Benavides Carrillo y Toledo, marquesa de Caracena",
+    "conyuge": "Francisca Bibiana Pérez de Guzmán (21/09/1721)",
+    "titulo_nob": "7.º duque de Osuna, marqués de Peñafiel, conde de Ureña y Grande de España",
+    "cargo": "Embajador extraordinario de España en París (desde otoño de 1721)",
+    "puesto": "Ambassadeur extraordinaire d'Espagne",
+    "faccion": "España (Felipe V)",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "epee",
+      "ambassade"
+    ],
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "grande-espana",
+      "duque",
+      "embajador",
+      "militar",
+      "extranjero"
+    ],
+    "simbolos_fechados": [
+      {
+        "id": "orden-espiritu-santo",
+        "desde_iso": "1722-01-22",
+        "conf": "probable",
+        "nota": "Lleva el cordón azul por permiso del Regente, a la espera de ser recibido caballero (Saint-Simon, t. 18, cap. 11). Barbier se lo ve en marzo de 1722."
+      }
+    ],
+    "hitos": "Conde de Pinto mientras vivió su hermano mayor; duque de Osuna desde 1716, tras un pleito con su sobrina. Combate en Almansa y cae herido en Lérida (1707); teniente general (1719) y capitán de la primera compañía de Guardias de Corps. En otoño de 1721 viene a París a pedir la mano de Mademoiselle de Montpensier para el príncipe de Asturias y firma el contrato. En marzo de 1722 celebra la llegada de la Infanta con carrozas, baile y fuegos sobre el Sena.",
+    "apodos": [
+      "le duc d’Ossone"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "antes de 1716",
+        "texto": "el conde de Pinto",
+        "nota": "Mientras vivió su hermano, el sexto duque (Saint-Simon, t. 18, cap. 11).",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "desde 1716",
+        "texto": "le duc d’Ossone",
+        "nota": "Forma francesa de Osuna, la que usa Saint-Simon.",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Militar español vestido a la francesa, con el cordón azul",
+      "intelecto": "Corriente; mejor informado de lo que parece",
+      "salud": "Buena, con una vieja herida de guerra",
+      "temperamento": "Cortés, magnífico, reservado"
+    },
+    "quiere": "Que París recuerde su embajada más que la de Saint-Simon en Madrid",
+    "oculta": "Conoce los nombres de los franceses que intrigan contra las bodas",
+    "habilidades": {
+      "galanteria": 7,
+      "erudicion": 3,
+      "intriga": 4,
+      "diplomacia": 5,
+      "armas": 6,
+      "devocion": 5
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires, t. 18, cap. 11 y 12",
+        "Barbier, Chronique de la Régence, marzo de 1722",
+        "Marais, Journal et Mémoires, t. II, marzo de 1722",
+        "Wikipedia (en), «José María Téllez-Girón, 7th Duke of Osuna», como punto de partida"
+      ],
+      "valores": {
+        "hermano": {
+          "conf": "confirmado",
+          "nota": "Saint-Simon lo llama hermano del duque que estuvo en Utrecht y murió sin hijos"
+        }
+      },
+      "nota": "Muere el 18/05/1733. Entre fines de 1722 y enero de 1723 acompaña a Mademoiselle de Beaujolais. Sus hijos nacen desde 1724. Fechas de nacimiento, boda y grados: solo Wikipedia; la ficha de la Real Academia de la Historia no se pudo abrir. Escudo sin verificar. Retrato sin localizar."
+    },
+    "prompt": "José María Téllez-Girón, 7th Duke of Osuna, Spanish ambassador extraordinary to France, 36-year-old Spanish grandee and lieutenant general, March 1722, Paris. Olive complexion, dark eyes, dark brows, clean shaven, polite reserved half-smile. Full-bottomed powdered Regency wig parted in the middle, falling below the shoulders. Crimson velvet justaucorps heavily embroidered in gold, gold brocade waistcoat, fine Flanders lace cravat and cuffs, wide sky-blue moiré sash of the Order of the Holy Spirit running from right shoulder to left hip, smallsword at his side. Behind him a gilded state carriage and pages in rich livery at dusk by the Seine, torchlight, distant fireworks. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, heavy rouge, armor, beard, mustache, text, watermark, frame, red sash, Golden Fleece, ruff, Habsburg black costume, tricolor",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": -1,
+        "pericia": 1,
+        "trato": 2,
+        "fantasia": -1
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": 1,
+        "casa": 2,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": -1,
+        "placer": 0,
+        "vida": -1,
+        "personas": [
+          {
+            "id": "p40",
+            "nombre": "Felipe V",
+            "v": 2,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Es un Girón y un Grande de España: su casa habla por él. Gasta para que se note.",
+        "otros": "Saluda, abraza y promete. Cuando le piden un nombre, sonríe y no lo da.",
+        "orden": "Sirve a su rey como sirvió en la guerra. No hace nada que Madrid no pueda leer.",
+        "temple": "No se le ve perder la compostura. Mantiene la fiesta en marcha hasta el último cohete.",
+        "oficio": "Sabe mandar soldados y recibir gente. No es un teórico de los tratados: representa.",
+        "mundo": "Donde está él hay carrozas, pajes y música. Le gusta lo que se puede ver y tocar."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "rey",
+          "contra": "riqueza"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "amor"
+        },
+        "orden": {
+          "favor": "gloria",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "rey",
+          "contra": "vida"
+        },
+        "oficio": {
+          "favor": "gloria",
+          "contra": "demas"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "trato",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "mando",
+          "pericia": 1,
+          "conf": "probable"
+        },
+        {
+          "especie": "fiestas",
+          "pericia": 1,
+          "conf": "confirmado"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires, t. 18, cap. 11 y 12",
+          "Barbier, Chronique de la Régence, marzo de 1722",
+          "Marais, Journal et Mémoires, t. II, marzo de 1722",
+          "Wikipedia (en), «José María Téllez-Girón, 7th Duke of Osuna», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "probable",
+            "nota": "Digno: regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "confirmado",
+            "nota": "Con Saint-Simon es «d’abord énigmatique et fort réservé» y no quiere nombrar a nadie (t. 18, cap. 12)"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Duro: regla de su eje, sin documento"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Embajador y militar de Felipe V"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "confirmado",
+            "nota": "«Très magnifique et très poli, mais il n’étoit que cela» (Saint-Simon, t. 18, cap. 11)"
+          },
+          "trato": {
+            "conf": "confirmado",
+            "nota": "«Très magnifique et très poli» (Saint-Simon, t. 18, cap. 11)"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje, por el pleito de su herencia y el lustre con que representa su casa"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          },
+          "oficios": {
+            "conf": "probable",
+            "nota": "Teniente general; sus carrozas y sus fuegos de marzo de 1722 (Barbier, Marais)"
           }
         }
       }
