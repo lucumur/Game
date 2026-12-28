@@ -52,7 +52,7 @@ PATRONES_PLEBEYOS = {
 }
 CONFIANZAS_CASA = {"confirmado", "probable", "por_verificar"}
 TIPOS_NOMBRAMIENTO = {"orden", "titulo_secundario", "cargo", "grado", "privilegio"}
-TIPOS_PATRIMONIO = {"tierra", "residencia", "renta", "bien"}
+TIPOS_PATRIMONIO = {"tierra", "residencia", "beneficio", "renta", "bien"}
 ESTADOS_CORTE = {"vigente", "anterior", "futura"}
 CONFIANZAS_CORTE = {"confirmado", "probable", "dudoso"}
 CORRECCIONES_NOTAS = {

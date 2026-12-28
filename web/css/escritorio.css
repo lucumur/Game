@@ -1809,3 +1809,14 @@ button.gab-ple-voto{cursor:pointer}
 .gab-esp-puntos i.on{background:#d9b36a}
 .gab-esp-trato li{display:grid;gap:1px;line-height:1.35}
 .gab-esp-trato strong{font-size:.78rem;color:var(--gilt);font-weight:500}
+
+/* Posesiones en el Resumen de la ficha */
+.poses-grupo{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:8px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+.poses-lista{list-style:none;margin:0;padding:0}
+.poses-lista li{padding:5px 0;border-bottom:1px dotted var(--line)}
+.poses-lista li:last-child{border-bottom:0}
+.poses-cab{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.poses-nom{font-weight:600;min-width:0}
+.poses-tit{font:inherit;color:var(--gilt);background:none;border:0;padding:0;text-align:left;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.poses-renta{flex:none;color:var(--muted);font-variant-numeric:tabular-nums}
+.poses-fuentes{margin:4px 0 8px}

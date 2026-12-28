@@ -1078,7 +1078,206 @@
       "ramas": {
         "vicio": "adulterio"
       }
-    }
+    },
+    "patrimonio": [
+      {
+        "tipo": "tierra",
+        "nombre": "Ducado de Orleans (Orléans)",
+        "fecha": "1661",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "titulo_id": "ducado-orleans",
+        "nota": "Cabeza del apanaje que Luis XIV dio a Monsieur; el Regente lo hereda en 1701.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Ducado de Valois",
+        "fecha": "1661",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "nota": "Tierras de Crépy y Villers-Cotterêts, al nordeste de París.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Ducado de Chartres",
+        "fecha": "1661",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "titulo_id": "ducado-chartres",
+        "nota": "El título lo lleva su hijo Luis; la tierra es del mismo apanaje.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Señorío de Montargis",
+        "fecha": "1661",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "nota": "Señorío y bosque, junto al canal de Orleans.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Ducado de Nemours",
+        "fecha": "1672",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "nota": "Añadido al apanaje de Monsieur.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692; Mathieu Marais, Journal et mémoires, t. III (dic. 1723)"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Condados de Dourdan y Romorantin",
+        "fecha": "1672",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "nota": "Añadidos junto con Nemours.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Marquesados de Coucy y Folembray",
+        "fecha": "1672",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "nota": "En la Picardía, con sus bosques.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Ducado de Montpensier",
+        "fecha": "1693",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "En Auvernia. Herencia de la Grande Mademoiselle a Monsieur.",
+        "conf": "confirmado",
+        "fuente": "Archives nationales, serie R4 (apanage d'Orléans), estado de fondos; J. Spangler, dukesandprinces.org (Dukes of Orléans, II)"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Principado de Joinville",
+        "fecha": "1693",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "En la Champaña, antiguo solar de los Guisa. Misma herencia.",
+        "conf": "confirmado",
+        "fuente": "Archives nationales, serie R4 (apanage d'Orléans), estado de fondos; J. Spangler, dukesandprinces.org (Dukes of Orléans, II)"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Baronía de Beaujolais",
+        "fecha": "1693",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Al norte de Lyon. Misma herencia; da nombre a una de sus hijas.",
+        "conf": "probable",
+        "fuente": "Archives nationales, serie R4 (apanage d'Orléans), estado de fondos; «Goods of the House of Orléans» (Wikipedia)"
+      },
+      {
+        "tipo": "tierra",
+        "nombre": "Auge, Domfront y Mortain",
+        "fecha": "1693",
+        "estado": "vigente",
+        "nota": "Vizcondados y condado en Normandía.",
+        "conf": "probable",
+        "fuente": "Archives nationales, serie R4 (apanage d'Orléans), estado de fondos; «Goods of the House of Orléans» (Wikipedia)",
+        "nota_interna": "Heraldica.org da Auge y Mortain como adquiridos por canje con el rey hacia 1693 y unidos al apanaje; Wikipedia los da por herencia de Mademoiselle. Régimen sin resolver."
+      },
+      {
+        "tipo": "residencia",
+        "nombre": "Palais-Royal (París)",
+        "fecha": "1692",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "nota": "Su casa y su despacho de París, con la Ópera al lado.",
+        "conf": "confirmado",
+        "fuente": "Apanages in the French Monarchy (heraldica.org): edicto de marzo de 1661, declaración del 24-04-1672 y cartas patentes de febrero de 1692"
+      },
+      {
+        "tipo": "residencia",
+        "nombre": "Castillo de Saint-Cloud",
+        "fecha": "1658",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Comprado para Monsieur; en 1722 vive allí Madame, su madre.",
+        "conf": "confirmado",
+        "fuente": "«Goods of the House of Orléans» (Wikipedia); J. Spangler, dukesandprinces.org; Mathieu Marais, Journal et mémoires, t. II (jun. 1721)"
+      },
+      {
+        "tipo": "residencia",
+        "nombre": "Castillo de Villers-Cotterêts",
+        "fecha": "1661",
+        "estado": "vigente",
+        "regimen": "apanaje",
+        "nota": "Casa de caza del ducado de Valois.",
+        "conf": "confirmado",
+        "fuente": "Ministère de la Culture, château de Villers-Cotterêts"
+      },
+      {
+        "tipo": "residencia",
+        "nombre": "Castillo de Bagnolet",
+        "fecha": "1719",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Comprado al recaudador general François Le Juge; lo disfruta la duquesa.",
+        "conf": "confirmado",
+        "fuente": "Paris-promeneurs, «Le pavillon de l'Ermitage»; «Château de Bagnolet» (Wikipedia), 12-03-1719"
+      },
+      {
+        "tipo": "residencia",
+        "nombre": "Aposento del Gran Delfín (Versalles)",
+        "fecha": "1722",
+        "estado": "vigente",
+        "regimen": "alojamiento del rey",
+        "desde_iso": "1722-06-15",
+        "nota": "Planta baja del cuerpo central, sobre el jardín.",
+        "conf": "probable",
+        "fuente": "",
+        "nota_interna": "Tomado del plano del palacio (12-mapas.js); sin fuente propia cotejada."
+      },
+      {
+        "tipo": "renta",
+        "nombre": "Canal de Orleans",
+        "fecha": "1692",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Peajes de la leña que va del bosque de Orleans a París.",
+        "conf": "confirmado",
+        "fuente": "Structurae, Canal d'Orléans",
+        "nota_interna": "Mahieu 1676; cartas patentes a Monsieur 1679; abierto en 1692. Incautado por acreedores del duque en 1793."
+      },
+      {
+        "tipo": "renta",
+        "nombre": "Canal del Loing",
+        "fecha": "1719",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Concedido y aún en obras: ha de unir Montargis con el Sena.",
+        "conf": "confirmado",
+        "fuente": "«Canal du Loing» (Wikipedia, fr y en); Structurae",
+        "nota_interna": "Las fuentes dan 1719 o 1720 para la concesión y 1723 o 1724 para el final de las obras."
+      },
+      {
+        "tipo": "bien",
+        "nombre": "Pinacoteca del Palais-Royal",
+        "fecha": "1721",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Incluye los cuadros de la reina Cristina de Suecia, 123, entregados en 1721.",
+        "conf": "confirmado",
+        "fuente": "«Orleans Collection» (Wikipedia), con N. Penny, National Gallery (2008)",
+        "nota_interna": "El catálogo impreso de 1727 da 495 cuadros; es posterior a su muerte."
+      }
+    ]
   },
   {
     "aficiones": [
@@ -2156,7 +2355,183 @@
         "laboriosidad",
         "reactividad"
       ]
-    }
+    },
+    "patrimonio": [
+      {
+        "tipo": "beneficio",
+        "nombre": "Arzobispado de Cambrai",
+        "fecha": "1720",
+        "estado": "vigente",
+        "renta": 120000,
+        "nota": "Con el rango de duque de Cambrai y príncipe del Imperio. No reside.",
+        "conf": "confirmado",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1; Mathieu Marais, Journal et mémoires, t. III (ago. y oct. 1723)"
+      },
+      {
+        "tipo": "beneficio",
+        "nombre": "Abadía de Bergues-Saint-Winoc",
+        "fecha": "junio de 1722",
+        "estado": "vigente",
+        "renta": 60000,
+        "desde_iso": "1722-06-04",
+        "nota": "En Flandes. Abadía regular, recién obtenida; otros la tasan en 30.000.",
+        "conf": "confirmado",
+        "fuente": "Mathieu Marais, Journal et mémoires, t. II (jun. 1722: 30.000 libras); Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1 (60.000)",
+        "nota_interna": "Marais lo anota entre el 4 y el 13 de junio de 1722."
+      },
+      {
+        "tipo": "beneficio",
+        "nombre": "Abadía de Saint-Bertin",
+        "fecha": "junio de 1723",
+        "estado": "vigente",
+        "renta": 80000,
+        "desde_iso": "1723-06-15",
+        "nota": "En Saint-Omer. Marais la tasa en 100.000.",
+        "conf": "confirmado",
+        "fuente": "Mathieu Marais, Journal et mémoires, t. II (jun. 1723); Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1; Dom H. Leclercq, Histoire de la Régence, t. III, cap. 61",
+        "nota_interna": "Consentimiento del papa: cartas de Tencin del 6 y 20 de julio de 1723 (Leclercq)."
+      },
+      {
+        "tipo": "beneficio",
+        "nombre": "Abadía de Cercamp",
+        "fecha": "1721",
+        "estado": "vigente",
+        "renta": 20000,
+        "nota": "En el Artois.",
+        "conf": "confirmado",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1; Mathieu Marais, Journal et mémoires, t. III (oct. 1723); lista de abades de Cercamp (Wikipedia)"
+      },
+      {
+        "tipo": "beneficio",
+        "nombre": "Abadía de Bourgueil",
+        "fecha": "1719",
+        "estado": "vigente",
+        "renta": 12000,
+        "nota": "En la Turena; vacante por muerte del abate de Louvois.",
+        "conf": "confirmado",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1; lista de abades de Bourgueil (Wikipedia), 01-03-1719"
+      },
+      {
+        "tipo": "beneficio",
+        "nombre": "Abadía de Airvault",
+        "fecha": "—",
+        "estado": "vigente",
+        "renta": 12000,
+        "nota": "En el Poitou. Premio de sus primeras misiones en Hannover e Inglaterra.",
+        "conf": "confirmado",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1",
+        "nota_interna": "Fecha de provisión sin hallar."
+      },
+      {
+        "tipo": "beneficio",
+        "nombre": "Abadía de Saint-Just",
+        "fecha": "—",
+        "estado": "vigente",
+        "renta": 10000,
+        "nota": "En la Picardía. Premio por la boda del duque de Chartres (1692).",
+        "conf": "confirmado",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1",
+        "nota_interna": "Fecha de provisión sin hallar."
+      },
+      {
+        "tipo": "beneficio",
+        "nombre": "Abadía de Nogent-sous-Coucy",
+        "fecha": "—",
+        "estado": "vigente",
+        "renta": 10000,
+        "nota": "Le vino de su plaza de preceptor del duque de Orleans.",
+        "conf": "confirmado",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1",
+        "nota_interna": "Fecha de provisión sin hallar."
+      },
+      {
+        "tipo": "renta",
+        "nombre": "Superintendencia de Correos (Postes)",
+        "fecha": "15/10/1721",
+        "estado": "vigente",
+        "renta": 100000,
+        "nota": "Cargo, con el secreto de las cartas.",
+        "conf": "confirmado",
+        "fuente": "Mathieu Marais, Journal et mémoires, t. III (Gazette, ago. 1723); Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1"
+      },
+      {
+        "tipo": "renta",
+        "nombre": "Sueldo de primer ministro",
+        "fecha": "22/08/1722",
+        "estado": "vigente",
+        "renta": 150000,
+        "desde_iso": "1722-08-22",
+        "nota": "",
+        "conf": "confirmado",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1; Mathieu Marais, Journal et mémoires, t. III"
+      },
+      {
+        "tipo": "renta",
+        "nombre": "Pensión secreta de Inglaterra",
+        "fecha": "—",
+        "estado": "vigente",
+        "nota": "40.000 libras esterlinas al año, 960.000 francesas, según sus enemigos.",
+        "conf": "dudoso",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1",
+        "nota_interna": "Saint-Simon es hostil a Dubois y la da por «avérée» tras su muerte. No se suma al total."
+      },
+      {
+        "tipo": "residencia",
+        "nombre": "Alojamiento de Louvois (Versalles)",
+        "fecha": "junio de 1722",
+        "estado": "vigente",
+        "regimen": "alojamiento del rey",
+        "desde_iso": "1722-06-04",
+        "nota": "El del antiguo ministro, en la Superintendencia.",
+        "conf": "confirmado",
+        "fuente": "Mathieu Marais, Journal et mémoires, t. II (jun. 1722); Leclercq, Histoire de la Régence, t. III, cap. 55",
+        "nota_interna": "Marais solo dice «celui de M. de Louvois»; la identificación con la Surintendance es la del plano del juego."
+      },
+      {
+        "tipo": "residencia",
+        "nombre": "Casa en París para su familia",
+        "fecha": "primavera de 1723",
+        "estado": "vigente",
+        "regimen": "propio",
+        "desde_iso": "1723-03-01",
+        "nota": "Aloja allí a su hermano Joseph.",
+        "conf": "probable",
+        "fuente": "Dom H. Leclercq, Histoire de la Régence, t. III, cap. 61",
+        "nota_interna": "Leclercq no da calle ni fecha exacta; el pasaje trata de la primavera de 1723."
+      },
+      {
+        "tipo": "bien",
+        "nombre": "Vajilla de plata y vermeil, joyas y tiros de caballos",
+        "fecha": "—",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Su mesa es de las más ricas de la corte, aunque él come poco.",
+        "conf": "probable",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1"
+      },
+      {
+        "tipo": "bien",
+        "nombre": "Dinero contante del sistema de Law",
+        "fecha": "1719–1720",
+        "estado": "vigente",
+        "regimen": "propio",
+        "nota": "Una parte se le fue en Roma, para el capelo.",
+        "conf": "dudoso",
+        "fuente": "Saint-Simon, Mémoires (ed. Chéruel), t. 20, cap. 1",
+        "nota_interna": "Solo Saint-Simon, hostil."
+      },
+      {
+        "tipo": "bien",
+        "nombre": "Biblioteca del abate Bignon",
+        "fecha": "1723",
+        "estado": "vigente",
+        "regimen": "propio",
+        "desde_iso": "1723-01-01",
+        "nota": "Unos 35.000 volúmenes, comprados a Law por 50.000 libras.",
+        "conf": "confirmado",
+        "fuente": "Ombres de mes livres, «Abbé Bignon»; Bibliotheca Duboisiana (La Haya, 1725); Dom H. Leclercq, Histoire de la Régence, t. III, cap. 61"
+      }
+    ]
   },
   {
     "aficiones": [
