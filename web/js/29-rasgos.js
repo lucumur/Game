@@ -2,11 +2,14 @@
    Tablas del sistema cortesano: rejilla × objeto × nivel. Se leen de RASGOS (datos/rasgos.json),
    lo mismo que consulta la ficha de Perfil, así que un cambio allí se ve en los dos sitios. */
 const RAS_NIVELES=["2","1","0","-1","-2"];
-const ras={modo:"tabla",g:"yo",o:"demas",i:"2",f:false,q:"",sel:null,rama:{},va:"humanitario"};
+const ras={modo:"tabla",et:"adulto",g:"yo",o:"demas",i:"2",f:false,q:"",sel:null,rama:{},va:"humanitario"};
 let rasReglas=null;
 const rasObj=()=>(CARACTER.objetos||[]).filter(o=>RASGOS.casillas.yo[o.id]);
-const rasRej=id=>CARACTER.rejillas.find(r=>r.id===id);
-const rasEje=id=>CARACTER.ejes.find(e=>e.id===id);
+/* Etapas de la niñez (infancia, escuela): rejillas, ejes y objetos propios, en caracter.json › etapas */
+const rasEt=()=>ras.et==="adulto"?null:(CARACTER.etapas||[]).find(e=>e.id===ras.et);
+const rasRejs=()=>rasEt()?.rejillas||CARACTER.rejillas;
+const rasRej=id=>rasRejs().find(r=>r.id===id);
+const rasEje=id=>rasEt()?.ejes.find(e=>e.id===id)||CARACTER.ejes.find(e=>e.id===id);
 const rasNom=(z,o=ras.o)=>carRama(ras.f&&z[3]||z[0],o,ras.rama[o]);
 /* Vicio: resistir la tentación se paga con estrés (ver Reglas › Vicio) */
 const rasResiste=(o,i)=>o==="vicio"?{"0":"0,05","-1":"0,10","-2":"0,25"}[i]:null;
@@ -70,7 +73,7 @@ function rasSola(){
   for(let f=filas-1;f>=0;f--){
     t.append(el("div",{class:"ras-fila"},grado(ey,f)));
     for(let c=0;c<4;c++){
-      const k=f*4+c, quien=(LIBRO||[]).filter(p=>p.caracter?.sistema===2&&carCasilla(p.caracter.ejes?.[r.x])===c&&carCasilla(p.caracter.ejes?.[r.y])===f&&(!va||va.ejes.includes(p.caracter.eje))), base=(F&&r.casillas_f||r.casillas)[filas-1-f][c], z=va?.casillas[filas-1-f][c];
+      const k=f*4+c, quien=rasEt()?[]:(LIBRO||[]).filter(p=>p.caracter?.sistema===2&&carCasilla(p.caracter.ejes?.[r.x])===c&&carCasilla(p.caracter.ejes?.[r.y])===f&&(!va||va.ejes.includes(p.caracter.eje))), base=(F&&r.casillas_f||r.casillas)[filas-1-f][c], z=va?.casillas[filas-1-f][c];
       t.append(el("div",{class:"ras-cel"+(ras.sel===k?" sel":""),"data-k":k},
         el("strong",{},z?(F&&z.f||z.n):base),
         z?el("p",{class:"ras-desc"},z.d):null,
@@ -78,8 +81,18 @@ function rasSola(){
         quien.length?el("div",{class:"ras-quien"},...quien.map(p=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaL(p,true)},p.nombre))):null));
     }
   }
-  return [el("div",{class:"ras-nivel"},el("h3",{},r.nombre),el("p",{class:"note"},"Qué lo descansa y cuánto imagina. No gasta puntos ni se cruza con los objetos."),
+  return [el("div",{class:"ras-nivel"},el("h3",{},r.nombre),el("p",{class:"note"},r.desc||"Qué lo descansa y cuánto imagina. No gasta puntos ni se cruza con los objetos."),
     va?el("p",{},va.emoji+" ",el("b",{},va.nombre),": "+va.desc+". Eje en "+va.ejes.map(id=>carObjNombre(CARACTER.objetos.find(o=>o.id===id),true)).join(", ")+"."):null),el("div",{class:"ras-scroll"},t)];
+}
+function rasEtapa(){
+  const e=rasEt(), sig=CARACTER.etapas.indexOf(e)+1<CARACTER.etapas.length?CARACTER.etapas[CARACTER.etapas.indexOf(e)+1]:null, A=CARACTER.etapa_adulta||{};
+  const obj=el("div",{class:"scroll"},el("table",{},el("thead",{},el("tr",{},el("th",{},"Objeto"),el("th",{},"Qué es"),el("th",{},sig?"Pasa a la "+sig.nombre.toLowerCase():"A los "+(A.edad||15)+" años"))),
+    el("tbody",{},...e.objetos.map(o=>el("tr",{},el("td",{},o.emoji+" ",el("b",{},o.nombre)),el("td",{},o.desc),el("td",{},o.pasa))))));
+  const paso=sig?null:el("div",{class:"ras-nivel"},el("h3",{},"A los "+(A.edad||15)+" años: la edad adulta"),
+    el("ul",{class:"note"},...[A.cultivo,A.ejes_con_regla,A.semillas,A.tope_18_nota].filter(Boolean).map(t=>el("li",{},t))));
+  return [el("div",{class:"ras-nivel"},el("h3",{},e.nombre+" · "+e.edades),el("p",{class:"note"},e.desc),
+      el("p",{class:"note"},"Reparte "+String(e.puntos.total).replace(".",",")+" puntos entre sus "+e.objetos.length+" objetos"+(e.puntos.extra?", más los que traiga de la etapa anterior: "+e.puntos.extra:"")+". "+e.puntos.nota)),
+    ...rasSola(), el("div",{class:"ras-nivel"},el("h3",{},"Objetos"),obj), paso];
 }
 function rasBusca(){
   const q=normTxt(ras.q).trim(), out=[]; let n=0;
@@ -114,7 +127,7 @@ function rasCuerpo(){
       .catch(()=>c.replaceChildren(el("p",{class:"note"},"No se pudieron cargar las reglas. Vuelve a abrir la pestaña para reintentar.")));
     return;
   }
-  c.replaceChildren(...(ras.q.trim().length>1?rasBusca():rasRej(ras.g)?.sin_objetos?rasSola():rasTabla()).filter(Boolean));
+  c.replaceChildren(...(rasEt()?rasEtapa():ras.q.trim().length>1?rasBusca():rasRej(ras.g)?.sin_objetos?rasSola():rasTabla()).filter(Boolean));
 }
 function renderRasgos(){
   const v=$("#vista-rasgos"); if(!v)return;
@@ -126,9 +139,10 @@ function renderRasgos(){
     const q=el("input",{type:"search",autocomplete:"off",placeholder:"Buscar un rasgo o un efecto","aria-label":"Buscar rasgos",value:ras.q,oninput:e=>{ras.q=e.target.value;rasCuerpo()}});
     const fem=el("input",{type:"checkbox",onchange:e=>rasPon({f:e.target.checked})}); fem.checked=ras.f;
     nodos.push(
-      el("div",{class:"titulos-tools"},q,el("label",{class:"ras-fem"},fem," En femenino")),
-      el("div",{class:"ras-grupo",role:"group","aria-label":"Rejilla"},...CARACTER.rejillas.map(r=>rasBoton(r.nombre,ras.g===r.id,()=>rasPon({g:r.id,q:""})))),
-      ...(rasRej(ras.g)?.sin_objetos?[el("div",{class:"ras-grupo",role:"group","aria-label":"Variante"},...(rasRej(ras.g).variantes||[]).map(v=>rasBoton(v.emoji+" "+v.nombre,ras.va===v.id,()=>rasPon({va:v.id,q:""}))))]:[
+      el("div",{class:"ras-grupo",role:"group","aria-label":"Etapa"},rasBoton("Adulto",!rasEt(),()=>rasPon({et:"adulto",g:"yo",q:""})),...(CARACTER.etapas||[]).map(e=>rasBoton(e.nombre+" ("+e.edades.replace(" años","")+")",ras.et===e.id,()=>rasPon({et:e.id,g:e.rejillas[0].id,q:""})))),
+      el("div",{class:"titulos-tools"},rasEt()?null:q,el("label",{class:"ras-fem"},fem," En femenino")),
+      el("div",{class:"ras-grupo",role:"group","aria-label":"Rejilla"},...rasRejs().map(r=>rasBoton(r.nombre,ras.g===r.id,()=>rasPon({g:r.id,q:""})))),
+      ...(rasEt()?[]:rasRej(ras.g)?.sin_objetos?[el("div",{class:"ras-grupo",role:"group","aria-label":"Variante"},...(rasRej(ras.g).variantes||[]).map(v=>rasBoton(v.emoji+" "+v.nombre,ras.va===v.id,()=>rasPon({va:v.id,q:""}))))]:[
       el("div",{class:"ras-grupo",role:"group","aria-label":"Objeto"},...rasObj().map(o=>rasBoton((o.emojis?.["2"]||"")+" "+carObjNombre(o,true),ras.o===o.id,()=>rasPon({o:o.id,q:""})))),
       el("div",{class:"ras-grupo",role:"group","aria-label":"Nivel"},...RAS_NIVELES.map(i=>rasBoton(CAR_SIG[i]+" "+(CARACTER.interes_v2?.[i]||""),ras.i===i,()=>rasPon({i,q:""})))),
       ...rasRamas(),

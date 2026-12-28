@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto. Un valor de cond en lista ([\"1\",\"-1\"]) se cumple con cualquiera de ellos. `fuerte_si` fija cuándo el rasgo se muestra como intenso. `familia` agrupa las variantes de un rasgo (familias{id:{nombre}}). 2026-12-26 (usuario): la rejilla 5 pasa a inventiva × pericia; la astucia queda como dato oculto. Nombres de casilla del artefacto «Sistema cortesano: lecturas», con casillas_f para mujeres. caracter.sistema 2 = pasiones con 5 niveles (0 = ±, a la vez a favor y en contra), caracter.eje = objeto principal, caracter.explica = texto por rejilla, caracter.Rasgos (usuario, 2026-12-26): no se escriben en el personaje. El Perfil y la pestaña Rasgos los consultan en datos/rasgos.json (se edita con herramientas/rasgos.cjs). En cada rejilla salen tres: axial (su eje), a favor y contrapeso; el personaje solo guarda compensa.{rejilla}.{favor|contra} = objeto.",
+  "nota_interna": "Sistema cortesano (acordado con el usuario el 2026-12-19). 8 ejes de carácter en 4 rejillas + rejilla 5 «El oficio» (astucia × pericia, capacidad general; los objetos no la desplazan; 2026-12-19) 4×4, valores −2, −1, +1, +2 (sin centro; null = sin dato). Objetos −2..+2 o null: desplazan la lectura cuando el objeto está en juego. Los rasgos son derivados: cond {eje: 1 = positivo, −1 = negativo, 2 = +2, −2 = −2; 'obj:x' = objeto}; excluye = condiciones que lo anulan. Grado «muy» cuando todos los ejes de la condición están en ±2. Las personas (señor|amigo|amante) generan etiquetas con nombre. Personaje: bloque caracter {ejes, objetos{..., personas:[{id?,nombre,v,tipo,doc?}]}, doc:[derivados documentados], perfil_fuentes}. Sustituye a la lista de rasgos v1/v2 en el Perfil; los campos viejos no se borran. Cada eje tiene grados [−2, −1, +1, +2] con nombre (2026-12-19); se ven en el tooltip de la rejilla. Oficios (2026-12-19, usuario): la especie se ASIGNA (p. ej. 10 militares) y la capacidad y la personalidad le dan estilo: caracter.oficios [{especie, pericia −2..+3, conf}] (el primero es el principal y da la pericia de la rejilla 5) y caracter.vicios [{especie, v (interés), pericia?}]. Estilo = primer estilos[].cond que se cumpla ('per' = pericia mínima; 'v' = interés mínimo del vicio). Perfil: máx. 3 oficios visibles. Rasgo = zona de rejilla + objeto (usuario, 2026-12-21): codicioso = El yo ambicioso+soberbio con Riqueza +2; avaro = Los otros receloso+duro con Riqueza +; usurero = ambos. Un valor de cond entre comillas (\"-1\") exige ese valor exacto. Un valor de cond en lista ([\"1\",\"-1\"]) se cumple con cualquiera de ellos. `fuerte_si` fija cuándo el rasgo se muestra como intenso. `familia` agrupa las variantes de un rasgo (familias{id:{nombre}}). 2026-12-26 (usuario): la rejilla 5 pasa a inventiva × pericia; la astucia queda como dato oculto. Nombres de casilla del artefacto «Sistema cortesano: lecturas», con casillas_f para mujeres. caracter.sistema 2 = pasiones con 5 niveles (0 = ±, a la vez a favor y en contra), caracter.eje = objeto principal, caracter.explica = texto por rejilla, caracter.Rasgos (usuario, 2026-12-26): no se escriben en el personaje. El Perfil y la pestaña Rasgos los consultan en datos/rasgos.json (se edita con herramientas/rasgos.cjs). En cada rejilla salen tres: axial (su eje), a favor y contrapeso; el personaje solo guarda compensa.{rejilla}.{favor|contra} = objeto. `etapas` (infancia, escuela): rejillas, ejes y objetos de la niñez, con puntos y herencia hacia la etapa siguiente; propuesta de Claude SIN confirmar (2026-12-28). `etapas` (infancia, escuela): rejillas, ejes y objetos de la niñez, con puntos y herencia hacia la etapa siguiente; propuesta de Claude SIN confirmar (2026-12-28). `etapas` (infancia, escuela): rejillas, ejes y objetos de la niñez, con puntos y herencia hacia la etapa siguiente; propuesta de Claude SIN confirmar (2026-12-28). `etapas` (infancia, escuela): rejillas, ejes y objetos de la niñez, con puntos y herencia hacia la etapa siguiente; propuesta de Claude SIN confirmar (2026-12-28).",
   "escala": [
     -2,
     -1,
@@ -2594,5 +2594,736 @@
     "0": "ambivalencia",
     "-1": "desapego",
     "-2": "repulsión"
+  },
+  "etapas": [
+    {
+      "id": "infancia",
+      "nombre": "Infancia",
+      "edades": "0 a 6 años",
+      "desc": "Entre la nodriza y el aya, hasta que a los 7 años pasa a manos de hombres. Temperamento más que moral.",
+      "ejes": [
+        {
+          "id": "actividad",
+          "nombre": "Actividad",
+          "grados": [
+            "Tranquilo",
+            "Serio",
+            "Vivaz",
+            "Inquieto"
+          ],
+          "grados_f": [
+            "Tranquila",
+            "Seria",
+            "Vivaz",
+            "Inquieta"
+          ],
+          "emojis": [
+            "🧸",
+            "🤫",
+            "🏃",
+            "🌪️"
+          ],
+          "efectos": [
+            "semilla de impasible",
+            "semilla de sosegado",
+            "semilla de vivo",
+            "semilla de arrebatado"
+          ]
+        },
+        {
+          "id": "humor",
+          "nombre": "Humor",
+          "grados": [
+            "Llorón",
+            "Miedoso",
+            "Contento",
+            "Risueño"
+          ],
+          "grados_f": [
+            "Llorona",
+            "Miedosa",
+            "Contenta",
+            "Risueña"
+          ],
+          "emojis": [
+            "😭",
+            "😨",
+            "🙂",
+            "😄"
+          ],
+          "efectos": [
+            "semilla de veleta",
+            "semilla de voluble",
+            "semilla de constante",
+            "semilla de tenaz"
+          ]
+        },
+        {
+          "id": "docilidad",
+          "nombre": "Docilidad",
+          "grados": [
+            "Rebelde",
+            "Atrevido",
+            "Obediente",
+            "Diligente"
+          ],
+          "grados_f": [
+            "Rebelde",
+            "Atrevida",
+            "Obediente",
+            "Diligente"
+          ],
+          "emojis": [
+            "🙅",
+            "🐾",
+            "🙋",
+            "🧹"
+          ],
+          "efectos": [
+            "pasa a la escuela como Rebelde",
+            "pasa como Respondón",
+            "pasa como Obediente",
+            "pasa como Modélico"
+          ]
+        },
+        {
+          "id": "curiosidad",
+          "nombre": "Curiosidad",
+          "grados": [
+            "Negligente",
+            "Desinteresado",
+            "Curioso",
+            "Preguntón"
+          ],
+          "grados_f": [
+            "Negligente",
+            "Desinteresada",
+            "Curiosa",
+            "Preguntona"
+          ],
+          "emojis": [
+            "💤",
+            "🥱",
+            "🔎",
+            "❓"
+          ],
+          "efectos": [
+            "escuela con 0,5 puntos menos; pasa como Holgazán",
+            "escuela sin puntos extra; pasa como Distraído",
+            "escuela con 0,5 puntos más; pasa como Aplicado",
+            "escuela con 1 punto más; pasa como Estudioso"
+          ]
+        }
+      ],
+      "rejillas": [
+        {
+          "id": "animo",
+          "nombre": "El ánimo",
+          "x": "actividad",
+          "y": "humor",
+          "desc": "Cuánto se mueve y de qué humor está. Pasa entero al temple adulto.",
+          "casillas": [
+            [
+              "Angelito",
+              "Dulce",
+              "Alegre",
+              "Torbellino"
+            ],
+            [
+              "Reposado",
+              "Formalito",
+              "Juguetón",
+              "Travieso"
+            ],
+            [
+              "Tímido",
+              "Encogido",
+              "Sobresaltado",
+              "Pajarito asustado"
+            ],
+            [
+              "Mustio",
+              "Quejica",
+              "Mimoso",
+              "Berrinchudo"
+            ]
+          ],
+          "casillas_f": [
+            [
+              "Angelito",
+              "Dulce",
+              "Alegre",
+              "Torbellino"
+            ],
+            [
+              "Reposada",
+              "Formalita",
+              "Juguetona",
+              "Traviesa"
+            ],
+            [
+              "Tímida",
+              "Encogida",
+              "Sobresaltada",
+              "Pajarita asustada"
+            ],
+            [
+              "Mustia",
+              "Quejica",
+              "Mimosa",
+              "Berrinchuda"
+            ]
+          ]
+        },
+        {
+          "id": "conducta",
+          "nombre": "La conducta",
+          "x": "docilidad",
+          "y": "curiosidad",
+          "desc": "Cómo obedece y cuánto quiere saber. Decide los puntos con que empieza la escuela.",
+          "casillas": [
+            [
+              "Diablillo",
+              "Andariego",
+              "Escuchador",
+              "Pequeño sabio"
+            ],
+            [
+              "Pillo",
+              "Fisgón",
+              "Despabilado",
+              "Hacendoso"
+            ],
+            [
+              "Terco",
+              "En las nubes",
+              "Corderito",
+              "Niño juicioso"
+            ],
+            [
+              "Fierecilla",
+              "Descuidado",
+              "Pasmado",
+              "Repetidor"
+            ]
+          ],
+          "casillas_f": [
+            [
+              "Diablilla",
+              "Andariega",
+              "Escuchadora",
+              "Pequeña sabia"
+            ],
+            [
+              "Pilla",
+              "Fisgona",
+              "Despabilada",
+              "Hacendosa"
+            ],
+            [
+              "Terca",
+              "En las nubes",
+              "Corderita",
+              "Niña juiciosa"
+            ],
+            [
+              "Fierecilla",
+              "Descuidada",
+              "Pasmada",
+              "Repetidora"
+            ]
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "id": "mio",
+          "nombre": "Lo mío",
+          "emoji": "🧸",
+          "desc": "Sus juguetes, su sitio, su ropa",
+          "pasa": "semilla de Riqueza"
+        },
+        {
+          "id": "nuestro",
+          "nombre": "Lo nuestro",
+          "emoji": "🤲",
+          "desc": "Compartir con hermanos y otros niños",
+          "pasa": "Compañeros en la escuela"
+        },
+        {
+          "id": "plenitud",
+          "nombre": "Plenitud",
+          "emoji": "🍼",
+          "desc": "Comer, dormir, estar a gusto",
+          "pasa": "semilla de Placer"
+        },
+        {
+          "id": "juego",
+          "nombre": "Juego",
+          "emoji": "🪁",
+          "desc": "Jugar, correr, inventar",
+          "pasa": "Juego en la escuela"
+        },
+        {
+          "id": "amor",
+          "nombre": "Amor",
+          "emoji": "🤱",
+          "desc": "El cariño de la madre, la nodriza y el aya",
+          "pasa": "Familia en la escuela"
+        },
+        {
+          "id": "miedo",
+          "nombre": "Miedo",
+          "emoji": "🌑",
+          "desc": "Lo que le asusta: la oscuridad, el castigo, el padre",
+          "pasa": "Sobrenatural y Castigo en la escuela"
+        },
+        {
+          "id": "mayores",
+          "nombre": "Los mayores",
+          "emoji": "🧓",
+          "desc": "Los adultos: obedecerlos, imitarlos, buscarlos",
+          "pasa": "Maestro en la escuela; en + o ++, 0,5 puntos más para la escuela"
+        }
+      ],
+      "puntos": {
+        "total": 4,
+        "nota": "Precios de siempre: ++ 2 · + 1 · ± 0,5 · − 0,25 · −− 0."
+      }
+    },
+    {
+      "id": "escuela",
+      "nombre": "Escuela",
+      "edades": "7 a 14 años",
+      "desc": "Con el preceptor o en el colegio. Nace la moral; a los 15 años se obtienen las rejillas adultas.",
+      "ejes": [
+        {
+          "id": "bondad",
+          "nombre": "Bondad",
+          "grados": [
+            "Cruel",
+            "Egoísta",
+            "Bueno",
+            "Caritativo"
+          ],
+          "grados_f": [
+            "Cruel",
+            "Egoísta",
+            "Buena",
+            "Caritativa"
+          ],
+          "emojis": [
+            "😈",
+            "🙄",
+            "😊",
+            "🕊️"
+          ],
+          "efectos": [
+            "empuja un paso hacia Cruel",
+            "sin empuje",
+            "sin empuje",
+            "empuja un paso hacia Clemente"
+          ]
+        },
+        {
+          "id": "franqueza",
+          "nombre": "Franqueza",
+          "grados": [
+            "Mentiroso",
+            "Disimulado",
+            "Sincero",
+            "Franco"
+          ],
+          "grados_f": [
+            "Mentirosa",
+            "Disimulada",
+            "Sincera",
+            "Franca"
+          ],
+          "emojis": [
+            "🤥",
+            "🫥",
+            "🙂",
+            "🗣️"
+          ],
+          "efectos": [
+            "semilla de Sin escrúpulos",
+            "semilla de Laxo",
+            "semilla de Escrupuloso",
+            "semilla de Riguroso"
+          ]
+        },
+        {
+          "id": "aplicacion",
+          "nombre": "Aplicación",
+          "grados": [
+            "Holgazán",
+            "Distraído",
+            "Aplicado",
+            "Estudioso"
+          ],
+          "grados_f": [
+            "Holgazana",
+            "Distraída",
+            "Aplicada",
+            "Estudiosa"
+          ],
+          "emojis": [
+            "🛌",
+            "🦋",
+            "✍️",
+            "📚"
+          ],
+          "efectos": [
+            "cultivo −1",
+            "cultivo 0",
+            "cultivo +1",
+            "cultivo +2"
+          ]
+        },
+        {
+          "id": "ingenio",
+          "nombre": "Ingenio",
+          "grados": [
+            "Torpe",
+            "Lento",
+            "Listo",
+            "Brillante"
+          ],
+          "grados_f": [
+            "Torpe",
+            "Lenta",
+            "Lista",
+            "Brillante"
+          ],
+          "emojis": [
+            "🧱",
+            "🐢",
+            "💡",
+            "✨"
+          ],
+          "efectos": [
+            "cultivo −1; semilla de Rutinario",
+            "cultivo 0; semilla de Metódico",
+            "cultivo +1; semilla de Ingenioso",
+            "cultivo +2; semilla de Inventivo"
+          ]
+        },
+        {
+          "id": "obediencia",
+          "nombre": "Obediencia",
+          "grados": [
+            "Rebelde",
+            "Respondón",
+            "Obediente",
+            "Modélico"
+          ],
+          "grados_f": [
+            "Rebelde",
+            "Respondona",
+            "Obediente",
+            "Modélica"
+          ],
+          "emojis": [
+            "✊",
+            "🙄",
+            "🫡",
+            "🎓"
+          ],
+          "efectos": [
+            "semilla de Rebelde",
+            "semilla de Insumiso",
+            "semilla de Respetuoso",
+            "semilla de Sumiso"
+          ]
+        },
+        {
+          "id": "sociabilidad",
+          "nombre": "Sociabilidad",
+          "grados": [
+            "Huraño",
+            "Tímido",
+            "Sociable",
+            "Cabecilla"
+          ],
+          "grados_f": [
+            "Huraña",
+            "Tímida",
+            "Sociable",
+            "Cabecilla"
+          ],
+          "emojis": [
+            "🦔",
+            "🙈",
+            "🤝",
+            "📣"
+          ],
+          "efectos": [
+            "semilla de Retraído",
+            "semilla de Reservado",
+            "semilla de Sociable",
+            "semilla de Expansivo"
+          ]
+        }
+      ],
+      "rejillas": [
+        {
+          "id": "corazon",
+          "nombre": "El corazón",
+          "x": "bondad",
+          "y": "franqueza",
+          "desc": "Si es bueno y si dice la verdad. Siembra la benevolencia y el escrúpulo.",
+          "casillas": [
+            [
+              "Pequeño matasiete",
+              "Descarado",
+              "Noble",
+              "Corazón de oro"
+            ],
+            [
+              "Bruto",
+              "Interesado",
+              "Buen chico",
+              "Generoso"
+            ],
+            [
+              "Taimado",
+              "Tramposo",
+              "Alma callada",
+              "Bienhechor callado"
+            ],
+            [
+              "Pérfido",
+              "Embustero",
+              "Cuentista",
+              "Encubridor"
+            ]
+          ],
+          "casillas_f": [
+            [
+              "Pequeña matasiete",
+              "Descarada",
+              "Noble",
+              "Corazón de oro"
+            ],
+            [
+              "Bruta",
+              "Interesada",
+              "Buena chica",
+              "Generosa"
+            ],
+            [
+              "Taimada",
+              "Tramposa",
+              "Alma callada",
+              "Bienhechora callada"
+            ],
+            [
+              "Pérfida",
+              "Embustera",
+              "Cuentista",
+              "Encubridora"
+            ]
+          ]
+        },
+        {
+          "id": "estudio",
+          "nombre": "El estudio",
+          "x": "aplicacion",
+          "y": "ingenio",
+          "desc": "Cuánto se esfuerza y cuánto le da la cabeza. Decide el cultivo con que llega a los 15.",
+          "casillas": [
+            [
+              "Genio ocioso",
+              "Vivales",
+              "Primero de la clase",
+              "Prodigio"
+            ],
+            [
+              "Listillo",
+              "Cabeza de chorlito",
+              "Alumno aplicado",
+              "Ratón de biblioteca"
+            ],
+            [
+              "Gandul",
+              "Soñador",
+              "Hormiguita",
+              "Tesonero"
+            ],
+            [
+              "Zoquete",
+              "Bobo",
+              "Machacón",
+              "Mártir del latín"
+            ]
+          ],
+          "casillas_f": [
+            [
+              "Genio ociosa",
+              "Vivales",
+              "Primera de la clase",
+              "Prodigio"
+            ],
+            [
+              "Listilla",
+              "Cabeza de chorlito",
+              "Alumna aplicada",
+              "Ratona de biblioteca"
+            ],
+            [
+              "Gandula",
+              "Soñadora",
+              "Hormiguita",
+              "Tesonera"
+            ],
+            [
+              "Zoqueta",
+              "Boba",
+              "Machacona",
+              "Mártir del latín"
+            ]
+          ]
+        },
+        {
+          "id": "trato",
+          "nombre": "El trato",
+          "x": "obediencia",
+          "y": "sociabilidad",
+          "desc": "Cómo se lleva con el maestro y con los demás. Siembra la deferencia y el trato adultos.",
+          "casillas": [
+            [
+              "Capitán de pillos",
+              "Cabecilla de motines",
+              "Decurión",
+              "Emperador de la clase"
+            ],
+            [
+              "Bromista",
+              "Parlanchín",
+              "Amigo de todos",
+              "Favorito del maestro"
+            ],
+            [
+              "Mohíno",
+              "Refunfuñón",
+              "Niño callado",
+              "Niño modelo"
+            ],
+            [
+              "Erizo",
+              "Rencilloso",
+              "Ensimismado",
+              "Sombra del maestro"
+            ]
+          ],
+          "casillas_f": [
+            [
+              "Capitana de pillas",
+              "Cabecilla de motines",
+              "Decuriona",
+              "Emperatriz de la clase"
+            ],
+            [
+              "Bromista",
+              "Parlanchina",
+              "Amiga de todos",
+              "Favorita del maestro"
+            ],
+            [
+              "Mohína",
+              "Refunfuñona",
+              "Niña callada",
+              "Niña modelo"
+            ],
+            [
+              "Eriza",
+              "Rencillosa",
+              "Ensimismada",
+              "Sombra del maestro"
+            ]
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "id": "maestro",
+          "nombre": "Maestro",
+          "emoji": "📏",
+          "desc": "El preceptor o los padres del colegio",
+          "pasa": "semilla de Poder; en ++ sube un paso de cultivo"
+        },
+        {
+          "id": "companeros",
+          "nombre": "Compañeros",
+          "emoji": "🧑‍🤝‍🧑",
+          "desc": "Los otros niños: bandos, amistades, peleas",
+          "pasa": "semilla de Altro"
+        },
+        {
+          "id": "familia",
+          "nombre": "Familia",
+          "emoji": "🏠",
+          "desc": "Padres, hermanos, el nombre de la casa",
+          "pasa": "semilla de Linaje y de Amor"
+        },
+        {
+          "id": "dios",
+          "nombre": "Dios",
+          "emoji": "✝️",
+          "desc": "El catecismo y la primera comunión, hacia los 11 o 12 años",
+          "pasa": "semilla de Dios"
+        },
+        {
+          "id": "juego",
+          "nombre": "Juego",
+          "emoji": "🎾",
+          "desc": "La paume, la caza menor, los naipes a escondidas",
+          "pasa": "semilla de Placer"
+        },
+        {
+          "id": "castigo",
+          "nombre": "Castigo",
+          "emoji": "🪵",
+          "desc": "La férula: temerla, aceptarla o desafiarla",
+          "pasa": "++ escrúpulo un paso arriba; −− deferencia un paso abajo"
+        },
+        {
+          "id": "honor",
+          "nombre": "Honor",
+          "emoji": "⚔️",
+          "desc": "No dejarse: el suyo y el de su casa",
+          "pasa": "semilla de Gloria"
+        },
+        {
+          "id": "sobrenatural",
+          "nombre": "Sobrenatural",
+          "emoji": "🧚",
+          "desc": "Hadas, san Nicolás y el Niño Jesús; brujas, el lobo, aparecidos; ritos que no entiende",
+          "pasa": "creencia alegre → Dios; creencia con miedo → superstición; si a los 15 aún cree, confianza un paso arriba"
+        }
+      ],
+      "puntos": {
+        "total": 4,
+        "extra": "curiosidad de la infancia (−0,5 a +1) y Los mayores en + o ++ (+0,5)",
+        "nota": "Precios de siempre. Lo que no gaste pasa a la edad adulta a mitad de valor, como puntos ahorrados."
+      }
+    }
+  ],
+  "etapa_adulta": {
+    "edad": 15,
+    "cultivo": "Suma de aplicación e ingenio (cada grado vale −1, 0, +1 o +2): −1 o menos, ignorante (5,5); 0 a 2, medio (7); 3 o más, cultivado (8,5). Maestro ++ sube un paso.",
+    "ejes_con_regla": "Amor propio (por la moral), benevolencia (por el eje) y confianza (por la adolescencia) parten de su regla; la etapa anterior solo los empuja un paso si estaba en un extremo.",
+    "tope_18": [
+      "apetito:2",
+      "benevolencia:2",
+      "escrupulo:2",
+      "constancia:2",
+      "fantasia:-2",
+      "pericia:2",
+      "pericia:3"
+    ],
+    "tope_18_nota": "Hasta los 18 años no se puede ser Ambicioso, Clemente, Riguroso, Tenaz, Realista, Experto ni Especialista: quien llegue a los 15 con esa semilla se queda en el grado moderado hasta los 18.",
+    "semillas": "Cada objeto adulto llega con el nivel de su semilla. Si no le alcanzan los puntos, baja primero el de menor nivel."
   }
 }
