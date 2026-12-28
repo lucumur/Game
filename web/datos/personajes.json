@@ -156,7 +156,85 @@
     ],
     "casa_id": "borbon-francia",
     "casa_materna_id": "saboya",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "caracter": {
+      "etapa": "escuela",
+      "etapas": {
+        "infancia": {
+          "ejes": {
+            "actividad": -1,
+            "humor": -1,
+            "docilidad": 1,
+            "curiosidad": 1
+          },
+          "objetos": {
+            "amor": 2,
+            "mayores": 1,
+            "miedo": 0,
+            "juego": -1,
+            "plenitud": -1,
+            "mio": -2,
+            "nuestro": -2
+          }
+        },
+        "escuela": {
+          "ejes": {
+            "bondad": 1,
+            "franqueza": -1,
+            "aplicacion": 1,
+            "ingenio": 1,
+            "obediencia": 1,
+            "sociabilidad": -1
+          },
+          "objetos": {
+            "maestro": 2,
+            "juego": 1,
+            "honor": 1,
+            "dios": 0,
+            "companeros": -1,
+            "sobrenatural": -1,
+            "familia": -2,
+            "castigo": -2
+          }
+        }
+      },
+      "perfil_fuentes": {
+        "fuentes": [
+          "Michel Antoine, Louis XV (1989)",
+          "François Bluche, Louis XV (2000)"
+        ],
+        "valores": {
+          "infancia.amor": {
+            "conf": "establecido",
+            "nota": "Apego a Mme de Ventadour, su aya; huérfano desde febrero de 1712"
+          },
+          "infancia.ejes": {
+            "conf": "probable",
+            "nota": "Niño frágil tras el sarampión de 1712; serio y temeroso"
+          },
+          "escuela.maestro": {
+            "conf": "establecido",
+            "nota": "Fleury, preceptor desde 1717; afecto que lo llevará a ministro en 1726"
+          },
+          "escuela.aplicacion": {
+            "conf": "probable",
+            "nota": "Compuso e imprimió un Cours des principaux fleuves et rivières de l'Europe (1718)"
+          },
+          "escuela.sociabilidad": {
+            "conf": "establecido",
+            "nota": "Timidez y silencio en las ceremonias"
+          },
+          "escuela.franqueza": {
+            "conf": "probable",
+            "nota": "Aprende pronto a disimular; anécdotas de crueldad infantil de fuentes hostiles, sin verificar"
+          },
+          "escuela.juego": {
+            "conf": "probable",
+            "nota": "Afición temprana a la caza"
+          }
+        }
+      }
+    }
   },
   {
     "aficiones": [

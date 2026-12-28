@@ -73,7 +73,7 @@ function rasSola(){
   for(let f=filas-1;f>=0;f--){
     t.append(el("div",{class:"ras-fila"},grado(ey,f)));
     for(let c=0;c<4;c++){
-      const k=f*4+c, quien=rasEt()?[]:(LIBRO||[]).filter(p=>p.caracter?.sistema===2&&carCasilla(p.caracter.ejes?.[r.x])===c&&carCasilla(p.caracter.ejes?.[r.y])===f&&(!va||va.ejes.includes(p.caracter.eje))), base=(F&&r.casillas_f||r.casillas)[filas-1-f][c], z=va?.casillas[filas-1-f][c];
+      const et=rasEt(), k=f*4+c, quien=et?(LIBRO||[]).filter(p=>{const v=p.caracter?.etapas?.[et.id]?.ejes;return v&&carCasilla(v[r.x])===c&&carCasilla(v[r.y])===f}):(LIBRO||[]).filter(p=>p.caracter?.sistema===2&&carCasilla(p.caracter.ejes?.[r.x])===c&&carCasilla(p.caracter.ejes?.[r.y])===f&&(!va||va.ejes.includes(p.caracter.eje))), base=(F&&r.casillas_f||r.casillas)[filas-1-f][c], z=va?.casillas[filas-1-f][c];
       t.append(el("div",{class:"ras-cel"+(ras.sel===k?" sel":""),"data-k":k},
         el("strong",{},z?(F&&z.f||z.n):base),
         z?el("p",{class:"ras-desc"},z.d):null,
