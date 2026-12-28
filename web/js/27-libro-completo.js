@@ -209,8 +209,8 @@ function carEspecieTxt(e,c){
 }
 /* El mundo: el eje principal decide cuál de las cuatro variantes de la casilla es la suya */
 function carVariante(r,eje){return (r.variantes||[]).find(v=>v.ejes.includes(eje))||null}
-function carRejillaEl(r,c){
-  const ex=CARACTER.ejes.find(e=>e.id===r.x), ey=CARACTER.ejes.find(e=>e.id===r.y);
+function carRejillaEl(r,c,et){
+  const EJ=et?.ejes||CARACTER.ejes, ex=EJ.find(e=>e.id===r.x), ey=EJ.find(e=>e.id===r.y);
   const cx=carCasilla(c.ejes?.[r.x]), cy=carCasilla(c.ejes?.[r.y]);
   const g=el("div",{class:"car-grid",role:"img"}), R=r.casillas.length;
   g.style.gridTemplateRows="repeat("+R+",18px)";
@@ -236,7 +236,7 @@ function carRejillaEl(r,c){
       base?el("small",{class:"car-efecto-eje"},base[0].emoji+" "+base[0].nombre+". "+base[1].d):null,
       el("ul",{class:"car-grados"},gr(ex,c.ejes?.[r.x]),gr(ey,c.ejes?.[r.y])),
       c.explica?.[r.id]?el("p",{class:"car-exp"},c.explica[r.id]):null,
-      carRasgosEl(c,r.id)));
+      et?null:carRasgosEl(c,r.id)));
 }
 const CAR_RASGO={cu:["🟢","Cualidad"],am:["🟡","Ambigua"],de:["🔴","Defecto"]};
 const CAR_SIG={"2":"++","1":"+","0":"±","-1":"−","-2":"−−"};
@@ -290,8 +290,25 @@ function carPasionesEl(k,body){
   });
   body.append(el("span",{class:"label"},"Pasiones"),ul);
 }
+/* Niñez: rejillas y objetos de cada etapa ya vivida (caracter.etapas.{infancia|escuela}) */
+function carEtapasEl(c,body){
+  const k0=c.caracter, hoy=k0.etapa;
+  body.append(el("span",{class:"label"},"Carácter en formación"));
+  (CARACTER.etapas||[]).forEach(et=>{
+    const v=k0.etapas?.[et.id]; if(!v)return;
+    const k={ejes:v.ejes||{},sexo:c.sexo};
+    body.append(el("p",{class:"car-eje"},el("b",{},et.nombre),", "+et.edades+(et.id===hoy?" · etapa actual":"")));
+    body.append(el("div",{class:"car-rejillas"},...et.rejillas.map(r=>carRejillaEl(r,k,et))));
+    const ul=el("ul",{class:"car-pasiones"});
+    et.objetos.map(o=>[o,v.objetos?.[o.id]]).filter(x=>x[1]!=null).sort((a,b)=>b[1]-a[1]).forEach(([o,n])=>
+      ul.append(el("li",{title:o.desc+(o.pasa?". Pasa: "+o.pasa:"")},el("span",{class:"car-emo","aria-hidden":"true"},o.emoji),el("b",{},o.nombre),el("span",{},CAR_SIG[n]+" "+((CARACTER.interes_v2||{})[n]||"")))));
+    body.append(ul);
+  });
+  return true;
+}
 function caracterEl(c,body){
   const k0=c.caracter; if(!k0||!CARACTER)return false;
+  if(k0.etapa&&k0.etapa!=="adulto")return carEtapasEl(c,body);
   const k={...k0,ejes:{...k0.ejes},sexo:c.sexo}, v2=k0.sistema===2;
   if(k.ejes.pericia==null&&k0.oficios?.length&&k0.oficios[0].pericia!=null)k.ejes.pericia=k0.oficios[0].pericia;
   body.append(el("span",{class:"label"},"Carácter"));
