@@ -757,7 +757,37 @@ function openFichaSimbolo(sid,reset=false){
 
 /* ---------- Ficha de personaje unificada: pestañas en Mundo ---------- */
 const NOMB_TIPO={orden:"Orden",titulo_secundario:"Título",cargo:"Cargo",grado:"Grado",privilegio:"Privilegio"};
-const PATR_TIPO={tierra:"Tierra",residencia:"Residencia",renta:"Renta",bien:"Bien"};
+/* Posesiones (c.patrimonio), por grupos y en este orden. */
+const PATR_GRUPOS=[["tierra","Tierras y señoríos"],["residencia","Palacios y casas"],["beneficio","Beneficios"],["renta","Rentas y cargos"],["bien","Bienes"]];
+/* Ya poseídas en la fecha de la partida: lo que llega después (desde_iso) no se enseña. */
+function posesionesDe(c){
+  const H=simHoyIso();
+  return (c?.patrimonio||[]).filter(x=>x&&x.nombre&&x.estado!=="futura"&&(!x.desde_iso||x.desde_iso<=H));
+}
+function posesionesEl(c){
+  const xs=posesionesDe(c); if(!xs.length)return null;
+  const libras=n=>String(n).replace(/\B(?=(\d{3})+$)/g,".");
+  const box=el("div",{class:"poses"},el("span",{class:"label"},"Posesiones"));
+  PATR_GRUPOS.forEach(([tipo,tit])=>{
+    const g=xs.filter(x=>x.tipo===tipo); if(!g.length)return;
+    const total=g.reduce((n,x)=>n+(+x.renta||0),0);
+    const ul=el("ul",{class:"poses-lista"});
+    g.forEach(x=>{
+      const ti=x.titulo_id&&typeof TITULO_BY_ID!=="undefined"?TITULO_BY_ID[x.titulo_id]:null;
+      const marca=x.conf==="confirmado"?docMark():x.conf==="dudoso"?el("span",{class:"conf-fic",title:"Se dice, sin prueba","aria-label":"Se dice, sin prueba"},"▲"):null;
+      const datos=[x.regimen,x.fecha&&x.fecha!=="—"?x.fecha:"",x.estado==="anterior"?"ya no la tiene":""].filter(Boolean).join(" · ");
+      ul.append(el("li",{},
+        el("div",{class:"poses-cab"},
+          el("span",{class:"poses-nom"},ti?el("button",{type:"button",class:"poses-tit",onclick:()=>openFichaTitulo(ti.id)},x.nombre):x.nombre,marca?" ":null,marca),
+          x.renta?el("span",{class:"poses-renta"},libras(x.renta)):null),
+        datos||x.nota?el("div",{class:"ap-nota"},[datos,x.nota].filter(Boolean).join(". ")):null));
+    });
+    box.append(el("div",{class:"poses-grupo"},el("strong",{},tit),total?el("span",{class:"poses-renta"},libras(total)+" libras al año"):null),ul);
+  });
+  const fs=[...new Set(xs.flatMap(x=>String(x.fuente||"").split("; ")).filter(Boolean))];
+  if(fs.length)box.append(el("details",{class:"poses-fuentes"},el("summary",{},"Fuentes ("+fs.length+")"),el("ul",{class:"ficha-list"},...fs.map(f=>el("li",{},f)))));
+  return box;
+}
 function renderListaCorteEl(items,tipoMap){
   const dl=el("dl",{});
   items.forEach(x=>{
@@ -805,6 +835,7 @@ function renderFichaPersonajeTabs(c,container){
         const ts=titulosDePersonaje(c);
         if(ts.length)body.append(el("span",{class:"label"},"Títulos que porta"),el("div",{class:"jer-subs"},...ts.map(ti=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTitulo(ti.id)},ti.nombre))));
       }
+      {const ps=posesionesEl(c); if(ps)body.append(ps)}
       if(c.apelaciones?.length){
         const adl=el("dl",{});
         c.apelaciones.forEach(a=>{
@@ -823,7 +854,6 @@ function renderFichaPersonajeTabs(c,container){
           .forEach(([k,v])=>dlPair(dl,k,v));
         if(dl.childElementCount)body.append(el("span",{class:"label"},"Corte"),dl);
         if(c.nombramientos?.length)body.append(el("span",{class:"label"},"Nombramientos"),renderListaCorteEl(c.nombramientos,NOMB_TIPO));
-        if(c.patrimonio?.length)body.append(el("span",{class:"label"},"Patrimonio"),renderListaCorteEl(c.patrimonio,PATR_TIPO));
       }
       return;
     }
