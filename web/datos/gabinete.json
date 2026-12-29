@@ -1832,17 +1832,20 @@
                   "miembros": [
                     {
                       "nombre": "Felipe II de Orleans",
-                      "id": "p03"
+                      "id": "p03",
+                      "comentario": "Mi hija va camino de Madrid y la palabra está dada. Me acusan de querer un Rey sin hijos; que me acusen también de haber acabado una guerra. Prefiero un yerno en España a otro Cellamare en París."
                     },
                     {
                       "nombre": "Mademoiselle de Montpensier",
                       "id": "p84",
-                      "papel": "Hija del Regente, prometida del príncipe de Asturias"
+                      "papel": "Hija del Regente, prometida del príncipe de Asturias",
+                      "comentario": "Nadie me ha preguntado si quiero ser princesa de Asturias. Me han dado un ajuar, una lección de reverencias y el camino hasta la frontera para aprenderlo todo. Que no me hagan volver ahora: sería peor que ir."
                     },
                     {
                       "nombre": "Duque de Saint-Simon",
                       "id": "p22",
-                      "papel": "Embajador extraordinario en Madrid"
+                      "papel": "Embajador extraordinario en Madrid",
+                      "comentario": "He esperado toda mi vida una embajada así. El Rey Católico me distingue, la boda está hecha en los papeles y solo falta un río. Un día de retraso bastaría para que Dubois se llevara el mérito y yo la culpa."
                     }
                   ],
                   "quiere": "Ver a su hija reina de España y cerrar la enemistad con Felipe V.",
@@ -1859,7 +1862,8 @@
                       "Mi consejo es que las órdenes se confirmen tal como están y que el intercambio se haga en el río en la fecha prevista. Que se vea que la casa de Orleans cumple su palabra."
                     ],
                     "firma": "El duque de Saint-Simon, embajador extraordinario",
-                    "conf": "licencia"
+                    "conf": "licencia",
+                    "frase": "Que se vea que la casa de Orleans cumple su palabra."
                   }
                 },
                 {
@@ -1868,12 +1872,14 @@
                     {
                       "nombre": "Felipe V",
                       "id": "p40",
-                      "papel": "Rey de España"
+                      "papel": "Rey de España",
+                      "comentario": "He enviado a mi hija porque creo en la sangre que nos une. Francia es la casa donde nací. Si me la devuelven desde la orilla, no será un aplazamiento: será la segunda vez que mi familia me cierra la puerta."
                     },
                     {
                       "nombre": "Mariana Victoria",
                       "id": "p02",
-                      "papel": "Infanta, prometida del Rey"
+                      "papel": "Infanta, prometida del Rey",
+                      "comentario": "Me han dicho que el Rey es rubio y que tiene un jardín. Traigo mi muñeca. ¿Falta mucho para el río?"
                     }
                   ],
                   "quiere": "Una hija reina de Francia y apoyo para los ducados italianos de Don Carlos.",
@@ -1891,7 +1897,8 @@
                       "Encomiendo a la Infanta a vuestro cuidado. Que se haga el intercambio en la isla de los Faisanes, como está concertado."
                     ],
                     "firma": "Yo el Rey",
-                    "conf": "licencia"
+                    "conf": "licencia",
+                    "frase": "Un aplazamiento, a estas alturas, sería tenido en toda Europa como una burla hecha a mi casa, y no podría consentirlo."
                   }
                 },
                 {
@@ -1901,7 +1908,8 @@
                       "nombre": "Dubois",
                       "id": "p07",
                       "papel": "Arzobispo de Cambrai, aún sin asiento en el consejo",
-                      "estamento": "curia"
+                      "estamento": "curia",
+                      "comentario": "Un tratado sin boda es papel; una boda sin ruido es política. Que crucen las niñas, que nadie dispare un cohete de más, y yo me encargo de que Londres lo lea como una fiesta de familia."
                     }
                   ],
                   "quiere": "La paz en el sur sin perder la alianza inglesa.",
@@ -1918,7 +1926,8 @@
                       "Romper o aplazar nos haría perder a España sin ganar nada en Inglaterra. Hagamos el intercambio y tranquilicemos a Londres."
                     ],
                     "firma": "El arzobispo de Cambrai, cardenal Dubois",
-                    "conf": "licencia"
+                    "conf": "licencia",
+                    "frase": "Hagamos el intercambio y tranquilicemos a Londres."
                   }
                 },
                 {
@@ -1926,11 +1935,13 @@
                   "miembros": [
                     {
                       "nombre": "Marqués de Torcy",
-                      "id": "p161"
+                      "id": "p161",
+                      "comentario": "Defendí el testamento que puso a un Borbón en Madrid. No voy a votar contra mi propia obra. Solo pido que la amistad con España se escriba en París, y no se corrija después en Londres."
                     },
                     {
                       "nombre": "Mariscal d'Huxelles",
-                      "id": "p159"
+                      "id": "p159",
+                      "comentario": "En 1718 no quise firmar contra España y me obligaron. Hoy me piden que vote por ella. Cuatro años he tardado en tener razón; no pienso discutir la fecha."
                     }
                   ],
                   "quiere": "La amistad con el nieto de Luis XIV que siempre defendieron, por delante de la alianza inglesa.",
@@ -1948,7 +1959,8 @@
                       "Votamos por que el intercambio se haga como está pactado, y por que se trate a España como a una aliada y no como a una vecina a la que hay que contentar."
                     ],
                     "firma": "Torcy · el mariscal d'Huxelles",
-                    "conf": "licencia"
+                    "conf": "licencia",
+                    "frase": "Nos permitimos una sola advertencia: que no sean un adorno."
                   }
                 },
                 {
@@ -1956,7 +1968,8 @@
                   "miembros": [
                     {
                       "nombre": "Villeroy",
-                      "id": "p09"
+                      "id": "p09",
+                      "comentario": "He jurado entregar al Rey vivo y a la monarquía con heredero. Me traen una niña que todavía duerme con ama. Que la Orleans se case, si ya está en camino, pero que al Rey no me lo aten a una cuna."
                     }
                   ],
                   "quiere": "Un heredero cuanto antes para asegurar la línea de Luis XIV.",
@@ -1973,7 +1986,8 @@
                       "Que se case a Mademoiselle de Montpensier, puesto que está en camino, pero que la boda del Rey quede en suspenso hasta que pueda elegirse una princesa en edad de darle herederos."
                     ],
                     "firma": "El mariscal duque de Villeroy, gobernador del Rey",
-                    "conf": "licencia"
+                    "conf": "licencia",
+                    "frase": "Durante todo ese tiempo, la corona quedará pendiente de una sola vida."
                   }
                 }
               ],
@@ -2132,9 +2146,22 @@
                     "id": "p11",
                     "nombre": "Madame de Ventadour",
                     "papel": "Aya de los hijos de Francia",
+                    "conf": "licencia",
+                    "comentario": "He criado príncipes y he enterrado a varios en una semana. A los tres años, un resfriado en la montaña no es un resfriado. Que esperen al buen tiempo: ningún tratado se rompe porque una niña llegue en abril."
+                  },
+                  "desean": "Que la niña no cruce los Pirineos en pleno invierno y ganar unos meses para preparar su casa.",
+                  "carta": {
+                    "membrete": "París, Tullerías, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: no entiendo de tratados, pero entiendo de niños. La Infanta no ha cumplido cuatro años y la hacen viajar por la montaña en el peor mes del año.",
+                      "No pido que se rompa nada. Pido que las dos comitivas esperen abrigadas y que el río se cruce en primavera. Una boda aguanta tres meses; una fiebre, a esa edad, no siempre."
+                    ],
+                    "firma": "La duquesa de Ventadour",
+                    "frase": "Una boda aguanta tres meses; una fiebre, a esa edad, no siempre.",
                     "conf": "licencia"
                   },
-                  "desean": "Que la niña no cruce los Pirineos en pleno invierno y ganar unos meses para preparar su casa."
+                  "temen": "Que la Infanta enferme en el camino y que se culpe de ello a quien no quiso esperar."
                 },
                 {
                   "id": "c",
@@ -2280,9 +2307,22 @@
                     "id": "p12",
                     "nombre": "Duque de Borbón",
                     "papel": "Jefe del Consejo de Regencia",
+                    "conf": "licencia",
+                    "comentario": "El Rey cumple doce años y le buscan una novia de tres. Haced la cuenta. Entre tanto, el heredero duerme en el Palais-Royal. No digo que lo hayan calculado; digo que la cuenta les sale."
+                  },
+                  "desean": "Un heredero en pocos años y que la casa de Orleans deje de ser la primera en la sucesión.",
+                  "carta": {
+                    "membrete": "París, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: hablo como príncipe de la sangre, que es a quien le toca hablar cuando la sucesión está en juego. El Rey tiene doce años; dentro de tres podría estar casado con una princesa en edad de darle hijos. Con la Infanta, hay que esperar más de diez.",
+                      "Sé lo que costará con Madrid. Pero una querella con España se arregla con embajadores, y un trono sin heredero no se arregla con nada."
+                    ],
+                    "firma": "Luis Enrique de Borbón",
+                    "frase": "Una querella con España se arregla con embajadores, y un trono sin heredero no se arregla con nada.",
                     "conf": "licencia"
                   },
-                  "desean": "Un heredero en pocos años y que la casa de Orleans deje de ser la primera en la sucesión."
+                  "temen": "Que pasen diez años sin heredero y que la corona acabe en la casa de Orleans."
                 },
                 {
                   "id": "e",
@@ -2364,9 +2404,22 @@
                     "id": "p32",
                     "nombre": "Cardenal de Rohan",
                     "papel": "Gran Limosnero",
+                    "conf": "licencia",
+                    "comentario": "La Iglesia sabe esperar, y sus palabras también. Unos esponsales de futuro honran a la Infanta, contentan a su padre y no atan a nadie antes de la edad. Es la fórmula más vieja y la que menos ruido hace."
+                  },
+                  "desean": "Dar a Madrid lo que pide sin atar al Rey para siempre: una promesa que se ratifique cuando la Infanta tenga edad.",
+                  "carta": {
+                    "membrete": "París, Palacio de Soubise, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: la Iglesia distingue entre prometer y casarse. Una niña que no ha llegado a la edad de la razón no puede obligarse, y lo que otros firmen por ella deberá ratificarlo cuando pueda entenderlo.",
+                      "Basta con que el acta lo diga. Madrid verá una ceremonia completa, y el Rey conservará, sin ofensa de nadie, la libertad que el derecho ya le da."
+                    ],
+                    "firma": "El cardenal de Rohan, Gran Limosnero de Francia",
+                    "frase": "La Iglesia distingue entre prometer y casarse.",
                     "conf": "licencia"
                   },
-                  "desean": "Dar a Madrid lo que pide sin atar al Rey para siempre: una promesa que se ratifique cuando la Infanta tenga edad."
+                  "temen": "Que unas palabras de presente, dichas demasiado pronto, no puedan deshacerse sin escándalo ni sin Roma."
                 },
                 {
                   "id": "f",
@@ -2466,9 +2519,22 @@
                     "id": "p07",
                     "nombre": "Guillaume Dubois",
                     "papel": "Cardenal y Ministro de Estado",
+                    "conf": "licencia",
+                    "comentario": "Todo contrato bueno prevé su final. La reina Isabel ama más Parma que París: si un día hay que devolverle una hija, que le devolvamos también un ducado para el hijo. Eso no se dice en el Consejo. Se escribe aparte."
+                  },
+                  "desean": "Que una ruptura futura tenga precio pactado en Italia y que Madrid no busque al Emperador.",
+                  "carta": {
+                    "membrete": "París, Palais-Royal, enero de 1722. Para Su Alteza Real solamente",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                    "parrafos": [
+                      "Monseñor: hagamos el intercambio y añadamos un artículo que no lea nadie más que los dos reyes. Si el bien del reino pidiera un día otra reina, Francia podrá desistir; a cambio, sus tropas llevarán a Don Carlos hasta Parma.",
+                      "La reina de España entenderá el trato antes que su marido. Vale más pagar hoy la salida que buscarla dentro de tres años con las puertas cerradas."
+                    ],
+                    "firma": "El cardenal Dubois",
+                    "frase": "Vale más pagar hoy la salida que buscarla dentro de tres años con las puertas cerradas.",
                     "conf": "licencia"
                   },
-                  "desean": "Que una ruptura futura tenga precio pactado en Italia y que Madrid no busque al Emperador."
+                  "temen": "Que algún día haya que devolver a la Infanta sin nada que ofrecer, y que Madrid responda aliándose con Viena."
                 }
               ],
               "pieza": {
@@ -2565,7 +2631,8 @@
                   }
                 ],
                 "conf": "licencia"
-              }
+              },
+              "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
             },
             "frase": "La hija del Regente va a España; la Infanta viene a Francia."
           },
@@ -12554,7 +12621,8 @@
                       "miembros": [
                         {
                           "nombre": "Charlotte de La Motte-Houdancourt",
-                          "id": "p11"
+                          "id": "p11",
+                          "comentario": "Crié al Rey y vive, cuando los médicos ya lo daban por perdido. Que me den a la niña y una sola llave. Con dos gobernantas habrá dos dietas, dos confesores y ninguna que responda."
                         }
                       ],
                       "quiere": "Una casa francesa bajo su mando.",
@@ -12571,7 +12639,8 @@
                           "Pido a Vuestra Alteza que me confíe la casa entera, con la princesa de Soubise y Madame de La Lande a mi lado."
                         ],
                         "firma": "La duquesa de Ventadour, gobernanta de los Hijos de Francia",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Unas damas españolas que escriban cada semana a Madrid harían de esa casa dos casas, y de cada fiebre un asunto de Estado."
                       }
                     },
                     {
@@ -12579,7 +12648,8 @@
                       "miembros": [
                         {
                           "nombre": "Felipe V",
-                          "id": "p40"
+                          "id": "p40",
+                          "comentario": "No he dado a mi hija para que olvide a su madre en un mes. Unas damas nuestras a su lado, unas cartas ciertas: es lo que pide cualquier padre, y yo además soy rey."
                         }
                       ],
                       "quiere": "Damas españolas junto a su hija.",
@@ -12597,7 +12667,8 @@
                           "Confío en que vuestra prudencia encontrará la manera de unir a sus servidores de las dos naciones."
                         ],
                         "firma": "Yo el Rey",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Negárnoslo sería tratar a la Infanta como a una rehén y no como a una reina."
                       }
                     },
                     {
@@ -12605,11 +12676,13 @@
                       "miembros": [
                         {
                           "nombre": "Princesa de Soubise (Anne-Julie de Melun)",
-                          "id": "p122"
+                          "id": "p122",
+                          "comentario": "Las damas de una reina se eligen una vez y duran una vida. Mis parientas saben servir y saben callar. Las españolas sabrán lo primero, y de lo segundo ya hablarán sus cartas."
                         },
                         {
                           "nombre": "Madame de La Lande",
-                          "id": "p123"
+                          "id": "p123",
+                          "comentario": "He vestido y acostado a los hijos de Francia. A una niña de tres años le da igual el rango de quien le calienta la camisa, pero necesita que mañana sea la misma persona."
                         }
                       ],
                       "quiere": "Plazas para sus hijas.",
@@ -12626,7 +12699,8 @@
                           "Madame de Ventadour sabrá elegir. Pedimos solo que se nos tenga en cuenta."
                         ],
                         "firma": "La princesa de Soubise · Madame de La Lande",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Si se llena de españolas, quedaremos fuera de la única casa nueva que se forma en muchos años."
                       }
                     }
                   ],
@@ -12801,9 +12875,22 @@
                         "id": "p40",
                         "nombre": "Felipe V",
                         "papel": "Rey de España",
-                        "conf": "probable"
+                        "conf": "probable",
+                        "comentario": "Llevé a España costumbres de Francia y nadie me lo reprochó. ¿Por qué ha de llegar mi hija desnuda de las suyas? Que conserve a su gente mientras sea niña. Tiempo tendrá de ser francesa."
                       },
-                      "desean": "Que la Infanta no olvide España y crezca rodeada de los suyos."
+                      "desean": "Que la Infanta no olvide España y crezca rodeada de los suyos.",
+                      "carta": {
+                        "membrete": "Madrid, enero de 1722",
+                        "destinatario": "A mi primo el duque de Orleans",
+                        "parrafos": [
+                          "Primo mío: la Infanta va acompañada de quienes la han cuidado desde que nació. No veo qué gana Francia separándola de ellos el mismo día en que la separa de sus padres.",
+                          "Dejadle su casa hasta que tenga uso de razón. Entonces ella misma pedirá las damas francesas, y lo hará de mejor gana."
+                        ],
+                        "firma": "Yo el Rey",
+                        "frase": "No veo qué gana Francia separándola de ellos el mismo día en que la separa de sus padres.",
+                        "conf": "licencia"
+                      },
+                      "temen": "Que la niña pierda su lengua y a los suyos en un año, y que Madrid solo sepa de ella lo que París quiera contar."
                     },
                     {
                       "id": "d",
@@ -12872,9 +12959,22 @@
                         "id": "p22",
                         "nombre": "Duque de Saint-Simon",
                         "papel": "Embajador extraordinario en Madrid",
+                        "conf": "licencia",
+                        "comentario": "Aquí he visto lo que es perder a una hija de tres años por un tratado. A la Reina le basta un nombre conocido y una carta cada semana. Es una plaza de camarera: jamás se compró tan barata la paz de una corte."
+                      },
+                      "desean": "Contentar a Felipe V con una persona de su confianza sin ceder la casa.",
+                      "carta": {
+                        "membrete": "Madrid, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: he hablado de ello con la Reina. No le importa quién manda en la casa de su hija; le importa no enterarse por la gaceta de que ha estado enferma.",
+                          "Dejad a la niña una camarera que ella conozca, con permiso para escribir a Madrid, y dad todo lo demás a Madame de Ventadour. Ganaremos con una plaza lo que no se gana con tres despachos."
+                        ],
+                        "firma": "El duque de Saint-Simon, embajador extraordinario",
+                        "frase": "Ganaremos con una plaza lo que no se gana con tres despachos.",
                         "conf": "licencia"
                       },
-                      "desean": "Contentar a Felipe V con una persona de su confianza sin ceder la casa."
+                      "temen": "Que un no rotundo ofenda a la reina Isabel y que cada fiebre de la niña se convierta en un pleito entre las dos cortes."
                     }
                   ],
                   "pieza": {
@@ -12948,7 +13048,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "decision_corta": "Casa francesa para la Infanta",
                 "decision_fecha_iso": "1722-03-02",
@@ -12982,7 +13083,8 @@
                       "miembros": [
                         {
                           "nombre": "Claude Le Blanc",
-                          "id": "p27"
+                          "id": "p27",
+                          "comentario": "Tengo batallones enteros parados delante de aldeas vacías y cada mes me cuesta una fortuna. Aun así, no muevo un soldado hasta el verano. Un cordón que se abre un poco ya no es un cordón."
                         }
                       ],
                       "quiere": "Que no llegue a París ni a Lyon.",
@@ -12999,7 +13101,8 @@
                           "Me hago responsable de que las tropas se mantengan disciplinadas y de que los víveres lleguen a los lugares cercados."
                         ],
                         "firma": "Le Blanc, secretario de Estado de la Guerra",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Las tropas del cordón cuestan caras y los pueblos se quejan, pero el coste de un rebrote sería infinitamente mayor."
                       }
                     },
                     {
@@ -13008,7 +13111,8 @@
                         {
                           "nombre": "Mariscal de Villars",
                           "id": "p23",
-                          "papel": "Gobernador de Provenza"
+                          "papel": "Gobernador de Provenza",
+                          "comentario": "Prefiero una batalla a una peste: al menos se ve al enemigo. Mi gobierno está en ruinas y soy el primero que quiere abrirlo. Por etapas, que es como se sale de una plaza sitiada."
                         }
                       ],
                       "quiere": "Reabrir su provincia sin que vuelva el mal.",
@@ -13026,7 +13130,8 @@
                           "Pido también que, mientras dure, se socorra a la provincia con trigo y con una rebaja de la talla. Los pueblos han guardado las líneas con disciplina; no es justo que además paguen como si nada hubiera pasado."
                         ],
                         "firma": "El mariscal duque de Villars, gobernador de Provenza",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Abrir de golpe sería arriesgar en un mes lo que ha costado año y medio de sacrificios."
                       }
                     },
                     {
@@ -13034,7 +13139,8 @@
                       "miembros": [
                         {
                           "nombre": "Obispo de Belsunce (Marsella)",
-                          "id": "p80"
+                          "id": "p80",
+                          "comentario": "He enterrado a mis sacerdotes y a mis criados. Cuando creímos que había pasado, volvió. Quiero que Marsella coma y comercie, pero no quiero contar muertos otra vez para saber que nos dimos prisa."
                         }
                       ],
                       "quiere": "Volver a comerciar.",
@@ -13052,7 +13158,8 @@
                           "Ruego por Vuestra Alteza y por el Rey, y bendigo a quienes han guardado las líneas."
                         ],
                         "firma": "Henri de Belsunce, obispo de Marsella",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Pero he visto cómo el mal vuelve cuando uno se cree a salvo."
                       }
                     },
                     {
@@ -13060,7 +13167,8 @@
                       "miembros": [
                         {
                           "nombre": "Samuel Bernard",
-                          "id": "p101"
+                          "id": "p101",
+                          "comentario": "Cada semana de cordón son letras protestadas en Lyon y barcos pudriéndose en el puerto. Entiendo el miedo; pero también se muere de hambre, y esos muertos nadie los pone en las listas."
                         }
                       ],
                       "quiere": "Abrir los puertos.",
@@ -13077,7 +13185,8 @@
                           "Os pido que se abran las líneas y que se devuelva a los negociantes la libertad de circular. El crédito del reino también depende de ellos."
                         ],
                         "firma": "Samuel Bernard, en nombre de los negociantes",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Mantener el cordón es arruinar Provenza y el Lyonnais para protegerlos de un mal que ya se ha ido."
                       }
                     }
                   ],
@@ -13263,9 +13372,22 @@
                         "id": "p35",
                         "nombre": "Claude Dodart",
                         "papel": "Primer médico del Rey",
+                        "conf": "licencia",
+                        "comentario": "Los que piden abrir no han visto un bubón. El mal viaja en la ropa, en los fardos, en un viajero que se siente bien. Más distancia y más días: es toda la medicina que tenemos, y conviene no presumir de otra."
+                      },
+                      "desean": "Más tropas en las líneas y cuarentenas más largas, aunque cueste el comercio de un año.",
+                      "carta": {
+                        "membrete": "París, Tullerías, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: respondo de la salud del Rey, y por eso miro el Gévaudan como si estuviera a las puertas de París. El mal se ha escapado ya una vez de Provenza a pesar de las tropas.",
+                          "Pido más hombres en las líneas, cuarentenas más largas y que se queme lo que no pueda airearse. Se perderá un año de comercio. Los años de comercio vuelven."
+                        ],
+                        "firma": "Dodart, primer médico del Rey",
+                        "frase": "Se perderá un año de comercio. Los años de comercio vuelven.",
                         "conf": "licencia"
                       },
-                      "desean": "Más tropas en las líneas y cuarentenas más largas, aunque cueste el comercio de un año."
+                      "temen": "Que un solo fardo de tela lleve el contagio a Lyon y, por el camino real, hasta la cámara del Rey."
                     }
                   ],
                   "pieza": {
@@ -13355,7 +13477,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "decision_corta": "Se mantiene el cordón",
                 "decision_fecha_iso": "1722-01-31",
@@ -13391,12 +13514,14 @@
                         {
                           "nombre": "Felipe II de Orleans",
                           "id": "p03",
-                          "papel": "Ordenó el Visa"
+                          "papel": "Ordenó el Visa",
+                          "comentario": "Yo abrí la puerta a Law y no voy a fingir que entró por la ventana. Que el pequeño cobre, que el especulador pierda, y que el Rey llegue a su mayoría con las cuentas legibles."
                         },
                         {
                           "nombre": "Guillaume Dubois",
                           "id": "p07",
-                          "papel": "Secretario de Exteriores"
+                          "papel": "Secretario de Exteriores",
+                          "comentario": "La deuda es un asunto extranjero: nadie presta ni teme a un reino que no sabe lo que debe. Que los Pâris corten. Y que corten deprisa, antes de que los perjudicados aprendan a juntarse."
                         }
                       ],
                       "quiere": "Cerrar el Sistema sin hundir el crédito del Rey.",
@@ -13414,7 +13539,8 @@
                           "Su Alteza Real confía la ejecución a los Pâris y al contralor general, y espera que el Consejo la apruebe sin dividirse."
                         ],
                         "firma": "Por orden de Su Alteza Real: el cardenal Dubois",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "La vía es la reducción según el origen y la cuantía: respetar al pequeño, recortar al especulador."
                       }
                     },
                     {
@@ -13423,11 +13549,13 @@
                         {
                           "nombre": "Duque de Noailles",
                           "id": "p24",
-                          "papel": "Ex presidente del Consejo de Finanzas"
+                          "papel": "Ex presidente del Consejo de Finanzas",
+                          "comentario": "Yo dejé las finanzas en orden y me las devuelven en cenizas. No me hablen de reducir al sastre y perdonar al príncipe. Los que sacaron el oro en carros tienen nombre, y alguno se sienta en esta mesa."
                         },
                         {
                           "nombre": "Mariscal de Villars",
-                          "id": "p23"
+                          "id": "p23",
+                          "comentario": "Pasé por la rue Quincampoix en carroza y les dije a la cara lo que pensaba de ellos. No tengo una sola acción. Que paguen los que tuvieron muchas, y que paguen sentados, para que duela menos."
                         }
                       ],
                       "quiere": "Que paguen los que se enriquecieron con el papel.",
@@ -13445,7 +13573,8 @@
                           "Es la única manera de que el Visa sea visto como justicia y no como otra bancarrota disfrazada."
                         ],
                         "firma": "El duque de Noailles · el mariscal de Villars",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Pedimos que se imponga sin demora una tasa a los grandes ganadores, sean quienes sean, incluso príncipes de la sangre."
                       }
                     },
                     {
@@ -13453,7 +13582,8 @@
                       "miembros": [
                         {
                           "nombre": "Duque de Saint-Simon",
-                          "id": "p22"
+                          "id": "p22",
+                          "comentario": "Lo dije en 1715 y lo repito: una herida que no se corta se pudre. Anúlese lo que nunca se podrá pagar. Gritarán un mes. Con el Visa gritarán diez años, y además pagaremos a los escribanos."
                         }
                       ],
                       "quiere": "Cortar por lo sano y no prolongar el papel.",
@@ -13471,7 +13601,8 @@
                           "Sé que no me escucharán. Lo digo para que conste."
                         ],
                         "firma": "El duque de Saint-Simon",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Anular una parte del papel sería duro un día y saludable diez años."
                       }
                     },
                     {
@@ -13479,11 +13610,13 @@
                       "miembros": [
                         {
                           "nombre": "Joseph Pâris-Duverney",
-                          "id": "p99"
+                          "id": "p99",
+                          "comentario": "He visto un cochero declarar más papel que su amo. Traed los contratos, el origen y la fecha, y yo os diré cuánto vale cada fortuna. No es crueldad: es aritmética con ochocientos escribanos."
                         },
                         {
                           "nombre": "Antoine Pâris",
-                          "id": "p100"
+                          "id": "p100",
+                          "comentario": "Law nos desterró por decir que su papel era papel. Ahora nos toca contarlo. No busco venganza; pero si alguno de sus amigos esconde un baúl, me alegrará ser yo quien lo abra."
                         }
                       ],
                       "quiere": "Reducir la deuda del papel.",
@@ -13500,7 +13633,8 @@
                           "El trabajo es largo, pero las cuentas lo permiten. Respondemos de él."
                         ],
                         "firma": "Pâris-Duverney · Antoine Pâris",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Así la deuda del Rey baja a lo que puede pagar."
                       }
                     },
                     {
@@ -13508,7 +13642,8 @@
                       "miembros": [
                         {
                           "nombre": "Luis Enrique de Borbón",
-                          "id": "p12"
+                          "id": "p12",
+                          "comentario": "Compré con la ley en la mano y vendí con la ley en la mano. Si ganar fue un delito, que se diga cuándo empezó a serlo. Y que se empiece la lista por orden alfabético, no por orden de envidia."
                         }
                       ],
                       "quiere": "Conservar sus ganancias.",
@@ -13525,7 +13660,8 @@
                           "Pido que se respeten todos los papeles. El crédito del reino depende de ello más que de unas cuantas fortunas."
                         ],
                         "firma": "Luis Enrique de Borbón",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Quien compró acciones lo hizo bajo la ley vigente."
                       }
                     },
                     {
@@ -13534,7 +13670,8 @@
                         {
                           "id": "p162",
                           "nombre": "Le Peletier de La Houssaye",
-                          "papel": "Contralor general hasta abril de 1722"
+                          "papel": "Contralor general hasta abril de 1722",
+                          "comentario": "Cada mañana me esperan los rentistas y cada tarde los tesoreros, y a unos y a otros les prometo lo mismo. Dadme una deuda que se pueda pagar y dejaré de mentir con tanta educación."
                         }
                       ],
                       "quiere": "Pagar las rentas.",
@@ -13551,7 +13688,8 @@
                           "Apoyo el Visa con reducciones y pido que se termine pronto."
                         ],
                         "firma": "Le Peletier de La Houssaye, contralor general",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Cualquier otro camino me deja sin fondos o sin crédito."
                       }
                     }
                   ],
@@ -13866,7 +14004,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "decision_corta": "Visa y reducción",
                 "decision_fecha_iso": "1722-01-31",
@@ -13901,12 +14040,14 @@
                         {
                           "id": "p12",
                           "nombre": "Luis Enrique de Borbón",
-                          "papel": "Jefe del Consejo; gran accionista de la Compañía"
+                          "papel": "Jefe del Consejo; gran accionista de la Compañía",
+                          "comentario": "Me da igual que la capital se llame Nueva Orleans, aunque el nombre es de otra casa. Lo que quiero es ver llegar un barco cargado. Hasta hoy solo he visto salir barcos llenos."
                         },
                         {
                           "id": "p165",
                           "nombre": "Antoine-Denis Raudot",
-                          "papel": "Director de la Compañía, a cargo de la Luisiana"
+                          "papel": "Director de la Compañía, a cargo de la Luisiana",
+                          "comentario": "Leo cartas de la Luisiana desde hace años. Todas piden harina y todas mienten sobre el oro. Pongamos la ciudad en el río, donde pasa lo que haya que pasar, y sabremos por fin si pasa algo."
                         }
                       ],
                       "quiere": "Una colonia rentable.",
@@ -13923,7 +14064,8 @@
                           "Pedimos que se confirme Nueva Orleans como sede del gobierno y de los almacenes de la Compañía."
                         ],
                         "firma": "Raudot, por los directores de la Compañía de las Indias",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Nueva Orleans está mejor situada que Biloxi: más alta, protegida de los temporales de la costa y en el camino natural del Misisipi."
                       },
                       "nota": "Monsieur le Duc salió del Sistema con una fortuna en acciones y quiere que la Compañía vuelva a rendir. Raudot lleva desde 1717 los asuntos de la Luisiana en la dirección, hoy bajo la administración de los comisarios del Rey."
                     },
@@ -13932,7 +14074,8 @@
                       "miembros": [
                         {
                           "id": "p163",
-                          "nombre": "Jean-Baptiste Le Moyne de Bienville"
+                          "nombre": "Jean-Baptiste Le Moyne de Bienville",
+                          "comentario": "Elegí ese recodo del río cuando no había más que cañas. En la costa los barcos fondean lejos y los hombres mueren cerca. Quien quiera la Luisiana, que mire el Misisipi: lo demás es arena."
                         }
                       ],
                       "quiere": "La capital en el río.",
@@ -13949,7 +14092,8 @@
                           "Les ruego que el traslado se haga ya, con los almacenes y la tropa."
                         ],
                         "firma": "Le Moyne de Bienville, comandante general",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "La costa es arena, fiebre y temporales."
                       }
                     },
                     {
@@ -13958,7 +14102,8 @@
                         {
                           "id": "p164",
                           "nombre": "Pierre Le Blond de La Tour",
-                          "papel": "Ingeniero jefe de la colonia; trazó el plano de Nuevo Biloxi"
+                          "papel": "Ingeniero jefe de la colonia; trazó el plano de Nuevo Biloxi",
+                          "comentario": "He medido las dos. En una hay que hacer diques antes que casas; en la otra ya tengo calles, almacén y rada. No defiendo la arena: defiendo no construir una capital dos veces."
                         }
                       ],
                       "quiere": "Tierras y abastecimiento.",
@@ -13975,7 +14120,8 @@
                           "Trasladar ahora la capital al río es obligar a estas gentes a empezar otra vez en un pantano, sin casas ni cosecha. Pedimos que se quede donde está hasta que haya tierras desbrozadas y abastecimiento asegurado."
                         ],
                         "firma": "Le Blond de La Tour, ingeniero jefe, por los habitantes de Biloxi",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Nueva Orleans se anega con cada crecida, y la barra de la desembocadura no deja entrar a los barcos de porte sin aligerarlos."
                       },
                       "nota": "El ingeniero jefe llegó en diciembre de 1720 y presentó en enero de 1721 el plano de Nuevo Biloxi; prefiere la costa al emplazamiento del río."
                     }
@@ -14130,9 +14276,22 @@
                         "id": "p24",
                         "nombre": "Duque de Noailles",
                         "papel": "Ex presidente del Consejo de Finanzas",
+                        "conf": "licencia",
+                        "comentario": "Se han vendido montañas de oro que nadie ha visto y se han mandado colonos sacados de las cárceles. Francia no tiene hoy dinero para sus caminos. Que el Misisipi corra solo: lo hacía muy bien antes de Law."
+                      },
+                      "desean": "Dejar de gastar en una colonia que solo ha dado pérdidas y olvidar el Misisipi de Law.",
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A los señores del Consejo de Regencia",
+                        "parrafos": [
+                          "Señores: discutís dónde poner la capital de una colonia sin preguntaros para qué sirve. Ha devorado hombres, harina y dinero, y no ha devuelto más que prospectos.",
+                          "Déjense allí unos fuertes para que no entre el inglés y tráigase a casa lo demás. Hay provincias en el reino que están menos pobladas que las promesas de Monsieur Law."
+                        ],
+                        "firma": "El duque de Noailles",
+                        "frase": "Hay provincias en el reino que están menos pobladas que las promesas de Monsieur Law.",
                         "conf": "licencia"
                       },
-                      "desean": "Dejar de gastar en una colonia que solo ha dado pérdidas y olvidar el Misisipi de Law."
+                      "temen": "Que otro proyectista vuelva a vender el Misisipi a los franceses y que el Tesoro pague dos veces la misma ilusión."
                     }
                   ],
                   "pieza": {
@@ -14200,7 +14359,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "decision_corta": "Nueva Orleans capital",
                 "decision_fecha_iso": "1722-01-31",
@@ -14234,11 +14394,13 @@
                       "miembros": [
                         {
                           "nombre": "Obispo Soanen de Senez",
-                          "id": "p76"
+                          "id": "p76",
+                          "comentario": "Tengo setenta y cinco años y una diócesis de montaña. ¿Qué pueden quitarme? No apelo por orgullo: apelo porque me piden condenar frases que he predicado toda la vida y que aprendí en san Agustín."
                         },
                         {
                           "nombre": "Obispo Colbert de Montpellier",
-                          "id": "p77"
+                          "id": "p77",
+                          "comentario": "Soy sobrino del gran Colbert y hermano de Torcy: nadie dudará de que sirvo al Rey. Pido un concilio, que es pedir a la Iglesia que se escuche a sí misma. Si eso es rebeldía, hay mucha en la historia eclesiástica."
                         }
                       ],
                       "quiere": "Que el Rey deje de exigir la bula y respete la apelación al concilio.",
@@ -14259,7 +14421,8 @@
                           "Sabemos que Roma se irritará y que Vuestra Alteza tiene razones de Estado para complacerla. Pero una paz comprada con la conciencia de los sacerdotes no dura. Uno de nosotros tiene setenta y cinco años y no espera ya nada de este mundo: rezamos por el Rey y por Vuestra Alteza, y no tememos sufrir por la verdad."
                         ],
                         "firma": "Jean Soanen, obispo de Senez · Charles-Joachim Colbert, obispo de Montpellier",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "La bula condena en bloque ciento una proposiciones del padre Quesnel con una lista de censuras"
                       }
                     },
                     {
@@ -14267,11 +14430,13 @@
                       "miembros": [
                         {
                           "nombre": "Cardenal de Bissy (Obispo de Meaux)",
-                          "id": "p75"
+                          "id": "p75",
+                          "comentario": "Roma ha hablado y los obispos han recibido lo que dijo. ¿Qué más falta? Llaman paz a no nombrar el error, y mientras tanto el error da clase en los seminarios."
                         },
                         {
                           "nombre": "Armand Gaston de Rohan",
-                          "id": "p32"
+                          "id": "p32",
+                          "comentario": "No me gustan los gritos, y menos en teología. Pero hay una autoridad y hay que obedecerla con buenos modales. Que los apelantes se sometan; yo mismo les abriré la puerta y no preguntaré cuánto tardaron."
                         }
                       ],
                       "quiere": "Imponer la bula.",
@@ -14292,7 +14457,8 @@
                           "Roma tiene un papa nuevo y mira a Francia. Su Eminencia el cardenal Dubois ha recibido el capelo de sus manos, y la paz con la Santa Sede vale más que la satisfacción de unos pocos. La firmeza de hoy evita las divisiones de mañana: una herejía tolerada en los seminarios se convierte en un partido en las parroquias."
                         ],
                         "firma": "El cardenal de Bissy · el cardenal de Rohan",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "La bula la han recibido el Papa, la casi totalidad de los obispos de la cristiandad y la gran mayoría de los de Francia."
                       }
                     },
                     {
@@ -14300,7 +14466,8 @@
                       "miembros": [
                         {
                           "nombre": "Cardenal de Noailles (Arzobispo de París)",
-                          "id": "p73"
+                          "id": "p73",
+                          "comentario": "Unos me llaman hereje y otros traidor, y todos en nombre de la caridad. He firmado con explicaciones porque creo en las explicaciones. Si alguien tiene un remedio mejor que el silencio, que lo diga bajito."
                         }
                       ],
                       "quiere": "La paz en su diócesis.",
@@ -14321,7 +14488,8 @@
                           "Tengo setenta años y veintisiete en esta silla. En Roma se me tiene por sospechoso y en París por blando, y sé que hay quien me acusará de lo que hice por obediencia. Solo ruego a Vuestra Alteza que me deje terminar en paz la obra de la paz."
                         ],
                         "firma": "Louis-Antoine, cardenal de Noailles, arzobispo de París",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Una apelación a un concilio que no se reunirá nunca no es un remedio: es una guerra sin fin."
                       }
                     }
                   ],
@@ -14374,7 +14542,8 @@
                         "id": "p03",
                         "nombre": "Felipe II de Orleans",
                         "papel": "Regente",
-                        "conf": "establecido"
+                        "conf": "establecido",
+                        "comentario": "No he leído las ciento una proposiciones y sospecho que quienes más gritan tampoco. Pido una cosa a los dos bandos: callarse. Es lo único que les parece herético a todos por igual."
                       },
                       "desean": "La paz religiosa del acomodo de 1720: que nadie hable y nadie sea perseguido."
                     },
@@ -14571,9 +14740,22 @@
                         "id": "p07",
                         "nombre": "Guillaume Dubois",
                         "papel": "Cardenal y Ministro de Estado",
+                        "conf": "licencia",
+                        "comentario": "En Roma todo se puede explicar si se pide con tiempo y con el embajador adecuado. El Papa no retirará la bula, pero puede aclararla. Quien acepte la aclaración tendrá paz; quien la rechace se habrá quedado sin excusa."
+                      },
+                      "desean": "Cerrar la querella desde Roma: una explicación de la bula que los apelantes puedan firmar.",
+                      "carta": {
+                        "membrete": "París, Palais-Royal, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: el silencio de 1720 es una tregua, y las treguas se gastan. Tengo en Roma amigos recientes y conviene usarlos antes de que se enfríen.",
+                          "Pidamos al Santo Padre una explicación de la bula, breve y en buen latín, y una amnistía para quien la firme. A los apelantes de buena fe les bastará. A los otros los conoceremos por fin por su nombre."
+                        ],
+                        "firma": "El cardenal Dubois",
+                        "frase": "El silencio de 1720 es una tregua, y las treguas se gastan.",
                         "conf": "licencia"
                       },
-                      "desean": "Cerrar la querella desde Roma: una explicación de la bula que los apelantes puedan firmar."
+                      "temen": "Que el silencio dure lo que dure la Regencia y que la querella le estalle al Rey en las manos el día de su mayoría."
                     }
                   ],
                   "pieza": {
@@ -14659,7 +14841,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "decision_corta": "Se mantiene el acomodo",
                 "decision_fecha_iso": "1722-01-31",
@@ -14693,11 +14876,13 @@
                       "miembros": [
                         {
                           "nombre": "Guillaume Dubois",
-                          "id": "p07"
+                          "id": "p07",
+                          "comentario": "Hijo de un boticario de Brive, me recuerdan. Perfectamente. Por eso no pido un favor para Dubois: pido el sitio de la púrpura. Si les cuesta mirarme a mí, que miren el sombrero."
                         },
                         {
                           "nombre": "Armand Gaston de Rohan",
-                          "id": "p32"
+                          "id": "p32",
+                          "comentario": "Para un Rohan no es una novedad pasar delante. Entro porque me corresponde y porque alguien ha de hacerlo sin levantar la voz. Lo que los duques discuten a Dubois, a mí no se atreverán a decírmelo."
                         }
                       ],
                       "quiere": "El asiento y la precedencia.",
@@ -14715,7 +14900,8 @@
                           "No se trata de nuestra persona, sino de la dignidad de la Iglesia y del servicio del Rey."
                         ],
                         "firma": "El cardenal Dubois · el cardenal de Rohan",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "La púrpura no se sienta detrás de nadie, ni en Roma ni en Madrid ni en Viena."
                       }
                     },
                     {
@@ -14723,15 +14909,18 @@
                       "miembros": [
                         {
                           "nombre": "Louis de Rouvroy",
-                          "id": "p22"
+                          "id": "p22",
+                          "comentario": "Me escriben a Madrid lo que se trama en mi ausencia. Que el Regente ame a Dubois es una debilidad; que lo ponga por delante de los pares es una mancha. Aplácese al menos hasta que yo vuelva para decirlo."
                         },
                         {
                           "nombre": "Claude Louis Hector de Villars",
-                          "id": "p23"
+                          "id": "p23",
+                          "comentario": "He tomado plazas con menos ceremonia que la que hace falta para sentarse aquí. No cedo mi puesto a un cardenal hecho ayer. Que esperen a que el Rey sea mayor: él sabrá quién le ganó Denain."
                         },
                         {
                           "nombre": "Adrien Maurice de Noailles",
-                          "id": "p24"
+                          "id": "p24",
+                          "comentario": "Mi tío es cardenal y jamás se le ocurrió pasar por delante de los pares en el Consejo. No tengo nada contra la púrpura. Tengo algo contra la prisa con que se la quiere usar."
                         }
                       ],
                       "quiere": "No ceder el paso.",
@@ -14748,7 +14937,8 @@
                           "No nos negamos a servir. Nos negamos a servir humillados."
                         ],
                         "firma": "El mariscal de Villars · el duque de Noailles, también por el duque de Saint-Simon, ausente en Madrid",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Si se les da entrada con precedencia, no podremos sentarnos detrás de ellos sin deshonrarnos."
                       }
                     },
                     {
@@ -14756,7 +14946,8 @@
                       "miembros": [
                         {
                           "nombre": "Felipe II de Orleans",
-                          "id": "p03"
+                          "id": "p03",
+                          "comentario": "Necesito a Dubois sentado donde se decide y a los duques sentados donde se vean. Si tengo que elegir, me quedo con el que trabaja. Pero preferiría no tener que elegir antes de la cena."
                         }
                       ],
                       "quiere": "Un consejo útil.",
@@ -14773,7 +14964,8 @@
                           "Espera que los duques y mariscales comprendan que la utilidad del consejo está por encima de las cuestiones de etiqueta."
                         ],
                         "firma": "Por orden de Su Alteza Real",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Si el cardenal entra, los asuntos entrarán con él."
                       }
                     }
                   ],
@@ -14886,9 +15078,22 @@
                         "id": "p161",
                         "nombre": "Marqués de Torcy",
                         "papel": "Ministro de Estado",
+                        "conf": "licencia",
+                        "comentario": "He visto a mi padre y a mi tío gobernar desde un taburete. El poder no depende de la silla. Dadle a Dubois un sitio aparte, sin nombre, y los duques tendrán que discutir de negocios, que es lo que temen."
+                      },
+                      "desean": "Un consejo útil con Dubois dentro y sin tocar la precedencia de los pares.",
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: los ministros de Estado se han sentado siempre sin preguntar delante de quién. Hágase lo mismo con el cardenal: un puesto junto a los papeles, sin rango declarado.",
+                          "Nadie habrá cedido y nadie habrá ganado. Es poco brillante, lo sé, pero el lunes podríamos hablar de Cambrai."
+                        ],
+                        "firma": "Colbert de Torcy",
+                        "frase": "Nadie habrá cedido y nadie habrá ganado.",
                         "conf": "licencia"
                       },
-                      "desean": "Un consejo útil con Dubois dentro y sin tocar la precedencia de los pares."
+                      "temen": "Que una querella de sillas vacíe el Consejo y deje los asuntos sin nadie que los conozca."
                     },
                     {
                       "id": "c",
@@ -15034,9 +15239,22 @@
                         "id": "p03",
                         "nombre": "Felipe II de Orleans",
                         "papel": "Regente",
+                        "conf": "licencia",
+                        "comentario": "¿No quieren pasar detrás de un cardenal? Pues que se sienten junto a un par. Un ducado para cada sombrero, y que cuenten la antigüedad como la cuentan siempre. Se quedarán sin argumento, y Saint-Simon, sin sueño."
+                      },
+                      "desean": "Cardenales en el consejo sin tocar la regla de los pares: todos iguales, cada uno en el puesto de su título.",
+                      "carta": {
+                        "membrete": "París, Palais-Royal, enero de 1722",
+                        "destinatario": "A los duques y pares del Consejo de Regencia",
+                        "parrafos": [
+                          "Señores: el arzobispo de París se sienta entre vosotros como duque de Saint-Cloud, y a nadie le ha parecido nunca una humillación. Hagamos con los cardenales del Consejo lo que el difunto Rey hizo con él.",
+                          "Serán pares, y pares recientes. Se sentarán donde diga la fecha de su título, que es la regla que vosotros mismos defendéis."
+                        ],
+                        "firma": "Por orden de Su Alteza Real: La Vrillière",
+                        "frase": "Se sentarán donde diga la fecha de su título, que es la regla que vosotros mismos defendéis.",
                         "conf": "licencia"
                       },
-                      "desean": "Cardenales en el consejo sin tocar la regla de los pares: todos iguales, cada uno en el puesto de su título."
+                      "temen": "Que los duques se marchen en bloque y que el Regente parezca haber cambiado a la nobleza por un ministro."
                     }
                   ],
                   "pieza": {
@@ -15103,7 +15321,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "decision_corta": "Entrada de los cardenales",
                 "decision_fecha_iso": "1722-02-01",
@@ -15138,7 +15357,8 @@
                       "miembros": [
                         {
                           "nombre": "Guillaume Dubois",
-                          "id": "p07"
+                          "id": "p07",
+                          "comentario": "Un congreso es una comida: se invita cuando los platos están hechos. Que en Cambrai esperen, paseen y se quejen de la posada. Mientras tanto yo escribo a tres cortes, y las tres creen ser la única."
                         }
                       ],
                       "quiere": "Ganar tiempo sin romper.",
@@ -15157,7 +15377,8 @@
                           "Propongo lo que se hace en todas las grandes negociaciones: arreglarlo todo antes, corte por corte, en secreto. Arrancar a Viena las investiduras con la presión de Londres, convencer a Madrid de que Gibraltar se trate aparte con los ingleses, y abrir Cambrai solo para firmar. Ganar tiempo no es perderlo, Monseñor; es elegir el momento."
                         ],
                         "firma": "El cardenal Dubois",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Cambrai es exactamente el lugar donde nos obligarían a elegir."
                       }
                     },
                     {
@@ -15165,7 +15386,8 @@
                       "miembros": [
                         {
                           "nombre": "Felipe V",
-                          "id": "p40"
+                          "id": "p40",
+                          "comentario": "Tengo una carta del rey Jorge y me dicen que no significa lo que dice. Pues que se lea en público, en Cambrai, delante de todos. Un rey no debería temer sus propias palabras."
                         }
                       ],
                       "quiere": "Gibraltar e Italia.",
@@ -15184,7 +15406,8 @@
                           "Os he dado a mi hija, que será reina de Francia, y he recibido a la vuestra como princesa de Asturias. Nuestras casas son una. Espero que en Cambrai Francia hable con la voz de España y no con la de Londres."
                         ],
                         "firma": "Yo el Rey",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "La Reina y yo la tenemos por promesa de rey."
                       }
                     },
                     {
@@ -15192,7 +15415,8 @@
                       "miembros": [
                         {
                           "nombre": "Luke Schaub",
-                          "id": "p39"
+                          "id": "p39",
+                          "comentario": "Me llevo muy bien con el cardenal: los dos preferimos las conversaciones a las sesiones. Gibraltar no puede ni nombrarse. No es que mi Rey no quiera hablar; es que después tendría que oír al Parlamento."
                         }
                       ],
                       "quiere": "No ceder Gibraltar.",
@@ -15211,7 +15435,8 @@
                           "Por eso os ruego que el congreso espere a que las investiduras estén entregadas y a que Madrid acepte tratar Gibraltar aparte, directamente con nosotros. Así la alianza que Vuestra Alteza construyó con el difunto lord Stanhope saldrá entera de Cambrai."
                         ],
                         "firma": "Luke Schaub, ministro de Su Majestad Británica",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Llevar Gibraltar a Cambrai no lo devolvería: solo rompería el congreso."
                       }
                     },
                     {
@@ -15219,7 +15444,8 @@
                       "miembros": [
                         {
                           "nombre": "Marqués de Torcy",
-                          "id": "p161"
+                          "id": "p161",
+                          "comentario": "El difunto Rey me enseñó que un mediador que se queda quieto acaba siendo el pagador. Italia se puede arreglar; Gibraltar, no. Hagamos lo posible antes de que Madrid y Viena descubran que no nos necesitan."
                         }
                       ],
                       "quiere": "Que Francia arregle Italia entre Madrid y Viena y deje Gibraltar a los ingleses.",
@@ -15237,7 +15463,8 @@
                           "El peligro de verdad no es un congreso que fracase. Es que un día Madrid, cansada de esperar, envíe a alguien a Viena y los dos se entiendan sin nosotros. Ese día todo lo ganado desde 1718 se habrá perdido."
                         ],
                         "firma": "Colbert de Torcy",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "En Cambrai hay dos asuntos, y solo uno es nuestro."
                       }
                     }
                   ],
@@ -15416,9 +15643,22 @@
                         "id": "p159",
                         "nombre": "Mariscal d'Huxelles",
                         "papel": "Mariscal de Francia",
+                        "conf": "licencia",
+                        "comentario": "Dos años lleva Cambrai abierto para los posaderos y cerrado para la paz. Yo estuve en Utrecht: allí al menos se discutía. Que vuelvan todos a casa y que cada uno arregle lo suyo por carta."
+                      },
+                      "desean": "Dejar de esperar un congreso que no llega.",
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: un congreso convocado hace dos años y que no se abre ya no es una promesa de paz. Es una prueba de que no la hay.",
+                          "Ciérrese sin ruido. Trátese con Viena de Italia y con Madrid de lo demás, de corte a corte y por escrito. Perderemos el título de mediadores, que hoy solo nos sirve para recibir las quejas de todos."
+                        ],
+                        "firma": "El mariscal d'Huxelles",
+                        "frase": "Perderemos el título de mediadores, que hoy solo nos sirve para recibir las quejas de todos.",
                         "conf": "licencia"
                       },
-                      "desean": "Dejar de esperar un congreso que no llega."
+                      "temen": "Que Francia gaste su crédito de mediadora en una sala vacía y que se le eche la culpa del fracaso."
                     },
                     {
                       "id": "d",
@@ -15590,7 +15830,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "decision_corta": "Cambrai se retrasa",
                 "decision_fecha_iso": "1722-01-31",
@@ -15714,11 +15955,13 @@
                       "miembros": [
                         {
                           "nombre": "Guillaume Dubois",
-                          "id": "p07"
+                          "id": "p07",
+                          "comentario": "Entrar por detrás de Rohan, como quien trae su capa. No. Si la púrpura vale, vale para los dos el mismo día. Y si no vale para mí, que me lo diga el Papa y no el duque de Noailles."
                         },
                         {
                           "nombre": "Armand Gaston de Rohan",
-                          "id": "p32"
+                          "id": "p32",
+                          "comentario": "Me piden que entre el primero para que el otro encuentre la silla caliente. Lo haría por el Regente, pero me gusta poco servir de escalón. Juntos, y con el rango dicho en voz alta: así no quedan deudas."
                         }
                       ],
                       "quiere": "Entrar con la precedencia de la púrpura, sin rebajas.",
@@ -15736,7 +15979,8 @@
                           "Un consejo donde los duques deciden quién se sienta dónde no es el consejo del Rey, sino el suyo."
                         ],
                         "firma": "El cardenal Dubois · el cardenal de Rohan",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Hacerlo de otro modo sería reconocer que el rango del cardenal se discute, y el Santo Padre no lo entendería."
                       }
                     },
                     {
@@ -15744,11 +15988,13 @@
                       "miembros": [
                         {
                           "nombre": "Felipe II de Orleans",
-                          "id": "p03"
+                          "id": "p03",
+                          "comentario": "Primero Rohan, que es tan gran señor que nadie se atreverá a moverse. Dos semanas después, Dubois, por la puerta que ya estará abierta. Los duques se enfadarán dos veces, pero la segunda con menos aliento."
                         },
                         {
                           "nombre": "Louis Phélypeaux (La Vrillière)",
-                          "id": "p29"
+                          "id": "p29",
+                          "comentario": "Yo llevo el registro, así que veré los huecos antes que nadie. Si Monseñor de Rohan entra el primero, escribiré su nombre tras los príncipes y al domingo siguiente será costumbre. La tinta seca muy deprisa."
                         }
                       ],
                       "quiere": "Que Rohan abra la puerta y Dubois entre después sin ruido.",
@@ -15765,7 +16011,8 @@
                           "Quien quiera protestar podrá hacerlo. Su Alteza Real no piensa obligar a nadie a venir."
                         ],
                         "firma": "Por orden de Su Alteza Real · La Vrillière",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Entonces su entrada no será una novedad, sino una costumbre."
                       }
                     },
                     {
@@ -15773,20 +16020,24 @@
                       "miembros": [
                         {
                           "nombre": "Claude Louis Hector de Villars",
-                          "id": "p23"
+                          "id": "p23",
+                          "comentario": "En el ejército el que llega primero coge el mejor sitio y nadie saca un árbol genealógico. Hágase igual aquí. Si me obligan a pasar detrás del señor Dubois, descubriré que tengo mucho que hacer en Provenza."
                         },
                         {
                           "nombre": "Adrien Maurice de Noailles",
-                          "id": "p24"
+                          "id": "p24",
+                          "comentario": "Sin rango, me siento. Con rango, me voy. No es capricho: si cedo hoy, mi hijo cederá siempre. Lo curioso es que en la mesa nadie pregunta qué opinan los cardenales de los asuntos."
                         },
                         {
                           "nombre": "Louis-Antoine de Pardaillan",
                           "id": "p21",
-                          "papel": "Duque de Antin"
+                          "papel": "Duque de Antin",
+                          "comentario": "He pasado la vida evitando estas escenas y construyendo jardines, que discuten menos. Una mesa redonda y cada uno donde caiga: ya la haría yo mismo, si el problema fuera de carpintería."
                         },
                         {
                           "nombre": "Camille d'Hostun, duque y mariscal de Tallard",
-                          "id": "p160"
+                          "id": "p160",
+                          "comentario": "Me he retirado de casi todo y pensaba morir sin otra querella. Pero un mariscal no se levanta de su silla para dársela a nadie. Que no haya sillas señaladas y no habrá mariscales de pie."
                         }
                       ],
                       "quiere": "Que los cardenales se sienten sin rango o que no se sienten.",
@@ -15803,7 +16054,8 @@
                           "Si se les da la precedencia, no podremos sentarnos. No será desobediencia, sino la única manera que tenemos de no deshonrarnos."
                         ],
                         "firma": "El mariscal de Villars · el duque de Noailles · el duque de Antin",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Así nadie cede y nadie gana."
                       }
                     },
                     {
@@ -15811,12 +16063,14 @@
                       "miembros": [
                         {
                           "nombre": "Henri François d'Aguesseau",
-                          "id": "p141"
+                          "id": "p141",
+                          "comentario": "No discuto a los cardenales su dignidad. Discuto que la justicia del Rey tenga que ponerse en pie para verlos pasar. Si no puedo impedirlo, no quiero al menos autorizarlo con mi presencia."
                         },
                         {
                           "nombre": "Guillaume-François Joly de Fleury",
                           "id": "p144",
-                          "papel": "Procurador general"
+                          "papel": "Procurador general",
+                          "comentario": "Hay ejemplos para todo, y los he leído. El de 1624 deja a salvo los derechos de la Corona; los demás los dejan en el olvido. El canciller hace bien en no crear uno nuevo con su propia persona."
                         }
                       ],
                       "quiere": "Que los cardenales se sienten, pero sin la toga detrás de ellos.",
@@ -15834,7 +16088,8 @@
                           "Así nadie cede en público, nadie protesta, y el día en que esta cuestión se resuelva con más calma, el canciller podrá volver a su silla sin que nadie pueda decir que la perdió. En 1624 el condestable cedió a Richelieu «sin que sirviera de precedente»: os pido algo menos, que no ceda nadie."
                         ],
                         "firma": "D'Aguesseau, canciller de Francia",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "No es un consejero más: es la boca del Rey en materia de justicia."
                       }
                     }
                   ],
@@ -16118,9 +16373,22 @@
                         "id": "p22",
                         "nombre": "Duque de Saint-Simon",
                         "papel": "Par y consejero de Regencia",
+                        "conf": "licencia",
+                        "comentario": "Si hay que tragar la púrpura, que nos la sirvan con el bonete. Llevamos años pidiendo que el primer presidente se descubra ante los pares. Un sapo por una justicia: es mal menú, pero hoy no hay otro."
+                      },
+                      "desean": "Un rango por otro: que los pares cedan ante la púrpura, pero no ante la toga.",
+                      "carta": {
+                        "membrete": "Madrid, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: me dicen que los cardenales van a entrar. No diré desde aquí lo que pienso de ello, porque la carta no llegaría. Diré solo lo que cuesta: hiere a los pares en lo único que les queda.",
+                          "Hay una manera de curar esa herida el mismo día. El bonete está pendiente desde antes de vuestra regencia. Fallad por nosotros, que el primer presidente se descubra, y los duques podrán volver a casa habiendo ganado algo."
+                        ],
+                        "firma": "El duque de Saint-Simon",
+                        "frase": "Hay una manera de curar esa herida el mismo día.",
                         "conf": "licencia"
                       },
-                      "desean": "Un rango por otro: que los pares cedan ante la púrpura, pero no ante la toga."
+                      "temen": "Perder un puesto ante los cardenales y seguir, además, esperando la reparación que se les debe frente al Parlamento."
                     },
                     {
                       "id": "e",
@@ -16739,7 +17007,8 @@
                         "conf": "probable"
                       }
                     ]
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "¿Dónde se sienta un cardenal?"
               },
@@ -16774,7 +17043,8 @@
                       "miembros": [
                         {
                           "nombre": "Felipe II de Orleans",
-                          "id": "p03"
+                          "id": "p03",
+                          "comentario": "Se han ido con mucha dignidad y sin decir cuándo vuelven. Perfecto. Hay más sitio para las piernas y menos discursos. Al que me pregunte por ellos le diré que los echo de menos el día de pagar las pensiones."
                         }
                       ],
                       "quiere": "Seguir sin ellos y no darles importancia.",
@@ -16791,7 +17061,8 @@
                           "Las puertas siguen abiertas. Quien quiera volver, volverá a su sitio, que es el que el Rey le dio."
                         ],
                         "firma": "Por orden de Su Alteza Real",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Quien no viene no cobra: es lo justo y no necesita más castigo."
                       }
                     },
                     {
@@ -16799,7 +17070,8 @@
                       "miembros": [
                         {
                           "nombre": "Guillaume Dubois",
-                          "id": "p07"
+                          "id": "p07",
+                          "comentario": "Osuna escribe a su rey todas las semanas. Si no le cuento yo quiénes son los ausentes, se lo contarán ellos. No es una denuncia: es llegar primero, que en diplomacia viene a ser lo mismo que tener razón."
                         }
                       ],
                       "quiere": "Que Madrid vea a los ausentes como una cábala contra la Infanta.",
@@ -16817,7 +17089,8 @@
                           "Si Felipe V da su desaprobación a esos señores, no les quedará más tribuna que sus cenas."
                         ],
                         "firma": "El cardenal Dubois",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Conviene que sepa por nosotros, y antes que por ellos, quiénes son los amigos de España en este reino y quiénes no."
                       }
                     },
                     {
@@ -16825,20 +17098,24 @@
                       "miembros": [
                         {
                           "nombre": "Claude Louis Hector de Villars",
-                          "id": "p23"
+                          "id": "p23",
+                          "comentario": "No conspiro: me quedo en casa. Que me llame el Regente a solas y verá si sigo siendo su servidor. Pero que no me pida que vuelva a esa mesa a contarle la guerra a un cardenal que nunca la ha visto."
                         },
                         {
                           "nombre": "Adrien Maurice de Noailles",
-                          "id": "p24"
+                          "id": "p24",
+                          "comentario": "Se nos trata de cábala por no asistir a una reunión. He servido al Regente cuando servirle era peligroso. Basta una conversación, sin testigos y sin Dubois, y se arreglará lo que no arreglan diez sesiones."
                         },
                         {
                           "nombre": "Camille d'Hostun, duque y mariscal de Tallard",
-                          "id": "p160"
+                          "id": "p160",
+                          "comentario": "A mi edad un hombre no se subleva, se acuesta temprano. Me gustaría conservar la pensión y el buen nombre. Si el Regente me recibe, iré; y si me ofrece un sillón lejos de los cardenales, me sentaré."
                         },
                         {
                           "nombre": "Louis-Antoine de Pardaillan",
                           "id": "p21",
-                          "papel": "Duque de Antin"
+                          "papel": "Duque de Antin",
+                          "comentario": "Tengo a mi cargo los edificios del Rey y mucho que preparar si la corte se mueve. Para eso no necesito asiento en el Consejo. Que me dejen mis obras y no se hable más de rangos."
                         }
                       ],
                       "quiere": "Que el Regente los llame y les devuelva su rango.",
@@ -16855,7 +17132,8 @@
                           "Lo único que pedimos es no ser tratados como rebeldes por defender lo que el difunto Rey nos dio."
                         ],
                         "firma": "El mariscal de Villars · el duque de Noailles · el mariscal de Tallard",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Hay maneras de servir que no pasan por sentarse detrás de un cardenal: el ejército, las provincias, los consejos particulares."
                       }
                     }
                   ],
@@ -16984,9 +17262,22 @@
                         "id": "p07",
                         "nombre": "Guillaume Dubois",
                         "papel": "Cardenal y Ministro de Estado",
+                        "conf": "licencia",
+                        "comentario": "Uno al campo, dos sin pensión, y los demás recuperarán la salud de repente. No lo pido por mí. Lo pido porque un gobierno que se deja plantar una vez será plantado siempre, y en febrero del año que viene el Rey es mayor."
+                      },
+                      "desean": "Que la protesta cueste cara y nadie la repita.",
+                      "carta": {
+                        "membrete": "París, febrero de 1722. Nota reservada",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: vuestra risa es una respuesta para los salones, no para el gobierno. Quienes el día 22 dejaron la silla vacía se visitan, cenan juntos y cuentan los que son.",
+                          "Retírense dos pensiones, quítese un gobierno, envíese a uno a sus tierras a tomar el aire. Nadie los llorará más de una semana, y los demás encontrarán el camino del Consejo."
+                        ],
+                        "firma": "El cardenal Dubois",
+                        "frase": "Vuestra risa es una respuesta para los salones, no para el gobierno.",
                         "conf": "licencia"
                       },
-                      "desean": "Que la protesta cueste cara y nadie la repita."
+                      "temen": "Que el ejemplo cunda, que otros dejen su silla vacía y que el Consejo muera sin que nadie lo haya suprimido."
                     },
                     {
                       "id": "c",
@@ -17117,7 +17408,8 @@
                         "id": "p161",
                         "nombre": "Marqués de Torcy",
                         "papel": "Ministro de Estado",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "comentario": "Los conozco a todos desde hace treinta años. Ninguno quiere derribar al Regente; todos quieren que los llame por su nombre. Dos horas de audiencia por cabeza y una misión honrosa. He firmado paces más difíciles."
                       },
                       "desean": "Volver a servir sin humillarse."
                     }
@@ -17371,7 +17663,8 @@
                         "conf": "probable"
                       }
                     ]
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "Trece sillas vacías desde que entró Dubois."
               },
@@ -17408,7 +17701,8 @@
                       "miembros": [
                         {
                           "nombre": "Guillaume Dubois",
-                          "id": "p07"
+                          "id": "p07",
+                          "comentario": "Un hombre virtuoso, no lo niego; y un estorbo, tampoco. Quien guarda los sellos ha de usarlos sin suspirar. Que se lleve su virtud a Fresnes, donde ya la conocen, y que deje aquí la cera."
                         }
                       ],
                       "quiere": "Los sellos en manos dóciles y el canciller lejos de París.",
@@ -17427,7 +17721,8 @@
                           "Monsieur d'Armenonville guardará los sellos sin hacer política con ellos; lo conocéis, trabaja y calla. Monsieur d'Aguesseau estará mejor en Fresnes, entre sus libros, que en París entre los descontentos; allí estuvo dos años y volvió cuando Vuestra Alteza lo quiso. Hacerlo ahora, con todo lo demás, cuesta un solo ruido. Hacerlo más tarde costará dos."
                         ],
                         "firma": "El cardenal Dubois",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Un canciller que se sienta de mala gana y habla bien alto fuera del Consejo no sirve al Rey: sirve a los que no vienen, y les presta la autoridad de la justicia."
                       }
                     },
                     {
@@ -17435,15 +17730,18 @@
                       "miembros": [
                         {
                           "nombre": "Henri François d'Aguesseau",
-                          "id": "p141"
+                          "id": "p141",
+                          "comentario": "No pediré quedarme. Ya sé lo que es Fresnes: tengo allí libros y a mis hijos. Pero si me quitan los sellos, que quede escrito que fue por haber defendido el sitio de la justicia, y no por haber fallado en él."
                         },
                         {
                           "nombre": "Primer Presidente de Mesmes",
-                          "id": "p60"
+                          "id": "p60",
+                          "comentario": "El Parlamento no se mezcla en los nombramientos del Rey, salvo cuando le conciernen, que es siempre. Mudar de guardasellos cada invierno hace que nadie sepa quién sella ni qué vale lo sellado."
                         },
                         {
                           "nombre": "Guillaume-François Joly de Fleury",
-                          "id": "p144"
+                          "id": "p144",
+                          "comentario": "Trabajo con el canciller cada semana. Se puede discutir su lentitud, nunca su rectitud. Si cae por una silla, los jueces de provincia entenderán que la justicia también se sienta donde le manden."
                         }
                       ],
                       "quiere": "Que el canciller conserve los sellos y su rango.",
@@ -17461,7 +17759,8 @@
                           "El Parlamento ha registrado lo que Vuestra Alteza le ha pedido estos dos años, incluso lo que le costaba. Pedimos que no se le dé motivo para lamentarlo, ni a los que lo miran desde las provincias razón para pensar que la toga solo sirve mientras calla."
                         ],
                         "firma": "Por la toga de París · Joly de Fleury, procurador general",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "El canciller es la cabeza de toda la justicia del Rey; los parlamentos, los presidiales y los bailíos juzgan en su nombre."
                       }
                     },
                     {
@@ -17469,7 +17768,8 @@
                       "miembros": [
                         {
                           "nombre": "Joseph Fleuriau d'Armenonville",
-                          "id": "p25"
+                          "id": "p25",
+                          "comentario": "Quiero los sellos, sería ridículo negarlo. Pero no quiero recibirlos de un hombre al que esa misma noche metan en un coche. Déjenlo en París, que se queje un poco: me hará parecer mejor."
                         }
                       ],
                       "quiere": "Los sellos, sin cargar con el destierro de nadie.",
@@ -17487,7 +17787,8 @@
                           "Serviré en cualquier caso, Monseñor; pero serviría mejor con la toga tranquila que con la toga ofendida."
                         ],
                         "firma": "Fleuriau d'Armenonville",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Si entro en el cargo el mismo día en que él sale desterrado, entraré como el hombre del cardenal, y cada carta que selle se leerá así."
                       }
                     }
                   ],
@@ -17782,9 +18083,22 @@
                         "id": "p141",
                         "nombre": "Henri François d'Aguesseau",
                         "papel": "Canciller de Francia",
+                        "conf": "licencia",
+                        "comentario": "Tengo un consejo que presidir, y allí nadie me disputa la silla. Déjeseme en los asuntos de justicia y no se me convoque cuando se sienten los cardenales. No es una victoria. Es una manera de seguir sirviendo."
+                      },
+                      "desean": "Servir al Rey sin ceder el paso a un cardenal.",
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: no pido que se me dé la razón contra los cardenales. Pido que no se me ponga cada domingo en el trance de discutirla.",
+                          "El Consejo privado tiene pleitos atrasados para muchos años. Dejadme allí con los sellos y dispensadme del otro cuando ellos asistan. Vuestra Alteza tendrá paz en su mesa, y el Rey, sus sentencias."
+                        ],
+                        "firma": "D'Aguesseau, canciller de Francia",
+                        "frase": "Vuestra Alteza tendrá paz en su mesa, y el Rey, sus sentencias.",
                         "conf": "licencia"
                       },
-                      "desean": "Servir al Rey sin ceder el paso a un cardenal."
+                      "temen": "Tener que escoger entre el destierro y una silla que rebaje la justicia del Rey delante de toda la corte."
                     }
                   ],
                   "pieza": {
@@ -18016,7 +18330,8 @@
                         "conf": "probable"
                       }
                     ]
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "Dubois pide los sellos del canciller."
               },
@@ -18051,16 +18366,19 @@
                       "miembros": [
                         {
                           "nombre": "Armand Gaston de Rohan",
-                          "id": "p32"
+                          "id": "p32",
+                          "comentario": "El Rey tiene doce años y pronto tendrá pecados. La Compañía sabe escuchar a los reyes sin asustarse ni asustarlos. El padre de Linières no hará ruido, y Roma sabrá apreciar que hayamos pensado en ella."
                         },
                         {
                           "nombre": "Padre de Linières",
                           "id": "p44",
-                          "papel": "Jesuita"
+                          "papel": "Jesuita",
+                          "comentario": "No he pedido este honor y dormiría mejor sin él. Si me llaman, enseñaré al Rey a examinar su conciencia, no la de sus ministros. De lo que dicen de la Compañía responderé en mi confesionario: escuchando."
                         },
                         {
                           "nombre": "Guillaume Dubois",
-                          "id": "p07"
+                          "id": "p07",
+                          "comentario": "No me importa quién absuelva al Rey, sino quién se alegre de ello. Si es un jesuita, se alegran Roma y Madrid en una sola tarde. ¿Cuántos nombramientos conocéis que contenten a dos cortes y cuesten una sotana?"
                         }
                       ],
                       "quiere": "Devolver el confesor del Rey a la Compañía.",
@@ -18078,7 +18396,8 @@
                           "Lo contrario sería decir a Europa que en Francia los apelantes siguen teniendo la conciencia del Rey."
                         ],
                         "firma": "El cardenal de Rohan, Gran Limosnero de Francia",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Un jesuita junto al Rey será la mejor respuesta a Roma y a Madrid, que han visto con buenos ojos las bodas y el capelo."
                       }
                     },
                     {
@@ -18086,7 +18405,8 @@
                       "miembros": [
                         {
                           "nombre": "Cardenal de Noailles (Arzobispo de París)",
-                          "id": "p73"
+                          "id": "p73",
+                          "comentario": "El abate Fleury ha confesado al Rey seis años sin que nadie tuviera que hablar de ello. Es el mejor elogio de un confesor. Para tomar el relevo tengo diez sacerdotes así; ninguno tiene un general en Roma."
                         }
                       ],
                       "quiere": "Un sacerdote secular de su confianza.",
@@ -18104,7 +18424,8 @@
                           "Un jesuita junto al Rey, hoy, sería leído por todo el clero como una victoria en la querella de la bula. La paz de 1720 no resistiría."
                         ],
                         "firma": "El cardenal de Noailles, arzobispo de París",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "El abate Fleury ha demostrado que el Rey puede ser bien guiado sin dar su conciencia a una orden que tiene sus propias querellas."
                       }
                     },
                     {
@@ -18112,7 +18433,8 @@
                       "miembros": [
                         {
                           "nombre": "André-Hercule de Fleury",
-                          "id": "p08"
+                          "id": "p08",
+                          "comentario": "El Rey confía en pocas personas y no habla casi con ninguna. Un confesor ambicioso le cerraría la boca para siempre. Busquemos a alguien que rece bien y que se aburra en la corte: esos son los que duran."
                         }
                       ],
                       "quiere": "Un confesor que no le dispute la confianza del Rey.",
@@ -18130,7 +18452,8 @@
                           "Si es jesuita, que sea uno de los que no han escrito contra nadie."
                         ],
                         "firma": "Fleury, antiguo obispo de Fréjus, preceptor del Rey",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Me importa menos el hábito que el carácter."
                       }
                     }
                   ],
@@ -18564,7 +18887,8 @@
                         "conf": "licencia"
                       }
                     ]
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "¿Quién confesará al Rey hasta su mayoría?"
               },
@@ -18600,12 +18924,14 @@
                       "miembros": [
                         {
                           "nombre": "Pedro I de Rusia",
-                          "id": "p166"
+                          "id": "p166",
+                          "comentario": "En 1717 cogí en brazos a vuestro Rey y no pesaba nada. Le ofrecí a mi hija y me dieron cumplidos. He vencido a Suecia desde entonces. Los cumplidos ya no me bastan: quiero un sí o un no, y deprisa."
                         },
                         {
                           "nombre": "Príncipe Vasili Dolgoruki",
                           "id": "p131",
-                          "papel": "Embajador del zar en París"
+                          "papel": "Embajador del zar en París",
+                          "comentario": "Llevo la carta del Emperador de casa en casa y en todas me dan chocolate. En San Petersburgo no entenderán que Francia necesite tantas tazas para responder a una pregunta tan corta."
                         }
                       ],
                       "quiere": "Una boda francesa, una alianza y el reconocimiento de su título de emperador.",
@@ -18624,7 +18950,8 @@
                           "No aceptamos que Inglaterra tenga voz en esto. El rey Jorge quiso quitarnos con sus barcos lo que ganamos con nuestras armas. Si Francia necesita su permiso para casar a un príncipe, que lo diga, y no hablaremos más."
                         ],
                         "firma": "Pedro, por la gracia de Dios Emperador de toda Rusia (traducción del despacho del príncipe Dolgoruki)",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Dadle un príncipe de vuestra sangre y Nos lo haremos rey de Polonia: nuestras tropas están al lado."
                       }
                     },
                     {
@@ -18632,12 +18959,14 @@
                       "miembros": [
                         {
                           "nombre": "Jacques de Campredon",
-                          "id": "p167"
+                          "id": "p167",
+                          "comentario": "He bebido con el zar, que es la parte más dura de mi oficio, y he visto su flota, que es la más seria. Aquí se le trata de bárbaro. Los suecos también lo hacían, y tuve que ayudarles a firmar la paz."
                         },
                         {
                           "nombre": "Luis de Orleans",
                           "id": "p06",
-                          "papel": "Duque de Chartres; el novio propuesto"
+                          "papel": "Duque de Chartres; el novio propuesto",
+                          "comentario": "Me hablan de una princesa rusa y de un trono en Varsovia, y lo hacen como si yo estuviera en otra habitación. No conozco a la una ni he pedido el otro. Pero si mi padre lo decide, aprenderé polaco."
                         }
                       ],
                       "quiere": "Aceptar la boda para Chartres y una alianza con el zar.",
@@ -18655,7 +18984,8 @@
                           "Lo que temo es la lentitud. El zar hace las cosas deprisa y toma el silencio por una negativa."
                         ],
                         "firma": "Campredon",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Es el dueño del Báltico, y quiere ser nuestro amigo antes que el de nadie."
                       }
                     },
                     {
@@ -18663,7 +18993,8 @@
                       "miembros": [
                         {
                           "nombre": "Guillaume Dubois",
-                          "id": "p07"
+                          "id": "p07",
+                          "comentario": "El zar ofrece una hija, una corona y un ejército. Cuando a uno le ofrecen tanto, conviene contar los dedos. Le diremos que nos honra. Y a Londres le diremos lo que nos ha dicho. Las dos cosas son verdad."
                         }
                       ],
                       "quiere": "No contestar todavía, y que Londres sepa por nosotros lo que el zar ofrece.",
@@ -18681,7 +19012,8 @@
                           "No digamos que no. A Campredon, que espere órdenes. Al príncipe Dolgoruki, que el asunto es grave y se estudia. El zar mira ya hacia Persia; un año de paciencia no nos cuesta nada."
                         ],
                         "firma": "El cardenal Dubois",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Es mejor que el rey Jorge los lea de nuestra mano que por la de un espía."
                       }
                     },
                     {
@@ -18690,7 +19022,8 @@
                         {
                           "nombre": "Luke Schaub",
                           "id": "p39",
-                          "papel": "Ministro del rey Jorge en París"
+                          "papel": "Ministro del rey Jorge en París",
+                          "comentario": "Mi Rey tiene Hannover al alcance de los granaderos del zar y no duerme bien cuando se habla de Mecklemburgo. Agradece mucho los despachos que se le enseñan. Agradecería todavía más que no hubiera nada que enseñar."
                         }
                       ],
                       "quiere": "Que no haya boda, ni alianza, ni príncipe francés en Polonia.",
@@ -18708,7 +19041,8 @@
                           "Inglaterra no pide a Francia que ofenda al zar. Le pide que no firme nada con él sin nosotros. Un aliado al que se avisa después ya no es un aliado."
                         ],
                         "firma": "Schaub",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Con un yerno en Varsovia, mandaría desde el Elba hasta Asia."
                       }
                     }
                   ],
@@ -18909,9 +19243,22 @@
                         "id": "p166",
                         "nombre": "Pedro I de Rusia",
                         "papel": "Zar y Emperador de toda Rusia",
-                        "conf": "probable"
+                        "conf": "probable",
+                        "comentario": "Francia tiene el rey, yo tengo la hija. La vuestra es una niña con ama de cría; la mía ya baila y habla francés. Las promesas a España se compensan con dinero. Nadie os compensará por haberme dicho que no."
                       },
-                      "desean": "Una emperatriz rusa reina de Francia."
+                      "desean": "Una emperatriz rusa reina de Francia.",
+                      "carta": {
+                        "membrete": "Moscú, enero de 1722 (traducción)",
+                        "destinatario": "A Su Alteza Real el duque de Orleans, Regente de Francia",
+                        "parrafos": [
+                          "Señor: os hablo como se habla en un barco, sin rodeos. El primer partido que propuse para mi hija fue vuestro Rey, y sigue siendo el mejor para los dos imperios.",
+                          "Isabel puede casarse pronto. La Infanta no puede casarse hasta dentro de muchos años. Contad vosotros mismos los soldados que tiene mi amistad y los que tiene la de España."
+                        ],
+                        "firma": "Pedro, Emperador de toda Rusia",
+                        "frase": "Os hablo como se habla en un barco, sin rodeos.",
+                        "conf": "licencia"
+                      },
+                      "temen": "Que Francia prefiera esperar diez años a una niña española y deje a Rusia fuera de las grandes bodas de Europa."
                     },
                     {
                       "id": "d",
@@ -18992,9 +19339,22 @@
                         "id": "p161",
                         "nombre": "Marqués de Torcy",
                         "papel": "Ministro de Estado",
+                        "conf": "licencia",
+                        "comentario": "Lo que más desea el zar es una palabra, «emperador», y a nosotros nos sale gratis. A cambio, sus maderas, su cáñamo y un puerto abierto. Con eso Londres murmura, pero no rompe. Con una boda, sí."
+                      },
+                      "desean": "Al zar como amigo sin perder a Inglaterra.",
+                      "carta": {
+                        "membrete": "París, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: en 1717 firmamos en Ámsterdam que habría un tratado de comercio con Moscovia. Falta todavía escribirlo. Es una puerta que ya está abierta y no necesita novia.",
+                          "Reconozcamos al zar el título que Prusia le da y pidamos a cambio puertos y tarifas. Inglaterra compra allí sus mástiles: mal puede reprocharnos que compremos los nuestros."
+                        ],
+                        "firma": "Colbert de Torcy",
+                        "frase": "Es una puerta que ya está abierta y no necesita novia.",
                         "conf": "licencia"
                       },
-                      "desean": "Al zar como amigo sin perder a Inglaterra."
+                      "temen": "Que el zar se canse de esperar y ofrezca a Viena la amistad que hoy ofrece a París."
                     },
                     {
                       "id": "e",
@@ -19067,9 +19427,22 @@
                         "id": "p03",
                         "nombre": "Felipe de Orleans",
                         "papel": "Regente del reino",
+                        "conf": "licencia",
+                        "comentario": "El rey Jorge y el zar se detestan con argumentos, así que puede hablarse. Si los sentamos a la misma mesa, tendremos a los dos y no tendré que elegir. Y si sale bien, ya hablaremos de casar a mi hijo."
+                      },
+                      "desean": "Al zar y a Inglaterra a la vez, y Polonia sin guerra.",
+                      "carta": {
+                        "membrete": "París, Palais-Royal, febrero de 1722",
+                        "destinatario": "Al cardenal Dubois",
+                        "parrafos": [
+                          "He leído los despachos de Campredon y las quejas de Schaub, y los dos dicen lo mismo: que el otro no es de fiar. Es un buen principio para un mediador.",
+                          "Escribid a los dos y proponed que hablen por medio de nosotros de Mecklemburgo antes que de nada. Hicimos la paz entre el zar y los suecos; esta tiene menos muertos. La boda, que espere: será el postre."
+                        ],
+                        "firma": "Felipe de Orleans",
+                        "frase": "Los dos dicen lo mismo: que el otro no es de fiar.",
                         "conf": "licencia"
                       },
-                      "desean": "Al zar y a Inglaterra a la vez, y Polonia sin guerra."
+                      "temen": "Tener que escoger entre Londres y San Petersburgo, y descubrir después que se eligió al más débil."
                     }
                   ],
                   "pieza": {
@@ -19639,7 +20012,8 @@
                       "suecia",
                       "polonia"
                     ]
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "Un yerno francés a cambio del trono de Polonia."
               },
@@ -19675,12 +20049,14 @@
                         {
                           "nombre": "Luis Armando II de Borbón",
                           "id": "p17",
-                          "papel": "Príncipe de Conti"
+                          "papel": "Príncipe de Conti",
+                          "comentario": "Me describen como un monstruo en cada cena y luego me preguntan por qué grito. Quiero que vuelva mi mujer. Está encinta de un hijo mío. Lo demás se hablará en casa, con las puertas cerradas."
                         },
                         {
                           "nombre": "María Teresa de Borbón-Condé",
                           "id": "p94",
-                          "papel": "Princesa viuda de Conti, su madre"
+                          "papel": "Princesa viuda de Conti, su madre",
+                          "comentario": "Una mujer casada vive con su marido; yo viví con el mío, y no era fácil. Mi hijo tiene mal genio, no mal corazón. En casa de los Condé la aconsejan contra él porque les conviene, no porque la compadezcan."
                         }
                       ],
                       "quiere": "Que su mujer vuelva a su casa, donde ya está su hijo.",
@@ -19698,7 +20074,8 @@
                           "La quiero, Monseñor, y es mi mujer. He recibido a nuestro hijo como debía. Le ofrezco volver a mi palacio, que se lo dejaré entero si quiere, o retirarme a un rincón donde no me vea. Pido una orden del Rey que la devuelva; si no, la pediré al Parlamento."
                         ],
                         "firma": "Luis Armando de Borbón, príncipe de Conti",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Lo del mal es una calumnia de abogados: después de aquello hubo hijos y hubo paz entre nosotros."
                       }
                     },
                     {
@@ -19707,21 +20084,25 @@
                         {
                           "nombre": "Luisa Isabel de Borbón-Condé",
                           "id": "p93",
-                          "papel": "Princesa de Conti"
+                          "papel": "Princesa de Conti",
+                          "comentario": "No quiero ganar ningún pleito. Quiero dormir sin escuchar si se abre la puerta. Ya sé que he sido burlona, y no pido que me alaben; pido no volver."
                         },
                         {
                           "nombre": "Ana Enriqueta del Palatinado",
                           "id": "p98",
-                          "papel": "Madame la Princesa, su abuela"
+                          "papel": "Madame la Princesa, su abuela",
+                          "comentario": "Son nietos míos los dos, y los dos han llorado en esta casa. Conozco de sobra a un marido violento: estuve casada con uno. A ella no la devuelvo. A él le diré siempre que entre, pero de día."
                         },
                         {
                           "nombre": "Luisa Francisca de Borbón",
                           "id": "p14",
-                          "papel": "Madame la Duquesa, su madre"
+                          "papel": "Madame la Duquesa, su madre",
+                          "comentario": "Tengo la lengua más afilada que mi hija, así que sé lo que vale una burla y lo que vale un golpe. No son la misma moneda. Que la dejen vivir aparte, y yo prometo no hacer una sola canción."
                         },
                         {
                           "nombre": "Luis Enrique de Borbón",
-                          "id": "p12"
+                          "id": "p12",
+                          "comentario": "Es mi hermana, y no volverá a esa casa mientras yo sea quien soy. Si el príncipe quiere discutirlo, sabe dónde vivo. Pero preferiría que lo arreglara el Regente, porque yo lo arreglaría peor."
                         }
                       ],
                       "quiere": "Que la princesa viva separada y protegida.",
@@ -19738,7 +20119,8 @@
                           "Madame la Princesa la ha recogido porque es su abuela, y también la de él. No pido escándalo: pido que viva en paz, con los suyos o en un convento, con lo necesario para su rango, y que sus hijos no sean un arma contra ella. Vuestra Alteza es padre: no devuelva a una mujer a la casa de la que salió con miedo."
                         ],
                         "firma": "Luisa Francisca de Borbón, duquesa viuda de Borbón",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Eso no da a ningún marido derecho a maltratarla."
                       }
                     },
                     {
@@ -19746,7 +20128,8 @@
                       "miembros": [
                         {
                           "nombre": "Primer Presidente de Mesmes",
-                          "id": "p60"
+                          "id": "p60",
+                          "comentario": "Un príncipe que viene a pleitear es un litigante con más criados. Que traigan sus pruebas y sus testigos. El Parlamento juzgó a reyes de verdad; bien puede escuchar a una pareja que ya no se escucha."
                         }
                       ],
                       "quiere": "Juzgar el pleito.",
@@ -19763,7 +20146,8 @@
                           "El matrimonio de los príncipes de la sangre está sometido a las mismas leyes que el de los demás súbditos. El Parlamento puede juzgar a puerta cerrada y con la discreción que exige el rango de las partes. Una orden del Rey en un pleito entre esposos sería una novedad que tendríamos que recordar respetuosamente a Vuestra Alteza."
                         ],
                         "firma": "De Mesmes, primer presidente",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Ninguno de los dos tiene la causa ganada, y los dos tienen mucho que perder si se pleitea en público."
                       }
                     }
                   ],
@@ -20008,9 +20392,22 @@
                         "id": "p03",
                         "nombre": "Felipe II de Orleans",
                         "papel": "Regente; jefe de la familia real durante la minoría",
+                        "conf": "licencia",
+                        "comentario": "Somos una familia, aunque no se note. Que vengan los dos, con sus madres, y saldrán con un papel firmado: cada uno en su casa, una pensión y los niños repartidos. Mejor yo con una pluma que veinte jueces con público."
+                      },
+                      "desean": "Que la familia real no se pelee ante los jueces.",
+                      "carta": {
+                        "membrete": "París, Palais-Royal, febrero de 1722",
+                        "destinatario": "A Madame la Princesa, viuda de Condé",
+                        "parrafos": [
+                          "Señora: sois la única persona a quien los dos obedecen todavía. Os pido que me ayudéis a reunirlos antes de que lo hagan los abogados.",
+                          "Fijaremos por escrito dónde vive cada uno, qué pensión recibe la princesa y cómo se crían los niños. Nadie dará la razón a nadie. En nuestra familia eso ya sería una novedad."
+                        ],
+                        "firma": "Felipe de Orleans",
+                        "frase": "Nadie dará la razón a nadie.",
                         "conf": "licencia"
                       },
-                      "desean": "Que la familia real no se pelee ante los jueces."
+                      "temen": "Que las intimidades de los príncipes de la sangre se lean en voz alta en el Palacio de Justicia y se vendan después en el Pont-Neuf."
                     }
                   ],
                   "pieza": {
@@ -20079,7 +20476,8 @@
                       }
                     ],
                     "conf": "licencia"
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "La princesa huyó de su marido y no quiere volver."
               },
@@ -20117,11 +20515,13 @@
                         {
                           "nombre": "Gabriel Taschereau de Baudry",
                           "papel": "Teniente general de policía de París",
-                          "id": "p168"
+                          "id": "p168",
+                          "comentario": "Si abro la mano en la feria, mañana se juega en cada portal y pasado me traen a un ahogado. Sé que los dados no matan a nadie. Matan las deudas, y esas las cuento yo por las mañanas."
                         },
                         {
                           "nombre": "Louis Phélypeaux (La Vrillière)",
-                          "id": "p29"
+                          "id": "p29",
+                          "comentario": "He dado la orden y la orden se cumple. Entre las quejas de los mercaderes y las de las esposas, prefiero las primeras: vienen por escrito. Y los cafés, a las diez, que de noche no se bebe solo café."
                         }
                       ],
                       "quiere": "Mantener los dados fuera de la feria y cerrar los cafés a las diez.",
@@ -20139,7 +20539,8 @@
                           "Pido dos cosas: que la prohibición siga hasta el último día de feria y que los cafés cierren a las diez. No pido entrar en las casas de los príncipes. Vuestra Alteza Real sabe cuáles son, y yo también."
                         ],
                         "firma": "Taschereau de Baudry, teniente general de policía",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Al tercer día ya nadie se molesta en sacarla del escaparate."
                       }
                     },
                     {
@@ -20147,7 +20548,8 @@
                       "miembros": [
                         {
                           "nombre": "Los tenderos de la halle de Saint-Germain",
-                          "papel": "Joyeros, merceros y vendedores de porcelana"
+                          "papel": "Joyeros, merceros y vendedores de porcelana",
+                          "comentario": "Nadie compra una tabaquera en febrero. Pero todo el mundo tira un dado por ella. Que nos vigilen, que nos cuenten los cubiletes, lo que manden. Lo que no podemos es pagar el alquiler con el aire de la feria."
                         }
                       ],
                       "quiere": "Que se pueda jugar por la mercancía: dados sí, dinero no.",
@@ -20165,7 +20567,8 @@
                           "Aceptamos que no haya apuestas entre los que miran. Aceptamos al comisario en la puerta. Lo que no podemos aceptar es volver a casa con toda la mercancía."
                         ],
                         "firma": "Los mercaderes de la feria de Saint-Germain",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Nadie nos avisó de que en febrero no habría dados."
                       }
                     },
                     {
@@ -20174,7 +20577,8 @@
                         {
                           "nombre": "Carlos de Borbón",
                           "id": "p15",
-                          "papel": "Conde de Charolais"
+                          "papel": "Conde de Charolais",
+                          "comentario": "¿Un comisario en la puerta? Que pase, que le presto dinero y le gano la peluca. Prohibir el juego en una feria es como prohibir el agua en el río. Si se aburren las damas, respondo yo."
                         }
                       ],
                       "quiere": "Volver a las mesas de siempre, con dinero sobre el tapete.",
@@ -20192,7 +20596,8 @@
                           "Dejad las mesas y poned guardias en la puerta para los ladrones, que para eso cobran. A mi gente, que no la toquen. Ya se conoce mi librea."
                         ],
                         "firma": "Charles de Bourbon, conde de Charolais",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "¿Y no se puede jugar en la feria, donde al menos hay aire?"
                       }
                     },
                     {
@@ -20200,7 +20605,8 @@
                       "miembros": [
                         {
                           "nombre": "Cardenal de Noailles (Arzobispo de París)",
-                          "id": "p73"
+                          "id": "p73",
+                          "comentario": "No bendigo el juego. Pero he visto las camas del Hospital, con cuatro enfermos en cada una, y sé que se va a jugar igual. Si el vicio ha de tener casa en París, que al menos pague alquiler a los pobres."
                         }
                       ],
                       "quiere": "Que ninguna mesa se abra sin pagar su parte a los enfermos y a los pobres.",
@@ -20219,7 +20625,8 @@
                           "No quiero que se diga que el arzobispo ha pedido un garito. Pido que lo que se va a perder de todos modos no se pierda entero. Si os parece mal, olvidad esta carta y quedaos con la primera."
                         ],
                         "firma": "Louis-Antoine, cardenal de Noailles, arzobispo de París",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Lo perdieron todo en la calle Quincampoix, sin tocar un dado."
                       }
                     }
                   ],
@@ -20671,7 +21078,8 @@
                         "conf": "confirmado"
                       }
                     ]
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "Sin dados, la feria está a oscuras."
               },
@@ -20707,12 +21115,14 @@
                       "miembros": [
                         {
                           "nombre": "Negociantes de Saint-Malo",
-                          "papel": "Armadores"
+                          "papel": "Armadores",
+                          "comentario": "Prestamos dinero al difunto Rey cuando nadie le fiaba y corrimos el mar por él. Ahora nos quitan un barco con un papel y quieren pagárnoslo con otro. Papel ya tenemos, gracias. Queremos plata."
                         },
                         {
                           "nombre": "Mathieu Marais",
                           "papel": "Abogado del Parlamento; les escribe la memoria",
-                          "id": "p170"
+                          "id": "p170",
+                          "comentario": "Les he escrito la memoria corta, para que se lea, y con las fechas en letra grande. Salieron con permiso y volvieron contrabandistas sin haber cambiado de rumbo. En mi Diario lo cuento con menos respeto."
                         }
                       ],
                       "quiere": "Su barco, su carga y lo que habrían ganado con ella.",
@@ -20730,7 +21140,8 @@
                           "No pedimos limosna ni billetes. De esos ya tenemos los armarios llenos. Pedimos la ganancia que otros están haciendo con nuestra mercancía, y la pedimos en plata."
                         ],
                         "firma": "Los negociantes de Saint-Malo",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Fuimos por café hasta Moka, donde ningún barco del reino había cargado antes por su cuenta."
                       }
                     },
                     {
@@ -20738,21 +21149,25 @@
                       "miembros": [
                         {
                           "nombre": "Henri François d'Aguesseau",
-                          "id": "p141"
+                          "id": "p141",
+                          "comentario": "He leído el expediente dos veces porque la primera me indignó, y no se juzga indignado. Cuando el barco zarpó, su permiso era bueno. Todo lo demás es querer que la ley viaje más deprisa que el viento."
                         },
                         {
                           "nombre": "Luis Armando II de Borbón",
                           "id": "p17",
-                          "papel": "Príncipe de Conti"
+                          "papel": "Príncipe de Conti",
+                          "comentario": "No entiendo mucho de fletes, pero sí de que me quiten lo mío. He sacado de Law más oro que nadie y nadie me lo ha embargado en alta mar. Voto con el canciller, que por una vez habla claro."
                         },
                         {
                           "nombre": "François de Neufville",
-                          "id": "p09"
+                          "id": "p09",
+                          "comentario": "El difunto Rey protegió siempre a los de Saint-Malo, y lo que él firmó no lo borra una compañía de comercio. Voto por ellos. Y porque la Compañía me ha costado dinero, si hay que decirlo todo."
                         },
                         {
                           "nombre": "Monsieur d'Ormesson",
                           "papel": "Comisario de finanzas; cuñado del canciller",
-                          "id": "p171"
+                          "id": "p171",
+                          "comentario": "He repasado las cuentas del cargamento con mi cuñado el canciller. El permiso está pagado, la décima también. Embargar después de cobrar tiene un nombre en los pleitos corrientes; aquí nos da vergüenza usarlo."
                         }
                       ],
                       "quiere": "Dar la razón a los negociantes.",
@@ -20770,7 +21185,8 @@
                           "No quisiera debilitar a la Compañía, y tampoco sabría decir a Vuestra Alteza Real qué será de ella. Pero no creo que se la salve con un barco ajeno."
                         ],
                         "firma": "D'Aguesseau, canciller de Francia",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Quien comerció bajo un permiso no se vuelve contrabandista porque el permiso cambie de dueño mientras su barco está en el mar."
                       }
                     },
                     {
@@ -20778,15 +21194,18 @@
                       "miembros": [
                         {
                           "nombre": "Felipe II de Orleans",
-                          "id": "p03"
+                          "id": "p03",
+                          "comentario": "Si cada puerto conserva su excepción, no hay Compañía, hay una feria. El privilegio se respeta. Ahora bien, embargar un barco es una cosa y arruinar una ciudad es otra: que se busque cómo pagar."
                         },
                         {
                           "nombre": "Antoine-Denis Raudot",
-                          "id": "p165"
+                          "id": "p165",
+                          "comentario": "Ese barco no venía perdido, venía cargado. Lo siento por sus dueños, a quienes conozco. Pero si se les devuelve la ganancia, el año que viene tendré veinte velas delante de Pondichéry, todas con permisos antiguos."
                         },
                         {
                           "nombre": "Charles Savalette",
-                          "id": "p139"
+                          "id": "p139",
+                          "comentario": "He leído los edictos de 1719 y son claros: un comercio, una Compañía. Se puede llorar por los de Saint-Malo, pero no se puede administrar con lágrimas. Una indemnización, y que se cierre el expediente."
                         }
                       ],
                       "quiere": "Que nadie comercie en las Indias sin su permiso.",
@@ -20805,7 +21224,8 @@
                           "Si Vuestra Alteza Real quiere ser generosa con ellos, puede serlo. Que lo sea con el barco y no con el principio. Y que no sea en plata: la caja no la tiene, y quien firma esto ha visto la caja."
                         ],
                         "firma": "Antoine-Denis Raudot, por los directores de la Compañía",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Necesita factorías, almacenes, soldados y un gobernador, y todo eso lo paga una sola casa o no lo paga nadie."
                       }
                     },
                     {
@@ -20814,7 +21234,8 @@
                         {
                           "nombre": "Luis Alejandro de Borbón",
                           "id": "p20",
-                          "papel": "Conde de Toulouse; almirante de Francia"
+                          "papel": "Conde de Toulouse; almirante de Francia",
+                          "comentario": "Soy almirante y gobernador de Bretaña: he visto los muelles de Lorient sin barcos y los de Saint-Malo sin permiso. No hay que elegir entre unos y otros. Hay que presentarlos."
                         }
                       ],
                       "quiere": "Que los barcos de Saint-Malo naveguen para la Compañía.",
@@ -20832,7 +21253,8 @@
                           "Páguese lo embargado. Después, que la Compañía les venda permisos. No sé si es una idea brillante. Es la que ya dio resultado."
                         ],
                         "firma": "Louis-Alexandre de Bourbon, conde de Toulouse",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Saint-Malo tiene los barcos, el dinero y los pilotos que conocen el Cabo."
                       }
                     }
                   ],
@@ -20902,9 +21324,22 @@
                         "id": "p03",
                         "nombre": "Felipe II de Orleans",
                         "papel": "Regente",
-                        "conf": "probable"
+                        "conf": "probable",
+                        "comentario": "He oído a los dos y los dos tienen razón, que es lo peor que puede pasarle a un juez. El monopolio se queda como está. Pero a esa gente se le devuelve lo que puso, y en moneda que suene."
                       },
-                      "desean": "Que el monopolio se respete sin arruinar a Saint-Malo."
+                      "desean": "Que el monopolio se respete sin arruinar a Saint-Malo.",
+                      "carta": {
+                        "membrete": "París, 3 de febrero de 1722",
+                        "destinatario": "Al Consejo de Regencia",
+                        "parrafos": [
+                          "Señores: he defendido a la Compañía porque el Rey le dio las Indias enteras y un privilegio con agujeros no es un privilegio. No cambio de opinión.",
+                          "Pero los de Saint-Malo pusieron mercancías, barco, flete y seguro, y eso no lo ganaron contra nadie. Que se les reembolse en especie fuerte. No les pagaremos con papel lo que ellos pagaron con plata."
+                        ],
+                        "firma": "Felipe de Orleans",
+                        "frase": "No les pagaremos con papel lo que ellos pagaron con plata.",
+                        "conf": "licencia"
+                      },
+                      "temen": "Que una sentencia para los negociantes abra las Indias a todos los puertos, y que una para la Compañía deje sin barcos a Bretaña."
                     },
                     {
                       "id": "b",
@@ -21332,7 +21767,8 @@
                         "conf": "confirmado"
                       }
                     ]
-                  }
+                  },
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "frase": "Piden justicia por un barco embargado."
               }
@@ -21435,15 +21871,18 @@
                         {
                           "nombre": "Charlotte de La Motte-Houdancourt",
                           "id": "p11",
-                          "papel": "Duquesa de Ventadour; viaja con la Infanta"
+                          "papel": "Duquesa de Ventadour; viaja con la Infanta",
+                          "comentario": "Se durmió en mi regazo desde Bayona hasta Burdeos. Ya me llama «mamá», y no la corrijo. Quiero una casa con sol, una puerta y ningún mariscal. Lo que haya que llamarla, que lo discutan los hombres: yo la llamo a comer."
                         },
                         {
                           "nombre": "Princesa de Soubise (Anne-Julie de Melun)",
-                          "id": "p122"
+                          "id": "p122",
+                          "comentario": "El Louvre está frío y hay que abrir chimeneas que nadie ha encendido en años, pero es una casa de reina. En las Tullerías viviríamos en las escaleras, saludando a los pajes del Rey desde las ocho."
                         },
                         {
                           "nombre": "Madame de La Lande",
-                          "id": "p123"
+                          "id": "p123",
+                          "comentario": "Una niña necesita un cuarto donde pueda gritar sin que sea un asunto de Estado. En el Louvre lo tendrá. Al lado del Rey, cada rabieta se contaría esa misma noche en tres embajadas."
                         }
                       ],
                       "quiere": "Una casa entera para la niña, el Louvre, con una sola puerta y una sola llave: la suya.",
@@ -21462,7 +21901,8 @@
                           "Me dicen que hay humedad. Que enciendan fuego desde hoy en todas las chimeneas y que no lo apaguen hasta mayo. La humedad se seca. Una casa con dos amos no tiene arreglo."
                         ],
                         "firma": "La duquesa de Ventadour",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Si vive entre pajes, soldados y un mariscal que da voces, lo aprenderá."
                       }
                     },
                     {
@@ -21471,16 +21911,19 @@
                         {
                           "nombre": "Felipe V",
                           "id": "p40",
-                          "papel": "Rey de España, padre de la Infanta"
+                          "papel": "Rey de España, padre de la Infanta",
+                          "comentario": "He entregado una hija y quiero saber en qué casa duerme. Si es la del Rey, es su esposa. Si es otra, por hermosa que sea, es una invitada. En Madrid sabemos distinguir una cosa de la otra."
                         },
                         {
                           "id": "p172",
                           "nombre": "Duque de Osuna",
-                          "papel": "Embajador extraordinario de España"
+                          "papel": "Embajador extraordinario de España",
+                          "comentario": "He traído la carroza más cara que se ha visto en París para acompañar a una reina, no a una huésped. Me enseñan los techos de Ana de Austria. Muy bellos. ¿Y por qué puerta entra el Rey a verla?"
                         },
                         {
                           "nombre": "Patricio Laules",
-                          "id": "p104"
+                          "id": "p104",
+                          "comentario": "Llevo dos años en París y conozco sus «ya veremos». Si no se decide ahora, con las calles llenas y los arcos puestos, no se decidirá nunca. Bajo el mismo techo que el Rey: después será más difícil sacarla."
                         }
                       ],
                       "quiere": "Que la Infanta viva bajo el techo del Rey y que se le hable como a una reina desde el primer día.",
@@ -21500,7 +21943,8 @@
                           "Tengo ocho pajes, cuatro carrozas y mucha pólvora para celebrar su entrada. Me gustaría no tener que escribir a Madrid otra cosa."
                         ],
                         "firma": "El duque de Osuna, embajador extraordinario de Su Majestad Católica",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Dirán que el matrimonio está en depósito, como un mueble."
                       }
                     },
                     {
@@ -21509,12 +21953,14 @@
                         {
                           "nombre": "François de Neufville",
                           "id": "p09",
-                          "papel": "Mariscal de Villeroy, gobernador del Rey"
+                          "papel": "Mariscal de Villeroy, gobernador del Rey",
+                          "comentario": "En tiempos del difunto Rey esto se habría sabido hasta en el número de cojines. ¿Es reina? ¿Es infanta? Mis pajes no saben cuánto inclinarse. Un papel firmado, señores, antes de que se incline mal el Rey."
                         },
                         {
                           "nombre": "André-Hercule de Fleury",
                           "id": "p08",
-                          "papel": "Preceptor del Rey"
+                          "papel": "Preceptor del Rey",
+                          "comentario": "El Rey no ha dicho nada de la Infanta, y cuando no dice nada conviene escucharle. Que se fijen días de visita, pocos y breves. Con una regla escrita se sentirá menos obligado, y quizá menos asustado."
                         }
                       ],
                       "quiere": "Que se escriba antes del lunes qué es la Infanta: su nombre, su guardia, su sillón y los días en que ve al Rey.",
@@ -21533,7 +21979,8 @@
                           "Añado una cosa, porque a mi edad ya no se guardan. Con esta boda el Rey no tendrá hijos en doce años. Todo el mundo sabe quién hereda mientras tanto. A Vuestra Alteza Real, más que a nadie, le conviene que la Infanta sea tratada como reina sin una sola duda."
                         ],
                         "firma": "El mariscal duque de Villeroy, gobernador del Rey",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Si es hija de Francia, que lo diga un papel."
                       }
                     },
                     {
@@ -21542,12 +21989,14 @@
                         {
                           "id": "p146",
                           "nombre": "Pierre-Antoine de Castagnère de Châteauneuf",
-                          "papel": "Preboste de los mercaderes"
+                          "papel": "Preboste de los mercaderes",
+                          "comentario": "La ciudad ha levantado los arcos a crédito y los carpinteros vienen a verme cada día. Si la Infanta se queda en el Louvre, algo venderán los mercaderes. Si se marcha, me quedo yo con los arcos y con las facturas."
                         },
                         {
                           "id": "p151",
                           "nombre": "Duque de Tresmes",
-                          "papel": "Gobernador de París"
+                          "papel": "Gobernador de París",
+                          "comentario": "Soy gobernador de París y daré la fiesta que haga falta, que para eso tengo cocina. Pero una corte que vive aquí se nota en cada tienda. Dejadnos a la niña: es la mejor noticia que ha tenido el barrio desde Law."
                         }
                       ],
                       "quiere": "Que la corte nueva se quede en el centro de París, donde come, viste y paga.",
@@ -21566,7 +22015,8 @@
                           "Si después de la fiesta se la llevan a Versalles, París habrá pagado la boda y otros se quedarán con la novia."
                         ],
                         "firma": "Castagnère de Châteauneuf, preboste de los mercaderes",
-                        "conf": "licencia"
+                        "conf": "licencia",
+                        "frase": "Lo digo para que Vuestra Alteza Real sepa con qué dinero se enciende cada vela."
                       }
                     }
                   ],
@@ -21770,7 +22220,26 @@
                           ]
                         }
                       },
-                      "desean": "Que la Reina viva donde vivieron las reinas."
+                      "desean": "Que la Reina viva donde vivieron las reinas.",
+                      "apoyador": {
+                        "id": "p114",
+                        "nombre": "Louis Blouin",
+                        "papel": "Gobernador de Versalles",
+                        "conf": "licencia",
+                        "comentario": "Tengo las llaves de Versalles y doy cuerda a los relojes para nadie. La cámara de la Reina está seca y las chimeneas tiran. Si quieren una casa que no haya que explicar, es esta: lleva la explicación pintada en el techo."
+                      },
+                      "carta": {
+                        "membrete": "Versalles, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: me permito recordar que en Versalles hay una cámara de la Reina, y que está vacía. He mandado airearla. Bastarían unas semanas para tapizarla y encender las chimeneas.",
+                          "En el Louvre habrá que inventar un rango para la Infanta. Aquí se lo da la habitación. Y si la corte volviera un día, encontraría la casa abierta."
+                        ],
+                        "firma": "Blouin, gobernador de Versalles",
+                        "frase": "En el Louvre habrá que inventar un rango para la Infanta. Aquí se lo da la habitación.",
+                        "conf": "licencia"
+                      },
+                      "temen": "Que el palacio del difunto Rey siga vacío hasta echarse a perder, y que la corte se acostumbre a vivir sin él."
                     },
                     {
                       "id": "d",
@@ -22191,7 +22660,8 @@
                     ]
                   },
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego. Opciones c y d (licencia): contrafactuales, nadie consta que las propusiera.",
-                  "nota_interna": "Lugar del encuentro del Rey y la Infanta: Barbier dice Grand-Montrouge; Leclercq, Bourg-la-Reine; Marais, Berny. No se afirma ninguno. Marais la sitúa la víspera en «Chartres»; por el camino de Orleans puede ser Châtres (hoy Arpajon): inferencia sin verificar. Ningún cronista cuenta un debate sobre el alojamiento: los partidos y sus escritos son ficción plausible. Trazado del cortejo según la ordenanza que copian Marais y Barbier; coordenadas a mano. Edades de 12 y 14 años: derecho canónico clásico. Romanelli decoró las habitaciones de verano de Ana de Austria (conocimiento general, no cotejado aquí)."
+                  "nota_interna": "Lugar del encuentro del Rey y la Infanta: Barbier dice Grand-Montrouge; Leclercq, Bourg-la-Reine; Marais, Berny. No se afirma ninguno. Marais la sitúa la víspera en «Chartres»; por el camino de Orleans puede ser Châtres (hoy Arpajon): inferencia sin verificar. Ningún cronista cuenta un debate sobre el alojamiento: los partidos y sus escritos son ficción plausible. Trazado del cortejo según la ordenanza que copian Marais y Barbier; coordenadas a mano. Edades de 12 y 14 años: derecho canónico clásico. Romanelli decoró las habitaciones de verano de Ana de Austria (conocimiento general, no cotejado aquí).",
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
                 },
                 "codigo": "M1",
                 "frase": "La prometida del Rey tiene tres años. ¿Dónde vivirá?",
