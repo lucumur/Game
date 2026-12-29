@@ -1206,7 +1206,7 @@ function gabBarreraEl(x){
   const cuentas=()=>{
     const ab=j.pasan.filter(p=>est.pasan.has(p.id));
     const rs=ab.map(p=>({p,v:p.r*Math.exp(-est.dias/p.dura)*(est.lienzo?p.boca||1:1)}));
-    const mano=ab.length?j.mano*(est.lienzo?.4:1):0;
+    const mano=ab.length?j.mano*(est.lienzo?j.mano_lienzo||1:1):0;
     const sano=rs.reduce((t,q)=>t*(1-q.v),(1-j.fuga)*(1-mano));
     return {riesgo:Math.round((1-sano)*100),
       comercio:Math.round(ab.reduce((t,p)=>t+p.com,0)*(1-est.dias/100)),
@@ -1226,7 +1226,7 @@ function gabBarreraEl(x){
         chip("Con mascarilla",est.lienzo,()=>{est.lienzo=!est.lienzo;plan=null;calc()}));
       const o=(x.opciones||[]).find(q=>q.id===plan);
       sal.replaceChildren(...[o?el("strong",{},o.opcion):el("strong",{},"Un plan propio"),barra(j.destino,c.riesgo,"ban"),barra("Comercio que pasa",c.comercio,"pob"),barra("Gasto del Rey en las líneas",c.gasto,"rey"),
-        el("p",{class:"gab-jue-nota"},c.peor?"Lo que más arriesga: "+c.peor.p.asoma+".":"No pasa nada ni nadie. El hambre no sale en esta cuenta.")]);
+        el("p",{class:"gab-jue-nota"},c.peor?"Lo que más arriesga: "+c.peor.p.asoma+".":"No pasa nada ni nadie. El hambre no sale en esta cuenta."),est.lienzo&&j.nota_lienzo?el("p",{class:"gab-jue-nota"},j.nota_lienzo):""]);
     };
     calc();
     return [ops,gen,el("label",{class:"gab-jue-ctl"},el("span",{},"Cuarentena: ",vd," días"),rng),sal];
