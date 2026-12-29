@@ -1194,7 +1194,61 @@ function gabTruequesEl(x){
   });
   return el("div",{class:"gab-ali gab-jue gab-tru"},j.intro?el("p",{class:"gab-jue-nota"},j.intro):null,el("ul",{class:"gab-jue-lista"},...filas));
 }
+/* La barrera (expediente.barrera): qué se deja pasar, con qué cuarentena, y qué se gana y se arriesga.
+   Cada género aporta r·e^(−días/dura); el lienzo solo baja lo que se pega por el aliento (boca y mano). */
+function gabBarreraEl(x){
+  const j=x&&x.barrera;
+  if(!j||!Array.isArray(j.pasan))return null;
+  const est={pasan:new Set(),dias:0,lienzo:false}, panel=el("div",{class:"gab-jue-panel"});
+  let tab="barrera", plan=null;
+  const poner=id=>{const p=j.planes[id]; plan=id; est.pasan=new Set(p.pasan); est.dias=p.dias; est.lienzo=Boolean(p.lienzo);};
+  poner(Object.keys(j.planes)[0]);
+  const cuentas=()=>{
+    const ab=j.pasan.filter(p=>est.pasan.has(p.id));
+    const rs=ab.map(p=>({p,v:p.r*Math.exp(-est.dias/p.dura)*(est.lienzo?p.boca||1:1)}));
+    const mano=ab.length?j.mano*(est.lienzo?.4:1):0;
+    const sano=rs.reduce((t,q)=>t*(1-q.v),(1-j.fuga)*(1-mano));
+    return {riesgo:Math.round((1-sano)*100),
+      comercio:Math.round(ab.reduce((t,p)=>t+p.com,0)*(1-est.dias/100)),
+      gasto:Math.min(100,Math.round(10+(j.pasan.length-ab.length)*18+est.dias*.6+(est.lienzo?5:0))),
+      peor:rs.sort((a,b)=>b.v-a.v)[0]};
+  };
+  const barra=(t,v,cls)=>el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},t),el("b",{},v+" de 100")),
+    el("div",{class:"gab-jue-barra",role:"img","aria-label":t+": "+v+" de 100"},el("i",{class:cls,style:"width:"+v+"%"})));
+  const chip=(t,on,f,tit)=>el("button",{type:"button",class:"gab-jue-chip","aria-pressed":String(on),title:tit||null,onclick:f},t);
+  const barrera=()=>{
+    const sal=el("div",{class:"gab-jue-filas","aria-live":"polite"}), vd=el("b",{}), ops=el("div",{class:"gab-jue-ctl"}), gen=el("div",{class:"gab-jue-ctl"});
+    const rng=el("input",{type:"range",min:"0",max:String(j.dias),step:"5",value:String(est.dias),"aria-label":"Días de cuarentena",oninput:e=>{est.dias=+e.target.value;plan=null;calc()}});
+    const calc=()=>{
+      const c=cuentas(); vd.textContent=est.dias; rng.value=String(est.dias);
+      ops.replaceChildren(el("span",{},"Plan:"),...(x.opciones||[]).map((o,i)=>j.planes[o.id]?chip(gabOpcionCodigo(x,i),plan===o.id,()=>{poner(o.id);calc()},o.opcion):"").filter(Boolean));
+      gen.replaceChildren(el("span",{},"Pasan:"),...j.pasan.map(p=>chip(p.t,est.pasan.has(p.id),()=>{est.pasan.has(p.id)?est.pasan.delete(p.id):est.pasan.add(p.id);plan=null;calc()})),
+        chip("Con mascarilla",est.lienzo,()=>{est.lienzo=!est.lienzo;plan=null;calc()}));
+      const o=(x.opciones||[]).find(q=>q.id===plan);
+      sal.replaceChildren(...[o?el("strong",{},o.opcion):el("strong",{},"Un plan propio"),barra(j.destino,c.riesgo,"ban"),barra("Comercio que pasa",c.comercio,"pob"),barra("Gasto del Rey en las líneas",c.gasto,"rey"),
+        el("p",{class:"gab-jue-nota"},c.peor?"Lo que más arriesga: "+c.peor.p.asoma+".":"No pasa nada ni nadie. El hambre no sale en esta cuenta.")]);
+    };
+    calc();
+    return [ops,gen,el("label",{class:"gab-jue-ctl"},el("span",{},"Cuarentena: ",vd," días"),rng),sal];
+  };
+  const num=n=>n.toLocaleString("es-ES",{useGrouping:"always"});
+  const ciudades=()=>[el("div",{class:"gab-jue-filas"},...(j.ciudades||[]).map(c=>{const v=Math.round(c.m/c.de*100);
+    return el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("strong",{},c.n),el("b",{},v+" %")),
+      el("div",{class:"gab-jue-barra",role:"img","aria-label":c.n+": murió el "+v+" %"},el("i",{class:"ban",style:"width:"+v+"%"})),
+      el("span",{class:"gab-jue-nota"},num(c.m)+" muertos de "+num(c.de)+" habitantes"));})),
+    j.abiertas?el("p",{class:"gab-jue-nota"},j.abiertas):null];
+  const medicos=()=>[el("ul",{class:"gab-jue-lista gab-bar-med"},...(j.medicos||[]).map(m=>el("li",{},
+    el("span",{class:"gab-tru-cab"},el("strong",{},m.n),el("span",{class:"gab-tru-est","data-est":m.v.startsWith("No")?"no":"si"},m.v)),
+    el("span",{class:"gab-jue-nota"},m.p),el("span",{},m.t," ",gabConfEtq(m.conf)))))];
+  const vistas={barrera,ciudades,medicos}, tabs=[["barrera","Qué pasa"],["ciudades","Los muertos"],["medicos","Los médicos"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]().filter(Boolean))};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-bar"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
 function gabMiradasEl(x){
+  const bar=gabBarreraEl(x);
+  if(bar)return {tit:x.barrera.titulo||"La barrera",el:bar};
   const tru=gabTruequesEl(x);
   if(tru)return {tit:x.trueques.titulo||"Otros trueques posibles",el:tru};
   const esp=gabEsperaEl(x);
@@ -1240,7 +1294,7 @@ function gabMapaVistasEl(x){
     bs.forEach((b,k)=>b.setAttribute("aria-pressed",String(k===i)));
     panel.replaceChildren(vs[i].nota?el("p",{class:"note"},vs[i].nota):"",gabMapaLugaresEl(vs[i].lugares,{...vs[i].mapa,titulo:vs[i].titulo||vs[i].t}));
   };
-  pinta(0);
+  pinta(vs[x.mapa.inicial]?x.mapa.inicial:0);
   return el("div",{class:"gab-mapa-vistas"},el("div",{class:"gab-ali-tabs",role:"group","aria-label":"Escala del mapa"},...bs),panel);
 }
 function gabMapaLugaresEl(lugares,mapa,ampliado=false){
@@ -1268,11 +1322,11 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   const gPts=mk("g",{class:"gab-mapa-pts"}); svg.append(gPts);
   pts.forEach((p,i)=>{
     const x=X(p.lon),y=Y(p.lat), izq=x>W*0.72;
-    const g=mk("g",{class:"gab-mapa-pt"+(p.principal?" principal":"")});
+    const g=mk("g",{class:"gab-mapa-pt"+(p.principal?" principal":"")+(p.estado?" e-"+p.estado:"")});
     const t=mk("title",{});t.textContent=p.nombre+(p.papel?" · "+p.papel:"");g.append(t);
     if(mapa?.numeros){
       const mx=p.marca?X(p.marca[0]):x, my=p.marca?Y(p.marca[1]):y;
-      if(p.marca)g.append(mk("line",{x1:x,y1:y,x2:mx,y2:my,class:"gab-mapa-guia"}));
+      if(p.marca)g.append(mk("line",{x1:x,y1:y,x2:mx,y2:my,class:"gab-mapa-guia"}),mk("circle",{cx:x,cy:y,r:4,class:"gab-mapa-sitio"}));
       g.append(mk("circle",{cx:mx,cy:my,r:p.principal?15:12.5}));
       const n=mk("text",{x:mx,y:my+5.5,"text-anchor":"middle",class:"gab-mapa-num"});n.textContent=i+1;g.append(n);
       gPts.append(g);return;
@@ -1289,7 +1343,7 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   }
   const cap=pts.filter(p=>p.papel);
   if(cap.length)box.append(el("figcaption",mapa?.numeros?{class:"numeros"}:{},...cap.map(p=>el("span",{class:"gab-mapa-ley"},
-    mapa?.numeros?el("b",{class:"gab-mapa-n"+(p.principal?" principal":"")},String(pts.indexOf(p)+1)):null,
+    mapa?.numeros?el("b",{class:"gab-mapa-n"+(p.principal?" principal":"")+(p.estado?" e-"+p.estado:"")},String(pts.indexOf(p)+1)):null,
     el("span",{},el("strong",{},p.nombre),": "+p.papel," ",gabConfEtq(p.conf))))));
   (mapa?.base?gabMapaBase(mapa.base):gabCostas()).then(d=>{
     if(!d)return;

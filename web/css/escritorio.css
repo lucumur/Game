@@ -1886,3 +1886,16 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .gab-tru-novio strong,.gab-tru-novio small{display:block}
 .gab-tru-novio small{color:var(--muted)}
 .gab-tru-mas{color:#8fd3ab}.gab-tru-menos{color:#e79a86}
+/* La peste: estados de cada ciudad, cordón y muro */
+.gab-mapa-estado.e-papado{fill:#c9a0c9}
+.gab-mapa-pt.e-activo circle{fill:#b3201f}.gab-mapa-pt.e-apagado circle{fill:#5f6068}.gab-mapa-pt.e-sano circle{fill:#2f7a4b}.gab-mapa-pt.e-muro circle{fill:#3b2a0a}
+.gab-mapa-pt.principal.e-activo circle{stroke:#ffd76a;stroke-width:3}
+.gab-mapa-ley .gab-mapa-n.e-activo{background:#b3201f;color:#fff8e7}.gab-mapa-ley .gab-mapa-n.e-apagado{background:#5f6068;color:#fff8e7}.gab-mapa-ley .gab-mapa-n.e-sano{background:#2f7a4b;color:#fff8e7}.gab-mapa-ley .gab-mapa-n.e-muro{background:#3b2a0a;color:#fff8e7}
+.gab-mapa-tierra path.gab-plano-agua{fill:none;stroke:#4f8296;stroke-width:2}
+.gab-mapa-tierra path.gab-mapa-ruta.r-cordon{stroke:#111a33;stroke-width:4;stroke-dasharray:2 7}
+.gab-mapa-tierra path.gab-mapa-ruta.r-muro{stroke:#6b3a1a;stroke-width:5;stroke-dasharray:none}
+.gab-bar-cab b{white-space:nowrap}
+.gab-bar-cab{display:flex;justify-content:space-between;gap:8px}
+.gab-bar .gab-jue-barra .rey{background:#d9b36a}
+.gab-bar-med>li{display:grid;gap:2px}
+@media (max-width:480px){.gab-mapa-pt circle.gab-mapa-sitio{r:5px!important}}
