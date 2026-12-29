@@ -13555,7 +13555,7 @@
                       "Monseñor: la peste ya no está solo en Marsella. En 1721 ha alcanzado Aix, Arlés y Toulon, donde ha muerto casi la mitad de la población, y ha llegado al Gévaudan y a Aviñón. Se ha construido en los montes de Vaucluse un muro de piedra para cerrar el paso al Condado, y las tropas guardan las líneas del Ródano y de la Durance.",
                       "El invierno ha frenado el contagio y Marsella parece respirar. Los comerciantes de la ciudad, de Lyon y de la Compañía de las Indias piden que se abran las líneas y que se vuelva a comerciar con Levante: dicen que la peste se ha ido y que el reino no puede vivir con un puerto cerrado.",
                       "Los médicos son más prudentes. Recuerdan que el mal se aletarga con el frío y vuelve con el calor, y que basta un fardo mal ventilado para que todo empiece de nuevo. Mantener el cordón cuesta tropas, víveres y dinero que el Tesoro, tras la caída del Sistema, no tiene.",
-                      "Vuestra Alteza debe decidir si se mantiene el cordón hasta el verano, si se levanta ya o si se refuerza. La decisión llegará a Provenza en diez días."
+                      "Vuestra Alteza debe decidir si se mantiene el cordón hasta el verano, si se levanta ya o si se refuerza. Un médico de Montpellier propone, además, un camino intermedio: que pasen las mercancías y no las personas. La decisión llegará a Provenza en diez días."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -13671,6 +13671,21 @@
                         "conf": "licencia",
                         "frase": "Mantener el cordón es arruinar Provenza y el Lyonnais para protegerlos de un mal que ya se ha ido."
                       }
+                    },
+                    {
+                      "nombre": "Los médicos que creen en el contagio",
+                      "miembros": [
+                        {
+                          "nombre": "Jean Astruc",
+                          "papel": "Profesor de medicina en Montpellier",
+                          "comentario": "Me fui a Toulouse cuando llegó el mal, y no me avergüenzo: contra la peste, lo primero es estar lejos. Lo que sale de un enfermo pierde fuerza con cada paso. Un lienzo y diez pasos valen más que un sangrador."
+                        }
+                      ],
+                      "quiere": "Que el gobierno admita que la peste se contagia.",
+                      "teme": "Que mande la opinión de Chirac, el médico del Regente, que no cree en el contagio.",
+                      "conf": "licencia",
+                      "apoya": "d",
+                      "fuerza": 1
                     }
                   ],
                   "pregunta": "¿Se mantiene el cordón sanitario?",
@@ -13871,6 +13886,87 @@
                         "conf": "licencia"
                       },
                       "temen": "Que un solo fardo de tela lleve el contagio a Lyon y, por el camino real, hasta la cámara del Rey."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Semicordón con mascarillas: pasan las mercancías, no las personas",
+                      "conf": "licencia",
+                      "resumen": "Mercados en la barrera. Los géneros cruzan aireados, los civiles se quedan, y todo el que los toque lleva la boca y la nariz cubiertas con lienzo empapado en vinagre.",
+                      "quien": "Un médico que ha abierto cadáveres en Marsella",
+                      "consecuencias": [
+                        {
+                          "texto": "Vuelven a moverse la lana, las telas y el aceite; Lyon respira y Provenza come.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Las mascarillas protegen a guardias y porteadores del aliento de los enfermos, pero no de lo que viaja en los fardos.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los vecinos encerrados ven pasar sus mercancías y no pueden seguirlas. Crece el contrabando de personas.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "Ingeniosa y humana: separa a la gente y alivia el hambre. Falla donde más duele, porque los médicos ya sospechan de la lana y las telas, y son justo lo que deja pasar.",
+                      "origen": "los mercados de barrera ya existen: se habla de lejos y el género se deja en el camino. Deidier propone extenderlos a todo el comercio y cubrir la cara de quien trabaja en ellos.",
+                      "requisitos": {
+                        "texto": "tropas en las líneas, lienzo y vinagre en abundancia, y un médico que crea en el contagio y al que obedezcan los guardias.",
+                        "situacion": [
+                          "Tropas en las líneas del Ródano y la Durance",
+                          "Tesoro ≥ −6"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 1
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": -1
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Salud pública",
+                              "delta": -1
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": 2
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "nombre": "Antoine Deidier",
+                        "papel": "Profesor de Montpellier, médico de la misión a Marsella",
+                        "conf": "licencia",
+                        "comentario": "Mis colegas dicen que esto no se pega. Yo puse la bilis de un apestado en un perro sano, y el perro murió en cuatro días. Se pega. Dejad pasar la lana, dejad en casa a la gente y tapadle la boca a quien cargue el fardo."
+                      },
+                      "desean": "Que el sur vuelva a vender sin que nadie salga de él, y que se pruebe por fin una medida pensada por quien ha visto a los enfermos.",
+                      "temen": "Que se siga discutiendo en París si la peste se contagia mientras la gente muere de hambre detrás de las líneas.",
+                      "carta": {
+                        "membrete": "Montpellier, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: serví un año en Marsella y en Aix por orden vuestra, y abrí más cadáveres de los que quiero recordar. Mis compañeros firmaron que el mal no se contagia. Yo no firmé. Después lo probé en perros, y murieron con los mismos bubones que las personas.",
+                          "Si se contagia, hay que apartar a las personas. Pero un país cerrado también se muere. Propongo que crucen las mercancías y no la gente: el género se deja en la barrera, se abre, se airea y lo recogen otros. Nadie toca a nadie.",
+                          "A guardias y porteadores les cubriría la boca y la nariz con un lienzo doblado, mojado en vinagre y cambiado cada día. Los médicos de Marsella llevaban un pico de cuero lleno de hierbas, que asusta a los enfermos y cuesta una fortuna. El lienzo lo cose cualquiera.",
+                          "No prometo que baste. Prometo contar los muertos en cada barrera y escribir a Vuestra Alteza Real la verdad, aunque sea contra mí."
+                        ],
+                        "firma": "Deidier, consejero y médico del Rey",
+                        "frase": "Propongo que crucen las mercancías y no la gente.",
+                        "conf": "licencia"
+                      }
                     }
                   ],
                   "pieza": {
@@ -13884,7 +13980,10 @@
                   "consecuencias": [],
                   "fuentes": [
                     "Carrière, Courdurié y Rebuffat, Marseille ville morte (1968)",
-                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
+                    "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                    "Études héraultaises: la misión médica de Montpellier en Marsella (Chirac, Chicoyneau, Deidier y Astruc) y «Une épidémie qui s'éteint en Vivarais: la peste de 1721»",
+                    "Jean-Noël Biraben, Les hommes et la peste en France, t. I (Mouton, 1975): muertos y habitantes por ciudad",
+                    "Decreto del Consejo del 14 de septiembre de 1720: límites del Verdon, la Durance y el Ródano"
                   ],
                   "codigo": "E3",
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
@@ -13928,7 +14027,7 @@
                       "papel": "Gobernador de Provenza desde 1712"
                     },
                     "parrafos": [
-                      "Como gobernador de Provenza recibo los estados de cada comunidad. Marsella ha perdido más de la mitad de su gente en año y medio; Toulon, otro tanto; Aix y Arles, una cuarta parte. Luego vino el Gévaudan, por donde el mal subió hacia el Macizo Central.",
+                      "Como gobernador de Provenza recibo los estados de cada comunidad. Marsella ha perdido más de la mitad de su gente en año y medio; Toulon, otro tanto; Arlés, más de cuatro de cada diez vecinos; Aix, una cuarta parte. Luego vino el Gévaudan, por donde el mal subió hacia el Macizo Central.",
                       "El cordón y el muro del Comtat no curan, pero cortan el camino al contagio: donde se han guardado bien las líneas, el mal no ha pasado. Lyon y el Delfinado siguen limpios. Cada mes de cordón cuesta pan, soldados y comercio, y los pueblos cercados pasan hambre si no se les abastece.",
                       "Hay dos peligros: levantar las líneas antes de tiempo, con ropas y fardos contaminados todavía en los almacenes, o mantenerlas tanto que los pueblos dejen de respetarlas. Lo prudente es abrir provincia por provincia, con cuarentenas y boletas de sanidad."
                     ],
@@ -13949,7 +14048,12 @@
                         "conf": "probable"
                       },
                       {
-                        "t": "Aix y Arles",
+                        "t": "Arlés",
+                        "v": "el 44 % de la población",
+                        "conf": "probable"
+                      },
+                      {
+                        "t": "Aix",
                         "v": "una cuarta parte",
                         "conf": "probable"
                       },
@@ -13961,7 +14065,1138 @@
                     ],
                     "conf": "licencia"
                   },
-                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas.",
+                  "mapa": {
+                    "inicial": 2,
+                    "vistas": [
+                      {
+                        "t": "1720",
+                        "titulo": "1720: el mal sale de Marsella",
+                        "nota": "Se cierran dos ríos. El Ródano, en agosto; el Verdon y la Durance, en septiembre. Rojo: peste. Verde: ciudad limpia.",
+                        "mapa": {
+                          "base": "peste-1722",
+                          "marco": [
+                            1.95,
+                            42.85,
+                            7.35,
+                            46.0
+                          ],
+                          "numeros": true,
+                          "resalta": [
+                            "francia",
+                            "papado",
+                            "saboya"
+                          ],
+                          "rutas": [
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  4.703,
+                                  44.475
+                                ],
+                                [
+                                  4.67,
+                                  44.421
+                                ],
+                                [
+                                  4.658,
+                                  44.276
+                                ],
+                                [
+                                  4.716,
+                                  44.194
+                                ],
+                                [
+                                  4.729,
+                                  44.086
+                                ],
+                                [
+                                  4.753,
+                                  44.096
+                                ],
+                                [
+                                  4.771,
+                                  44.088
+                                ],
+                                [
+                                  4.851,
+                                  44.025
+                                ],
+                                [
+                                  4.851,
+                                  44.014
+                                ],
+                                [
+                                  4.817,
+                                  44.001
+                                ],
+                                [
+                                  4.821,
+                                  43.973
+                                ],
+                                [
+                                  4.771,
+                                  43.937
+                                ],
+                                [
+                                  4.647,
+                                  43.884
+                                ],
+                                [
+                                  4.647,
+                                  43.812
+                                ],
+                                [
+                                  4.612,
+                                  43.737
+                                ],
+                                [
+                                  4.616,
+                                  43.709
+                                ],
+                                [
+                                  4.48,
+                                  43.7
+                                ],
+                                [
+                                  4.427,
+                                  43.634
+                                ],
+                                [
+                                  4.464,
+                                  43.618
+                                ],
+                                [
+                                  4.461,
+                                  43.606
+                                ],
+                                [
+                                  4.351,
+                                  43.545
+                                ],
+                                [
+                                  4.401,
+                                  43.453
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  6.63,
+                                  44.24
+                                ],
+                                [
+                                  6.55,
+                                  44.0
+                                ],
+                                [
+                                  6.51,
+                                  43.85
+                                ],
+                                [
+                                  6.35,
+                                  43.75
+                                ],
+                                [
+                                  6.15,
+                                  43.78
+                                ],
+                                [
+                                  6.0,
+                                  43.74
+                                ],
+                                [
+                                  5.88,
+                                  43.76
+                                ],
+                                [
+                                  5.736,
+                                  43.718
+                                ],
+                                [
+                                  5.583,
+                                  43.666
+                                ],
+                                [
+                                  5.531,
+                                  43.669
+                                ],
+                                [
+                                  5.414,
+                                  43.695
+                                ],
+                                [
+                                  5.337,
+                                  43.74
+                                ],
+                                [
+                                  5.193,
+                                  43.749
+                                ],
+                                [
+                                  5.087,
+                                  43.787
+                                ],
+                                [
+                                  4.906,
+                                  43.895
+                                ],
+                                [
+                                  4.763,
+                                  43.932
+                                ]
+                              ]
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Marsella",
+                            "lat": 43.296,
+                            "lon": 5.37,
+                            "papel": "el barco llega el 25 de mayo; en julio la peste está en las calles",
+                            "estado": "activo",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Aix",
+                            "lat": 43.53,
+                            "lon": 5.447,
+                            "papel": "cae en verano, y su Parlamento huye",
+                            "estado": "activo",
+                            "marca": [
+                              5.72,
+                              43.42
+                            ]
+                          },
+                          {
+                            "nombre": "Toulon",
+                            "lat": 43.125,
+                            "lon": 5.93,
+                            "papel": "primeros casos en otoño",
+                            "estado": "activo"
+                          },
+                          {
+                            "nombre": "La Canourgue",
+                            "lat": 44.43,
+                            "lon": 3.21,
+                            "papel": "en noviembre el mal salta a cincuenta leguas, al Gévaudan. Quizá por unas telas de feria",
+                            "estado": "activo",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Lyon",
+                            "lat": 45.764,
+                            "lon": 4.836,
+                            "papel": "limpia, todavía lejos",
+                            "estado": "sano"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "1721",
+                        "titulo": "1721: el mal pasa el Ródano",
+                        "nota": "El Papa levanta un muro para librarse de Provenza. En agosto enferma Aviñón, y las tropas del Rey vigilan el mismo muro mirando al otro lado.",
+                        "mapa": {
+                          "base": "peste-1722",
+                          "marco": [
+                            1.95,
+                            42.85,
+                            7.35,
+                            46.0
+                          ],
+                          "numeros": true,
+                          "resalta": [
+                            "francia",
+                            "papado",
+                            "saboya"
+                          ],
+                          "rutas": [
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  4.703,
+                                  44.475
+                                ],
+                                [
+                                  4.67,
+                                  44.421
+                                ],
+                                [
+                                  4.658,
+                                  44.276
+                                ],
+                                [
+                                  4.716,
+                                  44.194
+                                ],
+                                [
+                                  4.729,
+                                  44.086
+                                ],
+                                [
+                                  4.753,
+                                  44.096
+                                ],
+                                [
+                                  4.771,
+                                  44.088
+                                ],
+                                [
+                                  4.851,
+                                  44.025
+                                ],
+                                [
+                                  4.851,
+                                  44.014
+                                ],
+                                [
+                                  4.817,
+                                  44.001
+                                ],
+                                [
+                                  4.821,
+                                  43.973
+                                ],
+                                [
+                                  4.771,
+                                  43.937
+                                ],
+                                [
+                                  4.647,
+                                  43.884
+                                ],
+                                [
+                                  4.647,
+                                  43.812
+                                ],
+                                [
+                                  4.612,
+                                  43.737
+                                ],
+                                [
+                                  4.616,
+                                  43.709
+                                ],
+                                [
+                                  4.48,
+                                  43.7
+                                ],
+                                [
+                                  4.427,
+                                  43.634
+                                ],
+                                [
+                                  4.464,
+                                  43.618
+                                ],
+                                [
+                                  4.461,
+                                  43.606
+                                ],
+                                [
+                                  4.351,
+                                  43.545
+                                ],
+                                [
+                                  4.401,
+                                  43.453
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  6.63,
+                                  44.24
+                                ],
+                                [
+                                  6.55,
+                                  44.0
+                                ],
+                                [
+                                  6.51,
+                                  43.85
+                                ],
+                                [
+                                  6.35,
+                                  43.75
+                                ],
+                                [
+                                  6.15,
+                                  43.78
+                                ],
+                                [
+                                  6.0,
+                                  43.74
+                                ],
+                                [
+                                  5.88,
+                                  43.76
+                                ],
+                                [
+                                  5.736,
+                                  43.718
+                                ],
+                                [
+                                  5.583,
+                                  43.666
+                                ],
+                                [
+                                  5.531,
+                                  43.669
+                                ],
+                                [
+                                  5.414,
+                                  43.695
+                                ],
+                                [
+                                  5.337,
+                                  43.74
+                                ],
+                                [
+                                  5.193,
+                                  43.749
+                                ],
+                                [
+                                  5.087,
+                                  43.787
+                                ],
+                                [
+                                  4.906,
+                                  43.895
+                                ],
+                                [
+                                  4.763,
+                                  43.932
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  3.634,
+                                  44.994
+                                ],
+                                [
+                                  3.55,
+                                  44.96
+                                ],
+                                [
+                                  3.4,
+                                  44.97
+                                ],
+                                [
+                                  3.2,
+                                  44.9
+                                ],
+                                [
+                                  3.04,
+                                  44.66
+                                ],
+                                [
+                                  3.1,
+                                  44.44
+                                ],
+                                [
+                                  3.05,
+                                  44.35
+                                ],
+                                [
+                                  3.22,
+                                  44.23
+                                ],
+                                [
+                                  3.313,
+                                  44.324
+                                ],
+                                [
+                                  3.409,
+                                  44.366
+                                ],
+                                [
+                                  3.515,
+                                  44.37
+                                ],
+                                [
+                                  3.6,
+                                  44.36
+                                ],
+                                [
+                                  3.93,
+                                  44.44
+                                ],
+                                [
+                                  3.902,
+                                  44.665
+                                ],
+                                [
+                                  3.834,
+                                  44.765
+                                ],
+                                [
+                                  3.748,
+                                  44.84
+                                ],
+                                [
+                                  3.664,
+                                  44.932
+                                ],
+                                [
+                                  3.634,
+                                  44.994
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "muro",
+                              "pts": [
+                                [
+                                  4.92,
+                                  43.9
+                                ],
+                                [
+                                  5.11,
+                                  43.89
+                                ],
+                                [
+                                  5.15,
+                                  43.9
+                                ],
+                                [
+                                  5.24,
+                                  43.95
+                                ],
+                                [
+                                  5.24,
+                                  44.01
+                                ],
+                                [
+                                  5.35,
+                                  44.07
+                                ],
+                                [
+                                  5.41,
+                                  44.09
+                                ],
+                                [
+                                  5.6,
+                                  44.17
+                                ],
+                                [
+                                  5.93,
+                                  44.19
+                                ]
+                              ]
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Toulon",
+                            "lat": 43.125,
+                            "lon": 5.93,
+                            "papel": "pierde la mitad de sus vecinos",
+                            "estado": "activo",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Arlés",
+                            "lat": 43.677,
+                            "lon": 4.628,
+                            "papel": "más de diez mil muertos",
+                            "estado": "activo",
+                            "marca": [
+                              4.25,
+                              43.4
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Marvejols",
+                            "lat": 44.553,
+                            "lon": 3.29,
+                            "papel": "desde mayo",
+                            "estado": "activo",
+                            "marca": [
+                              2.75,
+                              44.75
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Mende",
+                            "lat": 44.518,
+                            "lon": 3.5,
+                            "papel": "desde el verano",
+                            "estado": "activo",
+                            "marca": [
+                              3.45,
+                              45.25
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Aviñón",
+                            "lat": 43.949,
+                            "lon": 4.806,
+                            "papel": "desde finales de agosto",
+                            "estado": "activo",
+                            "marca": [
+                              4.42,
+                              44.05
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Alès",
+                            "lat": 44.128,
+                            "lon": 4.081,
+                            "papel": "desde el 20 de septiembre; la llevó un arriero",
+                            "estado": "activo",
+                            "marca": [
+                              3.85,
+                              43.88
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "El muro",
+                            "lat": 44.01,
+                            "lon": 5.24,
+                            "papel": "piedra seca, dos metros de alto; de marzo a julio lo levantan los vecinos",
+                            "estado": "muro",
+                            "marca": [
+                              5.55,
+                              44.42
+                            ],
+                            "conf": "confirmado"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "Enero de 1722",
+                        "titulo": "Enero de 1722: qué arde y qué se ha apagado",
+                        "nota": "Rojo: peste activa. Gris: apagada, con el puerto y los caminos aún cerrados. Verde: lo que hay que proteger. Todo el Languedoc está bloqueado.",
+                        "mapa": {
+                          "base": "peste-1722",
+                          "marco": [
+                            1.95,
+                            42.85,
+                            7.35,
+                            46.0
+                          ],
+                          "numeros": true,
+                          "resalta": [
+                            "francia",
+                            "papado",
+                            "saboya"
+                          ],
+                          "rutas": [
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  4.703,
+                                  44.475
+                                ],
+                                [
+                                  4.67,
+                                  44.421
+                                ],
+                                [
+                                  4.658,
+                                  44.276
+                                ],
+                                [
+                                  4.716,
+                                  44.194
+                                ],
+                                [
+                                  4.729,
+                                  44.086
+                                ],
+                                [
+                                  4.753,
+                                  44.096
+                                ],
+                                [
+                                  4.771,
+                                  44.088
+                                ],
+                                [
+                                  4.851,
+                                  44.025
+                                ],
+                                [
+                                  4.851,
+                                  44.014
+                                ],
+                                [
+                                  4.817,
+                                  44.001
+                                ],
+                                [
+                                  4.821,
+                                  43.973
+                                ],
+                                [
+                                  4.771,
+                                  43.937
+                                ],
+                                [
+                                  4.647,
+                                  43.884
+                                ],
+                                [
+                                  4.647,
+                                  43.812
+                                ],
+                                [
+                                  4.612,
+                                  43.737
+                                ],
+                                [
+                                  4.616,
+                                  43.709
+                                ],
+                                [
+                                  4.48,
+                                  43.7
+                                ],
+                                [
+                                  4.427,
+                                  43.634
+                                ],
+                                [
+                                  4.464,
+                                  43.618
+                                ],
+                                [
+                                  4.461,
+                                  43.606
+                                ],
+                                [
+                                  4.351,
+                                  43.545
+                                ],
+                                [
+                                  4.401,
+                                  43.453
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  6.63,
+                                  44.24
+                                ],
+                                [
+                                  6.55,
+                                  44.0
+                                ],
+                                [
+                                  6.51,
+                                  43.85
+                                ],
+                                [
+                                  6.35,
+                                  43.75
+                                ],
+                                [
+                                  6.15,
+                                  43.78
+                                ],
+                                [
+                                  6.0,
+                                  43.74
+                                ],
+                                [
+                                  5.88,
+                                  43.76
+                                ],
+                                [
+                                  5.736,
+                                  43.718
+                                ],
+                                [
+                                  5.583,
+                                  43.666
+                                ],
+                                [
+                                  5.531,
+                                  43.669
+                                ],
+                                [
+                                  5.414,
+                                  43.695
+                                ],
+                                [
+                                  5.337,
+                                  43.74
+                                ],
+                                [
+                                  5.193,
+                                  43.749
+                                ],
+                                [
+                                  5.087,
+                                  43.787
+                                ],
+                                [
+                                  4.906,
+                                  43.895
+                                ],
+                                [
+                                  4.763,
+                                  43.932
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "cordon",
+                              "pts": [
+                                [
+                                  3.634,
+                                  44.994
+                                ],
+                                [
+                                  3.55,
+                                  44.96
+                                ],
+                                [
+                                  3.4,
+                                  44.97
+                                ],
+                                [
+                                  3.2,
+                                  44.9
+                                ],
+                                [
+                                  3.04,
+                                  44.66
+                                ],
+                                [
+                                  3.1,
+                                  44.44
+                                ],
+                                [
+                                  3.05,
+                                  44.35
+                                ],
+                                [
+                                  3.22,
+                                  44.23
+                                ],
+                                [
+                                  3.313,
+                                  44.324
+                                ],
+                                [
+                                  3.409,
+                                  44.366
+                                ],
+                                [
+                                  3.515,
+                                  44.37
+                                ],
+                                [
+                                  3.6,
+                                  44.36
+                                ],
+                                [
+                                  3.93,
+                                  44.44
+                                ],
+                                [
+                                  3.902,
+                                  44.665
+                                ],
+                                [
+                                  3.834,
+                                  44.765
+                                ],
+                                [
+                                  3.748,
+                                  44.84
+                                ],
+                                [
+                                  3.664,
+                                  44.932
+                                ],
+                                [
+                                  3.634,
+                                  44.994
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "muro",
+                              "pts": [
+                                [
+                                  4.92,
+                                  43.9
+                                ],
+                                [
+                                  5.11,
+                                  43.89
+                                ],
+                                [
+                                  5.15,
+                                  43.9
+                                ],
+                                [
+                                  5.24,
+                                  43.95
+                                ],
+                                [
+                                  5.24,
+                                  44.01
+                                ],
+                                [
+                                  5.35,
+                                  44.07
+                                ],
+                                [
+                                  5.41,
+                                  44.09
+                                ],
+                                [
+                                  5.6,
+                                  44.17
+                                ],
+                                [
+                                  5.93,
+                                  44.19
+                                ]
+                              ]
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Aviñón",
+                            "lat": 43.949,
+                            "lon": 4.806,
+                            "papel": "tierra del Papa; la ciudad grande que sigue enferma",
+                            "estado": "activo",
+                            "marca": [
+                              4.42,
+                              44.05
+                            ],
+                            "conf": "confirmado",
+                            "principal": true
+                          },
+                          {
+                            "nombre": "Mende y el Gévaudan",
+                            "lat": 44.518,
+                            "lon": 3.5,
+                            "papel": "el invierno lo frena, no lo apaga",
+                            "estado": "activo",
+                            "marca": [
+                              2.9,
+                              44.72
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "El Vivarais",
+                            "lat": 44.43,
+                            "lon": 4.2,
+                            "papel": "aldeas pequeñas; un foco nuevo este mismo mes",
+                            "estado": "activo",
+                            "marca": [
+                              4.15,
+                              44.75
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Alès",
+                            "lat": 44.128,
+                            "lon": 4.081,
+                            "papel": "por aquí el mal toca la llanura del Languedoc",
+                            "estado": "activo",
+                            "marca": [
+                              3.85,
+                              43.88
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Marsella",
+                            "lat": 43.296,
+                            "lon": 5.37,
+                            "papel": "sin muertos; nadie quiere sus barcos",
+                            "estado": "apagado",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Toulon",
+                            "lat": 43.125,
+                            "lon": 5.93,
+                            "papel": "medio vacía",
+                            "estado": "apagado",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Montpellier",
+                            "lat": 43.611,
+                            "lon": 3.877,
+                            "papel": "limpia; de aquí salieron los médicos",
+                            "estado": "sano",
+                            "marca": [
+                              3.45,
+                              43.4
+                            ]
+                          },
+                          {
+                            "nombre": "Lyon",
+                            "lat": 45.764,
+                            "lon": 4.836,
+                            "papel": "la puerta de París",
+                            "estado": "sano"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "barrera": {
+                    "titulo": "La barrera",
+                    "destino": "Riesgo de que la peste llegue a Lyon",
+                    "fuga": 0.03,
+                    "mano": 0.05,
+                    "dias": 40,
+                    "pasan": [
+                      {
+                        "id": "telas",
+                        "t": "Lana y telas",
+                        "r": 0.4,
+                        "dura": 25,
+                        "com": 45,
+                        "asoma": "la lana y las telas, que guardan el mal en los pliegues"
+                      },
+                      {
+                        "id": "viveres",
+                        "t": "Trigo, aceite y vino",
+                        "r": 0.06,
+                        "dura": 15,
+                        "com": 35,
+                        "asoma": "los víveres"
+                      },
+                      {
+                        "id": "gente",
+                        "t": "Viajeros",
+                        "r": 0.3,
+                        "dura": 12,
+                        "com": 20,
+                        "boca": 0.7,
+                        "asoma": "los viajeros, que enferman por el camino"
+                      }
+                    ],
+                    "planes": {
+                      "a": {
+                        "pasan": [
+                          "viveres"
+                        ],
+                        "dias": 40
+                      },
+                      "b": {
+                        "pasan": [
+                          "telas",
+                          "viveres",
+                          "gente"
+                        ],
+                        "dias": 0
+                      },
+                      "c": {
+                        "pasan": [],
+                        "dias": 40
+                      },
+                      "d": {
+                        "pasan": [
+                          "telas",
+                          "viveres"
+                        ],
+                        "dias": 20,
+                        "lienzo": true
+                      }
+                    },
+                    "ciudades": [
+                      {
+                        "n": "Marsella",
+                        "m": 50000,
+                        "de": 90000
+                      },
+                      {
+                        "n": "Toulon",
+                        "m": 13283,
+                        "de": 26276
+                      },
+                      {
+                        "n": "Arlés",
+                        "m": 10210,
+                        "de": 23170
+                      },
+                      {
+                        "n": "Aix",
+                        "m": 7534,
+                        "de": 28000
+                      },
+                      {
+                        "n": "La Canourgue",
+                        "m": 945,
+                        "de": 1633
+                      }
+                    ],
+                    "abiertas": "En Aviñón, Mende, Marvejols, Alès y el Vivarais todavía se cuenta.",
+                    "medicos": [
+                      {
+                        "n": "Pierre Chirac",
+                        "p": "Primer médico del Regente",
+                        "v": "No se contagia",
+                        "t": "Son fiebres de pobres mal alimentados. Aconseja buen caldo y buen ánimo.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "n": "François Chicoyneau",
+                        "p": "Canciller de Montpellier, jefe de la misión a Marsella",
+                        "v": "No se contagia",
+                        "t": "Toca a los enfermos y abre cadáveres sin precauciones. Lo escribió así en diciembre de 1720.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "n": "Antoine Deidier",
+                        "p": "Profesor de Montpellier, de la misma misión",
+                        "v": "Se contagia",
+                        "t": "Pasó el mal a perros con bilis de los muertos y no firmó con los demás.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "n": "Jean Astruc",
+                        "p": "Profesor de Montpellier",
+                        "v": "Se contagia",
+                        "t": "Lo cree tanto que se fue a Toulouse.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "n": "Claude Dodart",
+                        "id": "p35",
+                        "p": "Primer médico del Rey",
+                        "v": "Se contagia",
+                        "t": "Quiere más tropas y más días."
+                      }
+                    ]
+                  },
+                  "nota_barrera": "Riesgos, comercio y gasto de la barrera: valores de juego. Mascarilla de lienzo: contrafactual (nadie la propuso); el pico de cuero sí es de época (Manget, 1721; lámina del lazareto de Marsella). Fechas de Aix y Toulon en 1720: sin cotejar."
                 },
                 "decision_corta": "Se mantiene el cordón",
                 "decision_fecha_iso": "1722-01-31",
