@@ -4549,6 +4549,58 @@
    "verificacion": "verificado",
    "notas": "Conde de Pinto mientras vivió su hermano mayor; duque de Osuna desde 1716, tras un pleito con su sobrina. Combate en Almansa y cae herido en Lérida (1707); teniente general (1719) y capitán de la primera compañía de Guardias de Corps. En otoño de 1721 viene a París a pedir la mano de Mademoiselle de Montpensier para el príncipe de Asturias y firma el contrato. En marzo de 1722 celebra la llegada de la Infanta con carrozas, baile y fuegos sobre el Sena.",
    "historico": true
+  },
+  {
+   "id": "antoine-deidier",
+   "nombre": "Antoine Deidier",
+   "titulo": "Professeur royal de chimie à Montpellier",
+   "rama": "Deidier",
+   "casa_id": "deidier",
+   "casa_materna_id": null,
+   "casa_alianza_id": "vieussens",
+   "ciudad_nacimiento_id": "montpellier",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1670-11-23",
+   "edad_jun_1722": 51,
+   "parentesco": "Padre: Un cirujano de Montpellier",
+   "situacion_1722": "Professeur royal de chimie à Montpellier",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Doctor a los veinte años (1691) y profesor de química por oposición (1697). Médico jefe del hospital Saint-Éloi (1715). En agosto de 1720 entra en Marsella con la misión de Montpellier que encabeza Chicoyneau. Llega convencido de que la peste no se contagia; abre cadáveres, inyecta a perros la bilis de los apestados y los ve morir. Se niega a firmar el informe de sus colegas y en 1721, de vuelta en Montpellier, defiende el contagio en público.",
+   "historico": true
+  },
+  {
+   "id": "jean-astruc",
+   "nombre": "Jean Astruc",
+   "titulo": "Professeur royal de médecine à Montpellier",
+   "rama": "Astruc",
+   "casa_id": "astruc",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "sauve",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1684-03-19",
+   "edad_jun_1722": 38,
+   "parentesco": "Padre: Pierre Astruc, pastor reformado convertido al catolicismo",
+   "situacion_1722": "Professeur royal de médecine à Montpellier",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Doctor en Montpellier (1703), suple a su maestro Chirac en la cátedra (1706). Gana por oposición plaza en Toulouse (1711) y desde 1716 enseña en Montpellier. Pensión del Rey en 1720 e inspector general de las aguas minerales del Languedoc en 1721. Ese año publica una disertación sobre la peste: sostiene que se contagia, contra Chicoyneau y Chirac.",
+   "historico": true
   }
  ]
 }

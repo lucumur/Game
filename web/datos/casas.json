@@ -2893,5 +2893,59 @@
     "plebeya_diseno": null,
     "confianza": "por_verificar",
     "fuente": "Por verificar (armorial)"
+  },
+  {
+    "id": "deidier",
+    "nombre": "Deidier",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#8c2f1b",
+      "c2": "#f0e6d2",
+      "c3": "#2f5d50",
+      "lectura": "Hornillo (rojo), lienzo (crudo) y vidrio (verde): cirujanos y químicos de Montpellier"
+    },
+    "confianza": "probable",
+    "fuente": "Sin armas propias localizadas; diseño temporal (burguesía médica del Languedoc)"
+  },
+  {
+    "id": "vieussens",
+    "nombre": "Vieussens",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#6d1f2c",
+      "c2": "#e9d9b8",
+      "c3": "#33475b",
+      "lectura": "Sangre (granate), pergamino (ocre) y acero (azul): anatomistas de Montpellier"
+    },
+    "confianza": "probable",
+    "fuente": "Sin armas propias localizadas; diseño temporal (burguesía médica del Languedoc)"
+  },
+  {
+    "id": "astruc",
+    "nombre": "Astruc",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#2b3a55",
+      "c2": "#f2ecdc",
+      "c3": "#a5792a",
+      "lectura": "Tinta (azul), papel (crudo) y cuero (pardo): familia de letrados del Bajo Languedoc"
+    },
+    "confianza": "probable",
+    "fuente": "Sin armas propias localizadas; diseño temporal (burguesía médica del Languedoc)"
   }
 ]

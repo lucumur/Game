@@ -1155,6 +1155,32 @@
         "conf": "confirmado",
         "blason": "De gules con cordero pascual de plata portando estandarte con cruz de oro (Visby / Gotland)."
       }
+    },
+    {
+      "id": "montpellier",
+      "nombre": "Montpellier",
+      "en_francia": true,
+      "prov": "languedoc",
+      "estado_1722": "francia",
+      "lon": 3.88,
+      "lat": 43.61,
+      "nota": "Ciudad del Bajo Languedoc, sede de una Facultad de Medicina célebre en toda Europa.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
+    },
+    {
+      "id": "sauve",
+      "nombre": "Sauve",
+      "en_francia": true,
+      "prov": "languedoc",
+      "estado_1722": "francia",
+      "lon": 3.95,
+      "lat": 43.94,
+      "nota": "Villa del Bajo Languedoc, al pie de las Cevenas, de mayoría reformada antes de la Revocación.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
     }
   ]
 }

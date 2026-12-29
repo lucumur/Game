@@ -6733,6 +6733,39 @@
       "conf": "confirmado",
       "fuera_de_corte": true,
       "nota": "Duquesa de Osuna; hija del duque de Medina Sidonia"
+    },
+    "pere-deidier": {
+      "nombre": "N. Deidier, cirujano",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "deidier",
+      "nota": "Cirujano de Montpellier; padre de Antoine Deidier"
+    },
+    "bernardine-vieussens": {
+      "nombre": "Bernardine Vieussens",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "vieussens",
+      "nota": "Esposa de Antoine Deidier (1697)"
+    },
+    "raymond-vieussens": {
+      "nombre": "Raymond Vieussens",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "muerte": "1715",
+      "casa_id": "vieussens",
+      "nota": "Anatomista de Montpellier, médico del hospital Saint-Éloi"
+    },
+    "pierre-astruc": {
+      "nombre": "Pierre Astruc",
+      "origen": "Francia",
+      "conf": "confirmado",
+      "fuera_de_corte": true,
+      "casa_id": "astruc",
+      "nota": "Pastor reformado convertido al catolicismo; padre de Jean Astruc"
     }
   },
   "padres": {
@@ -8739,6 +8772,18 @@
     "francisco-tellez-giron": [
       "gaspar-tellez-giron",
       "ana-antonia-benavides"
+    ],
+    "antoine-deidier": [
+      "pere-deidier",
+      null
+    ],
+    "bernardine-vieussens": [
+      "raymond-vieussens",
+      null
+    ],
+    "jean-astruc": [
+      "pierre-astruc",
+      null
     ]
   },
   "consortes": [
@@ -9362,6 +9407,13 @@
       "a": "jose-maria-tellez-giron",
       "b": "francisca-perez-de-guzman",
       "desde": "1721",
+      "hasta": null,
+      "estado": "vigente"
+    },
+    {
+      "a": "antoine-deidier",
+      "b": "bernardine-vieussens",
+      "desde": "1697",
       "hasta": null,
       "estado": "vigente"
     }

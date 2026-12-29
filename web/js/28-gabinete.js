@@ -1238,7 +1238,7 @@ function gabBarreraEl(x){
       el("span",{class:"gab-jue-nota"},num(c.m)+" muertos de "+num(c.de)+" habitantes"));})),
     j.abiertas?el("p",{class:"gab-jue-nota"},j.abiertas):null];
   const medicos=()=>[el("ul",{class:"gab-jue-lista gab-bar-med"},...(j.medicos||[]).map(m=>el("li",{},
-    el("span",{class:"gab-tru-cab"},el("strong",{},m.n),el("span",{class:"gab-tru-est","data-est":m.v.startsWith("No")?"no":"si"},m.v)),
+    el("span",{class:"gab-tru-cab"},m.id&&gabAbrirPersona(m.id)?el("button",{type:"button",class:"gab-fac-nom",onclick:gabAbrirPersona(m.id)},m.n):el("strong",{},m.n),el("span",{class:"gab-tru-est","data-est":m.v.startsWith("No")?"no":"si"},m.v)),
     el("span",{class:"gab-jue-nota"},m.p),el("span",{},m.t," ",gabConfEtq(m.conf)))))];
   const vistas={barrera,ciudades,medicos}, tabs=[["barrera","Qué pasa"],["ciudades","Los muertos"],["medicos","Los médicos"]];
   const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
