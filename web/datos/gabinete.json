@@ -13896,20 +13896,24 @@
                       "quien": "Un médico que ha abierto cadáveres en Marsella",
                       "consecuencias": [
                         {
-                          "texto": "Vuelven a moverse la lana, las telas y el aceite; Lyon respira y Provenza come.",
+                          "texto": "Los primeros mercados se llenan. Vuelven a moverse la lana, las telas y el aceite, y se da el mal por vencido antes de tiempo.",
                           "conf": "licencia"
                         },
                         {
-                          "texto": "Las mascarillas protegen a guardias y porteadores del aliento de los enfermos, pero no de lo que viaja en los fardos.",
+                          "texto": "A las pocas semanas enferman los que abren los fardos. Llevan la boca tapada y les salen bubones en la ingle: el mal ha entrado por la ropa y no por el aliento.",
                           "conf": "licencia"
                         },
                         {
-                          "texto": "Los vecinos encerrados ven pasar sus mercancías y no pueden seguirlas. Crece el contrabando de personas.",
+                          "texto": "La peste sale de Provenza dentro de las balas y llega a los almacenes del Ródano. Hay que cerrar otra vez, con más líneas y más lejos.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Las provincias y los puertos extranjeros dejan de fiarse de las boletas francesas. Se pierde más comercio del que se ganó.",
                           "conf": "licencia"
                         }
                       ],
-                      "calificacion": "B",
-                      "calificacion_nota": "Ingeniosa y humana: separa a la gente y alivia el hambre. Falla donde más duele, porque los médicos ya sospechan de la lana y las telas, y son justo lo que deja pasar.",
+                      "calificacion": "F",
+                      "calificacion_nota": "Un fracaso. Guarda la boca, y el mal viaja en las telas y en los almacenes; detiene a la gente y deja pasar justo lo que trajo la peste a Marsella en 1720. El lienzo serviría contra un mal que se pega por la tos. Contra los bubones, solo da confianza.",
                       "origen": "los mercados de barrera ya existen: se habla de lejos y el género se deja en el camino. Deidier propone extenderlos a todo el comercio y cubrir la cara de quien trabaja en ellos.",
                       "requisitos": {
                         "texto": "tropas en las líneas, lienzo y vinagre en abundancia, y un médico que crea en el contagio y al que obedezcan los guardias.",
@@ -13938,11 +13942,15 @@
                           "efectos": [
                             {
                               "contador": "Salud pública",
-                              "delta": -1
+                              "delta": -3
                             },
                             {
                               "contador": "Comercio",
-                              "delta": 2
+                              "delta": -2
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": -1
                             }
                           ]
                         }
@@ -15081,18 +15089,18 @@
                       {
                         "id": "telas",
                         "t": "Lana y telas",
-                        "r": 0.4,
-                        "dura": 25,
+                        "r": 0.6,
+                        "dura": 40,
                         "com": 45,
                         "asoma": "la lana y las telas, que guardan el mal en los pliegues"
                       },
                       {
                         "id": "viveres",
                         "t": "Trigo, aceite y vino",
-                        "r": 0.06,
+                        "r": 0.12,
                         "dura": 15,
                         "com": 35,
-                        "asoma": "los víveres"
+                        "asoma": "los víveres, por lo que se cría en los sacos y los graneros"
                       },
                       {
                         "id": "gente",
@@ -15100,7 +15108,7 @@
                         "r": 0.3,
                         "dura": 12,
                         "com": 20,
-                        "boca": 0.7,
+                        "boca": 0.9,
                         "asoma": "los viajeros, que enferman por el camino"
                       }
                     ],
@@ -15198,7 +15206,9 @@
                         "v": "Se contagia",
                         "t": "Quiere más tropas y más días."
                       }
-                    ]
+                    ],
+                    "mano_lienzo": 0.9,
+                    "nota_lienzo": "El lienzo apenas cambia la cuenta: el mal entra por la ropa y los fardos más que por la boca."
                   },
                   "nota_barrera": "Riesgos, comercio y gasto de la barrera: valores de juego. Mascarilla de lienzo: contrafactual (nadie la propuso); el pico de cuero sí es de época (Manget, 1721; lámina del lazareto de Marsella). Fechas de Aix y Toulon en 1720: sin cotejar."
                 },
