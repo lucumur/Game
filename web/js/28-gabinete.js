@@ -2189,7 +2189,8 @@ function gabFacFichas(x){
     return {i,o,cod:gabOpcionCodigo(x,i),titulo:o.opcion,conf:o.conf,fuerza:bs.reduce((t,b)=>t+fz(b),0),
       origen:o.origen||null,valedor:val,
       grupos:bs.map(b=>({b,miembros:(b.miembros||[]).filter(m=>!esVal(m))})),
-      cartas:[...bs.filter(b=>b.carta).map(b=>({de:b.nombre,carta:b.carta})),...(o.carta?[{de:val?.nombre||o.opcion,carta:o.carta}]:[])],
+      /* La primera carta da la frase de la columna: la del valedor, si escribe por su cuenta. */
+      cartas:[...(o.carta?[{de:val?.nombre||o.opcion,carta:o.carta}]:[]),...bs.filter(b=>b.carta).map(b=>({de:b.nombre,carta:b.carta}))],
       req:o.requisitos?.texto||null,
       desean:o.desean||bs.map(b=>b.quiere).filter(Boolean).join(" "),
       temen:o.temen?[{txt:o.temen}]:bs.filter(b=>b.teme).map(b=>({de:bs.length>1?b.nombre:null,txt:b.teme}))};
