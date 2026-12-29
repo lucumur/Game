@@ -1459,78 +1459,31 @@ function setEscudoCoronaPropio(id,src){if(!id)return;if(src)ESCUDOS_CORONAS[id]=
 function setEscudosPoblacionesPropios(mapObj){setEscudosHeraldicosMapa(ESCUDOS_POBLACIONES,mapObj)}
 function setEscudoPoblacionPropio(id,src){if(!id)return;if(src)ESCUDOS_POBLACIONES[id]=src;else delete ESCUDOS_POBLACIONES[id];refrescarFranciaUI()}
 
+function getEscudoHeraldicoSrc(tipo,id){
+  const esCor=tipo==="coronas";
+  const local=esCor?ESCUDOS_CORONAS_LOCAL[id]:ESCUDOS_POBLACIONES_LOCAL[id];
+  if(local)return local;
+  const remote=esCor?ESCUDOS_CORONAS[id]:ESCUDOS_POBLACIONES[id];
+  if(remote)return remote;
+  const item=esCor?getNacionalidad(id):getPoblacion(id);
+  return item?.escudo?.archivo?`datos/${tipo}/${item.escudo.archivo}`:null;
+}
+function tieneEscudoHeraldico(tipo,id){return Boolean(getEscudoHeraldicoSrc(tipo,id))}
+
 function renderEscudoHeraldicoEl(tipo,id,size=48){
   const esCor=tipo==="coronas";
   const item=esCor?getNacionalidad(id):getPoblacion(id);
-  const customSrc=esCor?(ESCUDOS_CORONAS_LOCAL[id]||ESCUDOS_CORONAS[id]):(ESCUDOS_POBLACIONES_LOCAL[id]||ESCUDOS_POBLACIONES[id]);
+  const src=getEscudoHeraldicoSrc(tipo,id);
   const w=size, h=Math.round(size*140/120);
-  if(customSrc){
+  if(src){
     const box=el("span",{class:"emblema-propio"+(size<=24?" esc-mini":""),style:`width:${w}px;height:${h}px`});
-    box.append(el("img",{src:customSrc,alt:"Escudo de "+(item?.nombre||id)}));
+    box.append(el("img",{src,alt:"Escudo de "+(item?.nombre||id)}));
     return box;
   }
-  const esc=item?.escudo||{};
-  const bg=/^#[0-9a-fA-F]{6}$/.test(esc.bg||"")?esc.bg:"#233d6b";
-  const fg=/^#[0-9a-fA-F]{6}$/.test(esc.fg||"")?esc.fg:"#e0ba54";
-  const acc=/^#[0-9a-fA-F]{6}$/.test(esc.acc||"")?esc.acc:"#f2ede0";
-  const pat=esc.pat||"generico";
   const ECU="M 10,8 H 110 V 82 C 110,114 90,124 72,126 C 65,127 62,130 60,135 C 58,130 55,127 48,126 C 30,124 10,114 10,82 Z";
-  const uidNum=++pobCorUid, cid="pce-"+uidNum, gid="pcg-"+uidNum;
-  const lis=(cx,cy,sc,col)=>`<g transform="translate(${cx} ${cy}) scale(${sc})" fill="${col}"><path d="M0-14C3-8 4-2 2 3H-2C-4-2-3-8 0-14ZM-2 3C-8 1-11-3-9-8C-6-7-4-3-2 3ZM2 3C8 1 11-3 9-8C6-7 4-3 2 3Z"/><rect x="-6" y="3" width="12" height="2.4" rx="1"/><path d="M-2.5 5.4H2.5L4 11C1.5 9.5-1.5 9.5-4 11Z"/></g>`;
-  let body="";
-  if(pat==="lis"){
-    body=lis(42,40,0.95,fg)+lis(78,40,0.95,fg)+lis(60,82,0.95,fg);
-  } else if(pat==="jefe_lis"){
-    body=`<rect x="8" y="6" width="104" height="36" fill="${acc}"/>`
-      +`<line x1="8" y1="42" x2="112" y2="42" stroke="#1d1810" stroke-width="1.6" opacity="0.45"/>`
-      +lis(36,24,0.72,"#e0ba54")+lis(60,24,0.72,"#e0ba54")+lis(84,24,0.72,"#e0ba54")
-      +`<circle cx="60" cy="82" r="22" fill="none" stroke="${fg}" stroke-width="5" opacity="0.9"/>`
-      +`<circle cx="60" cy="82" r="10" fill="${fg}" opacity="0.9"/>`;
-  } else if(pat==="cruz"){
-    body=`<rect x="49" y="6" width="22" height="130" fill="${fg}"/><rect x="8" y="54" width="104" height="22" fill="${fg}"/>`;
-  } else if(pat==="aspa"){
-    body=`<path d="M10 12L110 118M110 12L10 118" stroke="${fg}" stroke-width="18" stroke-linecap="square"/>`
-      +`<circle cx="60" cy="65" r="12" fill="${acc}" stroke="#1d1810" stroke-width="1.5"/>`;
-  } else if(pat==="union"){
-    body=`<path d="M10 12L110 118M110 12L10 118" stroke="${acc}" stroke-width="18"/>`
-      +`<path d="M10 12L110 118M110 12L10 118" stroke="${fg}" stroke-width="7"/>`
-      +`<rect x="46" y="6" width="28" height="130" fill="${acc}"/><rect x="8" y="51" width="104" height="28" fill="${acc}"/>`
-      +`<rect x="51" y="6" width="18" height="130" fill="${fg}"/><rect x="8" y="56" width="104" height="18" fill="${fg}"/>`;
-  } else if(pat==="cuartelado"){
-    body=`<rect x="60" y="6" width="52" height="60" fill="${acc}"/><rect x="8" y="66" width="52" height="72" fill="${acc}"/>`
-      +`<circle cx="35" cy="36" r="12" fill="${fg}"/><circle cx="85" cy="94" r="12" fill="${fg}"/>`;
-  } else if(pat==="fajas"){
-    body=`<rect x="8" y="50" width="104" height="32" fill="${fg}"/><rect x="8" y="82" width="104" height="56" fill="${acc}"/>`;
-  } else if(pat==="palos"){
-    body=`<rect x="46" y="6" width="28" height="130" fill="${fg}"/>`
-      +`<path d="M51 36L60 25L69 36M51 64L60 53L69 64M51 92L60 81L69 92" fill="none" stroke="${acc}" stroke-width="4.5" stroke-linecap="round"/>`;
-  } else if(pat==="partido"){
-    body=`<rect x="60" y="6" width="52" height="132" fill="${fg}"/>`
-      +`<path d="M56 30L32 50L56 70Z" fill="${acc}"/><circle cx="85" cy="48" r="11" fill="none" stroke="${bg}" stroke-width="5"/><rect x="82" y="58" width="6" height="36" fill="${bg}"/>`;
-  } else if(pat==="banda"){
-    body=`<path d="M4 22L116 122" stroke="${fg}" stroke-width="24"/>`;
-  } else if(pat==="cabrio"){
-    body=`<path d="M12 96L60 34L108 96" fill="none" stroke="${fg}" stroke-width="18" stroke-linejoin="miter"/>`
-      +`<circle cx="60" cy="76" r="10" fill="${acc}"/>`;
-  } else if(pat==="bolas"){
-    body=`<circle cx="60" cy="30" r="11" fill="${acc}"/><circle cx="38" cy="58" r="10" fill="${fg}"/><circle cx="82" cy="58" r="10" fill="${fg}"/><circle cx="48" cy="86" r="10" fill="${fg}"/><circle cx="72" cy="86" r="10" fill="${fg}"/><circle cx="60" cy="110" r="10" fill="${fg}"/>`;
-  } else if(pat==="quinas"){
-    const q=(x,y)=>`<rect x="${x-9}" y="${y-11}" width="18" height="22" rx="4" fill="${fg}"/>`;
-    body=`<path d="${ECU}" fill="none" stroke="${acc}" stroke-width="18"/>`+q(60,34)+q(36,64)+q(60,64)+q(84,64)+q(60,94);
-  } else if(pat==="aguila"){
-    body=`<path d="M60 22L72 34L98 30L86 62L96 86L72 80L60 112L48 80L24 86L34 62L22 30L48 34Z" fill="${fg}"/>`
-      +`<circle cx="60" cy="58" r="10" fill="${acc}"/>`;
-  } else if(pat==="leon"){
-    body=`<path d="M46 28C56 20 74 24 76 38C78 48 68 54 74 66C80 78 72 96 58 106L44 102L50 82L34 74L48 60L38 44Z" fill="${fg}"/>`;
-  } else if(pat==="arpa"){
-    body=`<path d="M36 28C56 26 84 40 84 62C84 82 64 104 42 106L36 28Z" fill="none" stroke="${fg}" stroke-width="7" stroke-linejoin="round"/>`
-      +`<line x1="48" y1="36" x2="48" y2="98" stroke="${acc}" stroke-width="2.2"/><line x1="58" y1="40" x2="58" y2="94" stroke="${acc}" stroke-width="2.2"/><line x1="68" y1="46" x2="68" y2="86" stroke="${acc}" stroke-width="2.2"/>`;
-  } else {
-    body=`<path d="M60 32L82 64L60 98L38 64Z" fill="${fg}" opacity="0.92"/><circle cx="60" cy="64" r="9" fill="${acc}"/>`;
-  }
-  const svg=el("span",{class:"emblema-propio"+(size<=24?" esc-mini":""),style:`width:${w}px;height:${h}px`});
-  svg.innerHTML=`<svg viewBox="0 0 120 140" width="${w}" height="${h}" class="esc-svg" aria-hidden="true"><defs><clipPath id="${cid}"><path d="${ECU}"/></clipPath><radialGradient id="${gid}" cx="32%" cy="22%" r="74%"><stop offset="0%" stop-color="#fff" stop-opacity="0.22"/><stop offset="52%" stop-color="#fff" stop-opacity="0.03"/><stop offset="100%" stop-color="#000" stop-opacity="0.18"/></radialGradient></defs><g clip-path="url(#${cid})"><rect x="0" y="0" width="120" height="140" fill="${bg}"/>${body}<path d="${ECU}" fill="url(#${gid})"/></g><path d="${ECU}" fill="none" stroke="#241c12" stroke-width="3.2"/><path d="${ECU}" fill="none" stroke="#d8b96a" stroke-width="1" opacity="0.45"/></svg>`;
-  return svg;
+  const vacio=el("span",{class:"emblema-propio emblema-vacio"+(size<=24?" esc-mini":""),title:"Sin escudo en Wikipedia/Commons (puedes subir uno)",style:`width:${w}px;height:${h}px`});
+  vacio.innerHTML=`<svg viewBox="0 0 120 140" width="${w}" height="${h}" class="esc-svg" aria-hidden="true"><path d="${ECU}" fill="rgba(255,255,255,.03)" stroke="currentColor" stroke-opacity=".35" stroke-width="3" stroke-dasharray="6 4"/></svg>`;
+  return vacio;
 }
 
 function escudoPobCorActs(tipo,id){
@@ -2388,9 +2341,10 @@ function showFranciaSelection(){
           ),
           nac?el("div",{style:"margin-top:6px"},el("b",{},"Corona / Estado en 1722: "),
             typeof openFichaNacionalidad==="function"
-              ?el("button",{type:"button",class:"btn sm btn-con-esc",onclick:()=>openFichaNacionalidad(nac.id)},renderEscudoHeraldicoEl("coronas",nac.id,18),el("span",{},nac.nombre))
+              ?el("button",{type:"button",class:"btn sm btn-con-esc",onclick:()=>openFichaNacionalidad(nac.id)},tieneEscudoHeraldico("coronas",nac.id)?renderEscudoHeraldicoEl("coronas",nac.id,18):null,el("span",{},nac.nombre))
               :el("span",{},nac.nombre)):null,
-          pop.escudo?.blason?el("div",{class:"note blason-txt"},el("b",{},"Blasón"+(pop.escudo.conf&&pop.escudo.conf!=="confirmado"?" ("+pop.escudo.conf.replace("_"," ")+")":"")+": "),pop.escudo.blason):null
+          pop.escudo?.blason?el("div",{class:"note blason-txt"},el("b",{},"Blasón: "),pop.escudo.blason):null,
+          pop.escudo?.fuente&&/^https:\/\//i.test(pop.escudo.fuente)?el("div",{class:"note"},el("a",{href:pop.escudo.fuente,target:"_blank",rel:"noopener noreferrer"},"Fuente heráldica (Wikimedia Commons)")):(!pop.escudo?el("div",{class:"note"},"Sin escudo en Wikipedia/Commons."):null)
         )
       ),
       escudoPobCorActs("poblaciones",pop.id),

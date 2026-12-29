@@ -7,12 +7,10 @@
       "nota": "Súbditos de la Corona de Francia (Reino de Francia y Navarra, incluidas sus colonias) en 1722.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "lis",
-        "blason": "De azur con tres flores de lis de oro (armas reales de Francia).",
-        "conf": "confirmado"
+        "archivo": "francia.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArms_of_the_Kingdom_of_France.svg",
+        "conf": "confirmado",
+        "blason": "De azur con tres flores de lis de oro (armas reales de Francia)."
       }
     },
     {
@@ -22,12 +20,10 @@
       "nota": "Súbditos de Felipe V en los Reinos de España y las Indias en 1722.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#f5f1e4",
-        "fg": "#b82d2d",
-        "acc": "#ddb650",
-        "pat": "aspa",
-        "blason": "De plata con cruz de Borgoña de gules (pabellón de la Monarquía Hispánica; sobre el todo escudete de Borbón-Anjou).",
-        "conf": "confirmado"
+        "archivo": "espana.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ARoyal_Greater_Coat_of_Arms_of_Spain_%281700-1761%29_Version_with_Golden_Fleece_and_Holy_Spirit_Collars.svg",
+        "conf": "confirmado",
+        "blason": "De plata con cruz de Borgoña de gules (pabellón de la Monarquía Hispánica; sobre el todo escudete de Borbón-Anjou)."
       }
     },
     {
@@ -37,12 +33,10 @@
       "nota": "Estado del Sacro Imperio Romano Germánico gobernado por los electores palatinos (Wittelsbach).",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1e222b",
-        "fg": "#e0ba54",
-        "acc": "#275996",
-        "pat": "cuartelado",
-        "blason": "Cuartelado de sable con león coronado de oro y fuselado en banda de plata y azur (Palatinado-Baviera).",
-        "conf": "confirmado"
+        "archivo": "palatinado.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWappen_Kurpfalz.svg",
+        "conf": "confirmado",
+        "blason": "Cuartelado de sable con león coronado de oro y fuselado en banda de plata y azur (Palatinado-Baviera)."
       }
     },
     {
@@ -52,12 +46,10 @@
       "nota": "Corona de Inglaterra (integrada en el Reino de Gran Bretaña desde el Acta de Unión de 1707; usada para linajes ingleses o jacobitas anteriores a 1707).",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#f4f1e8",
-        "fg": "#b82828",
-        "acc": "#e0ba54",
-        "pat": "cruz",
-        "blason": "De plata con cruz de San Jorge de gules (armas de Inglaterra).",
-        "conf": "confirmado"
+        "archivo": "inglaterra.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ARoyal_arms_of_England.svg",
+        "conf": "confirmado",
+        "blason": "De plata con cruz de San Jorge de gules (armas de Inglaterra)."
       }
     },
     {
@@ -67,12 +59,10 @@
       "nota": "Reino de Escocia (integrado en el Reino de Gran Bretaña desde 1707).",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1d4b8f",
-        "fg": "#f4f1e8",
-        "acc": "#e0ba54",
-        "pat": "aspa",
-        "blason": "De azur con sotuer de San Andrés de plata (Escocia).",
-        "conf": "confirmado"
+        "archivo": "escocia.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ARoyal_Arms_of_Scotland.svg",
+        "conf": "confirmado",
+        "blason": "De azur con sotuer de San Andrés de plata (Escocia)."
       }
     },
     {
@@ -82,12 +72,10 @@
       "nota": "Reino unido de Gran Bretaña (Inglaterra y Escocia) bajo Jorge I de Hannover en 1722.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1b3a73",
-        "fg": "#b82828",
-        "acc": "#f4f1e8",
-        "pat": "union",
-        "blason": "De azur con las cruces acoladas de San Jorge de gules y San Andrés de plata (Unión de 1707).",
-        "conf": "confirmado"
+        "archivo": "gran-bretana.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Great_Britain_%281714%E2%80%931801%29.svg",
+        "conf": "confirmado",
+        "blason": "De azur con las cruces acoladas de San Jorge de gules y San Andrés de plata (Unión de 1707)."
       }
     },
     {
@@ -97,12 +85,10 @@
       "nota": "Reino de Irlanda, de donde proceden numerosos exiliados jacobitas al servicio de Francia y España.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1c4b82",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "arpa",
-        "blason": "De azur con arpa gaélica de oro encordada de plata (Reino de Irlanda).",
-        "conf": "confirmado"
+        "archivo": "irlanda.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Ireland.svg",
+        "conf": "confirmado",
+        "blason": "De azur con arpa gaélica de oro encordada de plata (Reino de Irlanda)."
       }
     },
     {
@@ -112,12 +98,10 @@
       "nota": "Cantones de la Antigua Confederación Suiza en 1722.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#b82828",
-        "fg": "#f5f2ea",
-        "acc": "#ddb650",
-        "pat": "cruz",
-        "blason": "De gules con cruz griega recortada de plata (Confederación Helvética).",
-        "conf": "confirmado"
+        "archivo": "confederacion-helvetica.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Switzerland.svg",
+        "conf": "confirmado",
+        "blason": "De gules con cruz griega recortada de plata (Confederación Helvética)."
       }
     },
     {
@@ -127,12 +111,10 @@
       "nota": "Ciudad-república soberana aliada de la Confederación Helvética y foco de la banca protestante en París.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#b82828",
-        "acc": "#1e222b",
-        "pat": "partido",
-        "blason": "Partido: de oro con media águila bicéfala de sable y de gules con llave de oro en palo.",
-        "conf": "confirmado"
+        "archivo": "ginebra.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWappen_Genf_matt.svg",
+        "conf": "confirmado",
+        "blason": "Partido: de oro con media águila bicéfala de sable y de gules con llave de oro en palo."
       }
     },
     {
@@ -142,12 +124,10 @@
       "nota": "Principado soberano ligado a la Confederación Helvética y bajo soberanía del rey de Prusia desde 1707.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#b82828",
-        "acc": "#f4f1e8",
-        "pat": "palos",
-        "blason": "De oro con palo de gules cargado de tres cabrios de plata (Principado de Neuchâtel).",
-        "conf": "confirmado"
+        "archivo": "neuchatel.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWappen_Neuenburg_matt.svg",
+        "conf": "confirmado",
+        "blason": "De oro con palo de gules cargado de tres cabrios de plata (Principado de Neuchâtel)."
       }
     },
     {
@@ -157,12 +137,10 @@
       "nota": "República de los Siete Países Bajos Unidos.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#b82828",
-        "fg": "#f4f1e8",
-        "acc": "#204a87",
-        "pat": "fajas",
-        "blason": "Terciado en faja de gules, plata y azur (pabellón de los Estados Generales de las Provincias Unidas).",
-        "conf": "confirmado"
+        "archivo": "provincias-unidas.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArms_of_the_Dutch_Republic.svg",
+        "conf": "confirmado",
+        "blason": "Terciado en faja de gules, plata y azur (pabellón de los Estados Generales de las Provincias Unidas)."
       }
     },
     {
@@ -172,12 +150,10 @@
       "nota": "Estado soberano gobernado por los Médici en la península itálica.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#b82828",
-        "acc": "#1e4480",
-        "pat": "bolas",
-        "blason": "De oro con cinco roeles de gules y uno en jefe de azur cargado de tres flores de lis de oro (Médici).",
-        "conf": "confirmado"
+        "archivo": "toscana.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_the_House_of_Medici.svg",
+        "conf": "confirmado",
+        "blason": "De oro con cinco roeles de gules y uno en jefe de azur cargado de tres flores de lis de oro (Médici)."
       }
     },
     {
@@ -187,12 +163,10 @@
       "nota": "Serenísima República de Venecia.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1e3f73",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "leon",
-        "blason": "De azur con león alado de San Marcos de oro sosteniendo el evangelio.",
-        "conf": "confirmado"
+        "archivo": "venecia.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_the_Republic_of_Venice.svg",
+        "conf": "confirmado",
+        "blason": "De azur con león alado de San Marcos de oro sosteniendo el evangelio."
       }
     },
     {
@@ -202,12 +176,10 @@
       "nota": "Estados de la Casa de Saboya (Ducado de Saboya, Piamonte y Reino de Cerdeña desde 1720).",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#b82828",
-        "fg": "#f4f1e8",
-        "acc": "#ddb650",
-        "pat": "cruz",
-        "blason": "De gules con cruz plena de plata (Casa de Saboya / Reino de Cerdeña).",
-        "conf": "confirmado"
+        "archivo": "saboya-cerdena.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_the_House_of_Savoy.svg",
+        "conf": "confirmado",
+        "blason": "De gules con cruz plena de plata (Casa de Saboya / Reino de Cerdeña)."
       }
     },
     {
@@ -217,12 +189,10 @@
       "nota": "Ducado soberano de la Casa de Este en el norte de Italia.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1e3f73",
-        "fg": "#f4f1e8",
-        "acc": "#e0ba54",
-        "pat": "aguila",
-        "blason": "De azur con águila de plata coronada de oro (Casa de Este, Ducado de Módena).",
-        "conf": "confirmado"
+        "archivo": "modena.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArms_of_the_house_of_Este_%281%29.svg",
+        "conf": "confirmado",
+        "blason": "De azur con águila de plata coronada de oro (Casa de Este, Ducado de Módena)."
       }
     },
     {
@@ -232,12 +202,10 @@
       "nota": "Tierras Hereditarias de la Casa de Austria y Sacro Imperio Romano Germánico bajo Carlos VI.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#1f2228",
-        "acc": "#b82828",
-        "pat": "aguila",
-        "blason": "De oro con águila bicéfala de sable nimbada y coronada (Sacro Imperio Romano Germánico).",
-        "conf": "confirmado"
+        "archivo": "sacro-imperio.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AHoly_Roman_Empire_Arms-double_head.svg",
+        "conf": "confirmado",
+        "blason": "De oro con águila bicéfala de sable nimbada y coronada (Sacro Imperio Romano Germánico)."
       }
     },
     {
@@ -247,12 +215,10 @@
       "nota": "Imperio Ruso proclamado por Pedro I en 1721.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#1f2228",
-        "acc": "#b82828",
-        "pat": "aguila",
-        "blason": "De oro con águila bicéfala de sable exployada y coronada (Imperio Ruso).",
-        "conf": "confirmado"
+        "archivo": "rusia.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALesser_coat_of_arms_of_the_Russian_Empire.svg",
+        "conf": "confirmado",
+        "blason": "De oro con águila bicéfala de sable exployada y coronada (Imperio Ruso)."
       }
     },
     {
@@ -262,12 +228,10 @@
       "nota": "Reino de Suecia tras el Tratado de Nystad (1721).",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#1e4a87",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "cruz",
-        "blason": "De azur con cruz nórdica de oro (Reino de Suecia).",
-        "conf": "confirmado"
+        "archivo": "suecia.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ALesser_coat_of_arms_of_Sweden.svg",
+        "conf": "confirmado",
+        "blason": "De azur con cruz nórdica de oro (Reino de Suecia)."
       }
     },
     {
@@ -277,12 +241,10 @@
       "nota": "Reino de Portugal y los Algarves bajo Juan V.",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#f4f1e8",
-        "fg": "#1e4480",
-        "acc": "#b82828",
-        "pat": "quinas",
-        "blason": "De plata con cinco escudetes de azur en cruz cargados de bezantes; bordura de gules (Portugal).",
-        "conf": "confirmado"
+        "archivo": "portugal.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Portugal.svg",
+        "conf": "confirmado",
+        "blason": "De plata con cinco escudetes de azur en cruz cargados de bezantes; bordura de gules (Portugal)."
       }
     },
     {
@@ -292,12 +254,10 @@
       "nota": "Antiguos Países Bajos Españoles cedidos a la Casa de Austria por el Tratado de Utrecht (1713).",
       "conf": "confirmado",
       "escudo": {
-        "bg": "#b82828",
-        "fg": "#f4f1e8",
-        "acc": "#e0ba54",
-        "pat": "fajas",
-        "blason": "De gules con faja de plata (Casa de Austria en los Países Bajos).",
-        "conf": "confirmado"
+        "archivo": "paises-bajos-austriacos.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_the_Austrian_Netherlands.svg",
+        "conf": "confirmado",
+        "blason": "De gules con faja de plata (Casa de Austria en los Países Bajos)."
       }
     }
   ],
@@ -314,12 +274,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#f2ede0",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De gules con nave equipada de plata sobre ondas; jefe de azur sembrado de flores de lis de oro.",
-        "conf": "confirmado"
+        "archivo": "paris.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArmoiries_de_la_ville_de_Paris_%281949%29.svg",
+        "conf": "confirmado",
+        "blason": "De gules con nave equipada de plata sobre ondas; jefe de azur sembrado de flores de lis de oro."
       }
     },
     {
@@ -334,12 +292,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f2ede0",
-        "pat": "jefe_lis",
-        "blason": "De azur con flores de lis de oro y gallo/jefe real (armas de la villa de Versalles).",
-        "conf": "probable"
+        "archivo": "versailles.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Versailles_%28Yvelines%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -354,12 +309,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "lis",
-        "blason": "Blasón municipal de 1722 por verificar (señorío ducal de los obispos de París / Orleans).",
-        "conf": "por_verificar"
+        "archivo": "saint-cloud.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Saint-Cloud_%28Hauts-de-Seine%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -374,12 +326,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "jefe_lis",
-        "blason": "De azur con cuna real de oro sembrada de lises (armas posteriores/tradicionales de Saint-Germain-en-Laye; variante 1722 por verificar).",
-        "conf": "por_verificar"
+        "archivo": "saint-germain-en-laye.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_Saint-Germain-en-Laye.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -394,12 +343,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "banda",
-        "blason": "Blasón municipal de 1722 por verificar (señorío de los príncipes de Condé).",
-        "conf": "por_verificar"
+        "archivo": "chantilly.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Chantilly_%28Oise%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -414,12 +360,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "jefe_lis",
-        "blason": "Blasón municipal de 1722 por verificar (castillo y parque real).",
-        "conf": "por_verificar"
+        "archivo": "vincennes.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACOA_fr_Vincennes.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -434,12 +377,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1f3d70",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "fajas",
-        "blason": "Blasón municipal de 1722 por verificar (ducado-paría de Mazarino).",
-        "conf": "por_verificar"
+        "archivo": "chilly-mazarin.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Chilly-Mazarin_%28Essonne%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -453,14 +393,7 @@
       "nota": "Señorío del Mantois (actuales Yvelines), solar de la rama Le Bret de Flacourt.",
       "conf": "confirmado",
       "fuente": "Registros parroquiales de Flacourt (1675)",
-      "escudo": {
-        "bg": "#2b466b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar.",
-        "conf": "por_verificar"
-      }
+      "escudo": null
     },
     {
       "id": "maintenon",
@@ -474,12 +407,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#e0ba54",
-        "acc": "#1f3a68",
-        "pat": "banda",
-        "blason": "Blasón municipal de 1722 por verificar (marquesado de Maintenon).",
-        "conf": "por_verificar"
+        "archivo": "maintenon.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Maintenon_%28Eure-et-Loir%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -494,12 +424,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#2f523a",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar.",
-        "conf": "por_verificar"
+        "archivo": "damery.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_Damery.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -514,12 +441,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f2ede0",
-        "pat": "lis",
-        "blason": "De azur con flor de lis de oro coronada acompañada de creciente de plata en punta y cruz de Lorena.",
-        "conf": "probable"
+        "archivo": "calais.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Calais_%28Pas-de-Calais%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -534,12 +458,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#f2ede0",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De gules con cordero pascual de plata; jefe de azur cargado de tres flores de lis de oro.",
-        "conf": "confirmado"
+        "archivo": "ruan.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Rouen.svg",
+        "conf": "confirmado",
+        "blason": "De gules con cordero pascual de plata; jefe de azur cargado de tres flores de lis de oro."
       }
     },
     {
@@ -553,14 +475,7 @@
       "nota": "Señorío del Cotentin (Baja Normandía), solar de la casa Franquetot de Coigny.",
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
-      "escudo": {
-        "bg": "#24415a",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar (señorío de Franquetot de Coigny).",
-        "conf": "por_verificar"
-      }
+      "escudo": null
     },
     {
       "id": "tours",
@@ -574,12 +489,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1f2228",
-        "fg": "#f2ede0",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De sable con tres torres de plata; jefe de azur cargado de tres flores de lis de oro.",
-        "conf": "confirmado"
+        "archivo": "tours.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_tours_37.svg",
+        "conf": "confirmado",
+        "blason": "De sable con tres torres de plata; jefe de azur cargado de tres flores de lis de oro."
       }
     },
     {
@@ -593,14 +506,7 @@
       "nota": "Castillo del Rivau en Lémeré, cerca de Chinon (Turena), señorío de la casa de Beauvau.",
       "conf": "confirmado",
       "fuente": "Biografía de René-François de Beauvau du Rivau",
-      "escudo": {
-        "bg": "#4d3524",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar (señorío de Beauvau du Rivau).",
-        "conf": "por_verificar"
-      }
+      "escudo": null
     },
     {
       "id": "sancerre",
@@ -614,12 +520,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "cuartelado",
-        "blason": "De azur con rastrillo de oro (armas del condado y villa de Sancerre).",
-        "conf": "probable"
+        "archivo": "sancerre.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_fr_ville_Sancerre_%28Cher%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -634,12 +537,9 @@
       "conf": "confirmado",
       "fuente": "Biografía de Françoise-Charlotte d'Aubigné",
       "escudo": {
-        "bg": "#f2ede0",
-        "fg": "#1c386b",
-        "acc": "#e0ba54",
-        "pat": "jefe_lis",
-        "blason": "De gules con caballero armado de plata; jefe de azur sembrado de lises de oro.",
-        "conf": "probable"
+        "archivo": "cognac.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_de_la_ville_de_Cognac_%28Charente%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -654,12 +554,10 @@
       "conf": "confirmado",
       "fuente": "Biografía de Nicolas Chalon du Blé d'Huxelles",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "bolas",
-        "blason": "De azur con tres círculos o anillos de oro (armas de Chalon-sur-Saône).",
-        "conf": "confirmado"
+        "archivo": "chalon-sur-saone.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Chalon-sur-Sa%C3%B4ne_%28Sa%C3%B4ne-et-Loire%29.svg",
+        "conf": "confirmado",
+        "blason": "De azur con tres círculos o anillos de oro (armas de Chalon-sur-Saône)."
       }
     },
     {
@@ -674,12 +572,9 @@
       "conf": "confirmado",
       "fuente": "Biografía de Henri-Pons de Thiard de Bissy",
       "escudo": {
-        "bg": "#2a4566",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar (señorío de Thiard de Bissy).",
-        "conf": "por_verificar"
+        "archivo": "pierre-de-bresse.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Pierre-de-Bresse_%28Sa%C3%B4ne-et-Loire%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -694,12 +589,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#f2ede0",
-        "fg": "#1f2228",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De plata con tres cruces ancoradas de sable; jefe de azur cargado de tres flores de lis de oro.",
-        "conf": "confirmado"
+        "archivo": "moulins.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Moulins_%28Allier%29.svg",
+        "conf": "confirmado",
+        "blason": "De plata con tres cruces ancoradas de sable; jefe de azur cargado de tres flores de lis de oro."
       }
     },
     {
@@ -714,12 +607,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#e0ba54",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De gules con busto de San Marcial de oro; jefe de azur cargado de tres flores de lis de oro.",
-        "conf": "confirmado"
+        "archivo": "limoges.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AHeraldique_blason_ville_fr_Limoges.svg",
+        "conf": "confirmado",
+        "blason": "De gules con busto de San Marcial de oro; jefe de azur cargado de tres flores de lis de oro."
       }
     },
     {
@@ -734,12 +625,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "palos",
-        "blason": "De azur con nueve espigas de trigo de oro dispuestas 3, 3 y 3.",
-        "conf": "confirmado"
+        "archivo": "brive-la-gaillarde.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Brive-la-Gaillarde_%28Corr%C3%A8ze%29.svg",
+        "conf": "confirmado",
+        "blason": "De azur con nueve espigas de trigo de oro dispuestas 3, 3 y 3."
       }
     },
     {
@@ -754,12 +643,10 @@
       "conf": "confirmado",
       "fuente": "Biografía de Jean Soanen",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "lis",
-        "blason": "De azur con dos flores de lis de oro en jefe y una «R» coronada de oro en punta.",
-        "conf": "confirmado"
+        "archivo": "riom.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Riom.svg",
+        "conf": "confirmado",
+        "blason": "De azur con dos flores de lis de oro en jefe y una «R» coronada de oro en punta."
       }
     },
     {
@@ -773,14 +660,7 @@
       "nota": "Parroquia de la Alta Auvernia (castillo de Teyssière / Pénières).",
       "conf": "confirmado",
       "fuente": "Biografía de Louis-Antoine de Noailles",
-      "escudo": {
-        "bg": "#2b4639",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar.",
-        "conf": "por_verificar"
-      }
+      "escudo": null
     },
     {
       "id": "lyon",
@@ -794,12 +674,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#f2ede0",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De gules con león de plata; jefe de azur cargado de tres flores de lis de oro.",
-        "conf": "confirmado"
+        "archivo": "lyon.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Lyon.svg",
+        "conf": "confirmado",
+        "blason": "De gules con león de plata; jefe de azur cargado de tres flores de lis de oro."
       }
     },
     {
@@ -814,12 +692,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#b82828",
-        "acc": "#264639",
-        "pat": "bolas",
-        "blason": "De oro con tres rosas de gules botonadas de plata y hojadas de sinople.",
-        "conf": "confirmado"
+        "archivo": "grenoble.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Grenoble_%28Isere%29.svg",
+        "conf": "confirmado",
+        "blason": "De oro con tres rosas de gules botonadas de plata y hojadas de sinople."
       }
     },
     {
@@ -834,12 +710,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#b82828",
-        "acc": "#1c386b",
-        "pat": "fajas",
-        "blason": "Blasón municipal de 1722 por verificar.",
-        "conf": "por_verificar"
+        "archivo": "moirans.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_Moirans.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -854,12 +727,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#f2ede0",
-        "acc": "#e0ba54",
-        "pat": "fajas",
-        "blason": "Blasón municipal de 1722 por verificar.",
-        "conf": "por_verificar"
+        "archivo": "saint-marcellin.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_Saint_Marcelin.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -874,12 +744,9 @@
       "conf": "confirmado",
       "fuente": "Biografía de Henri-Xavier de Belsunce",
       "escudo": {
-        "bg": "#1f3a68",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar (ducado de La Force).",
-        "conf": "por_verificar"
+        "archivo": "chateau-la-force.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_La_Force_24.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -894,12 +761,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#2b4639",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar (baronía de Secondat de Montesquieu).",
-        "conf": "por_verificar"
+        "archivo": "la-brede.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_La_Br%C3%A8de_%28Gironde%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -914,12 +778,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#e0ba54",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De gules con puente de oro y cruz de Tolosa; jefe de azur con tres flores de lis de oro.",
-        "conf": "probable"
+        "archivo": "villefranche-de-rouergue.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Villefranche-de-Rouergue_%28Aveyron%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -934,12 +795,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#e0ba54",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De gules con cruz de Tolosa y cordero pascual; jefe de azur sembrado de flores de lis de oro.",
-        "conf": "confirmado"
+        "archivo": "toulouse.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArmoiries_de_Toulouse.svg",
+        "conf": "confirmado",
+        "blason": "De gules con cruz de Tolosa y cordero pascual; jefe de azur sembrado de flores de lis de oro."
       }
     },
     {
@@ -954,12 +813,9 @@
       "conf": "confirmado",
       "fuente": "Biografía de Jacques de Campredon",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "bolas",
-        "blason": "De gules con tres estrellas de oro puestas 2 y 1 (armas de Anduze).",
-        "conf": "probable"
+        "archivo": "anduze.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_de_la_ville_d%27Anduze_%2830%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -974,12 +830,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "cruz",
-        "blason": "De azur con cruz de oro acompañada de letras o bezantes (armas de Lodève).",
-        "conf": "probable"
+        "archivo": "lodeve.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Lod%C3%A8ve_%28H%C3%A9rault%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -994,12 +847,9 @@
       "conf": "probable",
       "fuente": "Biografía de Louis de La Vergne de Tressan",
       "escudo": {
-        "bg": "#5c2228",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "generico",
-        "blason": "Blasón municipal de 1722 por verificar.",
-        "conf": "por_verificar"
+        "archivo": "tressan.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Tressan_%28H%C3%A9rault%29.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -1014,12 +864,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f2ede0",
-        "pat": "jefe_lis",
-        "blason": "De azur sembrado de lises de oro con puerta fortificada de plata.",
-        "conf": "confirmado"
+        "archivo": "carcassonne.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_Carcassonne_11.svg",
+        "conf": "confirmado",
+        "blason": "De azur sembrado de lises de oro con puerta fortificada de plata."
       }
     },
     {
@@ -1034,12 +882,9 @@
       "conf": "confirmado",
       "fuente": "Geografía colonial de Nueva Francia (1722)",
       "escudo": {
-        "bg": "#1c386b",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "lis",
-        "blason": "Blasón propio de Ville-Marie en 1722 por verificar (bajo bandera real de Francia / Nueva Francia).",
-        "conf": "por_verificar"
+        "archivo": "montreal.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Montreal.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -1054,12 +899,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#f2ede0",
-        "fg": "#1f2228",
-        "acc": "#1c386b",
-        "pat": "leon",
-        "blason": "De plata con oso empinado a un madroño; bordura de azur con siete estrellas de plata (Villa de Madrid).",
-        "conf": "confirmado"
+        "archivo": "madrid.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AEscudo_de_Madrid.svg",
+        "conf": "confirmado",
+        "blason": "De plata con oso empinado a un madroño; bordura de azur con siete estrellas de plata (Villa de Madrid)."
       }
     },
     {
@@ -1074,12 +917,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#1f2228",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "leon",
-        "blason": "De sable con león de oro coronado y armado de gules (Heidelberg / Palatinado).",
-        "conf": "confirmado"
+        "archivo": "heidelberg.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWappen_Heidelberg.svg",
+        "conf": "confirmado",
+        "blason": "De sable con león de oro coronado y armado de gules (Heidelberg / Palatinado)."
       }
     },
     {
@@ -1094,12 +935,10 @@
       "conf": "confirmado",
       "fuente": "Tratado de Utrecht (1713)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#f2ede0",
-        "acc": "#1c386b",
-        "pat": "jefe_lis",
-        "blason": "De gules con torre de plata; jefe de azur cargado de tres flores de lis de oro (Tournai).",
-        "conf": "confirmado"
+        "archivo": "tournai.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_de_Tournai_Couronne.svg",
+        "conf": "confirmado",
+        "blason": "De gules con torre de plata; jefe de azur cargado de tres flores de lis de oro (Tournai)."
       }
     },
     {
@@ -1114,12 +953,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#f2ede0",
-        "fg": "#1f2228",
-        "acc": "#b82828",
-        "pat": "generico",
-        "blason": "De plata con castillo de tres torres de sable sobre peña (Ciudad de Edimburgo).",
-        "conf": "confirmado"
+        "archivo": "edimburgo.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_the_Edinburgh_City_Council.svg",
+        "conf": "confirmado",
+        "blason": "De plata con castillo de tres torres de sable sobre peña (Ciudad de Edimburgo)."
       }
     },
     {
@@ -1134,12 +971,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#1c4b82",
-        "fg": "#e0ba54",
-        "acc": "#f0eee6",
-        "pat": "arpa",
-        "blason": "De azur con arpa gaélica de oro encordada de plata (Reino de Irlanda).",
-        "conf": "confirmado"
+        "archivo": "irlanda.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Ireland.svg",
+        "conf": "confirmado",
+        "blason": "De azur con arpa gaélica de oro encordada de plata (Reino de Irlanda)."
       }
     },
     {
@@ -1154,12 +989,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#f2ede0",
-        "fg": "#1f2228",
-        "acc": "#b82828",
-        "pat": "palos",
-        "blason": "De plata con báculo episcopal de sable llamado Baslerstab (Cantón y ciudad de Basilea).",
-        "conf": "confirmado"
+        "archivo": "basilea.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWappen_Basel-Stadt_matt.svg",
+        "conf": "confirmado",
+        "blason": "De plata con báculo episcopal de sable llamado Baslerstab (Cantón y ciudad de Basilea)."
       }
     },
     {
@@ -1174,12 +1007,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#b82828",
-        "acc": "#1f2228",
-        "pat": "partido",
-        "blason": "Partido: de oro con media águila bicéfala de sable y de gules con llave de oro.",
-        "conf": "confirmado"
+        "archivo": "ginebra.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWappen_Genf_matt.svg",
+        "conf": "confirmado",
+        "blason": "Partido: de oro con media águila bicéfala de sable y de gules con llave de oro."
       }
     },
     {
@@ -1194,12 +1025,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#b82828",
-        "acc": "#f4f1e8",
-        "pat": "palos",
-        "blason": "De oro con palo de gules cargado de tres cabrios de plata (Neuchâtel).",
-        "conf": "confirmado"
+        "archivo": "neuchatel.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AWappen_Neuenburg_matt.svg",
+        "conf": "confirmado",
+        "blason": "De oro con palo de gules cargado de tres cabrios de plata (Neuchâtel)."
       }
     },
     {
@@ -1214,12 +1043,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#b82828",
-        "fg": "#1f2228",
-        "acc": "#f2ede0",
-        "pat": "aspa",
-        "blason": "De gules con palo de sable cargado de tres sotueres de plata (Ámsterdam).",
-        "conf": "confirmado"
+        "archivo": "amsterdam.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Amsterdam.svg",
+        "conf": "confirmado",
+        "blason": "De gules con palo de sable cargado de tres sotueres de plata (Ámsterdam)."
       }
     },
     {
@@ -1234,12 +1061,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#b82828",
-        "fg": "#f2ede0",
-        "acc": "#e0ba54",
-        "pat": "cruz",
-        "blason": "De gules con cruz de plata y estrella de oro en el primer cantón (Chambéry).",
-        "conf": "confirmado"
+        "archivo": "chambery.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ABlason_ville_fr_Chamb%C3%A9ry.svg",
+        "conf": "confirmado",
+        "blason": "De gules con cruz de plata y estrella de oro en el primer cantón (Chambéry)."
       }
     },
     {
@@ -1254,12 +1079,9 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#f2ede0",
-        "fg": "#b82828",
-        "acc": "#e0ba54",
-        "pat": "leon",
-        "blason": "De plata con grifo rampante de gules (Montepulciano).",
-        "conf": "probable"
+        "archivo": "montepulciano.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AMontepulciano-Stemma.svg",
+        "conf": "confirmado"
       }
     },
     {
@@ -1274,12 +1096,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#1e3f73",
-        "fg": "#e0ba54",
-        "acc": "#b82828",
-        "pat": "leon",
-        "blason": "De azur con león alado de San Marcos de oro (Serenísima República de Venecia).",
-        "conf": "confirmado"
+        "archivo": "venecia.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_the_Republic_of_Venice.svg",
+        "conf": "confirmado",
+        "blason": "De azur con león alado de San Marcos de oro (Serenísima República de Venecia)."
       }
     },
     {
@@ -1294,12 +1114,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#e0ba54",
-        "fg": "#1f2228",
-        "acc": "#f2ede0",
-        "pat": "generico",
-        "blason": "De oro con nave de sable y plata acompañada de dos cuervos (Ciudad de Lisboa).",
-        "conf": "confirmado"
+        "archivo": "lisboa.png",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Lisbon.svg",
+        "conf": "confirmado",
+        "blason": "De oro con nave de sable y plata acompañada de dos cuervos (Ciudad de Lisboa)."
       }
     },
     {
@@ -1314,12 +1132,10 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica de Europa (1722)",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#f2ede0",
-        "acc": "#e0ba54",
-        "pat": "cabrio",
-        "blason": "De gules con San Jorge de plata montado alanceando al dragón (Principado y ciudad de Moscú).",
-        "conf": "confirmado"
+        "archivo": "moscu.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Moscow.svg",
+        "conf": "confirmado",
+        "blason": "De gules con San Jorge de plata montado alanceando al dragón (Principado y ciudad de Moscú)."
       }
     },
     {
@@ -1334,12 +1150,10 @@
       "conf": "confirmado",
       "fuente": "Svenskt biografiskt lexikon",
       "escudo": {
-        "bg": "#a82828",
-        "fg": "#f2ede0",
-        "acc": "#e0ba54",
-        "pat": "cruz",
-        "blason": "De gules con cordero pascual de plata portando estandarte con cruz de oro (Visby / Gotland).",
-        "conf": "confirmado"
+        "archivo": "visby.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AVisby_vapen.svg",
+        "conf": "confirmado",
+        "blason": "De gules con cordero pascual de plata portando estandarte con cruz de oro (Visby / Gotland)."
       }
     }
   ]

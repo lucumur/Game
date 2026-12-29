@@ -167,16 +167,18 @@ def validar(datos, canon_obj, pj00):
         pob_data = json.loads(R_POB.read_text(encoding="utf-8"))
         nacs_list = pob_data.get("nacionalidades") if isinstance(pob_data, dict) else None
         pops_list = pob_data.get("poblaciones") if isinstance(pob_data, dict) else None
-        def validar_escudo(ent, label_e):
+        def validar_escudo(ent, label_e, subdir):
             esc = ent.get("escudo")
             if esc is None:
                 return
             if not isinstance(esc, dict):
-                errores.append(f"{label_e}: escudo debe ser un objeto")
+                errores.append(f"{label_e}: escudo debe ser un objeto o null")
                 return
-            for ck in ("bg", "fg"):
-                if not re.match(r"^#[0-9a-fA-F]{6}$", str(esc.get(ck) or "")):
-                    errores.append(f"{label_e}: escudo.{ck} inválido ({esc.get(ck)!r})")
+            arch = str(esc.get("archivo") or "").strip()
+            if not arch or not (RAIZ / "web" / "datos" / subdir / arch).exists():
+                errores.append(f"{label_e}: escudo.archivo inexistente ({arch!r})")
+            if not str(esc.get("fuente") or "").startswith("https://"):
+                errores.append(f"{label_e}: escudo.fuente debe ser URL https:// ({esc.get('fuente')!r})")
             if esc.get("conf") not in POB_CONF_VALIDAS:
                 errores.append(f"{label_e}: escudo.conf inválida ({esc.get('conf')!r})")
 
@@ -193,7 +195,7 @@ def validar(datos, canon_obj, pj00):
                     errores.append(f"poblaciones.json nacionalidades {nid}: nombre vacío")
                 if n.get("conf") not in NAC_CONF_VALIDAS:
                     errores.append(f"poblaciones.json nacionalidades {nid}: conf inválida ({n.get('conf')!r})")
-                validar_escudo(n, f"poblaciones.json nacionalidades {nid}")
+                validar_escudo(n, f"poblaciones.json nacionalidades {nid}", "coronas")
         if not isinstance(pops_list, list) or not pops_list:
             errores.append("poblaciones.json: 'poblaciones' debe ser una lista no vacía")
         else:
@@ -207,7 +209,7 @@ def validar(datos, canon_obj, pj00):
                     errores.append(f"poblaciones.json poblaciones {pid_p}: nombre vacío")
                 if p_item.get("estado_1722") not in nac_ids:
                     errores.append(f"poblaciones.json poblaciones {pid_p}: estado_1722 inválido ({p_item.get('estado_1722')!r})")
-                validar_escudo(p_item, f"poblaciones.json poblaciones {pid_p}")
+                validar_escudo(p_item, f"poblaciones.json poblaciones {pid_p}", "poblaciones")
                 if p_item.get("conf") not in NAC_CONF_VALIDAS:
                     errores.append(f"poblaciones.json poblaciones {pid_p}: conf inválida ({p_item.get('conf')!r})")
                 enf = p_item.get("en_francia")
