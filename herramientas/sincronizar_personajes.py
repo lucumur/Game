@@ -20,6 +20,7 @@ R_DATOS = RAIZ / "web" / "datos" / "personajes.json"
 R_CASAS = RAIZ / "web" / "datos" / "casas.json"
 R_ESCUDOS = RAIZ / "web" / "datos" / "escudos.json"
 R_SIMBOLOS = RAIZ / "web" / "datos" / "simbolos.json"
+R_POB = RAIZ / "web" / "datos" / "poblaciones.json"
 R_CANON = RAIZ / "canon" / "personajes.json"
 R_LINAJE = RAIZ / "canon" / "linaje.json"
 R_GLOSARIO = RAIZ / "canon" / "glosario.json"
@@ -55,6 +56,9 @@ TIPOS_NOMBRAMIENTO = {"orden", "titulo_secundario", "cargo", "grado", "privilegi
 TIPOS_PATRIMONIO = {"tierra", "residencia", "beneficio", "renta", "bien"}
 ESTADOS_CORTE = {"vigente", "anterior", "futura"}
 CONFIANZAS_CORTE = {"confirmado", "probable", "dudoso"}
+POB_CONF_VALIDAS = {"confirmado", "probable", "dudoso", "por_verificar"}
+NAC_ROLES_VALIDOS = {"origen", "naturalizado"}
+NAC_CONF_VALIDAS = {"confirmado", "probable", "dudoso"}
 CORRECCIONES_NOTAS = {
     "mariana-victoria",
     "noailles",
@@ -131,6 +135,9 @@ def construir_canon(datos, old_canon):
             "casa_id": d.get("casa_id"),
             "casa_materna_id": d.get("casa_materna_id"),
             "casa_alianza_id": d.get("casa_alianza_id"),
+            "ciudad_nacimiento_id": d.get("ciudad_nacimiento_id"),
+            "ciudad_nacimiento_conf": d.get("ciudad_nacimiento_conf"),
+            "nacionalidades": d.get("nacionalidades"),
             "nacimiento": nac,
             "edad_jun_1722": edad,
             "parentesco": parentesco,
@@ -152,6 +159,54 @@ def construir_canon(datos, old_canon):
 def validar(datos, canon_obj, pj00):
     errores = []
     sims_validos = {s["id"] for s in json.loads(R_SIMBOLOS.read_text(encoding="utf-8"))}
+    pob_ids = set()
+    nac_ids = set()
+    if not R_POB.exists():
+        errores.append("Falta web/datos/poblaciones.json")
+    else:
+        pob_data = json.loads(R_POB.read_text(encoding="utf-8"))
+        nacs_list = pob_data.get("nacionalidades") if isinstance(pob_data, dict) else None
+        pops_list = pob_data.get("poblaciones") if isinstance(pob_data, dict) else None
+        if not isinstance(nacs_list, list) or not nacs_list:
+            errores.append("poblaciones.json: 'nacionalidades' debe ser una lista no vacía")
+        else:
+            for n in nacs_list:
+                nid = str(n.get("id") or "").strip()
+                if not nid or nid in nac_ids:
+                    errores.append(f"poblaciones.json nacionalidades: id vacío o duplicado ({nid!r})")
+                    continue
+                nac_ids.add(nid)
+                if not str(n.get("nombre") or "").strip():
+                    errores.append(f"poblaciones.json nacionalidades {nid}: nombre vacío")
+                if n.get("conf") not in NAC_CONF_VALIDAS:
+                    errores.append(f"poblaciones.json nacionalidades {nid}: conf inválida ({n.get('conf')!r})")
+        if not isinstance(pops_list, list) or not pops_list:
+            errores.append("poblaciones.json: 'poblaciones' debe ser una lista no vacía")
+        else:
+            for p_item in pops_list:
+                pid_p = str(p_item.get("id") or "").strip()
+                if not pid_p or pid_p in pob_ids:
+                    errores.append(f"poblaciones.json poblaciones: id vacío o duplicado ({pid_p!r})")
+                    continue
+                pob_ids.add(pid_p)
+                if not str(p_item.get("nombre") or "").strip():
+                    errores.append(f"poblaciones.json poblaciones {pid_p}: nombre vacío")
+                if p_item.get("estado_1722") not in nac_ids:
+                    errores.append(f"poblaciones.json poblaciones {pid_p}: estado_1722 inválido ({p_item.get('estado_1722')!r})")
+                if p_item.get("conf") not in NAC_CONF_VALIDAS:
+                    errores.append(f"poblaciones.json poblaciones {pid_p}: conf inválida ({p_item.get('conf')!r})")
+                enf = p_item.get("en_francia")
+                if not isinstance(enf, bool):
+                    errores.append(f"poblaciones.json poblaciones {pid_p}: en_francia debe ser booleano")
+                elif enf:
+                    if not isinstance(p_item.get("lon"), (int, float)) or not isinstance(p_item.get("lat"), (int, float)):
+                        errores.append(f"poblaciones.json poblaciones {pid_p}: en_francia=True requiere lon/lat numéricos")
+                    if not str(p_item.get("prov") or "").strip():
+                        errores.append(f"poblaciones.json poblaciones {pid_p}: en_francia=True requiere prov")
+                else:
+                    if p_item.get("lon") is not None or p_item.get("lat") is not None:
+                        errores.append(f"poblaciones.json poblaciones {pid_p}: en_francia=False debe tener lon/lat null")
+
     casas_by_id = {}
     if not R_CASAS.exists():
         errores.append("Falta web/datos/casas.json")
@@ -246,6 +301,26 @@ def validar(datos, canon_obj, pj00):
             errores.append(f"{pid} ({eid}): cuna inválida ({cu!r})")
         if cu is not None and d.get("cuna_conf") not in CUNA_CONF_VALIDAS:
             errores.append(f"{pid} ({eid}): cuna_conf inválida ({d.get('cuna_conf')!r})")
+
+        c_nac = d.get("ciudad_nacimiento_id")
+        if c_nac is not None and pob_ids and c_nac not in pob_ids:
+            errores.append(f"{pid} ({eid}): ciudad_nacimiento_id inexistente ({c_nac!r})")
+        if d.get("ciudad_nacimiento_conf") not in POB_CONF_VALIDAS:
+            errores.append(f"{pid} ({eid}): ciudad_nacimiento_conf inválida ({d.get('ciudad_nacimiento_conf')!r})")
+        nacs_p = d.get("nacionalidades")
+        if not isinstance(nacs_p, list) or not nacs_p:
+            errores.append(f"{pid} ({eid}): nacionalidades debe ser una lista no vacía")
+        else:
+            for ni, item_n in enumerate(nacs_p):
+                if not isinstance(item_n, dict):
+                    errores.append(f"{pid} ({eid}): nacionalidades[{ni}] debe ser un objeto")
+                    continue
+                if nac_ids and item_n.get("id") not in nac_ids:
+                    errores.append(f"{pid} ({eid}): nacionalidades[{ni}] id inválido ({item_n.get('id')!r})")
+                if item_n.get("rol") not in NAC_ROLES_VALIDOS:
+                    errores.append(f"{pid} ({eid}): nacionalidades[{ni}] rol inválido ({item_n.get('rol')!r})")
+                if item_n.get("conf") not in NAC_CONF_VALIDAS:
+                    errores.append(f"{pid} ({eid}): nacionalidades[{ni}] conf inválida ({item_n.get('conf')!r})")
 
         sm = d.get("simbolos") or []
         bad_sm = [s for s in sm if s not in sims_validos]
@@ -396,7 +471,7 @@ def main():
     else:
         canon_obj = old_canon
         txt00 = R_00.read_text(encoding="utf-8")
-        m = re.search(r"const PERSONAJES\s*=\s*(\[.*?\]);", txt00, re.S)
+        m = re.search(r"^const PERSONAJES\s*=\s*(\[.*\]);$", txt00, re.M)
         if not m:
             print("ERROR: No se pudo leer PERSONAJES de web/js/00-datos.js", file=sys.stderr)
             return 1

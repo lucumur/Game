@@ -29,7 +29,7 @@ function modoCarasUI(){
   const par=esPartida();
   $("#faces-title").textContent=par?"Personas que conoces":"Libro de caras";
   $("#faces-tools").hidden=par&&conocidos.size===0;
-  for(const id of ["#f-pres","#f-casa","#f-orden","#f-res","#f-sim"]){
+  for(const id of ["#f-pres","#f-casa","#f-orden","#f-res","#f-sim","#f-nac"]){
     const e=$(id); if(e)e.hidden=par;
   }
   if($("#f-facciones"))$("#f-facciones").hidden=par;
@@ -72,9 +72,11 @@ function drawFacesLibro(){
   const par=esPartida();
   const norm=s=>typeof normTxt==="function"?normTxt(s):String(s||"").toLowerCase();
   const q=norm($("#q")?.value||"").trim(), fp=par?"":($("#f-pres")?.value||""), fc=par?"":($("#f-casa")?.value||"");
-  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fs=par?"":($("#f-sim")?.value||"");
+  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fs=par?"":($("#f-sim")?.value||""), fn=par?"":($("#f-nac")?.value||"");
   modoCarasUI();
   const hNom=id=>typeof Heraldica!=="undefined"?Heraldica.nombre(id):"";
+  const pobNom=id=>typeof getPoblacion==="function"?(getPoblacion(id)?.nombre||""):"";
+  const nacsTxt=c=>(c.nacionalidades||[]).map(n=>typeof getNacionalidad==="function"?(getNacionalidad(n.id)?.nombre||n.id):n.id).join(" ");
   const base=par?LIBRO.filter(caraConocida):LIBRO;
   const facBar=$("#f-facciones");
   if(facBar&&!par){
@@ -89,10 +91,12 @@ function drawFacesLibro(){
     &&(!fp||c.presencia_versalles===fp)
     &&(!fr||resDe(c).includes(fr))
     &&(!fs||simbolosDe(c).includes(fs))
+    &&(!fn||(c.nacionalidades||[]).some(n=>n.id===fn))
     &&(!fc||(typeof Heraldica!=="undefined"&&Heraldica.coincideCasa(c,fc)))
     &&(!q||norm([
       c.nombre,c.nombre_nac,(c.apodos||[]).join(" "),(c.apelaciones||[]).map(a=>a.texto).join(" "),
       c.titulo_nob,c.puesto,c.casa,hNom(c.casa_id),hNom(c.casa_materna_id),hNom(c.casa_alianza_id),
+      pobNom(c.ciudad_nacimiento_id),nacsTxt(c),
       ...(c.nombramientos||[]).map(x=>[x.nombre,x.tipo,x.nota,x.fecha,x.fuente].join(" ")),
       ...(c.patrimonio||[]).map(x=>[x.nombre,x.tipo,x.nota,x.fecha,x.fuente].join(" "))
     ].join(" ")).includes(q))
@@ -200,7 +204,7 @@ function renderFichaLBody(c){
     const ta=el("textarea",{id:"nota-"+key,placeholder:"Lo que piensas de esta persona. Solo tú lo ves."}); ta.value=notas[key]||"";
     ta.addEventListener("input",()=>{const n=store.get("vg_notas",{});n[key]=ta.value;store.set("vg_notas",n)});
     const dl=el("dl",{});
-    [["Rango",(c.rangos||[]).length?rangosEl(c.rangos):""],["Cuna",cunaEl(c)],["Título",c.titulo_nob||c.titulo],["Puesto",c.puesto||c.cargo],["Nació",c.nacimiento],["Edad",c.edad?c.edad+" años":""],["Casa",!c.casa_id?c.casa:""],["Cónyuge",c.conyuge],["Facción",c.faccion],["Presencia",PRES[c.presencia_versalles]||""],["Dónde vive",c.ubicacion],["Con el rey",c.relacion_rey]]
+    [["Rango",(c.rangos||[]).length?rangosEl(c.rangos):""],["Cuna",cunaEl(c)],["Título",c.titulo_nob||c.titulo],["Puesto",c.puesto||c.cargo],["Nació",c.nacimiento],["Ciudad de nacimiento",typeof ciudadNacimientoEl==="function"?ciudadNacimientoEl(c):""],["Nacionalidad",typeof nacionalidadesEl==="function"?nacionalidadesEl(c):""],["Edad",c.edad?c.edad+" años":""],["Casa",!c.casa_id?c.casa:""],["Cónyuge",c.conyuge],["Facción",c.faccion],["Presencia",PRES[c.presencia_versalles]||""],["Dónde vive",c.ubicacion],["Con el rey",c.relacion_rey]]
       .forEach(([k,v])=>{if(v&&v!=="—")dl.append(el("dt",{},k),el("dd",{},v instanceof Node?v:String(v)))});
     f.append(el("div",{class:"rule"}),dl);
     if(c.escritorio_id&&LINAJE.padres)f.append(el("span",{class:"label"},"Familia"),familyBlock(c.escritorio_id));

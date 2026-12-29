@@ -6,7 +6,7 @@ const fetchDato=u=>fetch(u+DATOS_V,{cache:"no-cache"});
 ready.then(async()=>{
   if(db)return;
   try{
-    const [per,idx,sim,ocu,cas,tit,gab,atr]=await Promise.all([
+    const [per,idx,sim,ocu,cas,tit,gab,atr,pob]=await Promise.all([
       fetchDato("datos/personajes.json").then(r=>r.json()),
       fetchDato("datos/indice.json").then(r=>r.json()),
       fetchDato("datos/simbolos.json").then(r=>r.ok?r.json():[]).catch(()=>[]),
@@ -14,7 +14,8 @@ ready.then(async()=>{
       fetchDato("datos/casas.json").then(r=>r.ok?r.json():[]).catch(()=>[]),
       fetchDato("datos/titulos.json").then(r=>r.ok?r.json():null).catch(()=>null),
       fetchDato("datos/gabinete.json").then(r=>r.ok?r.json():null).catch(()=>null),
-      fetchDato("datos/atributos.json").then(r=>r.ok?r.json():null).catch(()=>null)
+      fetchDato("datos/atributos.json").then(r=>r.ok?r.json():null).catch(()=>null),
+      fetchDato("datos/poblaciones.json").then(r=>r.ok?r.json():null).catch(()=>null)
     ]);
     if(typeof setAtributosData==="function")setAtributosData(atr);
     await fetchDato("datos/caracter.json").then(r=>r.ok?r.json():null).then(d=>{if(typeof setCaracterData==="function")setCaracterData(d)}).catch(()=>{});
@@ -25,6 +26,8 @@ ready.then(async()=>{
     if(tit&&typeof setTitulosData==="function"){setTitulosData(tit);if(!$("#game").hidden&&current==="titulos")drawTitulos()}
     if(gab&&typeof setGabineteData==="function"){setGabineteData(gab)}
     if(typeof Heraldica!=="undefined"){Heraldica.setCasas(Array.isArray(cas)?cas:[]);if(typeof renderCasaFiltros==="function")renderCasaFiltros();else Heraldica.poblarSelect($("#f-casa"),LIBRO,"Toda casa")}
+    if(pob&&typeof setPoblacionesData==="function")setPoblacionesData(pob);
+    if(typeof renderNacFilter==="function")renderNacFilter();
     if(typeof renderSimFilter==="function")renderSimFilter();
     RETR={};(idx.retratos||[]).forEach(f=>{RETR[f.replace(/\.\w+$/,"")]="datos/retratos/"+f});
     ESTANCIAS={};(idx.estancias||[]).forEach(f=>{ESTANCIAS[f.replace(/\.\w+$/,"")]="datos/estancias/"+f});

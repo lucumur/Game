@@ -1837,3 +1837,8 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .gab-fac-pliegue>summary .gab-fac-col-tit{font-size:.86rem;flex:1;min-width:0}
 .gab-fac-pliegue>.gab-fac-fila,.gab-fac-pliegue>.gab-fac-cartas{margin:0 10px;padding-bottom:9px}
 .gab-fac-pliegue>.gab-fac-cartas{padding-top:4px}
+
+/* Poblaciones y nacionalidades */
+.pob-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.pob-chip[aria-pressed="true"]{background:var(--gilt);color:#141b2d;border-color:var(--gilt);font-weight:600}
+.nac-tag{display:inline-block;padding:1px 6px;border-radius:10px;font-size:.75rem;border:1px solid var(--line);color:var(--muted)}

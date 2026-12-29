@@ -5,7 +5,45 @@ const PROV_DEF = [{"id": "fuera", "r": 0, "g": 0, "b": 0, "nombre": "Fuera del r
 const PROV_PNG = "data:image/png;base64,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";
 const GEO = {lon0:-5.2, lon1:8.6, lat1:51.3, k:Math.cos(46.5*Math.PI/180)};
 let provState=null, capaFrancia="ducados";
-let selDucado=0, selParl="paris", selDioc="dioc-paris", selApanaje="ap-orleans", selGob="gob-ile-de-france", selInt="int-paris";
+let selDucado=0, selParl="paris", selDioc="dioc-paris", selApanaje="ap-orleans", selGob="gob-ile-de-france", selInt="int-paris", selPob="paris";
+let POBLACIONES=[], NACIONALIDADES=[];
+
+function setPoblacionesData(data){
+  POBLACIONES=Array.isArray(data?.poblaciones)?data.poblaciones:[];
+  NACIONALIDADES=Array.isArray(data?.nacionalidades)?data.nacionalidades:[];
+  if(!POBLACIONES.some(p=>p.id===selPob)&&POBLACIONES.length)selPob=POBLACIONES[0].id;
+  if(typeof current!=="undefined"&&current==="francia"&&capaFrancia==="poblaciones"){
+    const leg=$("#map-box .leyenda-map"), sel=$("#francia-entity-sel"), cv=$("#map-box canvas");
+    if(leg&&sel)renderFranciaLegend(leg,sel);
+    if(cv&&provState)renderProvinces(cv);
+    showFranciaSelection();
+  }
+}
+const getPoblacion=id=>POBLACIONES.find(p=>p.id===id)||null;
+const getNacionalidad=id=>NACIONALIDADES.find(n=>n.id===id)||null;
+function personajesDePoblacion(popId,chars){
+  return (chars||[]).filter(c=>c.ciudad_nacimiento_id===popId);
+}
+function personajesDeNacionalidad(nacId,chars){
+  const origen=[], naturalizado=[], todos=[];
+  (chars||[]).forEach(c=>{
+    const ns=Array.isArray(c.nacionalidades)?c.nacionalidades:[];
+    const hit=ns.find(n=>n.id===nacId);
+    if(!hit)return;
+    todos.push(c);
+    if(hit.rol==="naturalizado")naturalizado.push(c);
+    else origen.push(c);
+  });
+  return {origen,naturalizado,todos};
+}
+function franciaPobPts(){
+  if(!provState?.P)return [];
+  const chars=typeof LIBRO!=="undefined"&&Array.isArray(LIBRO)?LIBRO:[];
+  return POBLACIONES.filter(p=>p.en_francia&&p.lon!=null&&p.lat!=null).map(pop=>{
+    const [fx,fy]=provState.P([pop.lon,pop.lat]);
+    return {pop,fx,fy,count:personajesDePoblacion(pop.id,chars).length};
+  });
+}
 
 const CAPAS_FRANCIA = {
   ducados:      {num:"1", label:"Ducados y Señoríos",    ico:"🛡", sub:"Mapa feudal de Francia (1722): Ducados-Parías, Condados, Marquesados y Baronías, separados de los gobiernos provinciales."},
@@ -13,7 +51,8 @@ const CAPAS_FRANCIA = {
   diocesis:     {num:"3", label:"Las Diócesis",          ico:"✚", sub:"Las 18 provincias metropolitanas (arzobispados) del reino y 18 obispados clave (pares eclesiásticos, apelantes y sedes cortesanas) ante la bula Unigenitus."},
   apanajes:     {num:"4", label:"Apanajes y Patrimonios", ico:"⚜", sub:"Separación estricta: único Apanaje real vigente (Orleans), Principado soberano de Dombes, patrimonios señoriales de las ramas borbónicas y Dominio Real. Los gobiernos figuran aparte en el Mapa 5."},
   gobiernos:    {num:"5", label:"Gobiernos Militares",   ico:"⚔", sub:"Los 32 gobiernos provinciales y militares del Reino en junio de 1722, con su Gobernador titular, nivel de confianza y fuente (distintos de los feudos y de las intendencias)."},
-  intendencias: {num:"6", label:"Intendencias",          ico:"📜", sub:"Las 30 intendencias reales (31–32 generalidades) de 1722 clasificadas por régimen fiscal: Pays d'élections, Pays d'États y Pays d'imposition."}
+  intendencias: {num:"6", label:"Intendencias",          ico:"📜", sub:"Las 30 intendencias reales (31–32 generalidades) de 1722 clasificadas por régimen fiscal: Pays d'élections, Pays d'États y Pays d'imposition."},
+  poblaciones:  {num:"7", label:"Poblaciones",           ico:"🏘", sub:"Poblaciones de nacimiento de los personajes (1722). Las de Francia aparecen señaladas en el mapa; las ciudades y áreas fuera de Francia figuran en la lista sin marcarse en el mapa."}
 };
 
 /* ---------- 1. MAPA DE DUCADOS Y SEÑORÍOS (Cada uno con su escudo y su líder) ---------- */
@@ -983,7 +1022,7 @@ const INTENDENCIAS_LIST = [
 ];
 
 /* ---------- FUNCIONES HERÁLDICAS Y DE LÍDERES (SVG Y CANVAS) ---------- */
-const CONF_LABELS = {a:"Confirmado", m:"Probable", b:"Dudoso"};
+const CONF_LABELS = {a:"Confirmado", m:"Probable", b:"Dudoso", confirmado:"Confirmado", probable:"Probable", dudoso:"Dudoso"};
 
 function confFuenteBox(conf, fuente){
   if(!conf&&!fuente)return null;
@@ -1845,7 +1884,7 @@ function drawLabelSafe(ctx, text, x, y, w, h, offsetX, baseDy, isSel, placed, pa
 
 /* ---------- RENDERIZADO TOTALMENTE SEPARADO DE LOS 6 MAPAS DE FRANCIA ---------- */
 function renderProvinces(canvas){
-  const {w,h,ids,coastEdge,feudoIds,feudoEdge,feudoPts,parlIds,parlEdge,parlPts,diocIds,diocEdge,diocPts,apanIds,apanEdge,apanPts,gobIds,gobEdge,gobPts,intIds,intEdge,intPts}=provState;
+  const {w,h,ids,edge,coastEdge,feudoIds,feudoEdge,feudoPts,parlIds,parlEdge,parlPts,diocIds,diocEdge,diocPts,apanIds,apanEdge,apanPts,gobIds,gobEdge,gobPts,intIds,intEdge,intPts}=provState;
   const ctx=canvas.getContext("2d"), im=ctx.createImageData(w,h), d=im.data;
   const chip=tokenRGB("--chip"),line=tokenRGB("--line"),muted=tokenRGB("--muted"),gilt=tokenRGB("--gilt"),paper=tokenRGB("--paper"),ink=tokenRGB("--ink");
 
@@ -1906,6 +1945,9 @@ function renderProvinces(canvas){
       c=rg?mix(chip,rg.color,.40+(ii%3)*0.06):chip;
       if(ii===selIntIdx) c=mix(c,gilt,.52);
       if(intEdge[i]) c=ink;
+    } else if(capaFrancia==="poblaciones"){
+      c=mix(paper,chip,.36);
+      if(edge[i]) c=mix(paper,line,.65);
     }
 
     if(coastEdge[i]) c=muted;
@@ -1950,6 +1992,32 @@ function renderProvinces(canvas){
     paintMarkers(GOBIERNOS_LIST, gobPts, i=>GOBIERNOS_LIST[i].id===selGob, g=>govEmblem(g), g=>g.escudoId||g.id, "gobiernos", 11.5, 15.5, 13);
   } else if(capaFrancia==="intendencias"){
     paintMarkers(INTENDENCIAS_LIST, intPts, i=>INTENDENCIAS_LIST[i].id===selInt, it=>intEmblem(it), it=>it.escudoId||it.id, "intendencias", 11.5, 15.5, 13);
+  } else if(capaFrancia==="poblaciones"){
+    const pPts=franciaPobPts().sort((a,b)=>(a.pop.id===selPob?1:0)-(b.pop.id===selPob?1:0)||a.count-b.count);
+    pPts.forEach(({pop,fx,fy,count})=>{
+      const isSel=pop.id===selPob;
+      const rad=(isSel?8.5:Math.min(7.5,4.2+Math.sqrt(count)*0.65))*FR_K;
+      ctx.save();
+      ctx.beginPath(); ctx.arc(fx,fy,rad,0,Math.PI*2);
+      ctx.fillStyle=isSel?"#8b2020":"#254575";
+      ctx.fill();
+      ctx.lineWidth=(isSel?2.4:1.6)*FR_K;
+      ctx.strokeStyle=isSel?"#e8c86a":"#f7f2e6";
+      ctx.stroke();
+      if(count>0){
+        ctx.font=`700 ${((isSel?10:8.5)*FR_K).toFixed(1)}px ${fam}`;
+        ctx.textAlign="center"; ctx.textBaseline="middle";
+        ctx.fillStyle="#ffffff";
+        ctx.fillText(String(count),fx,fy+0.5);
+      }
+      ctx.restore();
+    });
+    const placed=[];
+    pPts.slice().reverse().forEach(({pop,fx,fy})=>{
+      const isSel=pop.id===selPob;
+      ctx.font=`${isSel?`700 ${(15*FR_K).toFixed(1)}px`:`600 ${(11.5*FR_K).toFixed(1)}px`} ${fam}`;
+      drawLabelSafe(ctx,pop.nombre,fx,fy,w,h,10*FR_K,0,isSel,placed,paper,ink);
+    });
   }
 }
 
@@ -2162,6 +2230,68 @@ function showFranciaSelection(){
       confFuenteBox(it.conf, it.fuente)
     );
     mapInfo(it.n, "Mapa 6 · Las Intendencias y Generalidades de Francia en 1722 (Pays d'élections, d'États y d'imposition).", wrap);
+  } else if(capaFrancia==="poblaciones"){
+    const pop=getPoblacion(selPob)||POBLACIONES[0];
+    const chars=typeof LIBRO!=="undefined"&&Array.isArray(LIBRO)?LIBRO:[];
+    if(!pop){
+      wrap.append(el("p",{class:"note"},"Cargando catálogo de poblaciones…"));
+      mapInfo("Poblaciones", CAPAS_FRANCIA.poblaciones.sub, wrap);
+      return;
+    }
+    const provObj=pop.prov?PROV_DEF.find(r=>r.id===pop.prov):null;
+    const nac=getNacionalidad(pop.estado_1722);
+    const nacidos=personajesDePoblacion(pop.id,chars);
+    wrap.append(
+      el("div",{class:"emblema-meta"},
+        el("div",{style:"display:flex;flex-wrap:wrap;gap:6px"},
+          el("span",{class:"tag"+(pop.en_francia?" ej":"")},pop.en_francia?"En Francia (señalada en el mapa)":"Fuera de Francia (sin marcador en el mapa)"),
+          provObj?el("span",{class:"tag"},"Provincia: "+provObj.nombre):null
+        ),
+        nac?el("div",{style:"margin-top:6px"},el("b",{},"Corona / Estado en 1722: "),
+          typeof openFichaNacionalidad==="function"
+            ?el("button",{type:"button",class:"btn sm",onclick:()=>openFichaNacionalidad(nac.id)},nac.nombre)
+            :el("span",{},nac.nombre)):null
+      ),
+      pop.nota?el("p",{},pop.nota):null,
+      confFuenteBox(pop.conf, pop.fuente),
+      el("span",{class:"label"},`Personajes nacidos aquí (${nacidos.length})`)
+    );
+    if(!nacidos.length){
+      wrap.append(el("p",{class:"note"},"Ningún personaje registrado con esta población."));
+    } else {
+      const g=el("div",{class:"sim-personas"});
+      nacidos.forEach(c=>{
+        const nota=c.ciudad_nacimiento_nota||(c.ciudad_nacimiento_conf&&c.ciudad_nacimiento_conf!=="confirmado"?c.ciudad_nacimiento_conf:"");
+        const inner=typeof plateFaceEl==="function"?plateFaceEl(c,true):null;
+        const card=el("button",{type:"button",class:"plate",onclick:()=>{if(typeof openFichaL==="function")openFichaL(c)}},
+          inner,
+          el("span",{class:"nm"},c.nombre_nac||c.nombre),
+          nota?el("span",{class:"tt"},nota):null);
+        g.append(card);
+      });
+      wrap.append(g);
+    }
+    const selChip=p=>{
+      selPob=p.id;
+      const drop=$("#francia-entity-sel"); if(drop)drop.value=p.id;
+      const cv=$("#map-box canvas"); if(cv)renderProvinces(cv);
+      showFranciaSelection();
+    };
+    const enFr=POBLACIONES.filter(p=>p.en_francia).sort((a,b)=>personajesDePoblacion(b.id,chars).length-personajesDePoblacion(a.id,chars).length||a.nombre.localeCompare(b.nombre,"es"));
+    const fueraFr=POBLACIONES.filter(p=>!p.en_francia).sort((a,b)=>personajesDePoblacion(b.id,chars).length-personajesDePoblacion(a.id,chars).length||a.nombre.localeCompare(b.nombre,"es"));
+    const mkChips=(tit,arr)=>{
+      if(!arr.length)return;
+      wrap.append(el("span",{class:"label"},tit+` (${arr.length})`));
+      const row=el("div",{class:"pob-chips"});
+      arr.forEach(p=>{
+        const cnt=personajesDePoblacion(p.id,chars).length;
+        row.append(el("button",{type:"button",class:"btn sm pob-chip","aria-pressed":String(p.id===pop.id),onclick:()=>selChip(p)},`${p.nombre} (${cnt})`));
+      });
+      wrap.append(row);
+    };
+    mkChips("Poblaciones en Francia (en el mapa)",enFr);
+    mkChips("Poblaciones y áreas fuera de Francia (sin marcador en el mapa)",fueraFr);
+    mapInfo(pop.nombre, "Mapa 7 · "+CAPAS_FRANCIA.poblaciones.sub, wrap);
   }
 }
 
@@ -2200,6 +2330,18 @@ function renderFranciaLegend(legBox, selDrop){
       legBox.append(el("span",{},el("i",{class:"dot",style:`background:rgb(${rg.color})`}),rg.n)));
     selDrop.append(el("option",{value:""},`Ir a una Intendencia (${INTENDENCIAS_LIST.length})…`),
       ...INTENDENCIAS_LIST.map(it=>el("option",{value:it.id,selected:it.id===selInt},it.n+" — "+it.titular)));
+  } else if(capaFrancia==="poblaciones"){
+    const chars=typeof LIBRO!=="undefined"&&Array.isArray(LIBRO)?LIBRO:[];
+    legBox.append(
+      el("span",{},el("i",{class:"dot",style:"background:#254575"}),"Población en Francia (en el mapa)"),
+      el("span",{},el("i",{class:"dot",style:"background:#8b2020"}),"Seleccionada"),
+      el("span",{},"Fuera de Francia: listadas abajo sin marcador en el mapa")
+    );
+    const sortP=arr=>arr.slice().sort((a,b)=>personajesDePoblacion(b.id,chars).length-personajesDePoblacion(a.id,chars).length||a.nombre.localeCompare(b.nombre,"es"));
+    const enFr=sortP(POBLACIONES.filter(p=>p.en_francia)), fueraFr=sortP(POBLACIONES.filter(p=>!p.en_francia));
+    selDrop.append(el("option",{value:""},`Ir a una Población (${POBLACIONES.length})…`));
+    if(enFr.length)selDrop.append(el("optgroup",{label:"Reino de Francia (en el mapa)"},...enFr.map(p=>el("option",{value:p.id,selected:p.id===selPob},`${p.nombre} (${personajesDePoblacion(p.id,chars).length})`))));
+    if(fueraFr.length)selDrop.append(el("optgroup",{label:"Fuera de Francia (sin marcador en el mapa)"},...fueraFr.map(p=>el("option",{value:p.id,selected:p.id===selPob},`${p.nombre} (${personajesDePoblacion(p.id,chars).length})`))));
   }
 }
 
@@ -2263,6 +2405,7 @@ async function drawProvinces(box,isCurrent){
     else if(capaFrancia==="apanajes") selApanaje=val;
     else if(capaFrancia==="gobiernos") selGob=val;
     else if(capaFrancia==="intendencias") selInt=val;
+    else if(capaFrancia==="poblaciones") selPob=val;
     renderProvinces(canvas);
     showFranciaSelection();
   };
@@ -2277,7 +2420,8 @@ async function drawProvinces(box,isCurrent){
     diocesis:     {pts:()=>provState.diocPts,  ids:()=>provState.diocIds,  r:26, set:idx=>(selDioc=DIOCESIS_LIST[idx].id)},
     apanajes:     {pts:()=>provState.apanPts,  ids:()=>provState.apanIds,  r:32, set:idx=>(selApanaje=APANAJES_LIST[idx].id)},
     gobiernos:    {pts:()=>provState.gobPts,   ids:()=>provState.gobIds,   r:26, set:idx=>(selGob=GOBIERNOS_LIST[idx].id)},
-    intendencias: {pts:()=>provState.intPts,   ids:()=>provState.intIds,   r:26, set:idx=>(selInt=INTENDENCIAS_LIST[idx].id)}
+    intendencias: {pts:()=>provState.intPts,   ids:()=>provState.intIds,   r:26, set:idx=>(selInt=INTENDENCIAS_LIST[idx].id)},
+    poblaciones:  {pts:()=>franciaPobPts(),    ids:()=>[],                 r:24, set:(idx,pts)=>(selPob=pts[idx].pop.id)}
   };
 
   canvas.addEventListener("click",e=>{
@@ -2285,13 +2429,15 @@ async function drawProvinces(box,isCurrent){
     const rect=canvas.getBoundingClientRect();
     const x=Math.floor((e.clientX-rect.left)*w/rect.width), y=Math.floor((e.clientY-rect.top)*h/rect.height);
     const idx=y*w+x;
+    const pts=cfg.pts();
     let best=-1, bestD=(cfg.r*FR_K)*(cfg.r*FR_K);
-    cfg.pts().forEach((pt,k)=>{
+    pts.forEach((pt,k)=>{
       const dx=x-pt.fx, dy=y-pt.fy, d2=dx*dx+dy*dy;
       if(d2<bestD){bestD=d2;best=k}
     });
-    if(best<0&&cfg.ids()[idx]>=0) best=cfg.ids()[idx];
-    if(best>=0){selDrop.value=cfg.set(best); renderProvinces(canvas); showFranciaSelection();}
+    const idsArr=cfg.ids();
+    if(best<0&&idsArr[idx]>=0) best=idsArr[idx];
+    if(best>=0){selDrop.value=cfg.set(best,pts); renderProvinces(canvas); showFranciaSelection();}
   });
 
   renderProvinces(canvas);

@@ -41,6 +41,12 @@ function lugaresIndex(){
       out.push({tipo:"francia",subMapa:"intendencias",id:it.id,n:it.n,code:"",alias:it.corto,d:it.nota||"",pisos:[],sector:"Mapa 6 · Intendencias",oc:[it.titular,it.cargo].filter(Boolean)});
     });
   }
+  if(typeof POBLACIONES!=="undefined"){
+    POBLACIONES.forEach(p=>{
+      const nac=typeof getNacionalidad==="function"?getNacionalidad(p.estado_1722):null;
+      out.push({tipo:"francia",subMapa:"poblaciones",id:p.id,n:p.nombre,code:"",alias:p.en_francia?"En Francia":"Fuera de Francia",d:(p.nota||"")+" "+(nac?nac.nombre:""),pisos:[],sector:"Mapa 7 · Poblaciones",oc:[]});
+    });
+  }
   /* En Partida solo se busca lo descubierto; Francia queda para Mundo por ahora. */
   if(appMode==="partida")return out.filter(L=>L.tipo!=="francia"&&esLugarDescubierto(L.id));
   return out;
@@ -81,6 +87,7 @@ function irALugar(L){
       else if(L.subMapa==="apanajes") selApanaje=L.id;
       else if(L.subMapa==="gobiernos") selGob=L.id;
       else if(L.subMapa==="intendencias") selInt=L.id;
+      else if(L.subMapa==="poblaciones") selPob=L.id;
     }
   }
   go(L.tipo);
