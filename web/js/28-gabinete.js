@@ -9,7 +9,27 @@ function gabExpImg(item){return (item&&((item.id&&EXP_IMG[item.id])||item.imagen
 /* Segunda imagen, opcional, encima de la carta: web/datos/expedientes/<id>.carta.jpg (clave "<id>.carta") o campo "imagen_carta". */
 const EXP_IMG2_SUF=".carta";
 function gabExpImg2(item){return (item&&((item.id&&EXP_IMG[item.id+EXP_IMG2_SUF])||item.imagen_carta))||null;}
-function gabExpCartaImgEl(item,alt){const src=gabExpImg2(item);return src?el("div",{class:"gab-exp-carta-img"},el("img",{src,alt:alt||"",loading:"lazy"})):null;}
+function gabExpCartaImgEl(item,alt){const src=gabExpImg2(item);return src?el("div",{class:"gab-exp-carta-img"},gabImgAmpliable(src,alt||"")):null;}
+/* Imagen que se abre a tamaño completo en el centro de la pantalla. */
+function gabImgAmpliable(src,alt){
+  return el("button",{type:"button",class:"gab-ampliable",title:"Ampliar la imagen","aria-label":"Ampliar la imagen"+(alt?": "+alt:""),onclick:()=>gabAmpliar(el("img",{src,alt}),alt)},el("img",{src,alt,loading:"lazy"}));
+}
+/* Ventana central para imágenes y mapas. Se cierra con ×, con Escape o pulsando fuera; la ficha lateral sigue abierta. */
+function gabAmpliar(nodo,titulo){
+  document.querySelector(".gab-ampliado")?.remove();
+  const antes=document.activeElement;
+  const cerrar=()=>{capa.remove();document.removeEventListener("keydown",tecla,true);antes?.focus?.({preventScroll:true});};
+  const tecla=e=>{
+    if(e.key==="Escape"){e.preventDefault();e.stopPropagation();cerrar();}
+    else if(e.key==="Tab"){e.preventDefault();x.focus();}
+  };
+  const x=el("button",{type:"button",class:"x","aria-label":"Cerrar",onclick:cerrar},"×");
+  const capa=el("div",{class:"overlay gab-ampliado",onclick:e=>{if(e.target===capa)cerrar();}},
+    el("div",{class:"gab-ampliado-caja",role:"dialog","aria-modal":"true","aria-label":titulo||"Imagen ampliada"},
+      el("div",{class:"gab-ampliado-cab"},el("strong",{},titulo||""),x),nodo));
+  document.addEventListener("keydown",tecla,true);
+  document.body.append(capa); x.focus();
+}
 /* La imagen ocupa toda la carta del tapete: va como fondo del botón, con un velo para que se lea el texto. */
 /* URL absoluta: un url() relativo dentro de una variable CSS se resuelve contra la hoja que usa var() (css/), no contra la página. */
 function gabTabImgStyle(item){let src=gabExpImg(item);if(!src)return null;src=String(src);if(!/^data:/i.test(src)){try{src=new URL(src,document.baseURI).href}catch(e){}}return `--exp-img:url("${src.replace(/"/g,"%22")}")`;}
@@ -579,7 +599,7 @@ function gabTableroItemNodes(sec,tipo,item,opts={}){
     const exp=contemporaneo?[]:gabExpedienteNodes(item.expediente);
     const fu=futuro||!Array.isArray(item.expediente?.fuentes)?[]:item.expediente.fuentes.filter(f=>typeof f==="string"||!f.fecha_iso||f.fecha_iso<=H);
     return [
-      img?el("div",{class:"gab-exp-banner"},el("img",{src:img,alt:titulo,loading:"lazy"})):null,
+      img?el("div",{class:"gab-exp-banner"},gabImgAmpliable(img,titulo)):null,
       el("span",{class:"label"},tipoLbl),
       el("h2",{class:"gab-ficha-title"},el("span",{},gabAsuntoCodigoEl(item),titulo)),
       (tipo!=="vinculo"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
@@ -1164,7 +1184,7 @@ function gabCostas(){
   }
   return gabCostasProm;
 }
-function gabMapaLugaresEl(lugares,mapa){
+function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   const pts=(lugares||[]).filter(l=>Number.isFinite(l.lat)&&Number.isFinite(l.lon));
   const box=el("figure",{class:"gab-mapa"});
   if(!pts.length)return box;
@@ -1202,7 +1222,12 @@ function gabMapaLugaresEl(lugares,mapa){
     const tx=mk("text",{x:izq?x-9:x+9,y:y+4,"text-anchor":izq?"end":"start"});tx.textContent=p.nombre;g.append(tx);
     gPts.append(g);
   });
-  box.append(svg);
+  if(ampliado)box.append(svg);
+  else{
+    const abrir=()=>gabAmpliar(gabMapaLugaresEl(lugares,mapa,true),"Dónde ocurre");
+    svg.addEventListener("click",abrir);
+    box.append(el("div",{class:"gab-mapa-marco"},svg,el("button",{type:"button",class:"btn sm gab-mapa-amplia",onclick:abrir},"⤢ Ampliar")));
+  }
   const cap=pts.filter(p=>p.papel);
   if(cap.length)box.append(el("figcaption",mapa?.numeros?{class:"numeros"}:{},...cap.map(p=>el("span",{class:"gab-mapa-ley"},
     mapa?.numeros?el("b",{class:"gab-mapa-n"+(p.principal?" principal":"")},String(pts.indexOf(p)+1)):null,
