@@ -35,6 +35,8 @@ const GH=(()=>{
     escudos:"escudo de casa ",
     ducados:"escudo de ducado ",
     sedes:"escudo de diócesis ",
+    coronas:"escudo de corona ",
+    poblaciones:"escudo de población ",
     expedientes:"imagen de expediente "
   };
   function doc(path){const [col,id]=path.split("/");

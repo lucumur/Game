@@ -5,140 +5,300 @@
       "nombre": "Reino de Francia",
       "gentilicio": "Francés",
       "nota": "Súbditos de la Corona de Francia (Reino de Francia y Navarra, incluidas sus colonias) en 1722.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "lis",
+        "blason": "De azur con tres flores de lis de oro (armas reales de Francia).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "espana",
       "nombre": "Monarquía Hispánica",
       "gentilicio": "Español",
       "nota": "Súbditos de Felipe V en los Reinos de España y las Indias en 1722.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#f5f1e4",
+        "fg": "#b82d2d",
+        "acc": "#ddb650",
+        "pat": "aspa",
+        "blason": "De plata con cruz de Borgoña de gules (pabellón de la Monarquía Hispánica; sobre el todo escudete de Borbón-Anjou).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "palatinado",
       "nombre": "Electorado del Palatinado",
       "gentilicio": "Palatino",
       "nota": "Estado del Sacro Imperio Romano Germánico gobernado por los electores palatinos (Wittelsbach).",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1e222b",
+        "fg": "#e0ba54",
+        "acc": "#275996",
+        "pat": "cuartelado",
+        "blason": "Cuartelado de sable con león coronado de oro y fuselado en banda de plata y azur (Palatinado-Baviera).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "inglaterra",
       "nombre": "Reino de Inglaterra",
       "gentilicio": "Inglés",
       "nota": "Corona de Inglaterra (integrada en el Reino de Gran Bretaña desde el Acta de Unión de 1707; usada para linajes ingleses o jacobitas anteriores a 1707).",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#f4f1e8",
+        "fg": "#b82828",
+        "acc": "#e0ba54",
+        "pat": "cruz",
+        "blason": "De plata con cruz de San Jorge de gules (armas de Inglaterra).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "escocia",
       "nombre": "Reino de Escocia",
       "gentilicio": "Escocés",
       "nota": "Reino de Escocia (integrado en el Reino de Gran Bretaña desde 1707).",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1d4b8f",
+        "fg": "#f4f1e8",
+        "acc": "#e0ba54",
+        "pat": "aspa",
+        "blason": "De azur con sotuer de San Andrés de plata (Escocia).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "gran-bretana",
       "nombre": "Reino de Gran Bretaña",
       "gentilicio": "Británico",
       "nota": "Reino unido de Gran Bretaña (Inglaterra y Escocia) bajo Jorge I de Hannover en 1722.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1b3a73",
+        "fg": "#b82828",
+        "acc": "#f4f1e8",
+        "pat": "union",
+        "blason": "De azur con las cruces acoladas de San Jorge de gules y San Andrés de plata (Unión de 1707).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "irlanda",
       "nombre": "Reino de Irlanda",
       "gentilicio": "Irlandés",
       "nota": "Reino de Irlanda, de donde proceden numerosos exiliados jacobitas al servicio de Francia y España.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1c4b82",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "arpa",
+        "blason": "De azur con arpa gaélica de oro encordada de plata (Reino de Irlanda).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "confederacion-helvetica",
       "nombre": "Confederación Helvética",
       "gentilicio": "Suizo",
       "nota": "Cantones de la Antigua Confederación Suiza en 1722.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#b82828",
+        "fg": "#f5f2ea",
+        "acc": "#ddb650",
+        "pat": "cruz",
+        "blason": "De gules con cruz griega recortada de plata (Confederación Helvética).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "ginebra",
       "nombre": "República de Ginebra",
       "gentilicio": "Ginebrino",
       "nota": "Ciudad-república soberana aliada de la Confederación Helvética y foco de la banca protestante en París.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#b82828",
+        "acc": "#1e222b",
+        "pat": "partido",
+        "blason": "Partido: de oro con media águila bicéfala de sable y de gules con llave de oro en palo.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "neuchatel",
       "nombre": "Principado de Neuchâtel",
       "gentilicio": "Neuchatelés",
       "nota": "Principado soberano ligado a la Confederación Helvética y bajo soberanía del rey de Prusia desde 1707.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#b82828",
+        "acc": "#f4f1e8",
+        "pat": "palos",
+        "blason": "De oro con palo de gules cargado de tres cabrios de plata (Principado de Neuchâtel).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "provincias-unidas",
       "nombre": "Provincias Unidas",
       "gentilicio": "Neerlandés",
       "nota": "República de los Siete Países Bajos Unidos.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#b82828",
+        "fg": "#f4f1e8",
+        "acc": "#204a87",
+        "pat": "fajas",
+        "blason": "Terciado en faja de gules, plata y azur (pabellón de los Estados Generales de las Provincias Unidas).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "toscana",
       "nombre": "Gran Ducado de Toscana",
       "gentilicio": "Toscano",
       "nota": "Estado soberano gobernado por los Médici en la península itálica.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#b82828",
+        "acc": "#1e4480",
+        "pat": "bolas",
+        "blason": "De oro con cinco roeles de gules y uno en jefe de azur cargado de tres flores de lis de oro (Médici).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "venecia",
       "nombre": "República de Venecia",
       "gentilicio": "Veneciano",
       "nota": "Serenísima República de Venecia.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1e3f73",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "leon",
+        "blason": "De azur con león alado de San Marcos de oro sosteniendo el evangelio.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "saboya-cerdena",
       "nombre": "Reino de Cerdeña y Saboya",
       "gentilicio": "Saboyano / Piamontés",
       "nota": "Estados de la Casa de Saboya (Ducado de Saboya, Piamonte y Reino de Cerdeña desde 1720).",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#b82828",
+        "fg": "#f4f1e8",
+        "acc": "#ddb650",
+        "pat": "cruz",
+        "blason": "De gules con cruz plena de plata (Casa de Saboya / Reino de Cerdeña).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "modena",
       "nombre": "Ducado de Módena y Reggio",
       "gentilicio": "Modenés",
       "nota": "Ducado soberano de la Casa de Este en el norte de Italia.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1e3f73",
+        "fg": "#f4f1e8",
+        "acc": "#e0ba54",
+        "pat": "aguila",
+        "blason": "De azur con águila de plata coronada de oro (Casa de Este, Ducado de Módena).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "sacro-imperio",
       "nombre": "Sacro Imperio (Austria)",
       "gentilicio": "Imperial / Austríaco",
       "nota": "Tierras Hereditarias de la Casa de Austria y Sacro Imperio Romano Germánico bajo Carlos VI.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#1f2228",
+        "acc": "#b82828",
+        "pat": "aguila",
+        "blason": "De oro con águila bicéfala de sable nimbada y coronada (Sacro Imperio Romano Germánico).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "rusia",
       "nombre": "Imperio Ruso",
       "gentilicio": "Ruso",
       "nota": "Imperio Ruso proclamado por Pedro I en 1721.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#1f2228",
+        "acc": "#b82828",
+        "pat": "aguila",
+        "blason": "De oro con águila bicéfala de sable exployada y coronada (Imperio Ruso).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "suecia",
       "nombre": "Reino de Suecia",
       "gentilicio": "Sueco",
       "nota": "Reino de Suecia tras el Tratado de Nystad (1721).",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#1e4a87",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "cruz",
+        "blason": "De azur con cruz nórdica de oro (Reino de Suecia).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "portugal",
       "nombre": "Reino de Portugal",
       "gentilicio": "Portugués",
       "nota": "Reino de Portugal y los Algarves bajo Juan V.",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#f4f1e8",
+        "fg": "#1e4480",
+        "acc": "#b82828",
+        "pat": "quinas",
+        "blason": "De plata con cinco escudetes de azur en cruz cargados de bezantes; bordura de gules (Portugal).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "paises-bajos-austriacos",
       "nombre": "Países Bajos Austríacos",
       "gentilicio": "Flamenco / Valón",
       "nota": "Antiguos Países Bajos Españoles cedidos a la Casa de Austria por el Tratado de Utrecht (1713).",
-      "conf": "confirmado"
+      "conf": "confirmado",
+      "escudo": {
+        "bg": "#b82828",
+        "fg": "#f4f1e8",
+        "acc": "#e0ba54",
+        "pat": "fajas",
+        "blason": "De gules con faja de plata (Casa de Austria en los Países Bajos).",
+        "conf": "confirmado"
+      }
     }
   ],
   "poblaciones": [
@@ -152,7 +312,15 @@
       "lat": 48.86,
       "nota": "Capital del Reino de Francia, sede del Parlamento, del Louvre y del Palais-Royal.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#f2ede0",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De gules con nave equipada de plata sobre ondas; jefe de azur sembrado de flores de lis de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "versailles",
@@ -161,10 +329,18 @@
       "prov": "ile-de-france",
       "estado_1722": "francia",
       "lon": 2.12,
-      "lat": 48.80,
+      "lat": 48.8,
       "nota": "Villa y palacio real a cuatro leguas de París; sede permanente de la corte de junio de 1722 en adelante.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f2ede0",
+        "pat": "jefe_lis",
+        "blason": "De azur con flores de lis de oro y gallo/jefe real (armas de la villa de Versalles).",
+        "conf": "probable"
+      }
     },
     {
       "id": "saint-cloud",
@@ -176,7 +352,15 @@
       "lat": 48.84,
       "nota": "Residencia señorial de la Casa de Orleans sobre el Sena, entre París y Versalles.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "lis",
+        "blason": "Blasón municipal de 1722 por verificar (señorío ducal de los obispos de París / Orleans).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "saint-germain-en-laye",
@@ -185,10 +369,18 @@
       "prov": "ile-de-france",
       "estado_1722": "francia",
       "lon": 2.09,
-      "lat": 48.90,
+      "lat": 48.9,
       "nota": "Antiguo castillo real al oeste de París; residencia habitual de la corte antes de Versalles y luego de la corte jacobita.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "jefe_lis",
+        "blason": "De azur con cuna real de oro sembrada de lises (armas posteriores/tradicionales de Saint-Germain-en-Laye; variante 1722 por verificar).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "chantilly",
@@ -200,7 +392,15 @@
       "lat": 49.19,
       "nota": "Castillo y señorío de la Casa de Borbón-Condé al norte de París.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "banda",
+        "blason": "Blasón municipal de 1722 por verificar (señorío de los príncipes de Condé).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "vincennes",
@@ -212,7 +412,15 @@
       "lat": 48.85,
       "nota": "Castillo real al este de París, donde pasó parte de su infancia Luis XV antes de regresar a las Tullerías y Versalles.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "jefe_lis",
+        "blason": "Blasón municipal de 1722 por verificar (castillo y parque real).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "chilly-mazarin",
@@ -221,10 +429,18 @@
       "prov": "ile-de-france",
       "estado_1722": "francia",
       "lon": 2.31,
-      "lat": 48.70,
+      "lat": 48.7,
       "nota": "Señorío al sur de París ligado al cardenal Mazarino y la casa de Effiat.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1f3d70",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "fajas",
+        "blason": "Blasón municipal de 1722 por verificar (ducado-paría de Mazarino).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "flacourt",
@@ -236,7 +452,15 @@
       "lat": 48.93,
       "nota": "Señorío del Mantois (actuales Yvelines), solar de la rama Le Bret de Flacourt.",
       "conf": "confirmado",
-      "fuente": "Registros parroquiales de Flacourt (1675)"
+      "fuente": "Registros parroquiales de Flacourt (1675)",
+      "escudo": {
+        "bg": "#2b466b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar.",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "maintenon",
@@ -248,7 +472,15 @@
       "lat": 48.59,
       "nota": "Marquesado del País chartrain (gobierno del Orleanesado), adquirido por Françoise d'Aubigné en 1674 y heredado por los Noailles.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#e0ba54",
+        "acc": "#1f3a68",
+        "pat": "banda",
+        "blason": "Blasón municipal de 1722 por verificar (marquesado de Maintenon).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "damery",
@@ -260,7 +492,15 @@
       "lat": 49.07,
       "nota": "Burgo vinícola del valle del Marne en Champaña, cerca de Épernay.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#2f523a",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar.",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "calais",
@@ -268,11 +508,19 @@
       "en_francia": true,
       "prov": "picardie",
       "estado_1722": "francia",
-      "lon": 1.90,
-      "lat": 50.80,
+      "lon": 1.9,
+      "lat": 50.8,
       "nota": "Puerto fortificado sobre el paso de Calais, perteneciente al Gobierno de Picardía (Calaisis).",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f2ede0",
+        "pat": "lis",
+        "blason": "De azur con flor de lis de oro coronada acompañada de creciente de plata en punta y cruz de Lorena.",
+        "conf": "probable"
+      }
     },
     {
       "id": "ruan",
@@ -280,11 +528,19 @@
       "en_francia": true,
       "prov": "normandie",
       "estado_1722": "francia",
-      "lon": 1.10,
+      "lon": 1.1,
       "lat": 49.44,
       "nota": "Capital de Normandía, sede de su Parlamento y arzobispado.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#f2ede0",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De gules con cordero pascual de plata; jefe de azur cargado de tres flores de lis de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "coigny",
@@ -296,7 +552,15 @@
       "lat": 49.32,
       "nota": "Señorío del Cotentin (Baja Normandía), solar de la casa Franquetot de Coigny.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#24415a",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar (señorío de Franquetot de Coigny).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "tours",
@@ -308,7 +572,15 @@
       "lat": 47.39,
       "nota": "Capital de Turena sobre el Loira, sede arzobispal y de generalidad.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1f2228",
+        "fg": "#f2ede0",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De sable con tres torres de plata; jefe de azur cargado de tres flores de lis de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "chateau-du-rivau",
@@ -320,7 +592,15 @@
       "lat": 47.18,
       "nota": "Castillo del Rivau en Lémeré, cerca de Chinon (Turena), señorío de la casa de Beauvau.",
       "conf": "confirmado",
-      "fuente": "Biografía de René-François de Beauvau du Rivau"
+      "fuente": "Biografía de René-François de Beauvau du Rivau",
+      "escudo": {
+        "bg": "#4d3524",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar (señorío de Beauvau du Rivau).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "sancerre",
@@ -332,7 +612,15 @@
       "lat": 47.33,
       "nota": "Plaza alta sobre el Loira en el Berry, antiguo bastión hugonote.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "cuartelado",
+        "blason": "De azur con rastrillo de oro (armas del condado y villa de Sancerre).",
+        "conf": "probable"
+      }
     },
     {
       "id": "cognac",
@@ -344,7 +632,15 @@
       "lat": 45.69,
       "nota": "Villa y castillo del Angoumois sobre el Charente.",
       "conf": "confirmado",
-      "fuente": "Biografía de Françoise-Charlotte d'Aubigné"
+      "fuente": "Biografía de Françoise-Charlotte d'Aubigné",
+      "escudo": {
+        "bg": "#f2ede0",
+        "fg": "#1c386b",
+        "acc": "#e0ba54",
+        "pat": "jefe_lis",
+        "blason": "De gules con caballero armado de plata; jefe de azur sembrado de lises de oro.",
+        "conf": "probable"
+      }
     },
     {
       "id": "chalon-sur-saone",
@@ -356,7 +652,15 @@
       "lat": 46.78,
       "nota": "Ciudad mercantil y plaza del Saona en Borgoña.",
       "conf": "confirmado",
-      "fuente": "Biografía de Nicolas Chalon du Blé d'Huxelles"
+      "fuente": "Biografía de Nicolas Chalon du Blé d'Huxelles",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "bolas",
+        "blason": "De azur con tres círculos o anillos de oro (armas de Chalon-sur-Saône).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "pierre-de-bresse",
@@ -368,7 +672,15 @@
       "lat": 46.88,
       "nota": "Señorío de la Bresse borgoñona, solar de los Thiard de Bissy.",
       "conf": "confirmado",
-      "fuente": "Biografía de Henri-Pons de Thiard de Bissy"
+      "fuente": "Biografía de Henri-Pons de Thiard de Bissy",
+      "escudo": {
+        "bg": "#2a4566",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar (señorío de Thiard de Bissy).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "moulins",
@@ -380,7 +692,15 @@
       "lat": 46.57,
       "nota": "Capital del Borbonés sobre el río Allier.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#f2ede0",
+        "fg": "#1f2228",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De plata con tres cruces ancoradas de sable; jefe de azur cargado de tres flores de lis de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "limoges",
@@ -392,7 +712,15 @@
       "lat": 45.83,
       "nota": "Capital del Lemosín y sede de su generalidad e intendencia.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#e0ba54",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De gules con busto de San Marcial de oro; jefe de azur cargado de tres flores de lis de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "brive-la-gaillarde",
@@ -404,7 +732,15 @@
       "lat": 45.28,
       "nota": "Ciudad del Bajo Lemosín, patria del cardenal Dubois.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "palos",
+        "blason": "De azur con nueve espigas de trigo de oro dispuestas 3, 3 y 3.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "riom",
@@ -416,7 +752,15 @@
       "lat": 45.89,
       "nota": "Ciudad togada de la Baja Auvernia y sede de su generalidad.",
       "conf": "confirmado",
-      "fuente": "Biografía de Jean Soanen"
+      "fuente": "Biografía de Jean Soanen",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "lis",
+        "blason": "De azur con dos flores de lis de oro en jefe y una «R» coronada de oro en punta.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "cros-de-montvert",
@@ -428,7 +772,15 @@
       "lat": 45.05,
       "nota": "Parroquia de la Alta Auvernia (castillo de Teyssière / Pénières).",
       "conf": "confirmado",
-      "fuente": "Biografía de Louis-Antoine de Noailles"
+      "fuente": "Biografía de Louis-Antoine de Noailles",
+      "escudo": {
+        "bg": "#2b4639",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar.",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "lyon",
@@ -440,7 +792,15 @@
       "lat": 45.76,
       "nota": "Segunda ciudad del reino, capital de la seda, la banca y sede primada de las Galias.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#f2ede0",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De gules con león de plata; jefe de azur cargado de tres flores de lis de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "grenoble",
@@ -452,7 +812,15 @@
       "lat": 45.19,
       "nota": "Capital del Delfinado y sede de su Parlamento.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#b82828",
+        "acc": "#264639",
+        "pat": "bolas",
+        "blason": "De oro con tres rosas de gules botonadas de plata y hojadas de sinople.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "moirans",
@@ -464,7 +832,15 @@
       "lat": 45.33,
       "nota": "Villa del Delfinado al noroeste de Grenoble, cuna de los cuatro hermanos Pâris.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#b82828",
+        "acc": "#1c386b",
+        "pat": "fajas",
+        "blason": "Blasón municipal de 1722 por verificar.",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "saint-marcellin",
@@ -476,7 +852,15 @@
       "lat": 45.15,
       "nota": "Villa del Bajo Delfinado entre Grenoble y Valence.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#f2ede0",
+        "acc": "#e0ba54",
+        "pat": "fajas",
+        "blason": "Blasón municipal de 1722 por verificar.",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "chateau-la-force",
@@ -488,7 +872,15 @@
       "lat": 44.87,
       "nota": "Castillo y ducado de La Force en el Périgord (Guyena).",
       "conf": "confirmado",
-      "fuente": "Biografía de Henri-Xavier de Belsunce"
+      "fuente": "Biografía de Henri-Xavier de Belsunce",
+      "escudo": {
+        "bg": "#1f3a68",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar (ducado de La Force).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "la-brede",
@@ -500,7 +892,15 @@
       "lat": 44.68,
       "nota": "Castillo y baronía al sur de Burdeos (Guyena), cuna de Montesquieu.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#2b4639",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar (baronía de Secondat de Montesquieu).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "villefranche-de-rouergue",
@@ -512,7 +912,15 @@
       "lat": 44.35,
       "nota": "Bastida del Rouergue (gobierno de Guyena y Gascuña).",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#e0ba54",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De gules con puente de oro y cruz de Tolosa; jefe de azur con tres flores de lis de oro.",
+        "conf": "probable"
+      }
     },
     {
       "id": "toulouse",
@@ -521,10 +929,18 @@
       "prov": "languedoc",
       "estado_1722": "francia",
       "lon": 1.44,
-      "lat": 43.60,
+      "lat": 43.6,
       "nota": "Capital del Alto Languedoc y sede del segundo Parlamento del reino.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#e0ba54",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De gules con cruz de Tolosa y cordero pascual; jefe de azur sembrado de flores de lis de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "anduze",
@@ -536,7 +952,15 @@
       "lat": 44.05,
       "nota": "Villa de las Cevenas en el Languedoc.",
       "conf": "confirmado",
-      "fuente": "Biografía de Jacques de Campredon"
+      "fuente": "Biografía de Jacques de Campredon",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "bolas",
+        "blason": "De gules con tres estrellas de oro puestas 2 y 1 (armas de Anduze).",
+        "conf": "probable"
+      }
     },
     {
       "id": "lodeve",
@@ -548,7 +972,15 @@
       "lat": 43.73,
       "nota": "Sede episcopal del Languedoc al noroeste de Montpellier.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "cruz",
+        "blason": "De azur con cruz de oro acompañada de letras o bezantes (armas de Lodève).",
+        "conf": "probable"
+      }
     },
     {
       "id": "tressan",
@@ -560,7 +992,15 @@
       "lat": 43.57,
       "nota": "Aldea y señorío del Bajo Languedoc en el valle del Hérault.",
       "conf": "probable",
-      "fuente": "Biografía de Louis de La Vergne de Tressan"
+      "fuente": "Biografía de Louis de La Vergne de Tressan",
+      "escudo": {
+        "bg": "#5c2228",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "generico",
+        "blason": "Blasón municipal de 1722 por verificar.",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "carcassonne",
@@ -572,7 +1012,15 @@
       "lat": 43.21,
       "nota": "Plaza fortificada y centro pañero del Languedoc.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica del Reino de Francia (1722)"
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f2ede0",
+        "pat": "jefe_lis",
+        "blason": "De azur sembrado de lises de oro con puerta fortificada de plata.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "montreal",
@@ -584,7 +1032,15 @@
       "lat": null,
       "nota": "Asentamiento francés en la isla de Montreal (Canadá, Nueva Francia); posesión de la Corona francesa fuera de la Francia metropolitana.",
       "conf": "confirmado",
-      "fuente": "Geografía colonial de Nueva Francia (1722)"
+      "fuente": "Geografía colonial de Nueva Francia (1722)",
+      "escudo": {
+        "bg": "#1c386b",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "lis",
+        "blason": "Blasón propio de Ville-Marie en 1722 por verificar (bajo bandera real de Francia / Nueva Francia).",
+        "conf": "por_verificar"
+      }
     },
     {
       "id": "madrid",
@@ -596,7 +1052,15 @@
       "lat": null,
       "nota": "Villa y Corte de la Monarquía Hispánica; Real Alcázar de Madrid.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#f2ede0",
+        "fg": "#1f2228",
+        "acc": "#1c386b",
+        "pat": "leon",
+        "blason": "De plata con oso empinado a un madroño; bordura de azur con siete estrellas de plata (Villa de Madrid).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "heidelberg",
@@ -608,7 +1072,15 @@
       "lat": null,
       "nota": "Capital histórica del Electorado del Palatinado en el Sacro Imperio.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#1f2228",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "leon",
+        "blason": "De sable con león de oro coronado y armado de gules (Heidelberg / Palatinado).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "tournai",
@@ -620,7 +1092,15 @@
       "lat": null,
       "nota": "Plaza flamenca conquistada por Luis XIV en 1667 (bajo dominio francés en 1673) y cedida a los Países Bajos Austríacos en Utrecht (1713).",
       "conf": "confirmado",
-      "fuente": "Tratado de Utrecht (1713)"
+      "fuente": "Tratado de Utrecht (1713)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#f2ede0",
+        "acc": "#1c386b",
+        "pat": "jefe_lis",
+        "blason": "De gules con torre de plata; jefe de azur cargado de tres flores de lis de oro (Tournai).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "edimburgo",
@@ -632,7 +1112,15 @@
       "lat": null,
       "nota": "Capital histórica del Reino de Escocia, integrada en Gran Bretaña desde 1707.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#f2ede0",
+        "fg": "#1f2228",
+        "acc": "#b82828",
+        "pat": "generico",
+        "blason": "De plata con castillo de tres torres de sable sobre peña (Ciudad de Edimburgo).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "irlanda",
@@ -644,7 +1132,15 @@
       "lat": null,
       "nota": "Reino de Irlanda (localidad exacta de nacimiento por verificar en las fichas afectadas).",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#1c4b82",
+        "fg": "#e0ba54",
+        "acc": "#f0eee6",
+        "pat": "arpa",
+        "blason": "De azur con arpa gaélica de oro encordada de plata (Reino de Irlanda).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "basilea",
@@ -656,7 +1152,15 @@
       "lat": null,
       "nota": "Cantón de la Confederación Helvética sobre el Rin, junto a la frontera alsaciana.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#f2ede0",
+        "fg": "#1f2228",
+        "acc": "#b82828",
+        "pat": "palos",
+        "blason": "De plata con báculo episcopal de sable llamado Baslerstab (Cantón y ciudad de Basilea).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "ginebra",
@@ -668,7 +1172,15 @@
       "lat": null,
       "nota": "República soberana calvinista a orillas del lago Lemán.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#b82828",
+        "acc": "#1f2228",
+        "pat": "partido",
+        "blason": "Partido: de oro con media águila bicéfala de sable y de gules con llave de oro.",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "neuchatel",
@@ -680,7 +1192,15 @@
       "lat": null,
       "nota": "Capital del Principado de Neuchâtel, aliado suizo y principado del rey de Prusia desde 1707.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#b82828",
+        "acc": "#f4f1e8",
+        "pat": "palos",
+        "blason": "De oro con palo de gules cargado de tres cabrios de plata (Neuchâtel).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "amsterdam",
@@ -692,7 +1212,15 @@
       "lat": null,
       "nota": "Principal plaza comercial y financiera de las Provincias Unidas.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#b82828",
+        "fg": "#1f2228",
+        "acc": "#f2ede0",
+        "pat": "aspa",
+        "blason": "De gules con palo de sable cargado de tres sotueres de plata (Ámsterdam).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "chambery",
@@ -704,7 +1232,15 @@
       "lat": null,
       "nota": "Capital histórica del Ducado de Saboya (en 1722 bajo Víctor Amadeo II, rey de Cerdeña).",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#b82828",
+        "fg": "#f2ede0",
+        "acc": "#e0ba54",
+        "pat": "cruz",
+        "blason": "De gules con cruz de plata y estrella de oro en el primer cantón (Chambéry).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "montepulciano",
@@ -716,7 +1252,15 @@
       "lat": null,
       "nota": "Ciudad del Gran Ducado de Toscana.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#f2ede0",
+        "fg": "#b82828",
+        "acc": "#e0ba54",
+        "pat": "leon",
+        "blason": "De plata con grifo rampante de gules (Montepulciano).",
+        "conf": "probable"
+      }
     },
     {
       "id": "venecia",
@@ -728,7 +1272,15 @@
       "lat": null,
       "nota": "Capital de la Serenísima República de Venecia.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#1e3f73",
+        "fg": "#e0ba54",
+        "acc": "#b82828",
+        "pat": "leon",
+        "blason": "De azur con león alado de San Marcos de oro (Serenísima República de Venecia).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "lisboa",
@@ -740,7 +1292,15 @@
       "lat": null,
       "nota": "Capital del Reino de Portugal.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#e0ba54",
+        "fg": "#1f2228",
+        "acc": "#f2ede0",
+        "pat": "generico",
+        "blason": "De oro con nave de sable y plata acompañada de dos cuervos (Ciudad de Lisboa).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "moscu",
@@ -752,7 +1312,15 @@
       "lat": null,
       "nota": "Antigua capital zarista del Imperio Ruso.",
       "conf": "confirmado",
-      "fuente": "Geografía histórica de Europa (1722)"
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#f2ede0",
+        "acc": "#e0ba54",
+        "pat": "cabrio",
+        "blason": "De gules con San Jorge de plata montado alanceando al dragón (Principado y ciudad de Moscú).",
+        "conf": "confirmado"
+      }
     },
     {
       "id": "visby",
@@ -764,7 +1332,15 @@
       "lat": null,
       "nota": "Ciudad portuaria de la isla de Gotland en el Reino de Suecia.",
       "conf": "confirmado",
-      "fuente": "Svenskt biografiskt lexikon"
+      "fuente": "Svenskt biografiskt lexikon",
+      "escudo": {
+        "bg": "#a82828",
+        "fg": "#f2ede0",
+        "acc": "#e0ba54",
+        "pat": "cruz",
+        "blason": "De gules con cordero pascual de plata portando estandarte con cruz de oro (Visby / Gotland).",
+        "conf": "confirmado"
+      }
     }
   ]
 }

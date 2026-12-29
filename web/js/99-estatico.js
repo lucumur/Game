@@ -39,6 +39,10 @@ ready.then(async()=>{
     if(typeof setEscudosDucados==="function")setEscudosDucados(ducMap);
     const sedMap={};(idx.sedes||[]).forEach(f=>{sedMap[f.replace(/\.\w+$/,"")]="datos/sedes/"+f});
     if(typeof setEscudosSedesPropios==="function")setEscudosSedesPropios(sedMap);
+    const corMap={};(idx.coronas||[]).forEach(f=>{corMap[f.replace(/\.\w+$/,"")]="datos/coronas/"+f});
+    if(typeof setEscudosCoronasPropios==="function")setEscudosCoronasPropios(corMap);
+    const pobMap={};(idx.poblaciones||[]).forEach(f=>{pobMap[f.replace(/\.\w+$/,"")]="datos/poblaciones/"+f});
+    if(typeof setEscudosPoblacionesPropios==="function")setEscudosPoblacionesPropios(pobMap);
     try{drawFaces();if(!$("#game").hidden&&current==="gabinete"&&typeof drawGabinete==="function")drawGabinete();if(!$("#game").hidden&&current==="personajes"&&typeof perSubVista!=="undefined"){if(perSubVista==="cas")renderCasas();if(perSubVista==="sim")renderSimbolos();if(perSubVista==="ras")renderRasgos()}}catch(e){}
     fetchDato("datos/escudos.json").then(r=>r.ok?r.json():null).then(esc=>{
       if(esc&&esc.files&&typeof Heraldica!=="undefined"){
@@ -81,6 +85,8 @@ window.ghCambio=(col,id,d)=>{
   if(col==="escudos"){if(d)ESCUDOS_IMG[id]=d.img;else delete ESCUDOS_IMG[id];if(typeof Heraldica!=="undefined")Heraldica.setEscudoPropio(id,d?d.img:null);try{drawFaces();if(!$("#game").hidden&&current==="personajes"&&typeof perSubVista!=="undefined"&&perSubVista==="cas")renderCasas();if(typeof refrescarFichaCasa==="function")refrescarFichaCasa()}catch(e){}}
   if(col==="ducados"){if(typeof setEscudoDucadoPropio==="function")setEscudoDucadoPropio(id,d?d.img:null)}
   if(col==="sedes"){if(typeof setEscudoSedePropio==="function")setEscudoSedePropio(id,d?d.img:null)}
+  if(col==="coronas"){if(typeof setEscudoCoronaPropio==="function")setEscudoCoronaPropio(id,d?d.img:null)}
+  if(col==="poblaciones"){if(typeof setEscudoPoblacionPropio==="function")setEscudoPoblacionPropio(id,d?d.img:null)}
   if(col==="estancias"){if(d)ESTANCIAS[id]=d.img;else delete ESTANCIAS[id]}
   if(col==="expedientes"){if(d)EXP_IMG[id]=d.img;else delete EXP_IMG[id];try{if(!$("#game").hidden&&current==="gabinete"&&typeof drawGabinete==="function")drawGabinete()}catch(e){}}
   if(col==="ocupantes"){if(d)OCUP_DB[id]=d;else delete OCUP_DB[id]}

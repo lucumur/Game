@@ -769,7 +769,8 @@ function ciudadNacimientoEl(c){
   const conf=c.ciudad_nacimiento_conf;
   const wrap=el("div",{class:"jer-subs"});
   if(pop){
-    const btn=el("button",{type:"button",class:"btn sm",onclick:()=>openFichaPoblacion(pop.id)},pop.nombre);
+    const ico=typeof renderEscudoHeraldicoEl==="function"?renderEscudoHeraldicoEl("poblaciones",pop.id,18):null;
+    const btn=el("button",{type:"button",class:"btn sm btn-con-esc",onclick:()=>openFichaPoblacion(pop.id)},ico,el("span",{},pop.nombre));
     wrap.append(btn);
     if(c.ciudad_nacimiento_nota)wrap.append(el("span",{class:"note"},c.ciudad_nacimiento_nota));
     if(conf&&conf!=="confirmado")wrap.append(el("span",{class:"ap-tag conf",title:"Confianza histórica: "+conf},conf));
@@ -784,7 +785,8 @@ function nacionalidadesEl(c){
   ns.forEach(n=>{
     const info=typeof getNacionalidad==="function"?getNacionalidad(n.id):null;
     const label=(info?info.nombre:n.id)+(n.rol==="naturalizado"?" (naturalizado)":"");
-    const btn=el("button",{type:"button",class:"btn sm",title:n.nota||info?.nota||label,onclick:()=>openFichaNacionalidad(n.id)},label);
+    const ico=typeof renderEscudoHeraldicoEl==="function"?renderEscudoHeraldicoEl("coronas",n.id,18):null;
+    const btn=el("button",{type:"button",class:"btn sm btn-con-esc",title:n.nota||info?.nota||label,onclick:()=>openFichaNacionalidad(n.id)},ico,el("span",{},label));
     wrap.append(btn);
   });
   return wrap;
@@ -801,20 +803,25 @@ function openFichaPoblacion(popId,reset=false){
     const dl=el("dl",{});
     dlPair(dl,"Ámbito",pop.en_francia?"Reino de Francia (señalada en el mapa)":"Fuera de Francia (no señalada en el mapa)");
     if(provObj)dlPair(dl,"Provincia",provObj.nombre);
-    if(nac)dlPair(dl,"Corona / Estado (1722)",el("button",{type:"button",class:"btn sm",onclick:()=>openFichaNacionalidad(nac.id)},nac.nombre));
+    if(nac)dlPair(dl,"Corona / Estado (1722)",el("button",{type:"button",class:"btn sm btn-con-esc",onclick:()=>openFichaNacionalidad(nac.id)},
+      typeof renderEscudoHeraldicoEl==="function"?renderEscudoHeraldicoEl("coronas",nac.id,18):null,el("span",{},nac.nombre)));
+    if(pop.escudo?.blason)dlPair(dl,"Blasón",pop.escudo.blason);
     dlPair(dl,"Confianza histórica",pop.conf);
     dlPair(dl,"Fuente",pop.fuente);
+    const escBig=typeof renderEscudoHeraldicoEl==="function"?renderEscudoHeraldicoEl("poblaciones",pop.id,72):null;
     f.append(
       fichaNavBar(),
       el("span",{class:"label"},pop.en_francia?"Población de Francia":"Población fuera de Francia"),
-      el("h2",{},pop.nombre),
-      !par?el("div",{class:"row",style:"margin-bottom:8px"},
-        el("button",{type:"button",class:"btn sm",onclick:()=>{
-          fichaCerrar();
-          capaFrancia="poblaciones";
-          selPob=pop.id;
-          go("francia");
-        }},"Ver en Francia → Poblaciones")):null,
+      el("div",{class:"sim-ficha-cabecera"},escBig,
+        el("div",{},el("h2",{},pop.nombre),
+          !par?el("div",{class:"row"},
+            el("button",{type:"button",class:"btn sm",onclick:()=>{
+              fichaCerrar();
+              capaFrancia="poblaciones";
+              selPob=pop.id;
+              go("francia");
+            }},"Ver en Francia → Poblaciones")):null)),
+      !par&&typeof escudoPobCorActs==="function"?escudoPobCorActs("poblaciones",pop.id):null,
       el("div",{class:"rule"}),
       dl,
       pop.nota?el("p",{},pop.nota):null
@@ -843,19 +850,23 @@ function openFichaNacionalidad(nacId,reset=false){
     const grupos=typeof personajesDeNacionalidad==="function"?personajesDeNacionalidad(nac.id,chars):{origen:[],naturalizado:[],todos:[]};
     const dl=el("dl",{});
     if(nac.gentilicio)dlPair(dl,"Gentilicio",nac.gentilicio);
+    if(nac.escudo?.blason)dlPair(dl,"Armas / Blasón",nac.escudo.blason);
     dlPair(dl,"Confianza histórica",nac.conf);
+    const escBig=typeof renderEscudoHeraldicoEl==="function"?renderEscudoHeraldicoEl("coronas",nac.id,72):null;
     f.append(
       fichaNavBar(),
       el("span",{class:"label"},"Corona / Estado en 1722"),
-      el("h2",{},nac.nombre),
-      !par?el("div",{class:"row",style:"margin-bottom:8px"},
-        el("button",{type:"button",class:"btn sm",onclick:()=>{
-          fichaCerrar();
-          if($("#f-nac"))$("#f-nac").value=nac.id;
-          if(current!=="personajes")go("personajes");
-          if(typeof setPerSubVista==="function")setPerSubVista("per");
-          else drawFaces();
-        }},"Filtrar en Personajes →")):null,
+      el("div",{class:"sim-ficha-cabecera"},escBig,
+        el("div",{},el("h2",{},nac.nombre),
+          !par?el("div",{class:"row"},
+            el("button",{type:"button",class:"btn sm",onclick:()=>{
+              fichaCerrar();
+              if($("#f-nac"))$("#f-nac").value=nac.id;
+              if(current!=="personajes")go("personajes");
+              if(typeof setPerSubVista==="function")setPerSubVista("per");
+              else drawFaces();
+            }},"Filtrar en Personajes →")):null)),
+      !par&&typeof escudoPobCorActs==="function"?escudoPobCorActs("coronas",nac.id):null,
       el("div",{class:"rule"}),
       dl,
       nac.nota?el("p",{},nac.nota):null
@@ -878,7 +889,8 @@ function openFichaNacionalidad(nacId,reset=false){
     const pops=(typeof POBLACIONES!=="undefined"?POBLACIONES:[]).filter(p=>p.estado_1722===nac.id);
     if(pops.length){
       f.append(el("span",{class:"label"},`Poblaciones registradas (${pops.length})`),
-        el("div",{class:"jer-subs"},...pops.map(p=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaPoblacion(p.id)},p.nombre))));
+        el("div",{class:"jer-subs"},...pops.map(p=>el("button",{type:"button",class:"btn sm btn-con-esc",onclick:()=>openFichaPoblacion(p.id)},
+          typeof renderEscudoHeraldicoEl==="function"?renderEscudoHeraldicoEl("poblaciones",p.id,18):null,el("span",{},p.nombre)))));
     }
     f.hidden=false; f.querySelector(".x")?.focus();
   },reset);

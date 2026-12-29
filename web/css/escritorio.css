@@ -1831,6 +1831,10 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .pob-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .pob-chip[aria-pressed="true"]{background:var(--gilt);color:#141b2d;border-color:var(--gilt);font-weight:600}
 .nac-tag{display:inline-block;padding:1px 6px;border-radius:10px;font-size:.75rem;border:1px solid var(--line);color:var(--muted)}
+.emblema-propio{display:inline-grid;place-items:center;flex:none}
+.emblema-propio img{width:100%;height:100%;object-fit:contain;display:block}
+.btn-con-esc{display:inline-flex;align-items:center;gap:6px}
+.esc-mini{vertical-align:middle}
 /* La barra lateral es una rejilla: sin esto, la imagen de la carta (overflow oculto) se aplasta hasta desaparecer */
 #ficha>.gab-exp-carta-img,#ficha>.gab-exp-banner{overflow:visible}
 .gab-ampliable img{border-radius:inherit}
