@@ -1816,6 +1816,11 @@
             "expediente": {
               "fecha_iso": "1722-01-02",
               "membrete": "París, Palais-Royal, 2 de enero de 1722",
+              "antecedentes": [
+                "En 1700 murió sin hijos el último rey español de la casa de Austria y dejó la corona a un nieto de Luis XIV, Felipe V. Media Europa luchó doce años para que Francia y España no acabaran en las mismas manos. La paz de Utrecht, en 1713, dejó a Felipe en Madrid a cambio de renunciar al trono de Francia.",
+                "Dos años después murió Luis XIV. Su heredero, Luis XV, tenía cinco años, y gobernó en su nombre el duque de Orleans, como Regente. Si el Rey niño muere, la corona pasa al Regente. En Madrid nunca dieron esa renuncia por buena. De ahí salieron la conspiración de Cellamare, que en 1718 quiso quitarle la Regencia, y la guerra de 1719 entre las dos ramas de la familia.",
+                "España perdió. En marzo de 1721 firmó en Madrid la paz y una alianza con Francia, y para sellarla se pactó un trueque: la hija de Felipe V, de tres años, para Luis XV; una hija del Regente, de once, para el príncipe de Asturias. El Rey lo supo en septiembre y lloró antes de decir que sí. Mademoiselle de Montpensier salió de París el 18 de noviembre. Las dos comitivas se acercan ahora al río que separa los reinos."
+              ],
               "carta": {
                 "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                 "parrafos": [
@@ -2151,7 +2156,7 @@
                   },
                   "desean": "Que la niña no cruce los Pirineos en pleno invierno y ganar unos meses para preparar su casa.",
                   "carta": {
-                    "membrete": "París, Tullerías, enero de 1722",
+                    "membrete": "Bayona, enero de 1722",
                     "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                     "parrafos": [
                       "Monseñor: no entiendo de tratados, pero entiendo de niños. La Infanta no ha cumplido cuatro años y la hacen viajar por la montaña en el peor mes del año.",
@@ -2566,7 +2571,8 @@
                 "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
                 "Alfred Baudrillart, Philippe V et la cour de France, t. II–III (1890)",
                 "Jean-Christian Petitfils, Le Régent (1986)",
-                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)"
+                "Jean Buvat, Journal de la Régence (ed. Campardon, 1865)",
+                "Dom H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LIII: viajes, casa de la isla y ceremonia del 9 de enero"
               ],
               "nota_puntajes": "Puntajes arbitrarios de juego (acordados con el usuario, 2026-12-14). Inmediatos: 2 meses; prolongados: 2 años. Contadores de coronas, cuerpos y Estado, de −10 a +10. Requisitos del agente: solo internos, no se muestran sus números (REGLAS §0).",
               "codigo": "E1",
@@ -2632,7 +2638,453 @@
                 ],
                 "conf": "licencia"
               },
-              "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
+              "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas.",
+              "mapa": {
+                "vistas": [
+                  {
+                    "t": "La frontera",
+                    "titulo": "La frontera de 1722 y los dos viajes",
+                    "nota": "La raya es la del tratado de los Pirineos, de 1659. En azul, el camino de Mademoiselle de Montpensier; en ocre, el de la Infanta.",
+                    "mapa": {
+                      "base": "frontera-pirineos-1722",
+                      "marco": [
+                        -5.0,
+                        41.75,
+                        1.1,
+                        45.15
+                      ],
+                      "numeros": true,
+                      "resalta": [
+                        "francia",
+                        "espana"
+                      ],
+                      "rutas": [
+                        {
+                          "clase": "francia",
+                          "pts": [
+                            [
+                              0.55,
+                              45.3
+                            ],
+                            [
+                              -0.1,
+                              45.05
+                            ],
+                            [
+                              -0.579,
+                              44.838
+                            ],
+                            [
+                              -1.0,
+                              44.2
+                            ],
+                            [
+                              -1.05,
+                              43.71
+                            ],
+                            [
+                              -1.475,
+                              43.493
+                            ],
+                            [
+                              -1.663,
+                              43.388
+                            ],
+                            [
+                              -1.766,
+                              43.343
+                            ]
+                          ]
+                        },
+                        {
+                          "clase": "espana",
+                          "pts": [
+                            [
+                              -3.68,
+                              41.5
+                            ],
+                            [
+                              -3.758,
+                              42.026
+                            ],
+                            [
+                              -3.697,
+                              42.341
+                            ],
+                            [
+                              -3.0,
+                              42.68
+                            ],
+                            [
+                              -2.673,
+                              42.847
+                            ],
+                            [
+                              -2.1,
+                              43.1
+                            ],
+                            [
+                              -1.86,
+                              43.3
+                            ],
+                            [
+                              -1.766,
+                              43.343
+                            ]
+                          ]
+                        }
+                      ]
+                    },
+                    "lugares": [
+                      {
+                        "nombre": "Isla de los Faisanes",
+                        "lat": 43.343,
+                        "lon": -1.766,
+                        "marca": [
+                          -2.35,
+                          43.72
+                        ],
+                        "papel": "el trueque, en medio del río",
+                        "principal": true,
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "San Juan de Luz",
+                        "lat": 43.388,
+                        "lon": -1.663,
+                        "marca": [
+                          -1.75,
+                          43.95
+                        ],
+                        "papel": "Mademoiselle de Montpensier llega el 6 de enero",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Bayona",
+                        "lat": 43.493,
+                        "lon": -1.475,
+                        "marca": [
+                          -0.95,
+                          43.5
+                        ],
+                        "papel": "el príncipe de Rohan sale a recibirla; cerca vive la reina viuda de España, que le hace regalos",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Burdeos",
+                        "lat": 44.838,
+                        "lon": -0.579,
+                        "papel": "última gran ciudad en el camino de París"
+                      },
+                      {
+                        "nombre": "Oyarzun",
+                        "lat": 43.3,
+                        "lon": -1.86,
+                        "marca": [
+                          -2.35,
+                          42.98
+                        ],
+                        "papel": "la Infanta llega el 6 de enero",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Vitoria",
+                        "lat": 42.847,
+                        "lon": -2.673,
+                        "papel": "en el camino real de Castilla a Francia"
+                      },
+                      {
+                        "nombre": "Lerma",
+                        "lat": 42.026,
+                        "lon": -3.758,
+                        "papel": "los Reyes se despiden de su hija y esperan a la francesa",
+                        "conf": "confirmado"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "El río",
+                    "titulo": "El Bidasoa, entre los dos reinos",
+                    "nota": "Desde aquí hasta el mar, la frontera es el agua. Ninguna de las dos orillas puede recibir a la otra sin que una corte vaya a casa ajena.",
+                    "mapa": {
+                      "base": "bidasoa-1722",
+                      "marco": [
+                        -1.831,
+                        43.3335,
+                        -1.7415,
+                        43.385
+                      ],
+                      "numeros": true,
+                      "resalta": [
+                        "francia",
+                        "espana"
+                      ]
+                    },
+                    "lugares": [
+                      {
+                        "nombre": "Isla de los Faisanes",
+                        "lat": 43.34285,
+                        "lon": -1.7655,
+                        "marca": [
+                          -1.7655,
+                          43.35
+                        ],
+                        "papel": "poco más de doscientos metros de largo, a medio cauce; aquí se firmó la paz de 1659",
+                        "principal": true,
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Paso de Behobia",
+                        "lat": 43.3437,
+                        "lon": -1.76,
+                        "marca": [
+                          -1.7535,
+                          43.348
+                        ],
+                        "papel": "el camino de París a Madrid cruza el río en barca"
+                      },
+                      {
+                        "nombre": "Irún",
+                        "lat": 43.3385,
+                        "lon": -1.789,
+                        "papel": "último pueblo de España en el camino real"
+                      },
+                      {
+                        "nombre": "Fuenterrabía",
+                        "lat": 43.363,
+                        "lon": -1.795,
+                        "papel": "plaza fuerte española; vigila la boca del río"
+                      },
+                      {
+                        "nombre": "Hendaya",
+                        "lat": 43.359,
+                        "lon": -1.7735,
+                        "papel": "pueblo francés, frente a sus cañones"
+                      }
+                    ]
+                  },
+                  {
+                    "t": "La isla",
+                    "titulo": "La casa del trueque",
+                    "nota": "Una casa de madera pagada por el Rey de Francia, con dos mitades iguales. Cada princesa entra por su reino y sale por el otro.",
+                    "mapa": {
+                      "base": "faisanes-1722",
+                      "marco": [
+                        -1.768,
+                        43.34165,
+                        -1.763,
+                        43.3441
+                      ],
+                      "numeros": true,
+                      "resalta": [
+                        "francia",
+                        "espana"
+                      ]
+                    },
+                    "lugares": [
+                      {
+                        "nombre": "El salón",
+                        "lat": 43.34285,
+                        "lon": -1.7655,
+                        "marca": [
+                          -1.76495,
+                          43.34285
+                        ],
+                        "papel": "9 de enero a mediodía: se firman las actas, las dos niñas se abrazan y cada una cambia de séquito",
+                        "principal": true,
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Aposento francés",
+                        "lat": 43.342971,
+                        "lon": -1.765551,
+                        "marca": [
+                          -1.76605,
+                          43.34312
+                        ],
+                        "papel": "Mademoiselle de Montpensier, con el príncipe de Rohan, Madame de Ventadour y el príncipe de Soubise",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Aposento español",
+                        "lat": 43.342729,
+                        "lon": -1.765449,
+                        "marca": [
+                          -1.76605,
+                          43.34263
+                        ],
+                        "papel": "la Infanta, con el marqués de Santa Cruz y la duquesa de Montellano",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Puente de barcas francés",
+                        "lat": 43.343369,
+                        "lon": -1.765717,
+                        "marca": [
+                          -1.7652,
+                          43.3435
+                        ],
+                        "papel": "lo guardan los granaderos de Touraine y de Richelieu",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "nombre": "Puente de barcas español",
+                        "lat": 43.342331,
+                        "lon": -1.765283,
+                        "marca": [
+                          -1.7647,
+                          43.34225
+                        ],
+                        "papel": "tropas de España, en igual número",
+                        "conf": "confirmado"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trueques": {
+                "titulo": "Otros trueques posibles",
+                "intro": "Seis cortes con las que Francia podría cambiar princesas, y desde cuándo cabría esperar un hijo del Rey: cuando los dos novios tengan quince años.",
+                "rey": {
+                  "nombre": "Luis XV",
+                  "nace": 1710,
+                  "edad": 11,
+                  "id": "p01"
+                },
+                "cortes": [
+                  {
+                    "corte": "España",
+                    "pactado": true,
+                    "estado": "si",
+                    "veredicto": "Pactado",
+                    "novia": {
+                      "nombre": "Mariana Victoria",
+                      "nace": 1718,
+                      "edad": 3,
+                      "id": "p02"
+                    },
+                    "francesa": {
+                      "nombre": "Luisa Isabel de Orleans",
+                      "nace": 1709,
+                      "edad": 12,
+                      "id": "p84"
+                    },
+                    "principe": {
+                      "nombre": "Luis, príncipe de Asturias",
+                      "nace": 1707,
+                      "edad": 14
+                    },
+                    "favor": "Cierra la guerra de 1719 y une a las dos ramas de la casa. Las comitivas ya están en camino.",
+                    "contra": "Es la novia más joven de todas. Once años sin heredero, y Londres desconfía."
+                  },
+                  {
+                    "corte": "Portugal",
+                    "estado": "si",
+                    "veredicto": "Trueque completo",
+                    "novia": {
+                      "nombre": "Bárbara de Braganza",
+                      "nace": 1711,
+                      "edad": 10
+                    },
+                    "francesa": {
+                      "nombre": "Felipa Isabel de Orleans",
+                      "nace": 1714,
+                      "edad": 7,
+                      "id": "p85"
+                    },
+                    "principe": {
+                      "nombre": "José, príncipe del Brasil",
+                      "nace": 1714,
+                      "edad": 7
+                    },
+                    "favor": "Católica, con el oro del Brasil para la dote, y siete años menos de espera que con la Infanta.",
+                    "contra": "Lisboa vive de la alianza inglesa y no traería ejército. Madrid lo tomaría como un insulto en su propia frontera."
+                  },
+                  {
+                    "corte": "Lorena",
+                    "estado": "si",
+                    "veredicto": "Trueque completo",
+                    "novia": {
+                      "nombre": "Isabel Teresa de Lorena",
+                      "nace": 1711,
+                      "edad": 10
+                    },
+                    "francesa": {
+                      "nombre": "Luisa Isabel de Orleans",
+                      "nace": 1709,
+                      "edad": 12,
+                      "id": "p84"
+                    },
+                    "principe": {
+                      "nombre": "Leopoldo Clemente de Lorena",
+                      "nace": 1707,
+                      "edad": 14
+                    },
+                    "favor": "Católicos, vecinos y de la familia: la duquesa de Lorena es hermana del Regente. Acercaría a Francia un ducado que rodea por todas partes.",
+                    "contra": "Los novios de la segunda boda son primos hermanos y necesitan dispensa de Roma. Es un ducado sin ejército, y su duque mira a Viena."
+                  },
+                  {
+                    "corte": "Rusia",
+                    "estado": "medio",
+                    "veredicto": "Con obstáculos",
+                    "novia": {
+                      "nombre": "Isabel Petrovna",
+                      "nace": 1709,
+                      "edad": 12
+                    },
+                    "francesa": {
+                      "nombre": "Felipa Isabel de Orleans",
+                      "nace": 1714,
+                      "edad": 7,
+                      "id": "p85"
+                    },
+                    "principe": {
+                      "nombre": "Pedro Alekséyevich, nieto del zar",
+                      "nace": 1715,
+                      "edad": 6
+                    },
+                    "favor": "El zar ya la ofreció en 1717. Es de la edad del Rey y su padre manda en el Báltico.",
+                    "contra": "Es ortodoxa y nació antes de la boda pública de sus padres. Al nieto nadie le asegura el trono desde que su padre murió preso en 1718. El rey Jorge rompería con París."
+                  },
+                  {
+                    "corte": "Gran Bretaña",
+                    "estado": "no",
+                    "veredicto": "Casi imposible",
+                    "novia": {
+                      "nombre": "Ana de Hannover",
+                      "nace": 1709,
+                      "edad": 12
+                    },
+                    "francesa": {
+                      "nombre": "Luisa Isabel de Orleans",
+                      "nace": 1709,
+                      "edad": 12,
+                      "id": "p84"
+                    },
+                    "principe": {
+                      "nombre": "Federico de Hannover",
+                      "nace": 1707,
+                      "edad": 14
+                    },
+                    "favor": "Haría de la alianza de 1717 un lazo de familia y dejaría sin apoyo a los Estuardo.",
+                    "contra": "Ana es protestante y tendría que convertirse. Y la ley inglesa de 1701 quita la corona a quien se case con una católica: Federico perdería el trono."
+                  },
+                  {
+                    "corte": "El Emperador",
+                    "estado": "no",
+                    "veredicto": "Media boda",
+                    "novia": {
+                      "nombre": "María Teresa de Austria",
+                      "nace": 1717,
+                      "edad": 4
+                    },
+                    "sin_principe": "El Emperador no tiene hijos varones: su único hijo murió en 1716. Ninguna francesa sería emperatriz.",
+                    "favor": "Acabaría con dos siglos de guerra entre las dos casas, y ella puede heredar todos los dominios de Austria.",
+                    "contra": "Es casi tan niña como la Infanta. Su padre aún se titula rey de España: Felipe V lo tendría por una traición."
+                  }
+                ]
+              },
+              "nota_trueques": "Candidaturas de Rusia (1717), Portugal, Lorena e Inglaterra documentadas (las tres últimas, en la lista de 1725); las parejas de vuelta y los veredictos son juego. Itinerario: Burdeos y Vitoria, por el camino real, sin cotejar para la ida de Montpensier."
             },
             "frase": "La hija del Regente va a España; la Infanta viene a Francia."
           },
@@ -12604,6 +13056,11 @@
                 "expediente": {
                   "fecha_iso": "1722-01-05",
                   "membrete": "París, Palais-Royal, enero de 1722",
+                  "antecedentes": [
+                    "La Infanta Mariana Victoria tiene tres años y viene a criarse en Francia hasta que pueda casarse con Luis XV, que tiene once. Es la prenda de la paz firmada con España en 1721, y durante años será una reina sin corona ni edad para serlo.",
+                    "En estas bodas siempre se discute lo mismo: a quién se deja entrar con la novia. Quien viste, alimenta y confiesa a una reina extranjera sabe lo que pasa en palacio, y puede escribirlo a su país.",
+                    "Madame de Ventadour tiene un crédito que nadie le disputa. En 1712 el sarampión mató en pocas semanas a los padres y al hermano del Rey; ella lo encerró en su cuarto, lo apartó de los médicos y lo salvó. Dejó de ser su aya en 1717, cuando el Rey pasó a manos de hombres. Ahora la envían a la frontera a recoger a otra criatura."
+                  ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -13066,6 +13523,11 @@
                 "expediente": {
                   "fecha_iso": "1722-01-10",
                   "membrete": "París, Palais-Royal, enero de 1722",
+                  "antecedentes": [
+                    "El 25 de mayo de 1720 llegó a Marsella el Grand-Saint-Antoine, cargado de telas de Levante y con muertos a bordo. Parte de la carga era de notables de la ciudad, y se desembarcó sin guardar la cuarentena debida. En julio la peste estaba en las calles.",
+                    "En pocos meses murió cerca de la mitad de Marsella. El Parlamento de Aix prohibió salir de la ciudad y el Regente mandó tropas a cerrar los caminos, pero el mal ya había pasado a Aix, a Arlés y a Toulon, y después tierra adentro, hasta el Gévaudan.",
+                    "El golpe llegó a la vez que la ruina del Sistema de Law. El Tesoro no tenía dinero para pagar el pan de las ciudades cerradas, y los puertos extranjeros rechazaban los barcos franceses. Desde entonces cada mes se discute lo mismo: cuánto comercio se sacrifica para que la peste no llegue a Lyon y a París."
+                  ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -13495,6 +13957,11 @@
                 "expediente": {
                   "fecha_iso": "1722-01-08",
                   "membrete": "París, Control General, enero de 1722",
+                  "antecedentes": [
+                    "Luis XIV dejó al morir, en 1715, una deuda de más de dos mil millones de libras. Los ingresos no alcanzaban ni para los intereses. Se rebajaron las rentas y se persiguió a los financieros, y no bastó.",
+                    "El escocés John Law ofreció otra salida: un banco que emitiera billetes y una compañía que se quedara con el comercio de ultramar y con la deuda del Rey. En 1719 todo París compraba acciones. En 1720 todos quisieron venderlas a la vez. Un decreto de mayo anunció que el papel valdría la mitad, en julio hubo muertos por aplastamiento a las puertas del banco, y en diciembre Law huyó del reino.",
+                    "Quedó un país lleno de papel que nadie aceptaba. En enero de 1721 el Consejo ordenó el visa: cada tenedor debía declarar lo que tenía y cómo lo ganó. Los hermanos Pâris, viejos enemigos de Law, dirigen esa cuenta desde hace un año."
+                  ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -14022,6 +14489,11 @@
                 "expediente": {
                   "fecha_iso": "1722-01-12",
                   "membrete": "París, Compañía de las Indias, enero de 1722",
+                  "antecedentes": [
+                    "La Salle bajó el Misisipi en 1682 y dio el valle entero a Luis XIV, con su nombre. La colonia no empezó hasta 1699, en las playas de Biloxi, y durante veinte años tuvo más proyectos que habitantes. El financiero Crozat la recibió en 1712 y la devolvió en 1717, harto de perder dinero.",
+                    "Ese verano la tomó John Law. Su Compañía de Occidente la vendió en París como un país de minas y seda, y las acciones subieron sobre esa promesa. Para poblarla se mandaron colonos alemanes, presos, vagabundos cazados en las calles y, desde 1719, esclavos de África. Muchos murieron en la arena, esperando barcas y víveres.",
+                    "Bienville, que gobierna la colonia, eligió en 1718 un recodo del río y lo llamó Nueva Orleans, por el Regente. Luego cayó el Sistema. La Compañía sigue viva, en manos de comisarios del Rey, y tiene que decidir qué hace con lo que Law prometió."
+                  ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -14377,6 +14849,11 @@
                 "expediente": {
                   "fecha_iso": "1722-01-14",
                   "membrete": "París, Palais-Royal, enero de 1722",
+                  "antecedentes": [
+                    "Los católicos franceses llevan ochenta años divididos por una pregunta: cuánto puede el hombre y cuánto hace solo la gracia de Dios. Los jansenistas, severos y muy leídos, desconfían de los jesuitas y de Roma. Luis XIV los tuvo por un partido y mandó derribar Port-Royal, su monasterio.",
+                    "Al final de su vida pidió al Papa que condenara un libro muy popular del padre Quesnel. Clemente XI lo hizo en 1713 con la bula Unigenitus, que censura ciento una frases. El arzobispo de París, el cardenal de Noailles, había aprobado ese libro, y se negó a aceptarla sin explicaciones.",
+                    "Desde entonces la bula es un pleito de Estado. Cuatro obispos apelaron a un concilio en 1717, y Noailles los siguió. En 1720 Dubois consiguió un acomodo y el Regente impuso silencio. Clemente XI ha muerto, su sucesor ha hecho cardenal a Dubois, y Roma espera que ese favor se pague."
+                  ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -14859,6 +15336,11 @@
                 "expediente": {
                   "fecha_iso": "1722-01-15",
                   "membrete": "París, Palais-Royal, enero de 1722",
+                  "antecedentes": [
+                    "Guillermo Dubois nació en Brive, hijo de un boticario, y entró en palacio como preceptor del duque de Orleans. Cuando su discípulo llegó a Regente, le dio la política exterior. Dubois hizo la alianza con Inglaterra en 1717, dirigió la paz con España, fue arzobispo de Cambrai en 1720 y cardenal en julio de 1721.",
+                    "El Consejo de Regencia es otra cosa. Nació en 1715 para que los grandes señores volvieran a gobernar después de Luis XIV. Los demás consejos de nobles se suprimieron en 1718, y este quedó. Decide ya muy poco, pero quien se sienta en él, y en qué silla, enseña a todo París lo que vale.",
+                    "Los duques lo saben mejor que nadie, porque llevan años perdiendo pleitos de rango. Dubois gobierna desde su despacho y no tiene silla. Un cardenal puede reclamar una, y de las primeras."
+                  ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -15339,6 +15821,11 @@
                 "expediente": {
                   "fecha_iso": "1722-01-16",
                   "membrete": "París, Palais-Royal, enero de 1722",
+                  "antecedentes": [
+                    "La paz de Utrecht, en 1713, quitó a Felipe V las tierras españolas de Italia y Flandes, que pasaron casi todas al Emperador, y dejó Gibraltar en manos inglesas. El Emperador, por su parte, siguió llamándose rey de España.",
+                    "La reina Isabel de Farnesio quiere tronos en Italia para sus hijos, porque el de Madrid será para los del primer matrimonio del Rey. España tomó Cerdeña en 1717 y Sicilia en 1718. Francia, Inglaterra, Holanda y el Emperador se unieron contra ella; los ingleses hundieron su flota y los franceses cruzaron los Pirineos.",
+                    "Felipe V cedió en febrero de 1720. Le prometieron que su hijo Don Carlos heredaría Parma y Toscana, y que lo demás se trataría en un congreso en Cambrai. Han pasado dos años y el congreso sigue sin abrirse."
+                  ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -15935,9 +16422,14 @@
                 "decision_fecha_iso": "1722-02-08",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F1",
                   "fecha_iso": "1722-02-05",
                   "membrete": "París, Palais-Royal, febrero de 1722",
+                  "antecedentes": [
+                    "Dubois dirige la política exterior y es cardenal desde julio, pero no tenía asiento en el Consejo de Regencia. En enero lo pidió, y los duques contestaron que no se sentarían detrás de él.",
+                    "Detrás hay una historia larga. Con Richelieu y Mazarino, los cardenales pasaron delante de todos salvo los príncipes. Luis XIV no volvió a llamar a ninguno a su consejo, y en sesenta años la costumbre se perdió. Los duques creían ganado ese terreno.",
+                    "El Regente ha dado la razón a Dubois en lo principal: los cardenales entrarán. Lo que ha dejado abierto es la manera, y la próxima sesión es el domingo."
+                  ],
+                  "codigo": "F1",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -17023,9 +17515,14 @@
                 "decision_fecha_iso": "1722-03-02",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F2",
                   "fecha_iso": "1722-02-24",
                   "membrete": "París, Palais-Royal, febrero de 1722",
+                  "antecedentes": [
+                    "El domingo 8 de febrero el cardenal de Rohan se sentó en el Consejo de Regencia por delante de los duques, de los mariscales y del canciller. Todos sabían que no venía solo: abría la puerta a Dubois, que manda en los negocios del reino y es hijo de un boticario.",
+                    "Los duques buscaron una salida durante dos semanas. Se reunieron en casa del canciller, hablaron con el Regente y no consiguieron nada. No discuten que Dubois gobierne. Discuten que se siente delante de ellos.",
+                    "El Regente necesita a Dubois y no quiere enemistarse con media corte a un año de la mayoría del Rey. Dejó pasar los días, esperando que los ofendidos se cansaran. El domingo 22 Dubois tomó asiento, y las sillas de los demás quedaron vacías."
+                  ],
+                  "codigo": "F2",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -17679,9 +18176,14 @@
                 "decision_fecha_iso": "1722-02-28",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F3",
                   "fecha_iso": "1722-02-25",
                   "membrete": "París, Palais-Royal, febrero de 1722",
+                  "antecedentes": [
+                    "Enrique Francisco d'Aguesseau es canciller, jefe de la justicia del reino, desde febrero de 1717. Viene del Parlamento de París, donde su saber y su honradez no se discuten. En enero de 1718 se opuso a los planes de Law, y el Regente le quitó los sellos y lo mandó a su casa de Fresnes.",
+                    "Volvió en junio de 1720, cuando el Sistema se hundía y hacía falta un hombre respetado para calmar a la gente. Ese mismo año ayudó a que el Parlamento, desterrado en Pontoise, regresara a París. A sus amigos les pareció que había cedido demasiado; al gobierno, que había cedido poco.",
+                    "La entrada de los cardenales en el Consejo ha roto ese equilibrio. El canciller, que debía ser el primero después de los príncipes, se encontró detrás de Rohan y pronto detrás de Dubois."
+                  ],
+                  "codigo": "F3",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -18346,9 +18848,14 @@
                 "decision_fecha_iso": "1722-03-02",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F4",
                   "fecha_iso": "1722-02-20",
                   "membrete": "París, Palais-Royal, febrero de 1722",
+                  "antecedentes": [
+                    "Durante más de un siglo los reyes de Francia tuvieron confesor jesuita. El último, el padre Le Tellier, empujó a Luis XIV contra los jansenistas y a pedir la bula Unigenitus. Muerto el Rey, el Regente lo alejó de la corte.",
+                    "Al niño Luis XV se le dio en 1716 un confesor sin partido: el abate Claude Fleury, historiador de la Iglesia. No hay que confundirlo con el obispo Fleury, preceptor del Rey y el hombre en quien el Rey más confía.",
+                    "La querella de la bula sigue viva, el Rey acaba de cumplir doce años y será mayor dentro de uno. El abate está agotado. Quien ocupe su sitio oirá al Rey cuando ya mande."
+                  ],
+                  "codigo": "F4",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -18903,9 +19410,14 @@
                 "decision_fecha_iso": "1722-02-28",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F5",
                   "fecha_iso": "1722-02-10",
                   "membrete": "París, Asuntos Exteriores, febrero de 1722",
+                  "antecedentes": [
+                    "En 1700 Rusia, Dinamarca y el rey Augusto de Polonia atacaron a Suecia, que dominaba el Báltico y era vieja amiga de Francia. Carlos XII los venció a casi todos, hasta que Pedro I lo deshizo en Poltava, en 1709. La guerra duró doce años más.",
+                    "El zar vino a París en 1717, levantó en brazos al Rey de siete años y propuso un trato: que Rusia ocupara el lugar de Suecia junto a Francia. Habló también de casar a su hija Isabel con el Rey. El Regente contestó con cortesías. Acababa de aliarse con Inglaterra, y al rey Jorge, que es también elector de Hannover, no le gustaban los soldados rusos en Alemania.",
+                    "Ahora Suecia ha firmado la paz de Nystad y ha perdido el Báltico. El Rey está prometido a la Infanta, así que el zar pregunta por otro príncipe."
+                  ],
+                  "codigo": "F5",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -20028,9 +20540,14 @@
                 "decision_fecha_iso": "1722-02-28",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F6",
                   "fecha_iso": "1722-02-12",
                   "membrete": "París, Palais-Royal, febrero de 1722",
+                  "antecedentes": [
+                    "Los Condé y los Conti son dos ramas de la misma casa y llevan una generación entre pleitos y bodas. En julio de 1713 Luis XIV quiso cerrar una disputa de herencia casando a los primos de dos en dos, el mismo día: el príncipe de Conti con una Condé, y Monsieur le Duc con la hermana de Conti.",
+                    "Conti tenía diecisiete años y su novia diecinueve. Él es brusco, desconfiado y contrahecho; ella, alegre y muy admirada. Con el Sistema de Law él ganó una fortuna, y en 1720 mandó carros al banco para cambiar sus billetes por plata, lo que ayudó a hundirlo.",
+                    "Los celos vienen de lejos. Hasta ahora la familia los había tapado. Esta vez ella se ha ido de casa, París lo sabe y los abogados ya preguntan."
+                  ],
+                  "codigo": "F6",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -20492,9 +21009,14 @@
                 "decision_fecha_iso": "1722-02-07",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F7",
                   "fecha_iso": "1722-02-06",
                   "membrete": "París, Châtelet, 6 de febrero de 1722",
+                  "antecedentes": [
+                    "La feria de Saint-Germain se abre cada 3 de febrero junto a la abadía, desde hace más de dos siglos. Allí se venden telas, porcelana y cuadros, y se ven títeres y saltimbanquis. Los grandes señores van de noche, después de los mercaderes, y siempre se ha jugado.",
+                    "El juego está prohibido una y otra vez, y nunca del todo. Con el Sistema de Law la ciudad entera aprendió a apostar: se hicieron fortunas en una tarde en la calle Quincampoix, y se perdieron en otra. La última ordenanza contra los juegos de azar es de 1717.",
+                    "París viene de un otoño de miedo. En noviembre fue ejecutado Cartouche, jefe de una banda de ladrones con cómplices en todas partes, y la policía no quiere mesas donde se junten fulleros y dinero. Este año la feria abrió sin permiso de juego."
+                  ],
+                  "codigo": "F7",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -21094,9 +21616,14 @@
                 "decision_fecha_iso": "1722-02-03",
                 "mesa_facciones": true,
                 "expediente": {
-                  "codigo": "F8",
                   "fecha_iso": "1722-02-01",
                   "membrete": "París, 1 de febrero de 1722",
+                  "antecedentes": [
+                    "Colbert creó en 1664 una Compañía de las Indias con el privilegio de comerciar más allá del cabo de Buena Esperanza. Las guerras de Luis XIV la dejaron sin barcos y llena de deudas. Para vivir, vendió permisos a quien sí tenía barcos: los armadores de Saint-Malo, ricos por el corso y por la plata del Perú.",
+                    "Durante diez años los malouinos hicieron ese comercio. En mayo de 1719 John Law fundió todas las compañías en una y se quedó con el privilegio entero. Los barcos que ya estaban en el mar se encontraron, a la vuelta del mundo, con una ley nueva.",
+                    "Law cayó en 1720, pero su Compañía siguió. Desde abril de 1721 la administran comisarios del Rey, de modo que el Consejo juzga ahora un pleito en el que el Rey es casi parte."
+                  ],
+                  "codigo": "F8",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
@@ -21851,6 +22378,11 @@
                 "expediente": {
                   "fecha_iso": "1722-02-25",
                   "membrete": "París, Dirección de los Edificios del Rey, 25 de febrero de 1722",
+                  "antecedentes": [
+                    "Francia y España, enemigas en 1719, sellaron su paz con un trueque de princesas. El 9 de enero, en una isla del Bidasoa, la hija del Regente pasó a España y la Infanta pasó a Francia. La francesa se casó en Lerma el día 20 con el príncipe de Asturias.",
+                    "La Infanta no puede casarse todavía. Cumplirá cuatro años en marzo. Viaja desde entonces con Madame de Ventadour, y en cada ciudad la reciben con arcos, discursos y cañonazos, como a una reina.",
+                    "En París no hay casa de reina desde hace mucho. Luis XIV se llevó la corte a Versalles en 1682, y allí murió María Teresa un año después. El Regente devolvió al Rey a la capital en 1715 y lo instaló en las Tullerías; en Versalles quedaron las llaves y los guardas."
+                  ],
                   "carta": {
                     "membrete": "París, Dirección de los Edificios del Rey, 25 de febrero de 1722",
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
