@@ -2257,6 +2257,7 @@ function gabFacCuerpo(x,p,item,enConsejo,opts={}){
   return [
     p.origen?fila("Cómo y por qué surgió",txt(p.origen)):null,
     c1?el("div",{class:"gab-fac-cartas"},cartaEl(c1),...mas.map(c=>cartaEl(c,true))):null,
+    p.valedor?gabFacPersonaEl(x,p.valedor,enConsejo,true):null,
     p.grupos.length?fila("Partidarios",...p.grupos.map(g=>el("div",{class:"gab-fac-grupo"},
       p.o?el("div",{class:"gab-fac-grupo-cab"},el("strong",{},g.b.nombre," ",gabConfEtq(g.b.conf)),g.b.fuerza!=null?el("span",{class:"gab-fac-pts",title:"Fuerza del partido"},String(g.b.fuerza)):null):null,
       p.o&&g.b.razon?el("p",{class:"gab-fac-q note"},g.b.razon):null,
@@ -2282,7 +2283,6 @@ function gabFacColumnaEl(x,p,item,enConsejo){
     el("header",{class:"gab-fac-col-cab"},
       el("div",{class:"gab-fac-col-top"},p.cod?el("span",{class:"gab-exp-op-cod"},p.cod):null,gabFacMarcasEl(p,item)),
       el("strong",{class:"gab-fac-col-tit"},p.titulo," ",gabConfEtq(p.conf))),
-    p.valedor?gabFacPersonaEl(x,p.valedor,enConsejo,true):null,
     el("div",{class:"gab-fac-col-cuerpo"},...gabFacCuerpo(x,p,item,enConsejo)));
 }
 /* La misma información dentro de la tarjeta completa: una propuesta por pliegue. */
@@ -2290,7 +2290,6 @@ function gabFacPlieguesEl(x,item,sec){
   const enConsejo=gabFacEnConsejo(sec,x.fecha_iso||gabHoyIso());
   return el("div",{class:"gab-fac-pliegues"},...gabFacFichas(x).map(p=>el("details",{class:"gab-fac-pliegue",style:`--fac:${GAB_FAC_TONOS[p.i%GAB_FAC_TONOS.length]}`},
     el("summary",{},p.cod?el("span",{class:"gab-exp-op-cod"},p.cod):null,el("strong",{class:"gab-fac-col-tit"},p.titulo," ",gabConfEtq(p.conf)),gabFacMarcasEl(p,item)),
-    p.valedor?gabFacPersonaEl(x,p.valedor,enConsejo,true):null,
     ...gabFacCuerpo(x,p,item,enConsejo,{lateral:true}))));
 }
 /* Columnas en fila: cuatro a la vista como mucho; con más, barra deslizable arriba y abajo. */
