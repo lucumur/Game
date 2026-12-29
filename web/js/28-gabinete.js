@@ -510,6 +510,9 @@ function gabExpContemporaneoNodes(item,opts={}){
   };
   const out=[];
   const c=x.carta;
+  /* Prólogo: cómo se llegó hasta aquí, antes de que hable la carta. */
+  if(Array.isArray(x.antecedentes)&&x.antecedentes.length)
+    out.push(blk("Cómo se llegó hasta aquí",el("div",{class:"gab-exp-prologo"},...x.antecedentes.map(t=>el("p",{},t)))));
   if(c){
     const im2=gabExpCartaImgEl(item,c.destinatario||"");
     if(im2)out.push(im2);
@@ -520,13 +523,20 @@ function gabExpContemporaneoNodes(item,opts={}){
       c.firma?el("p",{class:"gab-exp-firma"},c.firma):null
     ));
   }
-  if(!opts.compacto){const mir=gabMiradasEl(x);if(mir)out.push(blk(mir.tit,mir.el));}
-  if(Array.isArray(x.lugares)&&x.lugares.length)out.push(blk("Dónde ocurre",gabMapaLugaresEl(x.lugares,x.mapa)));
-  if(x.informe){const inf=gabInformeEl(x.informe);if(inf)out.push(blk("El consejero que más sabe",inf));}
-  if(!opts.compacto&&Array.isArray(x.bandos)&&x.bandos.length){
-    out.push(blk("Los partidos",gabFacPlieguesEl(x,item,opts.sec)));
+  /* Bajo la carta principal, plegados: el parecer del consejero que más sabe y las cartas de los partidos. */
+  const inf=gabInformePliegueEl(x.informe);
+  if(opts.compacto){
+    const ex=gabFacExplicacionesEl(x,item);
+    if(inf||ex)out.push(blk("Cartas y pareceres",el("div",{class:"gab-fac-pliegues"},inf,...(ex?[...ex.children]:[]))));
+  }else{
+    if(inf)out.push(blk("El consejero que más sabe",el("div",{class:"gab-fac-pliegues"},inf)));
+    if(Array.isArray(x.bandos)&&x.bandos.length)out.push(blk("Los partidos",gabFacPlieguesEl(x,item,opts.sec)));
   }
-  if(opts.compacto){const ex=gabFacExplicacionesEl(x,item);if(ex)out.push(blk("Los partidos explican su posición",ex));}
+  const mapa=gabMapaVistasEl(x);
+  if(mapa)out.push(blk("Dónde ocurre",mapa));
+  /* Bajo el mapa, el instrumento propio del asunto. */
+  const mir=gabMiradasEl(x);
+  if(mir)out.push(blk(mir.tit,mir.el));
   if(Array.isArray(x.opciones)&&x.opciones.length){
     /* Las columnas de la mesa (o los pliegues de la tarjeta completa) ya traen origen, apoyos y requisitos de cada opción. */
     const plegado=(x.bandos||[]).some(b=>b.apoya);
@@ -934,6 +944,15 @@ function gabInformeEl(inf){
     ...inf.cifras.flatMap(c=>[el("dt",{},c.t),el("dd",{},c.v," ",gabConfEtq(c.conf))])):null;
   return el("div",{class:"gab-informe"},cab,...inf.parrafos.map(t=>el("p",{},t)),cifras);
 }
+/* El informe, plegado como una carta más. */
+function gabInformePliegueEl(inf){
+  const cuerpo=gabInformeEl(inf);
+  if(!cuerpo)return null;
+  return el("details",{class:"gab-fac-pliegue gab-fac-explicacion gab-informe-pliegue",style:"--fac:var(--gilt)"},
+    el("summary",{},el("span",{class:"gab-fac-explicacion-tit"},el("strong",{class:"gab-fac-col-tit"},inf.titulo||"Informe"),
+      el("span",{class:"gab-fac-sub"},"El consejero que más sabe"+(inf.autor?.nombre?": "+inf.autor.nombre:"")))),
+    cuerpo);
+}
 /* Estima entre personajes en un asunto (expediente.estimas): el personaje central frente a cada uno,
    en los dos sentidos; al pasar el ratón, la hoja con las partidas que suman la cifra. */
 function gabEstimaFmt(v){const r=Math.round(v*100)/100;return (r>0?"+":r<0?"−":"±")+Math.abs(r).toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2});}
@@ -1150,7 +1169,34 @@ function gabEsperaEl(x){
   pinta();
   return el("div",{class:"gab-ali gab-jue gab-esp"},el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
+/* Trueques de princesas (expediente.trueques): qué corte puede dar una reina y recibir a una francesa,
+   y en qué año cabría esperar un heredero (los dos novios con 15 años cumplidos). */
+function gabTruequesEl(x){
+  const j=x&&x.trueques;
+  if(!j||!Array.isArray(j.cortes))return null;
+  const anio=+(x.fecha_iso||"1722").slice(0,4);
+  const hijo=c=>c.novia?Math.max(j.rey.nace,c.novia.nace)+15:null;
+  const fin=Math.max(...j.cortes.map(hijo).filter(Boolean));
+  const novio=p=>el("div",{class:"gab-tru-novio"},gabRetratoEl(p.id,p.nombre),el("span",{},el("strong",{},p.nombre),el("small",{},p.edad+(p.edad===1?" año":" años"))));
+  const pareja=(tit,a,b,falta)=>el("div",{class:"gab-tru-pareja"},el("span",{class:"gab-tru-k"},tit),
+    a&&b?el("div",{class:"gab-tru-dos"},novio(a),el("span",{class:"gab-tru-y","aria-hidden":"true"},"⚭"),novio(b)):el("p",{class:"gab-jue-nota"},falta));
+  const filas=j.cortes.map(c=>{
+    const h=hijo(c), esp=h-anio;
+    return el("li",{},el("details",{name:"gab-trueque",...(c.pactado?{open:""}:{})},
+      el("summary",{},
+        el("span",{class:"gab-tru-cab"},el("strong",{},c.corte),el("span",{class:"gab-tru-est","data-est":c.estado},c.veredicto)),
+        el("span",{class:"gab-tru-linea"},el("span",{class:"gab-jue-barra","aria-hidden":"true"},el("i",{class:"pob",style:"width:"+(esp/(fin-anio)*100)+"%"})),
+          el("span",{},"Heredero desde "+h))),
+      pareja("Viene a Francia",c.novia,j.rey,c.sin_novia),
+      pareja("Va de Francia",c.francesa,c.principe,c.sin_principe),
+      el("p",{},el("b",{class:"gab-tru-mas"},"A favor: "),c.favor),
+      el("p",{},el("b",{class:"gab-tru-menos"},"En contra: "),c.contra)));
+  });
+  return el("div",{class:"gab-ali gab-jue gab-tru"},j.intro?el("p",{class:"gab-jue-nota"},j.intro):null,el("ul",{class:"gab-jue-lista"},...filas));
+}
 function gabMiradasEl(x){
+  const tru=gabTruequesEl(x);
+  if(tru)return {tit:x.trueques.titulo||"Otros trueques posibles",el:tru};
   const esp=gabEsperaEl(x);
   if(esp)return {tit:x.espera.titulo||"La espera",el:esp};
   const ali=gabAlianzasEl(x);
@@ -1183,6 +1229,19 @@ function gabCostas(){
     gabCostasProm=fetch("datos/mapas/costas-atlantico.json"+v).then(r=>r.ok?r.json():null).catch(()=>null);
   }
   return gabCostasProm;
+}
+/* Mapa del asunto: uno solo (expediente.lugares y mapa) o varias escalas del mismo sitio (mapa.vistas). */
+function gabMapaVistasEl(x){
+  const vs=x.mapa?.vistas;
+  if(!Array.isArray(vs)||!vs.length)return Array.isArray(x.lugares)&&x.lugares.length?gabMapaLugaresEl(x.lugares,x.mapa):null;
+  const panel=el("div",{class:"gab-mapa-vista"});
+  const bs=vs.map((v,i)=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>pinta(i)},v.t));
+  const pinta=i=>{
+    bs.forEach((b,k)=>b.setAttribute("aria-pressed",String(k===i)));
+    panel.replaceChildren(vs[i].nota?el("p",{class:"note"},vs[i].nota):"",gabMapaLugaresEl(vs[i].lugares,{...vs[i].mapa,titulo:vs[i].titulo||vs[i].t}));
+  };
+  pinta(0);
+  return el("div",{class:"gab-mapa-vistas"},el("div",{class:"gab-ali-tabs",role:"group","aria-label":"Escala del mapa"},...bs),panel);
 }
 function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   const pts=(lugares||[]).filter(l=>Number.isFinite(l.lat)&&Number.isFinite(l.lon));
@@ -1224,7 +1283,7 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   });
   if(ampliado)box.append(svg);
   else{
-    const abrir=()=>gabAmpliar(gabMapaLugaresEl(lugares,mapa,true),"Dónde ocurre");
+    const abrir=()=>gabAmpliar(gabMapaLugaresEl(lugares,mapa,true),mapa?.titulo||"Dónde ocurre");
     svg.addEventListener("click",abrir);
     box.append(el("div",{class:"gab-mapa-marco"},svg,el("button",{type:"button",class:"btn sm gab-mapa-amplia",onclick:abrir},"⤢ Ampliar")));
   }
@@ -1254,6 +1313,8 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
     }
     /* mapa.ruta: el camino de un cortejo o un viaje, sobre cualquier base. */
     if(Array.isArray(mapa?.ruta))gTierra.append(mk("path",{d:linea(mapa.ruta),class:"gab-plano-ruta gab-mapa-ruta"}));
+    /* mapa.rutas: varios caminos con su color ({clase,pts}). */
+    for(const q of mapa?.rutas||[])gTierra.append(mk("path",{d:linea(q.pts),class:"gab-plano-ruta gab-mapa-ruta r-"+q.clase}));
     if((d.lagos||[]).length)gTierra.append(mk("path",{d:d.lagos.map(path).join(""),class:"gab-mapa-lago"}));
   });
   return box;
@@ -2057,10 +2118,7 @@ function gabMesaRegenciaEl(sec){
       /* Al mismo nivel: a la izquierda los asuntos del periodo; a la derecha, quién se sienta. El asunto elegido se lee en la barra lateral. */
       el("div",{class:"gab-reg-trabajo"},
         el("div",{class:"gab-reg-trab-izq"},
-          gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",sinAgentes:true,cartaAparte:true,alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null}),
-          /* Bajo el tapete, los tratados entre cortes (expediente.alianzas) o cómo se miran los protagonistas (expediente.estimas). */
-          (()=>{const mir=facActivo&&!gabConflictoFuturo(facActivo.item)?gabMiradasEl(facActivo.item.expediente):null;
-            return mir?el("div",{class:"gab-tapis-sec gab-tapis-estimas"},el("span",{class:"gab-tapis-imp-lbl"},mir.tit),mir.el):null;})()),
+          gabMesaConsejoTapisEl(sec,sel,mes,{titulo:"Conseil de Régence",sub:"Consejo de Regencia · 1715–1723",cls:"gab-mesa-tapis-reg",anioLbl:"1722",sinAgentes:true,cartaAparte:true,alElegirTema:elegirTema,temaActivo:facActivo?(facActivo.item.id||facActivo.item.tema):null})),
         el("div",{class:"gab-reg-trab-der"},
         el("div",{class:"gab-rel gab-comp gab-prec"},
           el("div",{class:"gab-hub-head"},
