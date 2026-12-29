@@ -669,7 +669,8 @@ function simColumnaFichaEl(c){
     });
   }
   if(!orig.length&&!ids.length)return null;
-  const w=el("div",{class:"ficha-sims-col","aria-label":"Origen y símbolos"});
+  const total=orig.length+ids.length;
+  const w=el("div",{class:"ficha-sims-col","data-n":String(Math.min(total,10)),"aria-label":"Origen y símbolos"});
   orig.forEach(x=>w.append(x));
   if(orig.length&&ids.length)w.append(el("span",{class:"ficha-sims-sep","aria-hidden":"true"}));
   ids.forEach(id=>{
