@@ -137,11 +137,51 @@ function fichaEscudoFotoEl(c,rol,campo,cls){
     cas?Heraldica.escudoEl(cid,{size:42,rol}):el("span",{class:"ficha-esc-hueco"}),
     el("span",{class:"ficha-esc-nom"},cas?cas.nombre:""));
 }
+function fichaPobFotoEl(c){
+  const pop=c.ciudad_nacimiento_id&&typeof getPoblacion==="function"?getPoblacion(c.ciudad_nacimiento_id):null;
+  const tit="Ciudad de nacimiento: "+(pop?pop.nombre:"por verificar");
+  const ico=pop&&typeof tieneEscudoHeraldico==="function"&&tieneEscudoHeraldico("poblaciones",pop.id)
+    ?renderEscudoHeraldicoEl("poblaciones",pop.id,42)
+    :el("span",{class:"ficha-esc-hueco"});
+  const attrs={class:"ficha-esc esc-arriba esc-der"+(pop?"":" vacio"),title:tit,"aria-label":tit};
+  if(pop&&typeof openFichaPoblacion==="function")Object.assign(attrs,{type:"button",onclick:()=>openFichaPoblacion(pop.id)});
+  return el(pop?"button":"div",attrs,ico,el("span",{class:"ficha-esc-nom"},pop?pop.nombre:""));
+}
+function fichaNacFotoEl(c){
+  const ns=Array.isArray(c.nacionalidades)?c.nacionalidades:[];
+  const nacs=ns.map(n=>({n,info:typeof getNacionalidad==="function"?getNacionalidad(n.id):null})).filter(x=>x.info||x.n?.id);
+  if(!nacs.length){
+    return el("div",{class:"ficha-esc esc-abajo esc-der vacio",title:"Nacionalidad: por verificar"},
+      el("span",{class:"ficha-esc-hueco"}),el("span",{class:"ficha-esc-nom"},""));
+  }
+  if(nacs.length===1){
+    const {n,info}=nacs[0], nom=info?info.nombre:n.id;
+    const ico=typeof tieneEscudoHeraldico==="function"&&tieneEscudoHeraldico("coronas",n.id)
+      ?renderEscudoHeraldicoEl("coronas",n.id,42)
+      :el("span",{class:"ficha-esc-hueco"});
+    const attrs={class:"ficha-esc esc-abajo esc-der",title:"Nacionalidad: "+nom,"aria-label":"Nacionalidad: "+nom};
+    if(typeof openFichaNacionalidad==="function")Object.assign(attrs,{type:"button",onclick:()=>openFichaNacionalidad(n.id)});
+    return el("button",attrs,ico,el("span",{class:"ficha-esc-nom"},nom));
+  }
+  const nombres=nacs.map(x=>x.info?x.info.nombre:x.n.id).join(" / ");
+  const doble=el("div",{class:"ficha-esc-doble"});
+  nacs.forEach(({n,info})=>{
+    const nom=(info?info.nombre:n.id)+(n.rol==="naturalizado"?" (naturalizado)":"");
+    const ico=typeof tieneEscudoHeraldico==="function"&&tieneEscudoHeraldico("coronas",n.id)
+      ?renderEscudoHeraldicoEl("coronas",n.id,34)
+      :el("span",{class:"ficha-esc-hueco"});
+    doble.append(el("button",{type:"button",class:"ficha-esc-sub",title:nom,"aria-label":nom,onclick:()=>{if(typeof openFichaNacionalidad==="function")openFichaNacionalidad(n.id)}},ico));
+  });
+  return el("div",{class:"ficha-esc esc-abajo esc-der",title:"Nacionalidad: "+nombres},doble,el("span",{class:"ficha-esc-nom"},nombres));
+}
 function fichaFotoEl(c){
   const face=el("div",{class:"plate-face ficha-foto"},retratoEl(c));
   if(typeof Heraldica!=="undefined"&&Heraldica.all().length)face.append(
     fichaEscudoFotoEl(c,"Casa paterna","casa_id","esc-arriba"),
     fichaEscudoFotoEl(c,"Casa materna","casa_materna_id","esc-abajo"));
+  if(typeof getPoblacion==="function"&&typeof getNacionalidad==="function")face.append(
+    fichaPobFotoEl(c),
+    fichaNacFotoEl(c));
   return face;
 }
 /* Asignar la casa que falta: se elige del catálogo y se guarda en datos/personajes.json con la llave de GitHub. */

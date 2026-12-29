@@ -518,8 +518,12 @@ button.kin:hover{border-color:var(--gilt)}
 .ficha-esc{all:unset;box-sizing:border-box;position:absolute;left:6px;z-index:1;display:grid;justify-items:center;gap:3px;width:84px}
 .ficha-esc.esc-arriba{top:6px}
 .ficha-esc.esc-abajo{bottom:6px}
+.ficha-esc.esc-der{left:auto;right:6px}
 button.ficha-esc{cursor:pointer}
-.ficha-esc .esc-wrap{filter:drop-shadow(0 1px 2px rgb(0 0 0 / .45))}
+.ficha-esc .esc-wrap,.ficha-esc .emblema-propio{filter:drop-shadow(0 1px 2px rgb(0 0 0 / .45))}
+.ficha-esc-doble{display:flex;align-items:center;justify-content:center;gap:4px}
+.ficha-esc-sub{all:unset;cursor:pointer;display:inline-flex;border-radius:4px}
+.ficha-esc-sub:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ficha-esc-nom{box-sizing:border-box;width:100%;min-height:20px;padding:2px 4px;border:1px solid var(--line);border-radius:4px;background:rgba(11,21,42,.84);color:var(--ink);font-size:11px;line-height:1.2;text-align:center;overflow-wrap:break-word}
 .ficha-esc-hueco{width:42px;height:49px;border:1px dashed var(--gilt);border-radius:4px 4px 20px 20px;background:rgba(11,21,42,.45)}
 button.ficha-esc:hover .ficha-esc-nom,button.ficha-esc:focus-visible .ficha-esc-nom{border-color:var(--gilt)}
