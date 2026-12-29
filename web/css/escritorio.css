@@ -1457,15 +1457,6 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-exp-origen{font-size:.8rem;line-height:1.35}
 .gab-exp-apoyos{color:var(--gilt)}
 /* Partidos del asunto en el tapete: cada uno abre su escrito */
-.gab-tapis-carta-nav{display:flex;flex-wrap:wrap;gap:6px}
-.gab-tapis-partidos-lista{display:flex;flex-wrap:wrap;gap:6px}
-.gab-tapis-partido{display:grid;gap:2px;text-align:left;padding:6px 10px;border-radius:8px;border:1px solid rgba(212,175,55,.45);background:rgba(2,6,23,.4);color:inherit;cursor:pointer;font:inherit;font-size:.78rem;max-width:240px}
-.gab-tapis-partido:hover{border-color:var(--gilt)}
-.gab-tapis-partido.cur{background:rgba(212,175,55,.18);border-color:var(--gilt);box-shadow:0 0 0 1px var(--gilt) inset}
-.gab-tapis-partido strong{color:var(--gilt);font-weight:600}
-.gab-tapis-partido-m{font-size:.68rem;opacity:.8;line-height:1.25}
-.gab-tapis-carta-partido{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(212,175,55,.4)}
-.gab-tapis-carta-partido .gab-exp-carta{background-color:#efe6cf}
 /* Regencia: gráfica de precedencia con tarjetas completas envueltas en el color del estamento */
 .gab-prec-grupo{display:grid;gap:6px;margin-top:8px}
 .gab-prec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-items:stretch}
@@ -1477,15 +1468,9 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-comp-card[data-est="mariscal"]{--est-col:#e76624}
 .gab-comp-card[data-est="ministro"]{--est-col:#00a888}
 .gab-prec-grupo+.gab-prec-grupo .gab-comp-card{opacity:.8}
-/* Mesa de trabajo: asuntos a la izquierda, carta, partidos y mapa a la derecha */
-.gab-reg-trabajo{display:grid;grid-template-columns:minmax(300px,2fr) 3fr;gap:14px;align-items:start;margin-top:12px}
+/* Al mismo nivel: asuntos a la izquierda y consejeros a la derecha */
+.gab-reg-trabajo{display:grid;grid-template-columns:minmax(300px,1fr) minmax(0,1fr);gap:14px;align-items:start;margin-top:12px}
 .gab-reg-trab-izq .gab-mesa-tapis{position:static;width:auto;max-width:none;margin:0}
-.gab-reg-trab-der{display:grid;gap:10px;padding:12px;border-radius:14px;border:1px solid rgba(212,175,55,.35);background:rgba(2,6,23,.55);min-height:240px;align-content:start}
-.gab-reg-trab-vacio{display:grid;gap:6px;place-content:center;text-align:center;min-height:200px;opacity:.8}
-.gab-reg-trab-der{scroll-margin-top:130px}
-.gab-tapis-breve{gap:10px;justify-items:start}
-.gab-tapis-breve>.gab-exp-carta-img,.gab-tapis-breve>.gab-ficha-blk,.gab-tapis-breve>.gab-exp-carta{width:100%}
-.gab-tapis-breve-det{margin:0;font-size:.95rem;line-height:1.5;color:#f4ecda}
 .gab-tapis-breve-pers{display:flex;flex-wrap:wrap;gap:6px}
 .gab-tapis-breve-pers .gab-pers-btn{width:auto;display:inline-flex;align-items:center;gap:6px}
 .gab-tapis-breve-pers .gab-av{width:32px;height:32px;max-width:32px;border-radius:50%}
@@ -1837,3 +1822,8 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .gab-fac-pliegue>summary .gab-fac-col-tit{font-size:.86rem;flex:1;min-width:0}
 .gab-fac-pliegue>.gab-fac-fila,.gab-fac-pliegue>.gab-fac-cartas{margin:0 10px;padding-bottom:9px}
 .gab-fac-pliegue>.gab-fac-cartas{padding-top:4px}
+.gab-reg-trab-der,.gab-reg-trab-izq{min-width:0}
+.gab-reg-trab-der>.gab-prec{margin:0}
+/* Explicaciones de los partidos en la barra lateral */
+.gab-fac-explicacion-tit{display:grid;gap:1px;min-width:0}
+.gab-fac-explicacion>.gab-exp-carta{margin:0 8px 8px}
