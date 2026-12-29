@@ -8,6 +8,7 @@ const el=(t,a={},...c)=>{const e=document.createElement(t);for(const[k,v]of Obje
 const MEM={};
 const store={get(k,d){return k in MEM?MEM[k]:d},set(k,v){if(v==null)delete MEM[k];else MEM[k]=v},del(k){delete MEM[k]}};
 let appMode="mundo";
+const RETR={};
 const iso=d=>d.toISOString().slice(0,10);
 const EXP_Q=new URLSearchParams(location.search);
 let hoy=new Date(Date.UTC(1722,11,31));
@@ -36,7 +37,7 @@ async function expArrancar(){
   if(!id)return aviso("Este enlace no indica ningún expediente.");
   let data=null;
   try{const r=await fetch("datos/gabinete.json",{cache:"no-cache"});data=r.ok?await r.json():null;}catch(e){}
-  try{const r=await fetch("datos/indice.json",{cache:"no-cache"});if(r.ok)gabSetExpImg((await r.json()).expedientes);}catch(e){}
+  try{const r=await fetch("datos/indice.json",{cache:"no-cache"});if(r.ok){const idx=await r.json();gabSetExpImg(idx.expedientes);(idx.retratos||[]).forEach(f=>{RETR[f.replace(/\.\w+$/,"")]="datos/retratos/"+f});}}catch(e){}
   if(!data)return aviso("No se pudo cargar el archivo de expedientes.");
   const hit=expBuscar(data,id,mes);
   if(!hit)return aviso("No existe ningún expediente con ese enlace.");

@@ -504,21 +504,11 @@ function gabExpContemporaneoNodes(item,opts={}){
   if(!opts.compacto&&Array.isArray(x.lugares)&&x.lugares.length)out.push(blk("Dónde ocurre",gabMapaLugaresEl(x.lugares,x.mapa)));
   if(!opts.compacto&&x.informe){const inf=gabInformeEl(x.informe);if(inf)out.push(blk("El consejero que más sabe",inf));}
   if(!opts.compacto&&Array.isArray(x.bandos)&&x.bandos.length){
-    out.push(blk("Los partidos",el("div",{class:"gab-exp-bandos"},...x.bandos.map(b=>el("div",{class:"gab-exp-bando"},
-      el("div",{class:"gab-hub-top"},el("strong",{},b.nombre),gabConfEtq(b.conf)),
-      Array.isArray(b.miembros)&&b.miembros.length?el("div",{class:"gab-exp-miembros"},...b.miembros.map(persona)):null,
-      b.quiere?el("p",{},el("span",{class:"gab-exp-k"},"Quiere: "),b.quiere):null,
-      b.teme?el("p",{},el("span",{class:"gab-exp-k"},"Teme: "),b.teme):null,
-      b.nota?el("p",{class:"note"},b.nota):null,
-      b.carta?el("details",{class:"gab-exp-bando-carta"},el("summary",{},"Su escrito"),
-        el("div",{class:"gab-exp-carta"},
-          b.carta.membrete?el("p",{class:"gab-exp-membrete"},b.carta.membrete," ",gabConfEtq(b.carta.conf)):null,
-          b.carta.destinatario?el("p",{class:"gab-exp-dest"},b.carta.destinatario):null,
-          ...(b.carta.parrafos||[]).map(t=>el("p",{},t)),
-          b.carta.firma?el("p",{class:"gab-exp-firma"},b.carta.firma):null)):null
-    )))));
+    out.push(blk("Los partidos",gabFacPlieguesEl(x,item,opts.sec)));
   }
   if(Array.isArray(x.opciones)&&x.opciones.length){
+    /* En la tarjeta completa los partidos de arriba ya traen origen, apoyos y requisitos de cada opción. */
+    const plegado=!opts.compacto&&(x.bandos||[]).some(b=>b.apoya);
     const zona=el("div",{class:"gab-exp-opciones",role:"group","aria-label":x.pregunta||"Opciones"});
     const pintar=()=>{
       const sel=gabExpGetEleccion(key);
@@ -530,9 +520,9 @@ function gabExpContemporaneoNodes(item,opts={}){
           /* Izquierda: código de la opción (E11 = enero, asunto 1, opción 1). */
           el("span",{class:"gab-exp-op-letra gab-exp-op-cod"},gabOpcionCodigo(x,i)),
           el("span",{class:"gab-exp-op-txt"},el("strong",{},o.opcion," ",gabConfEtq(o.conf)),o.resumen?el("span",{},o.resumen):null,o.quien?el("span",{class:"note"},"Lo empujan: "+o.quien):null,
-            o.origen?el("span",{class:"gab-exp-origen"},el("span",{class:"gab-exp-k"},o.conf==="licencia"?"Por qué sería buena: ":"Cómo surgió: "),o.origen):null,
-            gabExpApoyosEl(x,o),
-            o.requisitos&&o.requisitos.texto?el("span",{class:"note gab-exp-req"},"Requiere: "+o.requisitos.texto):null),
+            !plegado&&o.origen?el("span",{class:"gab-exp-origen"},el("span",{class:"gab-exp-k"},o.conf==="licencia"?"Por qué sería buena: ":"Cómo surgió: "),o.origen):null,
+            plegado?null:gabExpApoyosEl(x,o),
+            !plegado&&o.requisitos&&o.requisitos.texto?el("span",{class:"note gab-exp-req"},"Requiere: "+o.requisitos.texto):null),
           /* Derecha: sello real arriba (la que ocurrió) y calificación abajo; ambos solo cuando la decisión ya es pasado. */
           gabDecisionVisible(item)&&(o.historica||o.calificacion)?el("span",{class:"gab-exp-op-der"},
             o.historica?el("img",{class:"gab-exp-sello-hist",src:GAB_SELLO_HISTORICA,alt:"Sello real: fue el camino que se tomó",title:"Fue el camino que se tomó"}):el("span"),
@@ -588,7 +578,7 @@ function gabTableroItemNodes(sec,tipo,item,opts={}){
       el("h2",{class:"gab-ficha-title"},el("span",{},gabAsuntoCodigoEl(item),titulo)),
       (tipo!=="vinculo"&&gabDecisionVisible(item))?el("p",{class:"gab-exp-decision"},item.decision_corta):null,
       metaNodes.length?el("div",{class:"gab-ficha-meta"},...metaNodes):null,
-      ...(contemporaneo?gabExpContemporaneoNodes(item,opts):[
+      ...(contemporaneo?gabExpContemporaneoNodes(item,{...opts,sec}):[
         el("div",{class:"rule"}),
         gabExpCartaImgEl(item,titulo),
         item.detalle?el("div",{class:"gab-ficha-blk"},el("span",{class:"label"},"Detalle"),el("p",{},item.detalle)):null,
@@ -688,7 +678,7 @@ function openFichaTableroItem(sec,tipo,item,reset=false,opts={}){
     f.append(...[
       typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
       /* Compacta (abierta desde la mesa, que ya muestra carta y partidos): botón para la tarjeta completa. */
-      opts.compacto?el("div",{class:"gab-exp-completa"},el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTableroItem(sec,tipo,item,false,{})},"▸ Ver tarjeta completa (carta y partidos)")):null,
+      opts.compacto?el("div",{class:"gab-exp-completa"},el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTableroItem(sec,tipo,item,false,{})},"▸ Ver tarjeta completa")):null,
       ...gabTableroItemNodes(sec,tipo,item,opts),
       cp?el("div",{class:"gab-exp-compartir"},cp):null,
       ed,
@@ -2104,7 +2094,7 @@ function gabMesaRegenciaEl(sec){
           el("span",{class:"gab-rel-ley"},...EST.map(([k,v])=>el("span",{class:"gab-rel-ley-it"},el("span",{class:"gab-comp-sw","data-est":k,"aria-hidden":"true"}),v)))),
         grupoPrec("En sesión",gDentro,true),
         el("p",{class:"note"},"Por estamento (sangre real, cardenales, duques y pares, mariscales, ministros) y, dentro de cada uno, por el orden de asiento de Saint-Simon (t. XIII). La Vrillière se cuenta como secretario del consejo.")),
-      facActivo&&gabFacBandos(facActivo.item)?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo),{vista:gabFacVista[sec.id]||"partidos",alVista:v=>{gabFacVista[sec.id]=v;repintar();}}):gabFacVacioEl(Boolean(facActivo)),
+      facActivo&&gabFacBandos(facActivo.item)?gabFacStageEl(sec,facActivo,f,()=>elegirTema(facActivo)):gabFacVacioEl(Boolean(facActivo)),
       /* Mesa de trabajo: a la izquierda los asuntos del periodo; a la derecha, la carta del elegido, sus partidos y el mapa. */
       el("div",{class:"gab-reg-trabajo"},
         el("div",{class:"gab-reg-trab-izq"},
@@ -2123,143 +2113,72 @@ function gabMesaRegenciaEl(sec){
 }
 
 
-/* ---------- Mesa por partidos: al elegir un tema, las sillas se agrupan por bandos ----------
-   Azul: consejeros de Regencia en la fecha del expediente (con cápsula de su partido).
-   Amarillo: otras facciones francesas. Rojo: extranjeros (bando.extranjero o miembro.extranjero).
-   Consejeros que no figuran en ningún bando: grupo «Sin partido en este asunto», atenuado. */
+/* ---------- Partidos del asunto: una columna por propuesta ----------
+   Cada columna reúne lo que antes estaba en dos vistas (Partidos y Opciones): retrato de su principal valedor,
+   cómo surgió, frase de la carta, partidarios con su comentario, requisitos, deseos, temores y consecuencias.
+   Los asuntos cuyos bandos todavía no apoyan una opción (bando.apoya) llevan una columna por bando. */
 const gabFacMesa=Object.create(null);
+const gabFacOrden=Object.create(null);
 const GAB_FAC_LADOS={nobleza:"Nobleza",curia:"Curia",extranjero:"Extranjeros"};
 const GAB_FAC_TONOS=["#4ade80","#c084fc","#22d3ee","#fb923c","#f472b6","#a3e635"];
+const GAB_FAC_INGENIO=["AAA","AA","A","B","C","D","F","FF"];
+const GAB_FAC_COLS=4;
 function gabFacBandos(item){
   if(!item||gabConflictoFuturo(item))return null;
   const b=item.expediente?.bandos;
   return Array.isArray(b)&&b.length?b:null;
 }
-function gabFacCardEl(p){
-  const L=typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===p.id||c.escritorio_id===p.id):null;
-  const ab=p.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(p.id):null;
-  const attrs={class:"gab-fac-card","data-lado":p.lado};
-  if(ab)Object.assign(attrs,{role:"button",tabindex:"0",title:"Ficha de "+p.nombre,onclick:ab,
-    onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();ab()}}});
-  return el("div",attrs,
-    p.bando?el("span",{class:"gab-fac-pill",style:`--fac:${p.tono}`},el("span",{class:"gab-preside-dot","aria-hidden":"true"}),p.bando):null,
-    gabRetratoEl(L?.id||p.id,p.nombre),
-    el("span",{class:"gab-fac-card-txt"},
-      el("strong",{},p.nombre),
-      p.sub?el("span",{class:"gab-fac-card-sub"},p.sub):null)
-  );
-}
-/* Una opción en la franja: código, título y calificación si la decisión ya es pasado. */
-function gabFacOpcionEl(x,o,i,item){
-  return el("div",{class:"gab-fac-op"},
-    el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)),
-    el("span",{class:"gab-fac-op-tit"},o.opcion),
-    (o.calificacion&&gabDecisionVisible(item))?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion},o.calificacion):null);
-}
-/* Opción favorita del bando y su fuerza (puntos de juego). */
-function gabFacApoyoEl(x,b,item){
-  const ops=Array.isArray(x.opciones)?x.opciones:[];
-  const i=ops.findIndex(o=>o.id===b.apoya);
-  if(i<0&&b.fuerza==null)return null;
-  return el("div",{class:"gab-fac-apoyo"},
-    el("div",{class:"gab-fac-apoyo-top"},el("span",{class:"gab-exp-k"},"Apoya"),
-      b.fuerza!=null?el("span",{class:"gab-fac-fuerza",title:"Fuerza del bando en este asunto"},"Fuerza "+b.fuerza):null),
-    i>=0?gabFacOpcionEl(x,ops[i],i,item):null);
-}
-function gabFacStageEl(sec,r,fRef,cerrar,opts={}){
-  const item=r.item, x=item.expediente||{};
-  const bandos=gabFacBandos(item)||[];
-  const f=x.fecha_iso||fRef||gabHoyIso();
-  /* Quién se sienta en el consejo en la fecha del expediente (los «sin asiento» no cuentan). */
-  const enConsejo=new Map();
-  (sec.asientos||[]).forEach(a0=>{
+/* Quién se sienta en el consejo en la fecha del expediente (los «sin asiento» no cuentan). */
+function gabFacEnConsejo(sec,f){
+  const m=new Map();
+  (sec?.asientos||[]).forEach(a0=>{
     const a=gabAsientoEnFecha(sec,a0,f);
     if(!a.titular_id||a.estado==="vacante_prox")return;
-    enConsejo.set(a.titular_id,{a,sub:a.nombre+(a._fuera&&a.capsula?.texto?" · "+a.capsula.texto:"")});
+    m.set(a.titular_id,{a,sub:a.nombre+(a._fuera&&a.capsula?.texto?" · "+a.capsula.texto:"")});
   });
-  const usados=new Set();
-  const paneles=bandos.map((b,i)=>{
-    const tono=GAB_FAC_TONOS[i%GAB_FAC_TONOS.length];
-    const orden={consejo:0,nobleza:1,curia:2,extranjero:3};
-    const cards=(b.miembros||[]).map(m=>{
-      const c=m.id&&enConsejo.get(m.id);
-      if(c)usados.add(m.id);
-      /* Fuera del consejo: estamento del miembro o del bando (extranjero, nobleza, curia); por defecto nobleza. */
-      const est=m.estamento||b.estamento||((m.extranjero||b.extranjero)?"extranjero":"nobleza");
-      const lado=c?"consejo":(GAB_FAC_LADOS[est]?est:"nobleza");
-      const sub=c?c.sub:(m.papel||({nobleza:"Fuera del consejo",curia:"Iglesia",extranjero:"Corte extranjera"})[lado]);
-      return {id:m.id,nombre:m.nombre,lado,sub,bando:b.nombre,tono};
-    }).sort((p,q)=>orden[p.lado]-orden[q.lado]);
-    return el("div",{class:"gab-fac-bando",style:`--fac:${tono}`},
-      el("div",{class:"gab-hub-top"},el("strong",{class:"gab-fac-bando-nom"},b.nombre),gabConfEtq(b.conf)),
-      b.quiere?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Quiere: "),b.quiere):null,
-      b.teme?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Teme: "),b.teme):null,
-      b.razon?el("p",{class:"gab-fac-q"},el("span",{class:"gab-exp-k"},"Por qué: "),b.razon):null,
-      gabFacApoyoEl(x,b,item),
-      el("div",{class:"gab-fac-cards"},...cards.map(gabFacCardEl))
-    );
-  });
-  const neutros=[...enConsejo.entries()].filter(([id,c])=>!usados.has(id)&&!c.a._fuera&&c.a.estado!=="exilio").map(([id,c])=>({id,nombre:c.a.titular_nombre,lado:"consejo",sub:c.sub,bando:null}));
-  /* Opciones que ningún bando apoya: van con los consejeros sin partido. */
-  const ops=Array.isArray(x.opciones)?x.opciones:[];
-  const apoyadas=new Set(bandos.map(b=>b.apoya).filter(Boolean));
-  const huerfanas=apoyadas.size?ops.map((o,i)=>({o,i})).filter(({o})=>!apoyadas.has(o.id)):[];
-  if(neutros.length||huerfanas.length)paneles.push(el("div",{class:"gab-fac-bando neutral"},
-    el("div",{class:"gab-hub-top"},el("strong",{class:"gab-fac-bando-nom"},"Sin partido en este asunto")),
-    huerfanas.length?el("div",{class:"gab-fac-huerfanas"},
-      el("span",{class:"gab-exp-k"},"Opciones que nadie apoya:"),
-      ...huerfanas.map(({o,i})=>gabFacOpcionEl(x,o,i,item))):null,
-    neutros.length?el("p",{class:"gab-fac-q note"},"Consejeros que asisten sin tomar partido."):null,
-    /* Solo el retrato: el nombre al pasar el ratón y la ficha al pulsar. */
-    neutros.length?el("div",{class:"gab-fac-neutros"},...neutros.map(p=>{
-      const L=typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===p.id||c.escritorio_id===p.id):null;
-      const ab=p.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(p.id):null;
-      const tip=p.nombre+(p.sub?" · "+p.sub:"");
-      return el("button",{type:"button",class:"gab-fac-neutro",title:tip,"aria-label":"Ficha de "+tip,onclick:ab||null,disabled:ab?null:"disabled"},gabRetratoEl(L?.id||p.id,p.nombre));
-    })):null
-  ));
-  const titulo=r.tipo==="conflicto"?gabConflictoTitulo(item):item.tema;
-  const fecha=r.tipo==="conflicto"?gabConflictoFecha(item):item.fecha;
-  /* Vista Opciones: la misma franja, pero una columna por opción en lugar de por partido. */
-  const verOps=opts.vista==="opciones"&&ops.length;
-  const cambiar=v=>{if(typeof opts.alVista==="function")opts.alVista(v);};
-  /* Alrededor de la mesa: el primer bando en la cabecera, los demás alternando izquierda y derecha,
-     y los consejeros sin partido al pie; el tema queda en el tapete del centro. */
-  /* Franja horizontal bajo la gráfica de precedencia: un bando por columna, «sin partido» al final. */
-  return el("div",{class:"gab-fac-stage gab-fac-franja"},
-    el("div",{class:"gab-fac-cab"},
-      el("div",{class:"gab-fac-cab-txt"},
-        el("span",{class:"gab-tapis-imp-lbl"},(verOps?"Opciones en este asunto":"Partidos en este asunto")+(fecha?" · "+fecha:"")),
-        el("strong",{class:"gab-mesa-tit"},titulo),
-        x.pregunta?el("p",{class:"gab-tab-tapis-nota"},x.pregunta):null,
-        ...(Array.isArray(x.explica)?x.explica:[]).map(t=>el("p",{class:"gab-fac-explica"},t))
-      ),
-      el("div",{class:"gab-fac-cab-btns"},
-        ops.length&&opts.alVista?el("div",{class:"gab-fac-vista",role:"group","aria-label":"Ver por partidos o por opciones"},
-          ...[["partidos","Partidos"],["opciones","Opciones"]].map(([k,t])=>{const on=(verOps?"opciones":"partidos")===k;
-            return el("button",{type:"button",class:"btn sm"+(on?" cur":""),"aria-pressed":String(on),onclick:()=>{if(!on)cambiar(k);}},t);})):null,
-        el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTableroItem(r.sec||sec,r.tipo,item)},"▸ Abrir expediente"),
-        el("button",{type:"button",class:"btn sm",onclick:cerrar},"× Cerrar")
-      ),
-      el("div",{class:"gab-fac-leyenda"},
-        el("span",{"data-lado":"consejo"},"Consejo de Regencia"),
-        ...Object.entries(GAB_FAC_LADOS).map(([k,v])=>el("span",{"data-lado":k},v+" (fuera del consejo)")))
-    ),
-    verOps?el("div",{class:"gab-fac-bandos gab-fac-opciones"},...ops.map((o,i)=>gabFacOpcionPanelEl(x,o,i,item,enConsejo)))
-      :el("div",{class:"gab-fac-bandos"},...paneles)
-  );
+  return m;
 }
-const gabFacVista=Object.create(null);
-/* Color de tarjeta de una persona fuera de los bandos: el de su bando si figura en alguno; si no, por su rango. */
-function gabFacLadoDe(x,id,enConsejo){
-  if(enConsejo.has(id))return "consejo";
-  for(const b of (x.bandos||[]))for(const m of (b.miembros||[]))if(m.id===id){
-    const est=m.estamento||b.estamento||((m.extranjero||b.extranjero)?"extranjero":"nobleza");
-    return GAB_FAC_LADOS[est]?est:"nobleza";
-  }
-  const L=typeof LIBRO!=="undefined"?LIBRO.find(c=>c.id===id||c.escritorio_id===id):null;
+/* Color de una persona: consejero en la fecha; si no, el estamento que le da su bando; si no, su rango. */
+function gabFacLadoDe(x,id,enConsejo,m,b){
+  if(id&&enConsejo.has(id))return "consejo";
+  const est=(m,b)=>{const e=m.estamento||b.estamento||((m.extranjero||b.extranjero)?"extranjero":"nobleza");return GAB_FAC_LADOS[e]?e:"nobleza";};
+  if(m&&b)return est(m,b);
+  for(const b of (x.bandos||[]))for(const m of (b.miembros||[]))if(id&&m.id===id)return est(m,b);
+  const L=typeof LIBRO!=="undefined"&&LIBRO?LIBRO.find(c=>c.id===id||c.escritorio_id===id):null;
   const rg=L?.rangos||[];
   return rg.includes("eglise")?"curia":(rg.includes("etranger")||rg.includes("ambassade"))?"extranjero":"nobleza";
+}
+/* Columnas del asunto, ya normalizadas. Una persona que es valedor no se repite entre los partidarios. */
+function gabFacFichas(x){
+  const bandos=Array.isArray(x.bandos)?x.bandos:[], ops=Array.isArray(x.opciones)?x.opciones:[];
+  const fz=b=>Number(b.fuerza)||0;
+  if(!ops.length||!bandos.some(b=>b.apoya))return bandos.map((b,i)=>{
+    const [v,...resto]=b.miembros||[];
+    return {i,titulo:b.nombre,conf:b.conf,origen:b.razon||b.nota||null,valedor:v?{...v,b,m:v}:null,
+      grupos:resto.length?[{b,miembros:resto}]:[],cartas:b.carta?[{de:b.nombre,carta:b.carta}]:[],desean:b.quiere,temen:b.teme?[{txt:b.teme}]:[]};
+  });
+  return ops.map((o,i)=>{
+    const bs=bandos.filter(b=>b.apoya===o.id).sort((p,q)=>fz(q)-fz(p));
+    let val=o.apoyador?{...o.apoyador}:null;
+    if(!val&&bs[0]?.miembros?.length)val={...bs[0].miembros[0]};
+    if(val)for(const b of bs)for(const m of (b.miembros||[]))if(val.id?m.id===val.id:m.nombre===val.nombre){
+      val.b=val.b||b; val.m=val.m||m; val.comentario=val.comentario||m.comentario; val.papel=val.papel||m.papel;
+    }
+    const esVal=m=>val&&(val.id?m.id===val.id:m.nombre===val.nombre);
+    return {i,o,cod:gabOpcionCodigo(x,i),titulo:o.opcion,conf:o.conf,fuerza:bs.reduce((t,b)=>t+fz(b),0),
+      origen:o.origen||null,valedor:val,
+      grupos:bs.map(b=>({b,miembros:(b.miembros||[]).filter(m=>!esVal(m))})),
+      cartas:[...bs.filter(b=>b.carta).map(b=>({de:b.nombre,carta:b.carta})),...(o.carta?[{de:val?.nombre||o.opcion,carta:o.carta}]:[])],
+      req:o.requisitos?.texto||null,
+      desean:o.desean||bs.map(b=>b.quiere).filter(Boolean).join(" "),
+      temen:o.temen?[{txt:o.temen}]:bs.filter(b=>b.teme).map(b=>({de:bs.length>1?b.nombre:null,txt:b.teme}))};
+  });
+}
+function gabFacFotoEl(id,nombre){
+  const L=typeof LIBRO!=="undefined"&&LIBRO?LIBRO.find(c=>c.id===id||c.escritorio_id===id):null;
+  const src=typeof RETR!=="undefined"&&id?(RETR[L?.id||id]||RETR[id]):null;
+  if(src)return el("img",{class:"gab-fac-foto",src,alt:"Retrato de "+nombre,loading:"lazy"});
+  return el("span",{class:"gab-fac-foto gab-fac-foto-ini","aria-hidden":"true"},String(nombre||"?").replace(/^(Los|Las|El|La|Duque|Marqués|Cardenal|Conde|Príncipe) (de |del )?/i,"").charAt(0).toUpperCase());
 }
 /* Efectos de una opción como fichas: verde si favorece a la Corona, rojo si la perjudica (la hostilidad cuenta al revés). */
 function gabFacEfectosEl(p){
@@ -2274,29 +2193,165 @@ function gabFacEfectosEl(p){
       el("strong",{},(d>0?"+":d<0?"−":"±")+Math.abs(d)));
   }));
 }
-/* Una opción en la vista Opciones: cómo surgió, su valedor, requisitos, lo que desean sus partidarios y efectos. */
-function gabFacOpcionPanelEl(x,o,i,item,enConsejo){
-  const vis=gabDecisionVisible(item), tono=GAB_FAC_TONOS[i%GAB_FAC_TONOS.length];
-  const fila=(k,...n)=>el("div",{class:"gab-fac-op-fila"},typeof k==="string"?el("span",{class:"gab-exp-k"},k):k,...n);
-  const ap=o.apoyador;
-  const bs=(x.bandos||[]).filter(b=>b.apoya===o.id);
-  const desean=o.desean||bs.map(b=>b.quiere).filter(Boolean).join(" ");
-  const req=o.requisitos&&o.requisitos.texto?o.requisitos.texto:null;
-  const P=o.puntajes||{};
-  return el("div",{class:"gab-fac-bando gab-fac-op-panel"+(o.historica&&vis?" historica":""),style:`--fac:${tono}`},
-    el("div",{class:"gab-fac-op gab-fac-op-cab"},
-      el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)),
-      el("strong",{class:"gab-fac-op-tit gab-fac-bando-nom"},o.opcion," ",gabConfEtq(o.conf)),
-      (o.historica&&vis)?el("img",{class:"gab-fac-op-sello",src:GAB_SELLO_HISTORICA,alt:"Sello real: fue el camino que se tomó",title:"Fue el camino que se tomó"}):null,
-      (o.calificacion&&vis)?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion,title:"Calificación "+o.calificacion},o.calificacion):null),
-    o.origen?fila(o.conf==="licencia"?"Por qué sería buena":"Cómo surgió",el("p",{class:"gab-fac-q"},o.origen)):null,
-    ap?fila(el("span",{class:"gab-exp-k"},"Su principal valedor ",gabConfEtq(ap.conf)),
-      gabFacCardEl({id:ap.id,nombre:ap.nombre,lado:gabFacLadoDe(x,ap.id,enConsejo),sub:ap.papel})):null,
-    bs.length?el("p",{class:"gab-fac-q note"},"Partidos: "+bs.map(b=>b.nombre+(b.fuerza!=null?" ("+b.fuerza+")":"")).join(", ")):null,
-    fila("Requisitos para proponerla",el("p",{class:"gab-fac-q"},req?req.charAt(0).toUpperCase()+req.slice(1):"Ninguno.")),
-    desean?fila("Lo que desean sus partidarios",el("p",{class:"gab-fac-q"},desean)):null,
-    fila("Consecuencias inmediatas · 1722",gabFacEfectosEl(P.inmediatos)),
-    fila("Consecuencias próximas · años 1720",gabFacEfectosEl(P.prolongados))
+function gabCartaPapelEl(c,membrete){
+  return el("div",{class:"gab-exp-carta"},
+    membrete?el("p",{class:"gab-exp-membrete"},membrete," ",gabConfEtq(c.conf)):null,
+    c.destinatario?el("p",{class:"gab-exp-dest"},c.destinatario):null,
+    ...(c.parrafos||[]).map(t=>el("p",{},t)),
+    c.firma?el("p",{class:"gab-exp-firma"},c.firma):null);
+}
+/* Frase que se lee en la columna: carta.frase o, si falta, la primera oración de cierto cuerpo. */
+function gabCartaFrase(c){
+  if(c.frase)return c.frase;
+  const os=(c.parrafos||[]).join(" ").match(/[^.!?]+[.!?]+/g)||[];
+  return (os.map(s=>s.trim()).find(s=>s.length>45&&s.length<170&&!/^(Monseñor|Primo)/.test(s))||os[0]||"Leer la carta").trim();
+}
+/* Carta de un partido, leída en la barra lateral («← Volver» regresa a lo que hubiera). */
+function openFichaCarta(item,cta,titulo){
+  const run=()=>{
+    const f=$("#ficha"); if(!f)return; f.innerHTML="";
+    f.append(typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
+      el("span",{class:"label"},"Carta · "+(item.titulo||item.tema||"")),
+      el("h2",{class:"gab-ficha-title"},cta.de),
+      titulo&&titulo!==cta.de?el("p",{class:"gab-exp-decision"},titulo):"",
+      gabCartaPapelEl(cta.carta,cta.carta.membrete||cta.de));
+    f.hidden=false; f.querySelector(".x")?.focus({preventScroll:true});
+  };
+  if(typeof fichaIr==="function")fichaIr(run,false); else run();
+}
+/* Una persona: la foto y el nombre abren su ficha; el resto de la caja despliega su comentario. */
+function gabFacPersonaEl(x,p,enConsejo,grande=false){
+  const c=p.id&&enConsejo.get(p.id), lado=gabFacLadoDe(x,p.id,enConsejo,p.m,p.b);
+  const sub=p.papel||(c?c.sub:({nobleza:"Fuera del consejo",curia:"Iglesia",extranjero:"Corte extranjera"})[lado]);
+  const ab=p.id&&typeof gabAbrirPersona==="function"?gabAbrirPersona(p.id):null;
+  const abrir=e=>{e.stopPropagation();ab();};
+  const foto=gabFacFotoEl(p.id,p.nombre);
+  const dice=p.comentario?el("p",{class:"gab-fac-dice",hidden:""},"«"+p.comentario+"»"):null;
+  const flecha=dice?el("button",{type:"button",class:"gab-fac-abre","aria-expanded":"false","aria-label":"Lo que dice "+p.nombre},"▾"):null;
+  const alternar=()=>{
+    const abierta=dice.hidden; dice.hidden=!abierta;
+    caja.classList.toggle("abierta",abierta); flecha.setAttribute("aria-expanded",String(abierta));
+  };
+  const caja=el("div",{class:"gab-fac-per"+(grande?" grande":"")+(dice?" habla":""),"data-lado":lado,title:dice?"Lee lo que dice":null,onclick:dice?alternar:null},
+    ab?el("button",{type:"button",class:"gab-fac-foto-btn",title:"Ficha de "+p.nombre,"aria-label":"Ficha de "+p.nombre,onclick:abrir},foto):foto,
+    el("div",{class:"gab-fac-per-txt"},
+      grande?el("span",{class:"gab-exp-k"},"Su principal valedor ",gabConfEtq(p.conf)):null,
+      ab?el("button",{type:"button",class:"gab-fac-nom",onclick:abrir},p.nombre):el("strong",{class:"gab-fac-nom"},p.nombre),
+      sub?el("span",{class:"gab-fac-sub"},sub):null),
+    flecha,dice);
+  return caja;
+}
+/* Cuerpo de una columna. En la barra lateral (opts.lateral) las cartas se despliegan en su sitio. */
+function gabFacCuerpo(x,p,item,enConsejo,opts={}){
+  const vis=gabDecisionVisible(item), o=p.o||{}, P=o.puntajes||{};
+  const fila=(k,...n)=>el("div",{class:"gab-fac-fila"},el("span",{class:"gab-exp-k"},k),...n);
+  const txt=t=>el("p",{class:"gab-fac-q"},t.charAt(0).toUpperCase()+t.slice(1));
+  const cons=(o.consecuencias||[]).map(k=>typeof k==="string"?{texto:k}:k);
+  const [c1,...mas]=p.cartas;
+  const cartaEl=(c,breve)=>{
+    if(opts.lateral||!document.querySelector("#ficha"))return el("details",{class:"gab-exp-bando-carta"},el("summary",{},"Carta de "+c.de),gabCartaPapelEl(c.carta,c.carta.membrete));
+    return el("button",{type:"button",class:"gab-fac-carta"+(breve?" breve":""),title:"Leer la carta en la barra lateral",onclick:()=>openFichaCarta(item,c,p.titulo)},
+      breve?null:el("span",{class:"gab-fac-carta-frase"},"«"+gabCartaFrase(c.carta).replace(/[.…]$/,"")+"»"),
+      el("span",{class:"gab-fac-carta-de"},(breve?"✉ Carta de ":"✉ ")+c.de));
+  };
+  return [
+    p.origen?fila("Cómo y por qué surgió",txt(p.origen)):null,
+    c1?el("div",{class:"gab-fac-cartas"},cartaEl(c1),...mas.map(c=>cartaEl(c,true))):null,
+    p.grupos.length?fila("Partidarios",...p.grupos.map(g=>el("div",{class:"gab-fac-grupo"},
+      p.o?el("div",{class:"gab-fac-grupo-cab"},el("strong",{},g.b.nombre," ",gabConfEtq(g.b.conf)),g.b.fuerza!=null?el("span",{class:"gab-fac-pts",title:"Fuerza del partido"},String(g.b.fuerza)):null):null,
+      p.o&&g.b.razon?el("p",{class:"gab-fac-q note"},g.b.razon):null,
+      ...g.miembros.map(m=>gabFacPersonaEl(x,{...m,m,b:g.b},enConsejo))))):p.o?fila("Partidarios",el("p",{class:"gab-fac-q note"},"Nadie más la apoya en la mesa.")):null,
+    p.o?fila("Requisitos para proponerla",txt(p.req||"Ninguno.")):null,
+    p.desean?fila("Lo que desean los partidarios",txt(p.desean)):null,
+    p.temen.length?fila("Lo que temen los partidarios",...p.temen.map(t=>el("p",{class:"gab-fac-q"},t.de?el("strong",{},t.de+": "):null,t.txt))):null,
+    p.o?fila("Consecuencias inmediatas · 2 meses",cons.length?el("ul",{class:"gab-fac-cons"},...cons.map(k=>el("li",{},k.texto," ",gabConfEtq(k.conf)))):null,gabFacEfectosEl(P.inmediatos)):null,
+    p.o?fila("Consecuencias próximas · 2 años",gabFacEfectosEl(P.prolongados)):null,
+    o.calificacion&&vis?fila("Ingenio · "+o.calificacion,o.calificacion_nota?txt(o.calificacion_nota):null):null
+  ].filter(Boolean);
+}
+function gabFacMarcasEl(p,item){
+  const vis=gabDecisionVisible(item), o=p.o;
+  if(!o)return null;
+  return el("span",{class:"gab-fac-marcas"},
+    el("span",{class:"gab-fac-pts",title:"Fuerza sumada de sus partidos"},"Fuerza "+p.fuerza),
+    o.historica&&vis?el("img",{class:"gab-fac-op-sello",src:GAB_SELLO_HISTORICA,alt:"Sello real: fue el camino que se tomó",title:"Fue el camino que se tomó"}):null,
+    o.calificacion&&vis?el("span",{class:"gab-exp-calif-ico","data-calif":o.calificacion,title:"Ingenio "+o.calificacion},o.calificacion):null);
+}
+function gabFacColumnaEl(x,p,item,enConsejo){
+  return el("section",{class:"gab-fac-col"+(p.o?.historica&&gabDecisionVisible(item)?" historica":""),style:`--fac:${GAB_FAC_TONOS[p.i%GAB_FAC_TONOS.length]}`,"aria-label":p.titulo},
+    el("header",{class:"gab-fac-col-cab"},
+      el("div",{class:"gab-fac-col-top"},p.cod?el("span",{class:"gab-exp-op-cod"},p.cod):null,gabFacMarcasEl(p,item)),
+      el("strong",{class:"gab-fac-col-tit"},p.titulo," ",gabConfEtq(p.conf))),
+    p.valedor?gabFacPersonaEl(x,p.valedor,enConsejo,true):null,
+    el("div",{class:"gab-fac-col-cuerpo"},...gabFacCuerpo(x,p,item,enConsejo)));
+}
+/* La misma información dentro de la tarjeta completa: una propuesta por pliegue. */
+function gabFacPlieguesEl(x,item,sec){
+  const enConsejo=gabFacEnConsejo(sec,x.fecha_iso||gabHoyIso());
+  return el("div",{class:"gab-fac-pliegues"},...gabFacFichas(x).map(p=>el("details",{class:"gab-fac-pliegue",style:`--fac:${GAB_FAC_TONOS[p.i%GAB_FAC_TONOS.length]}`},
+    el("summary",{},p.cod?el("span",{class:"gab-exp-op-cod"},p.cod):null,el("strong",{class:"gab-fac-col-tit"},p.titulo," ",gabConfEtq(p.conf)),gabFacMarcasEl(p,item)),
+    p.valedor?gabFacPersonaEl(x,p.valedor,enConsejo,true):null,
+    ...gabFacCuerpo(x,p,item,enConsejo,{lateral:true}))));
+}
+/* Columnas en fila: cuatro a la vista como mucho; con más, barra deslizable arriba y abajo. */
+function gabFacFilaEl(sec,x,item,enConsejo){
+  const fichas=gabFacFichas(x), vis=gabDecisionVisible(item);
+  const cols=fichas.map(p=>({p,nodo:gabFacColumnaEl(x,p,item,enConsejo)}));
+  const fila=el("div",{class:"gab-fac-cols",style:`--cols:${Math.min(GAB_FAC_COLS,cols.length)}`,tabindex:"0",role:"group","aria-label":"Propuestas y partidos"});
+  const relleno=el("div"), barra=el("div",{class:"gab-fac-barra","aria-hidden":"true",hidden:""},relleno);
+  barra.addEventListener("scroll",()=>{if(Math.abs(fila.scrollLeft-barra.scrollLeft)>1)fila.scrollLeft=barra.scrollLeft;});
+  fila.addEventListener("scroll",()=>{if(Math.abs(fila.scrollLeft-barra.scrollLeft)>1)barra.scrollLeft=fila.scrollLeft;});
+  if(typeof ResizeObserver!=="undefined")new ResizeObserver(()=>{barra.hidden=fila.scrollWidth<=fila.clientWidth+1;relleno.style.width=fila.scrollWidth+"px";}).observe(fila);
+  const conFuerza=fichas.some(p=>p.o), conIngenio=vis&&fichas.some(p=>p.o?.calificacion);
+  const nota=p=>{const i=GAB_FAC_INGENIO.indexOf(p.o?.calificacion);return i<0?99:i;};
+  const ordenar=k=>{
+    const por=k==="ingenio"&&conIngenio?(a,b)=>nota(a.p)-nota(b.p)||b.p.fuerza-a.p.fuerza||a.p.i-b.p.i:(a,b)=>(b.p.fuerza||0)-(a.p.fuerza||0)||a.p.i-b.p.i;
+    fila.append(...[...cols].sort(por).map(c=>c.nodo)); fila.scrollLeft=0;
+  };
+  const actual=()=>gabFacOrden[sec.id]==="ingenio"&&conIngenio?"ingenio":"fuerza";
+  const btns=conFuerza?[["fuerza","Por fuerza","La más plausible a la izquierda"],["ingenio","Por ingenio",conIngenio?"La mejor jugada a la izquierda (AAA a FF)":"Se sabrá cuando el asunto esté decidido"]].map(([k,t,tip])=>{
+    const b=el("button",{type:"button",class:"btn sm",title:tip,disabled:k==="ingenio"&&!conIngenio?"":null,onclick:()=>{gabFacOrden[sec.id]=k;pintar();}},t); b.dataset.k=k; return b;}):[];
+  const pintar=()=>{const a=actual();btns.forEach(b=>{b.classList.toggle("cur",b.dataset.k===a);b.setAttribute("aria-pressed",String(b.dataset.k===a));});ordenar(a);};
+  pintar();
+  return {orden:btns.length?el("div",{class:"gab-fac-vista",role:"group","aria-label":"Ordenar las propuestas"},...btns):null,nodos:[barra,fila]};
+}
+function gabFacStageEl(sec,r,fRef,cerrar){
+  const item=r.item, x=item.expediente||{};
+  const enConsejo=gabFacEnConsejo(sec,x.fecha_iso||fRef||gabHoyIso());
+  const usados=new Set();
+  (gabFacBandos(item)||[]).forEach(b=>(b.miembros||[]).forEach(m=>m.id&&usados.add(m.id)));
+  (x.opciones||[]).forEach(o=>o.apoyador?.id&&usados.add(o.apoyador.id));
+  const neutros=[...enConsejo.entries()].filter(([id,c])=>!usados.has(id)&&!c.a._fuera&&c.a.estado!=="exilio").map(([id,c])=>({id,nombre:c.a.titular_nombre,sub:c.sub}));
+  const titulo=r.tipo==="conflicto"?gabConflictoTitulo(item):item.tema;
+  const fecha=r.tipo==="conflicto"?gabConflictoFecha(item):item.fecha;
+  const {orden,nodos}=gabFacFilaEl(sec,x,item,enConsejo);
+  return el("div",{class:"gab-fac-stage gab-fac-franja"},
+    el("div",{class:"gab-fac-cab"},
+      el("div",{class:"gab-fac-cab-txt"},
+        el("span",{class:"gab-tapis-imp-lbl"},"Partidos en este asunto"+(fecha?" · "+fecha:"")),
+        el("strong",{class:"gab-mesa-tit"},titulo),
+        x.pregunta?el("p",{class:"gab-tab-tapis-nota"},x.pregunta):null,
+        ...(Array.isArray(x.explica)?x.explica:[]).map(t=>el("p",{class:"gab-fac-explica"},t))
+      ),
+      el("div",{class:"gab-fac-cab-btns"},
+        orden,
+        el("button",{type:"button",class:"btn sm",onclick:()=>openFichaTableroItem(r.sec||sec,r.tipo,item)},"▸ Ver tarjeta completa"),
+        el("button",{type:"button",class:"btn sm",onclick:cerrar},"× Cerrar")
+      ),
+      el("div",{class:"gab-fac-leyenda"},
+        el("span",{"data-lado":"consejo"},"Consejo de Regencia"),
+        ...Object.entries(GAB_FAC_LADOS).map(([k,v])=>el("span",{"data-lado":k},v+" (fuera del consejo)")))
+    ),
+    ...nodos,
+    /* Consejeros que asisten sin tomar partido: solo el retrato; el nombre al pasar el ratón y la ficha al pulsar. */
+    neutros.length?el("div",{class:"gab-fac-sin"},
+      el("span",{class:"gab-exp-k"},"Sin partido en este asunto"),
+      el("div",{class:"gab-fac-neutros"},...neutros.map(p=>{
+        const L=typeof LIBRO!=="undefined"&&LIBRO?LIBRO.find(c=>c.id===p.id||c.escritorio_id===p.id):null;
+        const ab=typeof gabAbrirPersona==="function"?gabAbrirPersona(p.id):null;
+        const tip=p.nombre+(p.sub?" · "+p.sub:"");
+        return el("button",{type:"button",class:"gab-fac-neutro",title:tip,"aria-label":"Ficha de "+tip,onclick:ab||null,disabled:ab?null:"disabled"},gabRetratoEl(L?.id||p.id,p.nombre));
+      }))):null
   );
 }
 /* Hueco de la franja cuando no hay asunto elegido: espera el clic en un tema marcado con ⚑. */
