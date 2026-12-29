@@ -18,6 +18,15 @@
    "casa_id": "borbon-francia",
    "casa_materna_id": "saboya",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1710-02-15",
    "edad_jun_1722": 12,
    "parentesco": "Bisnieto de Luis XIV",
@@ -35,6 +44,15 @@
    "casa_id": "borbon-espana",
    "casa_materna_id": "farnesio",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "madrid",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1718-03-31",
    "edad_jun_1722": 4,
    "parentesco": "Hija de Felipe V de España",
@@ -52,6 +70,15 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": "wittelsbach-palatinado",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "saint-cloud",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1674-08-02",
    "edad_jun_1722": 47,
    "parentesco": "Sobrino de Luis XIV; primer príncipe de la sangre",
@@ -69,6 +96,15 @@
    "casa_id": "borbon-legitimados",
    "casa_materna_id": "rochechouart-mortemart",
    "casa_alianza_id": "borbon-orleans",
+   "ciudad_nacimiento_id": "maintenon",
+   "ciudad_nacimiento_conf": "dudoso",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1677-05-04",
    "edad_jun_1722": 45,
    "parentesco": "Hija legitimada de Luis XIV y Madame de Montespan; esposa del Regente",
@@ -86,6 +122,21 @@
    "casa_id": "wittelsbach-palatinado",
    "casa_materna_id": "hesse-kassel",
    "casa_alianza_id": "borbon-orleans",
+   "ciudad_nacimiento_id": "heidelberg",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "palatinado",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "francia",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Naturalizada por matrimonio con Felipe I de Orleans (1671)"
+    }
+   ],
    "nacimiento": "1652-05-27",
    "edad_jun_1722": 70,
    "parentesco": "Madre del Regente; viuda de Monsieur",
@@ -103,6 +154,15 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1703-08-04",
    "edad_jun_1722": 18,
    "parentesco": "Hijo del Regente",
@@ -120,6 +180,15 @@
    "casa_id": "dubois",
    "casa_materna_id": "joyet",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "brive-la-gaillarde",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1656-09-06",
    "edad_jun_1722": 65,
    "parentesco": "Padre: Jean Dubois, boticario y médico",
@@ -137,6 +206,15 @@
    "casa_id": "fleury",
    "casa_materna_id": "la-treilhe",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "lodeve",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1653-06-22",
    "edad_jun_1722": 68,
    "parentesco": "Padre: Jean de Fleury, recaudador de diezmos",
@@ -154,6 +232,15 @@
    "casa_id": "neufville-villeroy",
    "casa_materna_id": "crequy",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "lyon",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1644-04-07",
    "edad_jun_1722": 78,
    "parentesco": "Padre: Nicolas de Neufville, mariscal de Villeroy, gobernador de Luis XIV",
@@ -171,6 +258,15 @@
    "casa_id": "bethune",
    "casa_materna_id": "fouquet",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1663",
    "edad_jun_1722": 58,
    "parentesco": "Padre: —",
@@ -188,6 +284,15 @@
    "casa_id": "la-motte-houdancourt",
    "casa_materna_id": "prie",
    "casa_alianza_id": "levis",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1654",
    "edad_jun_1722": 67,
    "parentesco": "Padre: Philippe de La Motte-Houdancourt, mariscal de Francia",
@@ -205,6 +310,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1692-08-18",
    "edad_jun_1722": 29,
    "parentesco": "Bisnieto del Gran Condé; nieto materno de Luis XIV",
@@ -222,6 +336,15 @@
    "casa_id": "berthelot-pleneuf",
    "casa_materna_id": "rioult-douilly",
    "casa_alianza_id": "prie",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1698",
    "edad_jun_1722": 23,
    "parentesco": "Padre: Jean-Étienne Berthelot de Pléneuf, financiero y proveedor del ejército",
@@ -239,6 +362,15 @@
    "casa_id": "borbon-legitimados",
    "casa_materna_id": "rochechouart-mortemart",
    "casa_alianza_id": "borbon-conde",
+   "ciudad_nacimiento_id": "tournai",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1673-06-01",
    "edad_jun_1722": 49,
    "parentesco": "Hija legitimada de Luis XIV y Madame de Montespan; madre de Monsieur le Duc",
@@ -256,6 +388,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "chantilly",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1700-06-19",
    "edad_jun_1722": 21,
    "parentesco": "Hermano de Monsieur le Duc",
@@ -273,6 +414,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1697-10-16",
    "edad_jun_1722": 24,
    "parentesco": "Hermana de Monsieur le Duc",
@@ -290,6 +440,15 @@
    "casa_id": "borbon-conti",
    "casa_materna_id": "borbon-conde",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1695-11-10",
    "edad_jun_1722": 26,
    "parentesco": "Príncipe de la sangre",
@@ -307,6 +466,15 @@
    "casa_id": "borbon-maine",
    "casa_materna_id": "rochechouart-mortemart",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "saint-germain-en-laye",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1670-03-31",
    "edad_jun_1722": 52,
    "parentesco": "Hijo legitimado de Luis XIV y Madame de Montespan",
@@ -324,6 +492,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "wittelsbach-palatinado",
    "casa_alianza_id": "borbon-maine",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1676-11-08",
    "edad_jun_1722": 45,
    "parentesco": "Esposa del duque de Maine; nieta del Gran Condé",
@@ -341,6 +518,15 @@
    "casa_id": "borbon-toulouse",
    "casa_materna_id": "rochechouart-mortemart",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1678-06-06",
    "edad_jun_1722": 44,
    "parentesco": "Hijo legitimado de Luis XIV y Madame de Montespan",
@@ -358,6 +544,15 @@
    "casa_id": "pardaillan-gondrin",
    "casa_materna_id": "rochechouart-mortemart",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1665-09-05",
    "edad_jun_1722": 56,
    "parentesco": "Padre: Louis Henri de Pardaillan, marqués de Montespan",
@@ -375,6 +570,15 @@
    "casa_id": "rouvroy-saint-simon",
    "casa_materna_id": "laubespine",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1675-01-16",
    "edad_jun_1722": 47,
    "parentesco": "Padre: Claude de Rouvroy, primer duque de Saint-Simon (favorito de Luis XIII)",
@@ -392,6 +596,15 @@
    "casa_id": "villars",
    "casa_materna_id": "gigault-bellefonds",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "moulins",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1653-05-08",
    "edad_jun_1722": 69,
    "parentesco": "Padre: Pierre de Villars, diplomático",
@@ -409,6 +622,15 @@
    "casa_id": "noailles",
    "casa_materna_id": "bournonville",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1678-09-29",
    "edad_jun_1722": 43,
    "parentesco": "Padre: Anne Jules, mariscal duque de Noailles",
@@ -426,6 +648,15 @@
    "casa_id": "fleuriau",
    "casa_materna_id": "guillemin",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1661",
    "edad_jun_1722": 60,
    "parentesco": "Hijo",
@@ -443,6 +674,15 @@
    "casa_id": "dodun",
    "casa_materna_id": "gayardon",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1679",
    "edad_jun_1722": 42,
    "parentesco": "Hijo",
@@ -460,6 +700,15 @@
    "casa_id": "le-blanc",
    "casa_materna_id": "bazin-bezons",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1669",
    "edad_jun_1722": 52,
    "parentesco": "Padre: Louis Le Blanc, intendente",
@@ -477,6 +726,15 @@
    "casa_id": "phelypeaux",
    "casa_materna_id": "la-rochefoucauld",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1701-07-09",
    "edad_jun_1722": 20,
    "parentesco": "Padre: Jérôme Phélypeaux, conde de Pontchartrain",
@@ -494,6 +752,15 @@
    "casa_id": "phelypeaux",
    "casa_materna_id": "fourcy",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1672",
    "edad_jun_1722": 49,
    "parentesco": "Padre: Balthazar Phélypeaux, marqués de Châteauneuf",
@@ -511,6 +778,15 @@
    "casa_id": "fouquet",
    "casa_materna_id": "levis",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "villefranche-de-rouergue",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1684-09-22",
    "edad_jun_1722": 37,
    "parentesco": "Padre: Louis Fouquet, marqués de Belle-Isle",
@@ -528,6 +804,16 @@
    "casa_id": "lorena-armagnac",
    "casa_materna_id": "neufville-villeroy",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Casa de Lorena establecida en Francia (rango de príncipe extranjero)"
+    }
+   ],
    "nacimiento": "1684-02-22",
    "edad_jun_1722": 38,
    "parentesco": "Padre: Luis de Lorena, conde de Armagnac, gran caballerizo",
@@ -545,6 +831,15 @@
    "casa_id": "rohan-soubise",
    "casa_materna_id": "rohan-chabot",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1674-06-26",
    "edad_jun_1722": 47,
    "parentesco": "Padre: François de Rohan, príncipe de Soubise",
@@ -562,6 +857,15 @@
    "casa_id": "rohan-guemene",
    "casa_materna_id": "schomberg",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1655-09-30",
    "edad_jun_1722": 66,
    "parentesco": "Hijo de Charles II de Rohan, IV duque de Montbazon, y de Jeanne Armande de Schomberg",
@@ -579,6 +883,15 @@
    "casa_id": "mareschal",
    "casa_materna_id": "sel",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "calais",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1658",
    "edad_jun_1722": 63,
    "parentesco": "Hijo",
@@ -596,6 +909,15 @@
    "casa_id": "dodart",
    "casa_materna_id": "bouland",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1664",
    "edad_jun_1722": 57,
    "parentesco": "Padre: Denis Dodart, médico y botánico de la Academia de Ciencias",
@@ -613,6 +935,15 @@
    "casa_id": "de-cotte",
    "casa_materna_id": "toullet",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1656",
    "edad_jun_1722": 65,
    "parentesco": "Padre: Familia de arquitectos y maestros de obras",
@@ -630,6 +961,15 @@
    "casa_id": "lalande",
    "casa_materna_id": "dumoustier",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1657-12-15",
    "edad_jun_1722": 64,
    "parentesco": "Padre: Michel Lalande, sastre",
@@ -647,6 +987,15 @@
    "casa_id": "couperin",
    "casa_materna_id": "guerin-paris",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1668-11-10",
    "edad_jun_1722": 53,
    "parentesco": "Padre: Charles Couperin, organista de Saint-Gervais",
@@ -664,6 +1013,21 @@
    "casa_id": "schaub",
    "casa_materna_id": "ketterlin",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "basilea",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "confederacion-helvetica",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "gran-bretana",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Naturalizado súbdito británico en 1720"
+    }
+   ],
    "nacimiento": "1690",
    "edad_jun_1722": 31,
    "parentesco": "Hijo",
@@ -681,6 +1045,21 @@
    "casa_id": "borbon-espana",
    "casa_materna_id": "wittelsbach-baviera",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Rey de España desde 1700"
+    }
+   ],
    "nacimiento": "1683-12-19",
    "edad_jun_1722": 38,
    "parentesco": "Padre: Luis, el Gran Delfín",
@@ -698,6 +1077,15 @@
    "casa_id": "la-tremoille",
    "casa_materna_id": "motier-la-fayette",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1708-01-14",
    "edad_jun_1722": 14,
    "parentesco": "Padre: Charles Louis Bretagne, duque de La Trémoille",
@@ -715,6 +1103,15 @@
    "casa_id": "la-vieuville",
    "casa_materna_id": "la-chaussee-deu",
    "casa_alianza_id": "baudean-parabere",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1693-10-06",
    "edad_jun_1722": 28,
    "parentesco": "Padre: René François, marqués de La Vieuville",
@@ -732,6 +1129,15 @@
    "casa_id": "blonel-haraucourt",
    "casa_materna_id": "falcoz-la-blache",
    "casa_alianza_id": "entragues-phalaris",
+   "ciudad_nacimiento_id": "saint-marcellin",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1697",
    "edad_jun_1722": 24,
    "parentesco": "Padre: Claude Balthazar Blonel, marqués d'Haraucourt",
@@ -749,6 +1155,15 @@
    "casa_id": "taschereau-linieres",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1658",
    "edad_jun_1722": 63,
    "parentesco": "",
@@ -766,6 +1181,15 @@
    "casa_id": "albert-luynes",
    "casa_materna_id": "courcillon",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1695",
    "edad_jun_1722": 27,
    "parentesco": "Hijo de Honoré-Charles d'Albert de Luynes, duque de Montfort (†1704)",
@@ -783,6 +1207,15 @@
    "casa_id": "la-porte-mazarin",
    "casa_materna_id": "mancini",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1666",
    "edad_jun_1722": 56,
    "parentesco": "Hijo de Armand-Charles de La Porte de La Meilleraye, duque de Mazarin",
@@ -800,6 +1233,15 @@
    "casa_id": "la-tour-dauvergne",
    "casa_materna_id": "mancini",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1668",
    "edad_jun_1722": 54,
    "parentesco": "Hijo de Godefroy-Maurice de La Tour d'Auvergne, duque de Bouillon (†1721)",
@@ -817,6 +1259,15 @@
    "casa_id": "mancini",
    "casa_materna_id": "damas-thianges",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1676",
    "edad_jun_1722": 46,
    "parentesco": "Hijo de Philippe-Julien Mancini, duque de Nevers (sobrino de Mazarino, †1707)",
@@ -834,6 +1285,15 @@
    "casa_id": "la-tour-dauvergne",
    "casa_materna_id": "mancini",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1679",
    "edad_jun_1722": 43,
    "parentesco": "Hijo de Godefroy-Maurice de La Tour d'Auvergne, duque de Bouillon",
@@ -851,6 +1311,15 @@
    "casa_id": "harcourt",
    "casa_materna_id": "brulart",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1689",
    "edad_jun_1722": 33,
    "parentesco": "Hijo de Henri d'Harcourt, I duque y mariscal de Harcourt (embajador en España, †1718)",
@@ -868,6 +1337,15 @@
    "casa_id": "crussol-uzes",
    "casa_materna_id": "sainte-maure",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1675-12-29",
    "edad_jun_1722": 46,
    "parentesco": "Hijo de Emmanuel II de Crussol, V/VI duque de Uzès, y de Marie-Julie de Sainte-Maure",
@@ -885,6 +1363,15 @@
    "casa_id": "vignerot-richelieu",
    "casa_materna_id": "acigne",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1696-03-13",
    "edad_jun_1722": 26,
    "parentesco": "Hijo de Armand-Jean de Vignerot du Plessis, II duque de Richelieu (†1715), y de Anne-Marguerite d'Acigné (†1698)",
@@ -902,6 +1389,15 @@
    "casa_id": "gramont",
    "casa_materna_id": "castelnau",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1671",
    "edad_jun_1722": 51,
    "parentesco": "Hijo de Antoine-Charles IV de Gramont, III duque de Gramont (†1720)",
@@ -919,6 +1415,15 @@
    "casa_id": "rohan-soubise",
    "casa_materna_id": "rohan-chabot",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1669",
    "edad_jun_1722": 53,
    "parentesco": "Hijo de François de Rohan, príncipe de Soubise (†1712)",
@@ -936,6 +1441,15 @@
    "casa_id": "beauvilliers",
    "casa_materna_id": "gere-rance",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1684",
    "edad_jun_1722": 38,
    "parentesco": "Hijo de François de Beauvilliers, I duque de Saint-Aignan (†1687)",
@@ -953,6 +1467,15 @@
    "casa_id": "albert-chaulnes",
    "casa_materna_id": "colbert",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "saint-germain-en-laye",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1676",
    "edad_jun_1722": 46,
    "parentesco": "Hijo de Charles-Honoré d'Albert, duque de Chevreuse y de Luynes (†1712)",
@@ -970,6 +1493,15 @@
    "casa_id": "rochechouart-mortemart",
    "casa_materna_id": "colbert",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1681",
    "edad_jun_1722": 41,
    "parentesco": "Hijo de Louis de Rochechouart, III duque de Mortemart (hijo del mariscal de Vivonne y sobrino de Mme de Montespan, †1688)",
@@ -987,6 +1519,15 @@
    "casa_id": "la-rochefoucauld",
    "casa_materna_id": "plessis-liancourt",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1663",
    "edad_jun_1722": 59,
    "parentesco": "Hijo de François VII de La Rochefoucauld, III duque de La Rochefoucauld (favorito de Luis XIV, †1714)",
@@ -1004,6 +1545,15 @@
    "casa_id": "la-croix-castries",
    "casa_materna_id": "bonzi",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1663",
    "edad_jun_1722": 59,
    "parentesco": "Hijo de René-Gaspard de La Croix, marqués de Castries (†1674)",
@@ -1021,6 +1571,15 @@
    "casa_id": "mesmes",
    "casa_materna_id": "bertrand-baziniere",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1661",
    "edad_jun_1722": 61,
    "parentesco": "Hijo de Jean-Jacques de Mesmes, conde d'Avaux (Presidente a mortero en París, †1688)",
@@ -1038,6 +1597,15 @@
    "casa_id": "camus-pontcarre",
    "casa_materna_id": "le-prevost",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1667",
    "edad_jun_1722": 55,
    "parentesco": "Hijo de Nicolas Camus de Pontcarré, consejero en el Parlamento de París",
@@ -1055,6 +1623,15 @@
    "casa_id": "gillet-la-caze",
    "casa_materna_id": "mullet",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1652",
    "edad_jun_1722": 70,
    "parentesco": "Hijo de Pierre de Gillet de La Caze",
@@ -1072,6 +1649,15 @@
    "casa_id": "bertier-montrabe",
    "casa_materna_id": "du-cup",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1655",
    "edad_jun_1722": 67,
    "parentesco": "Hijo de Jean-Étienne de Bertier, presidente en el Parlamento de Toulouse",
@@ -1089,6 +1675,15 @@
    "casa_id": "grammont-vacheres",
    "casa_materna_id": "bailly",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1665",
    "edad_jun_1722": 57,
    "parentesco": "Hijo de Claude de Grammont",
@@ -1106,6 +1701,15 @@
    "casa_id": "berbisey",
    "casa_materna_id": "brulart",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1663",
    "edad_jun_1722": 59,
    "parentesco": "Hijo de Pierre de Berbisey, Presidente a mortero en Dijon",
@@ -1123,6 +1727,15 @@
    "casa_id": "le-bret",
    "casa_materna_id": "veydeau-grandmont",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "flacourt",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1675",
    "edad_jun_1722": 47,
    "parentesco": "Hijo de Pierre-Cardin Le Bret (Primer Presidente e Intendente en Aix, †1710)",
@@ -1140,6 +1753,15 @@
    "casa_id": "brilhac",
    "casa_materna_id": "nouzieres",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1668",
    "edad_jun_1722": 54,
    "parentesco": "Hijo de Pierre de Brilhac, consejero en el Parlamento de París",
@@ -1157,6 +1779,15 @@
    "casa_id": "fenoyl",
    "casa_materna_id": "varennes",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1668",
    "edad_jun_1722": 54,
    "parentesco": "Hijo de Claude de Fenoyl, capitán en el regimiento de Lyonnais",
@@ -1174,6 +1805,15 @@
    "casa_id": "pollinchove",
    "casa_materna_id": "du-chambge",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1675",
    "edad_jun_1722": 47,
    "parentesco": "Hijo de Jacques-Martin de Pollinchove (Primer Presidente fundador del Parlamento de Flandes, †1714)",
@@ -1191,6 +1831,15 @@
    "casa_id": "chasot",
    "casa_materna_id": "corberon",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1658",
    "edad_jun_1722": 64,
    "parentesco": "Hijo de Bénigne Chasot, procurador general en el Parlamento de Metz",
@@ -1208,6 +1857,15 @@
    "casa_id": "jobelot-montureux",
    "casa_materna_id": "montureux",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1650",
    "edad_jun_1722": 72,
    "parentesco": "Hijo de Claude-Baptiste Jobelot",
@@ -1225,6 +1883,15 @@
    "casa_id": "corberon",
    "casa_materna_id": "turgis",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1654",
    "edad_jun_1722": 68,
    "parentesco": "Hijo de Nicolas de Corberon, abogado general en el Parlamento de Metz",
@@ -1242,6 +1909,15 @@
    "casa_id": "noailles",
    "casa_materna_id": "boyer",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "cros-de-montvert",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1651",
    "edad_jun_1722": 71,
    "parentesco": "Hijo de Anne de Noailles, I duque de Noailles (†1678)",
@@ -1259,6 +1935,15 @@
    "casa_id": "rohan-guemene",
    "casa_materna_id": "cochefilet-vaucelas",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1695",
    "edad_jun_1722": 27,
    "parentesco": "Hijo de Charles III de Rohan, príncipe de Guémené y duque de Montbazon (p33)",
@@ -1276,6 +1961,15 @@
    "casa_id": "thiard-bissy",
    "casa_materna_id": "neucheze",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "pierre-de-bresse",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1657",
    "edad_jun_1722": 65,
    "parentesco": "Hijo de Claude de Thiard, conde de Bissy",
@@ -1293,6 +1987,15 @@
    "casa_id": "soanen",
    "casa_materna_id": "sirmond",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "riom",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1647",
    "edad_jun_1722": 75,
    "parentesco": "Hijo de Mathieu Soanen, procurador en el présidial de Riom",
@@ -1310,6 +2013,15 @@
    "casa_id": "colbert",
    "casa_materna_id": "beraud",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1667",
    "edad_jun_1722": 55,
    "parentesco": "Hijo de Charles Colbert, marqués de Croissy (Secretario de Estado de Asuntos Exteriores, †1696)",
@@ -1327,6 +2039,15 @@
    "casa_id": "neufville-villeroy",
    "casa_materna_id": "cosse-brissac",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1677",
    "edad_jun_1722": 45,
    "parentesco": "Hijo de François de Neufville, II duque y mariscal de Villeroy (Gobernador de Luis XV, p09)",
@@ -1344,6 +2065,15 @@
    "casa_id": "la-tour-dauvergne",
    "casa_materna_id": "hohenzollern",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1671",
    "edad_jun_1722": 51,
    "parentesco": "Hijo de Frédéric-Maurice de La Tour d'Auvergne, conde de Auvergne",
@@ -1361,6 +2091,15 @@
    "casa_id": "belsunce",
    "casa_materna_id": "caumont-lauzun",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "chateau-la-force",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1671",
    "edad_jun_1722": 51,
    "parentesco": "Hijo de Armand de Belsunce, marqués de Castelmoron",
@@ -1378,6 +2117,15 @@
    "casa_id": "voyer-dargenson",
    "casa_materna_id": "houllier-poyade",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1656",
    "edad_jun_1722": 66,
    "parentesco": "Hijo de René II de Voyer de Paulmy, marqués d'Argenson (embajador en Venecia)",
@@ -1395,6 +2143,15 @@
    "casa_id": "beauvau",
    "casa_materna_id": "campet-saujon",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "chateau-du-rivau",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1664",
    "edad_jun_1722": 58,
    "parentesco": "Hijo de Jacques de Beauvau, marqués du Rivau",
@@ -1412,6 +2169,15 @@
    "casa_id": "la-vergne-tressan",
    "casa_materna_id": "beon-masses",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "tressan",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1670",
    "edad_jun_1722": 52,
    "parentesco": "Hijo de Jérôme de La Vergne, marqués de Tressan",
@@ -1429,6 +2195,21 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": "borbon-espana",
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Princesa de Asturias por matrimonio (enero de 1722)"
+    }
+   ],
    "nacimiento": "1709-12-11",
    "edad_jun_1722": 12,
    "parentesco": "Hija del Regente",
@@ -1446,6 +2227,15 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1714-12-18",
    "edad_jun_1722": 7,
    "parentesco": "Hija del Regente",
@@ -1463,6 +2253,21 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": "este",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "modena",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Princesa heredera de Módena por matrimonio con Francisco III de Este (1720)"
+    }
+   ],
    "nacimiento": "1700-10-20",
    "edad_jun_1722": 21,
    "parentesco": "Hija del Regente",
@@ -1480,6 +2285,15 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1698-08-13",
    "edad_jun_1722": 23,
    "parentesco": "Hija del Regente",
@@ -1497,6 +2311,15 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1716-06-27",
    "edad_jun_1722": 5,
    "parentesco": "Hija menor del Regente",
@@ -1514,6 +2337,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1709-06-15",
    "edad_jun_1722": 13,
    "parentesco": "Hermano de Monsieur le Duc",
@@ -1531,6 +2363,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1695-06-23",
    "edad_jun_1722": 26,
    "parentesco": "Hermana de Monsieur le Duc",
@@ -1548,6 +2389,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1703-01-15",
    "edad_jun_1722": 19,
    "parentesco": "Hermana de Monsieur le Duc",
@@ -1565,6 +2415,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1705-09-15",
    "edad_jun_1722": 16,
    "parentesco": "Hermana de Monsieur le Duc",
@@ -1582,6 +2441,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "borbon-legitimados",
    "casa_alianza_id": "borbon-conti",
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1693-11-22",
    "edad_jun_1722": 28,
    "parentesco": "Hermana de Monsieur le Duc; esposa del príncipe de Conti",
@@ -1599,6 +2467,15 @@
    "casa_id": "borbon-conde",
    "casa_materna_id": "wittelsbach-palatinado",
    "casa_alianza_id": "borbon-conti",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1666-02-01",
    "edad_jun_1722": 56,
    "parentesco": "Madre del príncipe de Conti",
@@ -1616,6 +2493,15 @@
    "casa_id": "borbon-conti",
    "casa_materna_id": "borbon-conde",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1696-11-02",
    "edad_jun_1722": 25,
    "parentesco": "Hermana del príncipe de Conti",
@@ -1633,6 +2519,15 @@
    "casa_id": "borbon-maine",
    "casa_materna_id": "borbon-conde",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1700-03-04",
    "edad_jun_1722": 22,
    "parentesco": "Hijo mayor del duque de Maine",
@@ -1650,6 +2545,15 @@
    "casa_id": "borbon-maine",
    "casa_materna_id": "borbon-conde",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1701-10-15",
    "edad_jun_1722": 20,
    "parentesco": "Hijo del duque de Maine",
@@ -1667,6 +2571,22 @@
    "casa_id": "wittelsbach-palatinado",
    "casa_materna_id": "gonzaga",
    "casa_alianza_id": "borbon-conde",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "palatinado",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Princesa palatina de nacimiento"
+    },
+    {
+     "id": "francia",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Princesa de Condé por matrimonio (1663)"
+    }
+   ],
    "nacimiento": "1648-03-13",
    "edad_jun_1722": 74,
    "parentesco": "Abuela de Monsieur le Duc; madre de la duquesa de Maine y de la princesa viuda de Conti",
@@ -1684,6 +2604,15 @@
    "casa_id": "paris",
    "casa_materna_id": "trenonay",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "moirans",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1684-04-10",
    "edad_jun_1722": 38,
    "parentesco": "Padre: Jean Pâris",
@@ -1701,6 +2630,15 @@
    "casa_id": "paris",
    "casa_materna_id": "trenonay",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "moirans",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1668-02-09",
    "edad_jun_1722": 54,
    "parentesco": "Padre: Jean Pâris",
@@ -1718,6 +2656,15 @@
    "casa_id": "bernard",
    "casa_materna_id": "le-silleur",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "sancerre",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1651-11-28",
    "edad_jun_1722": 70,
    "parentesco": "Padre: Samuel Bernard (pintor)",
@@ -1735,6 +2682,15 @@
    "casa_id": "crozat",
    "casa_materna_id": "saporta",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "toulouse",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1665-03-14",
    "edad_jun_1722": 57,
    "parentesco": "Padre: Antoine Crozat (mercader de Toulouse)",
@@ -1752,6 +2708,22 @@
    "casa_id": "law-lauriston",
    "casa_materna_id": "campbell",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "edimburgo",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "escocia",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Nacido en el Reino de Escocia (Gran Bretaña desde 1707)"
+    },
+    {
+     "id": "francia",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Cartas de naturalización francesa (1716)"
+    }
+   ],
    "nacimiento": "1671-04-21",
    "edad_jun_1722": 51,
    "parentesco": "Padre: William Law",
@@ -1769,6 +2741,21 @@
    "casa_id": "lawless",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "irlanda",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "irlanda",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "probable",
+     "nota": "Al servicio militar y diplomático de Felipe V"
+    }
+   ],
    "nacimiento": "1676",
    "edad_jun_1722": 45,
    "parentesco": "",
@@ -1786,6 +2773,16 @@
    "casa_id": "massei",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "montepulciano",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "toscana",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Al servicio diplomático de la Santa Sede"
+    }
+   ],
    "nacimiento": "1663-01-02",
    "edad_jun_1722": 59,
    "parentesco": "Padre: Lorenzo Massei",
@@ -1803,6 +2800,15 @@
    "casa_id": "pentenriedter",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "sacro-imperio",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1678",
    "edad_jun_1722": 44,
    "parentesco": "",
@@ -1820,6 +2826,15 @@
    "casa_id": "hop",
    "casa_materna_id": "hooft",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "amsterdam",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "provincias-unidas",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1685",
    "edad_jun_1722": 36,
    "parentesco": "Padre: Jacob Hop (pensionario de Ámsterdam)",
@@ -1837,6 +2852,15 @@
    "casa_id": "marguenat-courcelles",
    "casa_materna_id": "passart",
    "casa_alianza_id": "lambert",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1647",
    "edad_jun_1722": 74,
    "parentesco": "Padre: Étienne de Marguenat, señor de Courcelles",
@@ -1854,6 +2878,15 @@
    "casa_id": "guerin-tencin",
    "casa_materna_id": "buffevent",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "grenoble",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1682-04-27",
    "edad_jun_1722": 40,
    "parentesco": "Padre: Antoine Guérin, señor de Tencin (presidente en Grenoble)",
@@ -1871,6 +2904,15 @@
    "casa_id": "foix-rabat",
    "casa_materna_id": "podenas",
    "casa_alianza_id": "sabran",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1693",
    "edad_jun_1722": 28,
    "parentesco": "Padre: François-Gaston de Foix, conde de Rabat",
@@ -1888,6 +2930,15 @@
    "casa_id": "rohan-soubise",
    "casa_materna_id": "levis",
    "casa_alianza_id": "hostun-tallard",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1699-01-17",
    "edad_jun_1722": 23,
    "parentesco": "Padre: Hercule-Mériadec de Rohan, príncipe de Soubise (p54)",
@@ -1905,6 +2956,15 @@
    "casa_id": "alegre",
    "casa_materna_id": "garaud",
    "casa_alianza_id": "recourt-rupelmonde",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1688",
    "edad_jun_1722": 33,
    "parentesco": "Padre: Yves d'Alègre, marqués d'Alègre",
@@ -1922,6 +2982,15 @@
    "casa_id": "couvreur",
    "casa_materna_id": "bouly",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "damery",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1692-04-05",
    "edad_jun_1722": 30,
    "parentesco": "Padre: Robert Couvreur (sombrerero)",
@@ -1939,6 +3008,15 @@
    "casa_id": "blouin",
    "casa_materna_id": "senechal",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1660",
    "edad_jun_1722": 62,
    "parentesco": "Padre: Jérôme Blouin (ayuda de cámara de Luis XIV)",
@@ -1956,6 +3034,15 @@
    "casa_id": "bachelier",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1685",
    "edad_jun_1722": 36,
    "parentesco": "",
@@ -1973,6 +3060,15 @@
    "casa_id": "estrees",
    "casa_materna_id": "morin",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1660-11-30",
    "edad_jun_1722": 61,
    "parentesco": "Padre: Jean II d'Estrées, mariscal de Francia (†1707)",
@@ -1990,6 +3086,22 @@
    "casa_id": "fitzjames",
    "casa_materna_id": "churchill",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "moulins",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "inglaterra",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Casa Estuardo (nacido en Moulins durante el exilio)"
+    },
+    {
+     "id": "francia",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Naturalizado francés por cartas patentes (1703)"
+    }
+   ],
    "nacimiento": "1670-08-21",
    "edad_jun_1722": 51,
    "parentesco": "Padre: Jacobo II de Inglaterra (†1701)",
@@ -2007,6 +3119,15 @@
    "casa_id": "le-bovier",
    "casa_materna_id": "corneille",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "ruan",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1657-02-11",
    "edad_jun_1722": 65,
    "parentesco": "Padre: François Le Bovier de Fontenelle (abogado en Ruan)",
@@ -2024,6 +3145,15 @@
    "casa_id": "secondat-montesquieu",
    "casa_materna_id": "pesnel",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "la-brede",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1689-01-18",
    "edad_jun_1722": 33,
    "parentesco": "Padre: Jacques de Secondat",
@@ -2041,6 +3171,15 @@
    "casa_id": "arouet",
    "casa_materna_id": "daumard",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1694-11-21",
    "edad_jun_1722": 27,
    "parentesco": "Padre: François Arouet (notario del Châtelet, †1722)",
@@ -2058,6 +3197,15 @@
    "casa_id": "borbon-legitimados",
    "casa_materna_id": "la-baume-le-blanc",
    "casa_alianza_id": "borbon-conti",
+   "ciudad_nacimiento_id": "vincennes",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1666-10-02",
    "edad_jun_1722": 55,
    "parentesco": "Padre: Luis XIV de Francia",
@@ -2075,6 +3223,15 @@
    "casa_id": "melun-epinoy",
    "casa_materna_id": "lorena",
    "casa_alianza_id": "rohan-soubise",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1698",
    "edad_jun_1722": 23,
    "parentesco": "Padre: Louis I de Melun, príncipe de Épinoy",
@@ -2092,6 +3249,15 @@
    "casa_id": "biaudos-casteja",
    "casa_materna_id": "guillerme",
    "casa_alianza_id": "salomon-la-lande",
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1672-12-18",
    "edad_jun_1722": 49,
    "parentesco": "Padre: Jean-Baptiste de Biaudos de Castéja (familia de Castéja)",
@@ -2109,6 +3275,15 @@
    "casa_id": "noailles",
    "casa_materna_id": "bournonville",
    "casa_alianza_id": "pardaillan-gondrin",
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1688-05-06",
    "edad_jun_1722": 34,
    "parentesco": "Padre: Anne-Jules de Noailles, mariscal duque de Noailles",
@@ -2126,6 +3301,15 @@
    "casa_id": "aubigne",
    "casa_materna_id": "pietre",
    "casa_alianza_id": "noailles",
+   "ciudad_nacimiento_id": "cognac",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1684-05-05",
    "edad_jun_1722": 38,
    "parentesco": "Padre: Charles d'Aubigné, conde d'Aubigné (hermano de Mme de Maintenon)",
@@ -2143,6 +3327,15 @@
    "casa_id": "rocque-varengeville",
    "casa_materna_id": "courtin",
    "casa_alianza_id": "villars",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1682",
    "edad_jun_1722": 39,
    "parentesco": "Padre: Jacques Rocque de Varengeville",
@@ -2160,6 +3353,15 @@
    "casa_id": "albert-luynes",
    "casa_materna_id": "rohan-guemene",
    "casa_alianza_id": "scaglia-verrua",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1670-01-18",
    "edad_jun_1722": 52,
    "parentesco": "Padre: Louis-Charles d'Albert, II duque de Luynes",
@@ -2177,6 +3379,15 @@
    "casa_id": "cordier-launay",
    "casa_materna_id": "delaunay",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1684-08-30",
    "edad_jun_1722": 37,
    "parentesco": "Padre: Claude Cordier (pintor emigrado a Inglaterra)",
@@ -2194,6 +3405,15 @@
    "casa_id": "balbis-vernone",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "saboya-cerdena",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1668",
    "edad_jun_1722": 54,
    "parentesco": "Padre: Por verificar",
@@ -2211,6 +3431,15 @@
    "casa_id": "foscarini",
    "casa_materna_id": "ruzzini",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "venecia",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "venecia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1671-03-16",
    "edad_jun_1722": 51,
    "parentesco": "Padre: Nicolò Foscarini (rama de San Stae)",
@@ -2228,6 +3457,15 @@
    "casa_id": "dolgorukov",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "rusia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1672",
    "edad_jun_1722": 49,
    "parentesco": "Padre: Príncipe Luká Fiódorovich Dolgorúkov",
@@ -2245,6 +3483,16 @@
    "casa_id": "chambrier",
    "casa_materna_id": "chambrier",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "neuchatel",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "neuchatel",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Súbdito de Neuchâtel y representante de Prusia"
+    }
+   ],
    "nacimiento": "1686-07-31",
    "edad_jun_1722": 35,
    "parentesco": "Padre: François de Chambrier",
@@ -2262,6 +3510,15 @@
    "casa_id": "gedda",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "visby",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "suecia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1675",
    "edad_jun_1722": 46,
    "parentesco": "Padre: Por verificar",
@@ -2279,6 +3536,15 @@
    "casa_id": "cunha",
    "casa_materna_id": "vilhena",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "lisboa",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "portugal",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1662-01-25",
    "edad_jun_1722": 60,
    "parentesco": "Padre: António Álvares da Cunha",
@@ -2296,6 +3562,15 @@
    "casa_id": "paris",
    "casa_materna_id": "trenonay",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "moirans",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1690-08-03",
    "edad_jun_1722": 31,
    "parentesco": "Padre: Jean Pâris (posadero de Moirans)",
@@ -2313,6 +3588,15 @@
    "casa_id": "paris",
    "casa_materna_id": "trenonay",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "moirans",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1670-08-12",
    "edad_jun_1722": 51,
    "parentesco": "Padre: Jean Pâris",
@@ -2330,6 +3614,15 @@
    "casa_id": "crozat",
    "casa_materna_id": "saporta",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "toulouse",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1655-04-24",
    "edad_jun_1722": 67,
    "parentesco": "Padre: Antoine Crozat (mercader capitoul de Toulouse)",
@@ -2347,6 +3640,15 @@
    "casa_id": "castanier",
    "casa_materna_id": "raynaud",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "carcassonne",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1676",
    "edad_jun_1722": 45,
    "parentesco": "Padre: Guillaume III Castanier (mercader pañero en Carcassonne)",
@@ -2364,6 +3666,15 @@
    "casa_id": "savalette",
    "casa_materna_id": "bonneau",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1683-02-15",
    "edad_jun_1722": 39,
    "parentesco": "Padre: Pierre Savalette (notario en el Châtelet de París)",
@@ -2381,6 +3692,15 @@
    "casa_id": "thellusson",
    "casa_materna_id": "guiguer",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "ginebra",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "ginebra",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1690-10-14",
    "edad_jun_1722": 31,
    "parentesco": "Padre: Théophile Thellusson",
@@ -2398,6 +3718,15 @@
    "casa_id": "aguesseau",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "limoges",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1668-11-27",
    "edad_jun_1722": 53,
    "parentesco": "",
@@ -2415,6 +3744,15 @@
    "casa_id": "fleuriau",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1686-10-30",
    "edad_jun_1722": 35,
    "parentesco": "",
@@ -2432,6 +3770,15 @@
    "casa_id": "voyer-dargenson",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1696-08-16",
    "edad_jun_1722": 25,
    "parentesco": "",
@@ -2449,6 +3796,15 @@
    "casa_id": "joly-fleury",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1675-11-11",
    "edad_jun_1722": 46,
    "parentesco": "",
@@ -2466,6 +3822,15 @@
    "casa_id": "nicolay",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1658",
    "edad_jun_1722": 64,
    "parentesco": "",
@@ -2483,9 +3848,25 @@
    "casa_id": "castagnere-chateauneuf",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "chambery",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "saboya-cerdena",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Nacido en Chambéry, Ducado de Saboya"
+    },
+    {
+     "id": "francia",
+     "rol": "naturalizado",
+     "conf": "confirmado",
+     "nota": "Magistrado, embajador de Francia y Prévôt des marchands de París"
+    }
+   ],
    "nacimiento": "1644",
    "edad_jun_1722": 77,
-   "parentesco": "",
+   "parentesco": "Padre: Jacques-Louis de Castagnéry, barón de Châteauneuf",
    "situacion_1722": "Prévôt des marchands al frente del Hôtel de Ville de París",
    "presencia_versalles": "ocasional",
    "verificacion": "por verificar",
@@ -2500,6 +3881,15 @@
    "casa_id": "franquetot-coigny",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "coigny",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1670-03-16",
    "edad_jun_1722": 52,
    "parentesco": "",
@@ -2517,6 +3907,15 @@
    "casa_id": "bidal-asfeld",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1667-07-02",
    "edad_jun_1722": 54,
    "parentesco": "",
@@ -2534,6 +3933,15 @@
    "casa_id": "borbon-orleans",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "chilly-mazarin",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1702-08-28",
    "edad_jun_1722": 19,
    "parentesco": "",
@@ -2551,6 +3959,15 @@
    "casa_id": "aumont",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1667-06-19",
    "edad_jun_1722": 54,
    "parentesco": "",
@@ -2568,9 +3985,18 @@
    "casa_id": "potier-gesvres",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1655-07-15",
    "edad_jun_1722": 66,
-   "parentesco": "",
+   "parentesco": "Padre: Léon Potier, primer duque de Gesvres",
    "situacion_1722": "Uno de los 4 Premiers Gentilshommes de la Chambre y Gobernador de París",
    "presencia_versalles": "reside",
    "verificacion": "verificado",
@@ -2585,6 +4011,15 @@
    "casa_id": "sanguin-livry",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1648",
    "edad_jun_1722": 74,
    "parentesco": "",
@@ -2602,6 +4037,15 @@
    "casa_id": "beringhen",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1651-10-20",
    "edad_jun_1722": 70,
    "parentesco": "",
@@ -2619,6 +4063,15 @@
    "casa_id": "dreux-breze",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1677",
    "edad_jun_1722": 45,
    "parentesco": "",
@@ -2636,6 +4089,15 @@
    "casa_id": "bouchet-sourches",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1666",
    "edad_jun_1722": 56,
    "parentesco": "",
@@ -2653,6 +4115,15 @@
    "casa_id": "montesquiou",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1651",
    "edad_jun_1722": 71,
    "parentesco": "",
@@ -2670,6 +4141,15 @@
    "casa_id": "montboissier-canillac",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1673",
    "edad_jun_1722": 49,
    "parentesco": "",
@@ -2687,6 +4167,15 @@
    "casa_id": "rouvroy-saint-simon",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1698-07-29",
    "edad_jun_1722": 23,
    "parentesco": "Padre: Louis de Rouvroy, duque de Saint-Simon (p22)",
@@ -2704,6 +4193,15 @@
    "casa_id": "chalon-du-ble",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "chalon-sur-saone",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1652-01-24",
    "edad_jun_1722": 70,
    "parentesco": "",
@@ -2721,6 +4219,15 @@
    "casa_id": "hostun-tallard",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "lyon",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1652-02-14",
    "edad_jun_1722": 70,
    "parentesco": "",
@@ -2738,6 +4245,15 @@
    "casa_id": "colbert",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1665-09-14",
    "edad_jun_1722": 56,
    "parentesco": "",
@@ -2755,6 +4271,15 @@
    "casa_id": "le-peletier-houssaye",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1663-03-25",
    "edad_jun_1722": 59,
    "parentesco": "",
@@ -2772,6 +4297,16 @@
    "casa_id": "le-moyne",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "montreal",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado",
+     "nota": "Nacido en Nueva Francia"
+    }
+   ],
    "nacimiento": "1680-02-23",
    "edad_jun_1722": 42,
    "parentesco": "",
@@ -2789,6 +4324,15 @@
    "casa_id": "le-blond-de-la-tour",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1673",
    "edad_jun_1722": 49,
    "parentesco": "",
@@ -2806,6 +4350,15 @@
    "casa_id": "raudot",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1679",
    "edad_jun_1722": 43,
    "parentesco": "",
@@ -2823,6 +4376,15 @@
    "casa_id": "romanov",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "moscu",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "rusia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1672-06-09",
    "edad_jun_1722": 50,
    "parentesco": "",
@@ -2840,6 +4402,15 @@
    "casa_id": "campredon",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "anduze",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1672",
    "edad_jun_1722": 50,
    "parentesco": "",
@@ -2857,6 +4428,15 @@
    "casa_id": "taschereau-linieres",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "tours",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1673-03-15",
    "edad_jun_1722": 49,
    "parentesco": "Padre: Jean Taschereau de Baudry",
@@ -2874,6 +4454,15 @@
    "casa_id": "fagon",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1680",
    "edad_jun_1722": 41,
    "parentesco": "Padre: Guy-Crescent Fagon, primer médico de Luis XIV",
@@ -2891,6 +4480,15 @@
    "casa_id": "marais",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1665",
    "edad_jun_1722": 56,
    "parentesco": "Padre: Renault Marais, procurador en el Grand Châtelet",
@@ -2908,6 +4506,15 @@
    "casa_id": "lefevre-dormesson",
    "casa_materna_id": null,
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1681",
    "edad_jun_1722": 40,
    "parentesco": "Padre: André Lefèvre d'Ormesson, intendente de Lyon",
@@ -2920,11 +4527,20 @@
   {
    "id": "jose-maria-tellez-giron",
    "nombre": "José María Téllez-Girón, duque de Osuna",
-   "titulo": "Duque de Osuna",
+   "titulo": "7.º duque de Osuna, marqués de Peñafiel, conde de Ureña y Grande de España",
    "rama": "Téllez-Girón",
    "casa_id": "tellez-giron",
    "casa_materna_id": "benavides",
    "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "madrid",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
    "nacimiento": "1685-05-25",
    "edad_jun_1722": 37,
    "parentesco": "Padre: Gaspar Téllez-Girón, 5.º duque de Osuna",

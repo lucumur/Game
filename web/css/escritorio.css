@@ -1827,3 +1827,8 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 /* Explicaciones de los partidos en la barra lateral */
 .gab-fac-explicacion-tit{display:grid;gap:1px;min-width:0}
 .gab-fac-explicacion>.gab-exp-carta{margin:0 8px 8px}
+
+/* Poblaciones y nacionalidades */
+.pob-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.pob-chip[aria-pressed="true"]{background:var(--gilt);color:#141b2d;border-color:var(--gilt);font-weight:600}
+.nac-tag{display:inline-block;padding:1px 6px;border-radius:10px;font-size:.75rem;border:1px solid var(--line);color:var(--muted)}

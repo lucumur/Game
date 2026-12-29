@@ -755,6 +755,135 @@ function openFichaSimbolo(sid,reset=false){
   },reset);
 }
 
+function renderNacFilter(){
+  const fn=$("#f-nac"); if(!fn||typeof NACIONALIDADES==="undefined")return;
+  const cur=fn.value; fn.innerHTML="";
+  fn.append(el("option",{value:""},"Toda nacionalidad"));
+  NACIONALIDADES.slice().sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).forEach(n=>{
+    fn.append(el("option",{value:n.id},n.nombre));
+  });
+  fn.value=cur;
+}
+function ciudadNacimientoEl(c){
+  const pop=c.ciudad_nacimiento_id&&typeof getPoblacion==="function"?getPoblacion(c.ciudad_nacimiento_id):null;
+  const conf=c.ciudad_nacimiento_conf;
+  const wrap=el("div",{class:"jer-subs"});
+  if(pop){
+    const btn=el("button",{type:"button",class:"btn sm",onclick:()=>openFichaPoblacion(pop.id)},pop.nombre);
+    wrap.append(btn);
+    if(c.ciudad_nacimiento_nota)wrap.append(el("span",{class:"note"},c.ciudad_nacimiento_nota));
+    if(conf&&conf!=="confirmado")wrap.append(el("span",{class:"ap-tag conf",title:"Confianza histórica: "+conf},conf));
+    return wrap;
+  }
+  return el("span",{class:"note"},c.ciudad_nacimiento_nota||"Por verificar");
+}
+function nacionalidadesEl(c){
+  const ns=Array.isArray(c.nacionalidades)?c.nacionalidades:[];
+  if(!ns.length)return null;
+  const wrap=el("div",{class:"jer-subs"});
+  ns.forEach(n=>{
+    const info=typeof getNacionalidad==="function"?getNacionalidad(n.id):null;
+    const label=(info?info.nombre:n.id)+(n.rol==="naturalizado"?" (naturalizado)":"");
+    const btn=el("button",{type:"button",class:"btn sm",title:n.nota||info?.nota||label,onclick:()=>openFichaNacionalidad(n.id)},label);
+    wrap.append(btn);
+  });
+  return wrap;
+}
+function openFichaPoblacion(popId,reset=false){
+  if(typeof getPoblacion!=="function")return;
+  const pop=getPoblacion(popId); if(!pop)return;
+  fichaIr(()=>{
+    const f=$("#ficha"); f.innerHTML="";
+    const par=esPartida();
+    const chars=par?(LIBRO||[]).filter(caraConocida):(LIBRO||[]);
+    const nac=typeof getNacionalidad==="function"?getNacionalidad(pop.estado_1722):null;
+    const provObj=pop.prov&&typeof PROV_DEF!=="undefined"?PROV_DEF.find(r=>r.id===pop.prov):null;
+    const dl=el("dl",{});
+    dlPair(dl,"Ámbito",pop.en_francia?"Reino de Francia (señalada en el mapa)":"Fuera de Francia (no señalada en el mapa)");
+    if(provObj)dlPair(dl,"Provincia",provObj.nombre);
+    if(nac)dlPair(dl,"Corona / Estado (1722)",el("button",{type:"button",class:"btn sm",onclick:()=>openFichaNacionalidad(nac.id)},nac.nombre));
+    dlPair(dl,"Confianza histórica",pop.conf);
+    dlPair(dl,"Fuente",pop.fuente);
+    f.append(
+      fichaNavBar(),
+      el("span",{class:"label"},pop.en_francia?"Población de Francia":"Población fuera de Francia"),
+      el("h2",{},pop.nombre),
+      !par?el("div",{class:"row",style:"margin-bottom:8px"},
+        el("button",{type:"button",class:"btn sm",onclick:()=>{
+          fichaCerrar();
+          capaFrancia="poblaciones";
+          selPob=pop.id;
+          go("francia");
+        }},"Ver en Francia → Poblaciones")):null,
+      el("div",{class:"rule"}),
+      dl,
+      pop.nota?el("p",{},pop.nota):null
+    );
+    const nacidos=typeof personajesDePoblacion==="function"?personajesDePoblacion(pop.id,chars):[];
+    if(!nacidos.length){
+      f.append(el("span",{class:"label"},"Personajes (0)"),el("p",{class:"note"},par?"Todavía no conoces a nadie nacido aquí.":"Ningún personaje registrado en esta población."));
+    } else {
+      const g=el("div",{class:"sim-personas"});
+      nacidos.forEach(p=>{
+        const nota=p.ciudad_nacimiento_nota||(p.ciudad_nacimiento_conf&&p.ciudad_nacimiento_conf!=="confirmado"?p.ciudad_nacimiento_conf:"");
+        g.append(el("button",{type:"button",class:"plate",onclick:()=>openFichaL(p)},plateFaceEl(p,!par),el("span",{class:"nm"},p.nombre_nac||p.nombre),nota?el("span",{class:"tt"},nota):null));
+      });
+      f.append(el("span",{class:"label"},`Nacidos aquí (${nacidos.length})`),g);
+    }
+    f.hidden=false; f.querySelector(".x")?.focus();
+  },reset);
+}
+function openFichaNacionalidad(nacId,reset=false){
+  if(typeof getNacionalidad!=="function")return;
+  const nac=getNacionalidad(nacId); if(!nac)return;
+  fichaIr(()=>{
+    const f=$("#ficha"); f.innerHTML="";
+    const par=esPartida();
+    const chars=par?(LIBRO||[]).filter(caraConocida):(LIBRO||[]);
+    const grupos=typeof personajesDeNacionalidad==="function"?personajesDeNacionalidad(nac.id,chars):{origen:[],naturalizado:[],todos:[]};
+    const dl=el("dl",{});
+    if(nac.gentilicio)dlPair(dl,"Gentilicio",nac.gentilicio);
+    dlPair(dl,"Confianza histórica",nac.conf);
+    f.append(
+      fichaNavBar(),
+      el("span",{class:"label"},"Corona / Estado en 1722"),
+      el("h2",{},nac.nombre),
+      !par?el("div",{class:"row",style:"margin-bottom:8px"},
+        el("button",{type:"button",class:"btn sm",onclick:()=>{
+          fichaCerrar();
+          if($("#f-nac"))$("#f-nac").value=nac.id;
+          if(current!=="personajes")go("personajes");
+          if(typeof setPerSubVista==="function")setPerSubVista("per");
+          else drawFaces();
+        }},"Filtrar en Personajes →")):null,
+      el("div",{class:"rule"}),
+      dl,
+      nac.nota?el("p",{},nac.nota):null
+    );
+    const secGrupo=(tit,lista)=>{
+      if(!lista.length)return;
+      const g=el("div",{class:"sim-personas"});
+      lista.forEach(p=>{
+        const hit=(p.nacionalidades||[]).find(x=>x.id===nac.id);
+        g.append(el("button",{type:"button",class:"plate",onclick:()=>openFichaL(p)},plateFaceEl(p,!par),el("span",{class:"nm"},p.nombre_nac||p.nombre),hit?.nota?el("span",{class:"tt"},hit.nota):null));
+      });
+      f.append(el("span",{class:"label"},tit+` (${lista.length})`),g);
+    };
+    if(!grupos.todos.length){
+      f.append(el("p",{class:"note"},par?"Todavía no conoces a nadie de esta corona o estado.":"Ningún personaje registrado."));
+    } else {
+      secGrupo("De origen",grupos.origen);
+      secGrupo("Naturalizados / por matrimonio o servicio",grupos.naturalizado);
+    }
+    const pops=(typeof POBLACIONES!=="undefined"?POBLACIONES:[]).filter(p=>p.estado_1722===nac.id);
+    if(pops.length){
+      f.append(el("span",{class:"label"},`Poblaciones registradas (${pops.length})`),
+        el("div",{class:"jer-subs"},...pops.map(p=>el("button",{type:"button",class:"btn sm",onclick:()=>openFichaPoblacion(p.id)},p.nombre))));
+    }
+    f.hidden=false; f.querySelector(".x")?.focus();
+  },reset);
+}
+
 /* ---------- Ficha de personaje unificada: pestañas en Mundo ---------- */
 const NOMB_TIPO={orden:"Orden",titulo_secundario:"Título",cargo:"Cargo",grado:"Grado",privilegio:"Privilegio"};
 /* Posesiones (c.patrimonio), por grupos y en este orden. */
@@ -819,6 +948,8 @@ function renderFichaPersonajeTabs(c,container){
       dlPair(dl,"Título",c.titulo_nob||c.titulo);
       dlPair(dl,"Puesto",c.puesto||c.cargo);
       dlPair(dl,"Nació",c.nacimiento);
+      dlPair(dl,"Ciudad de nacimiento",ciudadNacimientoEl(c));
+      dlPair(dl,"Nacionalidad",nacionalidadesEl(c));
       dlPair(dl,"Muere",c.muerte);
       if(c.edad)dlPair(dl,"Edad",c.edad+" años");
       if(rs.length)dlPair(dl,"Residencia",rs.map(r=>RES_FULL[r]||r).join(" · "));
@@ -946,6 +1077,7 @@ $("#cest")?.addEventListener("change",renderCasas);
 $("#f-orden")?.addEventListener("change",drawFaces);
 $("#f-res")?.addEventListener("change",drawFaces);
 $("#f-sim")?.addEventListener("change",drawFaces);
+$("#f-nac")?.addEventListener("change",drawFaces);
 $("#ns-gen")?.addEventListener("click",()=>{
   const id=$("#ns-id").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");
   const nom=$("#ns-nom").value.trim(), grp=$("#ns-grp").value.trim()||"Papel en la corte", desc=$("#ns-desc").value.trim();

@@ -234,7 +234,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -374,7 +383,17 @@
     ],
     "casa_id": "borbon-espana",
     "casa_materna_id": "farnesio",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "madrid",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Real Alcázar de Madrid",
+    "nacionalidades": [
+      {
+        "id": "espana",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -1277,6 +1296,15 @@
         "fuente": "«Orleans Collection» (Wikipedia), con N. Penny, National Gallery (2008)",
         "nota_interna": "El catálogo impreso de 1727 da 495 cuadros; es posterior a su muerte."
       }
+    ],
+    "ciudad_nacimiento_id": "saint-cloud",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -1433,7 +1461,17 @@
     ],
     "casa_id": "borbon-legitimados",
     "casa_materna_id": "rochechouart-mortemart",
-    "casa_alianza_id": "borbon-orleans"
+    "casa_alianza_id": "borbon-orleans",
+    "ciudad_nacimiento_id": "maintenon",
+    "ciudad_nacimiento_conf": "dudoso",
+    "ciudad_nacimiento_nota": "Cerca de Maintenon (lugar incierto)",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -1617,7 +1655,22 @@
     ],
     "casa_id": "wittelsbach-palatinado",
     "casa_materna_id": "hesse-kassel",
-    "casa_alianza_id": "borbon-orleans"
+    "casa_alianza_id": "borbon-orleans",
+    "ciudad_nacimiento_id": "heidelberg",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "palatinado",
+        "rol": "origen",
+        "conf": "confirmado"
+      },
+      {
+        "id": "francia",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Naturalizada por matrimonio con Felipe I de Orleans (1671)"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -1920,7 +1973,16 @@
           "contra": "rey"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -2531,6 +2593,15 @@
         "conf": "confirmado",
         "fuente": "Ombres de mes livres, «Abbé Bignon»; Bibliotheca Duboisiana (La Haya, 1725); Dom H. Leclercq, Histoire de la Régence, t. III, cap. 61"
       }
+    ],
+    "ciudad_nacimiento_id": "brive-la-gaillarde",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -2695,7 +2766,16 @@
     ],
     "casa_id": "fleury",
     "casa_materna_id": "la-treilhe",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "lodeve",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -3083,7 +3163,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "lyon",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -3230,7 +3319,17 @@
     ],
     "casa_id": "bethune",
     "casa_materna_id": "fouquet",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -3387,7 +3486,17 @@
     ],
     "casa_id": "la-motte-houdancourt",
     "casa_materna_id": "prie",
-    "casa_alianza_id": "levis"
+    "casa_alianza_id": "levis",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -3778,7 +3887,16 @@
           "contra": "rey"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -3948,7 +4066,16 @@
     ],
     "casa_id": "berthelot-pleneuf",
     "casa_materna_id": "rioult-douilly",
-    "casa_alianza_id": "prie"
+    "casa_alianza_id": "prie",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -4241,7 +4368,17 @@
           "contra": "gloria"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "tournai",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Nacida en Tournai durante campaña real (1673)",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -4538,7 +4675,16 @@
       "ramas": {
         "vicio": "adulterio"
       }
-    }
+    },
+    "ciudad_nacimiento_id": "chantilly",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -4676,7 +4822,16 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -4979,7 +5134,16 @@
       "ramas": {
         "vicio": "adulterio"
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -5131,7 +5295,16 @@
     ],
     "casa_id": "borbon-maine",
     "casa_materna_id": "rochechouart-mortemart",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "saint-germain-en-laye",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -5303,7 +5476,16 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "wittelsbach-palatinado",
-    "casa_alianza_id": "borbon-maine"
+    "casa_alianza_id": "borbon-maine",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -5619,7 +5801,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -5774,7 +5965,16 @@
     ],
     "casa_id": "pardaillan-gondrin",
     "casa_materna_id": "rochechouart-mortemart",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -6029,7 +6229,16 @@
           "nota": "Genealogía, historia y memorias"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -6286,7 +6495,16 @@
           "nota": "Académie française (1714)"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "moulins",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -6513,7 +6731,16 @@
           "conf": "probable"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -6655,7 +6882,16 @@
     ],
     "casa_id": "fleuriau",
     "casa_materna_id": "guillemin",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -6804,7 +7040,16 @@
     ],
     "casa_id": "dodun",
     "casa_materna_id": "gayardon",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -6942,7 +7187,16 @@
     ],
     "casa_id": "le-blanc",
     "casa_materna_id": "bazin-bezons",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -7089,7 +7343,16 @@
     ],
     "casa_id": "phelypeaux",
     "casa_materna_id": "la-rochefoucauld",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -7444,7 +7707,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -7611,7 +7883,16 @@
     ],
     "casa_id": "fouquet",
     "casa_materna_id": "levis",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "villefranche-de-rouergue",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -7758,7 +8039,18 @@
     ],
     "casa_id": "lorena-armagnac",
     "casa_materna_id": "neufville-villeroy",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Casa de Lorena establecida en Francia (rango de príncipe extranjero)"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -7998,7 +8290,16 @@
           "nota": "Académie française (1703); biblioteca célebre"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [],
@@ -8083,7 +8384,17 @@
     ],
     "casa_id": "rohan-guemene",
     "casa_materna_id": "schomberg",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -8223,7 +8534,16 @@
     ],
     "casa_id": "mareschal",
     "casa_materna_id": "sel",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "calais",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -8339,7 +8659,16 @@
     ],
     "casa_id": "dodart",
     "casa_materna_id": "bouland",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -8462,7 +8791,16 @@
     ],
     "casa_id": "de-cotte",
     "casa_materna_id": "toullet",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -8596,7 +8934,16 @@
     ],
     "casa_id": "lalande",
     "casa_materna_id": "dumoustier",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -8738,7 +9085,16 @@
     ],
     "casa_id": "couperin",
     "casa_materna_id": "guerin-paris",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -9054,7 +9410,22 @@
     },
     "cuna": "burguesia",
     "cuna_conf": "confirmado",
-    "cuna_nota": "Cuarto de los seis hijos de un notario de Basilea."
+    "cuna_nota": "Cuarto de los seis hijos de un notario de Basilea.",
+    "ciudad_nacimiento_id": "basilea",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "confederacion-helvetica",
+        "rol": "origen",
+        "conf": "confirmado"
+      },
+      {
+        "id": "gran-bretana",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Naturalizado súbdito británico en 1720"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -9213,7 +9584,22 @@
     ],
     "casa_id": "borbon-espana",
     "casa_materna_id": "wittelsbach-baviera",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      },
+      {
+        "id": "espana",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Rey de España desde 1700"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -9353,7 +9739,16 @@
     ],
     "casa_id": "la-tremoille",
     "casa_materna_id": "motier-la-fayette",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -9507,7 +9902,16 @@
     ],
     "casa_id": "la-vieuville",
     "casa_materna_id": "la-chaussee-deu",
-    "casa_alianza_id": "baudean-parabere"
+    "casa_alianza_id": "baudean-parabere",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p43",
@@ -9589,7 +9993,16 @@
     ],
     "casa_id": "blonel-haraucourt",
     "casa_materna_id": "falcoz-la-blache",
-    "casa_alianza_id": "entragues-phalaris"
+    "casa_alianza_id": "entragues-phalaris",
+    "ciudad_nacimiento_id": "saint-marcellin",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "aficiones": [
@@ -9723,7 +10136,17 @@
     ],
     "casa_id": "taschereau-linieres",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p45",
@@ -9824,7 +10247,16 @@
     ],
     "casa_id": "albert-luynes",
     "casa_materna_id": "courcillon",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p46",
@@ -9925,7 +10357,16 @@
     ],
     "casa_id": "la-porte-mazarin",
     "casa_materna_id": "mancini",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p47",
@@ -10027,7 +10468,17 @@
     ],
     "casa_id": "la-tour-dauvergne",
     "casa_materna_id": "mancini",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p48",
@@ -10126,7 +10577,16 @@
     ],
     "casa_id": "mancini",
     "casa_materna_id": "damas-thianges",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p49",
@@ -10219,7 +10679,17 @@
     ],
     "casa_id": "la-tour-dauvergne",
     "casa_materna_id": "mancini",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p50",
@@ -10327,7 +10797,17 @@
     ],
     "casa_id": "harcourt",
     "casa_materna_id": "brulart",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p51",
@@ -10428,7 +10908,16 @@
     ],
     "casa_id": "crussol-uzes",
     "casa_materna_id": "sainte-maure",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p52",
@@ -10536,7 +11025,16 @@
     ],
     "casa_id": "vignerot-richelieu",
     "casa_materna_id": "acigne",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p53",
@@ -10643,7 +11141,17 @@
     ],
     "casa_id": "gramont",
     "casa_materna_id": "castelnau",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p54",
@@ -10752,7 +11260,16 @@
     ],
     "casa_id": "rohan-soubise",
     "casa_materna_id": "rohan-chabot",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p55",
@@ -10937,7 +11454,16 @@
           "conf": "probable"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p56",
@@ -11045,7 +11571,16 @@
     ],
     "casa_id": "albert-chaulnes",
     "casa_materna_id": "colbert",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "saint-germain-en-laye",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p57",
@@ -11146,7 +11681,17 @@
     ],
     "casa_id": "rochechouart-mortemart",
     "casa_materna_id": "colbert",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p58",
@@ -11247,7 +11792,17 @@
     ],
     "casa_id": "la-rochefoucauld",
     "casa_materna_id": "plessis-liancourt",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p59",
@@ -11342,7 +11897,17 @@
     ],
     "casa_id": "la-croix-castries",
     "casa_materna_id": "bonzi",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p60",
@@ -11443,7 +12008,16 @@
     ],
     "casa_id": "mesmes",
     "casa_materna_id": "bertrand-baziniere",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p61",
@@ -11532,7 +12106,16 @@
     ],
     "casa_id": "camus-pontcarre",
     "casa_materna_id": "le-prevost",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "probable",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p62",
@@ -11622,7 +12205,17 @@
     ],
     "casa_id": "gillet-la-caze",
     "casa_materna_id": "mullet",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p63",
@@ -11712,7 +12305,17 @@
     ],
     "casa_id": "bertier-montrabe",
     "casa_materna_id": "du-cup",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p64",
@@ -11802,7 +12405,17 @@
     ],
     "casa_id": "grammont-vacheres",
     "casa_materna_id": "bailly",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p65",
@@ -11891,7 +12504,17 @@
     ],
     "casa_id": "berbisey",
     "casa_materna_id": "brulart",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p66",
@@ -11981,7 +12604,16 @@
     ],
     "casa_id": "le-bret",
     "casa_materna_id": "veydeau-grandmont",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "flacourt",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p67",
@@ -12070,7 +12702,16 @@
     ],
     "casa_id": "brilhac",
     "casa_materna_id": "nouzieres",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p68",
@@ -12159,7 +12800,17 @@
     ],
     "casa_id": "fenoyl",
     "casa_materna_id": "varennes",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p69",
@@ -12248,7 +12899,17 @@
     ],
     "casa_id": "pollinchove",
     "casa_materna_id": "du-chambge",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p70",
@@ -12337,7 +12998,17 @@
     ],
     "casa_id": "chasot",
     "casa_materna_id": "corberon",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p71",
@@ -12426,7 +13097,17 @@
     ],
     "casa_id": "jobelot-montureux",
     "casa_materna_id": "montureux",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p72",
@@ -12516,7 +13197,16 @@
     ],
     "casa_id": "corberon",
     "casa_materna_id": "turgis",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p73",
@@ -12767,7 +13457,17 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "cros-de-montvert",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Castillo de Teyssière / Pénières",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p74",
@@ -12868,7 +13568,16 @@
     ],
     "casa_id": "rohan-guemene",
     "casa_materna_id": "cochefilet-vaucelas",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p75",
@@ -12974,7 +13683,16 @@
     ],
     "casa_id": "thiard-bissy",
     "casa_materna_id": "neucheze",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "pierre-de-bresse",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p76",
@@ -13081,7 +13799,16 @@
     ],
     "casa_id": "soanen",
     "casa_materna_id": "sirmond",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "riom",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p77",
@@ -13172,7 +13899,16 @@
     ],
     "casa_id": "colbert",
     "casa_materna_id": "beraud",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p78",
@@ -13276,6 +14012,15 @@
         "desde_iso": "1714-11-30",
         "conf": "probable",
         "nota": "Arzobispo de Lyon: confirmado 01-10-1714, consagrado 30-11-1714 (Catholic-Hierarchy). Recepción del palio no fechada."
+      }
+    ],
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -13389,7 +14134,17 @@
     ],
     "casa_id": "la-tour-dauvergne",
     "casa_materna_id": "hohenzollern",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar (Barcy / Brabante según fuentes)",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p80",
@@ -13488,6 +14243,16 @@
         "fecha": "1731",
         "conf": "confirmado",
         "nota": "Palio concedido por Clemente XII como privilegio personal (Provence historique, 1978)."
+      }
+    ],
+    "ciudad_nacimiento_id": "chateau-la-force",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Castillo de La Force",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -13600,6 +14365,15 @@
         "desde_iso": "1715-12-16",
         "conf": "probable",
         "nota": "Metropolitano desde Embrun (confirmado 16-12-1715); Burdeos desde 06-05-1720 (Catholic-Hierarchy). El palio es por sede: hubo de pedir uno nuevo para Burdeos."
+      }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -13714,6 +14488,16 @@
         "conf": "probable",
         "nota": "Metropolitano desde Toulouse (1713); Narbona: inicio 05-11-1719, fin en Toulouse 28-05-1721 (GCatholic). El palio es por sede: hubo de pedir uno nuevo para Narbona."
       }
+    ],
+    "ciudad_nacimiento_id": "chateau-du-rivau",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Castillo del Rivau",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -13813,7 +14597,16 @@
     ],
     "casa_id": "la-vergne-tressan",
     "casa_materna_id": "beon-masses",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "tressan",
+    "ciudad_nacimiento_conf": "probable",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p84",
@@ -13910,7 +14703,22 @@
     ],
     "casa_id": "borbon-orleans",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": "borbon-espana"
+    "casa_alianza_id": "borbon-espana",
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      },
+      {
+        "id": "espana",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Princesa de Asturias por matrimonio (enero de 1722)"
+      }
+    ]
   },
   {
     "id": "p85",
@@ -13987,7 +14795,16 @@
     ],
     "casa_id": "borbon-orleans",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p86",
@@ -14077,7 +14894,23 @@
     ],
     "casa_id": "borbon-orleans",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": "este"
+    "casa_alianza_id": "este",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Palais-Royal",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      },
+      {
+        "id": "modena",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Princesa heredera de Módena por matrimonio con Francisco III de Este (1720)"
+      }
+    ]
   },
   {
     "id": "p87",
@@ -14161,7 +14994,16 @@
     ],
     "casa_id": "borbon-orleans",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p88",
@@ -14244,7 +15086,17 @@
     ],
     "casa_id": "borbon-orleans",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Palais-Royal",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p89",
@@ -14327,7 +15179,16 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p90",
@@ -14410,7 +15271,16 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p91",
@@ -14492,7 +15362,16 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p92",
@@ -14567,7 +15446,17 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "borbon-legitimados",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Hôtel de Condé",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p93",
@@ -14786,7 +15675,16 @@
           "contra": "demas"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p94",
@@ -14878,7 +15776,17 @@
     ],
     "casa_id": "borbon-conde",
     "casa_materna_id": "wittelsbach-palatinado",
-    "casa_alianza_id": "borbon-conti"
+    "casa_alianza_id": "borbon-conti",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Hôtel de Condé",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p95",
@@ -14953,7 +15861,17 @@
     ],
     "casa_id": "borbon-conti",
     "casa_materna_id": "borbon-conde",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Hôtel de Conti",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p96",
@@ -15029,7 +15947,16 @@
     ],
     "casa_id": "borbon-maine",
     "casa_materna_id": "borbon-conde",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p97",
@@ -15105,7 +16032,17 @@
     ],
     "casa_id": "borbon-maine",
     "casa_materna_id": "borbon-conde",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "probable",
+    "ciudad_nacimiento_nota": "Versalles (algunas fuentes citan Sceaux)",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p98",
@@ -15312,7 +16249,23 @@
           "contra": "propio"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "palatinado",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Princesa palatina de nacimiento"
+      },
+      {
+        "id": "francia",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Princesa de Condé por matrimonio (1663)"
+      }
+    ]
   },
   {
     "id": "p99",
@@ -15391,7 +16344,16 @@
     ],
     "casa_id": "paris",
     "casa_materna_id": "trenonay",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "moirans",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p100",
@@ -15470,7 +16432,16 @@
     ],
     "casa_id": "paris",
     "casa_materna_id": "trenonay",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "moirans",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p101",
@@ -15562,7 +16533,16 @@
     ],
     "casa_id": "bernard",
     "casa_materna_id": "le-silleur",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "sancerre",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p102",
@@ -15647,7 +16627,16 @@
     ],
     "casa_id": "crozat",
     "casa_materna_id": "saporta",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "toulouse",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p103",
@@ -15731,7 +16720,23 @@
     ],
     "casa_id": "law-lauriston",
     "casa_materna_id": "campbell",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "edimburgo",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "escocia",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Nacido en el Reino de Escocia (Gran Bretaña desde 1707)"
+      },
+      {
+        "id": "francia",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Cartas de naturalización francesa (1716)"
+      }
+    ]
   },
   {
     "id": "p104",
@@ -15854,6 +16859,22 @@
         "conf": "probable",
         "fuente": "Estudios sobre la diáspora irlandesa al servicio de Felipe V (Dialnet)"
       }
+    ],
+    "ciudad_nacimiento_id": "irlanda",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Ciudad exacta en Irlanda por verificar",
+    "nacionalidades": [
+      {
+        "id": "irlanda",
+        "rol": "origen",
+        "conf": "confirmado"
+      },
+      {
+        "id": "espana",
+        "rol": "naturalizado",
+        "conf": "probable",
+        "nota": "Al servicio militar y diplomático de Felipe V"
+      }
     ]
   },
   {
@@ -15937,7 +16958,17 @@
     ],
     "casa_id": "massei",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "montepulciano",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "toscana",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Al servicio diplomático de la Santa Sede"
+      }
+    ]
   },
   {
     "id": "p106",
@@ -16021,7 +17052,17 @@
     ],
     "casa_id": "pentenriedter",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Tierras Hereditarias de Austria (ciudad por verificar)",
+    "nacionalidades": [
+      {
+        "id": "sacro-imperio",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p107",
@@ -16094,7 +17135,16 @@
     ],
     "casa_id": "hop",
     "casa_materna_id": "hooft",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "amsterdam",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "provincias-unidas",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p108",
@@ -16180,7 +17230,16 @@
     ],
     "casa_id": "marguenat-courcelles",
     "casa_materna_id": "passart",
-    "casa_alianza_id": "lambert"
+    "casa_alianza_id": "lambert",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p109",
@@ -16266,7 +17325,16 @@
     ],
     "casa_id": "guerin-tencin",
     "casa_materna_id": "buffevent",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "grenoble",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p110",
@@ -16349,7 +17417,17 @@
     ],
     "casa_id": "foix-rabat",
     "casa_materna_id": "podenas",
-    "casa_alianza_id": "sabran"
+    "casa_alianza_id": "sabran",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p111",
@@ -16443,7 +17521,16 @@
     ],
     "casa_id": "rohan-soubise",
     "casa_materna_id": "levis",
-    "casa_alianza_id": "hostun-tallard"
+    "casa_alianza_id": "hostun-tallard",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p112",
@@ -16527,7 +17614,17 @@
     ],
     "casa_id": "alegre",
     "casa_materna_id": "garaud",
-    "casa_alianza_id": "recourt-rupelmonde"
+    "casa_alianza_id": "recourt-rupelmonde",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p113",
@@ -16605,7 +17702,16 @@
     ],
     "casa_id": "couvreur",
     "casa_materna_id": "bouly",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "damery",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p114",
@@ -16678,7 +17784,17 @@
     ],
     "casa_id": "blouin",
     "casa_materna_id": "senechal",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p115",
@@ -16755,7 +17871,17 @@
     ],
     "casa_id": "bachelier",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p116",
@@ -16852,7 +17978,16 @@
     ],
     "casa_id": "estrees",
     "casa_materna_id": "morin",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p117",
@@ -16950,7 +18085,23 @@
     ],
     "casa_id": "fitzjames",
     "casa_materna_id": "churchill",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "moulins",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "inglaterra",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Casa Estuardo (nacido en Moulins durante el exilio)"
+      },
+      {
+        "id": "francia",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Naturalizado francés por cartas patentes (1703)"
+      }
+    ]
   },
   {
     "id": "p118",
@@ -17026,7 +18177,16 @@
     ],
     "casa_id": "le-bovier",
     "casa_materna_id": "corneille",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "ruan",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p119",
@@ -17113,7 +18273,16 @@
     ],
     "casa_id": "secondat-montesquieu",
     "casa_materna_id": "pesnel",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "la-brede",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p120",
@@ -17205,7 +18374,16 @@
     ],
     "casa_id": "arouet",
     "casa_materna_id": "daumard",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p121",
@@ -17291,7 +18469,16 @@
     ],
     "casa_id": "borbon-legitimados",
     "casa_materna_id": "la-baume-le-blanc",
-    "casa_alianza_id": "borbon-conti"
+    "casa_alianza_id": "borbon-conti",
+    "ciudad_nacimiento_id": "vincennes",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p122",
@@ -17377,7 +18564,17 @@
     ],
     "casa_id": "melun-epinoy",
     "casa_materna_id": "lorena",
-    "casa_alianza_id": "rohan-soubise"
+    "casa_alianza_id": "rohan-soubise",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p123",
@@ -17461,7 +18658,17 @@
     ],
     "casa_id": "biaudos-casteja",
     "casa_materna_id": "guillerme",
-    "casa_alianza_id": "salomon-la-lande"
+    "casa_alianza_id": "salomon-la-lande",
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Bautismo en Versalles",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p124",
@@ -17553,7 +18760,16 @@
     ],
     "casa_id": "noailles",
     "casa_materna_id": "bournonville",
-    "casa_alianza_id": "pardaillan-gondrin"
+    "casa_alianza_id": "pardaillan-gondrin",
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p125",
@@ -17645,7 +18861,17 @@
     ],
     "casa_id": "aubigne",
     "casa_materna_id": "pietre",
-    "casa_alianza_id": "noailles"
+    "casa_alianza_id": "noailles",
+    "ciudad_nacimiento_id": "cognac",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Castillo de Cognac",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p126",
@@ -17739,7 +18965,16 @@
     ],
     "casa_id": "rocque-varengeville",
     "casa_materna_id": "courtin",
-    "casa_alianza_id": "villars"
+    "casa_alianza_id": "villars",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "probable",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p127",
@@ -17831,7 +19066,16 @@
     ],
     "casa_id": "albert-luynes",
     "casa_materna_id": "rohan-guemene",
-    "casa_alianza_id": "scaglia-verrua"
+    "casa_alianza_id": "scaglia-verrua",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p128",
@@ -17917,7 +19161,16 @@
     ],
     "casa_id": "cordier-launay",
     "casa_materna_id": "delaunay",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p129",
@@ -17992,7 +19245,17 @@
     ],
     "casa_id": "balbis-vernone",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Piamonte / Saboya (ciudad por verificar)",
+    "nacionalidades": [
+      {
+        "id": "saboya-cerdena",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p130",
@@ -18066,7 +19329,16 @@
     ],
     "casa_id": "foscarini",
     "casa_materna_id": "ruzzini",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "venecia",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "venecia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p131",
@@ -18311,6 +19583,16 @@
         "conf": "probable",
         "nota": "Una sola fuente (imha.ru), sin fecha: pudo recibirla en Polonia en 1705–1707 o en su embajada de 1724–1725. Se muestra en 1722 por decisión del dueño."
       }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Imperio Ruso (ciudad por verificar)",
+    "nacionalidades": [
+      {
+        "id": "rusia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -18391,7 +19673,17 @@
     ],
     "casa_id": "chambrier",
     "casa_materna_id": "chambrier",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "neuchatel",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "neuchatel",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Súbdito de Neuchâtel y representante de Prusia"
+      }
+    ]
   },
   {
     "id": "p133",
@@ -18471,7 +19763,16 @@
     ],
     "casa_id": "gedda",
     "casa_materna_id": null,
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "visby",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "suecia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p134",
@@ -18545,7 +19846,16 @@
     ],
     "casa_id": "cunha",
     "casa_materna_id": "vilhena",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "lisboa",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "portugal",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p135",
@@ -18636,7 +19946,16 @@
     ],
     "casa_id": "paris",
     "casa_materna_id": "trenonay",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "moirans",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p136",
@@ -18721,7 +20040,16 @@
     ],
     "casa_id": "paris",
     "casa_materna_id": "trenonay",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "moirans",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p137",
@@ -18814,7 +20142,17 @@
     ],
     "casa_id": "crozat",
     "casa_materna_id": "saporta",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "toulouse",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Bautismo en Toulouse",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p138",
@@ -18890,7 +20228,16 @@
     ],
     "casa_id": "castanier",
     "casa_materna_id": "raynaud",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "carcassonne",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p139",
@@ -18962,7 +20309,16 @@
     ],
     "casa_id": "savalette",
     "casa_materna_id": "bonneau",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p140",
@@ -19039,7 +20395,16 @@
     ],
     "casa_id": "thellusson",
     "casa_materna_id": "guiguer",
-    "casa_alianza_id": null
+    "casa_alianza_id": null,
+    "ciudad_nacimiento_id": "ginebra",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "ginebra",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p141",
@@ -19265,7 +20630,16 @@
       "temperamento": "Dulce, grave, lento para decidir"
     },
     "quiere": "Que la ley sea la misma para todos, y que el Parlamento lo apruebe",
-    "oculta": "Ve los errores del Parlamento y los tapa"
+    "oculta": "Ve los errores del Parlamento y los tapa",
+    "ciudad_nacimiento_id": "limoges",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p142",
@@ -19315,6 +20689,15 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -19363,6 +20746,15 @@
         "nota": "Marc-Pierre, hermano menor de René-Louis, marqués d’Argenson. Fuente: Face aux Colbert.",
         "conf": "confirmado",
         "estado": "vigente"
+      }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -19420,6 +20812,15 @@
         "conf": "probable",
         "estado": "vigente"
       }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -19476,6 +20877,16 @@
         "nota": "Forma de tratamiento por apellido del primer presidente de la Cámara de Cuentas. Fuente: Catálogo de Rigaud y Genealogía Nicolay.",
         "conf": "probable",
         "estado": "vigente"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -19719,7 +21130,23 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "chambery",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "saboya-cerdena",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Nacido en Chambéry, Ducado de Saboya"
+      },
+      {
+        "id": "francia",
+        "rol": "naturalizado",
+        "conf": "confirmado",
+        "nota": "Magistrado, embajador de Francia y Prévôt des marchands de París"
+      }
+    ]
   },
   {
     "id": "p147",
@@ -19775,6 +21202,15 @@
         "nota": "Dignidad ducal posterior. Fuente: Moréri y SHD y Horowski A293.",
         "conf": "confirmado",
         "estado": "futura"
+      }
+    ],
+    "ciudad_nacimiento_id": "coigny",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -19837,6 +21273,15 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -19896,6 +21341,15 @@
         "nota": "Tratamiento por su cargo de gran prior de Francia de la Orden de Malta. Fuente: Retrato inscrito.",
         "conf": "confirmado",
         "estado": "vigente"
+      }
+    ],
+    "ciudad_nacimiento_id": "chilly-mazarin",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -19958,6 +21412,15 @@
         "nota": "Sucedió a su padre en marzo de 1704. Louis-Marie, su hijo, llevaba en 1722 el tratamiento de duque de Villequier. Fuente: CRCV y Royal Society.",
         "conf": "confirmado",
         "estado": "vigente"
+      }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -20208,7 +21671,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p152",
@@ -20272,6 +21744,16 @@
         "conf": "probable",
         "estado": "anterior"
       }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -20333,6 +21815,15 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -20384,6 +21875,16 @@
         "nota": "Título usado por el gran maestro de ceremonias, también barón de Berrye. Fuente: La Chesnaye-Desbois.",
         "conf": "confirmado",
         "estado": "vigente"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -20442,6 +21943,16 @@
         "conf": "confirmado",
         "estado": "vigente"
       }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -20493,6 +22004,16 @@
         "nota": "Tratamiento de Joseph de Montesquiou, capitán-teniente de la primera compañía de mosqueteros. Fuente: Certificado firmado en 1722 y Horowski A194.",
         "conf": "confirmado",
         "estado": "vigente"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -20549,6 +22070,16 @@
         "texto": "le marquis de Montboissier",
         "nota": "Denominación que le atribuye su ficha prosopográfica. Queda por precisar el primer uso del marquesado. Fuente: Noms féodaux y Horowski A202–A203.",
         "conf": "dudoso"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Por verificar",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -20608,6 +22139,15 @@
         "nota": "En abril y mayo de 1722 se anunció que usaría este nombre ducal tras la cesión de la paría paterna. La cronología de la paría sitúa la sucesión en 1723. Fuente: Le Mercure y Mathieu Marais y Cronología de la paría y Sucesión de Saint-Simon.",
         "conf": "confirmado",
         "estado": "futura"
+      }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
       }
     ]
   },
@@ -20778,7 +22318,16 @@
           "conf": "probable"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "chalon-sur-saone",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p160",
@@ -20947,7 +22496,16 @@
           "conf": "dudoso"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "lyon",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p161",
@@ -21272,7 +22830,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p162",
@@ -21428,7 +22995,16 @@
       },
       "nota": "Orden del Espíritu Santo: preboste y maestro de ceremonias (gran oficial) desde el 25/03/1721; forma exacta de su insignia sin verificar. Familia: hijo Félix-Claude Le Peletier de La Houssaye de Signy (intendente de finanzas); padres sin verificar. Escudo sin verificar: no confundir con los Le Peletier de Rosanbo / des Forts."
     },
-    "prompt": "Félix Le Peletier de La Houssaye, former Controller General of Finances of France, 59-year-old French magistrate, June 1722, Paris. Lean, tired, intelligent face, clean shaven, natural complexion. Full-bottomed powdered Regency wig falling below the shoulders, parted in the middle. Black silk magistrate's coat and waistcoat, white lace jabot and cuffs; wide light-blue moiré sash of the Order of the Holy Spirit from the right shoulder to the left hip, embroidered silver Holy Spirit star on the left breast. Seated in a Paris study, ledgers and papers on a desk covered with green cloth, soft daylight from a tall window. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, heavy rouge, armor, military uniform, beard, mustache, text, watermark, frame"
+    "prompt": "Félix Le Peletier de La Houssaye, former Controller General of Finances of France, 59-year-old French magistrate, June 1722, Paris. Lean, tired, intelligent face, clean shaven, natural complexion. Full-bottomed powdered Regency wig falling below the shoulders, parted in the middle. Black silk magistrate's coat and waistcoat, white lace jabot and cuffs; wide light-blue moiré sash of the Order of the Holy Spirit from the right shoulder to the left hip, embroidered silver Holy Spirit star on the left breast. Seated in a Paris study, ledgers and papers on a desk covered with green cloth, soft daylight from a tall window. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, heavy rouge, armor, military uniform, beard, mustache, text, watermark, frame",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p163",
@@ -21599,7 +23175,18 @@
       },
       "nota": "Orden de San Luis: consta como caballero, fecha sin verificar. Nunca se casó (por verificar). Familia Le Moyne ennoblecida en 1668 (padre); escudo sin verificar."
     },
-    "prompt": "Jean-Baptiste Le Moyne de Bienville, 42-year-old French-Canadian naval officer, commandant general of French Louisiana, 1722. Weathered, sun-tanned, lean face, sharp dark eyes, clean shaven. Short practical campaign wig, lightly powdered, tied back. Dark blue French naval officer's coat with red cuffs and gilt buttons, buff waistcoat, plain white cravat, sword at the hip; small gilt cross of the Order of Saint Louis on a red ribbon at the buttonhole. Standing on the wooden landing of a palisaded fort on the Mississippi, cypress trees with Spanish moss, muddy river, humid haze, warm low sunlight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, rouge, full-bottomed wig, beard, mustache, text, watermark, frame"
+    "prompt": "Jean-Baptiste Le Moyne de Bienville, 42-year-old French-Canadian naval officer, commandant general of French Louisiana, 1722. Weathered, sun-tanned, lean face, sharp dark eyes, clean shaven. Short practical campaign wig, lightly powdered, tied back. Dark blue French naval officer's coat with red cuffs and gilt buttons, buff waistcoat, plain white cravat, sword at the hip; small gilt cross of the Order of Saint Louis on a red ribbon at the buttonhole. Standing on the wooden landing of a palisaded fort on the Mississippi, cypress trees with Spanish moss, muddy river, humid haze, warm low sunlight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, rouge, full-bottomed wig, beard, mustache, text, watermark, frame",
+    "ciudad_nacimiento_id": "montreal",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Ville-Marie (Montreal), Nueva Francia",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado",
+        "nota": "Nacido en Nueva Francia"
+      }
+    ]
   },
   {
     "id": "p164",
@@ -21752,7 +23339,17 @@
         }
       }
     },
-    "prompt": "Pierre Le Blond de La Tour, 49-year-old French military engineer, chief engineer of French Louisiana, Biloxi, 1722. Period film still, photorealistic, not an oil painting. Thin, sunburnt face, tired grey eyes, clean shaven, slight stubble from the heat. Short powdered campaign wig tied back. Plain dark grey-blue officer's coat of the king's engineers, open, buff waistcoat, simple linen cravat, small gilt cross of Saint-Louis on a red ribbon at the buttonhole. Holding rolled ink plans of a gridded town; drafting compass on a rough plank table, palmetto-thatched shed and sandy Gulf shore behind, humid hazy light. Natural, Rigaud-like dignity without pomp. --no oil painting texture, clown blush, heavy makeup, full-bottomed wig, lace jabot, armour, tricorn worn indoors, modern clothing, 19th-century uniform"
+    "prompt": "Pierre Le Blond de La Tour, 49-year-old French military engineer, chief engineer of French Louisiana, Biloxi, 1722. Period film still, photorealistic, not an oil painting. Thin, sunburnt face, tired grey eyes, clean shaven, slight stubble from the heat. Short powdered campaign wig tied back. Plain dark grey-blue officer's coat of the king's engineers, open, buff waistcoat, simple linen cravat, small gilt cross of Saint-Louis on a red ribbon at the buttonhole. Holding rolled ink plans of a gridded town; drafting compass on a rough plank table, palmetto-thatched shed and sandy Gulf shore behind, humid hazy light. Natural, Rigaud-like dignity without pomp. --no oil painting texture, clown blush, heavy makeup, full-bottomed wig, lace jabot, armour, tricorn worn indoors, modern clothing, 19th-century uniform",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "ciudad_nacimiento_nota": "Francia (ciudad por verificar)",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p165",
@@ -22053,7 +23650,16 @@
       "temperamento": "Tranquilo, curioso, reservado"
     },
     "quiere": "Que el Rey tenga colonias que den dinero, según su plan",
-    "oculta": "—"
+    "oculta": "—",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p166",
@@ -22386,6 +23992,15 @@
         "conf": "confirmado",
         "nota": "Caballero n.º 6, 10-05-1703 (juliano). Biocrónica de Pedro I (HSE); lista de caballeros de P. A. Druzhinin."
       }
+    ],
+    "ciudad_nacimiento_id": "moscu",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "rusia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
     ]
   },
   {
@@ -22676,7 +24291,16 @@
           "contra": "rey"
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "anduze",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p168",
@@ -22906,7 +24530,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "tours",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p169",
@@ -23145,7 +24778,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p170",
@@ -23390,7 +25032,17 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "ciudad_nacimiento_nota": "Bautizado el 11 de octubre de 1665",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p171",
@@ -23621,7 +25273,16 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   },
   {
     "id": "p172",
@@ -23878,6 +25539,15 @@
           }
         }
       }
-    }
+    },
+    "ciudad_nacimiento_id": "madrid",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "espana",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   }
 ]
