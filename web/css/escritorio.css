@@ -1393,7 +1393,7 @@ button.gab-silla-av:hover,button.gab-silla-av:focus-visible{border-color:var(--i
 .gab-exp-img-fila{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0}
 .gab-exp-img-lbl{font-size:.82rem;min-width:13ch;color:var(--muted,inherit)}
 .gab-exp-carta-img{display:block;width:100%;justify-self:stretch;box-sizing:border-box;border:1px solid rgba(219,182,94,.55);border-radius:var(--r);overflow:hidden;background:var(--paper);margin:8px 0 6px}
-.gab-exp-carta-img img{width:100%;max-height:260px;object-fit:cover;object-position:center 35%;display:block}
+.gab-exp-carta-img img{width:100%;aspect-ratio:3/1.4;max-height:260px;object-fit:cover;object-position:center 35%;display:block}
 
 /* Consejo de Regencia: agenda de varios años (fila de años + meses del año elegido) */
 .gab-meses-multi{display:grid;gap:4px}
@@ -1832,3 +1832,19 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .pob-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .pob-chip[aria-pressed="true"]{background:var(--gilt);color:#141b2d;border-color:var(--gilt);font-weight:600}
 .nac-tag{display:inline-block;padding:1px 6px;border-radius:10px;font-size:.75rem;border:1px solid var(--line);color:var(--muted)}
+/* La barra lateral es una rejilla: sin esto, la imagen de la carta (overflow oculto) se aplasta hasta desaparecer */
+#ficha>.gab-exp-carta-img,#ficha>.gab-exp-banner{overflow:visible}
+.gab-ampliable img{border-radius:inherit}
+.gab-ampliable{border-radius:inherit}
+/* Imágenes y mapa ampliables */
+.gab-ampliable{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;line-height:0}
+.gab-ampliable:focus-visible{outline:2px solid var(--gilt);outline-offset:-2px}
+.gab-mapa-marco{position:relative}
+.gab-mapa-marco .gab-mapa-svg{cursor:zoom-in}
+.gab-mapa-amplia{position:absolute;top:8px;right:8px;background:rgba(11,21,42,.88)}
+.gab-ampliado{z-index:120;background:rgb(6 9 18 / .8)}
+.gab-ampliado-caja{display:grid;gap:10px;width:max-content;max-width:min(1500px,94vw);box-sizing:border-box;padding:12px 14px 14px;border:1px solid rgba(219,182,94,.6);border-radius:14px;background:#0b152a;color:var(--ink);box-shadow:0 20px 60px rgb(0 0 0 / .6)}
+.gab-ampliado-cab{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--gilt)}
+.gab-ampliado-caja>img{display:block;width:min(1450px,calc(94vw - 30px));height:auto;max-height:80vh;object-fit:contain;border-radius:8px}
+.gab-ampliado .gab-mapa{width:min(calc(94vw - 30px),calc(74vh*1.28))}
+.gab-ampliado .gab-mapa figcaption{font-size:.88rem}
