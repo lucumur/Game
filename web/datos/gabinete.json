@@ -1841,12 +1841,6 @@
                       "comentario": "Mi hija va camino de Madrid y la palabra está dada. Me acusan de querer un Rey sin hijos; que me acusen también de haber acabado una guerra. Prefiero un yerno en España a otro Cellamare en París."
                     },
                     {
-                      "nombre": "Mademoiselle de Montpensier",
-                      "id": "p84",
-                      "papel": "Hija del Regente, prometida del príncipe de Asturias",
-                      "comentario": "Nadie me ha preguntado si quiero ser princesa de Asturias. Me han dado un ajuar, una lección de reverencias y el camino hasta la frontera para aprenderlo todo. Que no me hagan volver ahora: sería peor que ir."
-                    },
-                    {
                       "nombre": "Duque de Saint-Simon",
                       "id": "p22",
                       "papel": "Embajador extraordinario en Madrid",
@@ -1993,6 +1987,33 @@
                     "firma": "El mariscal duque de Villeroy, gobernador del Rey",
                     "conf": "licencia",
                     "frase": "Durante todo ese tiempo, la corona quedará pendiente de una sola vida."
+                  }
+                },
+                {
+                  "nombre": "La casa de Orleans",
+                  "miembros": [
+                    {
+                      "nombre": "Mademoiselle de Montpensier",
+                      "id": "p84",
+                      "papel": "Hija del Regente, prometida del príncipe de Asturias",
+                      "comentario": "Si el Rey busca otra novia, el trueque se deshace y mi coche da media vuelta. A mi padre le costaría un disgusto; a mí me devolvería a casa. Nadie me ha preguntado si quiero ser princesa de Asturias. Si alguien pregunta, que sea antes del río."
+                    }
+                  ],
+                  "quiere": "Volver a París antes de cruzar el río.",
+                  "teme": "Casarse con un desconocido en una corte donde no entiende a nadie.",
+                  "conf": "licencia",
+                  "apoya": "d",
+                  "carta": {
+                    "membrete": "Camino de Bayona, enero de 1722",
+                    "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, mi padre",
+                    "parrafos": [
+                      "Monseñor y padre mío: llevo seis semanas de coche, arcos y discursos. En cada ciudad me llaman princesa de Asturias, y en ninguna me han preguntado si quiero serlo.",
+                      "Oigo decir que hay quien preferiría para el Rey una novia de más edad. Yo no entiendo de sucesiones, pero sé contar: si la Infanta no viene, yo no voy. Me haríais un gran favor si escucharais a esa gente.",
+                      "No conozco al príncipe, ni su lengua, ni a nadie de su casa. Todavía estoy en Francia. Si he de volver, que sea ahora, porque después del río ya no se vuelve."
+                    ],
+                    "firma": "Vuestra hija muy obediente, Luisa Isabel",
+                    "frase": "Si la Infanta no viene, yo no voy.",
+                    "conf": "licencia"
                   }
                 }
               ],
@@ -2315,7 +2336,7 @@
                     "conf": "licencia",
                     "comentario": "El Rey cumple doce años y le buscan una novia de tres. Haced la cuenta. Entre tanto, el heredero duerme en el Palais-Royal. No digo que lo hayan calculado; digo que la cuenta les sale."
                   },
-                  "desean": "Un heredero en pocos años y que la casa de Orleans deje de ser la primera en la sucesión.",
+                  "desean": "Un heredero en pocos años y que la casa de Orleans deje de ser la primera en la sucesión. Mademoiselle de Montpensier desea algo más sencillo: volver a casa.",
                   "carta": {
                     "membrete": "París, enero de 1722",
                     "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
@@ -2327,7 +2348,7 @@
                     "frase": "Una querella con España se arregla con embajadores, y un trono sin heredero no se arregla con nada.",
                     "conf": "licencia"
                   },
-                  "temen": "Que pasen diez años sin heredero y que la corona acabe en la casa de Orleans."
+                  "temen": "Que pasen diez años sin heredero y que la corona acabe en la casa de Orleans. Ella teme quedarse en una corte extraña, casada con un desconocido."
                 },
                 {
                   "id": "e",
