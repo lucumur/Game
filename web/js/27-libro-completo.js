@@ -647,10 +647,31 @@ function simIcoEl(id){
   else{const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("aria-hidden","true");svg.innerHTML=s.svg||"<circle cx='12' cy='12' r='6'/>";sp.append(svg)}
   return sp;
 }
-/* Símbolos de la ficha: columna vertical a la derecha de la foto, solo el icono (el nombre va en title y aria-label). */
+/* Símbolos y escudos de origen en la ficha: columna vertical a la derecha de la foto. */
 function simColumnaFichaEl(c){
-  const ids=simbolosDe(c); if(!ids.length)return null;
-  const par=esPartida(), w=el("div",{class:"ficha-sims-col","aria-label":"Símbolos"});
+  const ids=simbolosDe(c), par=esPartida();
+  const orig=[];
+  if(typeof renderEscudoHeraldicoEl==="function"){
+    const pop=c.ciudad_nacimiento_id&&typeof getPoblacion==="function"?getPoblacion(c.ciudad_nacimiento_id):null;
+    if(pop){
+      const tit="Ciudad de nacimiento: "+pop.nombre;
+      const ico=renderEscudoHeraldicoEl("poblaciones",pop.id,36);
+      orig.push(par?el("span",{class:"ficha-sim-btn ficha-esc-col-btn",title:tit},ico)
+        :el("button",{type:"button",class:"ficha-sim-btn ficha-esc-col-btn",title:tit,"aria-label":tit,onclick:()=>openFichaPoblacion(pop.id)},ico));
+    }
+    (Array.isArray(c.nacionalidades)?c.nacionalidades:[]).forEach(n=>{
+      const info=n?.id&&typeof getNacionalidad==="function"?getNacionalidad(n.id):null;
+      if(!info)return;
+      const tit="Nacionalidad: "+info.nombre+(n.rol==="naturalizado"?" (naturalizado)":"");
+      const ico=renderEscudoHeraldicoEl("coronas",n.id,36);
+      orig.push(par?el("span",{class:"ficha-sim-btn ficha-esc-col-btn",title:tit},ico)
+        :el("button",{type:"button",class:"ficha-sim-btn ficha-esc-col-btn",title:tit,"aria-label":tit,onclick:()=>openFichaNacionalidad(n.id)},ico));
+    });
+  }
+  if(!orig.length&&!ids.length)return null;
+  const w=el("div",{class:"ficha-sims-col","aria-label":"Origen y símbolos"});
+  orig.forEach(x=>w.append(x));
+  if(orig.length&&ids.length)w.append(el("span",{class:"ficha-sims-sep","aria-hidden":"true"}));
   ids.forEach(id=>{
     const s=(SIMBOLOS||[]).find(x=>x.id===id)||{id,nombre:id};
     w.append(par?el("span",{class:"ficha-sim-btn"},simIcoEl(id))
