@@ -13676,6 +13676,7 @@
                       "nombre": "Los médicos que creen en el contagio",
                       "miembros": [
                         {
+                          "id": "p174",
                           "nombre": "Jean Astruc",
                           "papel": "Profesor de medicina en Montpellier",
                           "comentario": "Me fui a Toulouse cuando llegó el mal, y no me avergüenzo: contra la peste, lo primero es estar lejos. Lo que sale de un enfermo pierde fuerza con cada paso. Un lienzo y diez pasos valen más que un sangrador."
@@ -13947,6 +13948,7 @@
                         }
                       },
                       "apoyador": {
+                        "id": "p173",
                         "nombre": "Antoine Deidier",
                         "papel": "Profesor de Montpellier, médico de la misión a Marsella",
                         "conf": "licencia",
@@ -15174,6 +15176,7 @@
                         "conf": "confirmado"
                       },
                       {
+                        "id": "p173",
                         "n": "Antoine Deidier",
                         "p": "Profesor de Montpellier, de la misma misión",
                         "v": "Se contagia",
@@ -15181,6 +15184,7 @@
                         "conf": "confirmado"
                       },
                       {
+                        "id": "p174",
                         "n": "Jean Astruc",
                         "p": "Profesor de Montpellier",
                         "v": "Se contagia",

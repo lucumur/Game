@@ -25549,5 +25549,483 @@
         "conf": "confirmado"
       }
     ]
+  },
+  {
+    "id": "p173",
+    "escritorio_id": "antoine-deidier",
+    "orden": 173,
+    "nombre": "Antoine Deidier",
+    "nombre_nac": "Antoine Deidier",
+    "sexo": "M",
+    "anio": 1670,
+    "edad": "51",
+    "nacimiento": "23/11/1670, Montpellier",
+    "muerte": "",
+    "casa": "Deidier",
+    "casa_id": "deidier",
+    "casa_materna_id": null,
+    "casa_alianza_id": "vieussens",
+    "padre": "Un cirujano de Montpellier",
+    "madre": "",
+    "conyuge": "Bernardine Vieussens, hija del anatomista Raymond Vieussens (1697)",
+    "titulo_nob": "",
+    "cargo": "Profesor de química de la Facultad de Medicina de Montpellier; médico jefe del hospital Saint-Éloi; consejero-médico del Rey",
+    "puesto": "Professeur royal de chimie à Montpellier",
+    "faccion": "Neutral",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "service"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "confirmado",
+    "cuna_nota": "Hijo de un cirujano de Montpellier.",
+    "simbolos": [
+      "burguesia",
+      "provinciano"
+    ],
+    "simbolos_fechados": [
+      {
+        "id": "orden-san-miguel",
+        "desde_iso": "1721-12-31",
+        "conf": "probable",
+        "nota": "Recompensa por la misión de Marsella; las fuentes leídas no dan el día."
+      }
+    ],
+    "hitos": "Doctor a los veinte años (1691) y profesor de química por oposición (1697). Médico jefe del hospital Saint-Éloi (1715). En agosto de 1720 entra en Marsella con la misión de Montpellier que encabeza Chicoyneau. Llega convencido de que la peste no se contagia; abre cadáveres, inyecta a perros la bilis de los apestados y los ve morir. Se niega a firmar el informe de sus colegas y en 1721, de vuelta en Montpellier, defiende el contagio en público.",
+    "apodos": [
+      "Monsieur Deidier"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1697",
+        "texto": "Monsieur Deidier",
+        "nota": "Tratamiento usual de un profesor de la Facultad.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Hombre maduro curtido por el hospital, manos manchadas de reactivos",
+      "intelecto": "Ingenioso y muy leído; le tienta lo nuevo",
+      "salud": "Sale sano de un año entre apestados",
+      "temperamento": "Inquieto, terco, singular"
+    },
+    "quiere": "Que se admita que la peste tiene un agente y que él lo ha mostrado",
+    "oculta": "Llegó a Marsella diciendo lo contrario",
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 8,
+      "intriga": 3,
+      "diplomacia": 2,
+      "armas": 0,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "HSM, Histoire des sciences médicales, t. 45 (2011), sobre Antoine Deidier",
+        "Chalmers, General Biographical Dictionary, t. 11",
+        "Philosophical Transactions, 1722 (experimentos con la bilis de los apestados)",
+        "Wikipedia (en), «Antoine Deidier», como punto de partida"
+      ],
+      "valores": {},
+      "nota": "Miembro de la Royal Society (1723); pierde la cátedra en 1732 y pasa a médico de las galeras; muere en Marsella el 3/04/1746. Saint-Michel sin fecha exacta. Ennoblecimiento sin cotejar: cuna burguesa. Madre, hijos, escudo y retrato sin localizar. El juicio de Astruc sobre él es posterior a su muerte y hostil."
+    },
+    "prompt": "Antoine Deidier, professor of chemistry at the Montpellier medical faculty and royal physician, 51-year-old southern French man, January 1722, Montpellier. Lean, weathered, restless intelligent face, deep-set alert dark eyes, clean shaven, natural olive complexion, tired from a year among plague victims. Modest powdered shoulder-length Regency wig parted in the middle. Plain black wool physician's coat, white linen cravat and simple cuffs, small gold eight-pointed cross of the Order of Saint-Michel on a narrow black silk ribbon. A chemistry laboratory of the 1720s behind him: brick furnace, glass retorts and alembics, stoneware jars, a small sealed vial on the table, notes in ink, a folded linen cloth soaked in vinegar. Warm low winter light from one window. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, plague doctor beak mask, modern surgical mask, modern clothing, stethoscope, glasses, heavy rouge, armor, military uniform, blue sash, beard, mustache, text, watermark, frame",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": 1,
+        "confianza": 1,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": -1,
+        "reactividad": 1,
+        "constancia": 1,
+        "inventiva": 2,
+        "pericia": 2,
+        "trato": -1,
+        "fantasia": 1
+      },
+      "eje": "gloria",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": 0,
+        "rey": 1,
+        "casa": -1,
+        "riqueza": 1,
+        "gloria": 2,
+        "amor": 0,
+        "placer": 0,
+        "vida": -1,
+        "personas": [],
+        "arte": 1
+      },
+      "explica": {
+        "yo": "Quiere que el descubrimiento lleve su nombre. Que sus colegas no lo admitan le confirma que es importante.",
+        "otros": "Se fía de lo que ve en su mesa y de quien le deja probar. Con los que discuten sin probar es seco.",
+        "orden": "No firmó el informe de su propia misión. Si un experimento le conviene, no siempre espera al segundo.",
+        "temple": "Se enciende en la disputa y no la suelta, aunque se quede solo.",
+        "oficio": "Prueba lo que nadie ha probado: la bilis, los perros, el mercurio. Acierta más de lo que demuestra.",
+        "mundo": "Vive entre el hornillo y el hospital. Imagina el remedio antes de tener la enfermedad."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "gloria",
+          "contra": "casa"
+        },
+        "otros": {
+          "favor": "arte",
+          "contra": "demas"
+        },
+        "orden": {
+          "favor": "gloria",
+          "contra": "rey"
+        },
+        "temple": {
+          "favor": "gloria",
+          "contra": "vida"
+        },
+        "oficio": {
+          "favor": "arte",
+          "contra": "dios"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "medicina",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "ciencias",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "HSM 2011, t. 45",
+          "Chalmers, t. 11",
+          "Wikipedia (en), «Antoine Deidier»"
+        ],
+        "valores": {
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Gloria, por la disputa pública de su hallazgo"
+          },
+          "deferencia": {
+            "conf": "confirmado",
+            "nota": "No firma el informe de la misión de Marsella"
+          },
+          "escrupulo": {
+            "conf": "probable",
+            "nota": "«Courait après la nouveauté beaucoup plus qu'après la vérité» (Astruc, hostil, citado en HSM 2011)"
+          },
+          "inventiva": {
+            "conf": "confirmado",
+            "nota": "Inocula a perros la bilis de los apestados"
+          },
+          "vida": {
+            "conf": "probable",
+            "nota": "Un año entre apestados"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Mantiene el contagio contra Chicoyneau"
+          },
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Sus contemporáneos lo llaman raro (HSM 2011)"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Profesor y médico jefe de hospital"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto (8,5), apetito incluido"
+          }
+        }
+      }
+    },
+    "ciudad_nacimiento_id": "montpellier",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
+  },
+  {
+    "id": "p174",
+    "escritorio_id": "jean-astruc",
+    "orden": 174,
+    "nombre": "Jean Astruc",
+    "nombre_nac": "Jean Astruc",
+    "sexo": "M",
+    "anio": 1684,
+    "edad": "38",
+    "nacimiento": "19/03/1684, Sauve",
+    "muerte": "",
+    "casa": "Astruc",
+    "casa_id": "astruc",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "Pierre Astruc, pastor reformado convertido al catolicismo",
+    "madre": "",
+    "conyuge": "",
+    "titulo_nob": "",
+    "cargo": "Profesor de medicina en Montpellier; inspector general de las aguas minerales del Languedoc",
+    "puesto": "Professeur royal de médecine à Montpellier",
+    "faccion": "Neutral",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "service"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de un pastor reformado convertido antes de la Revocación (1685).",
+    "simbolos": [
+      "burguesia",
+      "provinciano"
+    ],
+    "hitos": "Doctor en Montpellier (1703), suple a su maestro Chirac en la cátedra (1706). Gana por oposición plaza en Toulouse (1711) y desde 1716 enseña en Montpellier. Pensión del Rey en 1720 e inspector general de las aguas minerales del Languedoc en 1721. Ese año publica una disertación sobre la peste: sostiene que se contagia, contra Chicoyneau y Chirac.",
+    "apodos": [
+      "Monsieur Astruc"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1711",
+        "texto": "Monsieur Astruc",
+        "nota": "Tratamiento usual de un profesor de la Facultad.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Hombre de estudio, pálido, vestido con pulcritud de provincia",
+      "intelecto": "Erudito, metódico; explica con claridad",
+      "salud": "Trabaja hasta muy entrada la noche",
+      "temperamento": "Reservado, laborioso, seguro de sus libros"
+    },
+    "quiere": "Una cátedra en París y la última palabra en la disputa del contagio",
+    "oculta": "Contradice al maestro que le abrió la carrera",
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 9,
+      "intriga": 4,
+      "diplomacia": 4,
+      "armas": 0,
+      "devocion": 5
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Dictionary of Scientific Biography (encyclopedia.com), «Astruc, Jean»",
+        "HSM, t. 18 (1984) y t. 35 (2001), sobre Jean Astruc",
+        "Wikipedia (en), «Jean Astruc», como punto de partida"
+      ],
+      "valores": {},
+      "nota": "Tratado sobre el contagio en 1724; De morbis venereis (1736); Conjectures sobre el Génesis (1753); muere en París el 5/05/1766. La hija casa con Silhouette, ministro. Madre y esposa sin localizar en las páginas leídas. Escudo sin verificar."
+    },
+    "prompt": "Jean Astruc, professor of medicine at Montpellier and scholar, 37-year-old southern French man, January 1722, Montpellier. Composed, pale studious face, high forehead, attentive dark eyes with slight shadows from working late at night, clean shaven, natural complexion. Neat powdered shoulder-length Regency wig parted in the middle. Red silk professor's robe of the Montpellier medical faculty over a black coat, plain white linen bands at the neck, no orders, no ribbon. A scholar's study of the 1720s: folio volumes in Latin and Hebrew, a manuscript on the plague with corrections, quill and inkwell, a single candle against blue winter dusk. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, plague doctor beak mask, modern surgical mask, modern clothing, stethoscope, glasses, heavy rouge, armor, military uniform, blue sash, beard, mustache, text, watermark, frame",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 2,
+        "inventiva": 1,
+        "pericia": 2,
+        "trato": -1,
+        "fantasia": -1
+      },
+      "eje": "arte",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 1,
+        "rey": 0,
+        "casa": -1,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -2,
+        "vida": 1,
+        "personas": [],
+        "arte": 2
+      },
+      "explica": {
+        "yo": "Sabe lo que vale y piensa que Montpellier le queda pequeño. No lo dice: publica.",
+        "otros": "Lee a sus colegas con lápiz en la mano. Pocos salen bien de la lectura.",
+        "orden": "Respeta la Facultad, la Iglesia y las autoridades antiguas. Las cita completas antes de corregirlas.",
+        "temple": "Contesta tarde y con cien páginas. Una disputa le dura años.",
+        "oficio": "Es mejor en la cátedra que junto a la cama del enfermo. Ordena lo que otros han visto.",
+        "mundo": "Trabaja solo y de noche. Se queda con lo que está probado o escrito."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "gloria",
+          "contra": "dios"
+        },
+        "otros": {
+          "favor": "arte",
+          "contra": "demas"
+        },
+        "orden": {
+          "favor": "dios",
+          "contra": "gloria"
+        },
+        "temple": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "arte",
+          "contra": "demas"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "medicina",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "historia",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Dictionary of Scientific Biography, «Astruc, Jean»",
+          "HSM 1984 y 2001"
+        ],
+        "valores": {
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Arte (estudio), por su vida de erudito"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Provinciano ambicioso que quiere triunfar en París (HSM 2001)"
+          },
+          "constancia": {
+            "conf": "confirmado",
+            "nota": "Trabaja hasta muy tarde; obra extensa y metódica (DSB)"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "Erudito solitario (DSB)"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Buen profesor y sabio, práctico mediocre (DSB)"
+          },
+          "dios": {
+            "conf": "probable",
+            "nota": "Católico cercano a los jesuitas (HSM 1984)"
+          },
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto (8,5), apetito incluido"
+          }
+        }
+      }
+    },
+    "ciudad_nacimiento_id": "sauve",
+    "ciudad_nacimiento_conf": "confirmado",
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ]
   }
 ]
