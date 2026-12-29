@@ -1780,7 +1780,7 @@ button.gab-ple-voto{cursor:pointer}
 .gab-fac-stage{grid-template-columns:minmax(0,1fr)}
 .gab-fac-col{flex:0 0 max(236px,calc((100% - (var(--cols) - 1)*10px)/var(--cols)));min-width:0;box-sizing:border-box;scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid var(--line);border-top:3px solid var(--fac);border-radius:var(--r);background:rgba(11,21,42,.88);color:var(--ink);overflow:hidden}
 .gab-fac-col.historica{border-color:var(--gilt);border-top-color:var(--fac)}
-.gab-fac-col-cab{display:grid;gap:5px;align-content:start;padding:9px 11px;min-height:96px}
+.gab-fac-col-cab{display:grid;gap:5px;align-content:start;padding:9px 11px;min-height:72px;border-bottom:1px solid var(--line)}
 .gab-fac-col-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:30px}
 .gab-fac-col-tit{color:var(--fac);font-size:.92rem;line-height:1.25}
 .gab-fac-marcas{display:inline-flex;align-items:center;gap:6px;margin-left:auto;flex:0 0 auto}
@@ -1795,10 +1795,10 @@ button.gab-ple-voto{cursor:pointer}
 /* Retratos rectangulares, pegados al borde de su caja */
 .gab-fac-foto{display:block;width:100%;height:100%;object-fit:cover;object-position:center 18%}
 .gab-fac-foto-ini{display:grid;place-items:center;background:linear-gradient(160deg,#24365e,#0f1a33);color:var(--gilt);font-family:var(--f-display);font-size:1.7rem}
-.gab-fac-per{display:grid;grid-template-columns:72px minmax(0,1fr) auto;align-items:stretch;border:1px solid var(--lado-bd);border-radius:8px;background:var(--lado-bg);color:var(--lado-tx);overflow:hidden}
+.gab-fac-per{display:grid;grid-template-columns:84px minmax(0,1fr) auto;align-items:stretch;border:1px solid var(--lado-bd);border-radius:8px;background:var(--lado-bg);color:var(--lado-tx);overflow:hidden}
 .gab-fac-per.habla{cursor:pointer}
 .gab-fac-per.habla:hover{filter:brightness(1.12)}
-.gab-fac-per>.gab-fac-foto,.gab-fac-foto-btn{width:72px;height:84px}
+.gab-fac-per>.gab-fac-foto,.gab-fac-foto-btn{width:84px;height:100px}
 .gab-fac-foto-btn{padding:0;border:0;background:none;cursor:pointer;line-height:0;overflow:hidden}
 .gab-fac-foto-btn .gab-fac-foto-ini{line-height:1}
 .gab-fac-foto-btn:focus-visible,.gab-fac-carta:focus-visible{outline:2px solid var(--gilt);outline-offset:-2px}
@@ -1811,11 +1811,10 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .gab-fac-per.abierta .gab-fac-abre{transform:rotate(180deg)}
 .gab-fac-dice{grid-column:1/-1;margin:0;padding:8px 10px;border-top:1px solid var(--lado-bd);background:rgba(2,6,23,.35);font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:.84rem;line-height:1.45;cursor:auto}
 .gab-fac-dice[hidden]{display:none}
-.gab-fac-per.grande{grid-template-columns:minmax(0,1fr) auto;border-width:1px 0;border-radius:0}
-.gab-fac-per.grande>.gab-fac-foto,.gab-fac-per.grande>.gab-fac-foto-btn{grid-column:1/-1;width:100%;height:250px}
-.gab-fac-pliegue .gab-fac-per.grande>.gab-fac-foto,.gab-fac-pliegue .gab-fac-per.grande>.gab-fac-foto-btn{height:auto;aspect-ratio:4/3;max-height:420px}
-.gab-fac-per.grande .gab-fac-foto-ini{font-size:4rem}
-.gab-fac-per.grande .gab-fac-per-txt{padding:8px 4px 8px 11px}
+.gab-fac-per.grande{grid-template-columns:112px minmax(0,1fr) auto}
+.gab-fac-per.grande>.gab-fac-foto,.gab-fac-per.grande>.gab-fac-foto-btn{width:112px;height:136px}
+.gab-fac-per.grande .gab-fac-foto-ini{font-size:2.6rem}
+.gab-fac-pliegue>.gab-fac-per{margin:0 10px 9px}
 .gab-fac-per.grande .gab-fac-nom{font-size:.95rem}
 .gab-fac-grupo{display:grid;gap:5px}
 .gab-fac-grupo+.gab-fac-grupo{margin-top:5px}
