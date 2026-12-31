@@ -15236,7 +15236,7 @@
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
                       "Monseñor: el visa de los papeles del Sistema avanza. Más de medio millón de personas han presentado sus billetes, acciones y contratos para que se verifiquen y se reduzcan según su origen. Los hermanos Pâris dirigen el trabajo con un ejército de escribanos y han clasificado las fortunas según cómo se hicieron.",
-                      "Recuerdo a Vuestra Alteza cómo funciona. Por el decreto del Consejo de enero del año pasado, todo el que tenga papel del Sistema (billetes del Banco, acciones de la Compañía, recibos o contratos de renta) debe declararlo en las oficinas del visa, decir cómo lo adquirió y entregarlo. Los comisarios cotejan cada declaración y reducen el papel según su origen: quien lo recibió en pago de una deuda antigua o por la venta de una tierra conserva casi todo; quien lo compró en lo más alto de la fiebre pierde buena parte. Lo que queda se convierte en rentas sobre el Rey, y el papel que no se declara no vale nada.",
+                      "Recuerdo a Vuestra Alteza cómo funciona. Por el decreto del Consejo de enero del año pasado, todo el que tenga papel del Sistema (billetes del Banco, acciones de la Compañía, recibos o contratos de renta) debe declararlo en las oficinas del visa, decir cómo lo adquirió y entregarlo. Los comisarios cotejan cada declaración y reducen el papel según su origen: quien lo recibió en pago de una deuda conserva la mayor parte; quien vendió una tierra pierde hasta la mitad de sus rentas y más de sus billetes; quien no sabe explicar de dónde le viene, casi todo. Al que declara menos de quinientas libras no se le quita nada. Lo que queda se convierte en rentas sobre el Rey, y el papel que no se declara no vale nada.",
                       "Ahora proponen ir más lejos con los grandes especuladores, los llamados mississippianos, que ganaron millones en la calle Quincampoix. Se les tasaría aparte, con reducciones mucho más duras, para que el peso del ajuste no caiga sobre los pequeños rentistas.",
                       "Entre los grandes ganadores hay nombres muy cercanos al gobierno, empezando por Monsieur le Duc y algunos duques, que no aceptarán sin resistencia ver reducidas sus ganancias. La Compañía de las Indias, por su parte, pide sobrevivir como compañía de comercio y conservar el tabaco.",
                       "Al mismo tiempo, las rentas del Hôtel de Ville deben pagarse. El contralor general espera la decisión de Vuestra Alteza sobre la severidad del visa y sobre el futuro de la Compañía."
@@ -15348,7 +15348,7 @@
                         {
                           "nombre": "Joseph Pâris-Duverney",
                           "id": "p99",
-                          "comentario": "He visto un cochero declarar más papel que su amo. Traed los contratos, el origen y la fecha, y yo os diré cuánto vale cada fortuna. No es crueldad: es aritmética con ochocientos escribanos."
+                          "comentario": "He visto un cochero declarar más papel que su amo. Traed los contratos, el origen y la fecha, y yo os diré cuánto vale cada fortuna. No es crueldad: es aritmética con mil novecientos escribanos."
                         },
                         {
                           "nombre": "Antoine Pâris",
@@ -15686,7 +15686,27 @@
                   "consecuencias": [],
                   "fuentes": [
                     "Edgar Faure, La banqueroute de Law (Gallimard, 1977)",
-                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)"
+                    "Antoin E. Murphy, John Law: Economic Theorist and Policy-Maker (Oxford, 1997)",
+                    {
+                      "titulo": "François R. Velde, «What We Learn from a Sovereign Debt Restructuring in France in 1721», Economic Perspectives 5 (2016)",
+                      "url": "https://www.chicagofed.org/publications/economic-perspectives/2016/5-velde",
+                      "nota": "Papel declarado por lugar, y recorte según origen y cuantía."
+                    },
+                    {
+                      "titulo": "François R. Velde, «Government Equity and Money: John Law’s System in 1720 France» (2003)",
+                      "url": "https://www.heraldica.org/econ/law.pdf",
+                      "nota": "Precio de la acción, billetes en circulación y valor de la moneda."
+                    },
+                    {
+                      "titulo": "Mathieu Marais, Journal et Mémoires, t. I y II",
+                      "url": "https://fr.wikisource.org/wiki/Journal_et_m%C3%A9moires_de_Mathieu_Marais,_T1/Avril_-_D%C3%A9cembre_1720",
+                      "nota": "Precios de 1720 y 1721, traslados de la bolsa, muertos del 17 de julio y decreto del 23 de noviembre de 1721."
+                    },
+                    {
+                      "titulo": "Ernest Lavisse (dir.), Histoire de France, t. VIII-2",
+                      "url": "https://mediterranee-antique.fr/Auteurs/Fichiers/JKL/Lavisse/Histoire_France/T82/T82_12.htm",
+                      "nota": "Declarantes, y retiradas de Borbón y Conti."
+                    }
                   ],
                   "codigo": "E4",
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0). El contralor en enero de 1722 es Le Peletier de La Houssaye; Dodun entra el 21-IV-1722. Fecha de la tasa sobre los grandes ganadores (¿arrêt de sept. 1722?) sin cotejar.",
@@ -15715,7 +15735,7 @@
                     "parrafos": [
                       "Conviene recordar cómo llegamos aquí. Law fundó su banco en 1716, que se hizo Banco Real en 1718, y una compañía que absorbió el comercio de Indias, las rentas y la deuda del Rey: los acreedores cambiaron sus títulos por acciones. Las acciones de 500 libras llegaron a pagarse a más de diez mil a finales de 1719, y el banco imprimió billetes sin medida para sostenerlas. En mayo de 1720 un decreto rebajó su valor, estalló el pánico, en julio murió gente aplastada a las puertas del banco y en diciembre Law huyó. La deuda del Rey sigue ahí, pero ahora está repartida en papel que nadie sabe cuánto vale.",
                       "Cuando el difunto Rey murió, la deuda pasaba de dos mil millones de libras y los ingresos de un año apenas cubrían los intereses. Law prometió pagarla convirtiéndola en acciones; lo que hizo fue multiplicar el papel. Ahora hay que saber cuánto de ese papel es deuda verdadera.",
-                      "Los Pâris han recibido más de medio millón de declaraciones. Clasifican cada partida según su origen y aplican reducciones que van de casi nada, para el viejo rentista, a la mayor parte, para quien compró en la calle Quincampoix en el otoño de 1719. Lo que queda se convertirá en rentas sobre el Rey.",
+                      "Los Pâris han recibido más de medio millón de declaraciones. Clasifican cada partida según su origen y aplican reducciones que van de casi nada, para el viejo rentista, a diecinueve partes de cada veinte, para quien no sabe decir de dónde le viene el papel. Lo que queda se convertirá en rentas sobre el Rey.",
                       "Hay otras salidas. La Cámara de Justicia de 1716 tasó a los financieros en más de doscientos millones, pero se cobró mucho menos y se cerró con indultos comprados; una tasa a los grandes ganadores tendría el mismo riesgo si no se hace de una vez. Una bancarrota limpia ahorraría años de trabajo, pero arruinaría a los pequeños, que son los que llenan las calles."
                     ],
                     "cifras": [
@@ -15726,13 +15746,13 @@
                       },
                       {
                         "t": "Declarantes del Visa",
-                        "v": "más de 500.000",
-                        "conf": "probable"
+                        "v": "unos 511.000; la mitad, por 500 libras o menos",
+                        "conf": "confirmado"
                       },
                       {
                         "t": "Papel declarado",
-                        "v": "unos 2.200 millones de libras",
-                        "conf": "dudoso"
+                        "v": "unos 2.222 millones de libras, sin contar 125.025 acciones",
+                        "conf": "confirmado"
                       },
                       {
                         "t": "Cámara de Justicia de 1716",
@@ -15742,7 +15762,642 @@
                     ],
                     "conf": "licencia"
                   },
-                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas.",
+                  "mapa": {
+                    "inicial": 2,
+                    "vistas": [
+                      {
+                        "t": "La promesa",
+                        "titulo": "La promesa: qué había detrás de la acción",
+                        "nota": "Quien compraba una acción compraba esto: el comercio de medio mundo, en manos de una sola Compañía. La Luisiana casi no daba nada; el papel subió igual.",
+                        "mapa": {
+                          "marco": [
+                            -95,
+                            9.5,
+                            12,
+                            61
+                          ],
+                          "numeros": true,
+                          "alto": 376
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "París",
+                            "lat": 48.86,
+                            "lon": 2.35,
+                            "papel": "La Compañía cobra también los impuestos del Rey y fabrica su moneda (1719).",
+                            "conf": "confirmado",
+                            "principal": true
+                          },
+                          {
+                            "nombre": "Lorient",
+                            "lat": 47.75,
+                            "lon": -3.37,
+                            "papel": "Puerto y almacenes de la Compañía desde 1719. De aquí salen los barcos a la India y a China.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "La Luisiana",
+                            "lat": 29.95,
+                            "lon": -90.07,
+                            "papel": "La gran promesa: monopolio desde 1717. Nueva Orleans nace en 1718 y apenas hay colonos.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Santo Domingo",
+                            "lat": 19.76,
+                            "lon": -72.2,
+                            "papel": "Azúcar y comercio de esclavos, desde septiembre de 1720.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "El Senegal",
+                            "lat": 16.02,
+                            "lon": -16.5,
+                            "papel": "Goma y esclavos, desde diciembre de 1718.",
+                            "conf": "confirmado"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "La fiebre",
+                        "titulo": "La fiebre: París, 1719–1721",
+                        "nota": "El mercado del papel cambió de sitio dos veces (línea de puntos), de la calle Quincampoix a la plaza Vendôme y de allí al palacio de Soissons. El visa se hizo a unos pasos.",
+                        "mapa": {
+                          "base": "paris-1722",
+                          "marco": [
+                            2.323,
+                            48.8525,
+                            2.359,
+                            48.8705
+                          ],
+                          "numeros": true,
+                          "ruta": [
+                            [
+                              2.3507,
+                              48.8615
+                            ],
+                            [
+                              2.3425,
+                              48.8662
+                            ],
+                            [
+                              2.3295,
+                              48.8675
+                            ],
+                            [
+                              2.336,
+                              48.8652
+                            ],
+                            [
+                              2.3427,
+                              48.8628
+                            ]
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Calle Quincampoix",
+                            "lat": 48.8615,
+                            "lon": 2.3507,
+                            "papel": "Aquí se compran y venden las acciones en 1719. Se prohíbe negociar en marzo de 1720.",
+                            "conf": "confirmado",
+                            "principal": true
+                          },
+                          {
+                            "nombre": "Plaza Vendôme",
+                            "lat": 48.8675,
+                            "lon": 2.3295,
+                            "papel": "Junio y julio de 1720: tiendas de lona, «como el campamento de un ejército».",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Palacio de Soissons",
+                            "lat": 48.8628,
+                            "lon": 2.3427,
+                            "papel": "Bolsa del papel desde el 1 de agosto de 1720. El guardia la cierra el 29 de octubre.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "La Banca",
+                            "lat": 48.8685,
+                            "lon": 2.3392,
+                            "papel": "17 de julio de 1720: 16 asfixiados en la cola para cambiar billetes. En diciembre de 1721 empiezan aquí los recortes.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Palais-Royal",
+                            "lat": 48.8638,
+                            "lon": 2.3368,
+                            "papel": "La multitud deja los cadáveres a la puerta del Regente. Law se refugia dentro.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "El viejo Louvre",
+                            "lat": 48.8603,
+                            "lon": 2.339,
+                            "papel": "Oficinas del visa: aquí se declara el papel desde marzo de 1721.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Ayuntamiento",
+                            "lat": 48.8565,
+                            "lon": 2.3522,
+                            "papel": "Aquí se cobran las rentas sobre la Ciudad.",
+                            "conf": "confirmado"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "El papel",
+                        "titulo": "El papel: quién lo tiene ahora",
+                        "nota": "Las rentas están en París; los billetes, en las provincias. Un recorte de rentas lo paga la capital. Un recorte de billetes lo paga el resto del reino. Cada círculo mide lo declarado al visa, en millones de libras.",
+                        "mapa": {
+                          "base": "europa-1722",
+                          "marco": [
+                            -5.6,
+                            42,
+                            9,
+                            51.4
+                          ],
+                          "resalta": [
+                            "francia"
+                          ],
+                          "globos": [
+                            {
+                              "lon": -0.3,
+                              "lat": 48.6,
+                              "v": 1024.5,
+                              "t": "París",
+                              "t2": "1.024 M",
+                              "clase": "rentas"
+                            },
+                            {
+                              "lon": 5.2,
+                              "lat": 48.9,
+                              "v": 207.5,
+                              "t": "París",
+                              "t2": "207 M",
+                              "clase": "billetes"
+                            },
+                            {
+                              "lon": -0.3,
+                              "lat": 44.6,
+                              "v": 211.1,
+                              "t": "Provincias",
+                              "t2": "211 M",
+                              "clase": "rentas"
+                            },
+                            {
+                              "lon": 5.0,
+                              "lat": 44.8,
+                              "v": 428.6,
+                              "t": "Provincias",
+                              "t2": "429 M",
+                              "clase": "billetes"
+                            }
+                          ]
+                        },
+                        "lugares": []
+                      }
+                    ]
+                  },
+                  "visa": {
+                    "titulo": "El visa: qué te queda",
+                    "nota_pie": "La mitad de los declarantes tiene 500 libras o menos. A esos no se les recorta nada si explican de dónde les viene.",
+                    "papeles": [
+                      {
+                        "id": "billetes",
+                        "t": "Billetes",
+                        "u": "lb",
+                        "montos": [
+                          400,
+                          1500,
+                          5000,
+                          8000,
+                          50000,
+                          1000000
+                        ],
+                        "tramos": [
+                          500,
+                          2000,
+                          6000,
+                          10000,
+                          null
+                        ]
+                      },
+                      {
+                        "id": "rentas",
+                        "t": "Rentas del Rey",
+                        "u": "lb",
+                        "montos": [
+                          400,
+                          1500,
+                          5000,
+                          8000,
+                          50000,
+                          1000000
+                        ],
+                        "tramos": [
+                          null
+                        ]
+                      },
+                      {
+                        "id": "acciones",
+                        "t": "Acciones",
+                        "u": "acciones",
+                        "montos": [
+                          1,
+                          2,
+                          4,
+                          20,
+                          100
+                        ],
+                        "tramos": [
+                          1,
+                          2,
+                          4,
+                          null
+                        ]
+                      }
+                    ],
+                    "origenes": [
+                      {
+                        "id": "rey",
+                        "t": "El Rey me devolvió un préstamo"
+                      },
+                      {
+                        "id": "particular",
+                        "t": "Un particular me pagó una deuda"
+                      },
+                      {
+                        "id": "tierra",
+                        "t": "Vendí una casa o una tierra"
+                      },
+                      {
+                        "id": "genero",
+                        "t": "Vendí mercancías o cobré un sueldo"
+                      },
+                      {
+                        "id": "nada",
+                        "t": "No sé explicarlo"
+                      }
+                    ],
+                    "coef": {
+                      "billetes": {
+                        "rey": [
+                          1,
+                          0.83,
+                          0.8,
+                          0.75,
+                          0.67
+                        ],
+                        "particular": [
+                          1,
+                          0.83,
+                          0.8,
+                          0.75,
+                          0.67
+                        ],
+                        "tierra": [
+                          1,
+                          0.75,
+                          0.67,
+                          0.6,
+                          0.33
+                        ],
+                        "genero": [
+                          1,
+                          [
+                            0.67,
+                            0.83
+                          ],
+                          [
+                            0.6,
+                            0.8
+                          ],
+                          [
+                            0.5,
+                            0.75
+                          ],
+                          [
+                            0.25,
+                            0.67
+                          ]
+                        ],
+                        "nada": [
+                          0.05,
+                          0.05,
+                          0.05,
+                          0.05,
+                          0.05
+                        ]
+                      },
+                      "rentas": {
+                        "rey": [
+                          1
+                        ],
+                        "particular": [
+                          1
+                        ],
+                        "tierra": [
+                          0.5
+                        ],
+                        "genero": [
+                          [
+                            0.33,
+                            1
+                          ]
+                        ],
+                        "nada": [
+                          0.05
+                        ]
+                      },
+                      "acciones": {
+                        "rey": [
+                          1,
+                          0.9,
+                          0.8,
+                          0.6
+                        ],
+                        "particular": [
+                          1,
+                          0.9,
+                          0.8,
+                          0.6
+                        ],
+                        "tierra": [
+                          1,
+                          0.7,
+                          0.5,
+                          0.3
+                        ],
+                        "genero": [
+                          1,
+                          [
+                            0.7,
+                            0.9
+                          ],
+                          [
+                            0.5,
+                            0.8
+                          ],
+                          [
+                            0.3,
+                            0.6
+                          ]
+                        ],
+                        "nada": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ]
+                      }
+                    },
+                    "opciones": {
+                      "a": {
+                        "modo": "visa",
+                        "deuda": 1700,
+                        "t": "Recorta según el origen."
+                      },
+                      "b": {
+                        "modo": "todo",
+                        "deuda": 2222,
+                        "t": "No recorta a nadie. El Rey se queda con toda la deuda."
+                      },
+                      "c": {
+                        "modo": "parte",
+                        "parte": 0.5,
+                        "deuda": 1111,
+                        "t": "Aquí, la mitad para todos: el que ahorró pierde lo mismo que el que especuló."
+                      },
+                      "d": {
+                        "modo": "visa",
+                        "tasa": 0.5,
+                        "deuda": 1510,
+                        "t": "Como el visa, y además una tasa al que se hizo rico."
+                      }
+                    },
+                    "deuda_total": 2222,
+                    "mercado": [
+                      {
+                        "t": "mayo de 1719",
+                        "iso": "1719-05-10",
+                        "p": 500,
+                        "v": 500
+                      },
+                      {
+                        "t": "junio de 1719",
+                        "iso": "1719-06-17",
+                        "p": 650,
+                        "v": 650
+                      },
+                      {
+                        "t": "julio de 1719",
+                        "iso": "1719-07-21",
+                        "p": 1000,
+                        "v": 1000
+                      },
+                      {
+                        "t": "26 de agosto de 1719",
+                        "iso": "1719-08-26",
+                        "p": 3600,
+                        "v": 3600
+                      },
+                      {
+                        "t": "11 de septiembre de 1719",
+                        "iso": "1719-09-11",
+                        "p": 5400,
+                        "v": 5400
+                      },
+                      {
+                        "t": "3 de octubre de 1719",
+                        "iso": "1719-10-03",
+                        "p": 4100,
+                        "v": 4100
+                      },
+                      {
+                        "t": "2 de diciembre de 1719",
+                        "iso": "1719-12-02",
+                        "p": 9525,
+                        "v": 9525,
+                        "n": "El punto más alto."
+                      },
+                      {
+                        "t": "15 de diciembre de 1719",
+                        "iso": "1719-12-15",
+                        "p": 7750,
+                        "v": 7750
+                      },
+                      {
+                        "t": "5 de marzo de 1720",
+                        "iso": "1720-03-05",
+                        "p": 9000,
+                        "v": 6750,
+                        "n": "La Compañía fija el precio en 9.000 y paga con billetes nuevos."
+                      },
+                      {
+                        "t": "mediados de junio de 1720",
+                        "iso": "1720-06-14",
+                        "p": 4500,
+                        "v": 2540,
+                        "n": "El decreto de mayo ha roto la confianza."
+                      },
+                      {
+                        "t": "22 de julio de 1720",
+                        "iso": "1720-07-22",
+                        "p": 4560,
+                        "v": 1920
+                      },
+                      {
+                        "t": "2 de agosto de 1720",
+                        "iso": "1720-08-02",
+                        "p": 4980,
+                        "v": 2290
+                      },
+                      {
+                        "t": "30 de septiembre de 1720",
+                        "iso": "1720-09-30",
+                        "p": 7750,
+                        "v": 1500,
+                        "n": "En papel vuelve a subir; en plata sigue cayendo."
+                      },
+                      {
+                        "t": "19 de octubre de 1720",
+                        "iso": "1720-10-19",
+                        "p": 5200,
+                        "v": 760
+                      },
+                      {
+                        "t": "noviembre de 1720",
+                        "iso": "1720-11-08",
+                        "p": 5200,
+                        "v": 520
+                      },
+                      {
+                        "t": "diciembre de 1720",
+                        "iso": "1720-12-22",
+                        "p": 3700,
+                        "v": 330,
+                        "n": "Law huye del reino."
+                      },
+                      {
+                        "t": "febrero de 1721",
+                        "iso": "1721-02-01",
+                        "p": 2400,
+                        "v": 120,
+                        "n": "Por un billete de 1.000 libras dan 63 en plata."
+                      }
+                    ],
+                    "billetes": [
+                      [
+                        "1719-04-30",
+                        38
+                      ],
+                      [
+                        "1719-08-31",
+                        381
+                      ],
+                      [
+                        "1719-09-30",
+                        501
+                      ],
+                      [
+                        "1719-11-30",
+                        621
+                      ],
+                      [
+                        "1719-12-31",
+                        769
+                      ],
+                      [
+                        "1720-01-30",
+                        810
+                      ],
+                      [
+                        "1720-02-29",
+                        1070
+                      ],
+                      [
+                        "1720-03-31",
+                        1262
+                      ],
+                      [
+                        "1720-04-30",
+                        2054
+                      ],
+                      [
+                        "1720-05-31",
+                        2235
+                      ],
+                      [
+                        "1720-06-30",
+                        2359
+                      ],
+                      [
+                        "1720-07-31",
+                        2082
+                      ],
+                      [
+                        "1720-08-31",
+                        2007
+                      ],
+                      [
+                        "1720-10-31",
+                        2069
+                      ],
+                      [
+                        "1721-01-08",
+                        2069
+                      ]
+                    ],
+                    "nota_mercado": "Desde junio de 1720 el precio es el de la acción completa, por la que había que añadir 3.000 libras. Plata: a la moneda de 1719.",
+                    "ganaron": {
+                      "vara": {
+                        "t": "Todos los ingresos del Rey en un año (1715)",
+                        "v": 165.6
+                      },
+                      "lista": [
+                        {
+                          "id": "p12",
+                          "nombre": "Duque de Borbón",
+                          "v": 20,
+                          "t": "Más de 20 millones sacados de la Banca en moneda, según se cuenta.",
+                          "conf": "probable",
+                          "mas": true
+                        },
+                        {
+                          "id": "p17",
+                          "nombre": "Príncipe de Conti",
+                          "v": 14,
+                          "t": "Llevó carros a la Banca, entregó su papel y se llevó 14 millones en moneda.",
+                          "conf": "probable"
+                        }
+                      ]
+                    },
+                    "perdieron": [
+                      {
+                        "id": "p170",
+                        "nombre": "Mathieu Marais",
+                        "t": "Abogado. El 12 de julio de 1720 compra cuatro acciones por 18.040 libras: «He hecho muy mal». En febrero de 1721 no valen ni 500 en plata.",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "id": "p103",
+                        "nombre": "John Law",
+                        "t": "Trajo a Francia 1,6 millones propios y se fue con unos pocos luises.",
+                        "conf": "probable"
+                      },
+                      {
+                        "id": "",
+                        "nombre": "Los que obedecieron",
+                        "t": "En 1720 se prohíbe tener más de 500 libras en moneda en casa. Quien llevó su plata a la Banca tiene ahora billetes, y el visa no se lo cuenta como excusa.",
+                        "conf": "confirmado"
+                      }
+                    ]
+                  },
+                  "nota_visa": "Coeficientes de Velde 2016, tabla 2. La clase 4 (géneros, sueldos…) tiene cuatro subclases que el texto no identifica: se da el margen. Plata = precio en billetes × cotización del billete (Marais) × 60 / libras por marco (Velde 2003, tabla 5); cálculo de Claude. Precio de mayo a julio de 1719: Velde y Wikipedia. Deuda por opción: a, resultado real del visa (liquidado en sept. de 1722); b, lo declarado; c, mitad supuesta; d, a menos la capitación extraordinaria real (187–193 millones; arrêt del 29-07-1722, publicado en septiembre: no mostrar antes). La tasa de la mitad en d es de juego. Muertos del 17 de julio: Marais, 16; otras fuentes, 12–17. Futuro, no mostrar: la dama Chaumont tasada en 8 millones y André en 4 (Marais, oct. 1722); quema de los papeles del visa (oct. 1722)."
                 },
                 "decision_corta": "Visa y reducción",
                 "decision_fecha_iso": "1722-01-31",
