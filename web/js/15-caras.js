@@ -56,7 +56,7 @@ function drawFaces(){
   const ramas={}; list.forEach(p=>(ramas[p.rama.split(" / ")[0]] ||= []).push(p));
   for(const[r,ps]of Object.entries(ramas)){
     const g=el("div",{class:"plates"});
-    ps.forEach(p=>g.append(el("button",{class:"plate"+(p.presencia_versalles==="ausente"?" away":""),onclick:()=>openFicha(p)},el("div",{class:"plate-face"},bust()),el("span",{class:"nm"},p.nombre),el("span",{class:"tt"},p.titulo),el("span",{class:"state ok"},"Identificado"))));
+    ps.forEach(p=>g.append(el("button",{class:"plate",onclick:()=>openFicha(p)},el("div",{class:"plate-face"},bust()),el("span",{class:"nm"},p.nombre),el("span",{class:"tt"},p.titulo),el("span",{class:"state ok"},"Identificado"))));
     b.append(el("div",{class:"rama"},el("h3",{},"Casa de "+r.replace("Real","Francia")),g));
   }
   if(!list.length)b.append(el("p",{class:"note"},"Nadie coincide con la búsqueda."));
@@ -142,7 +142,7 @@ function drawFacesLibro(){
       if(simsRow)simsRow.prepend(...orig,el("span",{class:"sim-esc-sep","aria-hidden":"true"}));
       else simsRow=el("div",{class:"simbolos-row","aria-label":"Origen"},...orig);
     }
-    return el("button",{class:"plate"+(c.presencia_versalles==="ausente"?" away":""),onclick:()=>openFichaL(c)},
+    return el("button",{class:"plate",onclick:()=>openFichaL(c)},
       plateFaceEl(c,!par,true),nombreLibroCardEl(c),el("span",{class:"tt"},c.titulo_nob||c.titulo||""),el("span",{class:"tt"},c.puesto||c.cargo||""),valOrd,simsRow);
   };
   if(ord){
