@@ -1207,6 +1207,84 @@
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
       "escudo": null
+    },
+    {
+      "id": "soissons",
+      "nombre": "Soissons",
+      "en_francia": true,
+      "prov": "ile-de-france",
+      "estado_1722": "francia",
+      "lon": 3.33,
+      "lat": 49.38,
+      "nota": "Ciudad antigua de Picardía e Île-de-France, sede episcopal sufragánea de Reims.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
+    },
+    {
+      "id": "burdeos",
+      "nombre": "Burdeos",
+      "en_francia": true,
+      "prov": "guyenne",
+      "estado_1722": "francia",
+      "lon": -0.58,
+      "lat": 44.84,
+      "nota": "Capital de la Guyena, sede de Parlamento y gran puerto vinícola y atlántico.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
+    },
+    {
+      "id": "le-luc",
+      "nombre": "Le Luc",
+      "en_francia": true,
+      "prov": "provence",
+      "estado_1722": "francia",
+      "lon": 6.31,
+      "lat": 43.39,
+      "nota": "Villa de la Baja Provenza, solar de la rama de los Vintimille du Luc.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
+    },
+    {
+      "id": "evreux",
+      "nombre": "Évreux",
+      "en_francia": true,
+      "prov": "normandie",
+      "estado_1722": "francia",
+      "lon": 1.15,
+      "lat": 49.02,
+      "nota": "Ciudad episcopal y condado de la Alta Normandía.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
+    },
+    {
+      "id": "sanzay",
+      "nombre": "Sanzay",
+      "en_francia": true,
+      "prov": "poitou",
+      "estado_1722": "francia",
+      "lon": -0.41,
+      "lat": 46.96,
+      "nota": "Señorío del Alto Poitou perteneciente a la casa Turpin de Crissé.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
+    },
+    {
+      "id": "hyeres",
+      "nombre": "Hyères",
+      "en_francia": true,
+      "prov": "provence",
+      "estado_1722": "francia",
+      "lon": 6.13,
+      "lat": 43.12,
+      "nota": "Villa costera de la Provenza, cercana a Tolón.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
     }
   ]
 }

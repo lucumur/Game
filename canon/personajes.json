@@ -4731,6 +4731,578 @@
    "verificacion": "por verificar",
    "notas": "Sirve en los dragones y hace la campaña de Alemania de 1713. Estudia matemáticas y se dice ingeniero y arquitecto. Sale de La Rochela en mayo de 1718 con ochocientos hombres y llega a la Luisiana en agosto. Hacia 1720 se instala en los Natchez por consejo de Hubert, planta tabaco y aprende la lengua del país. Trata al Gran Sol y a su hermano, la Serpiente Picada, jefe de guerra.",
    "historico": true
+  },
+  {
+   "id": "louis-antoine-brancas",
+   "nombre": "Louis-Antoine de Brancas, duque de Villars-Brancas",
+   "titulo": "IV Duque de Villars-Brancas, Par de Francia",
+   "rama": "Casa de Brancas",
+   "casa_id": "brancas",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1682-08-12",
+   "edad_jun_1722": 39,
+   "parentesco": "",
+   "situacion_1722": "Duque y Par de Francia",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Titular del ducado-paría provenzal de Villars-Brancas (erigido en 1652 y registrado por el Parlamento de París en 1716), distinto del ducado de Vaux-Villars del mariscal de Villars.",
+   "historico": true
+  },
+  {
+   "id": "charles-saint-albin",
+   "nombre": "Charles de Saint-Albin",
+   "titulo": "Obispo-Duque de Laon, Par Eclesiástico de Francia",
+   "rama": "Casa de Orleans (rama natural)",
+   "casa_id": "borbon-orleans",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1698-04-05",
+   "edad_jun_1722": 24,
+   "parentesco": "",
+   "situacion_1722": "Obispo-Duque de Laon · Segundo Par Eclesiástico de Francia",
+   "presencia_versalles": "frecuenta",
+   "verificacion": "verificado",
+   "notas": "Nombrado obispo-duque de Laon en 1721 y consagrado el 26 de abril de 1722 para llevar la Santa Ampolla en la consagración de Luis XV en Reims.",
+   "historico": true
+  },
+  {
+   "id": "francois-louis-clermont-tonnerre",
+   "nombre": "François-Louis de Clermont-Tonnerre",
+   "titulo": "Obispo-Duque de Langres, Par Eclesiástico de Francia",
+   "rama": "Casa de Clermont-Tonnerre",
+   "casa_id": "clermont-tonnerre",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1658",
+   "edad_jun_1722": 64,
+   "parentesco": "",
+   "situacion_1722": "Obispo-Duque de Langres · Tercer Par Eclesiástico de Francia",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Obispo-duque de Langres desde 1695, tercer par eclesiástico de Francia, combina la tradición señorial de su casa con la lealtad constitucionalista.",
+   "historico": true
+  },
+  {
+   "id": "francois-honore-beauvilliers",
+   "nombre": "François-Honoré-Antoine de Beauvilliers de Saint-Aignan",
+   "titulo": "Obispo-Conde de Beauvais, Par Eclesiástico de Francia",
+   "rama": "Casa de Beauvilliers",
+   "casa_id": "beauvilliers",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1682-10-06",
+   "edad_jun_1722": 39,
+   "parentesco": "",
+   "situacion_1722": "Obispo-Conde de Beauvais · Cuarto Par Eclesiástico de Francia",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Obispo-conde de Beauvais desde 1713, primero entre los obispos-condes pares de Francia; porta el manto real en la consagración de Luis XV.",
+   "historico": true
+  },
+  {
+   "id": "nicolas-charles-saulx-tavannes",
+   "nombre": "Nicolas-Charles de Saulx-Tavannes",
+   "titulo": "Obispo-Conde de Châlons, Par Eclesiástico de Francia",
+   "rama": "Casa de Saulx-Tavannes",
+   "casa_id": "saulx-tavannes",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1690-09-19",
+   "edad_jun_1722": 31,
+   "parentesco": "",
+   "situacion_1722": "Obispo-Conde de Châlons-sur-Marne · Quinto Par Eclesiástico",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Nombrado obispo-conde de Châlons en 1721 para suceder al fallecido hermano del cardenal de Noailles; portará el anillo real en Reims en octubre de 1722.",
+   "historico": true
+  },
+  {
+   "id": "charles-francois-rochebonne",
+   "nombre": "Charles-François de Châteauneuf de Rochebonne",
+   "titulo": "Obispo-Conde de Noyon, Par Eclesiástico de Francia",
+   "rama": "Casa de Châteauneuf de Rochebonne",
+   "casa_id": "chateauneuf-rochebonne",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "lyon",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1671-01-06",
+   "edad_jun_1722": 51,
+   "parentesco": "",
+   "situacion_1722": "Obispo-Conde de Noyon · Sexto Par Eclesiástico de Francia",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Obispo-conde de Noyon desde 1707; firme partidario de la Constitución Unigenitus y sexto par eclesiástico en el Sacre de Reims.",
+   "historico": true
+  },
+  {
+   "id": "denis-francois-bouthillier-chavigny",
+   "nombre": "Denis-François Bouthillier de Chavigny",
+   "titulo": "Arzobispo de Sens, Primado de las Galias y de Germania",
+   "rama": "Casa Bouthillier de Chavigny",
+   "casa_id": "bouthillier-chavigny",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1665-06-23",
+   "edad_jun_1722": 56,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo de Sens, Primado de las Galias y de Germania",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Arzobispo de Sens desde 1716; defiende la Constitución Unigenitus en la antigua metrópoli vecina de París.",
+   "historico": true
+  },
+  {
+   "id": "francois-blouet-camilly",
+   "nombre": "François Blouet de Camilly",
+   "titulo": "Arzobispo de Tours",
+   "rama": "Blouet de Camilly",
+   "casa_id": "blouet-camilly",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "ruan",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1664-05-22",
+   "edad_jun_1722": 58,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo de Tours",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Promovido en 1721 al arzobispado de Tours, cuya provincia abarca todo el Loira y las diócesis bretonas.",
+   "historico": true
+  },
+  {
+   "id": "leon-potier-gesvres",
+   "nombre": "Cardenal Léon Potier de Gesvres",
+   "titulo": "Cardenal de la Santa Iglesia Romana, Arzobispo de Bourges, Patriarca y Primado de las Aquitanias",
+   "rama": "Casa Potier de Gesvres",
+   "casa_id": "potier-gesvres",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1656-08-15",
+   "edad_jun_1722": 65,
+   "parentesco": "",
+   "situacion_1722": "Cardenal-Arzobispo de Bourges, Patriarca y Primado de las Aquitanias",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Arzobispo de Bourges desde 1694 y cardenal desde 1719 pese a tensiones previas; apoya al partido aceptante en 1722.",
+   "historico": true
+  },
+  {
+   "id": "jacques-desmarets",
+   "nombre": "Jacques Desmarets",
+   "titulo": "Arzobispo de Auch",
+   "rama": "Desmarets",
+   "casa_id": "desmarets",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "soissons",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1655",
+   "edad_jun_1722": 67,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo de Auch",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Sobrino de Jean-Baptiste Colbert y hermano de Nicolas Desmarets; arzobispo de Auch desde 1713.",
+   "historico": true
+  },
+  {
+   "id": "henri-nesmond",
+   "nombre": "Henri de Nesmond",
+   "titulo": "Arzobispo de Toulouse",
+   "rama": "Nesmond",
+   "casa_id": "nesmond",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "burdeos",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1655-01-27",
+   "edad_jun_1722": 67,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo de Toulouse · Miembro de la Academia Francesa",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Trasladado desde Albi y preconizado arzobispo de Toulouse el 14 de enero de 1722; célebre predicador y miembro de la Academia Francesa.",
+   "historico": true
+  },
+  {
+   "id": "armand-pierre-castries",
+   "nombre": "Armand-Pierre de La Croix de Castries",
+   "titulo": "Arzobispo de Albi",
+   "rama": "Casa de La Croix de Castries",
+   "casa_id": "la-croix-castries",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1659",
+   "edad_jun_1722": 63,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo de Albi",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Trasladado de Tours a Albi (nombrado en 1719 y confirmado en 1722), mantiene el vínculo de su casa languedociana con la casa de Orleans.",
+   "historico": true
+  },
+  {
+   "id": "charles-gaspard-vintimille",
+   "nombre": "Charles-Gaspard-Guillaume de Vintimille du Luc",
+   "titulo": "Arzobispo de Aix-en-Provence",
+   "rama": "Casa de Vintimille du Luc",
+   "casa_id": "vintimille-du-luc",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "le-luc",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1655-11-15",
+   "edad_jun_1722": 66,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo de Aix-en-Provence",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "En 1722 dirige junto al intendente Cardin Le Bret la reconstrucción administrativa y moral de Provenza tras la Gran Peste.",
+   "historico": true
+  },
+  {
+   "id": "jacques-forbin-janson",
+   "nombre": "Jacques II de Forbin-Janson",
+   "titulo": "Arzobispo de Arlés, Primado",
+   "rama": "Casa de Forbin-Janson",
+   "casa_id": "forbin-janson",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1673-04-23",
+   "edad_jun_1722": 49,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo de Arlés, Primado",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Arzobispo primado de Arlés desde 1711; hermano y sobrino de diplomáticos cercanos a la Santa Sede.",
+   "historico": true
+  },
+  {
+   "id": "jean-francois-henin-lietard",
+   "nombre": "Jean-François-Gabriel de Hénin-Liétard",
+   "titulo": "Arzobispo-Príncipe de Embrun",
+   "rama": "Casa de Hénin-Liétard",
+   "casa_id": "henin-lietard",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1666",
+   "edad_jun_1722": 56,
+   "parentesco": "",
+   "situacion_1722": "Arzobispo-Príncipe de Embrun",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Trasladado desde Alès al arzobispado-principado de Embrun; toma posesión solemne en su sede el 28 de junio de 1722.",
+   "historico": true
+  },
+  {
+   "id": "pierre-de-langle",
+   "nombre": "Pierre de Langle",
+   "titulo": "Obispo de Boulogne-sur-Mer",
+   "rama": "Langle",
+   "casa_id": "langle",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "evreux",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1644-03-06",
+   "edad_jun_1722": 78,
+   "parentesco": "",
+   "situacion_1722": "Obispo de Boulogne-sur-Mer · Obispo Apelante",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Junto con Soanen de Senez y Colbert de Montpellier, es uno de los tres obispos apelantes de 1717 vivos en junio de 1722.",
+   "historico": true
+  },
+  {
+   "id": "charles-daniel-caylus",
+   "nombre": "Charles-Daniel-Gabriel de Caylus",
+   "titulo": "Obispo de Auxerre",
+   "rama": "Casa de Tubières de Caylus",
+   "casa_id": "tubieres-caylus",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1669-04-20",
+   "edad_jun_1722": 53,
+   "parentesco": "",
+   "situacion_1722": "Obispo de Auxerre",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Gran señor convertido al rigorismo agustiniano; en 1722 Auxerre es refugio de sacerdotes perseguidos y seminario del partido apelante.",
+   "historico": true
+  },
+  {
+   "id": "joseph-pierre-castellane",
+   "nombre": "Joseph-Pierre de Castellane",
+   "titulo": "Obispo de Fréjus",
+   "rama": "Casa de Castellane",
+   "casa_id": "castellane",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1661",
+   "edad_jun_1722": 61,
+   "parentesco": "",
+   "situacion_1722": "Obispo de Fréjus",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Obispo de Fréjus desde 1715 por mediación de su predecesor André-Hercule de Fleury, hoy preceptor de Luis XV.",
+   "historico": true
+  },
+  {
+   "id": "christophe-louis-turpin-sanzay",
+   "nombre": "Christophe-Louis Turpin de Crissé de Sanzay",
+   "titulo": "Obispo de Rennes",
+   "rama": "Casa Turpin de Crissé",
+   "casa_id": "turpin-crisse",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "sanzay",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1670-09-19",
+   "edad_jun_1722": 51,
+   "parentesco": "",
+   "situacion_1722": "Obispo de Rennes",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Obispo de Rennes desde 1712; coopera con las autoridades reales en la ciudad tras la Conspiración de Pontcallec y el incendio de diciembre de 1720.",
+   "historico": true
+  },
+  {
+   "id": "henri-charles-coislin",
+   "nombre": "Henri-Charles du Cambout, duque de Coislin",
+   "titulo": "Príncipe-Obispo de Metz, Duque de Coislin y Par de Francia",
+   "rama": "Casa du Cambout de Coislin",
+   "casa_id": "cambout-coislin",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1665-09-15",
+   "edad_jun_1722": 56,
+   "parentesco": "",
+   "situacion_1722": "Príncipe-Obispo de Metz · Primer Limosnero del Rey · Académico Francés",
+   "presencia_versalles": "frecuenta",
+   "verificacion": "verificado",
+   "notas": "Príncipe-obispo de Metz desde 1697, duque y par de Coislin, Primer Limosnero del Rey, académico francés y dueño de una célebre biblioteca.",
+   "historico": true
+  },
+  {
+   "id": "jean-baptiste-massillon",
+   "nombre": "Jean-Baptiste Massillon",
+   "titulo": "Obispo de Clermont",
+   "rama": "Massillon",
+   "casa_id": "massillon",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "hyeres",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1663-06-24",
+   "edad_jun_1722": 58,
+   "parentesco": "",
+   "situacion_1722": "Obispo de Clermont · Miembro de la Academia Francesa",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Antiguo oratoriano, miembro de la Academia Francesa y obispo de Clermont desde 1717; predicó el Petit Carême ante el niño Luis XV en 1718.",
+   "historico": true
+  },
+  {
+   "id": "francois-honore-maniban",
+   "nombre": "François-Honoré de Casaubon de Maniban",
+   "titulo": "Obispo de Mirepoix",
+   "rama": "Casaubon de Maniban",
+   "casa_id": "casaubon-maniban",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "toulouse",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1684",
+   "edad_jun_1722": 38,
+   "parentesco": "",
+   "situacion_1722": "Obispo de Mirepoix",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Sucede en 1721 al fallecido jansenista Pierre de La Broue (uno de los Cuatro Obispos Apelantes de 1717), marcando el giro hacia la moderación bajo la Regencia.",
+   "historico": true
   }
  ]
 }
