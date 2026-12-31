@@ -323,7 +323,6 @@ button.era:hover{background:var(--chip)}
 .plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .plate{display:grid;gap:6px;justify-items:center;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:10px 8px;min-width:0}
 button.plate:hover{border-color:var(--gilt)}
-.plate.away{opacity:.55}
 .plate svg{width:76px;height:92px}
 .plate img.pt{width:96px;height:96px;object-fit:cover;object-position:center top;border:1px solid var(--gilt);border-radius:50%;display:block}
 #ficha img.pt{width:100%;max-width:300px;aspect-ratio:1;object-fit:cover;object-position:center top;border:1px solid var(--gilt);justify-self:center}
