@@ -25,7 +25,7 @@ ready.then(async()=>{
     OCUP_DB=ocu||{};
     if(tit&&typeof setTitulosData==="function"){setTitulosData(tit);if(!$("#game").hidden&&current==="titulos")drawTitulos()}
     if(gab&&typeof setGabineteData==="function"){setGabineteData(gab)}
-    if(typeof Heraldica!=="undefined"){Heraldica.setCasas(Array.isArray(cas)?cas:[]);if(typeof renderCasaFiltros==="function")renderCasaFiltros();else Heraldica.poblarSelect($("#f-casa"),LIBRO,"Toda casa")}
+    if(typeof Heraldica!=="undefined"){Heraldica.setCasas(Array.isArray(cas)?cas:[]);if(typeof renderCasaFiltros==="function")renderCasaFiltros()}
     if(pob&&typeof setPoblacionesData==="function")setPoblacionesData(pob);
     RETR={};(idx.retratos||[]).forEach(f=>{RETR[f.replace(/\.\w+$/,"")]="datos/retratos/"+f});
     ESTANCIAS={};(idx.estancias||[]).forEach(f=>{ESTANCIAS[f.replace(/\.\w+$/,"")]="datos/estancias/"+f});

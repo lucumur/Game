@@ -389,7 +389,7 @@ function dlPair(dl,k,v){
   dl.append(el("dt",{},k),el("dd",{},v instanceof Node?v:String(v)));
 }
 
-/* ---------- Guía de habilidades (0–10) ---------- */
+/* ---------- Guía de habilidades (0–10): tarjeta de Mecánicas ---------- */
 function renderGuiaHab(){
   const tabs=$("#guia-tabs"), list=$("#guia-list"); if(!tabs||!list)return;
   tabs.innerHTML="";
@@ -397,8 +397,6 @@ function renderGuiaHab(){
   list.innerHTML="";
   (HAB_ESCALA[guiaHab]||[]).forEach((txt,n)=>list.append(el("li",{class:n>=6?"elite":null},el("b",{},String(n)),el("span",{},txt))));
 }
-function abrirGuiaHab(k){if(k)guiaHab=k;renderGuiaHab();$("#guia-modal").hidden=false;$("#guia-close").focus()}
-function cerrarGuiaHab(){const m=$("#guia-modal");if(m)m.hidden=true}
 
 /* ---------- Subpestañas de Personajes (solo Mundo) ---------- */
 function setPerSubVista(v){
@@ -473,7 +471,6 @@ function openFichaOtro(id){
 
 /* ---------- Filtros y vista de Casas ---------- */
 function renderCasaFiltros(){
-  if(typeof Heraldica!=="undefined"&&LIBRO)Heraldica.poblarSelect($("#f-casa"),LIBRO,"Toda casa");
   const cc=$("#ccat"), ce=$("#cest");
   if(cc&&cc.options.length<=1&&typeof Heraldica!=="undefined")Object.entries(Heraldica.CATEGORIAS).forEach(([k,v])=>cc.append(el("option",{value:k},v)));
   if(ce&&ce.options.length<=1&&typeof Heraldica!=="undefined")Object.entries(Heraldica.ESTADOS).forEach(([k,v])=>ce.append(el("option",{value:k},v)));
@@ -590,7 +587,7 @@ function openFichaCasa(cid,reset=false){
         el("div",{},el("h2",{},cas.nombre),
           el("div",{class:"row"},
             typeof confBadgeEl==="function"?confBadgeEl(cas.confianza):null,
-            !esPartida()?el("button",{type:"button",class:"btn sm",onclick:()=>{fichaCerrar();$("#f-casa").value=cas.id;setPerSubVista("per")}},"Filtrar en Personajes →"):null,
+            !esPartida()?el("button",{type:"button",class:"btn sm",onclick:()=>{fichaCerrar();simFiltro=new Set(["casa:"+cas.id]);setPerSubVista("per")}},"Filtrar en Personajes →"):null,
             inp,
             el("button",{type:"button",class:"btn sm",onclick:()=>inp.click()},tienePropio?"Cambiar escudo (SVG/PNG)":"Subir escudo (SVG/PNG)"),
             (ESCUDOS_LOCAL[cas.id]||(OWNER&&ESCUDOS_IMG[cas.id]))?el("button",{type:"button",class:"btn sm danger",onclick:()=>quitarEscudoCasa(cas.id,fichaMsg)},"Quitar escudo propio"):null))),
@@ -1050,7 +1047,7 @@ function renderFichaPersonajeTabs(c,container){
           w.append(fill,el("b",{},String(n)));
           dlPair(hdl,l,w);
         });
-        body.append(el("div",{class:"pane-h"},el("span",{class:"label"},"Habilidades (0–10)"),el("button",{type:"button",class:"btn sm",onclick:()=>abrirGuiaHab("erudicion")},"? Guía 0–10")),hdl);
+        body.append(el("span",{class:"label"},"Habilidades (0–10)"),hdl);
       }
       if(!v2&&!(c.caracter&&CARACTER)&&c.rasgos&&Object.keys(c.rasgos).length){
         const rdl=el("dl",{}), rd=c.rasgos_doc||[];
@@ -1106,9 +1103,6 @@ $("#sub-cas")?.addEventListener("click",()=>setPerSubVista("cas"));
 $("#sub-sim")?.addEventListener("click",()=>setPerSubVista("sim"));
 $("#sub-otros")?.addEventListener("click",()=>setPerSubVista("otros"));
 $("#otros-q")?.addEventListener("input",renderOtrosPersonajes);
-$("#b-guia-hab")?.addEventListener("click",()=>abrirGuiaHab("erudicion"));
-$("#guia-close")?.addEventListener("click",cerrarGuiaHab);
-$("#guia-modal")?.addEventListener("click",e=>{if(e.target.id==="guia-modal")cerrarGuiaHab()});
 $("#qc")?.addEventListener("input",renderCasas);
 $("#ccat")?.addEventListener("change",renderCasas);
 $("#cest")?.addEventListener("change",renderCasas);
