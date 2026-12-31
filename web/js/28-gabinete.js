@@ -1338,7 +1338,71 @@ function gabVisaEl(x){
   pinta();
   return el("div",{class:"gab-ali gab-jue gab-visa"},el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
+/* El sitio de una capital (expediente.sitio): qué lugar gana según lo que importa, si el barco llega y quién vive ya allí.
+   {lugares:[{id,t,op}], criterios:[{id,t,<lugar>:[0-3,hecho]}], miradas:[{t,p:{criterio:0-3}}], barco:{min,max,ini,pasos:[{t,paso,lo,hi,si,aveces,no}]}, gente:{filas:[{t,f,v:[[clase,n]]}]}}. */
+function gabSitioEl(x){
+  const j=x&&x.sitio;
+  if(!j||!Array.isArray(j.criterios))return null;
+  const num=n=>n.toLocaleString("es-ES",{useGrouping:"always"}), panel=el("div",{class:"gab-jue-panel"});
+  const GRADO=["nada","algo","bastante","mucho"], cod=l=>{const i=(x.opciones||[]).findIndex(o=>o.id===l.op);return i<0?null:el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" ");};
+  let tab="elige", peso={...j.miradas[0].p}, mirada=0, calado=j.barco.ini;
+  const elige=()=>{
+    const quien=el("div",{class:"gab-jue-ctl"}), sal=el("div",{class:"gab-jue-filas","aria-live":"polite"});
+    const rs=j.criterios.map(c=>{const v=el("b",{});
+      const i=el("input",{type:"range",min:"0",max:"3",step:"1","aria-label":c.t,oninput:e=>{peso[c.id]=+e.target.value;mirada=-1;calc()}});
+      return {c,v,i,el:el("label",{class:"gab-sit-peso"},el("span",{},c.t),v,i)};});
+    const calc=()=>{
+      quien.replaceChildren(...j.miradas.map((m,i)=>el("button",{type:"button",class:"gab-jue-chip","aria-pressed":String(mirada===i),onclick:()=>{mirada=i;peso={...m.p};calc()}},m.t)));
+      rs.forEach(r=>{const p=peso[r.c.id]||0;r.i.value=String(p);r.v.textContent=GRADO[p];r.i.setAttribute("aria-valuetext",GRADO[p])});
+      const max=3*j.criterios.reduce((t,c)=>t+(peso[c.id]||0),0);
+      if(!max){sal.replaceChildren(el("p",{class:"gab-jue-nota"},"Si nada importa, cualquier sitio vale."));return;}
+      const orden=j.lugares.map(l=>{
+        const ps=j.criterios.map(c=>({c,p:peso[c.id]||0,v:c[l.id][0]})).filter(q=>q.p);
+        return {l,n:Math.round(ps.reduce((t,q)=>t+q.p*q.v,0)/max*100),
+          mejor:[...ps].sort((a,b)=>b.p*b.v-a.p*a.v)[0], peor:[...ps].sort((a,b)=>b.p*(3-b.v)-a.p*(3-a.v))[0]};
+      }).sort((a,b)=>b.n-a.n);
+      const lema=q=>q.c.t[0].toLowerCase()+q.c.t.slice(1)+" ("+q.c[q.l][1]+")";
+      sal.replaceChildren(...orden.map((o,i)=>{const f=[];
+        if(o.mejor.v>1)f.push(el("span",{class:"gab-jue-nota"},el("b",{class:"gab-tru-mas"},"A favor: "),lema({...o.mejor,l:o.l.id})+"."));
+        if(o.peor.v<2)f.push(el("span",{class:"gab-jue-nota"},el("b",{class:"gab-tru-menos"},"En contra: "),lema({...o.peor,l:o.l.id})+"."));
+        return el("div",{class:"gab-jue-fila gab-visa-op"},el("span",{class:"gab-bar-cab"},el("span",{},cod(o.l),el("strong",{},o.l.t)),el("b",{},o.n+" de 100")),
+          el("div",{class:"gab-jue-barra",role:"img","aria-label":o.l.t+": "+o.n+" de 100"},el("i",{class:i?"rey":"pob",style:"width:"+o.n+"%"})),...f);}));
+    };
+    calc();
+    return [j.intro?el("p",{class:"gab-jue-nota"},j.intro):null,quien,el("div",{class:"gab-sit-pesos"},...rs.map(r=>r.el)),sal];
+  };
+  const barco=()=>{
+    const b=j.barco, v=el("b",{}), sal=el("div",{class:"gab-jue-filas","aria-live":"polite"});
+    const calc=()=>{
+      v.textContent=calado+" pies";
+      sal.replaceChildren(...b.pasos.map(p=>{
+        const r=calado<=p.lo?"si":calado<=p.hi?"aveces":"no", pc=n=>n/b.tope*100;
+        return el("div",{class:"gab-jue-fila gab-visa-op"},el("span",{class:"gab-bar-cab"},el("strong",{},p.t),el("span",{class:"gab-tru-est","data-est":r==="aveces"?"medio":r},{si:"Pasa",aveces:"Según el año",no:"No pasa"}[r])),
+          el("div",{class:"gab-sit-agua",role:"img","aria-label":p.t+", "+p.paso+": "+(p.lo===p.hi?p.lo:"de "+p.lo+" a "+p.hi)+" pies de agua; el barco cala "+calado},
+            el("i",{class:"fondo",style:"left:"+pc(p.lo)+"%"}),p.hi>p.lo?el("i",{class:"arena",style:"left:"+pc(p.lo)+"%;width:"+pc(p.hi-p.lo)+"%"}):null,el("i",{class:"quilla "+r,style:"width:"+pc(calado)+"%"})),
+          el("span",{class:"gab-jue-nota"},"Hay "+(p.lo===p.hi?p.lo:"de "+p.lo+" a "+p.hi)+" pies de agua en "+p.paso+"."),el("span",{},p[r]));}));
+    };
+    calc();
+    return [el("label",{class:"gab-jue-ctl gab-visa-rng"},el("span",{},"El navío cala ",v),el("input",{type:"range",min:String(b.min),max:String(b.max),step:"1",value:String(calado),"aria-label":"Calado del navío en pies",oninput:e=>{calado=+e.target.value;calc()}})),
+      sal,b.nota?el("p",{class:"gab-jue-nota"},b.nota):null];
+  };
+  const gente=()=>{
+    const G=j.gente, tot=f=>f.v.reduce((t,q)=>t+q[1],0), max=Math.max(...G.filas.map(tot)), clases=[...new Set(G.filas.flatMap(f=>f.v.map(q=>q[0])))], cls=c=>"s"+clases.indexOf(c);
+    return [el("div",{class:"gab-globo-ley gab-sit-ley"},...clases.map(c=>el("span",{},el("i",{class:cls(c)}),c))),
+      el("div",{class:"gab-jue-filas"},...G.filas.map(f=>el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},el("strong",{},f.t),", "+f.f),el("b",{},num(tot(f)))),
+        el("div",{class:"gab-jue-barra gab-sit-pila",role:"img","aria-label":f.t+": "+f.v.map(q=>num(q[1])+" "+q[0].toLowerCase()).join(", ")},...f.v.map(q=>el("i",{class:cls(q[0]),style:"width:"+q[1]/max*100+"%"}))),
+        el("span",{class:"gab-jue-nota"},f.v.map(q=>num(q[1])+" "+q[0].toLowerCase()).join(" · "))))),
+      G.nota?el("p",{class:"gab-jue-nota"},G.nota):null];
+  };
+  const vistas={elige,barco,gente}, tabs=[["elige","Qué lugar gana"],["barco","Llega el barco"],["gente","Quién vive allí"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]().filter(Boolean))};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-sit"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
 function gabMiradasEl(x){
+  const sit=gabSitioEl(x);
+  if(sit)return {tit:x.sitio.titulo||"El sitio",el:sit};
   const visa=gabVisaEl(x);
   if(visa)return {tit:x.visa.titulo||"El visa",el:visa};
   const bar=gabBarreraEl(x);
@@ -1437,6 +1501,8 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   }
   const cap=pts.filter(p=>p.papel);
   if(mapa?.globos)box.append(el("figcaption",{class:"gab-globo-ley"},...[...new Set(mapa.globos.map(q=>q.clase))].map(c=>el("span",{},el("i",{class:"g-"+c}),c[0].toUpperCase()+c.slice(1)))));
+  /* mapa.leyenda: qué camino es cada color de mapa.rutas ({clase,t}). */
+  if(mapa?.leyenda)box.append(el("figcaption",{class:"gab-globo-ley gab-ruta-ley"},...mapa.leyenda.map(q=>el("span",{},el("i",{class:"r-"+q.clase}),q.t))));
   if(cap.length)box.append(el("figcaption",mapa?.numeros?{class:"numeros"}:{},...cap.map(p=>el("span",{class:"gab-mapa-ley"},
     mapa?.numeros?el("b",{class:"gab-mapa-n"+(p.principal?" principal":"")+(p.estado?" e-"+p.estado:"")},String(pts.indexOf(p)+1)):null,
     el("span",{},el("strong",{},p.nombre),": "+p.papel," ",gabConfEtq(p.conf))))));

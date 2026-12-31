@@ -1966,3 +1966,28 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
   .sim-f{width:40px;height:40px}
   .sim-f-nac{width:36px}
 }
+
+/* El sitio de una capital (expediente.sitio) y rutas con leyenda */
+.gab-mapa-tierra path.gab-plano-cauce{fill:none;stroke:#5b8fa3;stroke-width:1.6;stroke-linejoin:round}
+.gab-mapa-tierra path.gab-mapa-ruta.r-mobile{stroke:#8b1e1e;stroke-width:3}
+.gab-mapa-tierra path.gab-mapa-ruta.r-biloxi{stroke:#8a5a00;stroke-width:3}
+.gab-mapa-tierra path.gab-mapa-ruta.r-rio{stroke:#1f3f8f;stroke-width:3}
+.gab-mapa-tierra path.gab-mapa-ruta.r-lago{stroke:#1f3f8f;stroke-width:2.5;stroke-dasharray:2 5}
+.gab-mapa-tierra path.gab-mapa-ruta.r-ingles{stroke:#2a2a2a;stroke-width:2.5;stroke-dasharray:3 5}
+.gab-mapa figcaption.gab-ruta-ley{flex-wrap:wrap;gap:4px 16px}
+.gab-ruta-ley i{width:20px;height:4px;border-radius:2px;vertical-align:middle}
+.gab-ruta-ley .r-mobile{background:#d0554b}.gab-ruta-ley .r-biloxi{background:#d9a93a}.gab-ruta-ley .r-rio{background:#6d8fe0}
+.gab-ruta-ley .r-lago{background:repeating-linear-gradient(90deg,#6d8fe0 0 3px,transparent 3px 6px)}
+.gab-ruta-ley .r-ingles{background:repeating-linear-gradient(90deg,#cfc6b2 0 4px,transparent 4px 7px)}
+.gab-sit-pesos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:6px 16px}
+.gab-sit-peso{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;font-size:.78rem}
+.gab-sit-peso input{grid-column:1/-1;width:100%;margin:2px 0}
+.gab-sit-agua{position:relative;height:16px;border-radius:4px;overflow:hidden;background:#24506b}
+.gab-sit-agua i{position:absolute;top:0;bottom:0}
+.gab-sit-agua .fondo{right:0;background:#b99a62}
+.gab-sit-agua .arena{background:repeating-linear-gradient(135deg,#24506b 0 4px,#b99a62 4px 8px)}
+.gab-sit-agua .quilla{left:0;top:4px;bottom:4px;border-radius:0 5px 5px 0;background:#f4ecda;box-shadow:0 0 0 1px #0b152a}
+.gab-sit-agua .quilla.no{background:#e58a80}
+.gab-sit-ley{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.78rem}
+.gab-sit-pila{display:flex}
+.gab-sit .s0{background:#d9b36a}.gab-sit .s1{background:#5f93c9}.gab-sit .s2{background:#b5564a}

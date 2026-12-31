@@ -4601,6 +4601,58 @@
    "verificacion": "verificado",
    "notas": "Doctor en Montpellier (1703), suple a su maestro Chirac en la cátedra (1706). Gana por oposición plaza en Toulouse (1711) y desde 1716 enseña en Montpellier. Pensión del Rey en 1720 e inspector general de las aguas minerales del Languedoc en 1721. Ese año publica una disertación sobre la peste: sostiene que se contagia, contra Chicoyneau y Chirac.",
    "historico": true
+  },
+  {
+   "id": "charles-le-gac",
+   "nombre": "Charles Le Gac",
+   "titulo": "Ancien directeur de la Compagnie des Indes à la Louisiane",
+   "rama": "Le Gac",
+   "casa_id": "le-gac",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1680",
+   "edad_jun_1722": 42,
+   "parentesco": "",
+   "situacion_1722": "Ancien directeur de la Compagnie des Indes à la Louisiane",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Director de la Compañía en la Luisiana de 1718 a 1721, con asiento en el Consejo de la colonia. Escribe una memoria sobre su estado. Es el adversario más tenaz de Nueva Orleans: dice que se inunda en las grandes aguas y que no hay que poner allí un almacén a ningún precio. Llama al río de la Mobile la llave maestra de la colonia.",
+   "historico": true
+  },
+  {
+   "id": "jean-baptiste-dubois-duclos",
+   "nombre": "Jean-Baptiste Dubois Duclos",
+   "titulo": "Premier conseiller aux Conseils du Cap et de Léogane",
+   "rama": "Dubois-Duclos",
+   "casa_id": "dubois-duclos",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1678",
+   "edad_jun_1722": 44,
+   "parentesco": "",
+   "situacion_1722": "Premier conseiller aux Conseils du Cap et de Léogane",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Comisario ordenador de la Luisiana en 1712, con la caja y los almacenes a su cargo. Pasa con el mismo empleo a Santo Domingo en 1717, entra en el Consejo de Le Cap en 1718 y es primer consejero en Le Cap y en Léogane en 1720. Sostiene que, en vez de pensar en el Misisipi, hay que volcarse en el río de la Mobile.",
+   "historico": true
   }
  ]
 }
