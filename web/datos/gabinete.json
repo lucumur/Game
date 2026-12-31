@@ -18499,88 +18499,17 @@
                   },
                   "bandos": [
                     {
-                      "nombre": "Los apelantes",
+                      "nombre": "El cardenal de Noailles",
                       "miembros": [
                         {
-                          "nombre": "Obispo Soanen de Senez",
-                          "id": "p76",
-                          "comentario": "Tengo setenta y cinco años y una diócesis de montaña. ¿Qué pueden quitarme? No apelo por orgullo: apelo porque me piden condenar frases que he predicado toda la vida y que aprendí en san Agustín."
-                        },
-                        {
-                          "nombre": "Obispo Colbert de Montpellier",
-                          "id": "p77",
-                          "comentario": "Soy sobrino del gran Colbert y hermano de Torcy: nadie dudará de que sirvo al Rey. Pido un concilio, que es pedir a la Iglesia que se escuche a sí misma. Si eso es rebeldía, hay mucha en la historia eclesiástica."
-                        }
-                      ],
-                      "quiere": "Que el Rey deje de exigir la bula y respete la apelación al concilio.",
-                      "teme": "La persecución.",
-                      "conf": "probable",
-                      "apoya": "c",
-                      "fuerza": 2,
-                      "estamento": "curia",
-                      "carta": {
-                        "membrete": "Senez y Montpellier, enero de 1722",
-                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
-                        "parrafos": [
-                          "Monseñor: antes de que Vuestra Alteza decida, permita a dos obispos que no piden nada para sí explicar por qué no se someten. El 5 de marzo de 1717, en la Sorbona, los obispos de Senez, Montpellier, Mirepoix y Boulogne apelamos de la bula Unigenitus al futuro concilio general. No lo hicimos por rebeldía, sino por la vía que la Iglesia galicana ha seguido siempre: el clero de Francia declaró en 1682 que el juicio del Papa en materia de fe no es irreformable sin el consentimiento de la Iglesia.",
-                          "La bula condena en bloque ciento una proposiciones del padre Quesnel con una lista de censuras, «falsas, capciosas, malsonantes, temerarias, heréticas», sin decir cuál merece cuál. Así quedan condenadas con las demás verdades que enseñan san Agustín y santo Tomás: que la gracia de Jesucristo es necesaria para todo bien y que obra con eficacia; que la lectura de la Sagrada Escritura es para todos, y no solo para los doctos; que el amor de Dios, y no el miedo, es el alma de la vida cristiana.",
-                          "Hay una que toca a la corona: que el temor de una excomunión injusta no debe impedirnos cumplir con nuestro deber. Si esa proposición es falsa, mañana bastará una excomunión de Roma, justa o no, para desligar a los súbditos de la obediencia a su Rey. Lo que defendemos con nuestra apelación son las libertades de la Iglesia galicana y la independencia de la corona, como lo ha entendido el Parlamento.",
-                          "Se nos dice que el acomodo de 1720 ha traído la paz. Ha traído el silencio, y solo a una parte. Los constitucionarios predican, escriben y censuran; a los nuestros se les quitan las facultades de confesar, se les envían órdenes de destierro y se cierran los seminarios a los jóvenes que no firman. A eso no se le puede llamar paz, porque en las parroquias ya se nota el miedo.",
-                          "Pedimos cuatro cosas: que el Rey no exija la firma de la bula a sacerdotes ni a profesores; que se levanten las órdenes dictadas contra los curas apelantes; que nuestra apelación siga su curso hasta que la Iglesia reunida juzgue; y que los obispos puedan enseñar en sus diócesis la doctrina de san Agustín sin ser tratados de herejes. Hemos escrito con otros obispos al nuevo Pontífice para pedirle que explique la bula, y esperamos su respuesta.",
-                          "Sabemos que Roma se irritará y que Vuestra Alteza tiene razones de Estado para complacerla. Pero una paz comprada con la conciencia de los sacerdotes no dura. Uno de nosotros tiene setenta y cinco años y no espera ya nada de este mundo: rezamos por el Rey y por Vuestra Alteza, y no tememos sufrir por la verdad."
-                        ],
-                        "firma": "Jean Soanen, obispo de Senez · Charles-Joachim Colbert, obispo de Montpellier",
-                        "conf": "licencia",
-                        "frase": "La bula condena en bloque ciento una proposiciones del padre Quesnel con una lista de censuras"
-                      }
-                    },
-                    {
-                      "nombre": "Los constitucionarios",
-                      "miembros": [
-                        {
-                          "nombre": "Cardenal de Bissy (Obispo de Meaux)",
-                          "id": "p75",
-                          "comentario": "Roma ha hablado y los obispos han recibido lo que dijo. ¿Qué más falta? Llaman paz a no nombrar el error, y mientras tanto el error da clase en los seminarios."
-                        },
-                        {
-                          "nombre": "Armand Gaston de Rohan",
-                          "id": "p32",
-                          "comentario": "No me gustan los gritos, y menos en teología. Pero hay una autoridad y hay que obedecerla con buenos modales. Que los apelantes se sometan; yo mismo les abriré la puerta y no preguntaré cuánto tardaron."
-                        }
-                      ],
-                      "quiere": "Imponer la bula.",
-                      "teme": "El jansenismo en los seminarios.",
-                      "conf": "probable",
-                      "apoya": "b",
-                      "fuerza": 3,
-                      "estamento": "curia",
-                      "carta": {
-                        "membrete": "París, enero de 1722",
-                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
-                        "parrafos": [
-                          "Monseñor: los obispos de Senez y de Montpellier escriben a Vuestra Alteza en nombre de la conciencia. Nosotros lo hacemos en nombre de la Iglesia y del Rey. La bula Unigenitus no cayó del cielo de Roma: la pidió el difunto Rey al papa Clemente XI, la aceptó la Asamblea del Clero en 1714 y el Parlamento la registró en febrero de ese año. Es ley de la Iglesia y ley del reino.",
-                          "Los apelantes citan la declaración de 1682. Que la lean entera: dice que el juicio del Papa se vuelve irreformable cuando se le une el consentimiento de la Iglesia. Ese consentimiento existe. La bula la han recibido el Papa, la casi totalidad de los obispos de la cristiandad y la gran mayoría de los de Francia. Frente a ellos hay un puñado de prelados que apelan a un concilio que nadie convoca. Pío II ya condenó esas apelaciones, y Clemente XI excomulgó a los apelantes en 1718 con la bula Pastoralis officii.",
-                          "Dicen que la bula condena a san Agustín. No es verdad: condena al padre Quesnel, que bajo palabras de san Agustín vuelve a enseñar lo que Jansenio enseñó y Roma condenó en 1653. Las Reflexiones morales son las cinco proposiciones vestidas de piedad. El difunto Rey lo entendió así cuando mandó cerrar Port-Royal.",
-                          "En cuanto a la proposición sobre la excomunión injusta, que tanto agitan ante Vuestra Alteza: la bula no toca las libertades galicanas ni la independencia de la corona, y ningún Papa pretende hoy deponer reyes. Lo que se condena es el uso que hace Quesnel de esa frase para justificar la desobediencia a los pastores legítimos. Quien hoy desobedece a su obispo con esa excusa, mañana desobedecerá al Rey con la misma. El Parlamento que los defiende es el mismo que hizo la Fronda.",
-                          "El acomodo de 1720 impuso silencio a todos, y son ellos los que lo rompen: el obispo de Montpellier sigue publicando cartas pastorales, los apelantes de París imprimen libelos y los curas apelantes predican contra la bula desde el púlpito. Pedimos que la declaración del 4 de agosto de 1720 se aplique de verdad: que se exija la aceptación de la bula a los profesores de teología y a los directores de seminario, que los beneficios se den solo a quienes la acepten y que los obispos de Senez y de Montpellier sean requeridos a someterse y, si se niegan, juzgados por sus hermanos según los cánones.",
-                          "Roma tiene un papa nuevo y mira a Francia. Su Eminencia el cardenal Dubois ha recibido el capelo de sus manos, y la paz con la Santa Sede vale más que la satisfacción de unos pocos. La firmeza de hoy evita las divisiones de mañana: una herejía tolerada en los seminarios se convierte en un partido en las parroquias."
-                        ],
-                        "firma": "El cardenal de Bissy · el cardenal de Rohan",
-                        "conf": "licencia",
-                        "frase": "La bula la han recibido el Papa, la casi totalidad de los obispos de la cristiandad y la gran mayoría de los de Francia."
-                      }
-                    },
-                    {
-                      "nombre": "El arzobispo de París",
-                      "miembros": [
-                        {
-                          "nombre": "Cardenal de Noailles (Arzobispo de París)",
+                          "nombre": "Cardenal de Noailles",
                           "id": "p73",
-                          "comentario": "Unos me llaman hereje y otros traidor, y todos en nombre de la caridad. He firmado con explicaciones porque creo en las explicaciones. Si alguien tiene un remedio mejor que el silencio, que lo diga bajito."
+                          "comentario": "Unos me llaman hereje y otros traidor. He sido lo bastante lento para que los dos tuvieran tiempo. Lo que sé de esta querella lo sé por haberme equivocado en ella: a nadie se le cambia el alma con una firma.",
+                          "papel": "Arzobispo de París"
                         }
                       ],
-                      "quiere": "La paz en su diócesis.",
-                      "teme": "Ser tachado de hereje.",
+                      "quiere": "Que nadie en su diócesis tenga que volver a firmar nada.",
+                      "teme": "Que se le mueran las parroquias: unas sin cura y otras sin fieles.",
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 3,
@@ -18589,16 +18518,127 @@
                         "membrete": "París, arzobispado, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: soy quizá el único en este asunto que ha estado en los dos lados. Me resistí a la bula cuando llegó, porque temía que se tomara por condena de la doctrina de san Agustín; apelé de ella en 1717; y en 1720 la acepté, con las explicaciones que firmó la mayoría de los obispos y que el Rey hizo ley por la declaración del 4 de agosto. No cambié de fe: encontré la manera de obedecer sin mentir.",
-                          "A los obispos de Senez y de Montpellier les digo que sus temores tienen respuesta. Las explicaciones de 1720 dejan a salvo la gracia eficaz de san Agustín y de santo Tomás, la lectura de la Escritura por los fieles y el amor de Dios como alma de la vida cristiana. Recibida con ellas, la bula no condena ninguna verdad. Una apelación a un concilio que no se reunirá nunca no es un remedio: es una guerra sin fin.",
-                          "A los cardenales de Bissy y de Rohan les digo que la firmeza que piden ya se probó. El difunto Rey arrasó Port-Royal hasta los cimientos, y el partido que quería apagar no ha dejado de crecer. Si hoy se destierra a los curas apelantes, mañana tendré parroquias sin pastor y fieles que veneran a los desterrados como confesores de la fe. Y cada orden de destierro acabará en la Gran Cámara, que solo espera un motivo para meterse en la doctrina.",
-                          "París es la diócesis del Rey. En ella viven el Parlamento, la Sorbona y la mitad del clero que lee y escribe. Lo que aquí se decida, el reino lo imitará. Desde el acomodo han vuelto la paz a los púlpitos y las licencias a muchos confesores; no echemos a perder en un mes lo que ha costado seis años.",
-                          "Pido a Vuestra Alteza cuatro cosas: que el silencio de 1720 se mantenga para los dos bandos por igual, y que se reprenda tanto al apelante que publica como al constitucionario que acusa; que no se exija ninguna nueva firma ni formulario; que ninguna orden de destierro contra un sacerdote de mi diócesis se dicte sin oírme; y que a los obispos de Senez y de Montpellier se les pida discreción, sin llevarlos ante un tribunal que los convertiría en mártires.",
-                          "Tengo setenta años y veintisiete en esta silla. En Roma se me tiene por sospechoso y en París por blando, y sé que hay quien me acusará de lo que hice por obediencia. Solo ruego a Vuestra Alteza que me deje terminar en paz la obra de la paz."
+                          "Monseñor: Vuestra Alteza va a oír a tres hombres seguros. Yo no lo soy. Aprobé el libro del padre Quesnel, me negué a condenarlo, apelé contra la bula y al final la recibí con explicaciones. Me lo echan en cara como una debilidad. A mí me ha servido para saber lo que cuesta cada paso.",
+                          "He visto a curas ancianos llorar delante de un papel. No eran rebeldes. Les pedían que llamaran falsa a una frase que habían predicado treinta años, y no sabían cómo contárselo a sus feligreses. Si se les destierra, París los tendrá por santos. Si firman por miedo, no volverá a creerles nadie.",
+                          "El cardenal de Rohan dice que bastan buenos modales. Los modales no llenan una parroquia vacía. El obispo de Montpellier espera un concilio que nadie convoca. El cardenal Dubois espera una respuesta de Roma. Yo tengo misa mañana, y pasado mañana, en todas las iglesias de la capital.",
+                          "Pido poco. Que el silencio de 1720 obligue a los dos bandos, al que acusa y al que publica. Que no se invente ninguna firma nueva. Que ningún sacerdote de mi diócesis salga desterrado sin que antes se me oiga.",
+                          "No le prometo a Vuestra Alteza que esto acabe la querella. Le prometo que mañana se podrá confesar en París. A mi edad, eso me parece mucho."
                         ],
                         "firma": "Louis-Antoine, cardenal de Noailles, arzobispo de París",
                         "conf": "licencia",
-                        "frase": "Una apelación a un concilio que no se reunirá nunca no es un remedio: es una guerra sin fin."
+                        "frase": "Si se les destierra, París los tendrá por santos. Si firman por miedo, no volverá a creerles nadie."
+                      },
+                      "razon": "Noailles aprobó el libro de Quesnel cuando era obispo de Châlons, se negó a condenarlo, apeló y acabó aceptando con explicaciones. Conoce los dos bandos por dentro. Es el único de los cuatro que tendría que aplicar la decisión en París, calle por calle.",
+                      "nota": "Hizo pública su aceptación en noviembre de 1720, ocho meses después de prometerla."
+                    },
+                    {
+                      "nombre": "El cardenal de Rohan",
+                      "miembros": [
+                        {
+                          "nombre": "Cardenal de Rohan",
+                          "id": "p32",
+                          "comentario": "En mi casa leyeron el acomodo, de cuatro en cuatro, y nadie levantó la voz. Noventa y cinco firmaron. No pido que castiguen a los otros diez u once: pido que dejen de mandar sobre los noventa y cinco.",
+                          "papel": "Obispo de Estrasburgo y gran limosnero de Francia"
+                        },
+                        {
+                          "nombre": "Cardenal de Bissy",
+                          "id": "p75",
+                          "comentario": "Rohan los invita a cenar y yo los llevaría ante un tribunal. En el fondo pedimos lo mismo. El error no se cura con explicaciones: se le quita la cátedra, el seminario y el púlpito.",
+                          "papel": "Obispo de Meaux"
+                        }
+                      ],
+                      "quiere": "Que se cumpla la ley de 1720: quien no reciba la bula, ni enseña ni gobierna un seminario.",
+                      "teme": "Que diez obispos obstinados enseñen al resto que obedecer es opcional.",
+                      "conf": "probable",
+                      "apoya": "b",
+                      "fuerza": 3,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "París, palacio de Rohan, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: yo no odio a nadie en este asunto, y creo que soy el único. En 1720 abrí mi casa para que los obispos leyeran el acomodo, de cuatro en cuatro y con buena lumbre. Los oí a todos y se corrigió lo que pidieron. Noventa y cinco lo han recibido. No conozco otro asunto en que noventa y cinco obispos de Francia estén de acuerdo.",
+                          "Al otro lado quedan una decena. Son hombres de bien, y el obispo de Montpellier sabe más teología que yo. Pero apelan a un concilio que no existe para no obedecer a un Papa que sí existe. Si eso se admite en la fe, mañana se admitirá en los impuestos.",
+                          "Dicen que la bula condena a san Agustín. En Roma lo he preguntado a quien podía saberlo: condena a un padre del Oratorio que usa a san Agustín de escudo. La frase sobre la excomunión injusta no toca la corona. Yo soy príncipe extranjero, obispo de una ciudad del Rey y limosnero suyo: si la corona corriera peligro, sería el primero en verlo.",
+                          "No quiero mártires. El cardenal de Bissy pediría un tribunal; yo pido que se cumpla lo que ya es ley. Quien no reciba la bula no enseñe teología, no dirija un seminario y no reciba un beneficio nuevo. Que conserve su casa, su renta y mi amistad. Y que la puerta quede abierta: el día que vuelva, nadie le preguntará cuánto ha tardado.",
+                          "El silencio que pide el señor de Noailles ya lo hemos probado. Unos callan y los otros imprimen."
+                        ],
+                        "firma": "Armand-Gaston, cardenal de Rohan, gran limosnero de Francia",
+                        "conf": "licencia",
+                        "frase": "El silencio que pide el señor de Noailles ya lo hemos probado. Unos callan y los otros imprimen."
+                      },
+                      "razon": "Rohan encabeza a los obispos que recibieron la bula desde 1714. Es un gran señor conciliador: el acomodo de 1720 se leyó en su casa. En 1721 fue a Roma y buscó que el nuevo Papa aprobara el acomodo.",
+                      "nota": "Bissy, a su lado, es más duro. En 1720 discutieron en público sobre cómo había que firmar."
+                    },
+                    {
+                      "nombre": "El obispo de Montpellier",
+                      "miembros": [
+                        {
+                          "nombre": "Charles-Joachim Colbert",
+                          "id": "p77",
+                          "comentario": "Mi tío enseñó a Francia a llevar las cuentas. Llevo la de la bula: ciento una frases condenadas y ni una sola explicación de por qué. Un juez que condena así tendría que repetir el juicio.",
+                          "papel": "Obispo de Montpellier"
+                        },
+                        {
+                          "nombre": "Jean Soanen",
+                          "id": "p76",
+                          "comentario": "Tengo setenta y cinco años y una diócesis de montaña. ¿Qué pueden quitarme? No apelo por orgullo: apelo porque me piden condenar frases que he predicado toda la vida y que aprendí en san Agustín.",
+                          "papel": "Obispo de Senez"
+                        }
+                      ],
+                      "quiere": "Que el Rey deje de exigir la bula y que la juzgue un concilio general.",
+                      "teme": "Que cuando muera el último apelante nadie recuerde por qué apelaba.",
+                      "conf": "probable",
+                      "apoya": "c",
+                      "fuerza": 2,
+                      "estamento": "curia",
+                      "carta": {
+                        "membrete": "Montpellier, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: se le dirá a Vuestra Alteza que soy terco. Es cierto, y viene de familia. Mi tío pasó veinte años pidiendo a los hombres de este reino que enseñaran sus cuentas. Yo le pido lo mismo a Roma.",
+                          "La bula condena ciento una frases y les cuelga una ristra de censuras: falsas, escandalosas, sediciosas, heréticas. No dice cuál merece cuál. ¿Es herejía que la Escritura sea para todos, o solo suena mal? Llevamos ocho años preguntándolo. Un cura de aldea no puede contestar a sus feligreses, y yo tampoco.",
+                          "Hay una frase que debería quitarle el sueño a Vuestra Alteza: que el temor de una excomunión injusta no debe apartarnos de nuestro deber. Si es falsa, el día que Roma se enfade con el Rey, sus súbditos tendrán que elegir. El Parlamento lo ha entendido. Me sorprende que haya que recordárselo a un nieto de Francia.",
+                          "El cardenal de Noailles era de los nuestros y es mi amigo. Ha preferido la paz. La respeto, pero es la paz de una casa donde no se puede hablar en la mesa. El cardenal de Rohan ofrece dejarnos la renta y quitarnos la palabra. Que se quede la renta.",
+                          "No pido que nos den la razón. Pido un juez. El clero de Francia declaró en 1682 que el juicio del Papa no es definitivo sin el consentimiento de la Iglesia. Reúnase la Iglesia y yo firmaré lo que diga. Mientras tanto, que nadie en Francia pierda su parroquia por esperar esa respuesta."
+                        ],
+                        "firma": "Charles-Joachim Colbert, obispo de Montpellier",
+                        "conf": "licencia",
+                        "frase": "No pido que nos den la razón. Pido un juez."
+                      },
+                      "razon": "Colbert es sobrino del gran ministro y hermano de Torcy. Se negó en 1714, apeló en 1717 y volvió a apelar en 1720, cuando casi todos firmaban. Cree que una paz que calla la verdad es peor que la querella.",
+                      "nota": "El Regente lo mandó volver a su diócesis en la primavera de 1720. En junio de 1721 siete obispos escribieron al nuevo Papa, y esperan respuesta."
+                    },
+                    {
+                      "nombre": "El cardenal Dubois",
+                      "miembros": [
+                        {
+                          "id": "p07",
+                          "nombre": "Guillaume Dubois",
+                          "papel": "Cardenal, arzobispo de Cambrai y secretario de Asuntos Exteriores",
+                          "comentario": "No he venido a salvar la gracia eficaz: de eso ya se ocupa Dios. He venido a que no me estropee un tratado. En Roma todo se puede explicar, si se pide con tiempo y con el embajador adecuado."
+                        }
+                      ],
+                      "quiere": "Un texto de Roma que los apelantes moderados puedan firmar sin vergüenza.",
+                      "teme": "Que la querella siga viva el día en que el Rey sea mayor de edad y la encuentre sobre la mesa.",
+                      "conf": "probable",
+                      "apoya": "d",
+                      "fuerza": 3,
+                      "estamento": "curia",
+                      "razon": "Dubois llevó el acomodo de 1720 mientras buscaba el capelo, y ya lo tiene. Trata la bula como un asunto extranjero: hay dos potencias, un texto oscuro y una frontera por fijar.",
+                      "nota": "Es arzobispo de Cambrai desde 1720 y cardenal desde julio de 1721.",
+                      "carta": {
+                        "membrete": "París, Palais-Royal, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: Vuestra Alteza tiene delante a un santo cansado, a un gran señor amable y a un hombre honrado de los que no se doblan. Los tres le hablan de la verdad. Yo le hablaré de lo que se puede conseguir.",
+                          "El silencio de 1720 es una tregua, y las treguas se gastan. La hicimos porque Roma no quería explicar nada y el cardenal de Noailles no quería firmar nada. Hoy hay un Papa nuevo, que no escribió la bula y no tiene que defenderla como propia. Me debe poco y yo le debo un capelo. Es un buen momento para pedirle otro favor, porque así se queda tranquilo.",
+                          "No le pidamos que la retire. No lo hará, y nos lo recordaría cien años. Pidámosle una página que diga qué no condena: ni a san Agustín, ni la lectura del Evangelio, ni la obediencia debida al Rey. Quien la firme queda en paz, sin destierros ni registros. El obispo de Montpellier dirá que no. Pero lo dirá casi solo.",
+                          "Hay un riesgo y no lo escondo. Roma es lenta, y si se siente apurada contestará que la bula está clarísima. Entonces habremos preguntado en voz alta y nos habrán respondido que no. Por eso no conviene mandar una carta, sino un hombre, y que no diga a qué va hasta la tercera visita."
+                        ],
+                        "firma": "El cardenal Dubois",
+                        "conf": "licencia",
+                        "frase": "El silencio de 1720 es una tregua, y las treguas se gastan."
                       }
                     }
                   ],
@@ -18618,7 +18658,7 @@
                       ],
                       "calificacion": "B",
                       "calificacion_nota": "Compra tranquilidad, pero no resuelve nada: la querella volverá con más fuerza.",
-                      "origen": "Es la línea del Regente desde el acomodo de 1720: silencio impuesto a los dos bandos.",
+                      "origen": "Es la línea del Regente desde 1720: silencio para los dos bandos. Noailles la defiende porque es quien tendría que aplicar cualquier otra.",
                       "requisitos": {
                         "texto": "el arzobispo de París dentro del acomodo.",
                         "situacion": [
@@ -18658,9 +18698,9 @@
                     },
                     {
                       "id": "b",
-                      "opcion": "Perseguir a los apelantes",
-                      "resumen": "Sanciones contra los obispos.",
-                      "quien": "Los constitucionarios",
+                      "opcion": "Hacer cumplir la bula y apartar a quien no firme",
+                      "resumen": "Sin aceptar la bula no se enseña, no se dirige un seminario ni se recibe un beneficio.",
+                      "quien": "El cardenal de Rohan",
                       "consecuencias": [
                         {
                           "texto": "El Parlamento protesta.",
@@ -18669,7 +18709,7 @@
                       ],
                       "calificacion": "C",
                       "calificacion_nota": "Contenta a Roma y a los constitucionarios, pero lleva la querella al Parlamento y la enciende.",
-                      "origen": "La piden los cardenales de Bissy y de Rohan, con el apoyo de Roma.",
+                      "origen": "Es lo que piden los obispos que la recibieron en 1714, con Rohan al frente y Roma detrás. Bissy querría ir más lejos y juzgar a los rebeldes.",
                       "requisitos": {
                         "texto": "buena relación con Roma.",
                         "situacion": [
@@ -18715,18 +18755,18 @@
                         }
                       },
                       "apoyador": {
-                        "id": "p75",
-                        "nombre": "Cardenal de Bissy",
-                        "papel": "Obispo de Meaux",
+                        "id": "p32",
+                        "nombre": "Cardenal de Rohan",
+                        "papel": "Gran limosnero de Francia",
                         "conf": "probable"
                       },
-                      "desean": "Imponer la bula a todo el clero y castigar a los apelantes."
+                      "desean": "Que la ley de 1720 se cumpla en seminarios, cátedras y nombramientos."
                     },
                     {
                       "id": "c",
                       "opcion": "Dejar de exigir la bula",
                       "resumen": "El Rey deja de imponer la firma y respeta la apelación al concilio.",
-                      "quien": "Los apelantes",
+                      "quien": "El obispo de Montpellier",
                       "consecuencias": [
                         {
                           "texto": "Roma protesta y amenaza con censuras.",
@@ -18739,7 +18779,7 @@
                       ],
                       "calificacion": "B",
                       "calificacion_nota": "Con lo que se sabe en 1722 es una salida decente: tiene a su favor la tradición galicana de 1682, el Parlamento, la Sorbona apelante y buena parte del clero de París. Su precio es la ira de Roma cuando Dubois acaba de recibir de ella el capelo.",
-                      "origen": "Es lo que piden los obispos apelantes, Soanen y Colbert, con el apoyo tácito del Parlamento.",
+                      "origen": "La piden los obispos apelantes. Colbert habla por ellos, con la simpatía del Parlamento.",
                       "requisitos": {
                         "texto": "el arzobispo de París de su lado: sin él, nadie puede pedir semejante cosa ante Roma.",
                         "situacion": [
@@ -18780,9 +18820,9 @@
                         }
                       },
                       "apoyador": {
-                        "id": "p76",
-                        "nombre": "Obispo Soanen",
-                        "papel": "Obispo de Senez",
+                        "id": "p77",
+                        "nombre": "Obispo Colbert",
+                        "papel": "Obispo de Montpellier",
                         "conf": "probable"
                       },
                       "desean": "Que el Rey deje de exigir la bula y respete la apelación al concilio."
@@ -18792,7 +18832,7 @@
                       "opcion": "Pedir a Roma una explicación doctrinal de la bula y amnistiar a los apelantes que la acepten",
                       "conf": "licencia",
                       "resumen": "Se negocia con el papa un texto que aclare la bula; quien la acepte con esa explicación queda en paz y quien no, solo.",
-                      "quien": "Un canonista con crédito en Roma",
+                      "quien": "El cardenal Dubois",
                       "consecuencias": [
                         {
                           "texto": "Muchos apelantes moderados vuelven al redil.",
@@ -18852,19 +18892,7 @@
                         "conf": "licencia",
                         "comentario": "En Roma todo se puede explicar si se pide con tiempo y con el embajador adecuado. El Papa no retirará la bula, pero puede aclararla. Quien acepte la aclaración tendrá paz; quien la rechace se habrá quedado sin excusa."
                       },
-                      "desean": "Cerrar la querella desde Roma: una explicación de la bula que los apelantes puedan firmar.",
-                      "carta": {
-                        "membrete": "París, Palais-Royal, enero de 1722",
-                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
-                        "parrafos": [
-                          "Monseñor: el silencio de 1720 es una tregua, y las treguas se gastan. Tengo en Roma amigos recientes y conviene usarlos antes de que se enfríen.",
-                          "Pidamos al Santo Padre una explicación de la bula, breve y en buen latín, y una amnistía para quien la firme. A los apelantes de buena fe les bastará. A los otros los conoceremos por fin por su nombre."
-                        ],
-                        "firma": "El cardenal Dubois",
-                        "frase": "El silencio de 1720 es una tregua, y las treguas se gastan.",
-                        "conf": "licencia"
-                      },
-                      "temen": "Que el silencio dure lo que dure la Regencia y que la querella le estalle al Rey en las manos el día de su mayoría."
+                      "desean": "Cerrar la querella desde Roma: una explicación de la bula que los apelantes puedan firmar."
                     }
                   ],
                   "pieza": {
@@ -18878,7 +18906,37 @@
                   "consecuencias": [],
                   "fuentes": [
                     "Monique Cottret, Histoire du jansénisme (2016)",
-                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)"
+                    "Saint-Simon, Mémoires (ed. Boislisle, Hachette, 1879–1930)",
+                    {
+                      "titulo": "La Tour de Babel, ou la division des évêques de France (1721), ed. O. Andurand",
+                      "url": "https://www.andurand.net/these/documents/La%20Tour%20de%20Babel.pdf",
+                      "nota": "Posición de cada obispo en marzo de 1721. Impreso hostil a la bula."
+                    },
+                    {
+                      "titulo": "Dictionnaire de théologie catholique, t. 15.2, «Unigenitus»",
+                      "url": "https://fr.wikisource.org/wiki/Dictionnaire_de_th%C3%A9ologie_catholique/UNIGENITUS_(Bulle)_III._L%E2%80%99agitation_autour",
+                      "nota": "Texto de las frases condenadas y cronología. Favorable a la bula."
+                    },
+                    {
+                      "titulo": "D. Dinet y M.-C. Dinet-Lecomte, «Les appelants contre la bulle Unigenitus», Histoire, économie et société (1990)",
+                      "url": "https://fr.wikipedia.org/wiki/Appelant_(jans%C3%A9nisme)",
+                      "nota": "Número de apelantes; leído a través de Wikipedia."
+                    },
+                    {
+                      "titulo": "Philippe Moulis, «Le courant janséniste dans le diocèse de Boulogne» (2010)",
+                      "url": "http://www.amisdeportroyal.org/societe/wp-content/uploads/2021/03/moulis_boulogne_2010.pdf",
+                      "nota": "66 párrocos apelantes, el 23,65 %."
+                    },
+                    {
+                      "titulo": "Mathieu Marais, Journal et mémoires, t. I (1720)",
+                      "url": "https://fr.wikisource.org/wiki/Journal_et_m%C3%A9moires_de_Mathieu_Marais,_T1/Avril_-_D%C3%A9cembre_1720",
+                      "nota": "Reuniones en casa de Rohan, disputa con Bissy, segunda apelación."
+                    },
+                    {
+                      "titulo": "Dom H. Leclercq, Histoire de la Régence, t. II, cap. 22",
+                      "url": "http://www.mediterranee-antique.fr/Fichiers_PdF/JKL/Leclercq_H/Regence_2.pdf",
+                      "nota": "Voto de la Sorbona: 97 de 110."
+                    }
                   ],
                   "codigo": "E6",
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
@@ -18916,42 +18974,1261 @@
                     }
                   ],
                   "informe": {
-                    "titulo": "Dónde está la querella de la bula",
+                    "titulo": "Lo que se sabe de la bula, en cifras",
                     "autor": {
-                      "id": "p32",
-                      "nombre": "Cardenal de Rohan",
-                      "papel": "Gran Limosnero; cabeza de los aceptantes"
+                      "id": "p141",
+                      "nombre": "Henri François d'Aguesseau",
+                      "papel": "Canciller de Francia; intervino en el acomodo de 1720"
                     },
                     "parrafos": [
-                      "La bula de 1713 condena ciento una proposiciones del padre Quesnel. La mayoría de los obispos la ha aceptado; en 1717 cuatro obispos apelaron a un concilio general y arrastraron tras de sí a una parte de la Sorbona y a muchos curas de París.",
-                      "El acomodo de 1720 dio una salida: el cardenal de Noailles aceptó la bula con explicaciones, y una declaración real impuso silencio a las dos partes. Quedan fuera Senez, Montpellier y algunos más, que siguen apelando, y el Parlamento, que solo registró la declaración desterrado en Pontoise.",
-                      "Vuestra Alteza tiene tres caminos: dejar que el silencio haga su trabajo, castigar a los obstinados con cartas de sello, o pedir a Roma una explicación que permita a los dudosos someterse sin humillarse. El primero no cuesta nada pero deja la herida abierta; el segundo hace mártires; el tercero depende de Roma, que no tiene prisa."
+                      "La bula de 1713 condena ciento una frases del padre Quesnel. En 1714 la recibieron cuarenta obispos y nueve se negaron. En 1717 cuatro apelaron a un concilio, y tras ellos la Sorbona, el cardenal de Noailles y varios miles de eclesiásticos.",
+                      "El acomodo de marzo de 1720 dio una salida: aceptarla con explicaciones. Lo han recibido noventa y cinco obispos. Se niegan once por parecerles demasiado, y ocho por parecerles poco. Desde el 4 de agosto de 1720 la bula es ley del reino y las apelaciones son nulas.",
+                      "Los números engañan. En el reino apela uno de cada veinte eclesiásticos. En la Sorbona fueron casi nueve de cada diez doctores. Quien mire el mapa verá un partido pequeño. Quien mire las cátedras y los púlpitos de París verá otra cosa.",
+                      "Como canciller, añado una advertencia. El Parlamento registró la declaración a disgusto. Cualquier castigo a un cura apelante puede llegarle en forma de recurso, y entonces la querella dejará de ser de obispos."
                     ],
                     "cifras": [
                       {
-                        "t": "Proposiciones condenadas",
-                        "v": "101, del padre Quesnel",
+                        "t": "Frases condenadas",
+                        "v": "101",
                         "conf": "confirmado"
                       },
                       {
-                        "t": "Obispos apelantes en 1717",
-                        "v": "4",
+                        "t": "Obispos en 1714",
+                        "v": "40 la reciben, 9 se niegan",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Obispos con el acomodo",
+                        "v": "95",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Obispos que no aceptan la bula",
+                        "v": "11 en marzo de 1721",
                         "conf": "confirmado"
                       },
                       {
                         "t": "Eclesiásticos apelantes",
-                        "v": "varios miles en todo el reino",
-                        "conf": "probable"
-                      },
-                      {
-                        "t": "Acomodo",
-                        "v": "declaración real de agosto de 1720",
-                        "conf": "probable"
+                        "v": "6.500 a 7.000, uno de cada veinte",
+                        "conf": "confirmado"
                       }
                     ],
                     "conf": "licencia"
                   },
-                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas.",
+                  "mapa": {
+                    "inicial": 0,
+                    "vistas": [
+                      {
+                        "t": "Los obispos",
+                        "titulo": "Cada punto es un obispo de Francia",
+                        "nota": "Qué hizo cada obispo con el acomodo de 1720, según una lista impresa en 1721 por enemigos de la bula. Los que se niegan caben en una mesa, pero están repartidos por todo el reino.",
+                        "mapa": {
+                          "base": "europa-1722",
+                          "marco": [
+                            -5.2,
+                            42.3,
+                            8.4,
+                            52.1
+                          ],
+                          "alto": 650,
+                          "numeros": true,
+                          "resalta": [],
+                          "puntos": [
+                            {
+                              "lon": 2.352,
+                              "lat": 48.857,
+                              "clase": "firma",
+                              "t": "París: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -3.23,
+                              "lat": 48.79,
+                              "clase": "firma",
+                              "t": "Tréguier: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -3.99,
+                              "lat": 48.68,
+                              "clase": "firma",
+                              "t": "Léon: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -1.17,
+                              "lat": 46.45,
+                              "clase": "firma",
+                              "t": "Luçon: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -1.15,
+                              "lat": 46.16,
+                              "clase": "firma",
+                              "t": "La Rochelle: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.03,
+                              "lat": 49.25,
+                              "clase": "firma",
+                              "t": "Reims: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -0.55,
+                              "lat": 47.47,
+                              "clase": "firma",
+                              "t": "Angers: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.4,
+                              "lat": 43.88,
+                              "clase": "firma",
+                              "t": "Apt: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.59,
+                              "lat": 43.65,
+                              "clase": "firma",
+                              "t": "Auch: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -0.58,
+                              "lat": 44.84,
+                              "clase": "firma",
+                              "t": "Burdeos: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 6.5,
+                              "lat": 44.56,
+                              "clase": "firma",
+                              "t": "Embrun: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.0,
+                              "lat": 43.18,
+                              "clase": "firma",
+                              "t": "Narbona: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.1,
+                              "lat": 49.44,
+                              "clase": "firma",
+                              "t": "Ruan: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.28,
+                              "lat": 48.2,
+                              "clase": "firma",
+                              "t": "Sens: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.44,
+                              "lat": 43.6,
+                              "clase": "firma",
+                              "t": "Toulouse: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.69,
+                              "lat": 47.39,
+                              "clase": "firma",
+                              "t": "Tours: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.26,
+                              "lat": 42.99,
+                              "clase": "firma",
+                              "t": "Alet: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -0.21,
+                              "lat": 44.43,
+                              "clase": "firma",
+                              "t": "Bazas: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.21,
+                              "lat": 43.34,
+                              "clase": "firma",
+                              "t": "Béziers: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.35,
+                              "lat": 43.21,
+                              "clase": "firma",
+                              "t": "Carcasona: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.57,
+                              "lat": 43.03,
+                              "clase": "firma",
+                              "t": "Comminges: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.37,
+                              "lat": 44.75,
+                              "clase": "firma",
+                              "t": "Die: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 6.24,
+                              "lat": 44.09,
+                              "clase": "firma",
+                              "t": "Digne: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 6.74,
+                              "lat": 43.43,
+                              "clase": "firma",
+                              "t": "Fréjus: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 6.92,
+                              "lat": 43.66,
+                              "clase": "firma",
+                              "t": "Grasse: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.73,
+                              "lat": 45.19,
+                              "clase": "firma",
+                              "t": "Grenoble: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.33,
+                              "lat": 47.86,
+                              "clase": "firma",
+                              "t": "Langres: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.69,
+                              "lat": 45.76,
+                              "clase": "firma",
+                              "t": "Belley: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.23,
+                              "lat": 49.15,
+                              "clase": "firma",
+                              "t": "Lisieux: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.32,
+                              "lat": 43.73,
+                              "clase": "firma",
+                              "t": "Lodève: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.5,
+                              "lat": 44.52,
+                              "clase": "firma",
+                              "t": "Mende: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -0.61,
+                              "lat": 43.19,
+                              "clase": "firma",
+                              "t": "Oloron: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -1.68,
+                              "lat": 48.11,
+                              "clase": "firma",
+                              "t": "Rennes: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.89,
+                              "lat": 44.93,
+                              "clase": "firma",
+                              "t": "Valence: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 7.11,
+                              "lat": 43.72,
+                              "clase": "firma",
+                              "t": "Vence: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.69,
+                              "lat": 44.48,
+                              "clase": "firma",
+                              "t": "Viviers: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.42,
+                              "lat": 44.01,
+                              "clase": "firma",
+                              "t": "Uzès: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 7.75,
+                              "lat": 48.58,
+                              "clase": "firma",
+                              "t": "Estrasburgo: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.879,
+                              "lat": 48.96,
+                              "clase": "firma",
+                              "t": "Meaux: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.4,
+                              "lat": 47.08,
+                              "clase": "firma",
+                              "t": "Bourges: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.45,
+                              "lat": 43.53,
+                              "clase": "firma",
+                              "t": "Aix: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.63,
+                              "lat": 43.68,
+                              "clase": "firma",
+                              "t": "Arlés: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.83,
+                              "lat": 45.76,
+                              "clase": "firma",
+                              "t": "Lyon: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -0.26,
+                              "lat": 43.7,
+                              "clase": "firma",
+                              "t": "Aire: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.3,
+                              "lat": 49.89,
+                              "clase": "firma",
+                              "t": "Amiens: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.08,
+                              "lat": 49.43,
+                              "clase": "firma",
+                              "t": "Beauvais: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.86,
+                              "lat": 46.78,
+                              "clase": "firma",
+                              "t": "Chalon-sur-Saône: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.15,
+                              "lat": 49.02,
+                              "clase": "firma",
+                              "t": "Évreux: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.26,
+                              "lat": 45.83,
+                              "clase": "firma",
+                              "t": "Limoges: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.37,
+                              "lat": 43.3,
+                              "clase": "firma",
+                              "t": "Marsella: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.91,
+                              "lat": 47.9,
+                              "clase": "firma",
+                              "t": "Orleans: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -4.1,
+                              "lat": 48.0,
+                              "clase": "firma",
+                              "t": "Quimper: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.09,
+                              "lat": 45.03,
+                              "clase": "firma",
+                              "t": "Saint-Flour: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.76,
+                              "lat": 43.49,
+                              "clase": "firma",
+                              "t": "Saint-Pons: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.59,
+                              "lat": 49.21,
+                              "clase": "firma",
+                              "t": "Senlis: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.33,
+                              "lat": 49.38,
+                              "clase": "firma",
+                              "t": "Soissons: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.93,
+                              "lat": 43.12,
+                              "clase": "firma",
+                              "t": "Tolón: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.77,
+                              "lat": 45.27,
+                              "clase": "firma",
+                              "t": "Tulle: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.79,
+                              "lat": 43.95,
+                              "clase": "firma",
+                              "t": "Vabres: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 5.38,
+                              "lat": 49.16,
+                              "clase": "firma",
+                              "t": "Verdún: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.82,
+                              "lat": 43.7,
+                              "clase": "firma",
+                              "t": "Lavaur: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.0,
+                              "lat": 49.58,
+                              "clase": "firma",
+                              "t": "Noyon: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.34,
+                              "lat": 46.58,
+                              "clase": "firma",
+                              "t": "Poitiers: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.47,
+                              "lat": 43.31,
+                              "clase": "firma",
+                              "t": "Agde: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.44,
+                              "lat": 44.45,
+                              "clase": "firma",
+                              "t": "Cahors: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.2,
+                              "lat": 48.01,
+                              "clase": "firma",
+                              "t": "Le Mans: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.35,
+                              "lat": 44.02,
+                              "clase": "firma",
+                              "t": "Montauban: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 6.09,
+                              "lat": 43.82,
+                              "clase": "firma",
+                              "t": "Riez: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.26,
+                              "lat": 50.75,
+                              "clase": "firma",
+                              "t": "Saint-Omer: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.17,
+                              "lat": 48.61,
+                              "clase": "firma",
+                              "t": "Sées: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -2.76,
+                              "lat": 47.66,
+                              "clase": "firma",
+                              "t": "Vannes: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.24,
+                              "lat": 50.18,
+                              "clase": "firma",
+                              "t": "Cambrai: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.87,
+                              "lat": 45.52,
+                              "clase": "firma",
+                              "t": "Vienne: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -1.36,
+                              "lat": 48.69,
+                              "clase": "firma",
+                              "t": "Avranches: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 3.09,
+                              "lat": 45.78,
+                              "clase": "firma",
+                              "t": "Clermont: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -0.43,
+                              "lat": 43.33,
+                              "clase": "firma",
+                              "t": "Lescar: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.91,
+                              "lat": 43.47,
+                              "clase": "firma",
+                              "t": "Lombez: aceptó el acomodo"
+                            },
+                            {
+                              "lon": -1.55,
+                              "lat": 47.22,
+                              "clase": "firma",
+                              "t": "Nantes: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 2.04,
+                              "lat": 43.33,
+                              "clase": "firma",
+                              "t": "Saint-Papoul: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 4.77,
+                              "lat": 44.35,
+                              "clase": "firma",
+                              "t": "Saint-Paul-Trois-Châteaux: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 1.2,
+                              "lat": 43.26,
+                              "clase": "firma",
+                              "t": "Rieux: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 0.07,
+                              "lat": 43.23,
+                              "clase": "firma",
+                              "t": "Tarbes: aceptó el acomodo"
+                            },
+                            {
+                              "lon": 6.02,
+                              "lat": 47.24,
+                              "clase": "nada",
+                              "t": "Besanzón: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 4.81,
+                              "lat": 44.14,
+                              "clase": "nada",
+                              "t": "Orange: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 4.08,
+                              "lat": 44.13,
+                              "clase": "nada",
+                              "t": "Alès: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 4.3,
+                              "lat": 46.95,
+                              "clase": "nada",
+                              "t": "Autun: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 4.36,
+                              "lat": 48.96,
+                              "clase": "nada",
+                              "t": "Châlons-sur-Marne: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": -1.44,
+                              "lat": 49.05,
+                              "clase": "nada",
+                              "t": "Coutances: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 6.81,
+                              "lat": 43.95,
+                              "clase": "nada",
+                              "t": "Glandèves: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 0.62,
+                              "lat": 43.93,
+                              "clase": "nada",
+                              "t": "Lectoure: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 3.88,
+                              "lat": 45.04,
+                              "clase": "nada",
+                              "t": "Le Puy: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 1.87,
+                              "lat": 43.09,
+                              "clase": "nada",
+                              "t": "Mirepoix: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 0.72,
+                              "lat": 45.18,
+                              "clase": "nada",
+                              "t": "Périgueux: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": -2.76,
+                              "lat": 48.51,
+                              "clase": "nada",
+                              "t": "Saint-Brieuc: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 1.22,
+                              "lat": 44.89,
+                              "clase": "nada",
+                              "t": "Sarlat: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 5.89,
+                              "lat": 48.68,
+                              "clase": "nada",
+                              "t": "Toul: aún no se ha pronunciado"
+                            },
+                            {
+                              "lon": 2.15,
+                              "lat": 43.93,
+                              "clase": "reserva",
+                              "t": "Albi: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": -0.7,
+                              "lat": 49.28,
+                              "clase": "reserva",
+                              "t": "Bayeux: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 4.08,
+                              "lat": 48.3,
+                              "clase": "reserva",
+                              "t": "Troyes: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 2.57,
+                              "lat": 44.35,
+                              "clase": "reserva",
+                              "t": "Rodez: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 1.33,
+                              "lat": 47.59,
+                              "clase": "reserva",
+                              "t": "Blois: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 3.16,
+                              "lat": 46.99,
+                              "clase": "reserva",
+                              "t": "Nevers: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 2.78,
+                              "lat": 50.29,
+                              "clase": "reserva",
+                              "t": "Arras: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": -2.02,
+                              "lat": 48.65,
+                              "clase": "reserva",
+                              "t": "Saint-Malo: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 0.62,
+                              "lat": 44.2,
+                              "clase": "reserva",
+                              "t": "Agen: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 0.37,
+                              "lat": 43.96,
+                              "clase": "reserva",
+                              "t": "Condom: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 3.62,
+                              "lat": 49.56,
+                              "clase": "reserva",
+                              "t": "Laon: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 4.83,
+                              "lat": 46.31,
+                              "clase": "reserva",
+                              "t": "Mâcon: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 6.18,
+                              "lat": 49.12,
+                              "clase": "reserva",
+                              "t": "Metz: lo aceptó con reservas"
+                            },
+                            {
+                              "lon": 4.36,
+                              "lat": 43.84,
+                              "clase": "dura",
+                              "t": "Nîmes: quiere la bula sin explicaciones"
+                            },
+                            {
+                              "lon": 5.94,
+                              "lat": 44.2,
+                              "clase": "dura",
+                              "t": "Sisteron: quiere la bula sin explicaciones"
+                            },
+                            {
+                              "lon": 1.49,
+                              "lat": 48.45,
+                              "clase": "dura",
+                              "t": "Chartres: quiere la bula sin explicaciones"
+                            },
+                            {
+                              "lon": 6.08,
+                              "lat": 44.56,
+                              "clase": "dura",
+                              "t": "Gap: quiere la bula sin explicaciones"
+                            },
+                            {
+                              "lon": -1.75,
+                              "lat": 48.55,
+                              "clase": "dura",
+                              "t": "Dol: quiere la bula sin explicaciones"
+                            },
+                            {
+                              "lon": -0.63,
+                              "lat": 45.75,
+                              "clase": "dura",
+                              "t": "Saintes: quiere la bula sin explicaciones"
+                            },
+                            {
+                              "lon": 0.16,
+                              "lat": 45.65,
+                              "clase": "contra",
+                              "t": "Angulema: no acepta la bula"
+                            },
+                            {
+                              "lon": -1.48,
+                              "lat": 43.49,
+                              "clase": "contra",
+                              "t": "Bayona: no acepta la bula"
+                            },
+                            {
+                              "lon": 1.61,
+                              "lat": 50.73,
+                              "clase": "contra",
+                              "t": "Boulogne: no acepta la bula"
+                            },
+                            {
+                              "lon": 3.877,
+                              "lat": 43.611,
+                              "clase": "contra",
+                              "t": "Montpellier: no acepta la bula"
+                            },
+                            {
+                              "lon": 1.61,
+                              "lat": 43.12,
+                              "clase": "contra",
+                              "t": "Pamiers: no acepta la bula"
+                            },
+                            {
+                              "lon": 6.395,
+                              "lat": 43.912,
+                              "clase": "contra",
+                              "t": "Senez: no acepta la bula"
+                            },
+                            {
+                              "lon": -1.05,
+                              "lat": 43.71,
+                              "clase": "contra",
+                              "t": "Dax: no acepta la bula"
+                            },
+                            {
+                              "lon": 3.57,
+                              "lat": 47.8,
+                              "clase": "contra",
+                              "t": "Auxerre: no acepta la bula"
+                            },
+                            {
+                              "lon": 2.24,
+                              "lat": 43.61,
+                              "clase": "contra",
+                              "t": "Castres: no acepta la bula"
+                            },
+                            {
+                              "lon": 1.15,
+                              "lat": 42.99,
+                              "clase": "contra",
+                              "t": "Couserans: no acepta la bula"
+                            }
+                          ],
+                          "leyenda": [
+                            {
+                              "clase": "p-firma",
+                              "t": "Aceptó el acomodo (82)"
+                            },
+                            {
+                              "clase": "p-reserva",
+                              "t": "Lo aceptó con reservas (13)"
+                            },
+                            {
+                              "clase": "p-contra",
+                              "t": "No acepta la bula (10)"
+                            },
+                            {
+                              "clase": "p-dura",
+                              "t": "La quiere sin explicaciones (6)"
+                            },
+                            {
+                              "clase": "p-nada",
+                              "t": "Aún no se ha pronunciado (14)"
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "París",
+                            "lat": 48.857,
+                            "lon": 2.352,
+                            "marca": [
+                              1.35,
+                              47.879999999999995
+                            ],
+                            "principal": true,
+                            "conf": "confirmado",
+                            "papel": "Noailles apeló y luego aceptó. Es el único apelante que recibió el acomodo entero."
+                          },
+                          {
+                            "nombre": "Montpellier",
+                            "lat": 43.611,
+                            "lon": 3.877,
+                            "marca": [
+                              4.0,
+                              42.75
+                            ],
+                            "estado": "activo",
+                            "conf": "confirmado",
+                            "papel": "Colbert apeló en 1717 y volvió a apelar en 1720."
+                          },
+                          {
+                            "nombre": "Senez",
+                            "lat": 43.912,
+                            "lon": 6.395,
+                            "marca": [
+                              7.75,
+                              44.45
+                            ],
+                            "estado": "activo",
+                            "conf": "confirmado",
+                            "papel": "Soanen, el decano de los apelantes, en una diócesis de montaña."
+                          },
+                          {
+                            "nombre": "Boulogne",
+                            "lat": 50.73,
+                            "lon": 1.61,
+                            "marca": [
+                              0.55,
+                              50.95
+                            ],
+                            "estado": "activo",
+                            "conf": "confirmado",
+                            "papel": "Langle, el tercero de los cuatro de 1717. El cuarto, el de Mirepoix, murió en 1720."
+                          },
+                          {
+                            "nombre": "Estrasburgo",
+                            "lat": 48.58,
+                            "lon": 7.75,
+                            "marca": [
+                              7.35,
+                              47.85
+                            ],
+                            "estado": "sano",
+                            "conf": "confirmado",
+                            "papel": "Rohan. Los obispos leyeron el acomodo en su casa de París, de cuatro en cuatro."
+                          },
+                          {
+                            "nombre": "Meaux",
+                            "lat": 48.96,
+                            "lon": 2.879,
+                            "marca": [
+                              4.75,
+                              47.85
+                            ],
+                            "estado": "sano",
+                            "conf": "confirmado",
+                            "papel": "Bissy. Firmó, pero quería una bula sin rodeos."
+                          },
+                          {
+                            "nombre": "Cambrai",
+                            "lat": 50.18,
+                            "lon": 3.24,
+                            "marca": [
+                              4.5,
+                              50.95
+                            ],
+                            "estado": "sano",
+                            "conf": "confirmado",
+                            "papel": "Dubois es su arzobispo desde 1720."
+                          }
+                        ]
+                      },
+                      {
+                        "t": "París",
+                        "titulo": "La querella en París",
+                        "nota": "En París los bandos son vecinos. En rojo, los que resisten la bula; en verde, los que la defienden.",
+                        "mapa": {
+                          "base": "paris-1722",
+                          "marco": [
+                            2.323,
+                            48.8405,
+                            2.371,
+                            48.8705
+                          ],
+                          "numeros": true
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Arzobispado",
+                            "lat": 48.8527,
+                            "lon": 2.351,
+                            "principal": true,
+                            "conf": "confirmado",
+                            "papel": "Noailles. Hay curas suyos que todavía le reprochan el acomodo."
+                          },
+                          {
+                            "nombre": "La Sorbona",
+                            "lat": 48.8487,
+                            "lon": 2.3431,
+                            "estado": "activo",
+                            "conf": "confirmado",
+                            "papel": "El 5 de marzo de 1717 votaron la apelación 97 doctores de 110."
+                          },
+                          {
+                            "nombre": "El Parlamento",
+                            "lat": 48.8556,
+                            "lon": 2.3447,
+                            "estado": "activo",
+                            "conf": "confirmado",
+                            "papel": "Registró la ley de la bula el 4 de diciembre de 1720, tras meses de destierro en Pontoise."
+                          },
+                          {
+                            "nombre": "El Oratorio",
+                            "lat": 48.8617,
+                            "lon": 2.34,
+                            "estado": "activo",
+                            "conf": "confirmado",
+                            "papel": "La congregación de Quesnel. Apelaron cuatro de cada diez oratorianos."
+                          },
+                          {
+                            "nombre": "Casa profesa de los jesuitas",
+                            "lat": 48.8546,
+                            "lon": 2.3616,
+                            "estado": "sano",
+                            "conf": "confirmado",
+                            "papel": "Los grandes defensores de la bula. Noailles no los deja confesar en su diócesis."
+                          },
+                          {
+                            "nombre": "Palacio de Rohan",
+                            "lat": 48.8601,
+                            "lon": 2.3601,
+                            "estado": "sano",
+                            "conf": "confirmado",
+                            "papel": "La casa del cardenal de Rohan, en el Marais."
+                          },
+                          {
+                            "nombre": "Palais-Royal",
+                            "lat": 48.8638,
+                            "lon": 2.3368,
+                            "conf": "confirmado",
+                            "papel": "El 13 de marzo de 1720 los obispos firmaron aquí, delante del Regente."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "bula": {
+                    "titulo": "¿Firmarías la bula?",
+                    "intro": "Seis frases del libro del padre Quesnel que la bula condena. Decide tú, y después lee qué dice cada bando.",
+                    "frases": [
+                      {
+                        "n": 80,
+                        "t": "La lectura de la Sagrada Escritura es para todos.",
+                        "roma": "No todos saben leerla solos. Mal entendida, ha hecho muchos herejes. El fiel la oye explicada por su párroco.",
+                        "ape": "Los Padres de la Iglesia mandaban leerla en casa. Condenar esta frase es quitar el Evangelio a los fieles."
+                      },
+                      {
+                        "n": 91,
+                        "t": "El temor de una excomunión injusta no debe impedirnos nunca cumplir con nuestro deber.",
+                        "roma": "Entonces cada cual decide qué castigo es injusto, y nadie obedece.",
+                        "ape": "Si la frase es falsa, basta una excomunión para apartar a un francés de su Rey. Por eso el Parlamento está con nosotros."
+                      },
+                      {
+                        "n": 2,
+                        "t": "La gracia de Jesucristo es necesaria para toda buena acción. Sin ella no se hace nada, ni se puede hacer nada.",
+                        "roma": "Quien peca dirá que le faltó la gracia. Dios no manda cosas imposibles.",
+                        "ape": "Es la doctrina de san Agustín. Quien la condena lo condena a él."
+                      },
+                      {
+                        "n": 86,
+                        "t": "Quitar al pueblo sencillo el consuelo de unir su voz a la de toda la Iglesia es contrario a la costumbre de los apóstoles.",
+                        "roma": "Detrás viene la misa en francés y en voz alta. El concilio de Trento ya dijo que no.",
+                        "ape": "El pueblo no va a la iglesia a mirar. Va a rezar."
+                      },
+                      {
+                        "n": 29,
+                        "t": "Fuera de la Iglesia no se concede ninguna gracia.",
+                        "roma": "Dios también toca al infiel y al hereje. Si no, nadie podría convertirse.",
+                        "ape": "Quesnel habla de la gracia que salva. Eso lo enseña cualquier catecismo."
+                      },
+                      {
+                        "n": 94,
+                        "t": "Nada da peor opinión de la Iglesia a sus enemigos que verla dominar sobre la fe de los fieles.",
+                        "roma": "Llama dominio a enseñar. Es una injuria a los obispos y al Papa.",
+                        "ape": "Es un consejo de caridad. Que le duela a Roma dice mucho."
+                      }
+                    ],
+                    "botones": [
+                      {
+                        "id": "si",
+                        "t": "La condeno"
+                      },
+                      {
+                        "id": "exp",
+                        "t": "Que la expliquen"
+                      },
+                      {
+                        "id": "no",
+                        "t": "No la condeno"
+                      }
+                    ],
+                    "finales": {
+                      "si": {
+                        "id": "p32",
+                        "op": "b",
+                        "t": "Firmas con Rohan",
+                        "d": "Roma ha hablado y a ti te basta. Tendrás un beneficio y pocos amigos en el Parlamento."
+                      },
+                      "exp": {
+                        "id": "p07",
+                        "op": "d",
+                        "t": "Esperas con Dubois",
+                        "d": "Quieres que Roma aclare lo que quiso decir. Falta que Roma quiera."
+                      },
+                      "mixto": {
+                        "id": "p73",
+                        "op": "a",
+                        "t": "Dudas con Noailles",
+                        "d": "Unas sí, otras no, otras según. Es una postura honrada, y los dos bandos te la echarán en cara."
+                      },
+                      "no": {
+                        "id": "p77",
+                        "op": "c",
+                        "t": "Apelas con Montpellier",
+                        "d": "No firmas. La bula condena las ciento una frases en bloque: basta con que una sea verdad."
+                      }
+                    },
+                    "trampa": {
+                      "t": "Firmar sin leer",
+                      "d": "Has tardado un segundo. Es el método más rápido de tener paz con Roma, y muchos obispos no han confesado otro."
+                    },
+                    "nota": "La bula no deja elegir: condena las ciento una frases a la vez y no dice cuál es herejía y cuál solo suena mal.",
+                    "giros": {
+                      "niveles": [
+                        "Apela al concilio",
+                        "No la acepta",
+                        "Con explicaciones",
+                        "La acepta sin más"
+                      ],
+                      "nota": "Noailles ha estado en todos los escalones menos el más alto. Colbert no se ha movido del suyo desde 1717, y Rohan tampoco. El Regente empezó cerca de Noailles y acabó haciendo ley la bula.",
+                      "lineas": [
+                        {
+                          "id": "p73",
+                          "k": "noa",
+                          "t": "Noailles",
+                          "pts": [
+                            [
+                              "1713-09-28",
+                              2,
+                              "Septiembre de 1713: retira la aprobación que dio al libro de Quesnel."
+                            ],
+                            [
+                              "1714-02-01",
+                              1,
+                              "Febrero de 1714: con otros ocho obispos, se niega a recibir la bula sin explicaciones."
+                            ],
+                            [
+                              "1717-04-03",
+                              0,
+                              "3 de abril de 1717: apela al concilio, en secreto."
+                            ],
+                            [
+                              "1718-10-02",
+                              0,
+                              "Otoño de 1718: publica su apelación."
+                            ],
+                            [
+                              "1720-03-13",
+                              2,
+                              "13 de marzo de 1720: acepta el acomodo."
+                            ],
+                            [
+                              "1720-11-17",
+                              2,
+                              "Noviembre de 1720: publica por fin que recibe la bula, con explicaciones."
+                            ]
+                          ]
+                        },
+                        {
+                          "id": "p77",
+                          "k": "col",
+                          "t": "Colbert de Montpellier",
+                          "pts": [
+                            [
+                              "1714-02-01",
+                              1,
+                              "Febrero de 1714: se niega a recibir la bula."
+                            ],
+                            [
+                              "1717-03-01",
+                              0,
+                              "1 de marzo de 1717: apela con los obispos de Senez, Mirepoix y Boulogne."
+                            ],
+                            [
+                              "1720-09-12",
+                              0,
+                              "12 de septiembre de 1720: vuelve a apelar, ahora contra el acomodo."
+                            ],
+                            [
+                              "1721-06-09",
+                              0,
+                              "9 de junio de 1721: siete obispos escriben al nuevo Papa contra la bula."
+                            ]
+                          ]
+                        },
+                        {
+                          "id": "p32",
+                          "k": "roh",
+                          "t": "Rohan",
+                          "pts": [
+                            [
+                              "1714-02-01",
+                              3,
+                              "Febrero de 1714: encabeza a los cuarenta obispos que aceptan la bula."
+                            ],
+                            [
+                              "1720-03-13",
+                              3,
+                              "Marzo de 1720: reúne en su casa a los obispos para que lean el acomodo."
+                            ],
+                            [
+                              "1721-05-08",
+                              3,
+                              "1721: va a Roma al cónclave y busca que el Papa apruebe el acomodo."
+                            ]
+                          ]
+                        },
+                        {
+                          "id": "p03",
+                          "k": "reg",
+                          "t": "El Regente",
+                          "pts": [
+                            [
+                              "1715-09-15",
+                              1,
+                              "Septiembre de 1715: pone a Noailles al frente del Consejo de Conciencia."
+                            ],
+                            [
+                              "1717-10-07",
+                              2,
+                              "7 de octubre de 1717: manda callar a los dos bandos."
+                            ],
+                            [
+                              "1720-08-04",
+                              2,
+                              "4 de agosto de 1720: hace ley la bula con sus explicaciones y anula las apelaciones."
+                            ]
+                          ]
+                        }
+                      ]
+                    },
+                    "cuantos": {
+                      "obispos": [
+                        [
+                          "firma",
+                          "Aceptaron el acomodo",
+                          82
+                        ],
+                        [
+                          "reserva",
+                          "Con reservas",
+                          13
+                        ],
+                        [
+                          "contra",
+                          "No aceptan la bula",
+                          11
+                        ],
+                        [
+                          "dura",
+                          "La quieren sin explicaciones",
+                          8
+                        ]
+                      ],
+                      "obispos_nota": "Cuenta de marzo de 1721, con algunos obispos retirados. No entran los que aún no se habían pronunciado. Noventa y cinco firmaron el acomodo.",
+                      "cien": [
+                        [
+                          "Doctores presentes en la Sorbona",
+                          88,
+                          "97 votos de 110, en marzo de 1717"
+                        ],
+                        [
+                          "Oratorianos",
+                          40,
+                          "la congregación del padre Quesnel"
+                        ],
+                        [
+                          "Párrocos de la diócesis de Boulogne",
+                          24,
+                          "66 firmaron la apelación"
+                        ],
+                        [
+                          "Todo el clero de Francia",
+                          5,
+                          "entre 6.500 y 7.000 personas"
+                        ]
+                      ],
+                      "cien_nota": "De cada cien, cuántos apelaron. Son pocos en el reino y muchos donde se estudia. Uno de cada tres vive en la diócesis de París."
+                    }
+                  },
+                  "explica": [
+                    "Los cuatro obedecen al Papa y los cuatro dicen defender al Rey. Lo que discuten es qué se hace con quien no puede firmar. Noailles quiere no preguntárselo. Rohan, preguntárselo con amabilidad y cerrarle la puerta si dice que no. Colbert quiere que lo juzgue un concilio. Dubois, que Roma cambie la pregunta.",
+                    "También se juegan cosas distintas. Noailles, sus parroquias. Rohan, su crédito en Roma y en la corte. Colbert, su conciencia y quizá su diócesis. Dubois, el favor de Roma: acaba de recibir el capelo y no quiere perder ese favor por una frase en latín."
+                  ],
+                  "nota_bula": "Interno. Mapa: posiciones de La Tour de Babel (marzo de 1721), no de enero de 1722; faltan sedes sin obispo francés en Francia (Québec, Ginebra, Belén) y los obispos retirados (Tournai, Fréjus y Saintes antiguos), por eso el mapa da 10 y 6 y la cuenta 11 y 8. 82+13=95 coincide con los 95 de Wikipedia. Réplicas de cada bando a las frases: resumen propio; las de Roma siguen al DTC, las de los apelantes son en parte ficción. Fecha de la apelación publicada de Noailles: 24-09 o 2-10-1718 según la fuente. Niveles del gráfico: juicio propio. Dinet estima el 5 % del clero; otras fuentes dan 3.000 sobre 100.000. FUTURO, no mostrar: Rohan entra en el Consejo el 8-02-1722; el Santo Oficio condena la carta de los siete obispos el 24-03-1722; formulario y destierros desde el verano de 1722; Soanen depuesto en 1727. Los siete firmantes no se han podido confirmar por nombre."
                 },
                 "decision_corta": "Se mantiene el acomodo",
                 "decision_fecha_iso": "1722-01-31",

@@ -1993,3 +1993,26 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .gab-sit .s0{background:#d9b36a}.gab-sit .s1{background:#5f93c9}.gab-sit .s2{background:#b5564a}
 .gab-mapa-tierra .gab-mapa-alcance{fill:rgba(255,214,102,.45);stroke:#b8860b;stroke-width:1.5}
 .gab-ruta-ley .r-alcance{width:12px;height:12px;border-radius:50%;background:rgba(255,214,102,.75)}
+/* La bula Unigenitus (E6): puntos de obispos, firma y gráfico de posturas. */
+.gab-mapa-punto{stroke:#2a1d0c;stroke-width:1}
+.gab-mapa-punto.p-firma{fill:#4d9a6a}.gab-mapa-punto.p-reserva{fill:#ecc54a}.gab-mapa-punto.p-contra{fill:#c22f2a}.gab-mapa-punto.p-dura{fill:#27408b}.gab-mapa-punto.p-nada{fill:#fff8e7}
+.gab-ruta-ley i[class*="r-p-"]{width:12px;height:12px;border-radius:50%}
+.gab-ruta-ley .r-p-firma,.gab-bul .p-firma{background:#6fb98f}.gab-ruta-ley .r-p-reserva,.gab-bul .p-reserva{background:#ecc54a}.gab-ruta-ley .r-p-contra,.gab-bul .p-contra{background:#dd5a4c}.gab-ruta-ley .r-p-dura,.gab-bul .p-dura{background:#7f9be8}.gab-ruta-ley .r-p-nada{background:#fff8e7}
+.gab-bul-frase{display:grid;gap:7px;padding-top:9px;border-top:1px solid rgba(219,182,94,.25)}
+.gab-bul p{margin:0}
+.gab-bul-t{font-family:Georgia,serif;line-height:1.4}
+.gab-bul-voces{display:grid;gap:4px;font-size:.8rem;line-height:1.4}
+.gab-bul-voces .roma{color:#8fd3ab}.gab-bul-voces .ape{color:#f0a08f}
+.gab-bul-fin{display:flex;gap:11px;align-items:flex-start;padding:10px;border:1px solid rgba(212,175,55,.45);border-radius:8px}
+.gab-bul-fin>div{display:grid;gap:4px;min-width:0}
+.gab-bul-fin .gab-av{flex:none;width:52px;height:52px;max-width:52px;border-radius:50%}
+.gab-bul-k i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:currentColor}
+.gab-bul-k.noa i{background:#f0c75e}.gab-bul-k.col i{background:#ee7566}.gab-bul-k.roh i{background:#7fd0a0}.gab-bul-k.reg i{background:#9db6f2}
+.gab-bul-l path{stroke-width:2;opacity:.45}.gab-bul-l.on path{stroke-width:4;opacity:1}
+.gab-bul-l.noa path{stroke:#f0c75e}.gab-bul-l.col path{stroke:#ee7566}.gab-bul-l.roh path{stroke:#7fd0a0}.gab-bul-l.reg path{stroke:#9db6f2}
+.gab-bul-l circle{fill:#f4ecda;stroke:#0b152a;stroke-width:1.5}
+.gab-bul-hitos{margin:0;padding-left:18px;display:grid;gap:4px;font-size:.82rem;line-height:1.4}
+.gab-bul-puntos{display:flex;flex-wrap:wrap;gap:4px}
+.gab-bul-puntos i{width:12px;height:12px;border-radius:50%}
+.gab-bul .gab-sit-ley i{border-radius:50%}
+.gab-bul-graf .nivel{paint-order:stroke;stroke:#0b152a;stroke-width:4px;stroke-linejoin:round}

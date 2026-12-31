@@ -1400,7 +1400,77 @@ function gabSitioEl(x){
   pinta();
   return el("div",{class:"gab-ali gab-jue gab-sit"},el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
+/* La bula (expediente.bula): firmar o no frase a frase, quién cambió de sitio y cuántos apelaron.
+   {frases:[{n,t,roma,ape}], botones:[{id,t}], finales:{si,exp,mixto,no}, trampa, giros:{niveles,lineas:[{id,k,t,pts:[[iso,nivel,texto]]}]}, cuantos:{obispos:[[clase,t,n]],cien:[[t,n,nota]]}}. */
+function gabBulaEl(x){
+  const j=x&&x.bula;
+  if(!j||!Array.isArray(j.frases))return null;
+  const panel=el("div",{class:"gab-jue-panel"}), voto={};
+  let tab="firma", trampa=false, quien=j.giros.lineas[0].id;
+  const cod=id=>{const i=(x.opciones||[]).findIndex(o=>o.id===id);return i<0?null:el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" ");};
+  const firma=()=>{
+    const sal=el("div",{class:"gab-bul-fin","aria-live":"polite"});
+    const fin=()=>{
+      const v=Object.values(voto), n=k=>v.filter(q=>q===k).length, falta=j.frases.length-v.length;
+      if(trampa){sal.replaceChildren(el("div",{},el("strong",{},j.trampa.t),el("p",{},j.trampa.d)));return;}
+      if(falta){sal.replaceChildren(el("p",{class:"gab-jue-nota"},falta===1?"Falta una frase.":"Faltan "+falta+" frases."));return;}
+      const lim=j.frases.length-1, r=j.finales[n("si")>=lim?"si":n("no")>=lim?"no":n("exp")>=lim-1?"exp":"mixto"];
+      sal.replaceChildren(gabRetratoEl(r.id,r.t),el("div",{},el("strong",{},cod(r.op),r.t),el("p",{},r.d),j.nota?el("p",{class:"gab-jue-nota"},j.nota):null));
+    };
+    const filas=j.frases.map(f=>{
+      const caja=el("div",{class:"gab-bul-frase"});
+      const pinta=()=>caja.replaceChildren(...[el("p",{class:"gab-bul-t"},el("b",{},f.n+". "),"«"+f.t+"»"),
+        el("div",{class:"gab-jue-ctl"},...j.botones.map(b=>el("button",{type:"button",class:"gab-jue-chip","aria-pressed":String(voto[f.n]===b.id),onclick:()=>{voto[f.n]=b.id;trampa=false;pinta();fin()}},b.t))),
+        voto[f.n]?el("div",{class:"gab-bul-voces"},el("p",{},el("b",{class:"roma"},"Roma: "),f.roma),el("p",{},el("b",{class:"ape"},"Los apelantes: "),f.ape)):null].filter(Boolean));
+      pinta();return caja;});
+    fin();
+    return [el("p",{class:"gab-jue-nota"},j.intro),el("div",{class:"gab-jue-ctl"},el("button",{type:"button",class:"gab-jue-chip",onclick:()=>{trampa=true;fin();sal.scrollIntoView({block:"nearest"})}},j.trampa.t)),...filas,sal];
+  };
+  const NS="http://www.w3.org/2000/svg", S=(t,a,txt)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!=null)n.textContent=txt;return n;};
+  const giros=()=>{
+    const G=j.giros, W=340, izq=8, der=W-8, d=s=>Date.parse(s), t0=d("1713-07-01"), t1=d("1722-01-14"), X=s=>izq+(d(s)-t0)/(t1-t0)*(der-izq), Y=n=>160-n*42;
+    const caja=el("div",{}), lista=el("ol",{class:"gab-bul-hitos","aria-live":"polite"}), chips=el("div",{class:"gab-jue-ctl"});
+    const pinta=()=>{
+      chips.replaceChildren(...G.lineas.map(l=>el("button",{type:"button",class:"gab-jue-chip gab-bul-k "+l.k,"aria-pressed":String(l.id===quien),onclick:()=>{quien=l.id;pinta()}},el("i",{}),l.t)));
+      const svg=S("svg",{viewBox:"0 0 "+W+" 188",class:"gab-visa-graf gab-bul-graf",role:"img","aria-label":"Postura ante la bula, de 1713 a 1722, de "+G.lineas.map(l=>l.t).join(", ")});
+      G.niveles.forEach((t,n)=>svg.append(S("line",{x1:izq,x2:der,y1:Y(n),y2:Y(n),class:"eje"})));
+      for(let a=1714;a<=1722;a+=2)svg.append(S("text",{x:Math.min(X(a+"-01-01"),der),y:182,"text-anchor":a===1722?"end":"middle"},a));
+      const orden=[...G.lineas].sort((a,b)=>(a.id===quien)-(b.id===quien));
+      for(const l of orden){
+        const on=l.id===quien, dy=(G.lineas.indexOf(l)-1.5)*4, y=n=>Y(n)+dy; let p="";
+        l.pts.forEach(([f,n],i)=>{p+=i?"H"+X(f).toFixed(1)+"V"+y(n):"M"+X(f).toFixed(1)+","+y(n)});
+        const g=S("g",{class:"gab-bul-l "+l.k+(on?" on":"")});
+        g.append(S("path",{d:p+"H"+der}));
+        if(on)l.pts.forEach(([f,n])=>g.append(S("circle",{cx:X(f),cy:y(n),r:4})));
+        svg.append(g);
+      }
+      G.niveles.forEach((t,n)=>svg.append(S("text",{x:izq,y:Y(n)-14,class:"nivel"},t)));
+      caja.replaceChildren(svg);
+      lista.replaceChildren(...G.lineas.find(l=>l.id===quien).pts.map(q=>el("li",{},q[2])));
+    };
+    pinta();
+    return [chips,caja,lista,el("p",{class:"gab-jue-nota"},G.nota)];
+  };
+  const cuantos=()=>{
+    const C=j.cuantos;
+    return [el("span",{class:"gab-exp-k"},"Los obispos, uno por uno"),
+      el("div",{class:"gab-bul-puntos",role:"img","aria-label":C.obispos.map(q=>q[1]+": "+q[2]).join(", ")},...C.obispos.flatMap(q=>Array.from({length:q[2]},()=>el("i",{class:"p-"+q[0]})))),
+      el("div",{class:"gab-globo-ley gab-sit-ley"},...C.obispos.map(q=>el("span",{},el("i",{class:"p-"+q[0]}),q[1]+": ",el("b",{},String(q[2]))))),
+      el("p",{class:"gab-jue-nota"},C.obispos_nota),
+      el("span",{class:"gab-exp-k"},"De cada cien, cuántos apelaron"),
+      el("div",{class:"gab-jue-filas"},...C.cien.map(q=>el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},q[0]),el("b",{},String(q[1]))),
+        el("div",{class:"gab-jue-barra","aria-hidden":"true"},el("i",{class:"ban",style:"width:"+q[1]+"%"})),el("span",{class:"gab-jue-nota"},q[2])))),
+      el("p",{class:"gab-jue-nota"},C.cien_nota)];
+  };
+  const vistas={firma,giros,cuantos}, tabs=[["firma","Tu firma"],["giros","Quién cambió"],["cuantos","Cuántos son"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]())};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-bul"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
 function gabMiradasEl(x){
+  const bul=gabBulaEl(x);
+  if(bul)return {tit:x.bula.titulo||"La bula",el:bul};
   const sit=gabSitioEl(x);
   if(sit)return {tit:x.sitio.titulo||"El sitio",el:sit};
   const visa=gabVisaEl(x);
@@ -1532,6 +1602,8 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
     for(const q of mapa?.rutas||[])gTierra.append(mk("path",{d:linea(q.pts),class:"gab-plano-ruta gab-mapa-ruta r-"+q.clase}));
     /* mapa.alcance: círculo de lo que se ve desde un punto ({lon,lat,km}). */
     for(const q of mapa?.alcance||[])gTierra.append(mk("circle",{cx:X(q.lon),cy:Y(q.lat),r:q.km/111.2/h*H,class:"gab-mapa-alcance"}));
+    /* mapa.puntos: muchos sitios sin número, por color ({lon,lat,clase,t}). */
+    for(const q of mapa?.puntos||[]){const c=mk("circle",{cx:X(q.lon),cy:Y(q.lat),r:6,class:"gab-mapa-punto p-"+q.clase}),t=mk("title",{});t.textContent=q.t;c.append(t);gRot.append(c);}
     /* mapa.globos: cantidades sobre el mapa; el área del círculo es proporcional a v. */
     if(mapa?.globos){
       const mx=Math.max(...mapa.globos.map(q=>q.v));
