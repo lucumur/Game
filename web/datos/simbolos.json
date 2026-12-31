@@ -1248,6 +1248,32 @@
     }
   },
   {
+    "id": "palacio-real",
+    "nombre": "Le Palais-Royal",
+    "grupo": "Círculos y partidos",
+    "desc": "Casa, ministros e íntimos del Regente, Felipe de Orleans.",
+    "svg": "<path d='M3 20h18M5 20v-9h14v9M4 11l8-5 8 5M9 20v-5h6v5M12 6V3'/>",
+    "ficha": {
+      "significado": "Reúne a la familia y la casa del duque de Orleans, a los ministros que gobiernan con él y a su círculo privado.",
+      "motivo": "La fachada alude al Palais-Royal, residencia parisina de los Orleans.",
+      "contexto": "En junio de 1722 el Regente vuelve a Versalles con el rey; Dubois encabeza a sus ministros.",
+      "confianza": "probable"
+    }
+  },
+  {
+    "id": "compania-indias",
+    "nombre": "Compagnie des Indes",
+    "grupo": "Círculos y partidos",
+    "desc": "Directores, comisarios y agentes de la Compañía de las Indias.",
+    "svg": "<path d='M3 16h18l-3 4H6zM12 16V3M12 4c4 2 5 6 5 9h-5M10 6c-3 2-4 5-4 7h4z'/>",
+    "ficha": {
+      "significado": "Señala a quienes dirigen, supervisan o sirven a la Compañía de las Indias, tanto en París como en la Luisiana.",
+      "motivo": "Un navío mercante de vela, medio y emblema del comercio de ultramar.",
+      "contexto": "Tras la caída del Sistema de Law, en 1722 la Compañía está bajo la administración de comisarios reales.",
+      "confianza": "probable"
+    }
+  },
+  {
     "id": "versalles",
     "nombre": "Versailles",
     "grupo": "Residencia",

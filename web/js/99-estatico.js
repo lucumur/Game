@@ -28,7 +28,6 @@ ready.then(async()=>{
     if(typeof Heraldica!=="undefined"){Heraldica.setCasas(Array.isArray(cas)?cas:[]);if(typeof renderCasaFiltros==="function")renderCasaFiltros();else Heraldica.poblarSelect($("#f-casa"),LIBRO,"Toda casa")}
     if(pob&&typeof setPoblacionesData==="function")setPoblacionesData(pob);
     if(typeof renderNacFilter==="function")renderNacFilter();
-    if(typeof renderSimFilter==="function")renderSimFilter();
     RETR={};(idx.retratos||[]).forEach(f=>{RETR[f.replace(/\.\w+$/,"")]="datos/retratos/"+f});
     ESTANCIAS={};(idx.estancias||[]).forEach(f=>{ESTANCIAS[f.replace(/\.\w+$/,"")]="datos/estancias/"+f});
     if(typeof gabSetExpImg==="function")gabSetExpImg(idx.expedientes);
