@@ -1530,6 +1530,8 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
     if(Array.isArray(mapa?.ruta))gTierra.append(mk("path",{d:linea(mapa.ruta),class:"gab-plano-ruta gab-mapa-ruta"}));
     /* mapa.rutas: varios caminos con su color ({clase,pts}). */
     for(const q of mapa?.rutas||[])gTierra.append(mk("path",{d:linea(q.pts),class:"gab-plano-ruta gab-mapa-ruta r-"+q.clase}));
+    /* mapa.alcance: círculo de lo que se ve desde un punto ({lon,lat,km}). */
+    for(const q of mapa?.alcance||[])gTierra.append(mk("circle",{cx:X(q.lon),cy:Y(q.lat),r:q.km/111.2/h*H,class:"gab-mapa-alcance"}));
     /* mapa.globos: cantidades sobre el mapa; el área del círculo es proporcional a v. */
     if(mapa?.globos){
       const mx=Math.max(...mapa.globos.map(q=>q.v));

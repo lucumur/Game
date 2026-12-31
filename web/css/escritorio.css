@@ -1991,3 +1991,5 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .gab-sit-ley{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.78rem}
 .gab-sit-pila{display:flex}
 .gab-sit .s0{background:#d9b36a}.gab-sit .s1{background:#5f93c9}.gab-sit .s2{background:#b5564a}
+.gab-mapa-tierra .gab-mapa-alcance{fill:rgba(255,214,102,.45);stroke:#b8860b;stroke-width:1.5}
+.gab-ruta-ley .r-alcance{width:12px;height:12px;border-radius:50%;background:rgba(255,214,102,.75)}

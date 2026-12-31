@@ -26507,5 +26507,688 @@
     "titulo_nob": "",
     "ciudad_nacimiento_id": null,
     "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p177",
+    "escritorio_id": "adrien-de-pauger",
+    "orden": 177,
+    "nombre": "Adrien de Pauger",
+    "nombre_nac": "Adrien de Pauger",
+    "sexo": "M",
+    "anio": "h. 1682",
+    "edad": "40",
+    "nacimiento": "hacia 1682, Dieppe",
+    "muerte": "",
+    "casa": "Pauger",
+    "casa_id": "pauger",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "Un abogado de Dieppe",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Ingeniero de la Compañía de las Indias en la Luisiana; autor de la traza de Nueva Orleans y de la baliza del Misisipi",
+    "puesto": "Ingénieur de la Compagnie des Indes à la Louisiane",
+    "faccion": "Compañía de las Indias",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "service"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hijo de un abogado de Dieppe.",
+    "simbolos": [
+      "burguesia",
+      "provinciano",
+      "compania-indias"
+    ],
+    "hitos": "Ingeniero de Dieppe, destinado primero a las armas. La Compañía lo contrata en 1720 y desembarca en Biloxi en diciembre. Sondea la boca del Misisipi en enero de 1721, llega a Nueva Orleans a finales de marzo y traza sus calles entre cañas. En abril vuelve a la boca y levanta una baliza de sesenta y dos pies, que da nombre al puesto de La Balise. Propone guiar los troncos del río para formar diques y ahondar el paso.",
+    "apodos": [
+      "Monsieur de Pauger"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1720",
+        "texto": "Monsieur de Pauger",
+        "nota": "Así lo nombran los papeles de la Compañía.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Quemado por el sol del río, botas con barro, los planos en un tubo de latón",
+      "intelecto": "Inventivo; piensa en corrientes y ángulos rectos",
+      "salud": "Resistente, castigado por las fiebres",
+      "temperamento": "Impaciente y franco; se queja por escrito"
+    },
+    "quiere": "Que un navío de Francia entre en el Misisipi por el paso que él sondeó",
+    "oculta": "Su jefe, La Tour, prefiere Biloxi, y él escribe a París por su cuenta",
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 6,
+      "intriga": 2,
+      "diplomacia": 2,
+      "armas": 3,
+      "devocion": 4
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
+        "«Early Aids to Navigation at the Mouth of the Mississippi River», Proceedings, U.S. Naval Institute (1944)",
+        "Wikipedia (en) y fr-academic, «Adrien de Pauger», como punto de partida"
+      ],
+      "valores": {},
+      "nota": "Nacimiento: 1682 o hacia 1685 según la fuente. Futuro: muere en Nueva Orleans en junio de 1726. Escudo sin verificar."
+    },
+    "prompt": "Adrien de Pauger, French engineer of the Compagnie des Indes, about 40-year-old man from Dieppe, January 1722, La Balise at the mouth of the Mississippi. Sunburnt energetic face, restless clear eyes, clean shaven with slight stubble, natural complexion. Own brown hair tied back, plain dark blue wool coat stained with mud, buff waistcoat, loose linen cravat, high boots, no orders, no ribbon. Low marsh island at dawn, tall timber pyramid seamark behind him, a rowing boat, sounding line and lead in his hand, rolled charts under his arm. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": -1,
+        "escrupulo": 1,
+        "reactividad": 1,
+        "constancia": 2,
+        "inventiva": 2,
+        "pericia": 2,
+        "trato": -1,
+        "fantasia": 1
+      },
+      "eje": "gloria",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 1,
+        "rey": 0,
+        "casa": 0,
+        "riqueza": -1,
+        "gloria": 2,
+        "amor": -1,
+        "placer": -2,
+        "vida": 0,
+        "arte": 2,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Quiere dejar su nombre en un plano que se cumpla.",
+        "otros": "Se fía de sus carpinteros más que de los directores.",
+        "orden": "Obedece la orden si coincide con el sondeo. Si no, escribe a París.",
+        "temple": "Se enfada pronto y no abandona. Vuelve a la barra una y otra vez.",
+        "oficio": "Donde otros ven barro y troncos, ve un dique que el río hará gratis.",
+        "mundo": "Prefiere el agua y el papel a las visitas."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "rey",
+          "contra": "amor"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "arte"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "dios"
+        },
+        "temple": {
+          "favor": "casa",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "arte"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "ciencias",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "administracion",
+          "pericia": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
+          "«Early Aids to Navigation at the Mouth of the Mississippi River», Proceedings, U.S. Naval Institute (1944)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "La Tour retiene su carta y él escribe por su cuenta"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Sondeos en enero y abril de 1721, y vuelta a la boca"
+          },
+          "inventiva": {
+            "conf": "confirmado",
+            "nota": "Propone guiar los troncos flotantes y hundir barcos viejos para ahondar un paso (Martin, 1827)"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": "dieppe",
+    "ciudad_nacimiento_conf": "probable"
+  },
+  {
+    "id": "p178",
+    "escritorio_id": "marc-antoine-hubert",
+    "orden": 178,
+    "nombre": "Marc-Antoine Hubert",
+    "nombre_nac": "Marc-Antoine Hubert",
+    "sexo": "M",
+    "anio": "h. 1675",
+    "edad": "47",
+    "nacimiento": "hacia 1675, Francia",
+    "muerte": "",
+    "casa": "Hubert",
+    "casa_id": "hubert-luisiana",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Comisario ordenador de la Luisiana; concesionario en los Natchez",
+    "puesto": "Commissaire-ordonnateur de la Louisiane",
+    "faccion": "Compañía de las Indias",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "service"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Su origen familiar no consta en lo leído.",
+    "simbolos": [
+      "burguesia",
+      "provinciano",
+      "compania-indias"
+    ],
+    "hitos": "Sucede a Duclos como comisario ordenador de la Luisiana (instrucciones de octubre de 1716). En marzo de 1718 la Compañía lo nombra director general del comptoir de Nueva Orleans, con cinco mil libras. Recibe una gran concesión en los Natchez, donde en 1720 tiene ochenta esclavos, y desde entonces quiere llevar allí la capital. Tras la crecida de 1719 manda subir los almacenes. En el Consejo de 1720 vota por los Natchez.",
+    "apodos": [
+      "Monsieur Hubert"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1716",
+        "texto": "Monsieur Hubert",
+        "nota": "Así lo nombran los papeles de la colonia.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Corpulento, tostado, con casaca buena para el lugar",
+      "intelecto": "Vivo; hace cuentas de cabeza",
+      "salud": "Fatigado por cinco años de colonia",
+      "temperamento": "Pleiteador y convincente"
+    },
+    "quiere": "Una capital junto a sus tierras",
+    "oculta": "Defendió Nueva Orleans hasta que tuvo su concesión",
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 4,
+      "intriga": 6,
+      "diplomacia": 4,
+      "armas": 1,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
+        "M. Litschi, The French Natchez Settlement (2011)",
+        "The Office of «Commissaire Ordonnateur» in French Louisiana (tesis, LSU)"
+      ],
+      "valores": {},
+      "nota": "Nacimiento estimado para el juego. Futuro: vuelve a Francia a buscar apoyo y muere, sin fecha localizada. Escudo sin verificar."
+    },
+    "prompt": "Marc-Antoine Hubert, French commissary of the Louisiana colony and wealthy concession holder, about 47-year-old heavyset man, January 1722, Natchez on the Mississippi bluffs. Tanned full face, shrewd persuasive brown eyes, clean shaven, natural complexion. Good olive-green wool coat with brass buttons, embroidered but worn waistcoat, linen cravat, medium brown wig slightly out of place, no orders, no ribbon. High bluff above a wide river at golden hour, tobacco leaves drying in a rough timber shed, a land survey unrolled in his hands. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 2,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": 1,
+        "reactividad": 1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": 1
+      },
+      "eje": "riqueza",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": 0,
+        "casa": 1,
+        "riqueza": 2,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -1,
+        "vida": 1,
+        "arte": -2,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Lo quiere todo grande: la concesión, el cargo y el valle.",
+        "otros": "Discute con cada gobernador que le toca.",
+        "orden": "Obedece a París y desobedece a quien tiene al lado.",
+        "temple": "Cambia de opinión una vez, y luego no se mueve.",
+        "oficio": "Sabe de almacenes y de tierras, sobre todo de las suyas.",
+        "mundo": "Convence a la gente de que suba el río con él."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "riqueza",
+          "contra": "amor"
+        },
+        "otros": {
+          "favor": "riqueza",
+          "contra": "amor"
+        },
+        "orden": {
+          "favor": "riqueza",
+          "contra": "amor"
+        },
+        "temple": {
+          "favor": "riqueza",
+          "contra": "amor"
+        },
+        "oficio": {
+          "favor": "riqueza",
+          "contra": "amor"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "administracion",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "comercio",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
+          "M. Litschi, The French Natchez Settlement (2011)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Gran concesión con ochenta esclavos en 1720 (Villiers)"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Desacuerdo sistemático con el gobernador (tesis LSU sobre los ordenadores)"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p179",
+    "escritorio_id": "antoine-simon-le-page-du-pratz",
+    "orden": 179,
+    "nombre": "Antoine-Simon Le Page du Pratz",
+    "nombre_nac": "Antoine-Simon Le Page du Pratz",
+    "sexo": "M",
+    "anio": "h. 1695",
+    "edad": "27",
+    "nacimiento": "hacia 1695, Francia o los Países Bajos",
+    "muerte": "",
+    "casa": "Le Page du Pratz",
+    "casa_id": "le-page-du-pratz",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Colono y plantador en los Natchez",
+    "puesto": "Habitant aux Natchez",
+    "faccion": "Neutral",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "service"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Se dice ingeniero y arquitecto. Su familia no consta en lo leído.",
+    "simbolos": [
+      "burguesia",
+      "provinciano"
+    ],
+    "hitos": "Sirve en los dragones y hace la campaña de Alemania de 1713. Estudia matemáticas y se dice ingeniero y arquitecto. Sale de La Rochela en mayo de 1718 con ochocientos hombres y llega a la Luisiana en agosto. Hacia 1720 se instala en los Natchez por consejo de Hubert, planta tabaco y aprende la lengua del país. Trata al Gran Sol y a su hermano, la Serpiente Picada, jefe de guerra.",
+    "apodos": [
+      "Monsieur Le Page"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1718",
+        "texto": "Monsieur Le Page",
+        "nota": "Tratamiento usual de un colono con concesión.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Joven, moreno de sol, ropa de campo y cuaderno en el bolsillo",
+      "intelecto": "Curioso y observador",
+      "salud": "Buena desde que dejó el bajo río",
+      "temperamento": "Amable, paciente, algo vanidoso de lo que sabe"
+    },
+    "quiere": "Una colonia que conozca el país antes de gobernarlo",
+    "oculta": "Vive con una mujer chitimacha, comprada como esclava",
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 7,
+      "intriga": 2,
+      "diplomacia": 6,
+      "armas": 4,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Le Page du Pratz, Histoire de la Louisiane (1758)",
+        "Wikipedia (en), «Antoine-Simon Le Page du Pratz», como punto de partida"
+      ],
+      "valores": {},
+      "nota": "Futuro: deja los Natchez en 1728, vuelve a Francia en 1734, publica su Histoire en 1758 y muere hacia 1775. Escudo sin verificar."
+    },
+    "prompt": "Antoine-Simon Le Page du Pratz, French planter, engineer and naturalist, about 27-year-old man, January 1722, Natchez country, Louisiana. Lean sun-browned face, curious kind dark eyes, clean shaven, natural complexion. Own dark hair tied back, coarse linen shirt, brown wool waistcoat and open work coat, deerskin leggings, no orders, no ribbon. Winter morning by a small timber house on a wooded bluff, tobacco field behind, notebook with a plant drawing in his hand. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": -1,
+        "confianza": 1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": 1
+      },
+      "eje": "arte",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": 0,
+        "rey": 0,
+        "casa": -1,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": 0,
+        "placer": -1,
+        "vida": 1,
+        "arte": 2,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Se contenta con su tierra y con entender lo que ve.",
+        "otros": "Pregunta a los natchez antes que a los oficiales.",
+        "orden": "Cumple con la Compañía y saca sus propias conclusiones.",
+        "temple": "Tranquilo. Observa una planta tres veces antes de nombrarla.",
+        "oficio": "Buen colono; mejor observador.",
+        "mundo": "Ve un país donde otros ven un mapa vacío."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "arte",
+          "contra": "placer"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "ciencias",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Le Page du Pratz, Histoire de la Louisiane (1758)",
+          "Wikipedia (en), como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "Trato amistoso con el Gran Sol y la Serpiente Picada, según su propio relato"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "Aprende la lengua de los natchez"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar",
+    "idiomas": [
+      {
+        "doc": true,
+        "n": "Natchez",
+        "v": 3
+      }
+    ]
   }
 ]
