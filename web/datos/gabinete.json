@@ -24884,115 +24884,282 @@
                   "membrete": "París, Palais-Royal, febrero de 1722",
                   "antecedentes": [
                     "Durante más de un siglo los reyes de Francia tuvieron confesor jesuita. El último, el padre Le Tellier, empujó a Luis XIV contra los jansenistas y a pedir la bula Unigenitus. Muerto el Rey, el Regente lo alejó de la corte.",
-                    "Al niño Luis XV se le dio en 1716 un confesor sin partido: el abate Claude Fleury, historiador de la Iglesia. No hay que confundirlo con el obispo Fleury, preceptor del Rey y el hombre en quien el Rey más confía.",
-                    "La querella de la bula sigue viva, el Rey acaba de cumplir doce años y será mayor dentro de uno. El abate está agotado. Quien ocupe su sitio oirá al Rey cuando ya mande."
+                    "En 1716 se dio al niño Luis XV un confesor sin partido: el abate Claude Fleury, historiador de la Iglesia. No hay que confundirlo con el obispo Fleury, su preceptor. Ese mismo año el cardenal de Noailles, arzobispo de París, quitó a los jesuitas el permiso de confesar en su diócesis.",
+                    "Ahora el abate ha caído enfermo y deja el puesto. El Rey acaba de cumplir doce años, será mayor dentro de uno y tiene que confesarse para la Pascua, que cae el 5 de abril."
                   ],
                   "codigo": "F4",
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: el abate Claude Fleury, que confiesa al Rey desde 1716, tiene más de ochenta años y pide retirarse. Es un sabio, autor de la Historia eclesiástica, y nadie ha tenido nada que reprocharle. Pero hay que nombrar a su sucesor, y no es un nombramiento como los demás.",
-                      "El confesor ve al Rey a solas, cada semana, durante los años en que el Rey aprende a ser rey. Los reyes de Francia se han confesado con jesuitas desde Enrique IV: el padre La Chaize y el padre Le Tellier lo fueron del difunto Rey. En 1716 se rompió la costumbre y se eligió a un sacerdote secular, amigo del cardenal de Noailles, para no dar el confesor a la Compañía en plena querella de la bula.",
-                      "Ahora cada partido tiene su candidato. El cardenal de Noailles quiere un hombre de su confianza, que no sea jesuita. El cardenal de Rohan, Gran Limosnero, propone un jesuita. El obispo de Fréjus, preceptor del Rey, tiene el suyo y vela por que el Rey no reciba dos educaciones contrarias. Y Madrid y Roma, que acaban de casar al Rey y de dar el capelo al cardenal Dubois, esperan un jesuita.",
-                      "La elección dirá de qué lado de la bula está el gobierno, aunque no se diga una palabra de la bula. Espero las órdenes de Vuestra Alteza."
+                      "Monseñor: el abate Claude Fleury, que confiesa al Rey desde 1716, tiene ochenta y un años y ya no puede cumplir su cargo. El cardenal de Noailles ha traído su renuncia, y con ella un ruego: que el puesto no vaya a ningún jesuita. Vuestra Alteza le dio a entender que no iría.",
+                      "El confesor ve al Rey a solas en los años en que el Rey aprende a serlo. Enrique IV, Luis XIII y Luis XIV se confesaron con jesuitas. En 1716 se rompió la costumbre para no dar la conciencia de un niño a la Compañía en plena querella de la bula.",
+                      "Hay cinco nombres sobre la mesa. El cardenal Dubois y el padre Daubenton, que confiesa al rey de España, quieren al padre de Linières, jesuita y confesor de Madame. El cardenal de Noailles ofrece tres sacerdotes suyos por mano del mariscal de Villeroy. El obispo de Fréjus prefiere al señor Paulet, superior de un seminario. El cardenal de Rohan propone al señor Vivant, un doctor que lo acompañó a Roma. Y en las Tullerías se dice que el Rey se entiende bien con un clérigo de su capilla, el abate Chaperel.",
+                      "Hay además un obstáculo que nadie pone por escrito. Para absolver en París hace falta licencia del arzobispo, y el arzobispo no da ninguna a los jesuitas. Vuestra Alteza puede nombrar un confesor que no pueda confesar.",
+                      "Faltan cuarenta y cuatro días para la Pascua. Espero las órdenes de Vuestra Alteza."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
                   },
                   "bandos": [
                     {
-                      "nombre": "Los jesuitas",
+                      "nombre": "El cardenal Dubois",
                       "miembros": [
                         {
-                          "nombre": "Armand Gaston de Rohan",
-                          "id": "p32",
-                          "comentario": "El Rey tiene doce años y pronto tendrá pecados. La Compañía sabe escuchar a los reyes sin asustarse ni asustarlos. El padre de Linières no hará ruido, y Roma sabrá apreciar que hayamos pensado en ella."
-                        },
-                        {
-                          "nombre": "Padre de Linières",
-                          "id": "p44",
-                          "papel": "Jesuita",
-                          "comentario": "No he pedido este honor y dormiría mejor sin él. Si me llaman, enseñaré al Rey a examinar su conciencia, no la de sus ministros. De lo que dicen de la Compañía responderé en mi confesionario: escuchando."
-                        },
-                        {
-                          "nombre": "Guillaume Dubois",
                           "id": "p07",
-                          "comentario": "No me importa quién absuelva al Rey, sino quién se alegre de ello. Si es un jesuita, se alegran Roma y Madrid en una sola tarde. ¿Cuántos nombramientos conocéis que contenten a dos cortes y cuesten una sotana?"
+                          "nombre": "Guillaume Dubois",
+                          "papel": "Cardenal y secretario de Asuntos Exteriores",
+                          "comentario": "Un confesor bueno, viejo y sin ideas: es lo que pide todo ministro. Que además sea jesuita alegra a Roma y a Madrid el mismo día. ¿Las licencias? Un arzobispo puede cerrar su diócesis, pero no puede mudarla de sitio."
+                        },
+                        {
+                          "id": "p75",
+                          "nombre": "Cardenal de Bissy",
+                          "papel": "Obispo de Meaux",
+                          "comentario": "El señor de Noailles tiene cerrada la puerta de París a la Compañía. La de Meaux está abierta a diez leguas. Si el Rey quiere confesarse en paz, le presto mi catedral y le guardo el secreto.",
+                          "conf": "licencia"
                         }
                       ],
-                      "quiere": "Devolver el confesor del Rey a la Compañía.",
-                      "teme": "Un confesor de Noailles junto al Rey.",
+                      "quiere": "Un jesuita dócil, que pague dos deudas de una vez: la de Roma y la de Madrid.",
+                      "teme": "Nombrar a un confesor y que el arzobispo lo deje sin confesonario.",
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 5,
                       "estamento": "curia",
+                      "razon": "Dubois recibió el capelo en julio y las bodas españolas en invierno. El confesor es la manera más barata de dar las gracias. No le importa la teología de la Compañía, le importa su correo.",
+                      "nota": "Escribe al padre Daubenton sin pasar por los embajadores.",
                       "carta": {
-                        "membrete": "París, febrero de 1722",
+                        "membrete": "París, Palais-Royal, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: los reyes de Francia se han confesado con la Compañía durante un siglo, y nadie ha dicho que les fuera mal.",
-                          "Un jesuita junto al Rey será la mejor respuesta a Roma y a Madrid, que han visto con buenos ojos las bodas y el capelo. El padre de Linières es hombre sencillo, piadoso, ajeno a toda intriga.",
-                          "Lo contrario sería decir a Europa que en Francia los apelantes siguen teniendo la conciencia del Rey."
+                          "Monseñor: se os ha pedido que no haya jesuita y, como sois bueno, habéis inclinado la cabeza. Os ruego que no la inclinéis más.",
+                          "Pensad en lo que debemos. Roma me dio el capelo y Madrid nos ha dado una reina de tres años. Ninguna de las dos ha presentado la cuenta, y eso es lo que me preocupa: las cuentas que no se presentan crecen. El padre Daubenton pide una sola cosa. No es dinero, ni una plaza fuerte, ni un voto en Cambrai. Es una silla de madera en la capilla de las Tullerías.",
+                          "El padre de Linières cabe bien en esa silla. Confiesa a vuestra madre, que se queja de que es demasiado simple. En un confesor de rey, eso no es una queja. No escribe libros, no conoce obispos y no sabría qué hacer con una intriga si se la pusieran en la mano.",
+                          "El cardenal de Rohan os ofrece a su doctor Vivant y dice que contenta a todos. Contenta a Noailles, que lo tiene de vicario, y a Rohan, que lo tiene de amigo. Pero Madrid no pidió un amigo de Rohan. El obispo de Fréjus quiere un santo que nadie conozca: así el único que hablará al Rey será él.",
+                          "Queda la licencia de París. Noailles la negará, os lo digo antes de que lo diga él. Dejadle ese gusto. La diócesis de París es grande, pero el reino lo es más, y el Rey tiene coches. Cargaré yo con la culpa de haber devuelto el puesto a los jesuitas. Ya cargo con tantas que esta apenas se notará."
                         ],
-                        "firma": "El cardenal de Rohan, Gran Limosnero de Francia",
+                        "firma": "El cardenal Dubois",
                         "conf": "licencia",
-                        "frase": "Un jesuita junto al Rey será la mejor respuesta a Roma y a Madrid, que han visto con buenos ojos las bodas y el capelo."
+                        "frase": "La diócesis de París es grande, pero el reino lo es más, y el Rey tiene coches."
+                      }
+                    },
+                    {
+                      "nombre": "La Compañía y Madrid",
+                      "miembros": [
+                        {
+                          "id": "p202",
+                          "nombre": "Padre Daubenton",
+                          "papel": "Confesor de Felipe V",
+                          "comentario": "He confesado a un rey con escrúpulos y sé lo que cuestan. El niño de París necesita una mano firme que no apriete. No pido el puesto para la Compañía. Pido que nadie diga que se lo negaron por miedo.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "id": "p40",
+                          "nombre": "Felipe V",
+                          "papel": "Rey de España",
+                          "comentario": "El Rey mi sobrino será mi yerno. Me gustaría que rezara como yo aprendí a rezar en Versalles. No doy órdenes en casa ajena, pero me alegrará saber que la ha puesto en orden.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "id": "p44",
+                          "nombre": "Padre de Linières",
+                          "papel": "Jesuita; confesor de Madame",
+                          "comentario": "No he pedido este honor y dormiría mejor sin él. Tengo una sola penitente y me contesta. Si me llaman, enseñaré al Rey a examinar su conciencia, no la de sus ministros.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "id": "p05",
+                          "nombre": "Madame",
+                          "papel": "Madre del Regente; penitente del padre de Linières",
+                          "comentario": "Es un buen hombre y no entiende una broma. Quiere que me crea todos los milagros, y soy demasiado vieja. Para el Rey puede servir: a los doce años uno todavía cree lo que le cuentan.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "quiere": "Que el confesonario del Rey vuelva a la Compañía de Jesús.",
+                      "teme": "Que en Francia se tome a los jesuitas por gente apartada para siempre.",
+                      "conf": "probable",
+                      "apoya": "a",
+                      "fuerza": 3,
+                      "estamento": "extranjero",
+                      "razon": "La Compañía perdió en 1715 el cargo que la hacía fuerte en Francia. Daubenton trabajó en la bula en Roma y ahora aconseja al suegro del Rey. Quiere una reparación, y pide que parezca una cortesía.",
+                      "nota": "El padre Daubenton confesó a Felipe V de 1701 a 1705 y volvió a su lado en 1715.",
+                      "carta": {
+                        "membrete": "Madrid, febrero de 1722",
+                        "destinatario": "A Su Eminencia el cardenal Dubois",
+                        "parrafos": [
+                          "Monseñor: un religioso no debería escribir a un ministro sobre la conciencia de un rey que no es el suyo. Lo hago porque Vuestra Eminencia me ha preguntado, y porque el Rey mi señor ha casado a su hija con ese niño.",
+                          "Se dice en París que la Compañía quiere gobernar a Luis XV desde un reclinatorio. Llevo muchos años de reclinatorio y puedo decir lo que se gobierna desde él. Se oye a un hombre cansado repetir las mismas faltas. Se le manda dormir, perdonar a alguien y no aplazar los despachos. Lo demás lo hacen los ministros, y luego dicen que fue el confesor.",
+                          "Es verdad que el padre Le Tellier fue duro. Aprendimos de aquello. El padre de Linières no se le parece: no tiene enemigos porque nunca ha tenido un proyecto. Os lo recomiendo por lo que le falta.",
+                          "El señor de Noailles cerró su diócesis a cientos de sacerdotes por la opinión de unos pocos. Respeto su autoridad. Pero si el Rey de Francia elige a uno de los nuestros y el arzobispo le niega la licencia, ya no se discutirá sobre los jesuitas. Se discutirá sobre quién manda en la capilla del Rey.",
+                          "Hablé de esto con el duque de Saint-Simon, que está en esta corte. Me contestó con mucha cortesía que en Francia no gusta que España opine. Tiene razón, y por eso no escribe el rey de España. Escribe un viejo jesuita, que rezará por Vuestra Eminencia sea cual sea la respuesta."
+                        ],
+                        "firma": "Guillaume Daubenton, de la Compañía de Jesús",
+                        "conf": "licencia",
+                        "frase": "Os lo recomiendo por lo que le falta."
                       }
                     },
                     {
                       "nombre": "El arzobispo de París",
                       "miembros": [
                         {
-                          "nombre": "Cardenal de Noailles (Arzobispo de París)",
                           "id": "p73",
-                          "comentario": "El abate Fleury ha confesado al Rey seis años sin que nadie tuviera que hablar de ello. Es el mejor elogio de un confesor. Para tomar el relevo tengo diez sacerdotes así; ninguno tiene un general en Roma."
+                          "nombre": "Cardenal de Noailles",
+                          "papel": "Arzobispo de París",
+                          "comentario": "Me pedirán una licencia y diré que no. No es odio: es la misma respuesta que he dado seis años a todos los jesuitas de París. Si la doy al que confiesa al Rey, habré castigado solo a los que confiesan a los pobres."
+                        },
+                        {
+                          "id": "p09",
+                          "nombre": "Mariscal de Villeroy",
+                          "papel": "Gobernador del Rey",
+                          "comentario": "El difunto Rey se confesaba con jesuitas y era el difunto Rey. Este es un niño y está a mi cargo. He llevado los tres nombres del Cardenal al Regente. Me escuchó sonriendo, y esa sonrisa la conozco."
+                        },
+                        {
+                          "id": "p22",
+                          "nombre": "Duque de Saint-Simon",
+                          "papel": "Embajador extraordinario en Madrid",
+                          "comentario": "El padre Daubenton quiso que yo llevara el encargo en nombre del rey de España. Le contesté que nuestra corte no elige confesor en la suya. Lo encontró muy justo. Desde entonces lo intenta por otro camino.",
+                          "conf": "licencia"
                         }
                       ],
-                      "quiere": "Un sacerdote secular de su confianza.",
-                      "teme": "Que la Compañía vuelva a gobernar la conciencia del Rey.",
+                      "quiere": "Un sacerdote secular con licencia suya.",
+                      "teme": "Que la Compañía vuelva a mandar en la conciencia del Rey y, por ella, en los obispados.",
                       "conf": "probable",
                       "apoya": "b",
-                      "fuerza": 2,
+                      "fuerza": 3,
                       "estamento": "curia",
+                      "razon": "Noailles tiene en la mano algo que no tiene nadie más: sin su firma no se absuelve en París. Cree que el Regente le ha dado su palabra. Si cede en esto, los sacerdotes que lo siguieron contra la bula pensarán que cedió en todo.",
+                      "nota": "Ofrece tres nombres: el canciller de Notre-Dame, el párroco de Saint-Germain-en-Laye y el abate Vaurouy, nombrado para Perpiñán.",
                       "carta": {
-                        "membrete": "París, arzobispado, febrero de 1722",
+                        "membrete": "París, palacio arzobispal, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: el confesor del Rey es un sacerdote de mi diócesis. Me parece natural que el arzobispo de París sea oído.",
-                          "El abate Fleury ha demostrado que el Rey puede ser bien guiado sin dar su conciencia a una orden que tiene sus propias querellas. Pido que se siga ese camino.",
-                          "Un jesuita junto al Rey, hoy, sería leído por todo el clero como una victoria en la querella de la bula. La paz de 1720 no resistiría."
+                          "Monseñor: cuando os llevé la renuncia del abate Fleury, os pedí una sola cosa y no me dijisteis que no. A mi edad uno sabe distinguir una promesa de un silencio amable. Quiero creer que fue una promesa.",
+                          "Hace seis años retiré a los jesuitas de mi diócesis el permiso de confesar. No lo hice por gusto. Desde sus púlpitos se predicaba contra su propio arzobispo, y un obispo que tolera eso ha dejado de serlo. Hice una excepción con el padre de Linières, porque Madame es mayor y nadie cambia de confesor a los setenta años. Ahora se quiere usar esa bondad como una puerta.",
+                          "Se os dirá que el padre es un hombre sencillo. No lo dudo. Pero un jesuita sencillo obedece a un superior que no lo es, y ese superior a un general que vive en Roma. El Rey hablaría a uno y lo oirían tres.",
+                          "Os ofrezco sacerdotes sin más superior que yo, y a mí me tenéis a mano. El mariscal de Villeroy os ha dado los nombres. Si ninguno os gusta, buscad otro entre los párrocos de París: hay más de cuarenta, y casi todos han confesado a más niños que cualquier doctor.",
+                          "No amenazo, Monseñor. Aviso. Si nombráis a un jesuita, no le daré licencia, y llegará la Pascua. Todo París verá si el Rey comulga o no comulga, y preguntará por qué. No quiero ser yo quien ponga a un niño en ese lugar. Os ruego que tampoco lo seáis vos."
                         ],
                         "firma": "El cardenal de Noailles, arzobispo de París",
                         "conf": "licencia",
-                        "frase": "El abate Fleury ha demostrado que el Rey puede ser bien guiado sin dar su conciencia a una orden que tiene sus propias querellas."
+                        "frase": "El Rey hablaría a uno y lo oirían tres."
                       }
                     },
                     {
                       "nombre": "El preceptor",
                       "miembros": [
                         {
-                          "nombre": "André-Hercule de Fleury",
                           "id": "p08",
-                          "comentario": "El Rey confía en pocas personas y no habla casi con ninguna. Un confesor ambicioso le cerraría la boca para siempre. Busquemos a alguien que rece bien y que se aburra en la corte: esos son los que duran."
+                          "nombre": "André-Hercule de Fleury",
+                          "papel": "Antiguo obispo de Fréjus; preceptor del Rey",
+                          "comentario": "El Rey calla ante los desconocidos. He tardado años en que me hable. Quien venga con prisa por ganárselo lo perderá, y quien venga con un partido me lo devolverá mudo. Busco a un hombre que se aburra en la corte."
+                        },
+                        {
+                          "id": "p205",
+                          "nombre": "Señor Paulet",
+                          "papel": "Superior del seminario de los Bons-Enfants",
+                          "comentario": "He formado párrocos de aldea toda mi vida. A un rey lo confesaría igual: que diga lo que hizo y que no cuente lo que hicieron los demás. Si me mandan ir, iré andando. Prefiero que no me manden.",
+                          "conf": "licencia"
                         }
                       ],
-                      "quiere": "Un confesor que no le dispute la confianza del Rey.",
-                      "teme": "Un confesor con partido.",
+                      "quiere": "Un confesor piadoso, sin amigos en el ministerio.",
+                      "teme": "Que otro hombre aprenda a leer los silencios del Rey.",
                       "conf": "probable",
                       "apoya": "c",
                       "fuerza": 3,
                       "estamento": "curia",
+                      "razon": "El obispo de Fréjus es la única persona a la que el Rey habla sin que le pregunten. Un confesor hábil partiría esa confianza en dos. Dice que busca un hombre humilde, y es verdad. También busca uno que no le haga sombra.",
+                      "nota": "Tiene un segundo nombre: el señor de Champigny, tesorero de la Sainte-Chapelle.",
                       "carta": {
                         "membrete": "Tullerías, febrero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: el Rey es un niño reservado que da su confianza a pocas personas. Un confesor que llegue con un partido detrás la perderá, o la usará.",
-                          "Pido que el elegido sea un hombre de piedad sencilla, que no haga política y que sepa callar. Me importa menos el hábito que el carácter.",
-                          "Si es jesuita, que sea uno de los que no han escrito contra nadie."
+                          "Monseñor: os hablarán del confesor del Rey. Permitidme hablaros del Rey, porque temo que se olviden de él.",
+                          "Es un niño que perdió a sus padres antes de saber leer. Lo miran comer, lo miran dormir y lo miran rezar. Ha aprendido a no poner cara de nada. Cuando algo le duele, pide a su perro. Tardé dos años en que me hiciera una pregunta que no viniera en la lección.",
+                          "A ese niño le van a pedir que se arrodille y cuente sus faltas a un hombre al que no conoce. Si el hombre viene de parte del señor cardenal Dubois, el Rey lo sabrá en una semana. Los niños que callan lo oyen todo. Y desde ese día confesará lo que conviene. Habremos enseñado a mentir al Rey en el único sitio donde no debía aprenderlo.",
+                          "Propongo al señor Paulet, que dirige el seminario de los Bons-Enfants. Tiene los zapatos rotos y no ha pedido otros. También serviría el señor de Champigny, de la Sainte-Chapelle. No son de ningún partido, y por eso nadie os hablará bien de ellos. Yo tampoco insistiré mucho. Es lo mejor que puedo decir en su favor.",
+                          "Sé lo que se comenta: que quiero al Rey para mí. Le enseño latín, Monseñor. Quien quiera quitarme el puesto puede empezar por las declinaciones. Si al final ha de ser un jesuita, que sea uno de los que no han escrito contra nadie, y que venga despacio."
                         ],
                         "firma": "Fleury, antiguo obispo de Fréjus, preceptor del Rey",
                         "conf": "licencia",
-                        "frase": "Me importa menos el hábito que el carácter."
+                        "frase": "Los niños que callan lo oyen todo."
+                      }
+                    },
+                    {
+                      "nombre": "El cardenal de Rohan",
+                      "miembros": [
+                        {
+                          "id": "p32",
+                          "nombre": "Armand Gaston de Rohan",
+                          "papel": "Cardenal y Gran Limosnero de Francia",
+                          "comentario": "Soy el jefe de la capilla del Rey y he traído un nombre que nadie puede rechazar entero. Roma lo ha visto conmigo. Noailles lo tiene en su casa. Si lo rechazan los dos, sabremos por fin que no discutían de confesores."
+                        },
+                        {
+                          "id": "p204",
+                          "nombre": "Señor Vivant",
+                          "papel": "Doctor en teología; vicario general de París",
+                          "comentario": "He vivido entre dos cardenales y los dos me saludan. No es virtud, es costumbre. Al Rey le diría lo que digo a mis penitentes: que la bula se deje en la puerta. En el confesonario solo caben dos.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "quiere": "Un doctor que acepte la bula y que tenga licencia de Noailles.",
+                      "teme": "Que el Gran Limosnero se entere del confesor por la gaceta.",
+                      "conf": "probable",
+                      "apoya": "d",
+                      "fuerza": 2,
+                      "estamento": "curia",
+                      "razon": "Rohan es el jefe de la bula en Francia, y todos esperaban que pidiera un jesuita. Propone a un secular que fue con él a Roma y que sirve en la curia de Noailles. Si sale bien, el mérito será del jefe de la capilla y no de Dubois.",
+                      "nota": "El señor Vivant publicó en 1710 un libro contra los que acumulan beneficios. Rohan acumula varios.",
+                      "carta": {
+                        "membrete": "París, hôtel de Soubise, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: he leído los nombres que os llegan y veo que cada uno ha buscado a un hombre que moleste a otro. He procurado hacer lo contrario. No estoy acostumbrado y pido indulgencia.",
+                          "El señor Vivant es doctor en teología y ha trabajado años con el cardenal de Noailles, que le confió su diócesis. El año pasado vino conmigo a Roma. Allí habló con cardenales que no aprecian a los franceses y salió apreciado. Acepta la Constitución sin gritarla. Creo que es el único hombre de París que podría cenar el mismo día con el nuncio y con un párroco de los que apelaron.",
+                          "El señor cardenal Dubois quiere a un jesuita. Me honro en ser amigo de la Compañía, y por eso le ahorraría este regalo. Un jesuita nombrado hoy no podrá confesar en París. Irá detrás del Rey de pueblo en pueblo, buscando un obispo que lo deje sentarse. ¿Qué victoria es esa? Se reirán de él, y luego de quien lo nombró.",
+                          "Sé lo que falta en mi propuesta. Madrid no la ha pedido y no la agradecerá. Pero se puede escribir a Madrid que el Rey tiene un confesor que obedece al Papa, y eso será verdad. Hay años en que no se puede escribir tanto.",
+                          "Una última cosa. La capilla del Rey tiene un jefe, y soy yo. No reclamo el nombramiento. Reclamo que se me pregunte antes que al rey de España."
+                        ],
+                        "firma": "El cardenal de Rohan, Gran Limosnero de Francia",
+                        "conf": "licencia",
+                        "frase": "Un jesuita nombrado hoy no podrá confesar en París."
+                      }
+                    },
+                    {
+                      "nombre": "El cuarto del Rey",
+                      "miembros": [
+                        {
+                          "id": "p01",
+                          "nombre": "Luis XV",
+                          "papel": "Rey de Francia; doce años",
+                          "comentario": "No quiero a ninguno que venga con un papel. El abate Chaperel me conoce desde que era pequeño y no se acerca más de lo debido. Si tengo que decir mis faltas, se las digo a él.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "id": "p206",
+                          "nombre": "Abate Chaperel",
+                          "papel": "Clérigo de la capilla del Rey",
+                          "comentario": "Yo enciendo los cirios. Confesé alguna vez a Madame de Maintenon, que tenía más dudas que pecados. Si el Rey me llama, iré. Si no me llama nadie más, tanto mejor para los dos.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "quiere": "Que el Rey se confiese con alguien a quien ya conoce.",
+                      "teme": "Que lo cambien de confesor como lo cambian de lacayo.",
+                      "conf": "licencia",
+                      "apoya": "e",
+                      "fuerza": 1,
+                      "razon": "Nadie ha preguntado al Rey. Tiene doce años, y sus mayores hablan de su conciencia en su presencia como si fuera un mueble. En la capilla hay un clérigo que ya tiene licencia de Noailles, no pertenece a nadie y no asusta al niño.",
+                      "nota": "El abate Chaperel confesó varias veces a Madame de Maintenon.",
+                      "carta": {
+                        "membrete": "Tullerías, sacristía de la capilla, febrero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
+                        "parrafos": [
+                          "Monseñor: no sé si un clérigo de capilla puede escribir a Vuestra Alteza. El Rey me ha dicho que lo haga y no he encontrado en el ceremonial nada que lo prohíba.",
+                          "Ayer, después de la misa, Su Majestad me preguntó quién iba a confesarlo ahora. Le dije que las personas que lo quieren bien lo estaban decidiendo. Me preguntó cuántas eran. Le dije que varias. Se quedó mirando los cirios y me dijo: «Entonces no será nadie que yo conozca».",
+                          "Le conté a Vuestra Alteza la frase como fue. No la he arreglado. El Rey habla poco, y cuando pide algo lo pide una sola vez.",
+                          "Yo no soy doctor, ni valgo para este cargo. Tengo licencias del señor arzobispo, llevo muchos años en la capilla y sé cuándo un penitente tiene miedo. Podría oírlo esta Pascua, sin título ni sueldo, mientras los señores cardenales se ponen de acuerdo. Después volvería a mis velas, que es donde sirvo.",
+                          "No tengo partido en lo de Roma. Me han preguntado qué pienso de la bula y he contestado que en la sacristía se oye mal. No es del todo cierto. Pero me ha permitido vivir en paz con todos, y quizá sirva también para que el Rey viva en paz con Dios."
+                        ],
+                        "firma": "Chaperel, clérigo de la capilla del Rey",
+                        "conf": "licencia",
+                        "frase": "cuando pide algo lo pide una sola vez."
                       }
                     }
                   ],
@@ -25001,8 +25168,8 @@
                     {
                       "id": "a",
                       "opcion": "Un jesuita: el padre de Linières",
-                      "resumen": "La conciencia del Rey vuelve a la Compañía.",
-                      "quien": "Rohan y Dubois",
+                      "resumen": "La conciencia del Rey vuelve a la Compañía. Habrá que encontrar un sitio donde el arzobispo de París no pueda impedirlo.",
+                      "quien": "Dubois, con Madrid",
                       "historica": true,
                       "consecuencias": [
                         {
@@ -25015,10 +25182,10 @@
                         }
                       ],
                       "calificacion": "A",
-                      "calificacion_nota": "Contenta a Roma, a Madrid y al preceptor con un hombre sin partido, en el momento en que más se necesita su buena voluntad. El precio lo pagan los apelantes, que ya no tienen a quién quejarse.",
-                      "origen": "La propone el cardenal de Rohan; Dubois la apoya porque necesita a Roma y a Madrid, y el padre de Linières no tiene enemigos.",
+                      "calificacion_nota": "Contenta a Roma y a Madrid con un hombre sin partido, en el momento en que más se necesita su buena voluntad. A cambio, el Regente falta a lo que dio a entender a Noailles, y el confesor no podrá ejercer en París.",
+                      "origen": "La pide el padre Daubenton, confesor de Felipe V, y Dubois la hace suya porque debe favores a Roma y a Madrid.",
                       "requisitos": {
-                        "texto": "un jesuita sin partido en la querella de la bula.",
+                        "texto": "un jesuita sin partido y un obispo vecino que le dé licencia.",
                         "situacion": [
                           "Francia–Roma lealtad ≥ 0"
                         ],
@@ -25062,17 +25229,17 @@
                         }
                       },
                       "apoyador": {
-                        "id": "p32",
-                        "nombre": "Armand Gaston de Rohan",
-                        "papel": "Cardenal y Gran Limosnero",
-                        "conf": "probable"
+                        "id": "p07",
+                        "nombre": "Guillaume Dubois",
+                        "papel": "Cardenal y secretario de Asuntos Exteriores",
+                        "conf": "confirmado"
                       },
-                      "desean": "Un rey criado en la obediencia a Roma y a la bula."
+                      "desean": "Dar las gracias a Roma y a Madrid, y devolver a la Compañía el puesto que perdió en 1715."
                     },
                     {
                       "id": "b",
                       "opcion": "Un sacerdote de Noailles",
-                      "resumen": "Otro secular del arzobispado, como el abate Fleury.",
+                      "resumen": "El canciller de Notre-Dame, el párroco de Saint-Germain-en-Laye o el abate Vaurouy. Un secular con licencia, como el abate Fleury.",
                       "quien": "El cardenal de Noailles",
                       "consecuencias": [
                         {
@@ -25086,7 +25253,7 @@
                       ],
                       "calificacion": "D",
                       "calificacion_nota": "Prolonga una excepción que tenía sentido en 1716 y que hoy irrita a Roma y a Madrid justo cuando más se les necesita.",
-                      "origen": "La pide el cardenal de Noailles, que considera al confesor un sacerdote de su diócesis.",
+                      "origen": "La lleva al Regente el mariscal de Villeroy, en nombre del cardenal de Noailles, que ya entregó la renuncia del abate con el ruego de que no lo sustituyera un jesuita.",
                       "requisitos": {
                         "texto": "un Regente dispuesto a contrariar a Roma.",
                         "situacion": [],
@@ -25134,8 +25301,8 @@
                     },
                     {
                       "id": "c",
-                      "opcion": "El candidato del preceptor",
-                      "resumen": "Un hombre de piedad sencilla, elegido por Fleury.",
+                      "opcion": "El señor Paulet, candidato del preceptor",
+                      "resumen": "Un superior de seminario, pobre y sin partido. Si no acepta, el señor de Champigny, tesorero de la Sainte-Chapelle.",
                       "quien": "El obispo de Fréjus",
                       "consecuencias": [
                         {
@@ -25184,6 +25351,129 @@
                         "conf": "probable"
                       },
                       "desean": "Un confesor que guíe al Rey sin gobernarlo."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "El señor Vivant, doctor de los dos cardenales",
+                      "conf": "licencia",
+                      "resumen": "Un secular que acepta la bula y ya tiene licencia en París.",
+                      "quien": "El cardenal de Rohan",
+                      "consecuencias": [
+                        {
+                          "texto": "El Rey se confiesa por Pascua en las Tullerías, sin escándalo.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Madrid contesta con cortesía y anota que no se le hizo caso.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "A",
+                      "calificacion_nota": "Evita el choque con el arzobispo y deja al Rey un confesor que Roma puede aceptar. No paga la deuda con Madrid, que pidió un jesuita y no un punto medio.",
+                      "origen": "La trae el cardenal de Rohan, que llevó al señor Vivant a Roma el año pasado y lo cree aceptable para los dos lados de la bula.",
+                      "requisitos": {
+                        "texto": "que Rohan y Noailles acepten compartir a un hombre.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": 1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Iglesia galicana",
+                              "delta": 1,
+                              "eje": "orden"
+                            },
+                            {
+                              "contador": "Francia–España",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p32",
+                        "nombre": "Armand Gaston de Rohan",
+                        "papel": "Cardenal y Gran Limosnero",
+                        "conf": "probable"
+                      },
+                      "desean": "Cerrar una grieta de la querella y que el mérito sea de la Gran Limosnería."
+                    },
+                    {
+                      "id": "e",
+                      "opcion": "El que quiera el Rey: el abate Chaperel",
+                      "conf": "licencia",
+                      "resumen": "Un clérigo de la capilla lo confiesa por Pascua, sin título, y el nombramiento se deja para después.",
+                      "quien": "El cuarto del Rey",
+                      "consecuencias": [
+                        {
+                          "texto": "El Rey cumple con la Pascua y descubre que puede elegir.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "Los cardenales siguen buscando candidato, ahora con el Rey en contra.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Resuelve la Pascua y respeta al niño, pero deja abierta la querella y da al Rey de doce años una costumbre difícil de quitar.",
+                      "origen": "Nace en la sacristía de las Tullerías, donde el Rey habla con el clérigo que le prepara el altar.",
+                      "requisitos": {
+                        "texto": "que el Regente pregunte al Rey y le haga caso.",
+                        "situacion": [],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Francia–Roma",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            },
+                            {
+                              "contador": "Casa del Rey",
+                              "delta": 1,
+                              "eje": "orden"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p01",
+                        "nombre": "Luis XV",
+                        "papel": "Rey de Francia",
+                        "conf": "licencia"
+                      },
+                      "desean": "Que se cuente con el Rey en lo único que es solo suyo."
                     }
                   ],
                   "pieza": {
@@ -25198,7 +25488,22 @@
                   "fuentes": [
                     "H. Leclercq, Histoire de la Régence pendant la minorité de Louis XV, t. III (Champion, 1922), cap. LV",
                     "E.-J.-F. Barbier, Chronique de la Régence et du règne de Louis XV, t. I (Charpentier, 1857), abril y junio de 1722",
-                    "Claude Fleury (1640–1723), confesor de Luis XV desde 1716 (Catholic Encyclopedia, «Claude Fleury»)"
+                    "Claude Fleury (1640–1723), confesor de Luis XV desde 1716 (Catholic Encyclopedia, «Claude Fleury»)",
+                    {
+                      "titulo": "Saint-Simon, Mémoires, t. 19, cap. 12 y 13",
+                      "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_(Saint-Simon)/Tome_19/12",
+                      "nota": "El encargo de Daubenton y las licencias. Hostil a Dubois."
+                    },
+                    {
+                      "titulo": "Mathieu Marais, Journal et mémoires, t. II (1722)",
+                      "url": "https://fr.wikisource.org/wiki/Journal_et_m%C3%A9moires_de_Mathieu_Marais,_T2/D%C3%A9cembre_1720_-_Ao%C3%BBt_1723",
+                      "nota": "La enfermedad del abate Fleury y el clérigo de la capilla."
+                    },
+                    {
+                      "titulo": "Cardenal de Noailles, ordenanza del 12 de noviembre de 1716",
+                      "url": "https://gallica.bnf.fr/ark:/12148/btv1b8603413g.image",
+                      "nota": "Retira a los jesuitas las licencias para confesar y predicar."
+                    }
                   ],
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
                   "lugares": [
@@ -25223,31 +25528,43 @@
                     }
                   ],
                   "informe": {
-                    "titulo": "Los confesores del Rey",
+                    "titulo": "Lo que he aprendido en seis años",
                     "autor": {
-                      "id": "p32",
-                      "nombre": "Cardenal de Rohan",
-                      "papel": "Gran Limosnero de Francia; jefe de la capilla del Rey"
+                      "id": "p203",
+                      "nombre": "Abate Claude Fleury",
+                      "papel": "Confesor del Rey desde 1716; deja el puesto"
                     },
                     "parrafos": [
-                      "Desde Enrique IV, que llamó al padre Coton, los reyes de Francia se han confesado con jesuitas: el padre La Chaize durante treinta y cuatro años, el padre Le Tellier hasta la muerte del difunto Rey. El confesor tiene además la hoja de beneficios: aconseja al Rey en el nombramiento de obispos y abades.",
-                      "En 1716 se apartó al padre Le Tellier y se eligió al abate Fleury, sacerdote secular, para no dar a la Compañía la conciencia del Rey niño en plena querella de la bula. Fue una excepción, y todos la entendieron como tal.",
-                      "Hoy el Rey tiene doce años y en uno será mayor. El confesor que se elija ahora estará a su lado el día de su consagración y en los primeros años de su reinado."
+                      "Me piden un informe y no un consejo. Lo agradezco, porque el consejo me haría enemigos y ya no tengo tiempo de reconciliarme.",
+                      "Mi oficio ha perdido casi todo lo que lo hacía temible. El padre de La Chaize y el padre Le Tellier aconsejaban al Rey sobre los obispados y las abadías. A mí nadie me preguntó por una abadía. Confieso a un niño que duerme mal, come deprisa y dice la verdad si no se le apremia.",
+                      "Los que se disputan mi silla piensan en el día en que ese niño mande. Hacen bien en pensarlo. Con trece años recién cumplidos firmará por sí mismo, y a esa edad se confunde fácilmente al que absuelve con el que tiene razón.",
+                      "He escrito veinte tomos de historia de la Iglesia. En ellos hay confesores que callaron demasiado y otros que hablaron demasiado. Los que hicieron más daño fueron los segundos.",
+                      "Sobre las licencias, el derecho es sencillo. Un obispo da permiso para confesar en su diócesis y puede quitarlo. No manda en la del vecino. Desde esta ventana se ve casi todo lo que manda el cardenal de Noailles. Basta media jornada de coche para salir de ella."
                     ],
                     "cifras": [
                       {
                         "t": "Claude Fleury",
-                        "v": "confesor desde 1716; nacido en 1640",
+                        "v": "81 años; confesor desde 1716",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Licencias retiradas a los jesuitas en París",
+                        "v": "12 de noviembre de 1716",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Edad del Rey",
+                        "v": "12 años desde el 15 de febrero",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Pascua de 1722",
+                        "v": "5 de abril",
                         "conf": "confirmado"
                       },
                       {
                         "t": "Padre La Chaize",
-                        "v": "confesor de Luis XIV de 1675 a 1709",
-                        "conf": "confirmado"
-                      },
-                      {
-                        "t": "Padre Le Tellier",
-                        "v": "de 1709 a 1715",
+                        "v": "confesor de Luis XIV durante 34 años",
                         "conf": "confirmado"
                       },
                       {
@@ -25368,8 +25685,8 @@
                             "v": 0.5
                           },
                           {
-                            "t": "Lo propone",
-                            "v": 0.25
+                            "t": "Prefería a Vivant",
+                            "v": -0.25
                           }
                         ],
                         "desde": [
@@ -25427,7 +25744,785 @@
                       }
                     ]
                   },
-                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas.",
+                  "mapa": {
+                    "inicial": 0,
+                    "vistas": [
+                      {
+                        "t": "Las casas del Rey",
+                        "titulo": "Dónde puede absolver un jesuita",
+                        "nota": "Cada obispo decide quién confiesa en su diócesis. Las Tullerías, Versalles y Saint-Germain son de la de París, y Noailles no da licencias a los jesuitas. Saint-Cyr está a cuatro kilómetros de Versalles y ya es de Chartres.",
+                        "mapa": {
+                          "base": "diocesis-paris-1722",
+                          "marco": [
+                            1.25,
+                            48.1,
+                            3.55,
+                            49.62
+                          ],
+                          "alto": 640,
+                          "numeros": true,
+                          "rutas": [
+                            {
+                              "clase": "negada",
+                              "pts": [
+                                [
+                                  2.12,
+                                  48.805
+                                ],
+                                [
+                                  2.351,
+                                  48.853
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "negada",
+                              "pts": [
+                                [
+                                  2.096,
+                                  48.898
+                                ],
+                                [
+                                  2.351,
+                                  48.853
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "licencia",
+                              "pts": [
+                                [
+                                  2.063,
+                                  48.8
+                                ],
+                                [
+                                  1.487,
+                                  48.448
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "licencia",
+                              "pts": [
+                                [
+                                  2.1,
+                                  49.05
+                                ],
+                                [
+                                  1.25,
+                                  49.36
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "licencia",
+                              "pts": [
+                                [
+                                  2.7,
+                                  48.402
+                                ],
+                                [
+                                  3.283,
+                                  48.198
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "licencia",
+                              "pts": [
+                                [
+                                  2.831,
+                                  49.419
+                                ],
+                                [
+                                  3.325,
+                                  49.381
+                                ]
+                              ]
+                            }
+                          ],
+                          "puntos": [
+                            {
+                              "lon": 1.487,
+                              "lat": 48.448,
+                              "clase": "firma",
+                              "t": "Chartres: el obispo Mérinville"
+                            },
+                            {
+                              "lon": 3.283,
+                              "lat": 48.198,
+                              "clase": "firma",
+                              "t": "Sens: el arzobispo Bouthillier"
+                            },
+                            {
+                              "lon": 3.325,
+                              "lat": 49.381,
+                              "clase": "firma",
+                              "t": "Soissons: el obispo Languet"
+                            }
+                          ],
+                          "leyenda": [
+                            {
+                              "clase": "licencia",
+                              "t": "El obispo puede dar la licencia"
+                            },
+                            {
+                              "clase": "negada",
+                              "t": "El arzobispo de París la niega"
+                            },
+                            {
+                              "clase": "p-firma",
+                              "t": "Sede del obispo"
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Las Tullerías",
+                            "lat": 48.863,
+                            "lon": 2.327,
+                            "papel": "Aquí vive el Rey. Manda Noailles.",
+                            "principal": true,
+                            "marca": [
+                              2.42,
+                              48.99
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Versalles",
+                            "lat": 48.805,
+                            "lon": 2.12,
+                            "papel": "Vacío desde 1715. También manda Noailles.",
+                            "estado": "activo",
+                            "marca": [
+                              2.25,
+                              48.66
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Saint-Germain-en-Laye",
+                            "lat": 48.898,
+                            "lon": 2.096,
+                            "papel": "Diócesis de París. Su párroco es uno de los candidatos de Noailles.",
+                            "estado": "activo",
+                            "marca": [
+                              1.82,
+                              48.93
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Saint-Cyr",
+                            "lat": 48.8,
+                            "lon": 2.063,
+                            "papel": "La casa de Madame de Maintenon. Diócesis de Chartres.",
+                            "estado": "sano",
+                            "marca": [
+                              1.85,
+                              48.72
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Pontoise",
+                            "lat": 49.05,
+                            "lon": 2.1,
+                            "papel": "Los jesuitas tienen casa. Diócesis de Ruan, sin arzobispo desde octubre de 1721.",
+                            "estado": "sano",
+                            "marca": [
+                              2.2,
+                              49.22
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Meaux",
+                            "lat": 48.96,
+                            "lon": 2.879,
+                            "papel": "La sede del cardenal de Bissy, amigo de la Compañía.",
+                            "estado": "sano",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Fontainebleau",
+                            "lat": 48.402,
+                            "lon": 2.7,
+                            "papel": "Diócesis de Sens.",
+                            "estado": "sano",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Compiègne",
+                            "lat": 49.419,
+                            "lon": 2.831,
+                            "papel": "Diócesis de Soissons. Su obispo, Languet, escribe en defensa de la bula.",
+                            "estado": "sano"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "París",
+                        "titulo": "Los que quieren el confesionario",
+                        "nota": "Entre la capilla del Rey y la casa de los jesuitas hay media hora a pie. En medio está el palacio del arzobispo.",
+                        "mapa": {
+                          "base": "paris-1722",
+                          "marco": [
+                            2.319,
+                            48.8445,
+                            2.368,
+                            48.8675
+                          ],
+                          "numeros": true
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Las Tullerías",
+                            "lat": 48.8635,
+                            "lon": 2.3275,
+                            "papel": "El Rey, su preceptor y el abate Chaperel, que le prepara el altar.",
+                            "principal": true,
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Palais-Royal",
+                            "lat": 48.8637,
+                            "lon": 2.337,
+                            "papel": "El Regente y Dubois. Aquí se decide.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Arzobispado",
+                            "lat": 48.8527,
+                            "lon": 2.351,
+                            "papel": "Noailles. Las licencias se firman en este despacho.",
+                            "estado": "activo",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Casa profesa de los jesuitas",
+                            "lat": 48.8543,
+                            "lon": 2.3614,
+                            "papel": "En la calle Saint-Antoine. Desde aquí salían los confesores de Luis XIV.",
+                            "estado": "sano",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Louis-le-Grand",
+                            "lat": 48.8487,
+                            "lon": 2.3443,
+                            "papel": "El colegio de los jesuitas. El abate Fleury estudió aquí.",
+                            "estado": "sano",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Los Bons-Enfants",
+                            "lat": 48.8478,
+                            "lon": 2.3535,
+                            "papel": "El seminario del señor Paulet.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "La Sainte-Chapelle",
+                            "lat": 48.8554,
+                            "lon": 2.345,
+                            "papel": "Su tesorero, el señor de Champigny, es el otro nombre del preceptor.",
+                            "conf": "confirmado"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "Las tres cortes",
+                        "titulo": "Quién espera noticias",
+                        "nota": "Un confesor en París se comenta en Madrid y en Roma. El Papa es el único que puede dar una licencia por encima del arzobispo.",
+                        "mapa": {
+                          "base": "europa-1722",
+                          "marco": [
+                            -9.5,
+                            37.2,
+                            16.5,
+                            50.6
+                          ],
+                          "alto": 520,
+                          "numeros": true,
+                          "resalta": [
+                            "francia",
+                            "espana",
+                            "papado"
+                          ],
+                          "rutas": [
+                            {
+                              "clase": "licencia",
+                              "pts": [
+                                [
+                                  -3.704,
+                                  40.417
+                                ],
+                                [
+                                  -1.7,
+                                  43.3
+                                ],
+                                [
+                                  2.35,
+                                  48.86
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "licencia",
+                              "pts": [
+                                [
+                                  2.35,
+                                  48.86
+                                ],
+                                [
+                                  4.84,
+                                  45.76
+                                ],
+                                [
+                                  7.7,
+                                  44.2
+                                ],
+                                [
+                                  12.45,
+                                  41.9
+                                ]
+                              ]
+                            }
+                          ],
+                          "leyenda": [
+                            {
+                              "clase": "licencia",
+                              "t": "El camino de las cartas"
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "París",
+                            "lat": 48.857,
+                            "lon": 2.352,
+                            "papel": "El Rey cumplió doce años el 15 de febrero.",
+                            "principal": true,
+                            "marca": [
+                              4.3,
+                              49.3
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Madrid",
+                            "lat": 40.417,
+                            "lon": -3.704,
+                            "papel": "El padre Daubenton confiesa a Felipe V y escribe a Dubois.",
+                            "marca": [
+                              -2,
+                              41.7
+                            ],
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Roma",
+                            "lat": 41.902,
+                            "lon": 12.453,
+                            "papel": "Inocencio XIII. En 1721 dio el capelo a Dubois.",
+                            "conf": "confirmado"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "explica": [
+                    "Todos dicen que buscan un hombre sencillo. Dubois quiere uno que no le estorbe. El preceptor, uno que no le haga sombra. Noailles, uno que no obedezca a Roma. Rohan, uno que le deba el puesto. El Rey quiere a alguien que ya conozca.",
+                    "La fuerza y la llave están en manos distintas. Dubois puede nombrar a quien quiera. Noailles puede impedir que ese hombre confiese en París. Entre uno y otro está la Pascua, el 5 de abril: si el Rey no se confiesa, lo verá toda la corte."
+                  ],
+                  "confesionario": {
+                    "titulo": "Las llaves del confesonario",
+                    "intro": "Elige un confesor y un lugar. Verás si puede absolver al Rey, quién le da la licencia y cómo lo toman los demás.",
+                    "estados": {
+                      "si": "Con licencia",
+                      "medio": "En duda",
+                      "no": "Sin licencia"
+                    },
+                    "animo": {
+                      "si": "Conforme",
+                      "medio": "Duda",
+                      "no": "En contra"
+                    },
+                    "miran": [
+                      {
+                        "id": "roma",
+                        "t": "Roma"
+                      },
+                      {
+                        "id": "mad",
+                        "t": "Madrid",
+                        "p": "p40"
+                      },
+                      {
+                        "id": "noa",
+                        "t": "Noailles",
+                        "p": "p73"
+                      },
+                      {
+                        "id": "rey",
+                        "t": "El Rey",
+                        "p": "p01"
+                      }
+                    ],
+                    "gente": [
+                      {
+                        "id": "lin",
+                        "p": "p44",
+                        "t": "El padre de Linières",
+                        "op": "a",
+                        "paris": [
+                          "no",
+                          "Noailles retiró las licencias a los jesuitas en 1716. A este le dejó una sola penitente, Madame."
+                        ],
+                        "cerca": "Puede llevar el título de confesor del Rey, pero no oírlo.",
+                        "lejos": "El arzobispo de París no puede impedirlo: aquí no manda.",
+                        "voz": {
+                          "roma": [
+                            "si",
+                            "La Compañía vuelve a su sitio."
+                          ],
+                          "mad": [
+                            "si",
+                            "Es lo que pidió el padre Daubenton."
+                          ],
+                          "noa": [
+                            "no",
+                            "Creía tener la palabra del Regente."
+                          ],
+                          "rey": [
+                            "medio",
+                            "No lo conoce. Lo ha visto con Madame."
+                          ]
+                        }
+                      },
+                      {
+                        "id": "noa",
+                        "p": "p73",
+                        "t": "Un sacerdote de Noailles",
+                        "op": "b",
+                        "paris": [
+                          "si",
+                          "El arzobispo firma la licencia el mismo día."
+                        ],
+                        "cerca": "El Rey puede confesarse por Pascua sin salir de casa.",
+                        "lejos": "No hacía falta venir tan lejos: en París ya puede confesar.",
+                        "voz": {
+                          "roma": [
+                            "no",
+                            "Lo toma por un regalo a los que apelaron."
+                          ],
+                          "mad": [
+                            "no",
+                            "El suegro del Rey no lo entiende."
+                          ],
+                          "noa": [
+                            "si",
+                            "Nada cambia en la capilla."
+                          ],
+                          "rey": [
+                            "medio",
+                            "Otro desconocido con sotana."
+                          ]
+                        }
+                      },
+                      {
+                        "id": "pau",
+                        "p": "p205",
+                        "t": "El señor Paulet",
+                        "op": "c",
+                        "paris": [
+                          "medio",
+                          "Confiesa en París, pero vive en una comunidad con superior propio. Noailles quiere pensarlo."
+                        ],
+                        "cerca": "El preceptor tendrá que ir a hablar con el arzobispo.",
+                        "lejos": "El obispo no pone reparos. A él lo asusta el viaje menos que la corte.",
+                        "voz": {
+                          "roma": [
+                            "medio",
+                            "Pregunta quién es."
+                          ],
+                          "mad": [
+                            "medio",
+                            "No es jesuita, pero nadie habla mal de él."
+                          ],
+                          "noa": [
+                            "medio",
+                            "No le gustan los hombres que obedecen a otro."
+                          ],
+                          "rey": [
+                            "si",
+                            "Se fía de lo que elige su preceptor."
+                          ]
+                        }
+                      },
+                      {
+                        "id": "viv",
+                        "p": "p204",
+                        "t": "El señor Vivant",
+                        "op": "d",
+                        "paris": [
+                          "si",
+                          "Es de la casa: trabaja con el arzobispo."
+                        ],
+                        "cerca": "Un hombre de la bula confiesa al Rey con la firma de Noailles. Es la primera vez que ocurre algo así.",
+                        "lejos": "Tiene licencia en París. Fuera de allí se la darán también.",
+                        "voz": {
+                          "roma": [
+                            "si",
+                            "Lo vio llegar con el cardenal de Rohan."
+                          ],
+                          "mad": [
+                            "medio",
+                            "Pidió un jesuita y le ofrecen un doctor."
+                          ],
+                          "noa": [
+                            "si",
+                            "Lo conoce y no puede quejarse."
+                          ],
+                          "rey": [
+                            "medio",
+                            "Le han dicho que sabe mucho. Eso no lo tranquiliza."
+                          ]
+                        }
+                      },
+                      {
+                        "id": "cha",
+                        "p": "p206",
+                        "t": "El abate Chaperel",
+                        "op": "e",
+                        "paris": [
+                          "si",
+                          "Tiene licencias desde hace años y nadie se había fijado."
+                        ],
+                        "cerca": "Basta con bajar a la capilla.",
+                        "lejos": "El clérigo irá donde vaya el Rey, con los cirios.",
+                        "voz": {
+                          "roma": [
+                            "no",
+                            "Un clérigo sin nombre no es una respuesta."
+                          ],
+                          "mad": [
+                            "medio",
+                            "Cree que es una solución para unas semanas."
+                          ],
+                          "noa": [
+                            "si",
+                            "No tiene nada que negar."
+                          ],
+                          "rey": [
+                            "si",
+                            "Es el único al que ha elegido él."
+                          ]
+                        }
+                      }
+                    ],
+                    "lugares": [
+                      {
+                        "id": "tui",
+                        "t": "Las Tullerías",
+                        "en": "las Tullerías",
+                        "km": 0,
+                        "dio": "París",
+                        "paris": true
+                      },
+                      {
+                        "id": "ver",
+                        "t": "Versalles",
+                        "en": "Versalles",
+                        "km": 17,
+                        "dio": "París",
+                        "paris": true
+                      },
+                      {
+                        "id": "sge",
+                        "t": "Saint-Germain",
+                        "en": "Saint-Germain",
+                        "km": 17,
+                        "dio": "París",
+                        "paris": true
+                      },
+                      {
+                        "id": "scy",
+                        "t": "Saint-Cyr",
+                        "en": "Saint-Cyr",
+                        "km": 21,
+                        "dio": "Chartres",
+                        "da": [
+                          "si",
+                          "Firma el obispo de Chartres, Mérinville, que defiende la bula. Un paseo más allá de Versalles y se acabó la diócesis de París."
+                        ]
+                      },
+                      {
+                        "id": "pon",
+                        "t": "Pontoise",
+                        "en": "Pontoise",
+                        "km": 27,
+                        "dio": "Ruan",
+                        "da": [
+                          "si",
+                          "La sede de Ruan está vacante desde octubre. Firma quien gobierna la diócesis en nombre del cabildo."
+                        ]
+                      },
+                      {
+                        "id": "mea",
+                        "t": "Meaux",
+                        "en": "Meaux",
+                        "km": 42,
+                        "dio": "Meaux",
+                        "da": [
+                          "si",
+                          "Firma el cardenal de Bissy, encantado."
+                        ]
+                      },
+                      {
+                        "id": "fon",
+                        "t": "Fontainebleau",
+                        "en": "Fontainebleau",
+                        "km": 58,
+                        "dio": "Sens",
+                        "da": [
+                          "si",
+                          "Firma el arzobispo de Sens. Los reyes vienen aquí a cazar desde Francisco I."
+                        ]
+                      },
+                      {
+                        "id": "com",
+                        "t": "Compiègne",
+                        "en": "Compiègne",
+                        "km": 72,
+                        "dio": "Soissons",
+                        "da": [
+                          "si",
+                          "Firma Languet, obispo de Soissons, gran defensor de la bula."
+                        ]
+                      }
+                    ],
+                    "nota": "Distancias en línea recta desde las Tullerías. Por camino son algo mayores.",
+                    "antes": {
+                      "intro": "Siete confesores de reyes de Francia, lo que duraron y cómo acabaron.",
+                      "ley": [
+                        [
+                          "ban",
+                          "Lo echaron"
+                        ],
+                        [
+                          "pob",
+                          "Murió en el puesto o se retiró"
+                        ],
+                        [
+                          "rey",
+                          "Se retira ahora"
+                        ]
+                      ],
+                      "filas": [
+                        {
+                          "t": "Padre Coton",
+                          "f": "Enrique IV y Luis XIII",
+                          "a": 9,
+                          "v": "9 años",
+                          "k": "ban",
+                          "d": "Apartado en 1617, cuando cayó el partido de la Reina madre."
+                        },
+                        {
+                          "t": "Padre Caussin",
+                          "f": "Luis XIII",
+                          "a": 0.75,
+                          "v": "9 meses",
+                          "k": "ban",
+                          "d": "Habló al Rey contra la política de Richelieu. En diciembre de 1637 lo mandaron a Quimper."
+                        },
+                        {
+                          "t": "Padre Annat",
+                          "f": "Luis XIV",
+                          "a": 16,
+                          "v": "16 años",
+                          "k": "pob",
+                          "d": "De 1654 a 1670. Se retiró viejo."
+                        },
+                        {
+                          "t": "Padre Ferrier",
+                          "f": "Luis XIV",
+                          "a": 4,
+                          "v": "4 años",
+                          "k": "pob",
+                          "d": "De 1670 a 1674."
+                        },
+                        {
+                          "t": "Padre La Chaize",
+                          "f": "Luis XIV",
+                          "a": 34,
+                          "v": "34 años",
+                          "k": "pob",
+                          "d": "Hasta su muerte, en enero de 1709."
+                        },
+                        {
+                          "t": "Padre Le Tellier",
+                          "f": "Luis XIV",
+                          "a": 6,
+                          "v": "6 años",
+                          "k": "ban",
+                          "d": "Desterrado al morir el Rey, en 1715. Acabó en La Flèche."
+                        },
+                        {
+                          "t": "Abate Fleury",
+                          "f": "Luis XV",
+                          "a": 6,
+                          "v": "6 años",
+                          "k": "rey",
+                          "d": "El único que no es jesuita. Nadie se ha quejado de él."
+                        }
+                      ],
+                      "nota": "Los que opinaron de política duraron poco. El que más duró, La Chaize, lo hizo casi tanto como los otros seis juntos."
+                    },
+                    "prisa": {
+                      "intro": "Días que faltan desde hoy, 20 de febrero de 1722. La Cuaresma empezó anteayer.",
+                      "filas": [
+                        [
+                          "Pascua",
+                          "5 de abril",
+                          44,
+                          "Todo cristiano debe confesarse y comulgar. Si el Rey falta, se sabrá.",
+                          "ban"
+                        ],
+                        [
+                          "Domingo de Quasimodo",
+                          "12 de abril",
+                          51,
+                          "Último día para cumplir con la Pascua.",
+                          "ban"
+                        ],
+                        [
+                          "Pentecostés",
+                          "24 de mayo",
+                          93,
+                          "La siguiente gran fiesta."
+                        ],
+                        [
+                          "La Asunción",
+                          "15 de agosto",
+                          176,
+                          "Fiesta del voto de Luis XIII."
+                        ],
+                        [
+                          "Mayoría del Rey",
+                          "15 de febrero de 1723",
+                          360,
+                          "Desde ese día puede nombrar él mismo a su confesor.",
+                          "pob"
+                        ]
+                      ],
+                      "nota": "El Regente tiene seis semanas. Si nombra a un jesuita, tiene seis semanas para sacar al Rey de la diócesis de París."
+                    }
+                  },
+                  "nota_confesionario": "Verificado: candidatos de Noailles, Rohan y Fréjus, renuncia y ruego de Noailles, carta de Dubois (Leclercq t. III cap. LV, que cita a Buvat); revocación de licencias del 12-11-1716 (ordenanza en Gallica); encargo de Daubenton a Saint-Simon (Mémoires t. 19 cap. 12); opinión de Madame sobre Linières (artículo «Madame, duchesse d’Orléans», Wikisource); Marais y Barbier para abril y junio de 1722. CORREGIDO: antes el asunto decía que Rohan proponía a Linières; según Dubois, proponía a Vivant. Dudas: Leclercq dice que Bezons dio la licencia de Ruan, pero Bezons murió el 8-10-1721 (catholic-hierarchy) y la sede estaba vacante; fechas de Annat, Ferrier y retiro de Annat, de Wikipedia; que Vivant siguiera siendo vicario general en 1722; que Noailles dudara de Paulet es una deducción (en abril dijo que no daría licencias a nadie de comunidad). Que Bissy, Villeroy, Saint-Simon y Madame opinaran así: ficción, salvo lo citado. FUTURO, no mostrar: Linières nombrado en marzo; Noailles se niega en Conflans; el Rey se confiesa con Chaperel el 12-04 y no quiere otro; breve del Papa del 19-05; Linières afiliado a Pontoise confiesa al Rey en Saint-Cyr el 29-06; primera comunión el 15-08."
                 },
                 "frase": "¿Quién confesará al Rey hasta su mayoría?"
               },

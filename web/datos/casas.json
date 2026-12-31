@@ -3247,5 +3247,95 @@
     "plebeya_diseno": null,
     "confianza": "por_verificar",
     "fuente": "Por verificar (armorial)"
+  },
+  {
+    "id": "daubenton",
+    "nombre": "Daubenton",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#2b2b2b",
+      "c2": "#efe5cd",
+      "c3": "#7a1f2b",
+      "lectura": "Sotana (negro), papel (crudo) y vino de Auxerre (rojo)"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "fleury-abate",
+    "nombre": "Fleury (de París)",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#2b3a55",
+      "c2": "#f2ecdc",
+      "c3": "#6b4a2b",
+      "lectura": "Tinta (azul), papel (crudo) y cuero de libro (pardo): familia de abogados"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "vivant",
+    "nombre": "Vivant",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#3a2f55",
+      "c2": "#f2ecdc",
+      "c3": "#a5792a",
+      "lectura": "Muceta (morado), papel (crudo) y bonete de doctor (dorado)"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "paulet",
+    "nombre": "Paulet",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#3d3d3d",
+      "c2": "#e7e0cf",
+      "c3": "#4f6a4a",
+      "lectura": "Sotana gastada (gris), cal (crudo) y huerto (verde)"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "chaperel",
+    "nombre": "Chaperel",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#c9a23f",
+      "c2": "#f6f0e0",
+      "c3": "#2f4a7a",
+      "lectura": "Cera (dorado), lino (blanco) y librea del Rey (azul)"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
   }
 ]

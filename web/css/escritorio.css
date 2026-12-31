@@ -2038,3 +2038,13 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .gab-ruta-ley i[class*="r-e-"]{width:12px;height:12px;border-radius:3px}
 .gab-ruta-ley .r-e-imperio{background:#cfa63c}.gab-ruta-ley .r-e-parma{background:#8fc79a}.gab-ruta-ley .r-e-toscana{background:#6fb3a0}.gab-ruta-ley .r-e-saboya{background:#c77d9b}
 .gab-con .gab-tru-est{align-self:start}.gab-con-casas{align-items:start}
+/* Widget del confesionario (F4) */
+.gab-cfs-lugares{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 14px}
+.gab-cfs-lugar{display:grid;gap:3px;padding:6px 8px;text-align:left;font:inherit;font-size:.88rem;color:inherit;background:none;border:1px solid transparent;border-radius:7px;cursor:pointer}
+.gab-cfs-lugar:hover{background:rgba(219,182,94,.08)}
+.gab-cfs-lugar[aria-pressed="true"]{border-color:rgba(219,182,94,.7);background:rgba(219,182,94,.12)}
+.gab-cfs .c-ban{background:#c8553d}.gab-cfs .c-pob{background:#6fb98f}.gab-cfs .c-rey{background:#d9b36a}
+.gab-mapa-tierra path.gab-mapa-ruta.r-licencia{stroke:#2f7a4c;stroke-width:2.5;stroke-dasharray:none}
+.gab-mapa-tierra path.gab-mapa-ruta.r-negada{stroke:#b02a24;stroke-width:2.5;stroke-dasharray:3 6}
+.gab-ruta-ley .r-licencia{background:#6fb98f}
+.gab-ruta-ley .r-negada{background:repeating-linear-gradient(90deg,#dd5a4c 0 3px,transparent 3px 6px)}

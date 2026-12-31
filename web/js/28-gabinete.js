@@ -1521,7 +1521,49 @@ function gabCortesEl(x){
   return el("div",{class:"gab-ali gab-jue gab-bul gab-con"},el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
 
+/* Widget del confesionario (x.confesionario): quién puede confesar al Rey y en qué diócesis, cómo acabaron los confesores anteriores y cuánto falta para cada fiesta. */
+function gabConfesorEl(x){
+  const j=x&&x.confesionario;
+  if(!j||!Array.isArray(j.lugares))return null;
+  const panel=el("div",{class:"gab-jue-panel"});
+  let tab="llaves", quien=j.gente[0].id, donde=j.lugares[0].id;
+  const cod=id=>{const i=(x.opciones||[]).findIndex(o=>o.id===id);return i<0?null:el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" ");};
+  const barra=(k,p)=>el("div",{class:"gab-jue-barra","aria-hidden":"true"},el("i",{class:k,style:"width:"+p+"%"}));
+  /* Permiso: el del lugar para esa clase de confesor; "propio" pisa el general en la diócesis de París. */
+  const permiso=(g,l)=>l.paris?g.paris:l.da;
+  const llaves=()=>{
+    const gen=el("div",{class:"gab-jue-ctl"}), lug=el("div",{class:"gab-cfs-lugares"}), fin=el("div",{class:"gab-bul-fin","aria-live":"polite"}), voz=el("div",{class:"gab-con-sillas"});
+    const mx=Math.max(...j.lugares.map(l=>l.km));
+    const pinta=()=>{
+      const g=j.gente.find(q=>q.id===quien), l=j.lugares.find(q=>q.id===donde), v=permiso(g,l);
+      gen.replaceChildren(...j.gente.map(q=>el("button",{type:"button",class:"gab-jue-chip","aria-pressed":String(q.id===quien),onclick:()=>{quien=q.id;pinta()}},q.t)));
+      lug.replaceChildren(...j.lugares.map(q=>{const e=permiso(g,q)[0];return el("button",{type:"button",class:"gab-cfs-lugar","aria-pressed":String(q.id===donde),onclick:()=>{donde=q.id;pinta()}},
+        el("span",{class:"gab-bar-cab"},el("span",{},q.t),el("b",{},q.km?q.km+" km":"aquí vive el Rey")),barra(e==="si"?"pob":e==="medio"?"rey":"ban",Math.max(q.km/mx*100,2)),el("span",{class:"gab-jue-nota"},q.dio+": "+j.estados[e].toLowerCase()));}));
+      fin.replaceChildren(gabRetratoEl(g.p,g.t),el("div",{},el("span",{class:"gab-bar-cab"},el("strong",{},cod(g.op),g.t+", en "+l.en),el("span",{class:"gab-tru-est","data-est":v[0]},j.estados[v[0]])),el("p",{},v[1]),el("p",{},(l.paris?g.cerca:g.lejos)||"")));
+      voz.replaceChildren(...j.miran.map(m=>{const r=g.voz[m.id];return el("div",{class:"gab-con-silla "+r[0]},m.p?gabRetratoEl(m.p,m.t):null,el("div",{},el("span",{class:"gab-bar-cab"},el("strong",{},m.t),el("span",{class:"gab-tru-est","data-est":r[0]},j.animo[r[0]])),el("p",{},r[1])));}));
+    };
+    pinta();
+    return [el("p",{class:"gab-jue-nota"},j.intro),el("span",{class:"gab-exp-k"},"El confesor"),gen,el("span",{class:"gab-exp-k"},"El lugar, por su distancia a las Tullerías"),lug,fin,voz,el("p",{class:"gab-jue-nota"},j.nota)];
+  };
+  const antes=()=>{
+    const A=j.antes, mx=Math.max(...A.filas.map(q=>q.a));
+    return [el("p",{class:"gab-jue-nota"},A.intro),el("div",{class:"gab-jue-filas"},...A.filas.map(q=>el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},el("strong",{},q.t)," · "+q.f),el("b",{},q.v)),barra(q.k,q.a/mx*100),el("span",{class:"gab-jue-nota"},q.d)))),
+      el("div",{class:"gab-globo-ley gab-sit-ley"},...A.ley.map(q=>el("span",{},el("i",{class:"c-"+q[0]}),q[1]))),el("p",{class:"gab-jue-nota"},A.nota)];
+  };
+  const prisa=()=>{
+    const H=j.prisa, mx=Math.max(...H.filas.map(q=>q[2]));
+    return [el("p",{class:"gab-jue-nota"},H.intro),el("div",{class:"gab-jue-filas"},...H.filas.map(q=>el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},el("strong",{},q[0])," · "+q[1]),el("b",{},q[2]+" días")),barra(q[4]||"rey",q[2]/mx*100),el("span",{class:"gab-jue-nota"},q[3])))),el("p",{class:"gab-jue-nota"},H.nota)];
+  };
+  const vistas={llaves,antes,prisa}, tabs=[["llaves","Quién y dónde"],["antes","Cómo acabaron"],["prisa","Cuánto falta"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]())};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-bul gab-con gab-cfs"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
+
 function gabMiradasEl(x){
+  const cfs=gabConfesorEl(x);
+  if(cfs)return {tit:x.confesionario.titulo||"El confesonario",el:cfs};
   const con=gabCortesEl(x);
   if(con)return {tit:x.cortes.titulo||"El congreso",el:con};
   const bul=gabBulaEl(x);
