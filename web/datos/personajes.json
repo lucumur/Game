@@ -26065,23 +26065,23 @@
     "nombre": "Charles Le Gac",
     "nombre_nac": "Charles Le Gac",
     "sexo": "M",
-    "anio": "h. 1680",
-    "edad": "42",
-    "nacimiento": "hacia 1680, Francia",
+    "anio": "h. 1677",
+    "edad": "45",
+    "nacimiento": "hacia 1677, Brest (Bretaña)",
     "muerte": "",
     "casa": "Le Gac",
     "casa_id": "le-gac",
     "casa_materna_id": null,
     "casa_alianza_id": null,
-    "padre": "",
-    "madre": "",
+    "padre": "Yves Le Gac, señor de l'Armorique (sieur de l'Armorique), alcalde de Brest",
+    "madre": "Anne Hubac",
     "conyuge": "",
     "cargo": "Antiguo director de la Compañía de las Indias en la Luisiana (1718–1721)",
     "puesto": "Ancien directeur de la Compagnie des Indes à la Louisiane",
     "faccion": "Compañía de las Indias",
     "presencia_versalles": "ausente",
     "residencia": [
-      "parisino"
+      "provinciano"
     ],
     "estatus": "por verificar",
     "rangos": [
@@ -26089,15 +26089,15 @@
       "finance"
     ],
     "cuna": "burguesia",
-    "cuna_conf": "probable",
-    "cuna_nota": "Hombre de comercio. No consta nobleza en lo leído.",
+    "cuna_conf": "confirmado",
+    "cuna_nota": "Hijo de Yves Le Gac, consejero del Rey, contralor de las actas de los notarios de Brest y alcalde de la villa de 1691 a 1693. Su abuelo materno, Laurent Hubac, era maestro carpintero de navíos.",
     "simbolos": [
       "burguesia",
       "financiero",
-      "parisino",
+      "provinciano",
       "compania-indias"
     ],
-    "hitos": "Director de la Compañía en la Luisiana de 1718 a 1721, con asiento en el Consejo de la colonia. Escribe una memoria sobre su estado. Es el adversario más tenaz de Nueva Orleans: dice que se inunda en las grandes aguas y que no hay que poner allí un almacén a ningún precio. Llama al río de la Mobile la llave maestra de la colonia.",
+    "hitos": "Hijo de un alcalde de Brest. Negociante en Nantes, donde se casa en 1709. Director de la Compañía en la Luisiana del 25 de agosto de 1718 al 5 de marzo de 1721, con asiento en el Consejo de la colonia. Escribe una memoria sobre su estado. Es el adversario más tenaz de Nueva Orleans: dice que se inunda en las grandes aguas y que no hay que poner allí un almacén a ningún precio. Llama al río de la Mobile la llave maestra de la colonia.",
     "apodos": [
       "Monsieur Le Gac"
     ],
@@ -26129,12 +26129,15 @@
     "perfil_fuentes": {
       "fuentes": [
         "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
-        "Charles Le Gac, Immigration and War: Louisiana, 1718–1721 (ed. G. R. Conrad, 1970; sin consultar)"
+        "Charles Le Gac, Immigration and War: Louisiana, 1718–1721 (ed. G. R. Conrad, 1970; sin consultar)",
+        "Armorial général de d'Hozier, Bretagne, 1696, BnF ms. fr. 32201, p. 348, n.º 109 (repertoire-breton.org)",
+        "Archives du Finistère, lista de alcaldes de Brest",
+        "queffelecadrak.canalblog.com (2017): Charles, hijo de Yves; matrimonio en Nantes en 1709"
       ],
       "valores": {},
-      "nota": "Nacimiento, familia, muerte y residencia en 1722 sin localizar: 1680 es una estimación de juego. Escudo sin verificar."
+      "nota": "Aportado por el usuario (Gemini). Comprobado: padres, alcaldía, Nantes 1709, fechas en la Luisiana. Sin comprobar (Geneanet y Man8rove no abren): nacimiento h. 1677 en Brest, boda de los padres el 16/10/1667, esposa Suzanne Bruneau. «Sieur de l'Armorique» consta para el padre, no para Charles. Su hermano Gabriel nace en 1678."
     },
-    "prompt": "Charles Le Gac, former colonial director of the Compagnie des Indes in Louisiana, about 42-year-old French merchant administrator, January 1722, Paris. Weathered, sun-marked face now paling, stubborn mouth, narrow light eyes, clean shaven, natural complexion. Plain brown wool coat with cloth buttons, buff waistcoat, simple linen cravat, modest shoulder-length brown campaign wig, no orders, no ribbon. Company office on a winter morning: a manuscript map of the Gulf coast with Mobile Bay, bundled deerskins, ledgers, a brass sounding lead. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "prompt": "Charles Le Gac, former colonial director of the Compagnie des Indes in Louisiana, about 45-year-old French merchant administrator, January 1722, visiting Paris from Nantes. Weathered, sun-marked face now paling, stubborn mouth, narrow light eyes, clean shaven, natural complexion. Plain brown wool coat with cloth buttons, buff waistcoat, simple linen cravat, modest shoulder-length brown campaign wig, no orders, no ribbon. Company office on a winter morning: a manuscript map of the Gulf coast with Mobile Bay, bundled deerskins, ledgers, a brass sounding lead. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
     "caracter": {
       "sistema": 2,
       "ejes": {
@@ -26281,8 +26284,8 @@
       }
     ],
     "titulo_nob": "",
-    "ciudad_nacimiento_id": null,
-    "ciudad_nacimiento_conf": "por_verificar"
+    "ciudad_nacimiento_id": "brest",
+    "ciudad_nacimiento_conf": "probable"
   },
   {
     "id": "p176",
@@ -26291,9 +26294,9 @@
     "nombre": "Jean-Baptiste Dubois Duclos",
     "nombre_nac": "Jean-Baptiste Dubois Duclos",
     "sexo": "M",
-    "anio": "h. 1678",
-    "edad": "44",
-    "nacimiento": "hacia 1678, Francia",
+    "anio": "h. 1683",
+    "edad": "39",
+    "nacimiento": "hacia 1683, Francia",
     "muerte": "",
     "casa": "Dubois-Duclos",
     "casa_id": "dubois-duclos",
@@ -26321,7 +26324,7 @@
       "noble-toga",
       "provinciano"
     ],
-    "hitos": "Comisario ordenador de la Luisiana en 1712, con la caja y los almacenes a su cargo. Pasa con el mismo empleo a Santo Domingo en 1717, entra en el Consejo de Le Cap en 1718 y es primer consejero en Le Cap y en Léogane en 1720. Sostiene que, en vez de pensar en el Misisipi, hay que volcarse en el río de la Mobile.",
+    "hitos": "Comisario ordenador de la Luisiana en 1712, con la caja y los almacenes a su cargo. Pasa con el mismo empleo a Santo Domingo en 1717, entra en el Consejo de Le Cap en 1718 y es primer consejero en Le Cap y en Léogane en 1720. A comienzos de 1722 hace las veces de intendente en la isla. Sostiene que, en vez de pensar en el Misisipi, hay que volcarse en el río de la Mobile.",
     "apodos": [
       "Monsieur Duclos"
     ],
@@ -26353,12 +26356,13 @@
     "perfil_fuentes": {
       "fuentes": [
         "Généalogie et Histoire de la Caraïbe, índice de Moreau de Saint-Méry, «Duclos»",
-        "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)"
+        "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
+        "Dictionary of Louisiana Biography, «Duclos» (vía Gemini; sin leer la entrada)"
       ],
       "valores": {},
-      "nota": "Nacimiento, familia y estado civil sin localizar: 1678 es una estimación de juego. Futuro: intendente de Santo Domingo de 1729 a 1735; muere en Léogane el 2/12/1737. Escudo sin verificar."
+      "nota": "Nacimiento en 1683: Dictionary of Louisiana Biography según Gemini, entrada no leída (la página se corta antes). Lugar de nacimiento sin localizar. Intendente interino hasta el 18/3/1722 y destinos en Dunkerque y Rochefort: solo Gemini; la lista de fr.wikipedia le da interinatos sin fecha legible. Futuro: intendente de 1729 a 1735 (GHC); muere en Léogane el 2/12/1737. Escudo sin verificar."
     },
-    "prompt": "Jean-Baptiste Dubois Duclos, French naval commissary and first councillor of the colonial council at Le Cap, about 44-year-old man, January 1722, Saint-Domingue. Lean tanned face, calm ironic dark eyes, clean shaven, natural complexion. Light grey linen coat with plain buttons, white waistcoat, simple cravat, short powdered bob wig, no orders, no ribbon. Shuttered colonial office in tropical morning light: account books, a letter to Paris, an old plan of Fort Louis at Mobile, a deerskin on the chair. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "prompt": "Jean-Baptiste Dubois Duclos, French naval commissary and first councillor of the colonial council at Le Cap, about 39-year-old man, January 1722, Saint-Domingue. Lean tanned face, calm ironic dark eyes, clean shaven, natural complexion. Light grey linen coat with plain buttons, white waistcoat, simple cravat, short powdered bob wig, no orders, no ribbon. Shuttered colonial office in tropical morning light: account books, a letter to Paris, an old plan of Fort Louis at Mobile, a deerskin on the chair. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
     "caracter": {
       "sistema": 2,
       "ejes": {

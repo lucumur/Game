@@ -2953,18 +2953,12 @@
     "nombre": "Le Gac",
     "rama_de": null,
     "categoria": "plebeya",
-    "escudo_estado": "plebeya_generico",
+    "escudo_estado": "blason_manual",
     "escudo_ref": null,
-    "blason": "",
-    "plebeya_diseno": {
-      "patron": "tres_bandas",
-      "c1": "#23455c",
-      "c2": "#efe5cd",
-      "c3": "#8a5a2b",
-      "lectura": "Mar (azul), lona (crudo) y pieles (pardo): negociantes de la Compañía"
-    },
-    "confianza": "por_verificar",
-    "fuente": "Sin armas propias localizadas; diseño temporal"
+    "blason": "D'azur à un gantelet d'argent tenant cinq flèches d'or, ferrées et empennées d'argent.",
+    "plebeya_diseno": null,
+    "confianza": "confirmado",
+    "fuente": "Armorial général de d'Hozier, Bretagne, 1696 (BnF, ms. fr. 32201, p. 348): Yves Le Gac, sieur de l'Armorique"
   },
   {
     "id": "dubois-duclos",
