@@ -423,60 +423,6 @@
     return { pat, mat, ali, todos };
   }
 
-  function poblarSelect(selEl, listaPersonajes, etiquetaTodas) {
-    if (!selEl) return;
-    const prev = selEl.value;
-    selEl.textContent = "";
-    const opt0 = document.createElement("option");
-    opt0.value = "";
-    opt0.textContent = etiquetaTodas || "Todas";
-    selEl.append(opt0);
-
-    const cuentas = Object.create(null);
-    const ramasSet = Object.create(null);
-    for (const p of listaPersonajes || []) {
-      const ids = new Set([p.casa_id, p.casa_materna_id, p.casa_alianza_id].filter(Boolean));
-      const ramasP = new Set();
-      for (const cid of ids) {
-        cuentas[cid] = (cuentas[cid] || 0) + 1;
-        const c = byId[cid];
-        if (c && c.rama_de) ramasP.add(c.rama_de);
-      }
-      for (const rm of ramasP) ramasSet[rm] = (ramasSet[rm] || 0) + 1;
-    }
-
-    const ramasOrdenadas = Object.keys(ramasSet).sort((a, b) => ramaNombre(a).localeCompare(ramaNombre(b), "es"));
-    if (ramasOrdenadas.length) {
-      const ogR = document.createElement("optgroup");
-      ogR.label = "Troncos familiares";
-      for (const rm of ramasOrdenadas) {
-        const o = document.createElement("option");
-        o.value = "rama:" + rm;
-        o.textContent = `${ramaNombre(rm)} (${ramasSet[rm]})`;
-        ogR.append(o);
-      }
-      selEl.append(ogR);
-    }
-
-    const casasConGente = Object.keys(cuentas)
-      .map((id) => byId[id])
-      .filter(Boolean)
-      .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
-    if (casasConGente.length) {
-      const ogC = document.createElement("optgroup");
-      ogC.label = "Casas en la corte";
-      for (const c of casasConGente) {
-        const o = document.createElement("option");
-        o.value = c.id;
-        o.textContent = `${c.nombre} (${cuentas[c.id]})`;
-        ogC.append(o);
-      }
-      selEl.append(ogC);
-    }
-
-    if ([...selEl.options].some((o) => o.value === prev)) selEl.value = prev;
-  }
-
   function escudoEl(casaId, opts) {
     const o = opts || {};
     const size = o.size || 28;
@@ -578,7 +524,6 @@
     ramaNombre,
     coincideCasa,
     personajesDeCasa,
-    poblarSelect,
     escudoEl,
     parCasasEl,
   };

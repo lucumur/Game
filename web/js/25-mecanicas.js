@@ -70,6 +70,9 @@ function drawMecanicas(){
       el("h4",{},"Reacción ante el desaire"),
       el("p",{class:"note"},"Si el desaire toca una fuente y el Ego es Quebradizo o Susceptible, la forma la deciden los otros ejes. Flexible y Maleable absorben el golpe: pierden estima, no acumulan rencor."),
       mecTabla(["Si…","Entonces…"],MEC_DESAIRE)),
+    mecCard("Escala de habilidades (0–10)",null,
+      el("div",{class:"chips",id:"guia-tabs",role:"group","aria-label":"Habilidad"}),
+      el("ol",{class:"hab-list",id:"guia-list"})),
     mecCard("Motivaciones y necesidades","Provisional",
       el("p",{},"Los ejes dicen cómo actúa alguien; esta capa dice qué persigue y qué teme perder."),
       mecTabla(["Nivel (de abajo arriba)","Qué cubre"],MEC_NIVELES),
@@ -111,5 +114,6 @@ function drawMecanicas(){
         "Verificación de fechas históricas antes de fijarlas en la base."
       ]))
   );
+  renderGuiaHab();
   mecanicasDrawn=true;
 }

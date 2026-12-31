@@ -702,7 +702,6 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .dots span{font-size:.86rem;color:var(--muted);margin-left:4px}
 .doc{font-size:.7rem;letter-spacing:.04em;color:var(--gilt);border:1px solid var(--gilt);border-radius:3px;padding:0 4px;margin-left:4px}
 .prompt{font-family:ui-monospace,Menlo,monospace;font-size:.78rem;line-height:1.45;color:var(--muted);background:var(--paper);border:1px solid var(--line);padding:8px;border-radius:var(--r);white-space:pre-wrap;word-break:break-word}
-.guia-menu{width:min(640px,100%);max-height:85vh;overflow-y:auto}
 .hab-list{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.92rem}
 .hab-list li{display:grid;grid-template-columns:26px 1fr;gap:8px;padding:5px 0;border-bottom:1px solid var(--line)}
 .hab-list li.elite b{color:var(--gilt)}
