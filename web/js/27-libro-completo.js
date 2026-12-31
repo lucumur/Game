@@ -1,6 +1,6 @@
 /* ---------- Libro de caras unificado (Casas, Símbolos, Habilidades, Ficha con pestañas e historial) ---------- */
 const fichaHist=[];
-let fichaActual=null, perSubVista="per", facFiltro="Todas", fichaTab="resumen", guiaHab="erudicion", SIM_LOCAL={}, ESCUDOS_IMG={}, ESCUDOS_LOCAL={};
+let fichaActual=null, perSubVista="per", simFiltro=new Set(), fichaTab="resumen", guiaHab="erudicion", SIM_LOCAL={}, ESCUDOS_IMG={}, ESCUDOS_LOCAL={};
 
 function fichaIr(renderFn,reset=false){
   const f=$("#ficha");
@@ -632,13 +632,6 @@ function openFichaCasa(cid,reset=false){
 }
 
 /* ---------- Símbolos: catálogo y ficha ---------- */
-function renderSimFilter(){
-  const fs=$("#f-sim"); if(!fs)return;
-  const cur=fs.value; fs.innerHTML="";
-  fs.append(el("option",{value:""},"Todo símbolo"));
-  (SIMBOLOS||[]).forEach(s=>fs.append(el("option",{value:s.id},s.nombre)));
-  fs.value=cur;
-}
 function simIcoEl(id){
   const s=(SIMBOLOS||[]).find(x=>x.id===id)||{id,nombre:id,desc:""};
   const sp=el("span",{class:"sim-ico",title:s.desc?s.nombre+" — "+s.desc:s.nombre});
@@ -719,7 +712,7 @@ function renderSimbolos(){
         el("span",{class:"sim-meta"},el("b",{},s.nombre),el("code",{},"datos/simbolos/"+s.id+".png"),el("span",{class:"sim-desc"},s.desc||"")));
       const nUsos=(LIBRO||[]).filter(c=>simbolosDe(c).includes(s.id)).length;
       const acts=el("div",{class:"sim-acts"},
-        el("button",{type:"button",class:"btn sm",onclick:()=>{$("#f-sim").value=s.id;setPerSubVista("per")}},nUsos+" personajes"),
+        el("button",{type:"button",class:"btn sm",onclick:()=>{simFiltro=new Set([s.id]);setPerSubVista("per")}},nUsos+" personajes"),
         el("button",{type:"button",class:"btn sm",onclick:()=>inp.click()},cur?"Cambiar imagen":"Subir imagen"));
       if(OWNER&&SIM_IMG[s.id]){
         acts.append(el("button",{type:"button",class:"btn sm danger",onclick:async()=>{try{await (db||GH).doc("simbolos/"+s.id).delete();delete SIM_IMG[s.id];delete SIM_LOCAL[s.id];$("#smsg").textContent="Símbolo "+s.id+" quitado.";renderSimbolos();drawFaces()}catch(e){$("#smsg").textContent="No se pudo quitar."}}},"Quitar"));
@@ -1116,7 +1109,6 @@ $("#ccat")?.addEventListener("change",renderCasas);
 $("#cest")?.addEventListener("change",renderCasas);
 $("#f-orden")?.addEventListener("change",drawFaces);
 $("#f-res")?.addEventListener("change",drawFaces);
-$("#f-sim")?.addEventListener("change",drawFaces);
 $("#f-nac")?.addEventListener("change",drawFaces);
 $("#ns-gen")?.addEventListener("click",()=>{
   const id=$("#ns-id").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");

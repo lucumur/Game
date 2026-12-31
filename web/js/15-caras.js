@@ -29,10 +29,10 @@ function modoCarasUI(){
   const par=esPartida();
   $("#faces-title").textContent=par?"Personas que conoces":"Libro de caras";
   $("#faces-tools").hidden=par&&conocidos.size===0;
-  for(const id of ["#f-pres","#f-casa","#f-orden","#f-res","#f-sim","#f-nac"]){
+  for(const id of ["#f-pres","#f-casa","#f-orden","#f-res","#f-nac"]){
     const e=$(id); if(e)e.hidden=par;
   }
-  if($("#f-facciones"))$("#f-facciones").hidden=par;
+  if($("#f-simbolos"))$("#f-simbolos").hidden=par;
 }
 const libroDe=id=>LIBRO&&LIBRO.find(c=>c.escritorio_id===id);
 function refrescarFichaCasa(){if(typeof fichaActual==="function"&&fichaActual&&!$("#ficha").hidden)fichaActual();else if(curFichaL&&!$("#ficha").hidden)openFichaL(curFichaL)}
@@ -68,29 +68,49 @@ function nombreLibroCardEl(c){
   if(c.anio)nm.append(el("span",{class:"anio"}," "+c.anio+(c.edad?" ("+c.edad+")":"")));
   return nm;
 }
+/* Barra de símbolos: cada icono filtra, y varios a la vez se suman (Duc + Parisien = duques que viven en París).
+   Los que dejarían la lista vacía salen atenuados; los que nadie lleva a la fecha de la partida no salen. */
+function drawSimBar(list){
+  const bar=$("#f-simbolos"); if(!bar)return;
+  const foco=document.activeElement?.dataset?.sim, x=bar.querySelector(".sim-filtro")?.scrollLeft||0;
+  const cuenta=xs=>{const n={};xs.forEach(c=>new Set(simbolosDe(c)).forEach(id=>n[id]=(n[id]||0)+1));return n};
+  const enLibro=cuenta(LIBRO), ahora=cuenta(list), grupos={};
+  (SIMBOLOS||[]).forEach(s=>{if(enLibro[s.id]||simFiltro.has(s.id))(grupos[s.grupo||"Otros"] ||= []).push(s)});
+  const fila=el("div",{class:"sim-filtro"});
+  for(const[g,ss]of Object.entries(grupos))fila.append(el("div",{class:"sim-filtro-g",role:"group","aria-label":g},...ss.map(s=>{
+    const on=simFiltro.has(s.id), n=ahora[s.id]||0, ico=simIcoEl(s.id);
+    ico.removeAttribute("title");
+    const b=el("button",{type:"button",class:"sim-f","data-sim":s.id,"aria-pressed":String(on),"aria-label":s.nombre+" ("+n+")",
+      title:s.nombre+" · "+n+(s.desc?"\n"+s.desc:""),onclick:()=>{on?simFiltro.delete(s.id):simFiltro.add(s.id);drawFaces()}},ico);
+    if(!n&&!on)b.disabled=true;
+    return b;
+  })));
+  bar.replaceChildren(fila);
+  if(simFiltro.size){
+    const nom=id=>(SIMBOLOS||[]).find(s=>s.id===id)?.nombre||id;
+    bar.append(el("div",{class:"sim-filtro-act"},
+      ...[...simFiltro].map(id=>el("button",{type:"button",class:"chip","aria-label":"Quitar "+nom(id),onclick:()=>{simFiltro.delete(id);drawFaces()}},nom(id)+" ×")),
+      simFiltro.size>1?el("button",{type:"button",class:"btn sm",onclick:()=>{simFiltro.clear();drawFaces()}},"Quitar todos"):null));
+  }
+  fila.scrollLeft=x;
+  if(foco)fila.querySelector('[data-sim="'+foco+'"]')?.focus({preventScroll:true});
+}
+/* Sin orden elegido, la rejilla se agrupa por el símbolo de dignidad más alto de cada persona. */
+const DIGNIDAD_ORDEN=["rey","principe-sangre","legitimado","principe-extranjero","cardenal","duque","grande-espana","obispo","marques-conde","noble-espada","noble-toga","clero","ennoblecido","burguesia","pueblo"];
 function drawFacesLibro(){
   const par=esPartida();
   const norm=s=>typeof normTxt==="function"?normTxt(s):String(s||"").toLowerCase();
   const q=norm($("#q")?.value||"").trim(), fp=par?"":($("#f-pres")?.value||""), fc=par?"":($("#f-casa")?.value||"");
-  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fs=par?"":($("#f-sim")?.value||""), fn=par?"":($("#f-nac")?.value||"");
+  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fn=par?"":($("#f-nac")?.value||"");
   modoCarasUI();
   const hNom=id=>typeof Heraldica!=="undefined"?Heraldica.nombre(id):"";
   const pobNom=id=>typeof getPoblacion==="function"?(getPoblacion(id)?.nombre||""):"";
   const nacsTxt=c=>(c.nacionalidades||[]).map(n=>typeof getNacionalidad==="function"?(getNacionalidad(n.id)?.nombre||n.id):n.id).join(" ");
   const base=par?LIBRO.filter(caraConocida):LIBRO;
-  const facBar=$("#f-facciones");
-  if(facBar&&!par){
-    const facs=["Todas",...new Set(LIBRO.map(c=>c.faccion).filter(Boolean))];
-    if(!facs.includes(facFiltro))facFiltro="Todas";
-    facBar.innerHTML="";
-    facs.forEach(f=>facBar.append(el("button",{type:"button",class:"chip","aria-pressed":String(f===facFiltro),onclick:()=>{facFiltro=f;drawFaces()}},f)));
-  }
   const resDe=c=>Array.isArray(c.residencia)?c.residencia:c.residencia?[c.residencia]:[];
-  const list=base.filter(c=>
-    (par||facFiltro==="Todas"||c.faccion===facFiltro)
-    &&(!fp||c.presencia_versalles===fp)
+  const previa=base.filter(c=>
+    (!fp||c.presencia_versalles===fp)
     &&(!fr||resDe(c).includes(fr))
-    &&(!fs||simbolosDe(c).includes(fs))
     &&(!fn||(c.nacionalidades||[]).some(n=>n.id===fn))
     &&(!fc||(typeof Heraldica!=="undefined"&&Heraldica.coincideCasa(c,fc)))
     &&(!q||norm([
@@ -101,6 +121,8 @@ function drawFacesLibro(){
       ...(c.patrimonio||[]).map(x=>[x.nombre,x.tipo,x.nota,x.fecha,x.fuente].join(" "))
     ].join(" ")).includes(q))
   );
+  const list=par?previa:previa.filter(c=>{const ss=simbolosDe(c);return [...simFiltro].every(id=>ss.includes(id))});
+  if(!par)drawSimBar(list);
   if(ord&&typeof ORD_KEY!=="undefined"&&ORD_KEY[ord]){
     const k=ORD_KEY[ord];
     list.sort((a,b)=>k(b)-k(a)||(a.orden||0)-(b.orden||0));
@@ -123,11 +145,13 @@ function drawFacesLibro(){
   if(ord){
     const box=el("div",{class:"plates"}); list.forEach(c=>box.append(renderCard(c))); b.append(box);
   } else {
-    const grupos={}; list.forEach(c=>(grupos[c.faccion||"Sin facción"] ||= []).push(c));
-    for(const[g,cs]of Object.entries(grupos)){
+    const grupos={}; list.forEach(c=>{const ss=simbolosDe(c);(grupos[DIGNIDAD_ORDEN.find(id=>ss.includes(id))||""] ||= []).push(c)});
+    for(const g of [...DIGNIDAD_ORDEN,""]){
+      const cs=grupos[g]; if(!cs)continue;
       const box=el("div",{class:"plates"});
       cs.forEach(c=>box.append(renderCard(c)));
-      b.append(el("div",{class:"rama"},el("h3",{},g),box));
+      const s=(SIMBOLOS||[]).find(x=>x.id===g);
+      b.append(el("div",{class:"rama"},el("h3",{class:"rama-sim"},s?simIcoEl(g):null,s?s.nombre:"Otros",el("span",{class:"note"},String(cs.length))),box));
     }
   }
   if(!list.length)b.append(el("p",{class:"note"},"Nadie coincide con la búsqueda."));
