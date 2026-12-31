@@ -28690,5 +28690,1098 @@
       "valores": {},
       "nota": "Ficha inicial de Resumen (22 titulares de Francia)."
     }
+  },
+  {
+    "id": "p202",
+    "escritorio_id": "guillaume-daubenton",
+    "orden": 202,
+    "nombre": "Guillaume Daubenton",
+    "nombre_nac": "Guillaume Daubenton",
+    "sexo": "M",
+    "anio": "1648",
+    "edad": "73",
+    "nacimiento": "21/10/1648, Auxerre",
+    "muerte": "",
+    "casa": "Daubenton",
+    "casa_id": "daubenton",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Confesor de Felipe V de España",
+    "puesto": "Confesseur du roi d’Espagne",
+    "faccion": "España (Felipe V)",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "eglise"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Su familia no consta en lo leído.",
+    "simbolos": [
+      "clero",
+      "constitutionnaires"
+    ],
+    "hitos": "Jesuita. Llega a Madrid con Felipe V en diciembre de 1701 y lo confiesa hasta que Luis XIV lo llama en 1705. Pasa a Roma como asistente de Francia y trabaja con el cardenal Fabroni en la bula Unigenitus. Vuelve junto a Felipe V en 1715. En 1721 ayuda a concertar las bodas entre las dos casas de Borbón.",
+    "apodos": [
+      "le Père Daubenton"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1701",
+        "texto": "le Père Daubenton",
+        "nota": "Tratamiento usual de un eclesiástico de su clase.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Anciano menudo, de manos cuidadas y voz baja",
+      "intelecto": "Agudo; prefiere preguntar a contestar",
+      "salud": "Frágil, con el ánimo entero",
+      "temperamento": "Suave y tenaz"
+    },
+    "quiere": "Que el Rey de Francia vuelva a confesarse con un jesuita",
+    "oculta": "Escribe a París más de lo que cuenta en Madrid",
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 8,
+      "intriga": 8,
+      "diplomacia": 8,
+      "armas": 0,
+      "devocion": 7
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV",
+        "Saint-Simon, Mémoires, t. 19, cap. 12",
+        "Wikipedia (fr), «Guillaume Daubenton», como punto de partida"
+      ],
+      "valores": {},
+      "nota": "El día de nacimiento (21-10-1648) no está cotejado; el año y Auxerre, sí. Que redactara la bula lo dice Saint-Simon, hostil a los jesuitas. Futuro: muere en Madrid en agosto de 1723. Familia sin verificar."
+    },
+    "prompt": "Father Guillaume Daubenton, French Jesuit, confessor to the King of Spain, 73-year-old man, February 1722, Madrid Alcazar. Small, thin, clean-shaven face with soft voice and watchful intelligent eyes, short white hair, black skullcap. Plain black Jesuit cassock with narrow white collar, folded hands, a sealed letter under his fingers. Dark carved Spanish desk, brass brazier, winter side light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, jewels, blue sash, rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": -2,
+        "constancia": 2,
+        "inventiva": 1,
+        "pericia": 2,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "dios",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 2,
+        "rey": 1,
+        "casa": 0,
+        "riqueza": -1,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -2,
+        "vida": 0,
+        "arte": 0,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Se tiene por instrumento y cuida mucho el instrumento.",
+        "otros": "Escucha a todos y anota a pocos.",
+        "orden": "Obedece a su general y aconseja a su rey.",
+        "temple": "No levanta la voz. Vuelve a pedir lo mismo al mes siguiente.",
+        "oficio": "Ha negociado una bula y tres bodas sin salir de la sacristía.",
+        "mundo": "Prefiere un despacho pequeño con la puerta cerrada."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "dios",
+          "contra": "placer"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV",
+          "Saint-Simon, Mémoires, t. 19, cap. 12",
+          "Wikipedia (fr), «Guillaume Daubenton», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": "auxerre",
+    "ciudad_nacimiento_conf": "probable"
+  },
+  {
+    "id": "p203",
+    "escritorio_id": "claude-fleury",
+    "orden": 203,
+    "nombre": "Abate Claude Fleury",
+    "nombre_nac": "Claude Fleury",
+    "sexo": "M",
+    "anio": "1640",
+    "edad": "81",
+    "nacimiento": "06/12/1640, París",
+    "muerte": "",
+    "casa": "Fleury (de París)",
+    "casa_id": "fleury-abate",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "Un abogado",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Confesor del Rey (desde 1716); prior de Argenteuil",
+    "puesto": "Confesseur du Roi",
+    "faccion": "Neutral",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "eglise"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Hijo de un abogado; él mismo ejerció en el Parlamento de París.",
+    "simbolos": [
+      "clero",
+      "academia-francesa",
+      "cortesano"
+    ],
+    "hitos": "Alumno de los jesuitas en el colegio de Clermont y abogado del Parlamento desde 1658. Bossuet lo lleva a la Iglesia. Educa a los príncipes de Conti, al conde de Vermandois y, desde 1689, a los duques de Borgoña, de Anjou y de Berry. Académico en 1696 y prior de Argenteuil en 1706. Autor de la Historia eclesiástica. En 1716 el Regente lo elige para confesar a Luis XV porque no es de ningún partido.",
+    "apodos": [
+      "Monsieur l’abbé Fleury"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1672",
+        "texto": "Monsieur l’abbé Fleury",
+        "nota": "Tratamiento usual de un eclesiástico de su clase.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Viejo encorvado, ojos claros, dedos manchados de tinta",
+      "intelecto": "Vastísimo y ordenado",
+      "salud": "Quebrantada; un ataque lo ha dejado muy débil",
+      "temperamento": "Sencillo, callado, exacto"
+    },
+    "quiere": "Volver a sus libros y dejar al niño en buenas manos",
+    "oculta": "Teme que su sucesor deshaga en un año lo que él calló en seis",
+    "habilidades": {
+      "galanteria": 1,
+      "erudicion": 10,
+      "intriga": 1,
+      "diplomacia": 4,
+      "armas": 0,
+      "devocion": 8
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Mathieu Marais, Journal et mémoires, t. II (abril de 1722)",
+        "Wikipedia (en), «Claude Fleury», como punto de partida",
+        "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV"
+      ],
+      "valores": {},
+      "nota": "No es pariente del obispo Fleury (p08). Marais atribuye la vacante a una apoplejía, sin fecha exacta. Barbier lo da por muerto en abril de 1722, por error. Futuro: muere el 14-07-1723 en París."
+    },
+    "prompt": "Abbé Claude Fleury, French church historian and confessor to the boy King Louis XV, 81-year-old man, February 1722, Paris, Tuileries. Bent, frail, kind pale eyes, deeply lined clean-shaven face, thin white hair under a black skullcap. Modest black cassock, small white bands, ink-stained fingers resting on a folio volume. Book-lined study, grey winter window light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, jewels, blue sash, rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": -1,
+        "apetito": -2,
+        "confianza": 1,
+        "benevolencia": 2,
+        "deferencia": 1,
+        "escrupulo": 2,
+        "reactividad": -1,
+        "constancia": 2,
+        "inventiva": 1,
+        "pericia": 2,
+        "trato": -1,
+        "fantasia": 1
+      },
+      "eje": "arte",
+      "objetos": {
+        "demas": 1,
+        "propio": -1,
+        "dios": 2,
+        "rey": 1,
+        "casa": -1,
+        "riqueza": -2,
+        "gloria": 0,
+        "amor": -1,
+        "placer": -2,
+        "vida": 0,
+        "arte": 2,
+        "personas": []
+      },
+      "explica": {
+        "yo": "No pide nada y le cuesta aceptar.",
+        "otros": "Piensa bien de la gente y mal de los partidos.",
+        "orden": "Dice la verdad al Rey en voz baja.",
+        "temple": "Trabaja todos los días a la misma hora.",
+        "oficio": "Cuenta diecisiete siglos sin perder el hilo.",
+        "mundo": "Vive en sus libros y sale por deber."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "arte",
+          "contra": "placer"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "letras",
+          "pericia": 2,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Mathieu Marais, Journal et mémoires, t. II (abril de 1722)",
+          "Wikipedia (en), «Claude Fleury», como punto de partida",
+          "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "probable"
+  },
+  {
+    "id": "p204",
+    "escritorio_id": "francois-vivant",
+    "orden": 204,
+    "nombre": "François Vivant",
+    "nombre_nac": "François Vivant",
+    "sexo": "M",
+    "anio": "h. 1662",
+    "edad": "59",
+    "nacimiento": "hacia 1662",
+    "muerte": "",
+    "casa": "Vivant",
+    "casa_id": "vivant",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Doctor en teología; vicario general del cardenal de Noailles",
+    "puesto": "Vicaire général de Paris",
+    "faccion": "Neutral",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "eglise"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Su familia no consta en lo leído.",
+    "simbolos": [
+      "clero",
+      "parisino"
+    ],
+    "hitos": "Teólogo de París, párroco de Saint-Leu-Saint-Gilles y vicario general del cardenal de Noailles. En 1710 publica un tratado contra quienes acumulan beneficios. Compone himnos para el breviario de París. En 1721 acompaña al cardenal de Rohan a Roma.",
+    "apodos": [
+      "Monsieur Vivant"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1700",
+        "texto": "Monsieur Vivant",
+        "nota": "Tratamiento usual de un eclesiástico de su clase.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Rostro ancho y tranquilo, bonete de doctor",
+      "intelecto": "Preciso; discute con el texto delante",
+      "salud": "Buena",
+      "temperamento": "Conciliador con método"
+    },
+    "quiere": "Servir a dos cardenales sin tener que escoger",
+    "oculta": "Rohan le ha prometido más de lo que Noailles sabe",
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 7,
+      "intriga": 4,
+      "diplomacia": 6,
+      "armas": 0,
+      "devocion": 6
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV",
+        "Dictionnaire de théologie catholique, t. 15.2, «Vivant»"
+      ],
+      "valores": {},
+      "nota": "Edad deducida de su muerte (30-11-1739, a los 77 años). Las fechas de cada cargo no constan: es dudoso que siguiera de vicario general en 1722. Que Leclercq hable de este mismo Vivant es lo más plausible, no está probado. Futuro: canciller de la Universidad y escribe contra Le Courrayer en 1728."
+    },
+    "prompt": "François Vivant, doctor of theology of Paris, about 59-year-old man, February 1722, Paris. Broad calm clean-shaven face, steady brown eyes, grey hair to the collar, black doctor’s bonnet. Black cassock with white bands, sober black mantle, a small printed treatise in hand. Stone sacristy with oak cupboards, soft daylight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, jewels, blue sash, rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": 1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "dios",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": 1,
+        "rey": 1,
+        "casa": 0,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -1,
+        "vida": 1,
+        "arte": 1,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Sabe lo que vale y espera que otro lo diga.",
+        "otros": "Cree que dos cardenales se entienden si alguien les lleva los papeles.",
+        "orden": "Obedece a quien tiene delante.",
+        "temple": "No se enfada; aplaza.",
+        "oficio": "Encuentra siempre un precedente.",
+        "mundo": "Le gusta la compañía de los doctos."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "dios",
+          "contra": "placer"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV",
+          "Dictionnaire de théologie catholique, t. 15.2, «Vivant»"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p205",
+    "escritorio_id": "paulet-bons-enfants",
+    "orden": 205,
+    "nombre": "Señor Paulet",
+    "nombre_nac": "N. Paulet",
+    "sexo": "M",
+    "anio": "h. 1665",
+    "edad": "57",
+    "nacimiento": "hacia 1665",
+    "muerte": "",
+    "casa": "Paulet",
+    "casa_id": "paulet",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Superior del seminario de los Bons-Enfants, en París",
+    "puesto": "Supérieur du séminaire des Bons-Enfants",
+    "faccion": "Fleury",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "eglise"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Su familia no consta en lo leído.",
+    "simbolos": [
+      "clero",
+      "parisino"
+    ],
+    "hitos": "Dirige el seminario de los Bons-Enfants, en la calle Saint-Victor, la primera casa de san Vicente de Paúl. Forma párrocos. El obispo de Fréjus lo tiene en cuenta para el confesionario del Rey.",
+    "apodos": [
+      "Monsieur Paulet"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "hacia 1720",
+        "texto": "Monsieur Paulet",
+        "nota": "Tratamiento usual de un eclesiástico de su clase.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Sotana gastada, zapatos de andar",
+      "intelecto": "Práctico, sin adornos",
+      "salud": "Buena",
+      "temperamento": "Paciente y algo seco"
+    },
+    "quiere": "Que lo dejen con sus seminaristas",
+    "oculta": "Le asusta la corte y lo ha dicho",
+    "habilidades": {
+      "galanteria": 1,
+      "erudicion": 5,
+      "intriga": 1,
+      "diplomacia": 3,
+      "armas": 0,
+      "devocion": 9
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV"
+      ],
+      "valores": {},
+      "nota": "Solo consta su nombre y su cargo (Leclercq). Nombre de pila, nacimiento y carácter: estimados. Otras fuentes escriben Pollet."
+    },
+    "prompt": "Monsieur Paulet, superior of the Bons-Enfants seminary in Paris, about 57-year-old French priest, February 1722. Plain weathered clean-shaven face, patient grey eyes, short grey hair. Worn black cassock, simple white collar, wooden rosary at the belt, sturdy walking shoes. Whitewashed seminary corridor, cold morning light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, jewels, blue sash, rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": -1,
+        "apetito": -2,
+        "confianza": 1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": 2,
+        "reactividad": -1,
+        "constancia": 2,
+        "inventiva": -1,
+        "pericia": 1,
+        "trato": -1,
+        "fantasia": -1
+      },
+      "eje": "dios",
+      "objetos": {
+        "demas": 2,
+        "propio": -1,
+        "dios": 2,
+        "rey": 0,
+        "casa": -1,
+        "riqueza": -2,
+        "gloria": -1,
+        "amor": -1,
+        "placer": -2,
+        "vida": 0,
+        "arte": 0,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Le sobra casi todo.",
+        "otros": "Confía en la gente que madruga.",
+        "orden": "Cumple la regla aunque nadie mire.",
+        "temple": "Ni se impacienta ni se entusiasma.",
+        "oficio": "Enseña lo que sabe, sin inventar.",
+        "mundo": "La corte le parece ruido."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "dios",
+          "contra": "placer"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p206",
+    "escritorio_id": "chaperel",
+    "orden": 206,
+    "nombre": "Abate Chaperel",
+    "nombre_nac": "N. Chaperel",
+    "sexo": "M",
+    "anio": "h. 1660",
+    "edad": "62",
+    "nacimiento": "hacia 1660",
+    "muerte": "",
+    "casa": "Chaperel",
+    "casa_id": "chaperel",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Clérigo de la capilla del Rey",
+    "puesto": "Clerc de la chapelle du Roi",
+    "faccion": "Neutral",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "eglise"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Su familia no consta en lo leído.",
+    "simbolos": [
+      "clero",
+      "cortesano",
+      "casa-rey"
+    ],
+    "hitos": "Sirve en la capilla del Rey, donde prepara el altar y ayuda a misa. Confesó varias veces a Madame de Maintenon. Tiene licencias del cardenal de Noailles y ningún partido conocido.",
+    "apodos": [
+      "l’abbé Chaperel"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "hacia 1715",
+        "texto": "l’abbé Chaperel",
+        "nota": "Tratamiento usual de un eclesiástico de su clase.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Hombre limpio y discreto, que anda sin hacer ruido",
+      "intelecto": "Llano, con buena memoria",
+      "salud": "Buena",
+      "temperamento": "Bondadoso y prudente"
+    },
+    "quiere": "Servir en la capilla sin que se hable de él",
+    "oculta": "Sabe lo que Madame de Maintenon pensaba de sus confesores",
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 3,
+      "intriga": 2,
+      "diplomacia": 4,
+      "armas": 0,
+      "devocion": 7
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Mathieu Marais, Journal et mémoires, t. II (abril de 1722)",
+        "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV"
+      ],
+      "valores": {},
+      "nota": "Leclercq da el nombre; Marais no lo nombra, pero dice que era clérigo de la capilla y que confesó a Mme de Maintenon. Edad estimada. Futuro: el Rey se confiesa con él el 12-04-1722 y no quiere otro; recibe 1.500 libras de pensión."
+    },
+    "prompt": "Abbé Chaperel, humble cleric of the French royal chapel, about 62-year-old man, February 1722, Tuileries chapel, Paris. Gentle clean-shaven round face, discreet kind eyes, neat white hair. Black cassock under a plain white linen surplice, holding an altar candle snuffer. Candlelit side altar, soft morning light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, jewels, blue sash, rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": -1,
+        "apetito": -1,
+        "confianza": 1,
+        "benevolencia": 2,
+        "deferencia": 2,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": -1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "rey",
+      "objetos": {
+        "demas": 1,
+        "propio": 0,
+        "dios": 1,
+        "rey": 2,
+        "casa": 0,
+        "riqueza": -1,
+        "gloria": -1,
+        "amor": 0,
+        "placer": -1,
+        "vida": 1,
+        "arte": 0,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Se alegra de que no lo vean.",
+        "otros": "Trata igual a un paje y a un duque.",
+        "orden": "Hace lo que manda el ceremonial.",
+        "temple": "No se altera; ha visto morir a un Rey.",
+        "oficio": "Conoce cada vela de la capilla.",
+        "mundo": "Habla poco y bien con los niños."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "rey",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "rey",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "placer"
+        }
+      },
+      "oficios": [],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Mathieu Marais, Journal et mémoires, t. II (abril de 1722)",
+          "H. Leclercq, Histoire de la Régence, t. III (1922), cap. LV"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
   }
 ]

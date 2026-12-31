@@ -5303,6 +5303,136 @@
    "verificacion": "verificado",
    "notas": "Sucede en 1721 al fallecido jansenista Pierre de La Broue (uno de los Cuatro Obispos Apelantes de 1717), marcando el giro hacia la moderación bajo la Regencia.",
    "historico": true
+  },
+  {
+   "id": "guillaume-daubenton",
+   "nombre": "Guillaume Daubenton",
+   "titulo": "Confesseur du roi d’Espagne",
+   "rama": "Daubenton",
+   "casa_id": "daubenton",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "auxerre",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1648-10-21",
+   "edad_jun_1722": 73,
+   "parentesco": "",
+   "situacion_1722": "Confesseur du roi d’Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Jesuita. Llega a Madrid con Felipe V en diciembre de 1701 y lo confiesa hasta que Luis XIV lo llama en 1705. Pasa a Roma como asistente de Francia y trabaja con el cardenal Fabroni en la bula Unigenitus. Vuelve junto a Felipe V en 1715. En 1721 ayuda a concertar las bodas entre las dos casas de Borbón.",
+   "historico": true
+  },
+  {
+   "id": "claude-fleury",
+   "nombre": "Abate Claude Fleury",
+   "titulo": "Confesseur du Roi",
+   "rama": "Fleury (de París)",
+   "casa_id": "fleury-abate",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1640-12-06",
+   "edad_jun_1722": 81,
+   "parentesco": "Padre: Un abogado",
+   "situacion_1722": "Confesseur du Roi",
+   "presencia_versalles": "frecuenta",
+   "verificacion": "por verificar",
+   "notas": "Alumno de los jesuitas en el colegio de Clermont y abogado del Parlamento desde 1658. Bossuet lo lleva a la Iglesia. Educa a los príncipes de Conti, al conde de Vermandois y, desde 1689, a los duques de Borgoña, de Anjou y de Berry. Académico en 1696 y prior de Argenteuil en 1706. Autor de la Historia eclesiástica. En 1716 el Regente lo elige para confesar a Luis XV porque no es de ningún partido.",
+   "historico": true
+  },
+  {
+   "id": "francois-vivant",
+   "nombre": "François Vivant",
+   "titulo": "Vicaire général de Paris",
+   "rama": "Vivant",
+   "casa_id": "vivant",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1662",
+   "edad_jun_1722": 59,
+   "parentesco": "",
+   "situacion_1722": "Vicaire général de Paris",
+   "presencia_versalles": "ocasional",
+   "verificacion": "por verificar",
+   "notas": "Teólogo de París, párroco de Saint-Leu-Saint-Gilles y vicario general del cardenal de Noailles. En 1710 publica un tratado contra quienes acumulan beneficios. Compone himnos para el breviario de París. En 1721 acompaña al cardenal de Rohan a Roma.",
+   "historico": true
+  },
+  {
+   "id": "paulet-bons-enfants",
+   "nombre": "Señor Paulet",
+   "titulo": "Supérieur du séminaire des Bons-Enfants",
+   "rama": "Paulet",
+   "casa_id": "paulet",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1665",
+   "edad_jun_1722": 57,
+   "parentesco": "",
+   "situacion_1722": "Supérieur du séminaire des Bons-Enfants",
+   "presencia_versalles": "ocasional",
+   "verificacion": "por verificar",
+   "notas": "Dirige el seminario de los Bons-Enfants, en la calle Saint-Victor, la primera casa de san Vicente de Paúl. Forma párrocos. El obispo de Fréjus lo tiene en cuenta para el confesionario del Rey.",
+   "historico": true
+  },
+  {
+   "id": "chaperel",
+   "nombre": "Abate Chaperel",
+   "titulo": "Clerc de la chapelle du Roi",
+   "rama": "Chaperel",
+   "casa_id": "chaperel",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1660",
+   "edad_jun_1722": 62,
+   "parentesco": "",
+   "situacion_1722": "Clerc de la chapelle du Roi",
+   "presencia_versalles": "frecuenta",
+   "verificacion": "por verificar",
+   "notas": "Sirve en la capilla del Rey, donde prepara el altar y ayuda a misa. Confesó varias veces a Madame de Maintenon. Tiene licencias del cardenal de Noailles y ningún partido conocido.",
+   "historico": true
   }
  ]
 }
