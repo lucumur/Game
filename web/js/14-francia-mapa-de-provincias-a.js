@@ -1388,6 +1388,9 @@ function refrescarFranciaUI(){
   if(typeof current!=="undefined"&&current==="titulos"&&!$("#game")?.hidden&&typeof drawTitulos==="function"){
     drawTitulos();
   }
+  if(typeof current!=="undefined"&&current==="personajes"&&!$("#game")?.hidden&&LIBRO){
+    perSubVista==="sim"?renderSimbolos():perSubVista==="per"&&drawFaces();
+  }
   if(typeof refrescarFichaCasa==="function"&&!$("#ficha")?.hidden){
     refrescarFichaCasa();
   }

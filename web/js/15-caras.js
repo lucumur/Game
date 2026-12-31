@@ -29,7 +29,7 @@ function modoCarasUI(){
   const par=esPartida();
   $("#faces-title").textContent=par?"Personas que conoces":"Libro de caras";
   $("#faces-tools").hidden=par&&conocidos.size===0;
-  for(const id of ["#f-pres","#f-casa","#f-orden","#f-res","#f-nac"]){
+  for(const id of ["#f-pres","#f-casa","#f-orden","#f-res"]){
     const e=$(id); if(e)e.hidden=par;
   }
   if($("#f-simbolos"))$("#f-simbolos").hidden=par;
@@ -68,26 +68,30 @@ function nombreLibroCardEl(c){
   if(c.anio)nm.append(el("span",{class:"anio"}," "+c.anio+(c.edad?" ("+c.edad+")":"")));
   return nm;
 }
+/* Iconos que filtran: los símbolos de la persona y sus nacionalidades ("nac:<id>"). */
+const marcasDe=c=>simbolosDe(c).concat((c.nacionalidades||[]).map(n=>"nac:"+n.id));
 /* Barra de símbolos: cada icono filtra, y varios a la vez se suman (Duc + Parisien = duques que viven en París).
    Los que dejarían la lista vacía salen atenuados; los que nadie lleva a la fecha de la partida no salen. */
 function drawSimBar(list){
   const bar=$("#f-simbolos"); if(!bar)return;
   const foco=document.activeElement?.dataset?.sim, x=bar.querySelector(".sim-filtro")?.scrollLeft||0;
-  const cuenta=xs=>{const n={};xs.forEach(c=>new Set(simbolosDe(c)).forEach(id=>n[id]=(n[id]||0)+1));return n};
+  const cuenta=xs=>{const n={};xs.forEach(c=>new Set(marcasDe(c)).forEach(id=>n[id]=(n[id]||0)+1));return n};
   const enLibro=cuenta(LIBRO), ahora=cuenta(list), grupos={};
   (SIMBOLOS||[]).forEach(s=>{if(enLibro[s.id]||simFiltro.has(s.id))(grupos[s.grupo||"Otros"] ||= []).push(s)});
+  const nacs=NACIONALIDADES.map(n=>({id:"nac:"+n.id,nac:n.id,nombre:n.nombre})).filter(s=>enLibro[s.id]||simFiltro.has(s.id));
+  if(nacs.length)grupos["Nacionalidades"]=nacs;
   const fila=el("div",{class:"sim-filtro"});
   for(const[g,ss]of Object.entries(grupos))fila.append(el("div",{class:"sim-filtro-g",role:"group","aria-label":g},...ss.map(s=>{
-    const on=simFiltro.has(s.id), n=ahora[s.id]||0, ico=simIcoEl(s.id);
+    const on=simFiltro.has(s.id), n=ahora[s.id]||0, ico=s.nac?renderEscudoHeraldicoEl("coronas",s.nac,28):simIcoEl(s.id);
     ico.removeAttribute("title");
-    const b=el("button",{type:"button",class:"sim-f","data-sim":s.id,"aria-pressed":String(on),"aria-label":s.nombre+" ("+n+")",
+    const b=el("button",{type:"button",class:"sim-f"+(s.nac?" sim-f-nac":""),"data-sim":s.id,"aria-pressed":String(on),"aria-label":s.nombre+" ("+n+")",
       title:s.nombre+" · "+n+(s.desc?"\n"+s.desc:""),onclick:()=>{on?simFiltro.delete(s.id):simFiltro.add(s.id);drawFaces()}},ico);
     if(!n&&!on)b.disabled=true;
     return b;
   })));
   bar.replaceChildren(fila);
   if(simFiltro.size){
-    const nom=id=>(SIMBOLOS||[]).find(s=>s.id===id)?.nombre||id;
+    const nom=id=>(id.startsWith("nac:")?getNacionalidad(id.slice(4)):(SIMBOLOS||[]).find(s=>s.id===id))?.nombre||id;
     bar.append(el("div",{class:"sim-filtro-act"},
       ...[...simFiltro].map(id=>el("button",{type:"button",class:"chip","aria-label":"Quitar "+nom(id),onclick:()=>{simFiltro.delete(id);drawFaces()}},nom(id)+" ×")),
       simFiltro.size>1?el("button",{type:"button",class:"btn sm",onclick:()=>{simFiltro.clear();drawFaces()}},"Quitar todos"):null));
@@ -101,7 +105,7 @@ function drawFacesLibro(){
   const par=esPartida();
   const norm=s=>typeof normTxt==="function"?normTxt(s):String(s||"").toLowerCase();
   const q=norm($("#q")?.value||"").trim(), fp=par?"":($("#f-pres")?.value||""), fc=par?"":($("#f-casa")?.value||"");
-  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fn=par?"":($("#f-nac")?.value||"");
+  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||"");
   modoCarasUI();
   const hNom=id=>typeof Heraldica!=="undefined"?Heraldica.nombre(id):"";
   const pobNom=id=>typeof getPoblacion==="function"?(getPoblacion(id)?.nombre||""):"";
@@ -111,7 +115,6 @@ function drawFacesLibro(){
   const previa=base.filter(c=>
     (!fp||c.presencia_versalles===fp)
     &&(!fr||resDe(c).includes(fr))
-    &&(!fn||(c.nacionalidades||[]).some(n=>n.id===fn))
     &&(!fc||(typeof Heraldica!=="undefined"&&Heraldica.coincideCasa(c,fc)))
     &&(!q||norm([
       c.nombre,c.nombre_nac,(c.apodos||[]).join(" "),(c.apelaciones||[]).map(a=>a.texto).join(" "),
@@ -121,7 +124,7 @@ function drawFacesLibro(){
       ...(c.patrimonio||[]).map(x=>[x.nombre,x.tipo,x.nota,x.fecha,x.fuente].join(" "))
     ].join(" ")).includes(q))
   );
-  const list=par?previa:previa.filter(c=>{const ss=simbolosDe(c);return [...simFiltro].every(id=>ss.includes(id))});
+  const list=par?previa:previa.filter(c=>{const ss=marcasDe(c);return [...simFiltro].every(id=>ss.includes(id))});
   if(!par)drawSimBar(list);
   if(ord&&typeof ORD_KEY!=="undefined"&&ORD_KEY[ord]){
     const k=ORD_KEY[ord];
