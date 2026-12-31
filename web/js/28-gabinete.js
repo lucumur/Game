@@ -1246,7 +1246,101 @@ function gabBarreraEl(x){
   pinta();
   return el("div",{class:"gab-ali gab-jue gab-bar"},el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
+/* El visa (expediente.visa): qué conserva cada papel según su origen y qué debe el Rey con cada opción;
+   precio real de la acción y billetes en circulación; quién ganó y quién perdió.
+   {papeles:[{id,t,u,montos,tramos}], origenes:[{id,t}], coef:{papel:{origen:[n|[mín,máx] por tramo]}}, opciones:{id:{modo,deuda,t}},
+    deuda_total, mercado:[{t,iso,p (billetes),v (plata),n}], billetes:[[iso,millones]], ganaron, perdieron}. */
+function gabVisaEl(x){
+  const j=x&&x.visa;
+  if(!j||!Array.isArray(j.papeles))return null;
+  const num=n=>Math.round(n).toLocaleString("es-ES",{useGrouping:"always"});
+  const chip=(t,on,f)=>el("button",{type:"button",class:"gab-jue-chip","aria-pressed":String(on),onclick:f},t);
+  const panel=el("div",{class:"gab-jue-panel"});
+  const est={papel:j.papeles[0],monto:4,origen:j.origenes[2]?.id||j.origenes[0].id,rico:false,compra:2,vende:6};
+  let tab="papel";
+  const barra=(t,txt,a,b,cls)=>el("div",{class:"gab-visa-med"},el("span",{class:"gab-bar-cab"},el("span",{},t),el("b",{},txt)),
+    el("div",{class:"gab-jue-barra",role:"img","aria-label":t+": "+txt},el("i",{class:cls,style:"width:"+a*100+"%"}),b>a?el("i",{class:cls+" duda",style:"width:"+(b-a)*100+"%"}):null));
+  const papel=()=>{
+    const ctl=el("div",{class:"gab-visa-ctl"}), sal=el("div",{class:"gab-jue-filas","aria-live":"polite"});
+    const calc=()=>{
+      const p=est.papel, m=p.montos[Math.min(est.monto,p.montos.length-1)], uds=n=>num(n)+(p.u==="lb"?" lb":p.u==="acciones"&&Math.round(n)===1?" acción":" "+p.u);
+      let k=p.tramos.findIndex(q=>q==null||m<=q); if(k<0)k=p.tramos.length-1;
+      const c=j.coef[p.id][est.origen][k], [lo,hi]=Array.isArray(c)?c:[c,c];
+      ctl.replaceChildren(
+        el("div",{class:"gab-jue-ctl"},el("span",{},"Tengo:"),...j.papeles.map(q=>chip(q.t,q===p,()=>{est.papel=q;est.monto=Math.min(est.monto,q.montos.length-1);calc()}))),
+        el("div",{class:"gab-jue-ctl"},el("span",{},"Cuánto:"),...p.montos.map((q,i)=>chip(uds(q),q===m,()=>{est.monto=i;calc()}))),
+        el("label",{class:"gab-jue-ctl"},el("span",{},"Me viene de:"),el("select",{class:"gab-visa-sel",onchange:e=>{est.origen=e.target.value;calc()}},
+          ...j.origenes.map(o=>el("option",{value:o.id,...(o.id===est.origen?{selected:""}:{})},o.t)))),
+        el("div",{class:"gab-jue-ctl"},chip("Me hice rico con el papel",est.rico,()=>{est.rico=!est.rico;calc()})));
+      sal.replaceChildren(...(x.opciones||[]).map((o,i)=>{
+        const r=j.opciones[o.id]; if(!r)return null;
+        const f=v=>r.modo==="todo"?1:r.modo==="parte"?r.parte:v*(r.tasa&&est.rico?1-r.tasa:1), a=f(lo), b=f(hi);
+        return el("div",{class:"gab-jue-fila gab-visa-op"},
+          el("span",{},el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" "),el("strong",{},o.opcion)),
+          barra("Te queda",b>a?"de "+num(m*a)+" a "+uds(m*b):uds(m*a),a,b,"pob"),
+          barra("El Rey debe","unos "+num(r.deuda)+" millones",r.deuda/j.deuda_total,0,"ban"),
+          el("span",{class:"gab-jue-nota"},r.t));
+      }).filter(Boolean));
+    };
+    calc();
+    return [ctl,sal,j.nota_pie?el("p",{class:"gab-jue-nota"},j.nota_pie):null];
+  };
+  const NS="http://www.w3.org/2000/svg", S=(t,a,txt)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!=null)n.textContent=txt;return n;};
+  const fiebre=()=>{
+    const M=j.mercado, W=340, izq=38, der=W-8, d=s=>Date.parse(s), t0=d("1719-05-01"), t1=d("1721-02-10");
+    const X=s=>izq+(d(s)-t0)/(t1-t0)*(der-izq), caja=el("div",{}), sal=el("div",{class:"gab-visa-saldo","aria-live":"polite"});
+    const tramo=(svg,y0,h,max,marcas,rot)=>{
+      const Y=v=>y0+h-v/max*h;
+      marcas.forEach(v=>svg.append(S("line",{x1:izq,x2:der,y1:Y(v),y2:Y(v),class:"eje"}),S("text",{x:izq-5,y:Y(v)+3.5,"text-anchor":"end"},num(v))));
+      svg.append(S("text",{x:izq,y:y0-9,class:"rot"},rot));
+      return Y;
+    };
+    const linea=(pts,cls)=>S("path",{d:"M"+pts.map(p=>p.map(n=>n.toFixed(1)).join(",")).join("L"),class:cls});
+    const dibuja=()=>{
+      const svg=S("svg",{viewBox:"0 0 "+W+" 306",class:"gab-visa-graf",role:"img","aria-label":"Precio de la acción de 1719 a 1721: sube de 500 a 9.525 libras y acaba en "+num(M[M.length-1].v)+" en plata. Billetes en circulación: de 38 a 2.359 millones."});
+      const Y=tramo(svg,24,136,10000,[0,2500,5000,7500,10000],"Precio de una acción, en libras");
+      svg.append(linea(M.map(m=>[X(m.iso),Y(m.p)]),"l-papel"),linea(M.map(m=>[X(m.iso),Y(m.v)]),"l-plata"));
+      svg.append(S("text",{x:X("1720-03-20"),y:Y(9000),class:"t-papel"},"en billetes"),S("text",{x:X("1720-05-01"),y:Y(1200),"text-anchor":"end",class:"t-plata"},"en plata"));
+      [["compra","Compras"],["vende","Vendes"]].forEach(([k,t])=>{const m=M[est[k]],dx=X(m.iso);
+        svg.append(S("line",{x1:dx,x2:dx,y1:24,y2:160,class:"marca"}),S("circle",{cx:dx,cy:Y(m.v),r:4,class:"punto"}),S("text",{x:dx+(k==="compra"?-4:4),y:32,"text-anchor":k==="compra"?"end":"start",class:"t-marca"},t));});
+      const Z=tramo(svg,196,82,2500,[0,1000,2000],"Billetes en circulación, en millones");
+      const B=j.billetes.map(([f,v])=>[X(f),Z(v)]);
+      svg.append(S("path",{d:"M"+B[0][0]+","+Z(0)+"L"+B.map(p=>p.join(",")).join("L")+"L"+B[B.length-1][0]+","+Z(0)+"Z",class:"area"}),linea(B,"l-papel"));
+      [["1719-07-01","jul. 1719"],["1720-01-01","ene. 1720"],["1720-07-01","jul. 1720"],["1721-01-01","ene. 1721"]].forEach(([f,t])=>svg.append(S("line",{x1:X(f),x2:X(f),y1:278,y2:282,class:"eje"}),S("text",{x:Math.min(X(f),der-20),y:296,"text-anchor":"middle"},t)));
+      caja.replaceChildren(svg);
+      const a=M[est.compra], b=M[est.vende], r=b.v/a.v;
+      sal.replaceChildren(el("p",{},"Diez acciones cuestan ",el("b",{},num(a.v*10)+" lb")," en plata y se venden por ",el("b",{},num(b.v*10)+" lb"),". ",
+        el("strong",{class:r>=1?"gab-tru-mas":"gab-tru-menos"},r>=1.05?"Multiplicas tu dinero por "+r.toLocaleString("es-ES",{maximumFractionDigits:1})+".":r>=.95?"Te quedas como estabas.":"Pierdes "+Math.min(99,Math.round((1-r)*100))+" de cada 100 libras.")),
+        b.n||a.n?el("p",{class:"gab-jue-nota"},b.n||a.n):"");
+    };
+    const rng=(k,t)=>{const v=el("b",{},M[est[k]].t);
+      const i=el("input",{type:"range",min:"0",max:String(M.length-1),step:"1",value:String(est[k]),"aria-label":t,"aria-valuetext":M[est[k]].t,oninput:e=>{est[k]=+e.target.value;
+        if(est.vende<est.compra)est[k==="compra"?"vende":"compra"]=est[k];
+        for(const q of rs){q.v.textContent=M[est[q.k]].t;q.i.value=String(est[q.k]);q.i.setAttribute("aria-valuetext",M[est[q.k]].t)} dibuja();}});
+      return {k,v,i,el:el("label",{class:"gab-jue-ctl gab-visa-rng"},el("span",{},t+" ",v),i)};};
+    const rs=[rng("compra","Compras en"),rng("vende","Vendes en")];
+    dibuja();
+    return [caja,...rs.map(r=>r.el),sal,j.nota_mercado?el("p",{class:"gab-jue-nota"},j.nota_mercado):null];
+  };
+  const gente=()=>{
+    const g=j.ganaron||{}, vara=g.vara, ab=q=>q.id&&gabAbrirPersona(q.id);
+    const nom=q=>ab(q)?el("button",{type:"button",class:"gab-fac-nom",onclick:ab(q)},q.nombre):el("strong",{},q.nombre);
+    const fila=(q,b)=>el("div",{class:"gab-visa-gente"},q.id?gabRetratoEl(q.id,q.nombre):el("span",{}),el("div",{class:"gab-jue-fila"},
+      el("span",{class:"gab-bar-cab"},nom(q),q.v?el("b",{},(q.mas?"más de ":"")+num(q.v)+" M"):""),b,el("span",{class:"gab-jue-nota"},q.t," ",gabConfEtq(q.conf))));
+    const br=(v,cls)=>el("div",{class:"gab-jue-barra","aria-hidden":"true"},el("i",{class:cls,style:"width:"+v/vara.v*100+"%"}));
+    return [el("span",{class:"gab-exp-k"},"Ganaron"),...(g.lista||[]).map(q=>fila(q,br(q.v,"pob"))),
+      vara?el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},vara.t),el("b",{},num(vara.v)+" M")),br(vara.v,"rey")):null,
+      el("span",{class:"gab-exp-k"},"Perdieron"),...(j.perdieron||[]).map(q=>fila(q,null))];
+  };
+  const vistas={papel,fiebre,gente}, tabs=[["papel","Tu papel"],["fiebre","La fiebre"],["gente","Quién ganó"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]().filter(Boolean))};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-visa"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
 function gabMiradasEl(x){
+  const visa=gabVisaEl(x);
+  if(visa)return {tit:x.visa.titulo||"El visa",el:visa};
   const bar=gabBarreraEl(x);
   if(bar)return {tit:x.barrera.titulo||"La barrera",el:bar};
   const tru=gabTruequesEl(x);
@@ -1300,8 +1394,8 @@ function gabMapaVistasEl(x){
 function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   const pts=(lugares||[]).filter(l=>Number.isFinite(l.lat)&&Number.isFinite(l.lon));
   const box=el("figure",{class:"gab-mapa"});
-  if(!pts.length)return box;
-  const W=640,H=mapa?.marco?500:400,NS="http://www.w3.org/2000/svg";
+  if(!pts.length&&!(mapa?.globos&&mapa.marco))return box;
+  const W=640,H=mapa?.alto||(mapa?.marco?500:400),NS="http://www.w3.org/2000/svg";
   let lo0=Math.min(...pts.map(p=>p.lon)),lo1=Math.max(...pts.map(p=>p.lon));
   let la0=Math.min(...pts.map(p=>p.lat)),la1=Math.max(...pts.map(p=>p.lat));
   if(mapa?.marco)[lo0,la0,lo1,la1]=mapa.marco;
@@ -1314,7 +1408,7 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
   const X=lon=>(lon*k-(cx-w/2))/w*W, Y=lat=>((cy+h/2)-lat)/h*H;
   const svg=document.createElementNS(NS,"svg");
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.setAttribute("class","gab-mapa-svg");svg.setAttribute("role","img");
-  svg.setAttribute("aria-label","Mapa: "+pts.map(p=>p.nombre).join(", "));
+  svg.setAttribute("aria-label","Mapa: "+[...pts.map(p=>p.nombre),...(mapa?.globos||[]).map(q=>q.t+", "+q.t2+" ("+q.clase+")")].join(", "));
   const mk=(tag,at)=>{const n=document.createElementNS(NS,tag);for(const[a,v]of Object.entries(at))n.setAttribute(a,v);return n;};
   svg.append(mk("rect",{x:0,y:0,width:W,height:H,class:"gab-mapa-mar"}));
   const gTierra=mk("g",{class:"gab-mapa-tierra"}); svg.append(gTierra);
@@ -1342,6 +1436,7 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
     box.append(el("div",{class:"gab-mapa-marco"},svg,el("button",{type:"button",class:"btn sm gab-mapa-amplia",onclick:abrir},"⤢ Ampliar")));
   }
   const cap=pts.filter(p=>p.papel);
+  if(mapa?.globos)box.append(el("figcaption",{class:"gab-globo-ley"},...[...new Set(mapa.globos.map(q=>q.clase))].map(c=>el("span",{},el("i",{class:"g-"+c}),c[0].toUpperCase()+c.slice(1)))));
   if(cap.length)box.append(el("figcaption",mapa?.numeros?{class:"numeros"}:{},...cap.map(p=>el("span",{class:"gab-mapa-ley"},
     mapa?.numeros?el("b",{class:"gab-mapa-n"+(p.principal?" principal":"")+(p.estado?" e-"+p.estado:"")},String(pts.indexOf(p)+1)):null,
     el("span",{},el("strong",{},p.nombre),": "+p.papel," ",gabConfEtq(p.conf))))));
@@ -1369,6 +1464,16 @@ function gabMapaLugaresEl(lugares,mapa,ampliado=false){
     if(Array.isArray(mapa?.ruta))gTierra.append(mk("path",{d:linea(mapa.ruta),class:"gab-plano-ruta gab-mapa-ruta"}));
     /* mapa.rutas: varios caminos con su color ({clase,pts}). */
     for(const q of mapa?.rutas||[])gTierra.append(mk("path",{d:linea(q.pts),class:"gab-plano-ruta gab-mapa-ruta r-"+q.clase}));
+    /* mapa.globos: cantidades sobre el mapa; el área del círculo es proporcional a v. */
+    if(mapa?.globos){
+      const mx=Math.max(...mapa.globos.map(q=>q.v));
+      for(const q of mapa.globos){
+        const x=X(q.lon),y=Y(q.lat),r=Math.sqrt(q.v/mx)*100, g=mk("g",{class:"gab-mapa-globo g-"+q.clase});
+        g.append(mk("circle",{cx:x,cy:y,r}));
+        [q.t,q.t2].forEach((t,i)=>{const n=mk("text",{x,y:y+(i?18:-3),"text-anchor":"middle",class:i?"":"nom"});n.textContent=t;g.append(n)});
+        gRot.append(g);
+      }
+    }
     if((d.lagos||[]).length)gTierra.append(mk("path",{d:d.lagos.map(path).join(""),class:"gab-mapa-lago"}));
   });
   return box;
