@@ -1468,7 +1468,62 @@ function gabBulaEl(x){
   pinta();
   return el("div",{class:"gab-ali gab-jue gab-bul"},el("div",{class:"gab-ali-tabs"},...bs),panel);
 }
+/* Widget de un congreso (x.cortes): cómo se reparte el orden del día, qué promesas siguen sin cumplirse y cuánto hay que esperar por una herencia. */
+function gabCortesEl(x){
+  const j=x&&x.cortes;
+  if(!j||!Array.isArray(j.asuntos))return null;
+  const panel=el("div",{class:"gab-jue-panel"}), pon={}, S=j.asuntos.map(a=>a.id);
+  let tab="mesa", anos=0;
+  j.asuntos.forEach(a=>{pon[a.id]=j.modos[0].id});
+  const cod=id=>{const i=(x.opciones||[]).findIndex(o=>o.id===id);return i<0?null:el("span",{class:"gab-exp-op-cod"},gabOpcionCodigo(x,i)+" ");};
+  const chips=(op,sel,fn)=>el("div",{class:"gab-jue-ctl"},...op.map(m=>el("button",{type:"button",class:"gab-jue-chip","aria-pressed":String(m.id===sel),onclick:()=>fn(m.id)},m.t)));
+  /* Primer final cuyas condiciones se cumplen: con.<asunto>=modo exacto; min.<modo>=número mínimo de asuntos en ese modo. */
+  const final=()=>j.finales.find(f=>Object.entries(f.con||{}).every(([a,m])=>pon[a]===m)&&Object.entries(f.min||{}).every(([m,n])=>S.filter(a=>pon[a]===m).length>=n));
+  const mesa=()=>{
+    const filas=el("div",{class:"gab-con-asuntos"}), sillas=el("div",{class:"gab-con-sillas","aria-live":"polite"}), fin=el("div",{class:"gab-bul-fin","aria-live":"polite"});
+    const pinta=()=>{
+      filas.replaceChildren(...j.asuntos.map(a=>el("div",{class:"gab-bul-frase"},el("p",{},el("strong",{},a.t+". "),a.d),chips(j.modos,pon[a.id],m=>{pon[a.id]=m;pinta()}))));
+      sillas.replaceChildren(...j.cortes.map(c=>{
+        const v=j.asuntos.map(a=>[a.t,...(a.voz[pon[a.id]][c.id]||[0,""])]), n=v.reduce((s,q)=>s+q[1],0), e=n>=1?"si":n<=-3?"no":"medio";
+        const peor=v.filter(q=>q[2]).sort((p,q)=>e==="si"?q[1]-p[1]:p[1]-q[1])[0];
+        return el("div",{class:"gab-con-silla "+e},gabRetratoEl(c.p,c.t),el("div",{},el("span",{class:"gab-bar-cab"},el("strong",{},c.t),el("span",{class:"gab-tru-est","data-est":e},j.estados[e])),peor?el("p",{},peor[2]):null));
+      }));
+      const f=final();
+      fin.replaceChildren(el("div",{},el("strong",{},f.op?cod(f.op):null,f.t),el("p",{},f.d)));
+    };
+    pinta();
+    return [el("p",{class:"gab-jue-nota"},j.intro),filas,sillas,fin];
+  };
+  const deudas=()=>{
+    const D=j.deudas, mx=Math.max(...D.espera.map(q=>q[1]));
+    return [el("p",{class:"gab-jue-nota"},D.intro),
+      el("div",{class:"gab-con-deudas"},...D.filas.map(q=>el("div",{class:"gab-con-deuda"},el("span",{class:"gab-bar-cab"},el("strong",{},q.t),el("span",{class:"gab-tru-est","data-est":q.e},D.estados[q.e])),el("p",{},el("b",{},q.de+" → "+q.a+". "),q.d)))),
+      el("span",{class:"gab-exp-k"},"Meses de espera, a mediados de enero de 1722"),
+      el("div",{class:"gab-jue-filas"},...D.espera.map(q=>el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},q[0]),el("b",{},q[2])),el("div",{class:"gab-jue-barra","aria-hidden":"true"},el("i",{class:"ban",style:"width:"+q[1]/mx*100+"%"}))))),
+      el("p",{class:"gab-jue-nota"},D.nota)];
+  };
+  const herencia=()=>{
+    const H=j.herencia, hoy=Date.parse(H.hoy), caja=el("div",{class:"gab-con-casas"}), rot=el("strong",{});
+    const edad=n=>{const f=new Date(hoy), b=new Date(n);f.setUTCFullYear(f.getUTCFullYear()+anos);let e=f.getUTCFullYear()-b.getUTCFullYear();if(f.getUTCMonth()<b.getUTCMonth()||(f.getUTCMonth()===b.getUTCMonth()&&f.getUTCDate()<b.getUTCDate()))e--;return e;};
+    const pinta=()=>{
+      rot.textContent=anos?"Dentro de "+anos+(anos===1?" año":" años")+", si nadie muere antes":"Hoy";
+      caja.replaceChildren(...H.casas.map(c=>el("div",{class:"gab-jue-filas"},el("span",{class:"gab-exp-k"},c.t),...c.gente.map(q=>{const e=edad(q.n);
+        return el("div",{class:"gab-jue-fila"},el("span",{class:"gab-bar-cab"},el("span",{},q.t),el("b",{},e+" años")),el("div",{class:"gab-jue-barra","aria-hidden":"true"},el("i",{class:c.k,style:"width:"+Math.min(e,100)+"%"})),el("span",{class:"gab-jue-nota"},q.d));}))));
+    };
+    const r=el("input",{type:"range",min:"0",max:"20",step:"1",value:String(anos),"aria-label":"Años de espera",oninput:e=>{anos=+e.target.value;pinta()}});
+    pinta();
+    return [el("p",{class:"gab-jue-nota"},H.intro),el("label",{class:"gab-con-anos"},rot,r),caja,el("p",{class:"gab-jue-nota"},H.nota)];
+  };
+  const vistas={mesa,deudas,herencia}, tabs=[["mesa","Sienta a las cortes"],["deudas","Quién debe qué"],["herencia","La herencia"]];
+  const bs=tabs.map(([k,t])=>el("button",{type:"button",class:"gab-ali-tab",onclick:()=>{tab=k;pinta()}},t));
+  const pinta=()=>{bs.forEach((b,i)=>b.setAttribute("aria-pressed",String(tabs[i][0]===tab)));panel.replaceChildren(...vistas[tab]())};
+  pinta();
+  return el("div",{class:"gab-ali gab-jue gab-bul gab-con"},el("div",{class:"gab-ali-tabs"},...bs),panel);
+}
+
 function gabMiradasEl(x){
+  const con=gabCortesEl(x);
+  if(con)return {tit:x.cortes.titulo||"El congreso",el:con};
   const bul=gabBulaEl(x);
   if(bul)return {tit:x.bula.titulo||"La bula",el:bul};
   const sit=gabSitioEl(x);
