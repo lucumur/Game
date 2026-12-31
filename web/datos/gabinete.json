@@ -16416,16 +16416,17 @@
                   "membrete": "París, Compañía de las Indias, enero de 1722",
                   "antecedentes": [
                     "La Salle bajó el Misisipi en 1682 y dio el valle entero a Luis XIV, con su nombre. La colonia no empezó hasta 1699, en las playas de Biloxi, y durante veinte años tuvo más proyectos que habitantes. El financiero Crozat la recibió en 1712 y la devolvió en 1717, harto de perder dinero.",
-                    "Ese verano la tomó John Law. Su Compañía de Occidente la vendió en París como un país de minas y seda, y las acciones subieron sobre esa promesa. Para poblarla se mandaron colonos alemanes, presos, vagabundos cazados en las calles y, desde 1719, esclavos de África. Muchos murieron en la arena, esperando barcas y víveres.",
-                    "Bienville, que gobierna la colonia, eligió en 1718 un recodo del río y lo llamó Nueva Orleans, por el Regente. Luego cayó el Sistema. La Compañía sigue viva, en manos de comisarios del Rey, y tiene que decidir qué hace con lo que Law prometió."
+                    "Bienville, que gobierna la colonia, puso su capital en la bahía de la Mobile, con un fuerte, familias canadienses y los choctaws por vecinos. En 1717 un temporal cegó el puerto de la isla Dauphine, donde descargaban los navíos. Ese mismo verano John Law tomó la Luisiana y la vendió en París como un país de minas y seda.",
+                    "Vinieron colonos alemanes, presos, vagabundos cazados en las calles y, desde 1719, esclavos de África. Bienville desbrozó en 1718 un recodo del Misisipi y lo llamó Nueva Orleans, por el Regente. El río lo inundó al año siguiente. El Consejo de la colonia votó entonces contra él y se llevó la sede a la playa de Biloxi, donde murieron muchos de los recién llegados.",
+                    "Luego cayó el Sistema. La Compañía sigue viva, en manos de comisarios del Rey, que el 23 de diciembre de 1721 se han decidido por Nueva Orleans. La orden aún no ha cruzado el mar. Todavía se puede cambiar, y quienes han vivido allí no se ponen de acuerdo."
                   ],
                   "carta": {
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
-                      "Monseñor: los directores de la Compañía de las Indias han decidido trasladar la capital de la Luisiana de la costa de Biloxi a Nueva Orleans, el establecimiento que el señor de Bienville fundó hace cuatro años en un recodo del Misisipi. Bienville lo pide desde entonces.",
-                      "Nueva Orleans está en el río, a resguardo de los huracanes que barren la costa y de los navíos enemigos, y es fácil de defender. Controla el paso hacia los Illinois y el Canadá. Otros oficiales señalan que el lugar se inunda cada primavera, que el clima es malsano y que los barcos grandes no suben fácilmente el río.",
-                      "La colonia ha sufrido con la caída del Sistema. Los colonos enviados a la fuerza o atraídos por la propaganda de Law mueren de fiebres y hambre, los esclavos traídos de África escasean y la Compañía no sabe si seguirá invirtiendo en un territorio que no da beneficios.",
-                      "La Compañía pide a Vuestra Alteza que apruebe el traslado o que decida otra cosa. Con la decisión irán los víveres y los ingenieros de la próxima flota."
+                      "Monseñor: la Luisiana ha tenido dos capitales en tres años y va a tener la tercera. Los comisarios de la Compañía quieren llevar el gobierno de la playa de Biloxi a Nueva Orleans, el pueblo que el señor de Bienville fundó en un recodo del Misisipi. Bienville lo pide desde 1718.",
+                      "Nueva Orleans domina el río, y por el río se va a los Illinois y al Canadá. Pero está a treinta leguas del mar, se inundó al año de nacer y no tiene más que unas cuarenta casas. El ingeniero jefe prefiere Biloxi. Otros piden volver a la Mobile, que tiene fuerte, familias y la amistad de los choctaws.",
+                      "Hay quien aconseja no gastar un escudo más en ninguna de las tres. La colonia vive de la harina que se le manda, y cada mudanza se paga dos veces: en dinero y en gente.",
+                      "La Compañía suplica a Vuestra Alteza que confirme el traslado o que señale otro lugar. Con su respuesta saldrán los víveres, los ingenieros y la tropa."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
                     "conf": "licencia"
@@ -16444,11 +16445,11 @@
                           "id": "p165",
                           "nombre": "Antoine-Denis Raudot",
                           "papel": "Director de la Compañía, a cargo de la Luisiana",
-                          "comentario": "Leo cartas de la Luisiana desde hace años. Todas piden harina y todas mienten sobre el oro. Pongamos la ciudad en el río, donde pasa lo que haya que pasar, y sabremos por fin si pasa algo."
+                          "comentario": "Leo cartas de la Luisiana desde hace años. Todas piden harina y todas prometen minas. En el río sabremos por fin si hay algo que vender. Si no lo hay, al menos lo sabremos en una sola ciudad."
                         }
                       ],
-                      "quiere": "Una colonia rentable.",
-                      "teme": "Perder más dinero.",
+                      "quiere": "Una sede en el río y una colonia que pague lo que cuesta.",
+                      "teme": "Enterrar más dinero en la arena.",
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 5,
@@ -16456,15 +16457,17 @@
                         "membrete": "París, Compañía de las Indias, enero de 1722",
                         "destinatario": "A Su Alteza Real Monseñor el duque de Orleans, Regente del reino",
                         "parrafos": [
-                          "Monseñor: la Luisiana nos ha costado millones y no ha dado nada. Si ha de rendir, tiene que hacerlo desde el río, donde llegan los barcos y salen las pieles y el tabaco.",
-                          "Nueva Orleans está mejor situada que Biloxi: más alta, protegida de los temporales de la costa y en el camino natural del Misisipi. Los ingenieros ya han trazado las calles.",
-                          "Pedimos que se confirme Nueva Orleans como sede del gobierno y de los almacenes de la Compañía."
+                          "Monseñor: los directores no piden una ciudad hermosa, sino una que se pague. Los almacenes de Biloxi se llenan de fardos que nadie sube al río, mientras las concesiones del Misisipi escriben que no tienen azadas ni harina.",
+                          "El tabaco se da en los Natchez y el trigo en los Illinois. Todo eso baja por un solo camino, y Nueva Orleans está en él. El señor de Pauger ha sondeado la entrada: once pies en la barra un año, catorce al siguiente. Los barcos medianos pasan. A los grandes se les aligera en la boca.",
+                          "Sabemos que el sitio se moja. El señor de Pauger propone calles rectas, zanjas y un dique a lo largo del río. Cuesta menos que mantener dos almacenes, dos guarniciones y un ir y venir de barcas entre la costa y el río.",
+                          "Pedimos a Vuestra Alteza que confirme la orden de diciembre y que no se vuelva a discutir. La colonia puede vivir en un mal lugar. No puede vivir en tres."
                         ],
                         "firma": "Raudot, por los directores de la Compañía de las Indias",
                         "conf": "licencia",
-                        "frase": "Nueva Orleans está mejor situada que Biloxi: más alta, protegida de los temporales de la costa y en el camino natural del Misisipi."
+                        "frase": "La colonia puede vivir en un mal lugar. No puede vivir en tres."
                       },
-                      "nota": "Monsieur le Duc salió del Sistema con una fortuna en acciones y quiere que la Compañía vuelva a rendir. Raudot lleva desde 1717 los asuntos de la Luisiana en la dirección, hoy bajo la administración de los comisarios del Rey."
+                      "nota": "Monsieur le Duc salió del Sistema con una fortuna en acciones y quiere que la Compañía vuelva a rendir. Raudot lleva desde 1717 los asuntos de la Luisiana en la dirección, hoy bajo la administración de los comisarios del Rey.",
+                      "razon": "Ha pagado ya dos capitales. El río es la única puerta al tabaco y al trigo de los Illinois, y sin eso la Luisiana solo es un gasto."
                     },
                     {
                       "nombre": "Bienville",
@@ -16472,64 +16475,105 @@
                         {
                           "id": "p163",
                           "nombre": "Jean-Baptiste Le Moyne de Bienville",
-                          "comentario": "Elegí ese recodo del río cuando no había más que cañas. En la costa los barcos fondean lejos y los hombres mueren cerca. Quien quiera la Luisiana, que mire el Misisipi: lo demás es arena."
+                          "comentario": "Dicen que elegí un pantano. Elegí el paso: por delante corre el río, por detrás hay un lago que lleva al mar en barca. Que me enseñen otro sitio con dos puertas. El barro se quita con palas; la distancia, no."
                         }
                       ],
-                      "quiere": "La capital en el río.",
-                      "teme": "Quedarse en la costa.",
+                      "quiere": "La capital en el río, y él en ella.",
+                      "teme": "Que el Consejo de la costa vuelva a votar contra él.",
                       "conf": "probable",
                       "apoya": "a",
                       "fuerza": 2,
                       "carta": {
-                        "membrete": "Biloxi, Luisiana",
+                        "membrete": "Nueva Orleans, Luisiana, otoño de 1721",
                         "destinatario": "A los señores directores de la Compañía de las Indias",
                         "parrafos": [
-                          "Señores: fundé Nueva Orleans hace cuatro años porque es el único lugar donde el río se domina. Desde Biloxi no se ve llegar nada; desde la Nueva Orleans se ve todo.",
-                          "La costa es arena, fiebre y temporales. Los barcos grandes no entran. Seguir aquí es condenar la colonia a vivir de lo que le mandan de Francia.",
-                          "Les ruego que el traslado se haga ya, con los almacenes y la tropa."
+                          "Señores: he visto cuatro capitales en esta colonia y he ayudado a levantar las cuatro. Las tres de la costa miran al mar. Ninguna mira el país que el Rey nos ha dado.",
+                          "Quien tiene Nueva Orleans tiene el río. Un navío enemigo ha de subir treinta leguas contra la corriente y tomar una vuelta donde el viento le falta. Y no dependemos solo de la boca: por el arroyo de San Juan y el lago Pontchartrain, una barca va a Biloxi y a la Mobile en pocos días.",
+                          "Me hablarán de la crecida de 1719. Hubo medio pie de agua, y firmé el informe que lo dice. En el censo de este año la medimos mejor: tres o cuatro pulgadas. Un dique la detiene. No conozco dique contra la arena de Biloxi, donde la gente muere esperando una barca.",
+                          "La Mobile la fundó mi hermano Iberville y yo la mudé de sitio cuando se inundó. Le tengo cariño. Dejen allí un buen fuerte para los choctaws y manden aquí el gobierno."
                         ],
-                        "firma": "Le Moyne de Bienville, comandante general",
+                        "firma": "Le Moyne de Bienville, comandante general de la Luisiana",
                         "conf": "licencia",
-                        "frase": "La costa es arena, fiebre y temporales."
-                      }
+                        "frase": "Quien tiene Nueva Orleans tiene el río."
+                      },
+                      "razon": "Lleva desde 1699 en la colonia y desbrozó el lugar él mismo. Ha perdido la votación dos veces. También tiene tierras concedidas junto a la ciudad."
                     },
                     {
-                      "nombre": "Los colonos",
+                      "nombre": "Nuevo Biloxi",
                       "miembros": [
                         {
                           "id": "p164",
                           "nombre": "Pierre Le Blond de La Tour",
                           "papel": "Ingeniero jefe de la colonia; trazó el plano de Nuevo Biloxi",
-                          "comentario": "He medido las dos. En una hay que hacer diques antes que casas; en la otra ya tengo calles, almacén y rada. No defiendo la arena: defiendo no construir una capital dos veces."
+                          "comentario": "He medido los dos sitios. En uno hay que hacer diques antes que casas; en el otro ya hay almacén y fondeadero. No defiendo la arena. Defiendo no construir una capital dos veces con los mismos cuarenta obreros."
                         }
                       ],
-                      "quiere": "Tierras y abastecimiento.",
-                      "teme": "La miseria.",
+                      "quiere": "No mudarse otra vez: tierras, víveres y techo donde ya están.",
+                      "teme": "Empezar de cero en un pantano.",
                       "conf": "licencia",
                       "apoya": "b",
                       "fuerza": 1,
                       "carta": {
-                        "membrete": "Biloxi, Luisiana",
+                        "membrete": "Nuevo Biloxi, Luisiana, otoño de 1721",
                         "destinatario": "A Su Alteza Real el Regente, súplica de los habitantes",
                         "parrafos": [
-                          "Monseñor: elevo a Vuestra Alteza la súplica de los habitantes de Biloxi, y le uno mi parecer de ingeniero. Vinieron con las promesas de la Compañía; muchos murieron de hambre y de fiebres en la playa esperando los víveres.",
-                          "Nuevo Biloxi tiene ya su plano desde enero del año pasado y su rada recibe los navíos de Francia. Nueva Orleans se anega con cada crecida, y la barra de la desembocadura no deja entrar a los barcos de porte sin aligerarlos.",
-                          "Trasladar ahora la capital al río es obligar a estas gentes a empezar otra vez en un pantano, sin casas ni cosecha. Pedimos que se quede donde está hasta que haya tierras desbrozadas y abastecimiento asegurado."
+                          "Monseñor: elevo a Vuestra Alteza la súplica de los habitantes de Biloxi y le uno mi parecer de ingeniero. Vinieron con las promesas de la Compañía. A finales de enero había aquí mil doscientos cincuenta, y muchos han muerto en la playa esperando barcas y víveres.",
+                          "Los navíos de Francia fondean al abrigo de la isla de los Vaisseaux, a tres leguas. El agua es baja y hay que descargar en chalupas, es verdad. Pero se descarga. Para subir a Nueva Orleans, un barco pasa tres semanas contra la corriente, si la barra lo ha dejado entrar.",
+                          "El plano de Nuevo Biloxi está hecho y los almacenes están en pie. En Nueva Orleans cuento unas cuarenta casas y doscientas almas, en un suelo que el río cubre cuando quiere.",
+                          "Pido que el gobierno se quede donde está hasta que el dique del río exista fuera del papel. Si Vuestra Alteza manda otra cosa, obedeceré y trazaré las calles. Pero habré avisado."
                         ],
                         "firma": "Le Blond de La Tour, ingeniero jefe, por los habitantes de Biloxi",
                         "conf": "licencia",
-                        "frase": "Nueva Orleans se anega con cada crecida, y la barra de la desembocadura no deja entrar a los barcos de porte sin aligerarlos."
+                        "frase": "Pido que el gobierno se quede donde está hasta que el dique del río exista fuera del papel."
                       },
-                      "nota": "El ingeniero jefe llegó en diciembre de 1720 y presentó en enero de 1721 el plano de Nuevo Biloxi; prefiere la costa al emplazamiento del río."
+                      "nota": "El ingeniero jefe llegó en diciembre de 1720 y presentó en enero de 1721 el plano de Nuevo Biloxi. Prefiere la costa al emplazamiento del río.",
+                      "razon": "La Tour dibujó Nuevo Biloxi hace un año y allí están los almacenes y el Consejo. Mudarse es dar por perdido todo lo que ha construido."
+                    },
+                    {
+                      "nombre": "La Mobile",
+                      "miembros": [
+                        {
+                          "id": "p175",
+                          "nombre": "Charles Le Gac",
+                          "papel": "Antiguo director de la Compañía en la Luisiana",
+                          "comentario": "Estuve tres años en esa costa. La Mobile es la llave maestra de la colonia: quien la suelta entrega los choctaws al inglés. Nueva Orleans sirve para el arroz. Para el arroz no hace falta un gobierno."
+                        },
+                        {
+                          "id": "p176",
+                          "nombre": "Jean-Baptiste Dubois Duclos",
+                          "papel": "Antiguo comisario ordenador de la Luisiana; consejero en Le Cap",
+                          "comentario": "Llevé las cuentas de la Mobile. Lo que esa colonia vendió alguna vez fueron pieles, y las pieles bajaban por allí. Olviden el Misisipi unos años. El río no se va a mover; los choctaws, sí."
+                        }
+                      ],
+                      "quiere": "Que el gobierno vuelva a la Mobile, con su fuerte y sus aliados.",
+                      "teme": "Que los choctaws se pasen a los ingleses de Carolina.",
+                      "conf": "probable",
+                      "apoya": "d",
+                      "fuerza": 2,
+                      "razon": "Le Gac y Duclos han vivido allí. Para los dos, la Luisiana se sostiene por sus aliados, y los aliados están en el río de la Mobile, no en el Misisipi.",
+                      "nota": "Duclos escribió que, en vez de pensar en el Misisipi, había que volcarse en el río de la Mobile. Le Gac añadió que ese río debía seguir siendo la llave maestra de la colonia.",
+                      "carta": {
+                        "membrete": "París, enero de 1722",
+                        "destinatario": "A Su Alteza Real Monseñor el Regente, con el parecer del señor Duclos, enviado desde Le Cap",
+                        "parrafos": [
+                          "Monseñor: se discute si la capital ha de estar en un pantano o en una playa. Hay un tercer lugar, y ya fue la capital. En la Mobile hay un fuerte, familias casadas, niños nacidos allí y ganado. En junio pasado se contaron cerca de cuatrocientas cincuenta almas.",
+                          "Desde la Mobile se sube a los choctaws y a los alibamones, donde tenemos el fuerte Toulouse. Por ese camino bajan las pieles. Por ese mismo camino vienen los ingleses de Carolina con paños más baratos que los nuestros. Si el gobierno se va al Misisipi, los jefes irán a buscar sus regalos a otra casa.",
+                          "No oculto lo malo. El temporal de 1717 cegó el puerto de la isla Dauphine, y desde entonces los navíos grandes no hallan más de diez pies de agua. Habrá que buscar otro canal o descargar en barcas. En Biloxi se hace lo mismo, y en el Misisipi también.",
+                          "En cuanto a Nueva Orleans, se inunda en las grandes aguas y solo es buena para arroz, maíz y legumbres. Póngase allí un puesto, y que crezca si puede. El gobierno debe estar donde están nuestros amigos."
+                        ],
+                        "firma": "Le Gac, antiguo director de la Compañía en la Luisiana",
+                        "conf": "licencia",
+                        "frase": "El gobierno debe estar donde están nuestros amigos."
+                      }
                     }
                   ],
-                  "pregunta": "¿Dónde está la capital?",
+                  "pregunta": "¿Dónde se pone la capital de la Luisiana?",
                   "opciones": [
                     {
                       "id": "a",
                       "opcion": "Nueva Orleans",
-                      "resumen": "Traslado oficial.",
-                      "quien": "Bienville",
+                      "resumen": "El gobierno pasa al río.",
+                      "quien": "La Compañía y Bienville",
                       "historica": true,
                       "consecuencias": [
                         {
@@ -16538,7 +16582,7 @@
                         }
                       ],
                       "calificacion": "AA",
-                      "calificacion_nota": "El sitio es malo de clima pero excelente de posición: domina el río y la ruta de los Illinois, y está a cubierto de escuadras y huracanes.",
+                      "calificacion_nota": "El sitio es malo de suelo y de clima, pero excelente de posición: domina el río y la ruta de los Illinois, y una escuadra tarda en alcanzarlo.",
                       "origen": "Bienville lo pide desde que fundó Nueva Orleans en 1718; los directores de la Compañía lo aprueban.",
                       "requisitos": {
                         "texto": "la Compañía de las Indias dispuesta a invertir.",
@@ -16581,13 +16625,13 @@
                         "papel": "Comandante general de la Luisiana",
                         "conf": "establecido"
                       },
-                      "desean": "La capital en el río, donde pasa todo el comercio del Misisipi."
+                      "desean": "La capital en el río, donde pasa todo lo que baja del valle."
                     },
                     {
                       "id": "b",
                       "opcion": "Biloxi",
-                      "resumen": "Se queda en la costa.",
-                      "quien": "Otros oficiales",
+                      "resumen": "El gobierno se queda en la playa.",
+                      "quien": "Le Blond de La Tour y los habitantes de Biloxi",
                       "consecuencias": [
                         {
                           "texto": "Un puerto expuesto.",
@@ -16596,7 +16640,7 @@
                       ],
                       "calificacion": "D",
                       "calificacion_nota": "Un puerto expuesto a los huracanes y a cualquier escuadra, y lejos del río que da sentido a la colonia.",
-                      "origen": "Lo defienden oficiales instalados en la costa, que temen las crecidas del río.",
+                      "origen": "El Consejo de la colonia votó la costa a finales de 1720. El ingeniero jefe tiene ya hecho el plano y no quiere empezar otro.",
                       "requisitos": {
                         "texto": "ninguno.",
                         "situacion": [],
@@ -16682,6 +16726,7 @@
                         "destinatario": "A los señores del Consejo de Regencia",
                         "parrafos": [
                           "Señores: discutís dónde poner la capital de una colonia sin preguntaros para qué sirve. Ha devorado hombres, harina y dinero, y no ha devuelto más que prospectos.",
+                          "Oigo que un sitio se inunda, que en otro no entran los barcos y que en el tercero la gente muere en la playa. Cada uno prueba muy bien que los otros dos no valen. Yo los creo a los tres.",
                           "Déjense allí unos fuertes para que no entre el inglés y tráigase a casa lo demás. Hay provincias en el reino que están menos pobladas que las promesas de Monsieur Law."
                         ],
                         "firma": "El duque de Noailles",
@@ -16689,6 +16734,69 @@
                         "conf": "licencia"
                       },
                       "temen": "Que otro proyectista vuelva a vender el Misisipi a los franceses y que el Tesoro pague dos veces la misma ilusión."
+                    },
+                    {
+                      "id": "d",
+                      "opcion": "Volver a la Mobile",
+                      "resumen": "El gobierno regresa a su primera casa.",
+                      "quien": "Le Gac y Duclos",
+                      "consecuencias": [
+                        {
+                          "texto": "Los choctaws siguen cerca del gobierno y de sus regalos.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El Misisipi queda en manos de concesiones dispersas.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "C",
+                      "calificacion_nota": "Es la salida barata: fuerte, casas y aliados ya existen. Pero el puerto está medio cegado y el río que da sentido a la colonia queda sin gobierno.",
+                      "origen": "Duclos, que llevó las cuentas de la colonia, y Le Gac, que la dirigió hasta 1721, sostienen que el río de la Mobile vale más que el Misisipi.",
+                      "requisitos": {
+                        "texto": "paz con los choctaws y un paso practicable en la bahía.",
+                        "situacion": [
+                          "Alianza con los choctaws en pie",
+                          "Canal navegable hacia la bahía de la Mobile"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": 1
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Colonias",
+                              "delta": -1
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": 1
+                            },
+                            {
+                              "contador": "Francia–Inglaterra",
+                              "delta": -1,
+                              "eje": "lealtad"
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p175",
+                        "nombre": "Le Gac",
+                        "papel": "Antiguo director de la Compañía en la Luisiana",
+                        "conf": "establecido"
+                      },
+                      "desean": "El gobierno junto al fuerte, las familias y los pueblos aliados que traen las pieles."
                     }
                   ],
                   "pieza": {
@@ -16701,6 +16809,31 @@
                   "decision": "La capital de la Luisiana pasa a Nueva Orleans en 1722.",
                   "consecuencias": [],
                   "fuentes": [
+                    {
+                      "titulo": "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
+                      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5784511n",
+                      "nota": "Duclos y Le Gac a favor de la Mobile; crecida de 1719; orden del 23 de diciembre de 1721."
+                    },
+                    {
+                      "titulo": "Richard Campanella, Bienville's Dilemma (2008)",
+                      "url": "https://richcampanella.com/wp-content/uploads/2020/02/Bienvilles%20Dilemma_Part2_Settling%20the%20Landscape.pdf",
+                      "nota": "Lugares propuestos y censo de Nueva Orleans."
+                    },
+                    {
+                      "titulo": "François-Xavier Martin, The History of Louisiana, t. I (1827)",
+                      "url": "https://ldsgenealogy.com/LA/books/The-history-of-Louisiana-from-the-earliest-period-Volume-I-part-22.htm",
+                      "nota": "Votación de 1720 y sondeos de Pauger."
+                    },
+                    {
+                      "titulo": "Histoire de la Louisiane française: la Compagnie des Indes (Marianopolis College)",
+                      "url": "http://faculty.marianopolis.edu/c.belanger/QuebecHistory/encyclopedia/HistoiredelaLouisianefrancaise-LaCompagniedesIndes.htm",
+                      "nota": "Censo de la Mobile de junio de 1721 y colonos de Biloxi."
+                    },
+                    {
+                      "titulo": "Gordon M. Sayre, «The Founding of New Orleans: A City of Floods» (2012)",
+                      "url": "https://uncpressblog.com/2012/09/06/gordon-m-sayre-the-founding-of-new-orleans-a-city-of-floods/",
+                      "nota": "Tres semanas de río y atajo del lago."
+                    },
                     "Marcel Giraud, Histoire de la Louisiane française (1953–1974)"
                   ],
                   "codigo": "E5",
@@ -16723,46 +16856,1207 @@
                       "nombre": "Mobile",
                       "lat": 30.695,
                       "lon": -88.04,
-                      "papel": "Primer asentamiento"
+                      "papel": "Primera capital"
                     }
                   ],
                   "informe": {
-                    "titulo": "La Luisiana en cifras",
+                    "titulo": "Las tres capitales en cifras",
                     "autor": {
                       "id": "p12",
                       "nombre": "Luis Enrique de Borbón",
                       "papel": "Jefe del Consejo; gran accionista de la Compañía"
                     },
                     "parrafos": [
-                      "La Compañía de Occidente se comprometió en 1717 a llevar a la Luisiana seis mil colonos blancos y tres mil esclavos en veinticinco años. Han partido muchos barcos, pero buena parte de la gente murió en la playa de Biloxi esperando tierras y víveres.",
-                      "Nueva Orleans, fundada en 1718, está en el único punto donde el río se puede vigilar y donde los barcos de mar llegan cerca del Misisipi. El ingeniero Pauger ya ha trazado una cuadrícula de calles. Biloxi tiene mejor fondeadero para los navíos grandes, pero es arena y fiebre; Mobile queda lejos del río.",
-                      "La alternativa de abandonar la colonia ahorra dinero, pero entrega el valle a ingleses y españoles. Para la Compañía, que ahora sobrevive gracias al tabaco y al comercio de Indias, la Luisiana solo tiene sentido si produce tabaco, añil y pieles a partir del río."
+                      "La Compañía se comprometió en 1717 a llevar seis mil colonos y tres mil esclavos en veinticinco años. Ha mandado muchos barcos. Lo que falta es gente viva y asentada al final del viaje.",
+                      "Las tres capitales tienen un defecto grave cada una. A Nueva Orleans se llega por una barra incierta y tres semanas de río. En Biloxi el navío se queda a tres leguas y todo va en chalupa. La Mobile perdió su buen puerto con el temporal de 1717.",
+                      "También tienen una virtud cada una: el río, el almacén ya hecho y los aliados. Yo pondría el gobierno en el río y dejaría en la Mobile un comandante con regalos para los choctaws. Lo que no haría es pagar las tres."
                     ],
                     "cifras": [
                       {
-                        "t": "Compromiso de 1717",
-                        "v": "6.000 colonos y 3.000 esclavos en 25 años",
-                        "conf": "probable"
-                      },
-                      {
-                        "t": "Nueva Orleans",
-                        "v": "fundada en 1718 por Bienville",
+                        "t": "La Mobile (junio de 1721)",
+                        "v": "199 franceses, 15 criados, 160 esclavos africanos y 74 indios",
                         "conf": "confirmado"
                       },
                       {
-                        "t": "Plano de la ciudad",
-                        "v": "Le Blond de La Tour y Pauger (1721)",
+                        "t": "Nueva Orleans (fin de 1721)",
+                        "v": "283 blancos, 171 esclavos africanos y 21 indios",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Nuevo Biloxi (enero de 1721)",
+                        "v": "unos 1.250 colonos, casi todos de paso",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Barra del Misisipi",
+                        "v": "de 10–11 pies a 13–14 en ocho meses",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Compromiso de 1717",
+                        "v": "6.000 colonos y 3.000 esclavos en 25 años",
                         "conf": "probable"
                       }
                     ],
                     "conf": "licencia"
                   },
-                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas."
+                  "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas.",
+                  "explica": [
+                    "Todos discuten un lugar, pero cada uno piensa en una colonia distinta. Quien quiere el río imagina trigo, tabaco y barcos hasta los Illinois. Quien quiere la Mobile piensa en las pieles y en los choctaws, que cierran el paso a los ingleses. Quien quiere Biloxi solo pide no mudarse otra vez.",
+                    "Elegir una capital es decidir de qué va a vivir la Luisiana. Lo que se gaste en un sitio faltará en los otros dos."
+                  ],
+                  "mapa": {
+                    "inicial": 0,
+                    "vistas": [
+                      {
+                        "t": "La costa",
+                        "titulo": "Tres capitales en la misma costa",
+                        "nota": "Cómo llega un barco de Francia a cada una, y el atajo de Bienville por el lago.",
+                        "mapa": {
+                          "base": "golfo-1722",
+                          "marco": [
+                            -90.75,
+                            28.85,
+                            -87.05,
+                            31.45
+                          ],
+                          "alto": 520,
+                          "numeros": true,
+                          "rutas": [
+                            {
+                              "clase": "mobile",
+                              "pts": [
+                                [
+                                  -87.05,
+                                  29.25
+                                ],
+                                [
+                                  -87.7,
+                                  29.8
+                                ],
+                                [
+                                  -88.03,
+                                  30.18
+                                ],
+                                [
+                                  -88.0,
+                                  30.4
+                                ],
+                                [
+                                  -88.03,
+                                  30.66
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "biloxi",
+                              "pts": [
+                                [
+                                  -87.05,
+                                  29.1
+                                ],
+                                [
+                                  -88.2,
+                                  29.75
+                                ],
+                                [
+                                  -88.9,
+                                  30.12
+                                ],
+                                [
+                                  -88.93,
+                                  30.3
+                                ],
+                                [
+                                  -88.89,
+                                  30.39
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "rio",
+                              "pts": [
+                                [
+                                  -87.05,
+                                  28.95
+                                ],
+                                [
+                                  -88.4,
+                                  28.98
+                                ],
+                                [
+                                  -88.98,
+                                  29.0
+                                ],
+                                [
+                                  -89.414,
+                                  28.935
+                                ],
+                                [
+                                  -89.414,
+                                  28.928
+                                ],
+                                [
+                                  -89.401,
+                                  28.956
+                                ],
+                                [
+                                  -89.281,
+                                  29.1
+                                ],
+                                [
+                                  -89.261,
+                                  29.155
+                                ],
+                                [
+                                  -89.272,
+                                  29.202
+                                ],
+                                [
+                                  -89.386,
+                                  29.333
+                                ],
+                                [
+                                  -89.408,
+                                  29.349
+                                ],
+                                [
+                                  -89.507,
+                                  29.36
+                                ],
+                                [
+                                  -89.603,
+                                  29.408
+                                ],
+                                [
+                                  -89.607,
+                                  29.414
+                                ],
+                                [
+                                  -89.599,
+                                  29.449
+                                ],
+                                [
+                                  -89.61,
+                                  29.464
+                                ],
+                                [
+                                  -89.689,
+                                  29.49
+                                ],
+                                [
+                                  -89.79,
+                                  29.579
+                                ],
+                                [
+                                  -89.861,
+                                  29.621
+                                ],
+                                [
+                                  -89.938,
+                                  29.645
+                                ],
+                                [
+                                  -89.956,
+                                  29.656
+                                ],
+                                [
+                                  -89.971,
+                                  29.704
+                                ],
+                                [
+                                  -90.024,
+                                  29.764
+                                ],
+                                [
+                                  -90.024,
+                                  29.786
+                                ],
+                                [
+                                  -89.974,
+                                  29.884
+                                ],
+                                [
+                                  -89.962,
+                                  29.888
+                                ],
+                                [
+                                  -89.918,
+                                  29.876
+                                ],
+                                [
+                                  -89.916,
+                                  29.892
+                                ],
+                                [
+                                  -89.937,
+                                  29.927
+                                ],
+                                [
+                                  -89.959,
+                                  29.937
+                                ],
+                                [
+                                  -90.048,
+                                  29.956
+                                ],
+                                [
+                                  -90.057,
+                                  29.953
+                                ],
+                                [
+                                  -90.068,
+                                  29.935
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "lago",
+                              "pts": [
+                                [
+                                  -88.93,
+                                  30.33
+                                ],
+                                [
+                                  -89.4,
+                                  30.2
+                                ],
+                                [
+                                  -89.65,
+                                  30.15
+                                ],
+                                [
+                                  -89.85,
+                                  30.12
+                                ],
+                                [
+                                  -90.08,
+                                  30.03
+                                ],
+                                [
+                                  -90.07,
+                                  29.95
+                                ]
+                              ]
+                            }
+                          ],
+                          "leyenda": [
+                            {
+                              "clase": "mobile",
+                              "t": "A la Mobile"
+                            },
+                            {
+                              "clase": "biloxi",
+                              "t": "A Biloxi, en chalupa desde la isla"
+                            },
+                            {
+                              "clase": "rio",
+                              "t": "A Nueva Orleans, por el río"
+                            },
+                            {
+                              "clase": "lago",
+                              "t": "El atajo del lago, solo para barcas"
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "La Mobile",
+                            "lat": 30.695,
+                            "lon": -88.04,
+                            "papel": "Fue la capital antes que Biloxi. Fuerte, familias y ganado.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Isla Dauphine",
+                            "lat": 30.25,
+                            "lon": -88.11,
+                            "marca": [
+                              -88.33,
+                              30.0
+                            ],
+                            "papel": "Era el puerto de la Mobile. El temporal de 1717 lo cegó.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Nuevo Biloxi",
+                            "lat": 30.395,
+                            "lon": -88.885,
+                            "marca": [
+                              -88.8,
+                              30.62
+                            ],
+                            "papel": "Sede del Consejo y de los almacenes desde 1721.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Isla de los Vaisseaux",
+                            "lat": 30.21,
+                            "lon": -88.97,
+                            "marca": [
+                              -89.2,
+                              29.95
+                            ],
+                            "papel": "Fondeadero de los navíos, a tres leguas de Biloxi.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Nueva Orleans",
+                            "lat": 29.955,
+                            "lon": -90.065,
+                            "marca": [
+                              -90.3,
+                              29.8
+                            ],
+                            "principal": true,
+                            "papel": "Fundada en 1718, a treinta leguas del mar.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "La boca del río",
+                            "lat": 29.05,
+                            "lon": -89.2,
+                            "marca": [
+                              -89.62,
+                              29.02
+                            ],
+                            "papel": "La barra que Pauger ha sondeado: de diez a catorce pies.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Pensacola",
+                            "lat": 30.35,
+                            "lon": -87.28,
+                            "papel": "Tomada a España en 1719. El Rey ha prometido devolverla.",
+                            "conf": "confirmado"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "El valle",
+                        "titulo": "Qué abre cada capital",
+                        "nota": "Nueva Orleans abre el Misisipi. La Mobile abre el país de los choctaws, donde ya entran los ingleses de Carolina.",
+                        "mapa": {
+                          "base": "luisiana-1722",
+                          "marco": [
+                            -95.5,
+                            28.9,
+                            -79,
+                            39.4
+                          ],
+                          "alto": 520,
+                          "numeros": true,
+                          "rutas": [
+                            {
+                              "clase": "rio",
+                              "pts": [
+                                [
+                                  -90.111,
+                                  38.017
+                                ],
+                                [
+                                  -89.722,
+                                  37.837
+                                ],
+                                [
+                                  -89.647,
+                                  37.733
+                                ],
+                                [
+                                  -89.523,
+                                  37.679
+                                ],
+                                [
+                                  -89.523,
+                                  37.542
+                                ],
+                                [
+                                  -89.442,
+                                  37.398
+                                ],
+                                [
+                                  -89.523,
+                                  37.268
+                                ],
+                                [
+                                  -89.377,
+                                  37.047
+                                ],
+                                [
+                                  -89.275,
+                                  37.0
+                                ],
+                                [
+                                  -89.309,
+                                  37.071
+                                ],
+                                [
+                                  -89.26,
+                                  37.083
+                                ],
+                                [
+                                  -89.188,
+                                  36.981
+                                ],
+                                [
+                                  -89.124,
+                                  36.98
+                                ],
+                                [
+                                  -89.133,
+                                  36.761
+                                ],
+                                [
+                                  -89.226,
+                                  36.58
+                                ],
+                                [
+                                  -89.37,
+                                  36.633
+                                ],
+                                [
+                                  -89.466,
+                                  36.458
+                                ],
+                                [
+                                  -89.505,
+                                  36.458
+                                ],
+                                [
+                                  -89.503,
+                                  36.554
+                                ],
+                                [
+                                  -89.57,
+                                  36.556
+                                ],
+                                [
+                                  -89.531,
+                                  36.383
+                                ],
+                                [
+                                  -89.629,
+                                  36.341
+                                ],
+                                [
+                                  -89.561,
+                                  36.264
+                                ],
+                                [
+                                  -89.695,
+                                  36.247
+                                ],
+                                [
+                                  -89.614,
+                                  36.142
+                                ],
+                                [
+                                  -89.716,
+                                  36.035
+                                ],
+                                [
+                                  -89.674,
+                                  35.896
+                                ],
+                                [
+                                  -89.76,
+                                  35.909
+                                ],
+                                [
+                                  -89.784,
+                                  35.878
+                                ],
+                                [
+                                  -89.722,
+                                  35.833
+                                ],
+                                [
+                                  -89.952,
+                                  35.723
+                                ],
+                                [
+                                  -89.918,
+                                  35.548
+                                ],
+                                [
+                                  -90.012,
+                                  35.512
+                                ],
+                                [
+                                  -90.115,
+                                  35.369
+                                ],
+                                [
+                                  -90.085,
+                                  35.148
+                                ],
+                                [
+                                  -90.178,
+                                  35.13
+                                ],
+                                [
+                                  -90.222,
+                                  35.048
+                                ],
+                                [
+                                  -90.313,
+                                  35.012
+                                ],
+                                [
+                                  -90.272,
+                                  34.923
+                                ],
+                                [
+                                  -90.464,
+                                  34.828
+                                ],
+                                [
+                                  -90.478,
+                                  34.737
+                                ],
+                                [
+                                  -90.554,
+                                  34.74
+                                ],
+                                [
+                                  -90.594,
+                                  34.425
+                                ],
+                                [
+                                  -90.761,
+                                  34.352
+                                ],
+                                [
+                                  -90.771,
+                                  34.284
+                                ],
+                                [
+                                  -90.956,
+                                  34.157
+                                ],
+                                [
+                                  -90.883,
+                                  34.099
+                                ],
+                                [
+                                  -90.893,
+                                  34.043
+                                ],
+                                [
+                                  -91.093,
+                                  33.989
+                                ],
+                                [
+                                  -91.036,
+                                  33.93
+                                ],
+                                [
+                                  -91.058,
+                                  33.793
+                                ],
+                                [
+                                  -91.229,
+                                  33.681
+                                ],
+                                [
+                                  -91.152,
+                                  33.633
+                                ],
+                                [
+                                  -91.157,
+                                  33.587
+                                ],
+                                [
+                                  -91.236,
+                                  33.567
+                                ],
+                                [
+                                  -91.127,
+                                  33.478
+                                ],
+                                [
+                                  -91.182,
+                                  33.32
+                                ],
+                                [
+                                  -91.113,
+                                  33.28
+                                ],
+                                [
+                                  -91.093,
+                                  33.167
+                                ],
+                                [
+                                  -91.161,
+                                  33.119
+                                ],
+                                [
+                                  -91.168,
+                                  32.981
+                                ],
+                                [
+                                  -91.072,
+                                  32.923
+                                ],
+                                [
+                                  -91.157,
+                                  32.771
+                                ],
+                                [
+                                  -91.07,
+                                  32.711
+                                ],
+                                [
+                                  -91.166,
+                                  32.644
+                                ],
+                                [
+                                  -91.099,
+                                  32.567
+                                ],
+                                [
+                                  -91.105,
+                                  32.465
+                                ],
+                                [
+                                  -90.913,
+                                  32.31
+                                ],
+                                [
+                                  -91.032,
+                                  32.147
+                                ],
+                                [
+                                  -91.096,
+                                  32.141
+                                ],
+                                [
+                                  -91.092,
+                                  32.014
+                                ],
+                                [
+                                  -91.351,
+                                  31.841
+                                ],
+                                [
+                                  -91.436,
+                                  31.573
+                                ],
+                                [
+                                  -91.529,
+                                  31.501
+                                ],
+                                [
+                                  -91.496,
+                                  31.411
+                                ],
+                                [
+                                  -91.529,
+                                  31.293
+                                ],
+                                [
+                                  -91.648,
+                                  31.271
+                                ],
+                                [
+                                  -91.579,
+                                  31.056
+                                ],
+                                [
+                                  -91.662,
+                                  30.997
+                                ],
+                                [
+                                  -91.652,
+                                  30.948
+                                ],
+                                [
+                                  -91.521,
+                                  30.882
+                                ],
+                                [
+                                  -91.582,
+                                  30.757
+                                ],
+                                [
+                                  -91.369,
+                                  30.752
+                                ],
+                                [
+                                  -91.245,
+                                  30.569
+                                ],
+                                [
+                                  -91.282,
+                                  30.511
+                                ],
+                                [
+                                  -91.209,
+                                  30.518
+                                ],
+                                [
+                                  -91.192,
+                                  30.445
+                                ],
+                                [
+                                  -91.244,
+                                  30.364
+                                ],
+                                [
+                                  -91.157,
+                                  30.344
+                                ],
+                                [
+                                  -91.223,
+                                  30.291
+                                ],
+                                [
+                                  -91.117,
+                                  30.267
+                                ],
+                                [
+                                  -91.148,
+                                  30.196
+                                ],
+                                [
+                                  -91.046,
+                                  30.21
+                                ],
+                                [
+                                  -91.013,
+                                  30.126
+                                ],
+                                [
+                                  -90.921,
+                                  30.127
+                                ],
+                                [
+                                  -90.813,
+                                  30.009
+                                ],
+                                [
+                                  -90.501,
+                                  30.06
+                                ],
+                                [
+                                  -90.354,
+                                  29.948
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "mobile",
+                              "pts": [
+                                [
+                                  -88.04,
+                                  30.7
+                                ],
+                                [
+                                  -87.95,
+                                  31.15
+                                ],
+                                [
+                                  -87.5,
+                                  31.6
+                                ],
+                                [
+                                  -87.3,
+                                  32.1
+                                ],
+                                [
+                                  -86.8,
+                                  32.35
+                                ],
+                                [
+                                  -86.25,
+                                  32.5
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "mobile",
+                              "pts": [
+                                [
+                                  -87.95,
+                                  31.15
+                                ],
+                                [
+                                  -88.1,
+                                  31.9
+                                ],
+                                [
+                                  -88.7,
+                                  32.6
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "ingles",
+                              "pts": [
+                                [
+                                  -79.93,
+                                  32.78
+                                ],
+                                [
+                                  -81.95,
+                                  33.45
+                                ],
+                                [
+                                  -84.2,
+                                  33.2
+                                ],
+                                [
+                                  -86.1,
+                                  32.75
+                                ]
+                              ]
+                            },
+                            {
+                              "clase": "ingles",
+                              "pts": [
+                                [
+                                  -84.2,
+                                  33.2
+                                ],
+                                [
+                                  -86.6,
+                                  33.9
+                                ],
+                                [
+                                  -88.6,
+                                  34.25
+                                ]
+                              ]
+                            }
+                          ],
+                          "leyenda": [
+                            {
+                              "clase": "rio",
+                              "t": "El camino del Misisipi"
+                            },
+                            {
+                              "clase": "mobile",
+                              "t": "El camino de la Mobile"
+                            },
+                            {
+                              "clase": "ingles",
+                              "t": "Los mercaderes de Carolina"
+                            }
+                          ]
+                        },
+                        "lugares": [
+                          {
+                            "nombre": "Nueva Orleans",
+                            "lat": 29.955,
+                            "lon": -90.065,
+                            "principal": true,
+                            "papel": "La puerta del río."
+                          },
+                          {
+                            "nombre": "La Mobile",
+                            "lat": 30.695,
+                            "lon": -88.04,
+                            "papel": "La puerta de los choctaws."
+                          },
+                          {
+                            "nombre": "Los Natchez",
+                            "lat": 31.56,
+                            "lon": -91.4,
+                            "papel": "Fuerte Rosalie desde 1716 y tierras de tabaco.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Los Illinois",
+                            "lat": 38.08,
+                            "lon": -90.16,
+                            "papel": "Trigo y camino del Canadá. Fuerte de Chartres desde 1720.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Los choctaws",
+                            "lat": 32.6,
+                            "lon": -88.75,
+                            "papel": "El gran aliado del Rey en el sur."
+                          },
+                          {
+                            "nombre": "Fuerte Toulouse",
+                            "lat": 32.5,
+                            "lon": -86.25,
+                            "papel": "Entre los alibamones desde 1717. Vigila a los ingleses.",
+                            "conf": "confirmado"
+                          },
+                          {
+                            "nombre": "Los chickasaws",
+                            "lat": 34.25,
+                            "lon": -88.7,
+                            "papel": "Comercian con los ingleses y están en guerra con los franceses."
+                          },
+                          {
+                            "nombre": "Charles Town",
+                            "lat": 32.78,
+                            "lon": -79.93,
+                            "papel": "Puerto de Carolina: de aquí salen los mercaderes de pieles."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "sitio": {
+                    "titulo": "¿Dónde poner la capital?",
+                    "intro": "Di qué te importa y mira qué lugar gana. Pulsa un partido para pensar como él.",
+                    "lugares": [
+                      {
+                        "id": "n",
+                        "t": "Nueva Orleans",
+                        "op": "a"
+                      },
+                      {
+                        "id": "b",
+                        "t": "Biloxi",
+                        "op": "b"
+                      },
+                      {
+                        "id": "m",
+                        "t": "La Mobile",
+                        "op": "d"
+                      }
+                    ],
+                    "criterios": [
+                      {
+                        "id": "rio",
+                        "t": "Llegar al Misisipi",
+                        "n": [
+                          3,
+                          "está en él"
+                        ],
+                        "b": [
+                          1,
+                          "hay que ir en barca por el lago"
+                        ],
+                        "m": [
+                          0,
+                          "queda lejos y a trasmano"
+                        ]
+                      },
+                      {
+                        "id": "aliados",
+                        "t": "Tener cerca a los choctaws",
+                        "n": [
+                          1,
+                          "quedan a días de camino"
+                        ],
+                        "b": [
+                          1,
+                          "pasan de largo hacia la Mobile"
+                        ],
+                        "m": [
+                          3,
+                          "es donde reciben sus regalos"
+                        ]
+                      },
+                      {
+                        "id": "puerto",
+                        "t": "Descargar pronto el navío",
+                        "n": [
+                          1,
+                          "tres semanas de río"
+                        ],
+                        "b": [
+                          2,
+                          "tres leguas en chalupa"
+                        ],
+                        "m": [
+                          1,
+                          "puerto cegado, solo barcos chicos"
+                        ]
+                      },
+                      {
+                        "id": "casas",
+                        "t": "Usar lo que ya está hecho",
+                        "n": [
+                          1,
+                          "unas cuarenta casas"
+                        ],
+                        "b": [
+                          2,
+                          "almacenes nuevos y un plano"
+                        ],
+                        "m": [
+                          3,
+                          "fuerte, familias y ganado"
+                        ]
+                      },
+                      {
+                        "id": "seco",
+                        "t": "No inundarse",
+                        "n": [
+                          0,
+                          "el río la cubrió en 1719"
+                        ],
+                        "b": [
+                          3,
+                          "playa alta, aunque sin tierra buena"
+                        ],
+                        "m": [
+                          2,
+                          "se mudó en 1711 para salir del agua"
+                        ]
+                      },
+                      {
+                        "id": "guerra",
+                        "t": "Resistir una escuadra",
+                        "n": [
+                          3,
+                          "treinta leguas de río por medio"
+                        ],
+                        "b": [
+                          0,
+                          "playa abierta"
+                        ],
+                        "m": [
+                          1,
+                          "los españoles atacaron la isla Dauphine en 1719"
+                        ]
+                      }
+                    ],
+                    "miradas": [
+                      {
+                        "t": "La Compañía",
+                        "p": {
+                          "rio": 3,
+                          "aliados": 0,
+                          "puerto": 2,
+                          "casas": 0,
+                          "seco": 0,
+                          "guerra": 1
+                        }
+                      },
+                      {
+                        "t": "Bienville",
+                        "p": {
+                          "rio": 3,
+                          "aliados": 1,
+                          "puerto": 0,
+                          "casas": 0,
+                          "seco": 0,
+                          "guerra": 3
+                        }
+                      },
+                      {
+                        "t": "Nuevo Biloxi",
+                        "p": {
+                          "rio": 0,
+                          "aliados": 0,
+                          "puerto": 3,
+                          "casas": 2,
+                          "seco": 3,
+                          "guerra": 0
+                        }
+                      },
+                      {
+                        "t": "La Mobile",
+                        "p": {
+                          "rio": 0,
+                          "aliados": 3,
+                          "puerto": 0,
+                          "casas": 3,
+                          "seco": 1,
+                          "guerra": 1
+                        }
+                      }
+                    ],
+                    "barco": {
+                      "min": 6,
+                      "max": 18,
+                      "tope": 22,
+                      "ini": 12,
+                      "nota": "Calado: los pies de barco que van bajo el agua. Un bergantín cala unos ocho o diez; un navío cargado de la Compañía, quince o más.",
+                      "pasos": [
+                        {
+                          "t": "Nueva Orleans",
+                          "paso": "la barra del Misisipi",
+                          "lo": 10,
+                          "hi": 14,
+                          "si": "Entra y sube treinta leguas. Con el viento en contra, tres semanas o más.",
+                          "aveces": "Depende del año: Pauger halló diez u once pies, y ocho meses después trece o catorce.",
+                          "no": "No entra. Hay que pasar la carga a barcas en la boca del río."
+                        },
+                        {
+                          "t": "Biloxi",
+                          "paso": "el abrigo de la isla de los Vaisseaux",
+                          "lo": 15,
+                          "hi": 15,
+                          "si": "Fondea a resguardo de la isla. Faltan tres leguas, y todo va en chalupa.",
+                          "no": "Se queda más afuera, a merced del viento. La carga va igual en chalupa, pero más lejos."
+                        },
+                        {
+                          "t": "La Mobile",
+                          "paso": "el paso que dejó el temporal de 1717",
+                          "lo": 10,
+                          "hi": 10,
+                          "si": "Entra en la bahía y sube unas doce leguas hasta el fuerte.",
+                          "no": "No entra. Antes del temporal había veintiún pies."
+                        }
+                      ]
+                    },
+                    "gente": {
+                      "nota": "Los indios de esta cuenta son esclavos. En Biloxi se contó en enero, cuando la playa estaba llena de gente que esperaba barca.",
+                      "filas": [
+                        {
+                          "t": "Biloxi",
+                          "f": "enero de 1721",
+                          "v": [
+                            [
+                              "Colonos",
+                              1250
+                            ]
+                          ]
+                        },
+                        {
+                          "t": "Nueva Orleans",
+                          "f": "fin de 1721",
+                          "v": [
+                            [
+                              "Colonos",
+                              283
+                            ],
+                            [
+                              "Esclavos africanos",
+                              171
+                            ],
+                            [
+                              "Esclavos indios",
+                              21
+                            ]
+                          ]
+                        },
+                        {
+                          "t": "La Mobile",
+                          "f": "junio de 1721",
+                          "v": [
+                            [
+                              "Colonos",
+                              214
+                            ],
+                            [
+                              "Esclavos africanos",
+                              160
+                            ],
+                            [
+                              "Esclavos indios",
+                              74
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "nota_sitio": "Interno. Puntos 0-3 del widget: juicio de juego apoyado en el hecho que se lee al lado. Censo de la Mobile: otra lectura (Mongoula, sobre Maduell) da 241 africanos y 110 indios, quizá con los alrededores. Nueva Orleans: Campanella 283/171/21; otra transcripción difiere. Isla Dauphine: 21 pies antes y no más de 10 después del temporal (dauphinislandhistory). Biloxi: 15 pies bajo la isla (Laval, vía Le Page du Pratz). 12 leguas de la isla Dauphine al fuerte: medida en el mapa. Fechas de Duclos y Le Gac sobre la Mobile: Villiers no las da. FUTURO, no mostrar: la orden llega a la colonia en mayo-junio de 1722; huracán de septiembre de 1722; Diron manda en la Mobile en 1724."
                 },
                 "decision_corta": "Nueva Orleans capital",
                 "decision_fecha_iso": "1722-01-31",
                 "mesa_facciones": true,
-                "frase": "La colonia quiere cambiar de capital."
+                "frase": "La colonia busca capital: el río, la playa o la Mobile."
               },
               {
                 "id": "tema-reg-1722-01-unigenitus",

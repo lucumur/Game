@@ -26057,5 +26057,455 @@
         "conf": "confirmado"
       }
     ]
+  },
+  {
+    "id": "p175",
+    "escritorio_id": "charles-le-gac",
+    "orden": 175,
+    "nombre": "Charles Le Gac",
+    "nombre_nac": "Charles Le Gac",
+    "sexo": "M",
+    "anio": "h. 1680",
+    "edad": "42",
+    "nacimiento": "hacia 1680, Francia",
+    "muerte": "",
+    "casa": "Le Gac",
+    "casa_id": "le-gac",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Antiguo director de la Compañía de las Indias en la Luisiana (1718–1721)",
+    "puesto": "Ancien directeur de la Compagnie des Indes à la Louisiane",
+    "faccion": "Compañía de las Indias",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "parisino"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "service",
+      "finance"
+    ],
+    "cuna": "burguesia",
+    "cuna_conf": "probable",
+    "cuna_nota": "Hombre de comercio. No consta nobleza en lo leído.",
+    "simbolos": [
+      "burguesia",
+      "financiero",
+      "parisino",
+      "compania-indias"
+    ],
+    "hitos": "Director de la Compañía en la Luisiana de 1718 a 1721, con asiento en el Consejo de la colonia. Escribe una memoria sobre su estado. Es el adversario más tenaz de Nueva Orleans: dice que se inunda en las grandes aguas y que no hay que poner allí un almacén a ningún precio. Llama al río de la Mobile la llave maestra de la colonia.",
+    "apodos": [
+      "Monsieur Le Gac"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1718",
+        "texto": "Monsieur Le Gac",
+        "nota": "Tratamiento usual de un director de la Compañía.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Curtido por tres años de costa, vestido como un negociante de puerto",
+      "intelecto": "Práctico; piensa en fardos, fletes y raciones",
+      "salud": "Volvió de donde muchos no volvieron",
+      "temperamento": "Terco y seco; no suelta una discusión"
+    },
+    "quiere": "Que París reconozca que tenía razón sobre la Mobile",
+    "oculta": "Dirigió la colonia mientras la gente moría en la playa",
+    "habilidades": {
+      "galanteria": 2,
+      "erudicion": 4,
+      "intriga": 5,
+      "diplomacia": 4,
+      "armas": 2,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
+        "Charles Le Gac, Immigration and War: Louisiana, 1718–1721 (ed. G. R. Conrad, 1970; sin consultar)"
+      ],
+      "valores": {},
+      "nota": "Nacimiento, familia, muerte y residencia en 1722 sin localizar: 1680 es una estimación de juego. Escudo sin verificar."
+    },
+    "prompt": "Charles Le Gac, former colonial director of the Compagnie des Indes in Louisiana, about 42-year-old French merchant administrator, January 1722, Paris. Weathered, sun-marked face now paling, stubborn mouth, narrow light eyes, clean shaven, natural complexion. Plain brown wool coat with cloth buttons, buff waistcoat, simple linen cravat, modest shoulder-length brown campaign wig, no orders, no ribbon. Company office on a winter morning: a manuscript map of the Gulf coast with Mobile Bay, bundled deerskins, ledgers, a brass sounding lead. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": 1,
+        "constancia": 2,
+        "inventiva": -1,
+        "pericia": 1,
+        "trato": -1,
+        "fantasia": -1
+      },
+      "eje": "riqueza",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": 1,
+        "casa": -1,
+        "riqueza": 2,
+        "gloria": 1,
+        "amor": -2,
+        "placer": -1,
+        "vida": 1,
+        "arte": 0,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Cree que lo sabe mejor porque estuvo allí. Le molesta que decidan los que no han ido.",
+        "otros": "Sospecha de los planes de los demás, y más aún si llegan dibujados.",
+        "orden": "Obedece a la Compañía y la contradice por escrito.",
+        "temple": "Repite el mismo argumento durante años sin cambiar una coma.",
+        "oficio": "Lleva bien un almacén. No imagina una ciudad donde ve un charco.",
+        "mundo": "Prefiere una lista a una conversación."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "riqueza",
+          "contra": "amor"
+        },
+        "otros": {
+          "favor": "riqueza",
+          "contra": "demas"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "dios"
+        },
+        "temple": {
+          "favor": "riqueza",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "riqueza",
+          "contra": "arte"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "comercio",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "administracion",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "probable",
+            "nota": "Director y miembro del Consejo de la colonia"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "«El más encarnizado adversario» de Nueva Orleans después de Hubert (Villiers)"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p176",
+    "escritorio_id": "jean-baptiste-dubois-duclos",
+    "orden": 176,
+    "nombre": "Jean-Baptiste Dubois Duclos",
+    "nombre_nac": "Jean-Baptiste Dubois Duclos",
+    "sexo": "M",
+    "anio": "h. 1678",
+    "edad": "44",
+    "nacimiento": "hacia 1678, Francia",
+    "muerte": "",
+    "casa": "Dubois-Duclos",
+    "casa_id": "dubois-duclos",
+    "casa_materna_id": null,
+    "casa_alianza_id": null,
+    "padre": "",
+    "madre": "",
+    "conyuge": "",
+    "cargo": "Consejero de Le Cap y de Léogane, en Santo Domingo; antiguo comisario ordenador de la Luisiana",
+    "puesto": "Premier conseiller aux Conseils du Cap et de Léogane",
+    "faccion": "Neutral",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "provinciano"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "service",
+      "robe"
+    ],
+    "cuna": "toga",
+    "cuna_conf": "dudoso",
+    "cuna_nota": "Oficial de pluma de la Marina. Su origen familiar no consta en lo leído.",
+    "simbolos": [
+      "noble-toga",
+      "provinciano"
+    ],
+    "hitos": "Comisario ordenador de la Luisiana en 1712, con la caja y los almacenes a su cargo. Pasa con el mismo empleo a Santo Domingo en 1717, entra en el Consejo de Le Cap en 1718 y es primer consejero en Le Cap y en Léogane en 1720. Sostiene que, en vez de pensar en el Misisipi, hay que volcarse en el río de la Mobile.",
+    "apodos": [
+      "Monsieur Duclos"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1712",
+        "texto": "Monsieur Duclos",
+        "nota": "Así lo nombran los papeles de la colonia.",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Funcionario de colonia, enjuto, con ropa ligera y papeles bajo el brazo",
+      "intelecto": "Ordenado; recuerda cifras y nombres",
+      "salud": "Hecho al clima de las islas",
+      "temperamento": "Sereno, algo irónico"
+    },
+    "quiere": "Una intendencia propia en las islas",
+    "oculta": "Hace seis años que no pisa la Mobile",
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 5,
+      "intriga": 5,
+      "diplomacia": 5,
+      "armas": 1,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Généalogie et Histoire de la Caraïbe, índice de Moreau de Saint-Méry, «Duclos»",
+        "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)"
+      ],
+      "valores": {},
+      "nota": "Nacimiento, familia y estado civil sin localizar: 1678 es una estimación de juego. Futuro: intendente de Santo Domingo de 1729 a 1735; muere en Léogane el 2/12/1737. Escudo sin verificar."
+    },
+    "prompt": "Jean-Baptiste Dubois Duclos, French naval commissary and first councillor of the colonial council at Le Cap, about 44-year-old man, January 1722, Saint-Domingue. Lean tanned face, calm ironic dark eyes, clean shaven, natural complexion. Light grey linen coat with plain buttons, white waistcoat, simple cravat, short powdered bob wig, no orders, no ribbon. Shuttered colonial office in tropical morning light: account books, a letter to Paris, an old plan of Fort Louis at Mobile, a deerskin on the chair. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, armor, blue sash, heavy rouge, beard, mustache, text, watermark, frame, extra fingers",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": -1,
+        "pericia": 2,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "rey",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": 2,
+        "casa": 1,
+        "riqueza": 1,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -1,
+        "vida": 0,
+        "arte": -2,
+        "personas": []
+      },
+      "explica": {
+        "yo": "Sabe esperar un ascenso y lo pide a tiempo.",
+        "otros": "Trata a todos con cortesía y anota lo que le deben.",
+        "orden": "Sirve al Rey por medio de estados de cuentas.",
+        "temple": "No levanta la voz. Escribe otra carta.",
+        "oficio": "Pocos conocen mejor un almacén colonial. No le pidan inventar otro.",
+        "mundo": "Habla con capitanes, jefes y mercaderes. Se fía de lo que se puede contar."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "rey",
+          "contra": "amor"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "arte"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "dios"
+        },
+        "temple": {
+          "favor": "casa",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "arte"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "administracion",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "comercio",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Généalogie et Histoire de la Caraïbe, índice de Moreau de Saint-Méry"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "apetito": {
+            "conf": "probable",
+            "nota": "Ascensos de 1717, 1718 y 1720"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Carrera continua: ordenador en 1712 y 1717, primer consejero en 1720 (GHC)"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "titulo_nob": "",
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
   }
 ]

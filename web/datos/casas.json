@@ -2947,5 +2947,41 @@
     },
     "confianza": "probable",
     "fuente": "Sin armas propias localizadas; diseño temporal (burguesía médica del Languedoc)"
+  },
+  {
+    "id": "le-gac",
+    "nombre": "Le Gac",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#23455c",
+      "c2": "#efe5cd",
+      "c3": "#8a5a2b",
+      "lectura": "Mar (azul), lona (crudo) y pieles (pardo): negociantes de la Compañía"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "dubois-duclos",
+    "nombre": "Dubois-Duclos",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#2f5d3a",
+      "c2": "#f2ecdc",
+      "c3": "#2b2b3a",
+      "lectura": "Bosque (verde), papel (crudo) y tinta (negro): oficiales de pluma de la Marina"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
   }
 ]
