@@ -721,6 +721,20 @@ function renderSimbolos(){
     });
     wrap.append(el("div",{class:"rama"},el("h3",{},g),grid));
   });
+  if(NACIONALIDADES.length){
+    const grid=el("div",{class:"sim-grid"});
+    NACIONALIDADES.forEach(n=>{
+      const usos=personajesDeNacionalidad(n.id,LIBRO).todos.length, acts=escudoPobCorActs("coronas",n.id);
+      acts.classList.add("sim-acts");
+      acts.prepend(el("button",{type:"button",class:"btn sm",onclick:()=>{simFiltro=new Set(["nac:"+n.id]);setPerSubVista("per")}},usos+" personajes"));
+      grid.append(el("div",{class:"sim-card"},
+        el("button",{type:"button",class:"sim-open",onclick:()=>openFichaNacionalidad(n.id)},
+          el("span",{class:"sim-box sim-box-nac","aria-hidden":"true"},renderEscudoHeraldicoEl("coronas",n.id,78)),
+          el("span",{class:"sim-meta"},el("b",{},n.nombre),el("span",{class:"sim-desc"},n.nota||n.gentilicio||""))),
+        acts));
+    });
+    wrap.append(el("div",{class:"rama"},el("h3",{},"Nacionalidades"),grid));
+  }
 }
 function openFichaSimbolo(sid,reset=false){
   const s=(SIMBOLOS||[]).find(x=>x.id===sid); if(!s)return;
@@ -770,15 +784,6 @@ function openFichaSimbolo(sid,reset=false){
   },reset);
 }
 
-function renderNacFilter(){
-  const fn=$("#f-nac"); if(!fn||typeof NACIONALIDADES==="undefined")return;
-  const cur=fn.value; fn.innerHTML="";
-  fn.append(el("option",{value:""},"Toda nacionalidad"));
-  NACIONALIDADES.slice().sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).forEach(n=>{
-    fn.append(el("option",{value:n.id},n.nombre));
-  });
-  fn.value=cur;
-}
 function ciudadNacimientoEl(c){
   const pop=c.ciudad_nacimiento_id&&typeof getPoblacion==="function"?getPoblacion(c.ciudad_nacimiento_id):null;
   const conf=c.ciudad_nacimiento_conf;
@@ -880,7 +885,7 @@ function openFichaNacionalidad(nacId,reset=false){
           !par?el("div",{class:"row"},
             el("button",{type:"button",class:"btn sm",onclick:()=>{
               fichaCerrar();
-              if($("#f-nac"))$("#f-nac").value=nac.id;
+              simFiltro=new Set(["nac:"+nac.id]);
               if(current!=="personajes")go("personajes");
               if(typeof setPerSubVista==="function")setPerSubVista("per");
               else drawFaces();
@@ -1109,7 +1114,6 @@ $("#ccat")?.addEventListener("change",renderCasas);
 $("#cest")?.addEventListener("change",renderCasas);
 $("#f-orden")?.addEventListener("change",drawFaces);
 $("#f-res")?.addEventListener("change",drawFaces);
-$("#f-nac")?.addEventListener("change",drawFaces);
 $("#ns-gen")?.addEventListener("click",()=>{
   const id=$("#ns-id").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");
   const nom=$("#ns-nom").value.trim(), grp=$("#ns-grp").value.trim()||"Papel en la corte", desc=$("#ns-desc").value.trim();

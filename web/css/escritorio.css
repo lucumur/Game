@@ -1955,10 +1955,16 @@ button.gab-fac-nom:hover,button.gab-fac-nom:focus-visible{text-decoration:underl
 .sim-f:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .sim-f[aria-pressed="true"]{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}
 .sim-f:disabled{opacity:.25;cursor:default;border-color:var(--line)}
+.sim-f-nac{display:inline-grid;place-items:center;width:30px;border-color:transparent;background:none}
+.sim-f-nac .emblema-propio,.sim-box-nac .emblema-propio{display:block;position:relative;width:100%!important;height:100%!important}
+.sim-f-nac .emblema-propio img,.sim-box-nac .emblema-propio img{position:absolute;inset:0;width:100%;height:100%;border-radius:0;object-fit:contain}
+.sim-acts.fr-escudo-acts{margin:0}
+.sim-acts .status:empty{display:none}
 .sim-filtro-act{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
 .rama-sim{display:flex;align-items:center;gap:8px}
 .rama-sim .sim-ico{width:26px;height:26px}
 @media(max-width:640px){
   .sim-filtro{flex-wrap:nowrap;overflow-x:auto;padding:3px 3px 8px}
   .sim-f{width:40px;height:40px}
+  .sim-f-nac{width:36px}
 }
