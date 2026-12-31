@@ -16424,8 +16424,8 @@
                     "destinatario": "A Su Alteza Real Monseñor el Regente",
                     "parrafos": [
                       "Monseñor: la Luisiana ha tenido dos capitales en tres años y va a tener la tercera. Los comisarios de la Compañía quieren llevar el gobierno de la playa de Biloxi a Nueva Orleans, el pueblo que el señor de Bienville fundó en un recodo del Misisipi. Bienville lo pide desde 1718.",
-                      "Nueva Orleans domina el río, y por el río se va a los Illinois y al Canadá. Pero está a treinta leguas del mar, se inundó al año de nacer y no tiene más que unas cuarenta casas. El ingeniero jefe prefiere Biloxi. Otros piden volver a la Mobile, que tiene fuerte, familias y la amistad de los choctaws.",
-                      "Hay quien aconseja no gastar un escudo más en ninguna de las tres. La colonia vive de la harina que se le manda, y cada mudanza se paga dos veces: en dinero y en gente.",
+                      "Nueva Orleans domina el río, y por el río se va a los Illinois y al Canadá. Pero está a treinta leguas del mar, se inundó al año de nacer y no tiene más que unas cuarenta casas. El ingeniero jefe prefiere Biloxi. El señor de Pauger propone gobernar desde la boca misma del río, en La Balise. El señor Hubert quiere subirla a los Natchez, noventa leguas más adentro. Otros piden volver a la Mobile, que tiene fuerte, familias y la amistad de los choctaws.",
+                      "Hay quien aconseja no gastar un escudo más en ninguna de ellas. La colonia vive de la harina que se le manda, y cada mudanza se paga dos veces: en dinero y en gente.",
                       "La Compañía suplica a Vuestra Alteza que confirme el traslado o que señale otro lugar. Con su respuesta saldrán los víveres, los ingenieros y la tropa."
                     ],
                     "firma": "De Vuestra Alteza Real el muy humilde servidor",
@@ -16564,6 +16564,80 @@
                         "firma": "Le Gac, antiguo director de la Compañía en la Luisiana",
                         "conf": "licencia",
                         "frase": "El gobierno debe estar donde están nuestros amigos."
+                      }
+                    },
+                    {
+                      "nombre": "La Balise",
+                      "miembros": [
+                        {
+                          "id": "p177",
+                          "nombre": "Adrien de Pauger",
+                          "papel": "Ingeniero de la Compañía; trazó Nueva Orleans y levantó la baliza",
+                          "comentario": "He trazado las calles de Nueva Orleans y no reniego de ellas. Pero una ciudad que ningún barco encuentra es un dibujo. Primero la luz en la boca, luego el puerto, y detrás la ciudad."
+                        },
+                        {
+                          "id": "p20",
+                          "nombre": "Conde de Toulouse",
+                          "papel": "Almirante de Francia; la isla lleva su nombre",
+                          "comentario": "He perdido más barcos por una costa mal señalada que por el enemigo. Un puerto con luz y cañones en la entrada del río es asunto de Marina. Lo de vivir sobre barro, que lo expliquen los ingenieros."
+                        }
+                      ],
+                      "quiere": "El gobierno, el puerto y una luz en la boca del río, con Nueva Orleans como ciudad fuerte detrás.",
+                      "teme": "Una capital a la que los navíos no sepan entrar.",
+                      "conf": "licencia",
+                      "apoya": "e",
+                      "fuerza": 3,
+                      "razon": "Pauger ha sondeado la boca y ha levantado allí una baliza de sesenta y dos pies. Quien manda en ese punto ve llegar a todos y decide quién sube.",
+                      "nota": "«Balise» es la señal que guía a los barcos, y ha dado nombre al puesto. La isla se llama también Toulouse, por el almirante.",
+                      "carta": {
+                        "membrete": "La Balise, isla Toulouse, boca del Misisipi, otoño de 1721",
+                        "destinatario": "A Su Alteza Real Monseñor el Regente",
+                        "parrafos": [
+                          "Monseñor: escribo desde la puerta de la Luisiana, que hasta este año no tenía ni aldaba. La costa es tan baja que un piloto la pisa antes de verla. He levantado una baliza de sesenta y dos pies, y ahora se la distingue a varias leguas. Faltan los fuegos de noche, que la Compañía mandó poner en 1719.",
+                          "Delante de la isla hay dieciocho pies de agua, más que en Biloxi y mucho más que en la Mobile. El navío grande puede descargar aquí y volverse a Francia. Las barcas suben la carga a Nueva Orleans. La barra de al lado se puede ahondar: basta guiar los troncos flotantes en forma de dique y cerrar las otras bocas con barcos viejos.",
+                          "No pido que se abandone Nueva Orleans. La he trazado yo. Pido que cada una haga su oficio: aquí el gobierno, el puerto, el fuerte y la aduana; allá los almacenes, las familias y el trigo. Quien tome una sin la otra no habrá tomado nada.",
+                          "Vuestra Alteza oirá que la isla es pequeña y blanda, y es cierto. Habrá que clavar pilotes y traer hasta la piedra. Costará. Pero un gobierno que está treinta leguas arriba se entera de los navíos cuando ya se han perdido."
+                        ],
+                        "firma": "De Pauger, ingeniero de la Compañía de las Indias",
+                        "conf": "licencia",
+                        "frase": "Quien tome una sin la otra no habrá tomado nada."
+                      }
+                    },
+                    {
+                      "nombre": "Los Natchez",
+                      "miembros": [
+                        {
+                          "id": "p178",
+                          "nombre": "Marc-Antoine Hubert",
+                          "papel": "Comisario ordenador de la Luisiana; dueño de una concesión en los Natchez",
+                          "comentario": "Yo también creí en Nueva Orleans, hasta que la vi bajo el agua. Subí los almacenes a los Natchez y la gente vino detrás. Dirán que defiendo mi tierra. La compré porque es la mejor."
+                        },
+                        {
+                          "id": "p179",
+                          "nombre": "Antoine-Simon Le Page du Pratz",
+                          "papel": "Colono en los Natchez desde 1720",
+                          "comentario": "Mi tierra es negra y ligera, y el aire es sano. Aprendo la lengua de los natchez y su Gran Sol me ha mandado un médico. Francia puede crecer aquí, si se acuerda de que la casa ya tenía dueño."
+                        }
+                      ],
+                      "quiere": "Una capital en el corazón del valle, con familias, trigo y tabaco.",
+                      "teme": "Que Francia se quede en la orilla y el país lo pueblen los ingleses.",
+                      "conf": "probable",
+                      "apoya": "f",
+                      "fuerza": 3,
+                      "razon": "Hubert votó por los Natchez en el Consejo de 1720. Es tierra alta, fértil y sana, y allí tiene él su concesión, con ochenta esclavos. El interés y el argumento van juntos.",
+                      "nota": "Hubert proponía poner la sede en los Natchez y limpiar el río de Iberville para que las barcas de Biloxi pudieran subir. Antes había defendido Nueva Orleans.",
+                      "carta": {
+                        "membrete": "Los Natchez, Luisiana, otoño de 1721",
+                        "destinatario": "A Su Alteza Real Monseñor el Regente",
+                        "parrafos": [
+                          "Monseñor: llevamos veintidós años en la Luisiana y seguimos en la playa, con un pie en la barca. El Rey no nos dio una costa. Nos dio un valle más grande que Francia, y hay que entrar en él.",
+                          "Los Natchez están en alto, sobre el río. No se inundan, el calor aprieta menos y la tierra es negra. El tabaco se da sin trabajo y el trigo promete. Cuando el agua cubrió Nueva Orleans, en 1719, fue aquí donde vinieron sus vecinos. No hizo falta ninguna orden.",
+                          "Desde aquí se da la mano a los Illinois y, por ellos, al Canadá. Pónganse un gobernador, una iglesia, una escuela y familias de labradores, y en veinte años habrá una provincia francesa donde hoy hay un fuerte de estacas. En la costa solo habrá un almacén.",
+                          "Los navíos no suben hasta aquí: la carga hará ciento veinte leguas en barca. Y la tierra es de los natchez, gente numerosa y orgullosa, con un Gran Sol al que obedecen. Con regalos y palabra cumplida, son vecinos. Sin eso, ninguna capital dura."
+                        ],
+                        "firma": "Hubert, comisario ordenador de la Luisiana",
+                        "conf": "licencia",
+                        "frase": "El Rey no nos dio una costa. Nos dio un valle más grande que Francia, y hay que entrar en él."
                       }
                     }
                   ],
@@ -16726,7 +16800,7 @@
                         "destinatario": "A los señores del Consejo de Regencia",
                         "parrafos": [
                           "Señores: discutís dónde poner la capital de una colonia sin preguntaros para qué sirve. Ha devorado hombres, harina y dinero, y no ha devuelto más que prospectos.",
-                          "Oigo que un sitio se inunda, que en otro no entran los barcos y que en el tercero la gente muere en la playa. Cada uno prueba muy bien que los otros dos no valen. Yo los creo a los tres.",
+                          "Oigo que un sitio se inunda, que en otro no entran los barcos y que en el tercero la gente muere en la playa. Cada uno prueba muy bien que los demás no valen. Yo los creo a todos.",
                           "Déjense allí unos fuertes para que no entre el inglés y tráigase a casa lo demás. Hay provincias en el reino que están menos pobladas que las promesas de Monsieur Law."
                         ],
                         "firma": "El duque de Noailles",
@@ -16797,6 +16871,126 @@
                         "conf": "establecido"
                       },
                       "desean": "El gobierno junto al fuerte, las familias y los pueblos aliados que traen las pieles."
+                    },
+                    {
+                      "id": "e",
+                      "opcion": "La Balise, con Nueva Orleans detrás",
+                      "resumen": "Gobierno, puerto y faro en la boca del río; ciudad fuerte río arriba.",
+                      "quien": "Pauger y el conde de Toulouse",
+                      "consecuencias": [
+                        {
+                          "texto": "Los navíos encuentran la boca y descargan sin cruzar la barra.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "El gobierno vive sobre pilotes, lejos de los colonos.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "B",
+                      "calificacion_nota": "El puerto y la luz son una idea excelente, y dejan a Nueva Orleans hacer de ciudad. Poner también el gobierno en una isla de barro sale caro y lo deja solo ante el mar.",
+                      "origen": "Pauger sondeó la boca en 1721 y levantó una baliza de sesenta y dos pies. De ahí a pedir puerto, fuerte y gobierno hay un paso.",
+                      "requisitos": {
+                        "texto": "un ingeniero que conozca la boca, y dinero para dos plazas a la vez.",
+                        "situacion": [
+                          "Baliza en pie en la boca del Misisipi",
+                          "Nueva Orleans poblada y con almacenes"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": -2
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Comercio",
+                              "delta": 2
+                            },
+                            {
+                              "contador": "Colonias",
+                              "delta": 1
+                            },
+                            {
+                              "contador": "Tesoro",
+                              "delta": -1
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p177",
+                        "nombre": "Pauger",
+                        "papel": "Ingeniero de la Compañía en la Luisiana",
+                        "conf": "probable"
+                      },
+                      "desean": "Una luz que se vea desde el mar, un puerto para navíos grandes y una ciudad fuerte que lo respalde."
+                    },
+                    {
+                      "id": "f",
+                      "opcion": "Los Natchez",
+                      "resumen": "El gobierno sube al corazón del valle.",
+                      "quien": "Hubert y los colonos de los Natchez",
+                      "consecuencias": [
+                        {
+                          "texto": "Las familias siguen al gobierno y se asientan en tierra alta.",
+                          "conf": "licencia"
+                        },
+                        {
+                          "texto": "La paz con los natchez pasa a ser asunto de vida o muerte.",
+                          "conf": "licencia"
+                        }
+                      ],
+                      "calificacion": "AA",
+                      "calificacion_nota": "La mejor tierra y el aire más sano, en medio del valle: aquí Francia puede echar raíces. Queda lejos de los navíos y depende de que los natchez quieran seguir siendo vecinos.",
+                      "origen": "Hubert lo defendió ante el Consejo de la colonia en 1720, contra Bienville y contra los partidarios de la costa.",
+                      "requisitos": {
+                        "texto": "paz con el Gran Sol de los natchez y familias dispuestas a subir el río.",
+                        "situacion": [
+                          "Paz con los natchez",
+                          "Barcas para subir la carga desde la costa"
+                        ],
+                        "agente": null
+                      },
+                      "puntajes": {
+                        "inmediatos": {
+                          "horizonte_meses": 2,
+                          "efectos": [
+                            {
+                              "contador": "Tesoro",
+                              "delta": -2
+                            }
+                          ]
+                        },
+                        "prolongados": {
+                          "horizonte_meses": 24,
+                          "efectos": [
+                            {
+                              "contador": "Colonias",
+                              "delta": 3
+                            },
+                            {
+                              "contador": "Comercio",
+                              "delta": -1
+                            }
+                          ]
+                        }
+                      },
+                      "apoyador": {
+                        "id": "p178",
+                        "nombre": "Hubert",
+                        "papel": "Comisario ordenador de la Luisiana",
+                        "conf": "establecido"
+                      },
+                      "desean": "Una colonia de labradores y familias, con su iglesia y su escuela, en la mejor tierra del río."
                     }
                   ],
                   "pieza": {
@@ -16813,6 +17007,11 @@
                       "titulo": "Marc de Villiers, Histoire de la fondation de la Nouvelle-Orléans (1917)",
                       "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5784511n",
                       "nota": "Duclos y Le Gac a favor de la Mobile; crecida de 1719; orden del 23 de diciembre de 1721."
+                    },
+                    {
+                      "titulo": "«Early Aids to Navigation at the Mouth of the Mississippi River», Proceedings, U.S. Naval Institute (1944)",
+                      "url": "https://www.usni.org/magazines/proceedings/1944/march/early-aids-navigation-mouth-mississippi-river",
+                      "nota": "Orden de 1719 sobre los fuegos, baliza de 62 pies y nombre de isla Toulouse."
                     },
                     {
                       "titulo": "Richard Campanella, Bienville's Dilemma (2008)",
@@ -16834,7 +17033,17 @@
                       "url": "https://uncpressblog.com/2012/09/06/gordon-m-sayre-the-founding-of-new-orleans-a-city-of-floods/",
                       "nota": "Tres semanas de río y atajo del lago."
                     },
-                    "Marcel Giraud, Histoire de la Louisiane française (1953–1974)"
+                    "Marcel Giraud, Histoire de la Louisiane française (1953–1974)",
+                    {
+                      "titulo": "The French Natchez Settlement (M. Litschi, University of North Carolina, 2011)",
+                      "url": "https://archaeology.sites.unc.edu/wp-content/uploads/sites/187/2016/12/The-French-Natchez-Settlement-2011-Litschi.pdf",
+                      "nota": "Hubert y los Natchez como capital, según Dumont; fuerte Rosalie."
+                    },
+                    {
+                      "titulo": "Le Page du Pratz, Histoire de la Louisiane (1758)",
+                      "url": "https://www.gutenberg.org/cache/epub/9153/pg9153-images.html",
+                      "nota": "Tierra, aire y distancias de los Natchez."
+                    }
                   ],
                   "codigo": "E5",
                   "nota_apoyos": "Calificaciones, apoyos, fuerza y puntajes: valores de juego (usuario, 2026-12-15). Opciones con conf licencia son contrafactuales: nadie las propuso. Requisitos del agente: solo internos (REGLAS §0).",
@@ -16860,7 +17069,7 @@
                     }
                   ],
                   "informe": {
-                    "titulo": "Las tres capitales en cifras",
+                    "titulo": "Las capitales en cifras",
                     "autor": {
                       "id": "p12",
                       "nombre": "Luis Enrique de Borbón",
@@ -16868,8 +17077,8 @@
                     },
                     "parrafos": [
                       "La Compañía se comprometió en 1717 a llevar seis mil colonos y tres mil esclavos en veinticinco años. Ha mandado muchos barcos. Lo que falta es gente viva y asentada al final del viaje.",
-                      "Las tres capitales tienen un defecto grave cada una. A Nueva Orleans se llega por una barra incierta y tres semanas de río. En Biloxi el navío se queda a tres leguas y todo va en chalupa. La Mobile perdió su buen puerto con el temporal de 1717.",
-                      "También tienen una virtud cada una: el río, el almacén ya hecho y los aliados. Yo pondría el gobierno en el río y dejaría en la Mobile un comandante con regalos para los choctaws. Lo que no haría es pagar las tres."
+                      "Cada sitio tiene un defecto grave. A Nueva Orleans se llega por una barra incierta y tres semanas de río. En Biloxi el navío se queda a tres leguas y todo va en chalupa. La Mobile perdió su buen puerto con el temporal de 1717. La Balise tiene agua de sobra y casi ninguna tierra. Los Natchez tienen la mejor tierra y el camino más largo.",
+                      "También tiene cada uno su virtud: el río, el almacén ya hecho, los aliados, la luz y la tierra. Yo pondría el gobierno en Nueva Orleans, dejaría un comandante en la Mobile, pagaría los fuegos de La Balise y mandaría labradores a los Natchez. Lo que no haría es pagar cinco capitales."
                     ],
                     "cifras": [
                       {
@@ -16893,6 +17102,16 @@
                         "conf": "confirmado"
                       },
                       {
+                        "t": "La Balise",
+                        "v": "baliza de 62 pies (1721) y 18 pies de agua ante la isla",
+                        "conf": "confirmado"
+                      },
+                      {
+                        "t": "Los Natchez",
+                        "v": "a unas 90 leguas de Nueva Orleans, río arriba",
+                        "conf": "confirmado"
+                      },
+                      {
                         "t": "Compromiso de 1717",
                         "v": "6.000 colonos y 3.000 esclavos en 25 años",
                         "conf": "probable"
@@ -16902,16 +17121,16 @@
                   },
                   "nota_comentarios": "Comentarios de partidarios y valedores: ficción plausible del juego, no citas.",
                   "explica": [
-                    "Todos discuten un lugar, pero cada uno piensa en una colonia distinta. Quien quiere el río imagina trigo, tabaco y barcos hasta los Illinois. Quien quiere la Mobile piensa en las pieles y en los choctaws, que cierran el paso a los ingleses. Quien quiere Biloxi solo pide no mudarse otra vez.",
-                    "Elegir una capital es decidir de qué va a vivir la Luisiana. Lo que se gaste en un sitio faltará en los otros dos."
+                    "Todos discuten un lugar, pero cada uno piensa en una colonia distinta. Quien quiere el río imagina trigo, tabaco y barcos hasta los Illinois. Quien quiere la Mobile piensa en las pieles y en los choctaws, que cierran el paso a los ingleses. Quien quiere La Balise piensa en los navíos: sin una luz en la boca, no llega ninguno. Quien quiere los Natchez piensa en familias, viñas y campanarios: otra Francia tierra adentro. Quien quiere Biloxi solo pide no mudarse otra vez.",
+                    "Elegir una capital es decidir de qué va a vivir la Luisiana. La Balise es la única que no excluye a otra: necesita una Nueva Orleans fuerte a su espalda. Por eso también es la más cara."
                   ],
                   "mapa": {
                     "inicial": 0,
                     "vistas": [
                       {
                         "t": "La costa",
-                        "titulo": "Tres capitales en la misma costa",
-                        "nota": "Cómo llega un barco de Francia a cada una, y el atajo de Bienville por el lago.",
+                        "titulo": "Cuatro capitales posibles en la misma costa",
+                        "nota": "Cómo llega un barco de Francia a cada una. El círculo es lo que alcanza a guiar la baliza en un día claro.",
                         "mapa": {
                           "base": "golfo-1722",
                           "marco": [
@@ -16985,24 +17204,8 @@
                                   28.98
                                 ],
                                 [
-                                  -88.98,
-                                  29.0
-                                ],
-                                [
-                                  -89.414,
-                                  28.935
-                                ],
-                                [
-                                  -89.414,
-                                  28.928
-                                ],
-                                [
-                                  -89.401,
-                                  28.956
-                                ],
-                                [
-                                  -89.281,
-                                  29.1
+                                  -89.02,
+                                  29.06
                                 ],
                                 [
                                   -89.261,
@@ -17156,6 +17359,17 @@
                             {
                               "clase": "lago",
                               "t": "El atajo del lago, solo para barcas"
+                            },
+                            {
+                              "clase": "alcance",
+                              "t": "Desde donde se ve la baliza"
+                            }
+                          ],
+                          "alcance": [
+                            {
+                              "lon": -89.1,
+                              "lat": 29.1,
+                              "km": 23.5
                             }
                           ]
                         },
@@ -17213,15 +17427,16 @@
                             "conf": "confirmado"
                           },
                           {
-                            "nombre": "La boca del río",
-                            "lat": 29.05,
-                            "lon": -89.2,
+                            "nombre": "La Balise",
+                            "lat": 29.1,
+                            "lon": -89.1,
                             "marca": [
                               -89.62,
                               29.02
                             ],
-                            "papel": "La barra que Pauger ha sondeado: de diez a catorce pies.",
-                            "conf": "confirmado"
+                            "papel": "Isla en la boca del río, con una baliza de 62 pies y dieciocho pies de agua delante.",
+                            "conf": "confirmado",
+                            "principal": true
                           },
                           {
                             "nombre": "Pensacola",
@@ -17235,7 +17450,7 @@
                       {
                         "t": "El valle",
                         "titulo": "Qué abre cada capital",
-                        "nota": "Nueva Orleans abre el Misisipi. La Mobile abre el país de los choctaws, donde ya entran los ingleses de Carolina.",
+                        "nota": "Nueva Orleans abre el Misisipi y los Natchez están en su centro. La Mobile abre el país de los choctaws, donde ya entran los ingleses de Carolina.",
                         "mapa": {
                           "base": "luisiana-1722",
                           "marco": [
@@ -17762,8 +17977,9 @@
                             "nombre": "Los Natchez",
                             "lat": 31.56,
                             "lon": -91.4,
-                            "papel": "Fuerte Rosalie desde 1716 y tierras de tabaco.",
-                            "conf": "confirmado"
+                            "papel": "Tierra alta y fértil, a unas noventa leguas de Nueva Orleans. Fuerte Rosalie desde 1716.",
+                            "conf": "confirmado",
+                            "principal": true
                           },
                           {
                             "nombre": "Los Illinois",
@@ -17819,6 +18035,16 @@
                         "id": "m",
                         "t": "La Mobile",
                         "op": "d"
+                      },
+                      {
+                        "id": "z",
+                        "t": "La Balise y Nueva Orleans",
+                        "op": "e"
+                      },
+                      {
+                        "id": "na",
+                        "t": "Los Natchez",
+                        "op": "f"
                       }
                     ],
                     "criterios": [
@@ -17836,6 +18062,14 @@
                         "m": [
                           0,
                           "queda lejos y a trasmano"
+                        ],
+                        "z": [
+                          3,
+                          "tiene la boca y la ciudad"
+                        ],
+                        "na": [
+                          3,
+                          "están en medio del valle"
                         ]
                       },
                       {
@@ -17852,6 +18086,14 @@
                         "m": [
                           3,
                           "es donde reciben sus regalos"
+                        ],
+                        "z": [
+                          0,
+                          "es el punto más lejano"
+                        ],
+                        "na": [
+                          1,
+                          "los choctaws quedan lejos, al este"
                         ]
                       },
                       {
@@ -17868,6 +18110,14 @@
                         "m": [
                           1,
                           "puerto cegado, solo barcos chicos"
+                        ],
+                        "z": [
+                          3,
+                          "dieciocho pies al abrigo de la isla"
+                        ],
+                        "na": [
+                          0,
+                          "ciento veinte leguas de río en barca"
                         ]
                       },
                       {
@@ -17884,6 +18134,14 @@
                         "m": [
                           3,
                           "fuerte, familias y ganado"
+                        ],
+                        "z": [
+                          1,
+                          "una baliza y las cuarenta casas de arriba"
+                        ],
+                        "na": [
+                          1,
+                          "un fuerte de estacas y unas concesiones"
                         ]
                       },
                       {
@@ -17900,6 +18158,14 @@
                         "m": [
                           2,
                           "se mudó en 1711 para salir del agua"
+                        ],
+                        "z": [
+                          0,
+                          "isla de barro, sobre pilotes"
+                        ],
+                        "na": [
+                          3,
+                          "están en alto, sobre el río"
                         ]
                       },
                       {
@@ -17916,6 +18182,86 @@
                         "m": [
                           1,
                           "los españoles atacaron la isla Dauphine en 1719"
+                        ],
+                        "z": [
+                          3,
+                          "un fuerte en la boca y una ciudad detrás"
+                        ],
+                        "na": [
+                          3,
+                          "ninguna escuadra llega tan arriba"
+                        ]
+                      },
+                      {
+                        "id": "luz",
+                        "t": "Ver y guiar a los navíos",
+                        "n": [
+                          0,
+                          "el mar queda a treinta leguas"
+                        ],
+                        "b": [
+                          1,
+                          "solo ve los que ya han llegado a la isla"
+                        ],
+                        "m": [
+                          1,
+                          "ve la bahía, no la ruta del río"
+                        ],
+                        "z": [
+                          3,
+                          "la baliza se ve a cinco o seis leguas"
+                        ],
+                        "na": [
+                          0,
+                          "el mar queda a ciento veinte leguas"
+                        ]
+                      },
+                      {
+                        "id": "gasto",
+                        "t": "Gastar poco",
+                        "n": [
+                          2,
+                          "una sola plaza, casi toda por hacer"
+                        ],
+                        "b": [
+                          3,
+                          "no hay que mudar nada"
+                        ],
+                        "m": [
+                          2,
+                          "fuerte y casas ya pagados"
+                        ],
+                        "z": [
+                          0,
+                          "dos plazas que pagar"
+                        ],
+                        "na": [
+                          1,
+                          "hay que subirlo todo contra la corriente"
+                        ]
+                      },
+                      {
+                        "id": "tierra",
+                        "t": "Poblar tierra adentro",
+                        "n": [
+                          1,
+                          "tierra baja y mojada"
+                        ],
+                        "b": [
+                          0,
+                          "arena"
+                        ],
+                        "m": [
+                          1,
+                          "suelo pobre junto a la bahía"
+                        ],
+                        "z": [
+                          1,
+                          "solo cuenta la tierra de Nueva Orleans"
+                        ],
+                        "na": [
+                          3,
+                          "tierra negra, tabaco y aire sano"
                         ]
                       }
                     ],
@@ -17928,7 +18274,10 @@
                           "puerto": 2,
                           "casas": 0,
                           "seco": 0,
-                          "guerra": 1
+                          "guerra": 1,
+                          "luz": 0,
+                          "gasto": 3,
+                          "tierra": 1
                         }
                       },
                       {
@@ -17939,7 +18288,10 @@
                           "puerto": 0,
                           "casas": 0,
                           "seco": 0,
-                          "guerra": 3
+                          "guerra": 3,
+                          "luz": 0,
+                          "gasto": 2,
+                          "tierra": 0
                         }
                       },
                       {
@@ -17950,7 +18302,10 @@
                           "puerto": 3,
                           "casas": 2,
                           "seco": 3,
-                          "guerra": 0
+                          "guerra": 0,
+                          "luz": 0,
+                          "gasto": 2,
+                          "tierra": 0
                         }
                       },
                       {
@@ -17961,13 +18316,44 @@
                           "puerto": 0,
                           "casas": 3,
                           "seco": 1,
-                          "guerra": 1
+                          "guerra": 1,
+                          "luz": 0,
+                          "gasto": 1,
+                          "tierra": 0
+                        }
+                      },
+                      {
+                        "t": "La Balise",
+                        "p": {
+                          "rio": 2,
+                          "aliados": 0,
+                          "puerto": 3,
+                          "casas": 0,
+                          "seco": 1,
+                          "guerra": 2,
+                          "luz": 3,
+                          "gasto": 0,
+                          "tierra": 0
+                        }
+                      },
+                      {
+                        "t": "Los Natchez",
+                        "p": {
+                          "rio": 3,
+                          "aliados": 0,
+                          "puerto": 1,
+                          "casas": 0,
+                          "seco": 3,
+                          "guerra": 1,
+                          "luz": 0,
+                          "gasto": 0,
+                          "tierra": 3
                         }
                       }
                     ],
                     "barco": {
                       "min": 6,
-                      "max": 18,
+                      "max": 20,
                       "tope": 22,
                       "ini": 12,
                       "nota": "Calado: los pies de barco que van bajo el agua. Un bergantín cala unos ocho o diez; un navío cargado de la Compañía, quince o más.",
@@ -17980,6 +18366,14 @@
                           "si": "Entra y sube treinta leguas. Con el viento en contra, tres semanas o más.",
                           "aveces": "Depende del año: Pauger halló diez u once pies, y ocho meses después trece o catorce.",
                           "no": "No entra. Hay que pasar la carga a barcas en la boca del río."
+                        },
+                        {
+                          "t": "La Balise",
+                          "paso": "el fondeadero de la isla",
+                          "lo": 18,
+                          "hi": 18,
+                          "si": "Fondea ante la isla y descarga allí. Las barcas suben la carga a Nueva Orleans.",
+                          "no": "Espera fuera, con la baliza a la vista."
                         },
                         {
                           "t": "Biloxi",
@@ -17996,11 +18390,20 @@
                           "hi": 10,
                           "si": "Entra en la bahía y sube unas doce leguas hasta el fuerte.",
                           "no": "No entra. Antes del temporal había veintiún pies."
+                        },
+                        {
+                          "t": "Los Natchez",
+                          "paso": "la barra del Misisipi",
+                          "lo": 10,
+                          "hi": 14,
+                          "si": "Entra, pero descarga en Nueva Orleans. Quedan noventa leguas en barca.",
+                          "aveces": "Depende del año. Y detrás de la barra quedan ciento veinte leguas de río.",
+                          "no": "No entra. La carga hace todo el camino en barca."
                         }
                       ]
                     },
                     "gente": {
-                      "nota": "Los indios de esta cuenta son esclavos. En Biloxi se contó en enero, cuando la playa estaba llena de gente que esperaba barca.",
+                      "nota": "Los indios de esta cuenta son esclavos. En Biloxi se contó en enero, cuando la playa estaba llena de gente que esperaba barca. En La Balise estaban Pauger, un oficial, cuatro soldados y tres carpinteros. De los franceses de los Natchez no hay cuenta de ese año.",
                       "filas": [
                         {
                           "t": "Biloxi",
@@ -18047,16 +18450,26 @@
                               74
                             ]
                           ]
+                        },
+                        {
+                          "t": "La Balise",
+                          "f": "abril de 1721",
+                          "v": [
+                            [
+                              "Colonos",
+                              9
+                            ]
+                          ]
                         }
                       ]
                     }
                   },
-                  "nota_sitio": "Interno. Puntos 0-3 del widget: juicio de juego apoyado en el hecho que se lee al lado. Censo de la Mobile: otra lectura (Mongoula, sobre Maduell) da 241 africanos y 110 indios, quizá con los alrededores. Nueva Orleans: Campanella 283/171/21; otra transcripción difiere. Isla Dauphine: 21 pies antes y no más de 10 después del temporal (dauphinislandhistory). Biloxi: 15 pies bajo la isla (Laval, vía Le Page du Pratz). 12 leguas de la isla Dauphine al fuerte: medida en el mapa. Fechas de Duclos y Le Gac sobre la Mobile: Villiers no las da. FUTURO, no mostrar: la orden llega a la colonia en mayo-junio de 1722; huracán de septiembre de 1722; Diron manda en la Mobile en 1724."
+                  "nota_sitio": "Interno. Puntos 0-3 del widget: juicio de juego apoyado en el hecho que se lee al lado. Censo de la Mobile: otra lectura (Mongoula, sobre Maduell) da 241 africanos y 110 indios, quizá con los alrededores. Nueva Orleans: Campanella 283/171/21; otra transcripción difiere. Isla Dauphine: 21 pies antes y no más de 10 después del temporal (dauphinislandhistory). Biloxi: 15 pies bajo la isla (Laval, vía Le Page du Pratz). 12 leguas de la isla Dauphine al fuerte: medida en el mapa. Fechas de Duclos y Le Gac sobre la Mobile: Villiers no las da. FUTURO, no mostrar: la orden llega a la colonia en mayo-junio de 1722; huracán de septiembre de 1722; Diron manda en la Mobile en 1724. La Balise (usuario, 2026-12-30): puerto, baliza y sondeos son de Pauger (Martin; USNI); que quisiera allí el GOBIERNO es ficción, y el apoyo de Toulouse también. Alcance de la baliza: cálculo, 62 pies ingleses (19 m) y ojo a 5 m, 23,5 km. FUTURO: luces nuevas (marzo de 1722), el Aventurier cruza la barra (julio de 1722), batería (1724). Los Natchez (usuario, 2026-12-30: «buena opción», de ahí AA): Hubert los votó en 1720 (Martin, Dumont). Villiers da la venta de su concesión en 1721 o 1722 según la edición; vuelve a Francia y muere, sin fecha: su presencia en otoño de 1721 es ficción. Distancia: 60 + 30 leguas (Le Page du Pratz). FUTURO, no mostrar: guerras con los natchez desde otoño de 1722 y levantamiento de 1729."
                 },
                 "decision_corta": "Nueva Orleans capital",
                 "decision_fecha_iso": "1722-01-31",
                 "mesa_facciones": true,
-                "frase": "La colonia busca capital: el río, la playa o la Mobile."
+                "frase": "La colonia busca capital: en el río, en la costa o tierra adentro."
               },
               {
                 "id": "tema-reg-1722-01-unigenitus",

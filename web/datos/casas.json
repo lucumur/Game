@@ -2983,5 +2983,59 @@
     },
     "confianza": "por_verificar",
     "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "pauger",
+    "nombre": "Pauger",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#1f4e5f",
+      "c2": "#f2ecdc",
+      "c3": "#6b5a3a",
+      "lectura": "Agua (azul), papel (crudo) y barro (pardo): ingenieros del río"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "hubert-luisiana",
+    "nombre": "Hubert",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#6b3f1d",
+      "c2": "#efe5cd",
+      "c3": "#4a6b2f",
+      "lectura": "Tabaco (pardo), papel (crudo) y bosque (verde): comisarios y plantadores"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
+  },
+  {
+    "id": "le-page-du-pratz",
+    "nombre": "Le Page du Pratz",
+    "rama_de": null,
+    "categoria": "plebeya",
+    "escudo_estado": "plebeya_generico",
+    "escudo_ref": null,
+    "blason": "",
+    "plebeya_diseno": {
+      "patron": "tres_bandas",
+      "c1": "#4a6b2f",
+      "c2": "#f2ecdc",
+      "c3": "#8a3b24",
+      "lectura": "Planta (verde), cuaderno (crudo) y tierra (rojo): colonos y naturalistas"
+    },
+    "confianza": "por_verificar",
+    "fuente": "Sin armas propias localizadas; diseño temporal"
   }
 ]

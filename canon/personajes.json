@@ -4653,6 +4653,84 @@
    "verificacion": "por verificar",
    "notas": "Comisario ordenador de la Luisiana en 1712, con la caja y los almacenes a su cargo. Pasa con el mismo empleo a Santo Domingo en 1717, entra en el Consejo de Le Cap en 1718 y es primer consejero en Le Cap y en Léogane en 1720. Sostiene que, en vez de pensar en el Misisipi, hay que volcarse en el río de la Mobile.",
    "historico": true
+  },
+  {
+   "id": "adrien-de-pauger",
+   "nombre": "Adrien de Pauger",
+   "titulo": "Ingénieur de la Compagnie des Indes à la Louisiane",
+   "rama": "Pauger",
+   "casa_id": "pauger",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "dieppe",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1682",
+   "edad_jun_1722": 40,
+   "parentesco": "Padre: Un abogado de Dieppe",
+   "situacion_1722": "Ingénieur de la Compagnie des Indes à la Louisiane",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Ingeniero de Dieppe, destinado primero a las armas. La Compañía lo contrata en 1720 y desembarca en Biloxi en diciembre. Sondea la boca del Misisipi en enero de 1721, llega a Nueva Orleans a finales de marzo y traza sus calles entre cañas. En abril vuelve a la boca y levanta una baliza de sesenta y dos pies, que da nombre al puesto de La Balise. Propone guiar los troncos del río para formar diques y ahondar el paso.",
+   "historico": true
+  },
+  {
+   "id": "marc-antoine-hubert",
+   "nombre": "Marc-Antoine Hubert",
+   "titulo": "Commissaire-ordonnateur de la Louisiane",
+   "rama": "Hubert",
+   "casa_id": "hubert-luisiana",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1675",
+   "edad_jun_1722": 47,
+   "parentesco": "",
+   "situacion_1722": "Commissaire-ordonnateur de la Louisiane",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Sucede a Duclos como comisario ordenador de la Luisiana (instrucciones de octubre de 1716). En marzo de 1718 la Compañía lo nombra director general del comptoir de Nueva Orleans, con cinco mil libras. Recibe una gran concesión en los Natchez, donde en 1720 tiene ochenta esclavos, y desde entonces quiere llevar allí la capital. Tras la crecida de 1719 manda subir los almacenes. En el Consejo de 1720 vota por los Natchez.",
+   "historico": true
+  },
+  {
+   "id": "antoine-simon-le-page-du-pratz",
+   "nombre": "Antoine-Simon Le Page du Pratz",
+   "titulo": "Habitant aux Natchez",
+   "rama": "Le Page du Pratz",
+   "casa_id": "le-page-du-pratz",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1695",
+   "edad_jun_1722": 27,
+   "parentesco": "",
+   "situacion_1722": "Habitant aux Natchez",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Sirve en los dragones y hace la campaña de Alemania de 1713. Estudia matemáticas y se dice ingeniero y arquitecto. Sale de La Rochela en mayo de 1718 con ochocientos hombres y llega a la Luisiana en agosto. Hacia 1720 se instala en los Natchez por consejo de Hubert, planta tabaco y aprende la lengua del país. Trata al Gran Sol y a su hermano, la Serpiente Picada, jefe de guerra.",
+   "historico": true
   }
  ]
 }
