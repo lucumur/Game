@@ -322,7 +322,9 @@ button.era:hover{background:var(--chip)}
 .rama h3{font-size:1.05rem;color:var(--gilt)}
 .plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .plate{display:grid;gap:6px;justify-items:center;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:10px 8px;min-width:0}
-button.plate:hover{border-color:var(--gilt)}
+button.plate:hover,.plate-btn:hover{border-color:var(--gilt)}
+.plate-btn{cursor:pointer}
+.plate-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .plate svg{width:76px;height:92px}
 .plate img.pt{width:96px;height:96px;object-fit:cover;object-position:center top;border:1px solid var(--gilt);border-radius:50%;display:block}
 #ficha img.pt{width:100%;max-width:300px;aspect-ratio:1;object-fit:cover;object-position:center top;border:1px solid var(--gilt);justify-self:center}
@@ -714,6 +716,21 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .plate-face>svg{width:72%;height:72%}
 .plate-face .esc-sobre{position:absolute;top:6px;left:6px;z-index:1;pointer-events:none;filter:drop-shadow(0 1px 2px rgb(0 0 0 / .45))}
 .plate-face .esc-sobre-inf{position:absolute;bottom:6px;left:6px;z-index:1;pointer-events:none;filter:drop-shadow(0 1px 2px rgb(0 0 0 / .45))}
+.plate-face .mini-retrato{all:unset;box-sizing:border-box;position:absolute;right:5px;z-index:2;width:42px;height:42px;border:1.5px solid var(--gilt);border-radius:4px;background:var(--panel);overflow:hidden;display:grid;place-items:center;box-shadow:0 2px 6px rgb(0 0 0 / .6);transition:transform .12s ease,border-color .12s ease}
+.plate-face .mini-retrato.mini-arriba{top:5px}
+.plate-face .mini-retrato.mini-abajo{bottom:5px}
+.plate-face button.mini-retrato{cursor:pointer}
+.plate-face button.mini-retrato:hover,.plate-face button.mini-retrato:focus-visible{border-color:var(--accent);transform:scale(1.06);z-index:3}
+.plate-face button.mini-retrato:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.plate-face .mini-retrato-img{width:100%;height:100%;display:grid;place-items:center;overflow:hidden}
+.plate-face .mini-retrato img.mini-pt{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;border:0;border-radius:0}
+.plate-face .mini-retrato-img svg{width:78%;height:78%}
+#ficha .ficha-foto .mini-retrato.ficha-mini{width:78px;height:auto;right:6px;border:0;background:transparent;box-shadow:none;overflow:visible;display:grid;justify-items:center;gap:3px;transform:none}
+#ficha .ficha-foto .mini-retrato.ficha-mini.mini-arriba{top:6px}
+#ficha .ficha-foto .mini-retrato.ficha-mini.mini-abajo{bottom:6px}
+#ficha .ficha-foto .mini-retrato.ficha-mini .mini-retrato-img{width:54px;height:54px;border:1.5px solid var(--gilt);border-radius:4px;background:var(--panel);box-shadow:0 2px 6px rgb(0 0 0 / .6);transition:transform .12s ease,border-color .12s ease}
+#ficha .ficha-foto button.mini-retrato.ficha-mini:hover .mini-retrato-img,#ficha .ficha-foto button.mini-retrato.ficha-mini:focus-visible .mini-retrato-img{border-color:var(--accent);transform:scale(1.05)}
+#ficha .ficha-foto button.mini-retrato.ficha-mini:hover .ficha-esc-nom,#ficha .ficha-foto button.mini-retrato.ficha-mini:focus-visible .ficha-esc-nom{border-color:var(--gilt)}
 .casa-grid{grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:14px}
 .casa-card{padding:12px;gap:10px;align-content:start}
 .casa-open{grid-template-columns:1fr;justify-items:center;text-align:center;gap:10px}

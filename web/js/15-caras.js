@@ -37,11 +37,66 @@ function modoCarasUI(){
 const libroDe=id=>LIBRO&&LIBRO.find(c=>c.escritorio_id===id);
 function refrescarFichaCasa(){if(typeof fichaActual==="function"&&fichaActual&&!$("#ficha").hidden)fichaActual();else if(curFichaL&&!$("#ficha").hidden)openFichaL(curFichaL)}
 function retratoEl(c){const s=RETR[c.id];if(!s)return bust();const i=el("img",{class:"pt",alt:"Retrato de "+(c.nombre_nac||c.nombre)});i.src=s;return i}
-function plateFaceEl(c,conEscudo=true,conMaterno=false){
+const SANGRE_SIMS=["principe-sangre","legitimado","principe-extranjero","rey"];
+function llevaParejaEnRetrato(c){
+  const ss=simbolosDe(c);
+  return ss.includes("dama-corte")||(c?.sexo==="M"&&(SANGRE_SIMS.some(s=>ss.includes(s))||c?.cuna==="real"));
+}
+function parejaDeRetrato(c){
+  if(!c||!llevaParejaEnRetrato(c))return null;
+  const eid=c.escritorio_id; if(!eid||typeof LINAJE==="undefined")return null;
+  const cons=(LINAJE.consortes||[]).filter(x=>x.a===eid||x.b===eid);
+  const vig=cons.find(x=>x.estado==="vigente");
+  const prom=!vig?cons.find(x=>x.estado==="prometidos"):null;
+  if(vig||prom){
+    const m=vig||prom;
+    return {id:m.a===eid?m.b:m.a,rol:vig?"Cónyuge":"Prometido/a"};
+  }
+  const esps=(LINAJE.especiales||[]).filter(e=>(e.de===eid||e.a===eid)&&/^(amante|favorit[ao])/i.test(e.tipo||""));
+  if(!esps.length)return null;
+  const act=esps.find(e=>!/[–-]\s*17\d{2}\b/.test(e.tipo||""))||esps[0];
+  const otro=act.de===eid?act.a:act.de;
+  const rol=act.de===eid?act.tipo:(/^amante/i.test(act.tipo)?"Amante":"Pareja");
+  return {id:otro,rol};
+}
+function esMenorNoCasado(c){
+  const ed=typeof edadPj==="function"?edadPj(c):parseInt(c?.edad,10);
+  if(ed==null||isNaN(ed)||ed>=18)return false;
+  const eid=c?.escritorio_id;
+  if(eid&&typeof LINAJE!=="undefined"&&(LINAJE.consortes||[]).some(x=>(x.a===eid||x.b===eid)&&x.estado==="vigente"))return false;
+  return true;
+}
+function padreDeRetrato(c){
+  if(!c||!esMenorNoCasado(c)||!c.escritorio_id||typeof LINAJE==="undefined")return null;
+  const pid=(LINAJE.padres||{})[c.escritorio_id]?.[0];
+  return pid?{id:pid,rol:"Padre"}:null;
+}
+function miniRetratoEl(info,posCls,esFicha=false){
+  if(!info?.id)return null;
+  const targetLibro=libroDe(info.id);
+  if(esPartida()&&(!targetLibro||!caraConocida(targetLibro)))return null;
+  const ref=!targetLibro&&typeof LINAJE!=="undefined"?LINAJE.referencias?.[info.id]:null;
+  if(!targetLibro&&!ref)return null;
+  const nombre=targetLibro?(targetLibro.nombre_nac||targetLibro.nombre):ref.nombre;
+  const src=targetLibro?RETR[targetLibro.id]:null;
+  const clickable=Boolean(targetLibro||(ref?.fuera_de_corte&&typeof openFichaOtro==="function"));
+  const tit=info.rol+": "+nombre;
+  const imgWrap=el("span",{class:"mini-retrato-img"},src?el("img",{class:"mini-pt",src,alt:nombre}):bust());
+  const nomEl=esFicha?el("span",{class:"ficha-esc-nom"},nombre):null;
+  const cls="mini-retrato "+posCls+(esFicha?" ficha-mini":"");
+  if(clickable){
+    return el("button",{type:"button",class:cls,title:tit,"aria-label":"Ver ficha de "+nombre+" ("+info.rol+")",
+      onclick:e=>{e.stopPropagation();if(targetLibro)openFichaL(targetLibro);else openFichaOtro(info.id)}},imgWrap,nomEl);
+  }
+  return el("span",{class:cls+" estatico",title:tit,"aria-label":tit},imgWrap,nomEl);
+}
+function plateFaceEl(c,conEscudo=true,conMaterno=false,conVinculos=false){
   const hasH=conEscudo&&typeof Heraldica!=="undefined";
   const escPat=(hasH&&c.casa_id)?Heraldica.escudoEl(c.casa_id,{size:28,rol:"Casa paterna",cls:"esc-pat esc-sobre"}):null;
   const escMat=(hasH&&conMaterno&&c.casa_materna_id)?Heraldica.escudoEl(c.casa_materna_id,{size:24,rol:"Casa materna",cls:"esc-mat esc-sobre-inf"}):null;
-  return el("div",{class:"plate-face"},retratoEl(c),escPat,escMat);
+  const miniPad=conVinculos?miniRetratoEl(padreDeRetrato(c),"mini-arriba",false):null;
+  const miniPar=conVinculos?miniRetratoEl(parejaDeRetrato(c),"mini-abajo",false):null;
+  return el("div",{class:"plate-face"},retratoEl(c),escPat,escMat,miniPad,miniPar);
 }
 function drawFaces(){
   modoCarasUI();
@@ -142,8 +197,10 @@ function drawFacesLibro(){
       if(simsRow)simsRow.prepend(...orig,el("span",{class:"sim-esc-sep","aria-hidden":"true"}));
       else simsRow=el("div",{class:"simbolos-row","aria-label":"Origen"},...orig);
     }
-    return el("button",{class:"plate",onclick:()=>openFichaL(c)},
-      plateFaceEl(c,!par,true),nombreLibroCardEl(c),el("span",{class:"tt"},c.titulo_nob||c.titulo||""),el("span",{class:"tt"},c.puesto||c.cargo||""),valOrd,simsRow);
+    return el("div",{class:"plate plate-btn",role:"button",tabindex:"0",
+      onclick:()=>openFichaL(c),
+      onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaL(c)}}},
+      plateFaceEl(c,!par,true,true),nombreLibroCardEl(c),el("span",{class:"tt"},c.titulo_nob||c.titulo||""),el("span",{class:"tt"},c.puesto||c.cargo||""),valOrd,simsRow);
   };
   if(ord){
     const box=el("div",{class:"plates"}); list.forEach(c=>box.append(renderCard(c))); b.append(box);
@@ -190,6 +247,10 @@ function fichaFotoEl(c){
   if(typeof Heraldica!=="undefined"&&Heraldica.all().length)face.append(
     fichaEscudoFotoEl(c,"Casa paterna","casa_id","esc-arriba"),
     fichaEscudoFotoEl(c,"Casa materna","casa_materna_id","esc-abajo"));
+  const miniPad=miniRetratoEl(padreDeRetrato(c),"mini-arriba",true);
+  const miniPar=miniRetratoEl(parejaDeRetrato(c),"mini-abajo",true);
+  if(miniPad)face.append(miniPad);
+  if(miniPar)face.append(miniPar);
   return face;
 }
 /* Asignar la casa que falta: se elige del catálogo y se guarda en datos/personajes.json con la llave de GitHub. */
