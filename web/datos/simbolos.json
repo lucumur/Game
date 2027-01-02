@@ -131,11 +131,11 @@
     "svg": "<path d='M12 4v16M5 8h14M6 8l-2 5h4l-2-5zm12 0l-2 5h4l-2-5zM8 20h8'/>",
     "ficha": {
       "significado": "Dignidad vinculada a la precedencia y al derecho de asiento en el Parlamento de París. Hubo pares por nacimiento, por un título territorial y por ciertas sedes eclesiásticas.",
-      "motivo": "Un sello de lacre verde lleva un banco en relieve. El sello alude a los actos que erigían tierras en parías. El banco remite al asiento de los pares en el Parlamento.",
+      "motivo": "Un collar dorado con la cruz de la Orden del Espíritu Santo tendido sobre un manto de armiño blanco remite a la solemnidad ceremonial de los pares de Francia.",
       "color": {
-        "nombre": "Violeta y verde de lacre",
-        "muestra": "#4d1d61",
-        "texto": "El fondo toma su violeta del manto ceremonial de las antiguas parías laicas. El verde evoca la cera de las cartas solemnes. Esta composición es un emblema del Libro."
+        "nombre": "Armiño blanco y oro",
+        "muestra": "#e7e2d4",
+        "texto": "El manto de armiño blanco alude a la vestidura de ceremonia de los pares y destaca el metal dorado del collar."
       },
       "contexto": "En el sacre de 1722, seis representantes vistieron el manto violeta con armiño. El Libro usa el sello para representar la dignidad más allá de esa ceremonia.",
       "confianza": "confirmado",
@@ -159,11 +159,11 @@
     "svg": "<path d='M5 14c0-4 3-7 7-7s7 3 7 7H5z'/><path d='M3 14h18v2H3z'/><path d='M8 16v3h8v-3'/>",
     "ficha": {
       "significado": "Máxima dignidad nobiliaria de la monarquía española, equiparada en protocolo a los pares de Francia y ligada al privilegio de cubrirse ante el rey.",
-      "motivo": "El sombrero cubierto evoca la ceremonia de la cobertura ante el monarca español.",
+      "motivo": "Un tricornio negro con escarapela roja sobre terciopelo burdeos y placa dorada evoca el privilegio de cubrirse ante el rey de España.",
       "color": {
-        "nombre": "Oro y púrpura",
-        "muestra": "#6e2230",
-        "texto": "Color provisional del icono vectorial mientras se añade la imagen definitiva."
+        "nombre": "Burdeos, negro y escarlata",
+        "muestra": "#5a1420",
+        "texto": "El fondo burdeos realza el sombrero negro de ceremonia y la escarapela encarnada."
       },
       "contexto": "En 1722 varias casas francesas ostentaban la grandeza de primera clase concedida por Felipe V (Saint-Simon, Villars, Noailles, Estrées, Berwick, Saint-Aignan, Nevers).",
       "confianza": "confirmado",
@@ -248,9 +248,14 @@
     "svg": "<path d='M12 3l2.2 4.6 5 .7-3.6 3.5.9 5L12 14.5 7.5 16.8l.9-5L4.8 8.3l5-.7L12 3z'/><path d='M7 20h10'/>",
     "ficha": {
       "significado": "Señala a quien es noble por concesión reciente, propia o de su padre: cartas de nobleza, un cargo que ennoblece (secretario del rey, capitoul de Toulouse) o el servicio premiado.",
-      "motivo": "Una estrella sobre una línea: la dignidad recién puesta sobre una base llana.",
+      "motivo": "Un yelmo cerrado de acero con visera alude al ingreso reciente en el estado nobiliario y a las armas concedidas por el rey.",
       "contexto": "La antigua nobleza miraba con desdén a los anoblis y les reprochaba la «savonnette à vilain», el cargo que «lavaba» la plebeyez. Jurídicamente eran tan nobles como los demás.",
-      "confianza": "confirmado"
+      "confianza": "confirmado",
+      "color": {
+        "nombre": "Acero sobre negro",
+        "muestra": "#222528",
+        "texto": "El fondo negro resalta el brillo metálico del yelmo de acero."
+      }
     }
   },
   {
@@ -261,9 +266,14 @@
     "svg": "<path d='M5 20V9l7-5 7 5v11'/><path d='M9 20v-6h6v6M5 20h14'/>",
     "ficha": {
       "significado": "Señala a quien nace en el Tercer Estado acomodado: comerciantes, banqueros, notarios, médicos, artistas al servicio del rey. Ni la fortuna ni las condecoraciones como la cruz de San Luis lo hacen noble.",
-      "motivo": "Una casa urbana: el burgués era, en origen, el vecino de una ciudad con sus privilegios.",
+      "motivo": "Dos llaves ornamentadas de latón cruzadas evocan la casa urbana, las arcas y los oficios acomodados del Tercer Estado.",
       "contexto": "Muchos aspiraban a «vivir noblemente» y a comprar un cargo que los ennobleciera. La cuna se ve en la ficha, junto al rango y al cargo.",
-      "confianza": "confirmado"
+      "confianza": "confirmado",
+      "color": {
+        "nombre": "Verde oliva y latón",
+        "muestra": "#2b381b",
+        "texto": "El terciopelo verde oscuro da sobriedad al metal dorado de las llaves."
+      }
     }
   },
   {
@@ -274,9 +284,14 @@
     "svg": "<path d='M6 20l6-14 6 14'/><path d='M8.5 14h7M4 20h16'/>",
     "ficha": {
       "significado": "Señala a quien nace en el pueblo llano: artesanos, criados, labradores, comediantes de origen humilde.",
-      "motivo": "Un caballete de trabajo sobre el suelo: el oficio manual.",
+      "motivo": "Un martillo y una hoz cruzados sobre lienzo crudo representan el trabajo manual de artesanos y labradores.",
       "contexto": "El trabajo manual («derogeance») hacía perder la nobleza a quien la tenía; para el pueblo era la condición común.",
-      "confianza": "confirmado"
+      "confianza": "confirmado",
+      "color": {
+        "nombre": "Lino crudo y hierro",
+        "muestra": "#c2b097",
+        "texto": "La tela de lino natural contrasta con el hierro y la madera de las herramientas."
+      }
     }
   },
   {
@@ -345,9 +360,9 @@
       "significado": "Insignia litúrgica que el papa concede a los arzobispos metropolitanos como signo de su potestad y de su unión con la Sede romana. A un obispo podía concederse como favor personal: entonces es solo honorífico y no le da jurisdicción ni precedencia.",
       "motivo": "Banda estrecha de lana blanca que rodea cuello, hombros y pecho, con dos caídas, una por delante y otra por detrás. Lleva seis cruces pequeñas y alfileres de oro con piedra en las cruces del pecho, la espalda y el hombro izquierdo. Se lleva sobre la casulla.",
       "color": {
-        "nombre": "Blanco lana y negro",
-        "muestra": "#f2ede0",
-        "texto": "La lana blanca sin teñir y las cruces oscuras distinguen el palio de cualquier estola o banda de orden."
+        "nombre": "Blanco lana, negro y violeta",
+        "muestra": "#321346",
+        "texto": "El fondo violeta episcopal realza la banda de lana blanca sin teñir y sus cruces negras."
       },
       "contexto": "Solo se viste en la misa pontifical, dentro de la propia diócesis o provincia y en los días que fija el Pontifical romano. Se guarda en Roma junto a la confesión de San Pedro hasta que se envía al prelado. En 1722 lo llevan los arzobispos metropolitanos del reino, como los de París, Lyon, Reims o Arlés.",
       "notas_fechadas": [
@@ -410,11 +425,11 @@
     "svg": "<path d='M6 7c2 2 10 2 12 0l-1 11H7L6 7z'/><path d='M9 10v4m6-4v4'/>",
     "ficha": {
       "significado": "Identifica a quien participa de forma habitual en la vida social de la corte y cultiva su acceso por medio de visitas, presentaciones y relaciones.",
-      "motivo": "El sol dorado, con la flor de lis y la mano en cetros cruzados, evoca el entorno de la monarquía y la cercanía al soberano.",
+      "motivo": "Un sombrero tricornio negro con pluma blanca y ribete dorado, acompañado de un fino bastón de corte, evoca el porte y la etiqueta de las antecámaras.",
       "color": {
-        "nombre": "Oro sobre negro",
-        "muestra": "#252222",
-        "texto": "El terciopelo negro da contraste al calado de los rayos y a los dos cetros dorados."
+        "nombre": "Azul real, negro y oro",
+        "muestra": "#0d3478",
+        "texto": "El azul real del fondo remite a la corte francesa y contrasta con el tricornio negro y su pluma blanca."
       },
       "contexto": "La etiqueta de Versalles regulaba quién podía acercarse a cada persona, en qué lugar y en qué momento. Esto daba valor al acceso cortesano.",
       "confianza": "confirmado",
@@ -474,11 +489,11 @@
     "svg": "<path d='M12 8v12M7 20h10M5 11h14M5 11V7m14 4V7M12 8V4'/>",
     "ficha": {
       "significado": "Dama que ejerce influencia por iniciativa propia. Sostiene una red, reúne a personas de distintos círculos, patrocina las letras o anima una corte propia.",
-      "motivo": "El candelabro del icono vectorial evoca el espacio de reunión que la anfitriona crea alrededor suyo.",
+      "motivo": "Un abanico negro de varillas caladas sobre terciopelo rosa antiguo distingue a las damas con círculo e influencia propios, en diálogo visual con el abanico marfil de Dama de la corte.",
       "color": {
-        "nombre": "Ámbar",
-        "muestra": "#a86e31",
-        "texto": "Color propuesto para esta etiqueta. Evoca la luz de las reuniones y el brillo del candelabro."
+        "nombre": "Negro y rosa antiguo",
+        "muestra": "#9a5054",
+        "texto": "Comparte el fondo rosa antiguo de Dama de la corte, mientras el negro del abanico marca una presencia destacada y autónoma."
       },
       "contexto": "La duquesa del Maine es el ejemplo más claro en el Libro. Creó en Sceaux una corte con sus propias fiestas y redes de patronazgo. El papel también puede acompañar a Salón / Letras, como en Lambert y Tencin.",
       "confianza": "confirmado",
@@ -502,11 +517,11 @@
     "svg": "<circle cx='9' cy='12' r='5'/><circle cx='15' cy='12' r='5'/>",
     "ficha": {
       "significado": "Dama cuyo matrimonio, compromiso o posición de viuda ayuda a entender el vínculo político o dinástico que ocupa en la corte.",
-      "motivo": "Los dos anillos entrelazados del icono vectorial representan la unión de dos casas.",
+      "motivo": "Dos alianzas de oro entrelazadas representan el enlace matrimonial o dinástico que une a dos casas.",
       "color": {
-        "nombre": "Azul lavanda",
-        "muestra": "#7473a5",
-        "texto": "Color propuesto para esta etiqueta. Mantiene una relación visual con el azul dinástico de la serie."
+        "nombre": "Carmesí oscuro y oro",
+        "muestra": "#5a0b12",
+        "texto": "El terciopelo carmesí profundo resalta el brillo de los dos anillos de oro."
       },
       "contexto": "El compromiso de Mariana Victoria con Luis XV y el matrimonio de Luisa Isabel de Orleans con el príncipe de Asturias formaron parte de un acercamiento entre las dos coronas. En la ficha de Tallard, el enlace explica la relación entre familias de corte.",
       "confianza": "confirmado",
@@ -526,11 +541,11 @@
     "svg": "<path d='M12 19c-4-3-7-6-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 9c0 4-3 7-7 10z'/>",
     "ficha": {
       "significado": "Identifica a una dama cuyo acceso o influencia en la corte depende en parte de una relación amorosa documentada y vigente en el momento representado.",
-      "motivo": "El corazón del icono vectorial señala un vínculo personal con consecuencias en las redes de la corte.",
+      "motivo": "Un guardapelo de oro en forma de corazón entreabierto, con un retrato en miniatura en su interior, alude al vínculo privado con una figura de poder.",
       "color": {
-        "nombre": "Granate rosado",
-        "muestra": "#893653",
-        "texto": "Color propuesto para esta etiqueta. Comparte la gama rosada del abanico general, con un tono más profundo."
+        "nombre": "Burdeos oscuro y oro",
+        "muestra": "#420b1a",
+        "texto": "El terciopelo burdeos enmarca el relicario dorado y la intimidad del retrato oculto."
       },
       "contexto": "La marquesa de Prie figura por su relación con Monsieur le Duc. La ficha de personaje indica la persona con quien se mantiene el vínculo. Las relaciones pasadas se valoran según la fecha. Por ejemplo, en julio de 1722 Mathieu Marais describe a Parabère como antigua amante del Regente.",
       "confianza": "confirmado",
@@ -554,11 +569,11 @@
     "svg": "<path d='M12 16a6 6.5 0 1 1 0-13 6 6.5 0 0 1 0 13z' stroke-dasharray='0.35 2.2'/><path d='M12 16v6m-2-3h4'/>",
     "ficha": {
       "significado": "Identifica a damas y princesas cuya trayectoria está vinculada a una comunidad religiosa. La ficha de cada personaje indica su situación en 1722: residencia en una abadía, profesión religiosa o gobierno de la comunidad.",
-      "motivo": "Un rosario de azabache con una pequeña cruz de plata representa la oración y la vida conventual. El icono provisional dibuja el rosario y su cruz.",
+      "motivo": "Un rosario de cuentas negras de azabache con medalla oval y pequeña cruz de plata representa la oración y la vida conventual.",
       "color": {
-        "nombre": "Azabache, plata y lavanda grisácea",
-        "muestra": "#837789",
-        "texto": "El terciopelo lavanda grisáceo es el fondo propuesto para que se distingan las cuentas negras y la cruz de plata."
+        "nombre": "Blanco, negro y plata",
+        "muestra": "#2c3138",
+        "texto": "El contraste entre el lienzo blanco y la tela negra evoca el hábito monástico y hace legibles las cuentas y la cruz de plata."
       },
       "contexto": "Luisa Adelaida de Orleans profesó en 1718 y dirigía la abadía de Chelles desde 1719. Enriqueta Luisa de Borbón-Condé ya se encontraba en Beaumont-lès-Tours en marzo de 1722. Tomó el hábito en 1727 y fue abadesa desde 1733.",
       "confianza": "confirmado",
@@ -586,11 +601,11 @@
     "svg": "<path d='M4 17h16l-1.5-8-4.5 4-2-6-2 6-4.5-4z'/><path d='M5 20h14'/><circle cx='12' cy='5' r='1'/><circle cx='5.5' cy='7' r='1'/><circle cx='18.5' cy='7' r='1'/>",
     "ficha": {
       "significado": "Distingue a los niños y niñas de la alta nobleza y casas reales menores de 12 años en junio de 1722, cuya crianza, alianzas pactadas desde la infancia y casa de educación forman parte de la vida palaciega.",
-      "motivo": "Una pequeña diadema de tres puntas perladas evoca la infancia principesca y las alianzas dinásticas aún en formación.",
+      "motivo": "Un sonajero principesco de plata con cascabeles y mango de coral rojo (hochet) evoca la infancia en los aposentos reales y las alianzas pactadas desde niños.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se sube una ilustración propia."
+        "nombre": "Azul celeste, plata y coral",
+        "muestra": "#9fb3be",
+        "texto": "La seda azul celeste agrisada resalta la plata cincelada y el toque rojo del coral."
       },
       "contexto": "En junio de 1722, la infanta Mariana Victoria (4 años) ya vive en Francia como prometida de Luis XV al cuidado de la duquesa de Ventadour; también figuran bajo los 12 años Luisa Diana de Orleans (5 años) y Felipa Isabel de Orleans (7 años).",
       "confianza": "confirmado",
@@ -681,11 +696,11 @@
     "svg": "<path d='M4 20V8l4-3 4 3 4-3 4 3v12H4zm6 0v-5h4v5'/>",
     "ficha": {
       "significado": "Identifica el gobierno territorial de una provincia, ciudad o plaza, como Bretaña o Versalles y Marly.",
-      "motivo": "La fortaleza del icono vectorial representa la plaza o territorio confiado al gobernador.",
+      "motivo": "Una gran llave de bronce tendida sobre un mapa antiguo en pergamino representa la custodia de una plaza, ciudad o provincia.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "El icono vectorial usa el color común de la galería mientras se define su imagen."
+        "nombre": "Pergamino y bronce",
+        "muestra": "#cbb38a",
+        "texto": "El mapa en tonos pergamino y sepia enmarca la llave metálica del gobierno territorial."
       },
       "contexto": "La educación o el cuidado de un príncipe se registra en Servicio de la Maison. Villeroy puede figurar en ambas categorías porque reunió un gobierno territorial y el cargo de gobernador del rey.",
       "confianza": "confirmado",
@@ -705,11 +720,11 @@
     "svg": "<path d='M4 9l8-4 8 4H4zm2 0v8m4-8v8m4-8v8m4-8v8M3 19h18'/>",
     "ficha": {
       "significado": "Identifica la presidencia de un Parlamento o Consejo Soberano. Los parlamentos del Antiguo Régimen eran tribunales superiores.",
-      "motivo": "La fachada con columnas del icono vectorial representa la sede de una corte judicial.",
+      "motivo": "Un registro abierto con cinta roja sobre un atril de madera evoca las actas, edictos y remonstrancias de los parlamentos.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Azul pizarra oscuro y pergamino",
+        "muestra": "#1c2530",
+        "texto": "El fondo oscuro concentra la atención en las páginas abiertas del registro judicial."
       },
       "contexto": "Los parlamentos registraban los actos reales y podían presentar remonstrancias. Esta facultad influyó en sus relaciones con el Regente.",
       "confianza": "confirmado",
@@ -729,11 +744,11 @@
     "svg": "<path d='M4 7h16v10H4zM4 7l8 6 8-6'/>",
     "ficha": {
       "significado": "Identifica a quien representa a una potencia extranjera o a la Santa Sede ante la corte francesa.",
-      "motivo": "La carta cerrada del icono vectorial alude a las credenciales y a la correspondencia diplomática.",
+      "motivo": "Una carta doblada de papel crema, atada con cordón dorado y cerrada con sello de lacre rojo, alude a las credenciales y despachos diplomáticos.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Azul marino y lacre rojo",
+        "muestra": "#0b1426",
+        "texto": "El terciopelo azul marino oscuro destaca el pliego claro y el sello carmesí."
       },
       "contexto": "El nuncio es el representante pontificio. Una ficha puede indicar, además, una carrera militar o un rango propio de su país.",
       "confianza": "confirmado",
@@ -757,11 +772,11 @@
     "svg": "<circle cx='12' cy='12' r='7'/><path d='M12 8v8m-2-6.5h3a1.5 1.5 0 0 1 0 3h-2a1.5 1.5 0 0 0 0 3h3'/>",
     "ficha": {
       "significado": "Agrupa a figuras de la banca, el Tesoro, los préstamos a la Corona y la liquidación de las obligaciones del sistema de Law.",
-      "motivo": "La moneda del icono vectorial alude al crédito, las cuentas y la circulación del dinero.",
+      "motivo": "Una balanza de latón de dos platillos con monedas de oro y pesa representa el crédito, las cuentas del Tesoro y el control financiero.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "El motivo utiliza el dorado común de la galería mientras se define su imagen."
+        "nombre": "Verde oscuro y latón",
+        "muestra": "#112817",
+        "texto": "El terciopelo verde profundo evoca los tapetes de despacho y resalta el metal dorado de la balanza."
       },
       "contexto": "El Visa iniciado en 1721 revisó y liquidó títulos y acreencias tras la crisis del sistema de Law. Sus operaciones se prolongaron en 1722.",
       "confianza": "confirmado",
@@ -781,11 +796,11 @@
     "svg": "<path d='M12 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm-6 14a6 6 0 0 1 12 0'/>",
     "ficha": {
       "significado": "Reúne los cargos de servicio a la familia real, como ayas, gobernadores y preceptores de príncipes, oficios de cámara y de honor, y servicios de medicina, arquitectura, música y teatro.",
-      "motivo": "La silueta del icono vectorial pone el acento en el servicio personal.",
+      "motivo": "Un bastón negro con pomo esférico de oro en primer plano ante un salón palaciego iluminado con candelabros evoca los oficios de cámara, mesa y servicio de la Casa del Rey.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Oro cálido y negro",
+        "muestra": "#7a5324",
+        "texto": "La luz dorada del salón contrasta con el ébano del bastón y realza su pomo metálico."
       },
       "contexto": "Ventadour cuida a la infanta. Charost ejerce como gobernador del rey y Fleury como preceptor. La ficha de cada uno precisa su cargo. El gobierno de provincias, ciudades o plazas tiene su propia etiqueta.",
       "confianza": "confirmado",
@@ -809,11 +824,11 @@
     "svg": "<path d='M19 5c-4 0-8 3-10 8l-2 5 5-2c5-2 7-6 7-11z'/>",
     "ficha": {
       "significado": "Identifica el papel de escritores, académicos, dramaturgos, memorialistas y anfitriones de salón en la vida intelectual.",
-      "motivo": "La pluma del icono vectorial vuelve visible ese vínculo con la escritura y el intercambio de ideas.",
+      "motivo": "Un tintero octogonal de peltre con una pluma blanca evoca la escritura, la correspondencia y el intercambio de ideas en los salones.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Verde petróleo y marfil",
+        "muestra": "#103235",
+        "texto": "El terciopelo verde petróleo oscuro destaca la pluma blanca y el brillo mate del tintero."
       },
       "contexto": "Una anfitriona puede figurar también como Figura de corte si su propio círculo le da un papel social. Madame de Tencin es un ejemplo del Libro.",
       "confianza": "confirmado",
@@ -969,11 +984,11 @@
     "svg": "<circle cx='12' cy='12' r='6'/><path d='M12 3v3m0 12v3M7 8l5 4 5-4M9 15h6'/>",
     "ficha": {
       "significado": "Orden real fundada por Luis XI en 1469. Aunque los caballeros del Espíritu Santo la recibían la víspera, en 1722 distingue por sí sola a arquitectos, médicos, artistas y grandes financieros.",
-      "motivo": "Medallón oval de oro con el arcángel San Miguel suspendido de cinta negra (cordón noir).",
+      "motivo": "Un collar de conchas de oro del que pende el medallón circular con el arcángel San Miguel.",
       "color": {
-        "nombre": "Oro y cinta negra",
-        "muestra": "#222024",
-        "texto": "El negro del cordón noir y el oro de las conchas definen la insignia."
+        "nombre": "Burdeos y oro",
+        "muestra": "#520b12",
+        "texto": "En la ilustración el collar dorado con conchas destaca sobre terciopelo burdeos; en la corte los caballeros llevaban habitualmente la cruz con cinta negra (cordon noir)."
       },
       "contexto": "En el Libro se asigna solo a los titulares exclusivos del cordón noir (como Robert de Cotte y Samuel Bernard) para no duplicar los emblemas de los 19 caballeros del Espíritu Santo.",
       "confianza": "confirmado"
@@ -987,11 +1002,11 @@
     "svg": "<path d='M9 3l3 3 3-3-2 7 7-2-3 3 3 3-7-2 2 7-3-3-3 3 2-7-7 2 3-3-3-3 7 2z'/>",
     "ficha": {
       "significado": "Orden hospitalaria y militar católica de gran arraigo en la nobleza de espada francesa, estructurada en prioratos y encomiendas.",
-      "motivo": "Cruz blanca de ocho puntas (cruz de Malta) sobre cinta negra.",
+      "motivo": "Una placa estrellada oscura cargada con la cruz blanca de Malta y medallón central rojo, presentada en un estuche forrado de terciopelo ocre dorado.",
       "color": {
-        "nombre": "Esmalte blanco y negro",
-        "muestra": "#2b2b30",
-        "texto": "La cruz blanca destaca sobre el fondo oscuro de la orden."
+        "nombre": "Ocre dorado, negro y blanco",
+        "muestra": "#9e7a24",
+        "texto": "El forro dorado del estuche enmarca la estrella oscura y la cruz de esmalte blanco."
       },
       "contexto": "En junio de 1722 el Chevalier d'Orléans (hijo legitimado del Regente) ejerce como Gran Prior de Francia de la orden.",
       "confianza": "confirmado"
@@ -1005,11 +1020,11 @@
     "svg": "<circle cx='12' cy='12' r='7'/><path d='M9 12h6M12 9v6M6 17l3-2'/>",
     "ficha": {
       "significado": "Máxima orden de caballería inglesa. En la corte francesa de 1722 aparece vinculada a las creaciones de Jacobo II Estuardo en el exilio.",
-      "motivo": "La liga azul con hebilla dorada alrededor del escudo de San Jorge.",
+      "motivo": "El collar de la orden, formado por rosas Tudor y nudos dorados, del que pende la insignia de San Jorge a caballo.",
       "color": {
-        "nombre": "Azul jarretera y oro",
-        "muestra": "#1c4a8a",
-        "texto": "El azul intenso de la liga identifica el emblema."
+        "nombre": "Azul verdoso y oro",
+        "muestra": "#5a8e8a",
+        "texto": "El fondo de terciopelo azul verdoso destaca el oro y el esmalte del collar y la figura de San Jorge."
       },
       "contexto": "El mariscal duque de Berwick recibió la Jarretera de su padre Jacobo II en 1688.",
       "confianza": "confirmado"
@@ -1023,11 +1038,11 @@
     "svg": "<path d='M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z'/><path d='M12 17v4m-3-1h6'/>",
     "ficha": {
       "significado": "Orden pontificia concedida por la Santa Sede o los condes palatinos de Letrán en reconocimiento a méritos artísticos, diplomáticos o civiles.",
-      "motivo": "Cruz maltesa de oro con una pequeña espuela suspendida entre sus brazos inferiores.",
+      "motivo": "Cruz de Malta de esmalte blanco ribeteada de oro, con una pequeña espuela dorada entre sus brazos inferiores y cinta roja, presentada en estuche negro.",
       "color": {
-        "nombre": "Oro y cinta roja",
+        "nombre": "Rojo, blanco y oro sobre negro",
         "muestra": "#8f2c2c",
-        "texto": "El oro de la milicia destaca sobre la cinta roja pontificia."
+        "texto": "El estuche negro y la cinta roja pontificia destacan el esmalte blanco y la espuela de oro."
       },
       "contexto": "François Couperin figura en el Libro como caballero de la Orden de Letrán.",
       "confianza": "confirmado"
@@ -1041,11 +1056,11 @@
     "svg": "<path d='M12 3v18M8 7c0-2 2-3 4-1 2-2 4-1 4 1 0 2-2 3-4 3s-4-1-4-3zm-2 4h12'/>",
     "ficha": {
       "significado": "Orden militar y religiosa española fundada en el siglo XII, muy presente entre mandos y diplomáticos al servicio de Felipe V.",
-      "motivo": "La cruz-espada flordelisada de gules característica de los caballeros santiaguistas.",
+      "motivo": "La cruz-espada flordelisada de gules de los caballeros santiaguistas, bordada sobre tela negra junto a un galón dorado.",
       "color": {
-        "nombre": "Gules y marfil",
+        "nombre": "Gules sobre negro",
         "muestra": "#8c1d24",
-        "texto": "El rojo carmesí de la cruz remite al emblema tradicional de Santiago."
+        "texto": "El rojo carmesí de la cruz destaca sobre el fondo oscuro bordado en oro."
       },
       "contexto": "En la corte francesa de 1722 aparece ligada al entorno diplomático y militar hispano-jacobita.",
       "confianza": "probable"
@@ -1059,11 +1074,11 @@
     "svg": "<path d='M5 7l14 14M19 7L5 21'/><path d='M9 6h6l1-3-2.5 1.2L12 2l-1.5 2.2L8 3z'/><circle cx='12' cy='14' r='2'/>",
     "ficha": {
       "significado": "Primera y más alta orden de Rusia, creada por Pedro I hacia 1698, a la vuelta de su viaje por Europa. La reciben generales, ministros y embajadores de primer orden.",
-      "motivo": "Un aspa de esmalte azul con san Andrés crucificado, bajo una corona. En los brazos, las letras S A P R: Sanctus Andreas Patronus Russiae.",
+      "motivo": "Un águila bicéfala imperial de oro cargada con el aspa de esmalte azul de San Andrés, suspendida de un collar dorado.",
       "color": {
-        "nombre": "Azul celeste, oro y esmalte",
-        "muestra": "#7fb2d6",
-        "texto": "La insignia cuelga de una banda azul celeste cruzada desde el hombro derecho. En el pecho, a la izquierda, va la estrella de plata de ocho puntas."
+        "nombre": "Gris carbón, azul y oro",
+        "muestra": "#343235",
+        "texto": "En la ilustración la joya y el collar destacan sobre terciopelo gris carbón; en ceremonia la orden se portaba con banda azul celeste y estrella de plata."
       },
       "contexto": "El primer caballero fue Fiódor Golovín, en marzo de 1699. Pedro I solo la recibió en mayo de 1703, como capitán de bombarderos, por la captura de dos barcos suecos en la boca del Neva; se la impuso Golovín.",
       "confianza": "confirmado",
@@ -1147,11 +1162,11 @@
     "svg": "<path d='M7 18c-2-3-2-8 1-12M17 18c2-3 2-8-1-12M9 19h6M10 9h4v6h-4z'/>",
     "ficha": {
       "significado": "Reúne a los miembros de la Academia Francesa presentes en la corte y los salones en junio de 1722, desde grandes prelados y mariscales hasta escritores.",
-      "motivo": "La corona de laurel y la cúpula evocan a los Cuarenta Inmortales.",
+      "motivo": "Un volumen encuadernado en piel roja con hierros dorados del Dictionnaire de l'Académie française, acompañado de una pluma blanca, evoca el cuidado de la lengua y a los Cuarenta Inmortales.",
       "color": {
-        "nombre": "Verde académico y oro",
-        "muestra": "#244c3a",
-        "texto": "El verde y el laurel distinguen el cuerpo literario del resto de emblemas."
+        "nombre": "Rojo tafilete, azul oscuro y oro",
+        "muestra": "#8a231c",
+        "texto": "La encuadernación roja y la pluma blanca destacan sobre el fondo azul marino."
       },
       "contexto": "En junio de 1722 ya eran académicos Fleury, Villars, el cardenal de Rohan, Richelieu, Mesmes, Estrées y Fontenelle (Dubois será elegido en noviembre de 1722).",
       "confianza": "confirmado"
@@ -1165,11 +1180,11 @@
     "svg": "<ellipse cx='12' cy='13' rx='3' ry='5'/><path d='M9 10c-3-2-5 0-4 2s3 1 4 0m6-2c3-2 5 0 4 2s-3 1-4 0M11 8l-1-3m3 3l1-3'/>",
     "ficha": {
       "significado": "Orden galante, festiva y opositora instituida en 1703 en el dominio de Sceaux por Ana Luisa Benedicta de Borbón, duquesa del Maine.",
-      "motivo": "La abeja de oro alude a la medalla y divisa del círculo de Sceaux («Piccola sì, ma fa pur gravi le ferite»).",
+      "motivo": "El anverso de plata de la medalla de la orden, con el perfil de la duquesa del Maine e inscripción perimetral, pendiente de cinta amarilla en un estuche dorado.",
       "color": {
-        "nombre": "Miel y oro",
-        "muestra": "#8f6520",
-        "texto": "El tono dorado recuerda las medallas de la orden de Sceaux."
+        "nombre": "Plata y amarillo ocre",
+        "muestra": "#b89635",
+        "texto": "La cinta amarilla y el forro ocre del estuche enmarcan la medalla de plata de Sceaux."
       },
       "contexto": "Tras la conspiración de Cellamare (1718) y su perdón en 1720, la duquesa del Maine mantiene en Sceaux una corte propia frente a Versalles.",
       "confianza": "confirmado"
@@ -1183,11 +1198,11 @@
     "svg": "<circle cx='12' cy='12' r='4'/><path d='M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6l2.1-2.1'/>",
     "ficha": {
       "significado": "Agrupa a los mariscales, antiguos ministros y damas fieles a las formas y jerarquías del reinado de Luis XIV, críticos con el Regente y el cardenal Dubois.",
-      "motivo": "El sol poniente evoca el recuerdo del Rey Sol y la antigua etiqueta.",
+      "motivo": "Una medalla de oro con el rostro del Sol radiante dentro de un estuche circular forrado de terciopelo negro evoca la memoria de Luis XIV y la antigua corte.",
       "color": {
-        "nombre": "Bronce antiguo",
-        "muestra": "#5a4632",
-        "texto": "Color sobrio que separa a los veteranos de la corte de la generación de la Regencia."
+        "nombre": "Oro y negro",
+        "muestra": "#b8933e",
+        "texto": "El contraste entre la medalla solar de oro y el estuche negro separa a los veteranos del antiguo reinado."
       },
       "contexto": "En junio de 1722 reúne figuras como Villeroy, Ventadour, Maine, Villars, Huxelles, Tallard y Torcy.",
       "confianza": "confirmado"
@@ -1201,11 +1216,11 @@
     "svg": "<path d='M4 17h16M6 17V9l6-4 6 4v8M10 17v-4h4v4'/>",
     "ficha": {
       "significado": "Red política, cortesana y financiera articulada en torno a Luis Enrique de Borbón (Monsieur le Duc), su madre, su favorita la marquesa de Prie y los financieros hermanos Pâris.",
-      "motivo": "La silueta del palacio alude a Chantilly, centro de poder de la casa de Condé.",
+      "motivo": "Una cabeza de ciervo y una trompa de caza dorada con cordón rojo, en un estuche hexagonal de terciopelo verde, evocan las cacerías y el círculo de poder de Chantilly.",
       "color": {
-        "nombre": "Carmesí y oro",
-        "muestra": "#73202e",
-        "texto": "Color provisional del círculo de Chantilly."
+        "nombre": "Verde caza y oro",
+        "muestra": "#1e4228",
+        "texto": "El verde bosque del estuche y el metal dorado aluden al dominio y los bosques de Chantilly."
       },
       "contexto": "En 1722 este grupo controla el Visa financiero mediante los hermanos Pâris y prepara el futuro ascenso ministerial de Monsieur le Duc en diciembre de 1723.",
       "confianza": "confirmado"
@@ -1219,11 +1234,11 @@
     "svg": "<path d='M6 4h9l3 3v13H6z'/><path d='M9 10h6M9 14h6M12 7v10'/>",
     "ficha": {
       "significado": "Corriente galicana y jansenista que rechazó la bula Unigenitus (1713) y apeló formalmente a un futuro concilio ecuménico.",
-      "motivo": "El pliego de apelación recuerda las actas solemnes presentadas por obispos y parlamentos.",
+      "motivo": "Un crucifijo jansenista —con los brazos de Cristo estrechamente alzados hacia lo alto— en un estuche forrado de terciopelo oscuro evoca el rigorismo de los opositores a la bula Unigenitus.",
       "color": {
-        "nombre": "Pizarra austera",
-        "muestra": "#3e4652",
-        "texto": "Tono austero que distingue al partido apelante."
+        "nombre": "Negro austero y plata",
+        "muestra": "#1e2024",
+        "texto": "El fondo negro y el crucifijo sobrio subrayan la austeridad asociada al partido apelante."
       },
       "contexto": "En junio de 1722 destacan el cardenal de Noailles (arzobispo de París), Jean Soanen (obispo de Senez) y Charles-Joachim Colbert (obispo de Montpellier).",
       "confianza": "confirmado"
@@ -1237,11 +1252,11 @@
     "svg": "<path d='M12 3v18M8 7h8M9 19h6'/><circle cx='12' cy='9' r='2'/>",
     "ficha": {
       "significado": "Partido eclesiástico y político favorable a la aceptación plena de la constitución papal Unigenitus contra las tesis jansenistas.",
-      "motivo": "La cruz papal con llaves cruzadas remite a la autoridad doctrinal de Roma.",
+      "motivo": "El pergamino de la bula Unigenitus Dei Filius con sello de plomo colgando de cordón rojo, junto a las llaves pontificias y la tiara en oro, dentro de un estuche de terciopelo carmesí.",
       "color": {
-        "nombre": "Púrpura romana",
-        "muestra": "#5d2348",
-        "texto": "Púrpura asociada a Roma y al partido de la bula."
+        "nombre": "Carmesí romano y oro",
+        "muestra": "#6e101c",
+        "texto": "El terciopelo carmesí y los atributos papales dorados identifican a los defensores de la constitución papal."
       },
       "contexto": "Incluye al nuncio Massei, los cardenales Bissy, Rohan y Dubois, el confesor real padre de Linières y prelados alineados con Roma como Belsunce y Beauvau.",
       "confianza": "confirmado"
@@ -1255,9 +1270,14 @@
     "svg": "<path d='M3 20h18M5 20v-9h14v9M4 11l8-5 8 5M9 20v-5h6v5M12 6V3'/>",
     "ficha": {
       "significado": "Reúne a la familia y la casa del duque de Orleans, a los ministros que gobiernan con él y a su círculo privado.",
-      "motivo": "La fachada alude al Palais-Royal, residencia parisina de los Orleans.",
+      "motivo": "Una maqueta dorada de la fachada del Palais-Royal alude a la residencia parisina de los duques de Orleans y centro del partido del Regente.",
       "contexto": "En junio de 1722 el Regente vuelve a Versalles con el rey; Dubois encabeza a sus ministros.",
-      "confianza": "probable"
+      "confianza": "probable",
+      "color": {
+        "nombre": "Azul real y oro",
+        "muestra": "#0b2458",
+        "texto": "El fondo azul real enlaza el emblema con la rama de Orleans y realza la arquitectura dorada."
+      }
     }
   },
   {
@@ -1268,9 +1288,14 @@
     "svg": "<path d='M3 16h18l-3 4H6zM12 16V3M12 4c4 2 5 6 5 9h-5M10 6c-3 2-4 5-4 7h4z'/>",
     "ficha": {
       "significado": "Señala a quienes dirigen, supervisan o sirven a la Compañía de las Indias, tanto en París como en la Luisiana.",
-      "motivo": "Un navío mercante de vela, medio y emblema del comercio de ultramar.",
+      "motivo": "El escudo heráldico dorado y coronado de la Compañía, con flores de lis y tenantes alegóricos, recortado sobre el mar y navíos mercantes de vela al fondo.",
       "contexto": "Tras la caída del Sistema de Law, en 1722 la Compañía está bajo la administración de comisarios reales.",
-      "confianza": "probable"
+      "confianza": "probable",
+      "color": {
+        "nombre": "Oro y azul marino",
+        "muestra": "#3e6478",
+        "texto": "El horizonte marítimo en tonos azules y el emblema dorado evocan el comercio de ultramar y Luisiana."
+      }
     }
   },
   {
@@ -1281,9 +1306,14 @@
     "svg": "<path d='M4 20V9l3 2 2-5 3 4 3-4 2 5 3-2v11zM4 16h16M12 3v3M10.5 4.5h3'/>",
     "ficha": {
       "significado": "Reúne a los Borbones de España, sus consortes, sus mayordomos y camareras, sus ministros y los extranjeros que pesan en Madrid.",
-      "motivo": "Una corona con cruz alude a la monarquía de Felipe V, nieto de Luis XIV.",
+      "motivo": "La Cruz de Borgoña de gules ribeteada de oro y rematada por la corona real española evoca la monarquía de Felipe V y su corte en Madrid.",
       "contexto": "En junio de 1722 las dos cortes borbónicas acaban de reconciliarse: la Infanta está en Versalles y una hija del Regente en Madrid.",
-      "confianza": "probable"
+      "confianza": "probable",
+      "color": {
+        "nombre": "Gules, oro y marfil",
+        "muestra": "#8f1d24",
+        "texto": "La cruz roja y dorada de la monarquía hispánica destaca sobre el lienzo marfil."
+      }
     }
   },
   {
@@ -1294,11 +1324,11 @@
     "svg": "<path d='M3 18h18M5 18V9l4-2v11m6 0V7l4 2v9M9 11h6v7H9z'/>",
     "ficha": {
       "significado": "Localiza a quienes residen en el palacio o habitan en la villa de Versalles.",
-      "motivo": "La silueta de un conjunto palaciego funciona como referencia al lugar.",
+      "motivo": "Un relieve en bronce oscuro de la máscara del Sol (Apolo) con rayos y cetros cruzados sobre seda dorada evoca el palacio real de Versalles.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Bronce oscuro y seda dorada",
+        "muestra": "#a57a52",
+        "texto": "La seda en tono champán dorado resalta el mascarón solar de bronce."
       },
       "contexto": "Luis XV y la corte regresaron a Versalles en junio de 1722. La ficha individual distingue un alojamiento en palacio de una residencia en la villa.",
       "confianza": "confirmado",
@@ -1322,11 +1352,11 @@
     "svg": "<path d='M4 17c4-5 12-5 16 0M7 13l5-7 5 7'/>",
     "ficha": {
       "significado": "Localiza residencias del entorno de la corte, como Saint-Cloud, Sceaux, Meudon o Rambouillet, según la clasificación del Libro.",
-      "motivo": "El paisaje ondulado del icono vectorial evoca las residencias y dominios de los alrededores.",
+      "motivo": "El escudo heráldico en relieve de azur con tres flores de lis de oro sobre seda crema identifica el entorno real de Île-de-France.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Azul real, oro y crema",
+        "muestra": "#14378a",
+        "texto": "El azul y las flores de lis remiten al dominio real en torno a París y Versalles."
       },
       "contexto": "Algunas residencias tenían su propia vida de corte. Sceaux, por ejemplo, reunía a los invitados de la duquesa del Maine.",
       "confianza": "confirmado",
@@ -1346,11 +1376,11 @@
     "svg": "<path d='M6 19V8l3-3v14m6 0V5l3 3v11M9 11h6v8H9z'/>",
     "ficha": {
       "significado": "Localiza a quienes tienen su residencia en París, aunque puedan acudir a Versalles.",
-      "motivo": "La silueta urbana del icono vectorial representa la capital y sus residencias.",
+      "motivo": "El escudo en relieve de la ciudad de París —navío de plata sobre campo de gules y jefe de azur sembrado de flores de lis de oro— sobre seda crema.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Gules, azur y crema",
+        "muestra": "#8c1d24",
+        "texto": "Los colores heráldicos de la capital destacan sobre la seda clara."
       },
       "contexto": "París reúne casas nobiliarias, tribunales y salones. El símbolo indica residencia y puede coexistir con un cargo de corte."
     }
@@ -1363,11 +1393,11 @@
     "svg": "<path d='M3 18l5-6 4 3 4-7 5 10H3z'/>",
     "ficha": {
       "significado": "Localiza a quienes residen en una provincia o diócesis fuera del entorno inmediato de París y Versalles.",
-      "motivo": "El relieve de montes del icono vectorial representa la residencia fuera del centro de la corte.",
+      "motivo": "La silueta del mapa de Francia recortada en cuero marrón sobre seda crema representa la residencia en provincias o diócesis fuera de la región parisiense.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Cuero marrón y crema",
+        "muestra": "#8c5b2b",
+        "texto": "El tono tierra del cuero sobre la seda clara evoca el territorio del reino más allá de la corte."
       },
       "contexto": "La etiqueta describe dónde vive la persona. Un personaje puede gobernar una provincia y residir habitualmente en otra parte."
     }
@@ -1380,11 +1410,11 @@
     "svg": "<path d='M4 15s3-2 8 0 8 0 8 0V6s-3 2-8 0-8 0-8 0v13'/>",
     "ficha": {
       "significado": "Localiza a quienes residen fuera del reino de Francia en el momento representado por el Libro.",
-      "motivo": "La bandera del icono vectorial evoca una corte, una misión o una residencia en otro país.",
+      "motivo": "Un baúl de viaje de cuero marrón con herrajes de latón sobre tela beige evoca la residencia, corte o misión fuera del reino de Francia.",
       "color": {
-        "nombre": "Oro de interfaz",
-        "muestra": "#9c7a2a",
-        "texto": "Color común del icono vectorial mientras se define su imagen."
+        "nombre": "Cuero y lino beige",
+        "muestra": "#78492a",
+        "texto": "Los tonos de equipaje y viaje distinguen a quienes viven fuera de Francia."
       },
       "contexto": "Hasta una princesa de una rama francesa puede figurar aquí si vive en otra corte. Así ocurre con Luisa Isabel de Orleans, princesa de Asturias.",
       "confianza": "confirmado",
@@ -1404,7 +1434,12 @@
     "svg": "<path d='M12 3v18M7 8h10M5 21h14'/>",
     "ficha": {
       "significado": "Señala a quienes ya han muerto cuando empieza la partida y siguen pesando por sus hijos, su viuda o su recuerdo.",
-      "motivo": "La cruz sencilla acompaña en la época los retratos y libros de difuntos.",
+      "motivo": "Una antorcha funeraria de bronce invertida y humeante, enlazada con una cinta negra de luto y ramas de ciprés y laurel, emblema clásico de la vida extinguida.",
+      "color": {
+        "nombre": "Gris ceniza, bronce y luto negro",
+        "muestra": "#5d5f62",
+        "texto": "El terciopelo gris ceniza acompaña el humo tenue, el bronce apagado de la tea y el negro del lazo de duelo."
+      },
       "contexto": "En la corte se antepone «feu» al nombre: «feu Monseigneur», «feu Monsieur le Duc».",
       "confianza": "probable"
     }
