@@ -1,0 +1,25 @@
+<svg width="600" height="660" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 660">
+<defs>
+<radialGradient id="sheen" cx="221" cy="226" fx="221" fy="226" r="300" gradientTransform="matrix(1.353218,0,0,1.348928,-77,-85)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF" stop-opacity=".31"/>
+<stop offset="0.19" stop-color="#FFF" stop-opacity=".25"/>
+<stop offset="0.6" stop-color="#6B6B6B" stop-opacity=".13"/>
+<stop offset="1" stop-color="#000" stop-opacity=".13"/>
+</radialGradient>
+<clipPath id="clipShield"><path id="shield" d="M1.5 1.5h597V280A570 445 0 0 1 300 658.5 570 445 0 0 1 1.5 280Z"/></clipPath>
+</defs>
+<use xlink:href="#shield" fill="#FFF"/>
+
+<g stroke="#000">
+<g clip-path="url(#clipShield)">
+<g transform="scale(150)">
+<path id="sq" d="m0 0 1 1 1-1 1 1 1-1v1l-1-1-1 1-1-1-1 1z" fill="#E20909" stroke-width=".02"/>
+<use xlink:href="#sq" y="1"/>
+<use xlink:href="#sq" y="2"/>
+<use xlink:href="#sq" y="3"/>
+<use xlink:href="#sq" y="4"/>
+</g>
+</g>
+<use xlink:href="#shield" fill="url(#sheen)" stroke-width="3"/>
+</g>
+</svg>
