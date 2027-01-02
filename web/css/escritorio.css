@@ -723,7 +723,7 @@ button.casa-chip:hover,button.casa-chip:focus-visible{border-color:var(--gilt);b
 .plate-face button.mini-retrato:hover,.plate-face button.mini-retrato:focus-visible{border-color:var(--accent);transform:scale(1.06);z-index:3}
 .plate-face button.mini-retrato:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .plate-face .mini-retrato-img{width:100%;height:100%;display:grid;place-items:center;overflow:hidden}
-.plate-face .mini-retrato img.mini-pt{width:100%;height:100%;object-fit:cover;object-position:center top;transform:scale(1.4);transform-origin:center 10%;display:block;border:0;border-radius:0}
+.plate-face .mini-retrato img.mini-pt{width:100%;height:100%;object-fit:cover;object-position:center top;transform:scale(1.6);transform-origin:center 10%;display:block;border:0;border-radius:0}
 .plate-face .mini-retrato-img svg{width:78%;height:78%}
 #ficha .ficha-foto .mini-retrato.ficha-mini{width:78px;height:auto;right:6px;border:0;background:transparent;box-shadow:none;overflow:visible;display:grid;justify-items:center;gap:3px;transform:none}
 #ficha .ficha-foto .mini-retrato.ficha-mini.mini-arriba{top:6px}
