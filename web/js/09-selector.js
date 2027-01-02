@@ -63,11 +63,14 @@ function simbolosEl(c,cls="simbolos-row"){
 }
 const EDADES=[["m18","Menos de 18",0,17],["18","18–25",18,25],["26","26–40",26,40],["41","41–60",41,60],["61","61 o más",61,999]];
 let modo=null, elegido=null; const fx={sexo:"",edad:"",rango:""};
+/* Difunto: murió antes del año en que empieza la partida. Su edad es la que tenía al morir. */
+function anioMuertePj(c){const m=String(c?.muerte||"").match(/\b(\d{4})\b/);return m&&+m[1]<1722?+m[1]:null}
+function aniosPj(c,sufijo=""){const m=anioMuertePj(c);if(!c.anio)return "";return m?c.anio+"–"+m+" †":c.anio+(c.edad?" ("+c.edad+sufijo+")":"")}
 function edadPj(c){const n=parseInt(c.edad,10);if(!isNaN(n))return n;const y=parseInt(String(c.anio).replace(/\D/g,""),10);return isNaN(y)?null:AÑO()-y}
 function chipsFx(id,key,items){const box=$(id);box.innerHTML="";
   [["","Todos",""],...items].forEach(([v,t,es])=>box.append(el("button",{type:"button","aria-pressed":String(fx[key]===v),title:es||null,"data-es":es||null,onclick:()=>{fx[key]=v;elegido=null;chipsFx(id,key,items);renderExistentes()}},t)))}
 function filtrarCorte(){const E=EDADES.find(e=>e[0]===fx.edad);
-  return (LIBRO||[]).filter(c=>(!fx.sexo||c.sexo===fx.sexo)&&(!fx.rango||(c.rangos||[]).includes(fx.rango))&&(!E||((a=>a!=null&&a>=E[2]&&a<=E[3])(edadPj(c)))))}
+  return (LIBRO||[]).filter(c=>!anioMuertePj(c)&&(!fx.sexo||c.sexo===fx.sexo)&&(!fx.rango||(c.rangos||[]).includes(fx.rango))&&(!E||((a=>a!=null&&a>=E[2]&&a<=E[3])(edadPj(c)))))}
 function renderExistentes(){
   const box=$("#fx-lista"); if(!box)return; box.innerHTML="";
   if(!LIBRO){$("#fx-cuenta").textContent="Cargando la corte…";$("#b-entrar").disabled=true;return}

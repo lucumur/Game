@@ -6143,6 +6143,266 @@
    "verificacion": "verificado",
    "notas": "Hidalgo de Groninga que llega a Madrid en 1715 como embajador de las Provincias Unidas y decide quedarse. Ha cambiado de religión más de una vez. Se arrimó a Alberoni; caído el cardenal, ofrece a la Reina fábricas, tratados y flotas que describe como si ya existieran.",
    "historico": true
+  },
+  {
+   "id": "borgona",
+   "nombre": "Luis de Francia, duque de Borgoña",
+   "titulo": "Duque de Borgoña; Delfín de Francia (1711–1712)",
+   "rama": "Borbón de Francia",
+   "casa_id": "borbon-francia",
+   "casa_materna_id": "wittelsbach-baviera",
+   "casa_alianza_id": "saboya",
+   "ciudad_nacimiento_id": "versailles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1682-08-16",
+   "edad_jun_1722": 29,
+   "parentesco": "Padre: Luis, el Gran Delfín",
+   "situacion_1722": "Dauphin de France",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Nieto mayor de Luis XIV, hermano de Felipe V y padre de Luis XV. Niño feroz al que Beauvilliers y Fénelon convirtieron en un devoto. En 1708 manda en Flandes con Vendôme y pierde Audenarde y Lille. Delfín en abril de 1711, estudia con sus amigos cómo devolver el gobierno a la nobleza. El sarampión se lleva a su mujer el 12 de febrero de 1712, a él el 18 y a su hijo mayor el 8 de marzo. Queda el menor, de dos años.",
+   "historico": true
+  },
+  {
+   "id": "francesco-este",
+   "nombre": "Francisco de Este, príncipe heredero de Módena",
+   "titulo": "Príncipe heredero de Módena",
+   "rama": "Este",
+   "casa_id": "este",
+   "casa_materna_id": null,
+   "casa_alianza_id": "borbon-orleans",
+   "ciudad_nacimiento_id": "modena",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "modena",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1698-07-02",
+   "edad_jun_1722": 23,
+   "parentesco": "Padre: Rinaldo III de Este, duque de Módena",
+   "situacion_1722": "Prince héréditaire de Modène",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hijo del duque Rinaldo, que le mide el dinero y el aire. Casó por poderes en las Tullerías con una hija del Regente y la recibió en Italia en junio de 1720. Ella llegó llorando a Richelieu y pidió la anulación. Viven en el palacio del padre, vigilados, sin hijos y sin renta propia.",
+   "historico": true
+  },
+  {
+   "id": "luis-iii-conde",
+   "nombre": "Luis III de Borbón-Condé",
+   "titulo": "6.º príncipe de Condé, duque de Borbón, par de Francia",
+   "rama": "Borbón-Condé",
+   "casa_id": "borbon-conde",
+   "casa_materna_id": "wittelsbach-palatinado",
+   "casa_alianza_id": "borbon-legitimados",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1668-11-10",
+   "edad_jun_1722": 41,
+   "parentesco": "Padre: Enrique Julio de Borbón, príncipe de Condé",
+   "situacion_1722": "Grand maître de France",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Nieto del Gran Condé. Casado por orden del Rey con una hija legitimada, de la que tuvo nueve hijos y mucho desprecio. Valiente en Steinkerque y Neerwinden; insoportable en todas partes. Heredó a su padre en abril de 1709. El 3 de marzo de 1710, noche de Carnaval, sufrió un ataque en su coche sobre un puente de París y murió de madrugada.",
+   "historico": true
+  },
+  {
+   "id": "francoise-adelaide-noailles",
+   "nombre": "Francisca Adelaida de Noailles, condesa de Armagnac",
+   "titulo": "Condesa de Armagnac, princesa de Lorena",
+   "rama": "Noailles",
+   "casa_id": "noailles",
+   "casa_materna_id": "aubigne",
+   "casa_alianza_id": "lorena-armagnac",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1704",
+   "edad_jun_1722": 17,
+   "parentesco": "Padre: Adrien-Maurice, duque de Noailles",
+   "situacion_1722": "Princesse de la maison de Lorraine",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Hija mayor del duque de Noailles y sobrina nieta de la Maintenon. A los doce años la casaron con el gran caballerizo, veinte años mayor. En 1721 él la devolvió a su familia sin pleito y sin explicación. Tiene diecisiete años, rango de princesa, ningún hijo y toda la vida por delante para no poder casarse.",
+   "historico": true
+  },
+  {
+   "id": "charles-louis-la-tremoille",
+   "nombre": "Carlos Luis Bretaña, duque de La Trémoille",
+   "titulo": "Duque de La Trémoille y de Thouars, par de Francia, príncipe de Tarento",
+   "rama": "La Trémoille",
+   "casa_id": "la-tremoille",
+   "casa_materna_id": "crequy",
+   "casa_alianza_id": "motier-la-fayette",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1683-03-15",
+   "edad_jun_1722": 36,
+   "parentesco": "Padre: Charles-Belgique-Hollande, duque de La Trémoille",
+   "situacion_1722": "Premier gentilhomme de la chambre",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hereda en 1709 el ducado, el cargo de primer gentilhombre y la vieja pretensión al reino de Nápoles. Brigadier en enero de ese año y mariscal de campo en febrero de 1719. Enviuda en 1717 y muere el 9 de octubre de 1719. Deja un hijo de once años con todos sus títulos.",
+   "historico": true
+  },
+  {
+   "id": "marie-anne-crozat",
+   "nombre": "María Ana Crozat, condesa de Évreux",
+   "titulo": "Condesa de Évreux",
+   "rama": "Crozat",
+   "casa_id": "crozat",
+   "casa_materna_id": null,
+   "casa_alianza_id": "la-tour-dauvergne",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1695",
+   "edad_jun_1722": 27,
+   "parentesco": "Padre: Antoine Crozat, marqués du Châtel",
+   "situacion_1722": "Comtesse d’Évreux",
+   "presencia_versalles": "ocasional",
+   "verificacion": "verificado",
+   "notas": "Hija del hombre más rico de Francia. A los doce años la casaron con un Bouillon arruinado, que tomó la dote y no la tocó a ella. Él hizo fortuna con Law, devolvió el dinero y levantó un palacio sin reservarle un cuarto. Ella tiene título de princesa y vive en casa de su padre.",
+   "historico": true
+  },
+  {
+   "id": "anne-genevieve-levis",
+   "nombre": "Ana Genoveva de Lévis, duquesa de Rohan-Rohan",
+   "titulo": "Duquesa de Rohan-Rohan, princesa de Soubise",
+   "rama": "Lévis-Ventadour",
+   "casa_id": "levis",
+   "casa_materna_id": "la-motte-houdancourt",
+   "casa_alianza_id": "rohan-soubise",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1673",
+   "edad_jun_1722": 49,
+   "parentesco": "Padre: Louis-Charles de Lévis, duque de Ventadour",
+   "situacion_1722": "Duchesse de Rohan-Rohan",
+   "presencia_versalles": "frecuenta",
+   "verificacion": "verificado",
+   "notas": "Única hija de Madame de Ventadour. Viuda a los diecinueve años del príncipe de Turena, herido en Steinkerque; dos años después casa con el heredero de Soubise. Cinco hijos colocados en las mejores casas. Por ella, el cariño del Rey a su vieja aya es también capital de los Rohan.",
+   "historico": true
+  },
+  {
+   "id": "marie-joseph-hostun",
+   "nombre": "María José d'Hostun, duque de Hostun",
+   "titulo": "Duque de Hostun, par de Francia",
+   "rama": "Hostun-Tallard",
+   "casa_id": "hostun-tallard",
+   "casa_materna_id": null,
+   "casa_alianza_id": "rohan-soubise",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1684-09-17",
+   "edad_jun_1722": 37,
+   "parentesco": "Padre: Camille d'Hostun, mariscal de Tallard (p160)",
+   "situacion_1722": "Duc d’Hostun",
+   "presencia_versalles": "frecuenta",
+   "verificacion": "verificado",
+   "notas": "Segundo hijo del mariscal de Tallard; heredó la primogenitura cuando su hermano murió de las heridas de Höchstädt. Casa en 1713 con una nieta de Madame de Ventadour y queda unido a los Rohan. Tiene asegurado el gobierno de Franche-Comté de su padre. Mientras espera, compra cuadros italianos.",
+   "historico": true
+  },
+  {
+   "id": "jules-francois-rohan-soubise",
+   "nombre": "Julio Francisco Luis de Rohan, príncipe de Soubise",
+   "titulo": "Príncipe de Soubise",
+   "rama": "Rohan-Soubise",
+   "casa_id": "rohan-soubise",
+   "casa_materna_id": "levis",
+   "casa_alianza_id": "melun-epinoy",
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1697-01-16",
+   "edad_jun_1722": 25,
+   "parentesco": "Padre: Hercule-Mériadec de Rohan, duque de Rohan-Rohan (p54)",
+   "situacion_1722": "Prince de Soubise",
+   "presencia_versalles": "frecuenta",
+   "verificacion": "verificado",
+   "notas": "Nieto de Madame de Ventadour y sobrino del cardenal de Rohan. Casado a los diecisiete años con Anne-Julie de Melun, que desde abril ayuda a cuidar a la Infanta. Cuatro hijos en siete años. Entra en el cuarto del Rey como en casa de su abuela, porque lo es.",
+   "historico": true
+  },
+  {
+   "id": "jean-honore-sabran",
+   "nombre": "Juan Honorato, conde de Sabran y de Forcalquier",
+   "titulo": "Conde de Sabran y de Forcalquier",
+   "rama": "Sabran",
+   "casa_id": "sabran",
+   "casa_materna_id": null,
+   "casa_alianza_id": "foix-rabat",
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1685",
+   "edad_jun_1722": 37,
+   "parentesco": "",
+   "situacion_1722": "Comte de Sabran",
+   "presencia_versalles": "ocasional",
+   "verificacion": "por verificar",
+   "notas": "De una de las casas más antiguas de Provenza, con dos santos en el árbol y ninguna renta en la caja. Madame de Sabran se escapó de casa de su madre para casarse con él en julio de 1714. Después ella cenó con el Regente, y él cenó solo. Cinco hijos en ocho años; la pequeña Ana nace este año.",
+   "historico": true
   }
  ]
 }

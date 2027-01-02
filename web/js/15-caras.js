@@ -120,7 +120,7 @@ function nombreLibroCardEl(c){
   const nm=el("span",{class:"nm"},c.nombre_nac||c.nombre);
   (c.apodos||[]).forEach(a=>nm.append(el("span",{class:"apodo"}," «"+a+"»")));
   if(c.anterior)nm.append(el("span",{class:"apodo"}," (anteriormente «"+c.anterior+"»)"));
-  if(c.anio)nm.append(el("span",{class:"anio"}," "+c.anio+(c.edad?" ("+c.edad+")":"")));
+  if(c.anio)nm.append(el("span",{class:"anio"}," "+aniosPj(c)));
   return nm;
 }
 /* Iconos que filtran: los símbolos de la persona y sus nacionalidades ("nac:<id>").
@@ -288,7 +288,7 @@ function renderFichaLBody(c){
   const f=$("#ficha"); f.innerHTML="";
   const par=esPartida();
   const nom=(c.nombre_nac||c.nombre)+((c.apodos||[]).length?" «"+c.apodos.join("» «")+"»":"");
-  const subNom=[c.anterior?"(antes «"+c.anterior+"»)":"",c.anio?(c.anio+(c.edad?" ("+c.edad+" años)":"")):""].filter(Boolean).join(" · ");
+  const subNom=[c.anterior?"(antes «"+c.anterior+"»)":"",aniosPj(c," años")].filter(Boolean).join(" · ");
   const cab=el("div",{class:"ficha-cab-izq"},fichaFotoEl(c),el("div",{class:"ficha-casa-edit"}));
   f.append(
     typeof fichaNavBar==="function"?fichaNavBar():el("button",{class:"x","aria-label":"Cerrar",onclick:()=>{f.hidden=true}},"×"),
