@@ -259,6 +259,30 @@
         "conf": "confirmado",
         "blason": "De gules con faja de plata (Casa de Austria en los Países Bajos)."
       }
+    },
+    {
+      "id": "parma",
+      "nombre": "Ducado de Parma y Plasencia",
+      "gentilicio": "Parmesano",
+      "nota": "Estado soberano de los Farnesio en 1722; patria de la reina Isabel.",
+      "conf": "confirmado",
+      "escudo": null
+    },
+    {
+      "id": "napoles",
+      "nombre": "Reino de Nápoles",
+      "gentilicio": "Napolitano",
+      "nota": "Reino de la Monarquía Hispánica hasta 1707; en 1722, bajo el emperador Carlos VI.",
+      "conf": "confirmado",
+      "escudo": null
+    },
+    {
+      "id": "milan",
+      "nombre": "Ducado de Milán",
+      "gentilicio": "Milanés",
+      "nota": "Estado de la Monarquía Hispánica hasta 1706; en 1722, bajo el emperador Carlos VI.",
+      "conf": "confirmado",
+      "escudo": null
     }
   ],
   "poblaciones": [
@@ -1297,6 +1321,149 @@
       "nota": "Ciudad episcopal de Borgoña sobre el Yonne, de viñas y barcos de vino para París.",
       "conf": "confirmado",
       "fuente": "Geografía histórica del Reino de Francia (1722)",
+      "escudo": null
+    },
+    {
+      "id": "parma",
+      "nombre": "Parma",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "parma",
+      "lon": null,
+      "lat": null,
+      "nota": "Capital del ducado de los Farnesio.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "piacenza",
+      "nombre": "Plasencia (Piacenza)",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "parma",
+      "lon": null,
+      "lat": null,
+      "nota": "Segunda ciudad del ducado de Parma.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "fiorenzuola",
+      "nombre": "Fiorenzuola d'Arda",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "parma",
+      "lon": null,
+      "lat": null,
+      "nota": "Villa del territorio de Plasencia.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "napoles",
+      "nombre": "Nápoles",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "napoles",
+      "lon": null,
+      "lat": null,
+      "nota": "Capital del reino de Nápoles.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "milan",
+      "nombre": "Milán",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "milan",
+      "lon": null,
+      "lat": null,
+      "nota": "Capital del ducado de Milán.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "jerez",
+      "nombre": "Jerez de la Frontera",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "espana",
+      "lon": null,
+      "lat": null,
+      "nota": "Ciudad del reino de Sevilla.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "gandia",
+      "nombre": "Gandía",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "espana",
+      "lon": null,
+      "lat": null,
+      "nota": "Cabeza del ducado de los Borja, reino de Valencia.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "galisteo",
+      "nombre": "Galisteo",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "espana",
+      "lon": null,
+      "lat": null,
+      "nota": "Villa señorial de Extremadura.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "marcilla",
+      "nombre": "Marcilla",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "espana",
+      "lon": null,
+      "lat": null,
+      "nota": "Villa del reino de Navarra.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "dusseldorf",
+      "nombre": "Düsseldorf",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "palatinado",
+      "lon": null,
+      "lat": null,
+      "nota": "Residencia de los electores palatinos de la casa de Neoburgo.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
+      "escudo": null
+    },
+    {
+      "id": "groninga",
+      "nombre": "Groninga",
+      "en_francia": false,
+      "prov": null,
+      "estado_1722": "provincias-unidas",
+      "lon": null,
+      "lat": null,
+      "nota": "Provincia del norte de la República.",
+      "conf": "confirmado",
+      "fuente": "Geografía histórica de Europa (1722)",
       "escudo": null
     }
   ]
