@@ -29,7 +29,7 @@ function modoCarasUI(){
   const par=esPartida();
   $("#faces-title").textContent=par?"Personas que conoces":"Libro de caras";
   $("#faces-tools").hidden=par&&conocidos.size===0;
-  for(const id of ["#f-pres","#f-orden","#f-res","#f-ret"]){
+  for(const id of ["#f-orden","#f-res","#f-ret"]){
     const e=$(id); if(e)e.hidden=par;
   }
   if($("#f-simbolos"))$("#f-simbolos").hidden=par;
@@ -102,9 +102,9 @@ function drawFaces(){
   modoCarasUI();
   if(LIBRO&&LIBRO.length)return drawFacesLibro();
   const par=esPartida();
-  const q=$("#q").value.trim().toLowerCase(), fp=par?"":$("#f-pres").value;
+  const q=$("#q").value.trim().toLowerCase();
   const base=par?PERSONAJES.filter(p=>conocidos.has(p.id)):PERSONAJES;
-  const list=base.filter(p=>(!fp||p.presencia_versalles===fp)&&(!q||(p.nombre+" "+p.titulo).toLowerCase().includes(q)));
+  const list=base.filter(p=>!q||(p.nombre+" "+p.titulo).toLowerCase().includes(q));
   $("#faces-count").textContent=par?list.length+" persona"+(list.length===1?"":"s")+" conocida"+(list.length===1?"":"s"):list.length+" de "+PERSONAJES.length+" personas";
   const b=$("#faces"); b.innerHTML="";
   if(par&&!conocidos.size){b.append(el("p",{class:"note"},CARAS_VACIO));return}
@@ -157,10 +157,11 @@ function drawSimBar(list){
 }
 /* Sin orden elegido, la rejilla se agrupa por el símbolo de dignidad más alto de cada persona. */
 const DIGNIDAD_ORDEN=["rey","principe-sangre","legitimado","principe-extranjero","cardenal","duque","grande-espana","obispo","marques-conde","noble-espada","noble-toga","clero","ennoblecido","burguesia","pueblo"];
+const PRES_ORDEN=["reside","frecuenta","ocasional","ausente","por verificar"];
 function drawFacesLibro(){
   const par=esPartida();
   const norm=s=>typeof normTxt==="function"?normTxt(s):String(s||"").toLowerCase();
-  const q=norm($("#q")?.value||"").trim(), fp=par?"":($("#f-pres")?.value||"");
+  const q=norm($("#q")?.value||"").trim();
   const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fret=par?"":($("#f-ret")?.value||"");
   modoCarasUI();
   const hNom=id=>typeof Heraldica!=="undefined"?Heraldica.nombre(id):"";
@@ -169,8 +170,7 @@ function drawFacesLibro(){
   const base=par?LIBRO.filter(caraConocida):LIBRO;
   const resDe=c=>Array.isArray(c.residencia)?c.residencia:c.residencia?[c.residencia]:[];
   const previa=base.filter(c=>
-    (!fp||c.presencia_versalles===fp)
-    &&(!fr||resDe(c).includes(fr))
+    (!fr||resDe(c).includes(fr))
     &&(!fret||(fret==="sin"?!RETR[c.id]:Boolean(RETR[c.id])))
     &&(!q||norm([
       c.nombre,c.nombre_nac,(c.apodos||[]).join(" "),(c.apelaciones||[]).map(a=>a.texto).join(" "),
@@ -203,7 +203,15 @@ function drawFacesLibro(){
       onkeydown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFichaL(c)}}},
       plateFaceEl(c,!par,true,true),nombreLibroCardEl(c),el("span",{class:"tt"},c.titulo_nob||c.titulo||""),el("span",{class:"tt"},c.puesto||c.cargo||""),valOrd,simsRow);
   };
-  if(ord){
+  if(ord==="presencia"){
+    const grupos={}; list.forEach(c=>{(grupos[PRES_ORDEN.includes(c.presencia_versalles)?c.presencia_versalles:""] ||= []).push(c)});
+    for(const g of [...PRES_ORDEN,""]){
+      const cs=grupos[g]; if(!cs)continue;
+      const box=el("div",{class:"plates"});
+      cs.forEach(c=>box.append(renderCard(c)));
+      b.append(el("div",{class:"rama"},el("h3",{class:"rama-sim"},PRES[g]||"Sin confirmar",el("span",{class:"note"},String(cs.length))),box));
+    }
+  } else if(ord){
     const box=el("div",{class:"plates"}); list.forEach(c=>box.append(renderCard(c))); b.append(box);
   } else {
     const grupos={}; list.forEach(c=>{const ss=simbolosDe(c);(grupos[DIGNIDAD_ORDEN.find(id=>ss.includes(id))||""] ||= []).push(c)});

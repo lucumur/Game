@@ -97,6 +97,6 @@ $("#b-ir-mundo").onclick=()=>entrar("mundo");
 $("#b-mundo-partida").onclick=()=>entrar("partida");
 for(const id of ["#b-back","#b-mundo-portada","#b-epocas-portada","#b-sel-portada"])$(id).onclick=()=>show("portada");
 $("#b-mundo-edicion").onclick=()=>openMenu("edicion");
-$("#q").addEventListener("input",drawFaces); $("#f-pres").addEventListener("change",drawFaces);
+$("#q").addEventListener("input",drawFaces);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(typeof fichaCerrar==="function")fichaCerrar();else $("#ficha").hidden=true;closeLectern();closeMenu()}});
 {const h0=parseHash(); if(h0.mode)entrar(h0.mode,h0.view); else show("portada");}
