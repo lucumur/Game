@@ -534,6 +534,25 @@
     }
   },
   {
+    "id": "viudez",
+    "nombre": "Veuvage",
+    "grupo": "Papel en la corte",
+    "desc": "Personaje viudo (hombre o mujer) sin nuevas nupcias en junio de 1722.",
+    "svg": "<path d='M12 11c-2.5-3-6.5-3.5-7-1s3 3.5 7 1zm0 0c2.5-3 6.5-3.5 7-1s-3 3.5-7 1zm-1.2 1.2L8 20m5.2-7.8L16 20'/>",
+    "ficha": {
+      "significado": "Identifica a hombres y mujeres que han enviudado y permanecen sin volver a casarse en junio de 1722. En la corte, la viudez definía el rango de las princesas viudas (douairières), el luto reglamentado y la autonomía patrimonial o social.",
+      "motivo": "Un moño negro de luto flotando sobre terciopelo blanco evoca el duelo cortesano y la condición de viudez.",
+      "color": {
+        "nombre": "Negro de luto y terciopelo blanco",
+        "muestra": "#1c1c1e",
+        "texto": "El negro del lazo de duelo contrasta con el terciopelo blanco del fondo, evocando la etiqueta del luto en la corte."
+      },
+      "contexto": "No se aplica a quienes ya contrajeron nuevas nupcias antes de junio de 1722 (como Felipe V o el marqués de Castries) ni a personajes ya difuntos.",
+      "confianza": "confirmado",
+      "fuentes": []
+    }
+  },
+  {
     "id": "favorita",
     "nombre": "Favorite",
     "grupo": "Papel en la corte",
