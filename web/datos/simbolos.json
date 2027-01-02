@@ -1274,6 +1274,19 @@
     }
   },
   {
+    "id": "corte-espana",
+    "nombre": "La Cour de Madrid",
+    "grupo": "Círculos y partidos",
+    "desc": "Familia, casa y ministros de Felipe V de España, y quienes viven de su favor o de su desgracia.",
+    "svg": "<path d='M4 20V9l3 2 2-5 3 4 3-4 2 5 3-2v11zM4 16h16M12 3v3M10.5 4.5h3'/>",
+    "ficha": {
+      "significado": "Reúne a los Borbones de España, sus consortes, sus mayordomos y camareras, sus ministros y los extranjeros que pesan en Madrid.",
+      "motivo": "Una corona con cruz alude a la monarquía de Felipe V, nieto de Luis XIV.",
+      "contexto": "En junio de 1722 las dos cortes borbónicas acaban de reconciliarse: la Infanta está en Versalles y una hija del Regente en Madrid.",
+      "confianza": "probable"
+    }
+  },
+  {
     "id": "versalles",
     "nombre": "Versailles",
     "grupo": "Residencia",

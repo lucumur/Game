@@ -6766,6 +6766,34 @@
       "fuera_de_corte": true,
       "casa_id": "astruc",
       "nota": "Pastor reformado convertido al catolicismo; padre de Jean Astruc"
+    },
+    "felipe-guillermo-palatinado": {
+      "nombre": "Felipe Guillermo, elector palatino",
+      "nacimiento": "1615",
+      "muerte": "1690",
+      "origen": "Neoburgo del Danubio, Baviera",
+      "casa_id": "wittelsbach-palatinado",
+      "nota": "Padre de la reina Mariana y de Dorotea Sofía de Neoburgo",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "isabel-amalia-hesse": {
+      "nombre": "Isabel Amalia de Hesse-Darmstadt",
+      "nacimiento": "1635",
+      "muerte": "1709",
+      "origen": "Giessen, Hesse",
+      "nota": "Electriz palatina",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "carlos-ii-espana": {
+      "nombre": "Carlos II de España",
+      "nacimiento": "1661",
+      "muerte": "1700",
+      "origen": "Madrid, España",
+      "nota": "Último rey de España de la casa de Austria",
+      "conf": "confirmado",
+      "fuera_de_corte": true
     }
   },
   "padres": {
@@ -8784,6 +8812,18 @@
     "jean-astruc": [
       "pierre-astruc",
       null
+    ],
+    "mariana-neoburgo": [
+      "felipe-guillermo-palatinado",
+      "isabel-amalia-hesse"
+    ],
+    "dorotea-sofia-neoburgo": [
+      "felipe-guillermo-palatinado",
+      "isabel-amalia-hesse"
+    ],
+    "duque-liria": [
+      "duc-de-berwick",
+      "honora-burke"
     ]
   },
   "consortes": [
@@ -9416,6 +9456,13 @@
       "desde": "1697",
       "hasta": null,
       "estado": "vigente"
+    },
+    {
+      "a": "carlos-ii-espana",
+      "b": "mariana-neoburgo",
+      "desde": "1690",
+      "hasta": "1700",
+      "estado": "viudez"
     }
   ],
   "especiales": [
@@ -9483,6 +9530,31 @@
       "de": "felipe-ii-orleans",
       "a": "comtesse-de-sabran",
       "tipo": "Amante (c. 1720)"
+    },
+    {
+      "de": "luis-asturias",
+      "a": "duque-popoli",
+      "tipo": "Su antiguo ayo"
+    },
+    {
+      "de": "isabel-farnesio",
+      "a": "laura-pescatori",
+      "tipo": "Su nodriza"
+    },
+    {
+      "de": "isabel-farnesio",
+      "a": "giulio-alberoni",
+      "tipo": "Antiguo ministro, expulsado en 1719"
+    },
+    {
+      "de": "felipe-v",
+      "a": "princesa-ursinos",
+      "tipo": "Camarera mayor de su primera esposa"
+    },
+    {
+      "de": "marques-castelar",
+      "a": "jose-patino",
+      "tipo": "Hermano"
     }
   ]
 }

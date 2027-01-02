@@ -1066,7 +1066,7 @@
    "situacion_1722": "Rey de España; tío del rey",
    "presencia_versalles": "ausente",
    "verificacion": "verificado",
-   "notas": "Personaje fuera de escena",
+   "notas": "Duque de Anjou hasta que en 1700 hereda la monarquía de Carlos II. Gana el trono en catorce años de guerra y pierde Flandes e Italia. Viudo de María Luisa de Saboya, casa en 1714 con Isabel de Farnesio. La guerra de 1718–1720 con Francia termina en bodas: su heredero con una hija del Regente y su hija Mariana Victoria con Luis XV. Levanta en San Ildefonso una casa para retirarse.",
    "historico": true
   },
   {
@@ -2215,8 +2215,8 @@
    "parentesco": "Hija del Regente",
    "situacion_1722": "Casada con el príncipe de Asturias",
    "presencia_versalles": "ausente",
-   "verificacion": "por verificar",
-   "notas": "En España tras el intercambio de princesas (1722).",
+   "verificacion": "verificado",
+   "notas": "Hija del Regente a la que nadie miró hasta los once años. Pasa a España por la isla de los Faisanes en enero de 1722, a cambio de la Infanta, y casa en Lerma el día 20. Cae enferma de erisipela al llegar a Madrid. Se niega a ir al cuarto de la Reina y a los bailes, y mira pasar a la gente desde la ventana.",
    "historico": true
   },
   {
@@ -2239,10 +2239,10 @@
    "nacimiento": "1714-12-18",
    "edad_jun_1722": 7,
    "parentesco": "Hija del Regente",
-   "situacion_1722": "Prometida del infante Carlos",
-   "presencia_versalles": "ausente",
+   "situacion_1722": "Hija del Regente",
+   "presencia_versalles": "ocasional",
    "verificacion": "por verificar",
-   "notas": "Enviada a España.",
+   "notas": "Quinta hija del Regente. Su hermana Luisa Isabel salió para España en noviembre de 1721; ella sigue con su madre y sus ayas. Su padre todavía tiene hijas que casar.",
    "historico": true
   },
   {
@@ -5432,6 +5432,716 @@
    "presencia_versalles": "frecuenta",
    "verificacion": "por verificar",
    "notas": "Sirve en la capilla del Rey, donde prepara el altar y ayuda a misa. Confesó varias veces a Madame de Maintenon. Tiene licencias del cardenal de Noailles y ningún partido conocido.",
+   "historico": true
+  },
+  {
+   "id": "isabel-farnesio",
+   "nombre": "Isabel de Farnesio, reina de España",
+   "titulo": "Reina de España",
+   "rama": "Farnesio",
+   "casa_id": "farnesio",
+   "casa_materna_id": "wittelsbach-palatinado",
+   "casa_alianza_id": "borbon-espana",
+   "ciudad_nacimiento_id": "parma",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "parma",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1692-10-25",
+   "edad_jun_1722": 29,
+   "parentesco": "Padre: Odoardo II Farnesio, príncipe heredero de Parma",
+   "situacion_1722": "Reine d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Crece apartada en el palacio de Parma. Casa con Felipe V en 1714 y, antes de llegar a Madrid, despide en Jadraque a la princesa de los Ursinos. No se separa del Rey ni de día ni de noche: despacho, caza, misa y mesa. Madre de Carlos (1716), Mariana Victoria (1718) y Felipe (1720). En 1719 deja caer a Alberoni; en enero de 1722 casa a su hijastro Luis con una hija del Regente y envía a su propia hija a Versalles.",
+   "historico": true
+  },
+  {
+   "id": "luis-asturias",
+   "nombre": "Luis de Borbón, príncipe de Asturias",
+   "titulo": "Príncipe de Asturias",
+   "rama": "Borbón de España",
+   "casa_id": "borbon-espana",
+   "casa_materna_id": "saboya",
+   "casa_alianza_id": "borbon-orleans",
+   "ciudad_nacimiento_id": "madrid",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1707-08-25",
+   "edad_jun_1722": 14,
+   "parentesco": "Padre: Felipe V (p40)",
+   "situacion_1722": "Prince des Asturies",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Primer Borbón nacido en España. Jurado heredero en abril de 1709, pierde a su madre a los seis años. El duque de Popoli dirige su casa desde 1716. Casa en Lerma el 20 de enero de 1722 con Luisa Isabel de Orleans, hija del Regente; por su edad y su salud, los esposos viven todavía separados.",
+   "historico": true
+  },
+  {
+   "id": "fernando-vi-espana",
+   "nombre": "Infante Fernando de Borbón",
+   "titulo": "Infante de España",
+   "rama": "Borbón de España",
+   "casa_id": "borbon-espana",
+   "casa_materna_id": "saboya",
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "madrid",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1713-09-23",
+   "edad_jun_1722": 8,
+   "parentesco": "Padre: Felipe V (p40)",
+   "situacion_1722": "Infant d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hijo menor de la primera reina, que murió cuando él tenía cinco meses. Crece en el cuarto de los infantes junto a Carlos, hijo de Isabel de Farnesio. Entre él y el trono solo está su hermano Luis.",
+   "historico": true
+  },
+  {
+   "id": "carlos-iii-espana",
+   "nombre": "Infante Carlos de Borbón",
+   "titulo": "Infante de España",
+   "rama": "Borbón de España",
+   "casa_id": "borbon-espana",
+   "casa_materna_id": "farnesio",
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "madrid",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1716-01-20",
+   "edad_jun_1722": 6,
+   "parentesco": "Padre: Felipe V (p40)",
+   "situacion_1722": "Infant d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Primogénito de Isabel de Farnesio. La Cuádruple Alianza le reserva la sucesión de Parma y Toscana, cuyos dueños no tienen hijos. Su madre ha puesto en él la mitad de la política de España.",
+   "historico": true
+  },
+  {
+   "id": "felipe-parma",
+   "nombre": "Infante Felipe de Borbón",
+   "titulo": "Infante de España",
+   "rama": "Borbón de España",
+   "casa_id": "borbon-espana",
+   "casa_materna_id": "farnesio",
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "madrid",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1720-03-15",
+   "edad_jun_1722": 2,
+   "parentesco": "Padre: Felipe V (p40)",
+   "situacion_1722": "Infant d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "El más pequeño de la casa. Saint-Simon lo vio en mantillas y no recordaba otro más hermoso. Vive con su aya y todavía no tiene Estado, aunque su madre ya lo busca.",
+   "historico": true
+  },
+  {
+   "id": "mariana-neoburgo",
+   "nombre": "Mariana de Neoburgo, reina viuda de España",
+   "titulo": "Reina viuda de España",
+   "rama": "Wittelsbach, rama de Neoburgo",
+   "casa_id": "wittelsbach-palatinado",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "dusseldorf",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "palatinado",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1667-10-28",
+   "edad_jun_1722": 54,
+   "parentesco": "Padre: Felipe Guillermo, elector palatino",
+   "situacion_1722": "Reine douairière d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Segunda esposa del último Austria. Defendió la causa del archiduque y Felipe V la alejó de España; vive en Bayona desde 1706. Es tía de Isabel de Farnesio, hermana de su madre. Madrid le debe años de pensión: sostiene una corte de reina con deudas de burguesa.",
+   "historico": true
+  },
+  {
+   "id": "jose-grimaldo",
+   "nombre": "José de Grimaldo, marqués de Grimaldo",
+   "titulo": "Marqués de Grimaldo",
+   "rama": "Grimaldo",
+   "casa_id": "grimaldo",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "madrid",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1660-07-04",
+   "edad_jun_1722": 61,
+   "parentesco": "",
+   "situacion_1722": "Secrétaire d'État",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Empieza de oficial en la secretaría de Indias; Orry lo descubre y lo sube. Secretario de Guerra y Hacienda desde 1705 y marqués en 1714. Alberoni lo arrincona sin lograr que el Rey lo olvide; en 1719 vuelve al despacho de Estado. Es el ministro que trabaja a solas con los reyes, cartera en mano.",
+   "historico": true
+  },
+  {
+   "id": "annibale-scotti",
+   "nombre": "Annibale Scotti, marqués Scotti",
+   "titulo": "Marqués Scotti di Castelbosco",
+   "rama": "Scotti",
+   "casa_id": "scotti",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "piacenza",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "parma",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1676-12-31",
+   "edad_jun_1722": 45,
+   "parentesco": "Padre: Fabio Scotti",
+   "situacion_1722": "Envoyé de Parme",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Llega a Madrid como hombre del duque de Parma y en 1719 sirve para llevar el golpe contra Alberoni. La Reina lo usa, se ríe de él y lo protege. Cuida de los cómicos italianos de los Caños del Peral.",
+   "historico": true
+  },
+  {
+   "id": "marques-villena",
+   "nombre": "Juan Manuel Fernández Pacheco, marqués de Villena",
+   "titulo": "8.º marqués de Villena, duque de Escalona y Grande de España",
+   "rama": "Pacheco",
+   "casa_id": "pacheco",
+   "casa_materna_id": null,
+   "casa_alianza_id": "benavides",
+   "ciudad_nacimiento_id": "marcilla",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1650-09-07",
+   "edad_jun_1722": 71,
+   "parentesco": "Padre: Diego López Pacheco, 7.º duque de Escalona",
+   "situacion_1722": "Majordome-major du roi d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Virrey de Navarra, Aragón, Cataluña, Sicilia y Nápoles. Resiste en Gaeta en 1707 y paga con años de prisión y grilletes. Funda en su casa la Real Academia Española (1713) y la dirige. Un día Alberoni quiso echarlo del cuarto del Rey enfermo: el viejo marqués le dio de bastonazos delante de la cama.",
+   "historico": true
+  },
+  {
+   "id": "marques-santa-cruz",
+   "nombre": "Álvaro de Bazán y Benavides, marqués de Santa Cruz",
+   "titulo": "7.º marqués de Santa Cruz de Mudela, marqués del Viso y Grande de España",
+   "rama": "Bazán",
+   "casa_id": "bazan",
+   "casa_materna_id": "benavides",
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1673",
+   "edad_jun_1722": 49,
+   "parentesco": "",
+   "situacion_1722": "Majordome-major de la reine d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Nieto de almirantes. Vivió años apartado en sus tierras, entre pleitos, hasta que detuvo a una columna enemiga con sus vasallos y Berwick habló de él al Rey. Hoy gobierna la casa de la Reina y comparte con el duque del Arco el servicio diario de la cámara. En enero de 1722 llevó a la Infanta a la raya de Francia.",
+   "historico": true
+  },
+  {
+   "id": "duque-arco",
+   "nombre": "Alonso Manrique de Lara, duque del Arco",
+   "titulo": "Duque del Arco y Grande de España",
+   "rama": "Manrique de Lara",
+   "casa_id": "manrique-lara",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "galisteo",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1672-01-11",
+   "edad_jun_1722": 50,
+   "parentesco": "Padre: Pedro Manrique de Lara",
+   "situacion_1722": "Grand écuyer du roi d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Gentilhombre de fortuna mediana a quien el Rey tomó cariño en la caza y en la guerra. Duque y Grande desde su favor; gobierna El Pardo, la Zarzuela, Valsaín y las obras de San Ildefonso. Nunca se inclinó ante Alberoni y nunca se aprovechó del Rey.",
+   "historico": true
+  },
+  {
+   "id": "duque-popoli",
+   "nombre": "Restaino Cantelmo, duque de Popoli",
+   "titulo": "Duque de Popoli, príncipe de Pettorano y Grande de España",
+   "rama": "Cantelmo",
+   "casa_id": "cantelmo",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "napoles",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "napoles",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1651",
+   "edad_jun_1722": 71,
+   "parentesco": "Padre: Fabrizio Cantelmo",
+   "situacion_1722": "Gouverneur du prince des Asturies",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Napolitano fiel a Felipe V cuando Nápoles se perdió. Capitán de la compañía italiana de Guardias de Corps y general del bloqueo de Barcelona en 1713. Ayo del príncipe de Asturias desde 1716; tras la boda de enero dirige su casa. Educa al heredero sin soltarlo de la mano.",
+   "historico": true
+  },
+  {
+   "id": "condesa-altamira",
+   "nombre": "Ángela Folch de Cardona, condesa viuda de Altamira",
+   "titulo": "Condesa viuda de Altamira",
+   "rama": "Folch de Cardona",
+   "casa_id": "folch-cardona",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1662",
+   "edad_jun_1722": 60,
+   "parentesco": "Padre: Ramón Folch de Cardona, duque de Segorbe y Cardona",
+   "situacion_1722": "Camarera mayor de la reine d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Hija de una de las primeras casas de Aragón. Sucede en 1714 a la princesa de los Ursinos y toma el ejemplo contrario: no manda, no intriga y no se aparta un paso de la etiqueta. Espera sentada en un cojín, a la manera antigua.",
+   "historico": true
+  },
+  {
+   "id": "duquesa-montellano",
+   "nombre": "Luisa de Gante, duquesa de Montellano",
+   "titulo": "Duquesa viuda de Montellano",
+   "rama": "Gante-Vilain (Isenghien)",
+   "casa_id": "gand-vilain",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "paises-bajos-austriacos",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1680",
+   "edad_jun_1722": 42,
+   "parentesco": "",
+   "situacion_1722": "Camarera mayor de la princesse des Asturies",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Flamenca de la casa de Isenghien, casada en la familia de un gobernador del Consejo de Castilla. Desde enero de 1722 dirige la casa de la princesa de Asturias. Habla francés, conoce el mundo y es la única que intenta que la niña baje a ver a la Reina.",
+   "historico": true
+  },
+  {
+   "id": "laura-pescatori",
+   "nombre": "Laura Pescatori",
+   "titulo": "Azafata de la reine d'Espagne",
+   "rama": "Pescatori",
+   "casa_id": "pescatori",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "parma",
+     "rol": "origen",
+     "conf": "probable"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1668",
+   "edad_jun_1722": 54,
+   "parentesco": "",
+   "situacion_1722": "Azafata de la reine d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "por verificar",
+   "notas": "Campesina de Parma que dio el pecho a la Reina. Llega a Madrid en 1715 y se queda a los pies de la cama: viste y desviste a la señora y le habla en su dialecto. En 1719 ayudó a derribar a Alberoni, que en Parma la había mirado por encima del hombro. Los ministros le regalan chocolate.",
+   "historico": true
+  },
+  {
+   "id": "john-higgins",
+   "nombre": "Juan Higgins",
+   "titulo": "Premier médecin du roi d'Espagne",
+   "rama": "Higgins",
+   "casa_id": "higgins",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "irlanda",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "irlanda",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1678",
+   "edad_jun_1722": 44,
+   "parentesco": "Padre: Patrick Higgins, médico",
+   "situacion_1722": "Premier médecin du roi d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Irlandés, doctor por Montpellier en 1700 y médico de los ejércitos de Felipe V. Primer médico desde 1713 y protomédico. Preside la academia médica de Sevilla. Vigila el cuerpo de un rey sano que se cree enfermo; en el invierno de 1721 curó de viruela al embajador de Francia.",
+   "historico": true
+  },
+  {
+   "id": "giulio-alberoni",
+   "nombre": "Cardenal Giulio Alberoni",
+   "titulo": "Cardenal de la Iglesia romana",
+   "rama": "Alberoni",
+   "casa_id": "alberoni",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "fiorenzuola",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "parma",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "probable"
+    }
+   ],
+   "nacimiento": "1664-05-21",
+   "edad_jun_1722": 58,
+   "parentesco": "Padre: Giovanni Alberoni, jardinero",
+   "situacion_1722": "Ancien ministre d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hijo de un jardinero de Plasencia. Divierte a Vendôme, hace reina a Isabel de Farnesio y gobierna España sin título. Cardenal en 1717, lanza dos flotas sobre Cerdeña y Sicilia y se encuentra con media Europa enfrente. Expulsado el 5 de diciembre de 1719, se esconde en Liguria. Reaparece en el cónclave de 1721 y espera en Roma que los cardenales terminen de juzgarlo.",
+   "historico": true
+  },
+  {
+   "id": "cardenal-borja",
+   "nombre": "Cardenal Carlos de Borja",
+   "titulo": "Cardenal de Santa Pudenciana, patriarca de las Indias",
+   "rama": "Borja",
+   "casa_id": "borja",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "gandia",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1663-04-30",
+   "edad_jun_1722": 59,
+   "parentesco": "Padre: Francisco Carlos de Borja, 9.º duque de Gandía",
+   "situacion_1722": "Patriarche des Indes",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hijo del duque de Gandía y biznieto de un santo. Patriarca de las Indias desde 1708, cardenal en 1720. Volvió de Roma en enero con el tiempo justo para casar en Lerma a los príncipes de Asturias.",
+   "historico": true
+  },
+  {
+   "id": "marques-castelar",
+   "nombre": "Baltasar Patiño, marqués de Castelar",
+   "titulo": "Marqués de Castelar",
+   "rama": "Patiño",
+   "casa_id": "patino",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "milan",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "milan",
+     "rol": "origen",
+     "conf": "probable"
+    },
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "probable"
+    }
+   ],
+   "nacimiento": "1666",
+   "edad_jun_1722": 56,
+   "parentesco": "Padre: Lucas Patiño",
+   "situacion_1722": "Secrétaire d'État de la Guerre",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hijo de un oficial español de Milán e intendente durante la guerra. Secretario del Despacho de Guerra desde 1721. Trabaja poco, deprisa y bien, y pasa el resto del día en mejor compañía. No se habla con su hermano José.",
+   "historico": true
+  },
+  {
+   "id": "jose-patino",
+   "nombre": "José Patiño",
+   "titulo": "Intendant général de la Marine d'Espagne",
+   "rama": "Patiño",
+   "casa_id": "patino",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "milan",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "milan",
+     "rol": "origen",
+     "conf": "probable"
+    },
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1666-04-11",
+   "edad_jun_1722": 56,
+   "parentesco": "Padre: Lucas Patiño",
+   "situacion_1722": "Intendant général de la Marine d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Dejó la Compañía de Jesús por las intendencias. Aplica en Cataluña la Nueva Planta de la hacienda y desde 1717 levanta en Cádiz la Marina: astilleros, guardias marinas y la Casa de la Contratación. Preparó las expediciones de Cerdeña y Sicilia; cayó Alberoni y él siguió contando barcos.",
+   "historico": true
+  },
+  {
+   "id": "maulevrier-langeron",
+   "nombre": "Marqués de Maulévrier-Langeron",
+   "titulo": "Marqués de Maulévrier",
+   "rama": "Andrault de Langeron",
+   "casa_id": "andrault-langeron",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": null,
+   "ciudad_nacimiento_conf": "por_verificar",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1677-11-03",
+   "edad_jun_1722": 44,
+   "parentesco": "",
+   "situacion_1722": "Ambassadeur de France en Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Teniente general enviado a Madrid en 1720. Negocia la reconciliación y firma las bodas de 1721, que Saint-Simon llega a lucir con más criados y más dinero. Los dos embajadores se detestaron tres meses bajo el mismo protocolo.",
+   "historico": true
+  },
+  {
+   "id": "duque-liria",
+   "nombre": "Jacobo Fitz-James Stuart, duque de Liria",
+   "titulo": "Duque de Liria y Jérica, Grande de España",
+   "rama": "Fitz-James Stuart",
+   "casa_id": "fitzjames",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "saint-germain-en-laye",
+   "ciudad_nacimiento_conf": "confirmado",
+   "nacionalidades": [
+    {
+     "id": "inglaterra",
+     "rol": "origen",
+     "conf": "probable"
+    },
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1696-10-21",
+   "edad_jun_1722": 25,
+   "parentesco": "Padre: Jacobo Fitz-James, duque de Berwick (p117)",
+   "situacion_1722": "Gentilhomme de la chambre du roi d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hijo del mariscal de Berwick y nieto de Jacobo II. Su padre le cede Liria y Jérica y lo hace español por matrimonio con la heredera de Veragua. En la guerra de 1719 sirvió a Felipe V mientras su padre mandaba el ejército de enfrente. Habla media docena de lenguas y se aburre en todas.",
+   "historico": true
+  },
+  {
+   "id": "princesa-ursinos",
+   "nombre": "Princesa de los Ursinos",
+   "titulo": "Princesa de los Ursinos",
+   "rama": "La Trémoille",
+   "casa_id": "la-tremoille",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "paris",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "francia",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1642",
+   "edad_jun_1722": 80,
+   "parentesco": "Padre: Luis II de La Trémoille, duque de Noirmoutier",
+   "situacion_1722": "Ancienne camarera mayor d'Espagne",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Gobernó España trece años desde la alcoba de María Luisa de Saboya. En diciembre de 1714 salió a recibir en Jadraque a la nueva reina, que la puso en un coche de noche, en plena nevada y en traje de corte, camino de Francia. Hoy hace los honores en Roma a otro rey sin trono.",
+   "historico": true
+  },
+  {
+   "id": "luis-mirabal",
+   "nombre": "Luis de Mirabal",
+   "titulo": "Gouverneur du Conseil de Castille",
+   "rama": "Mirabal",
+   "casa_id": "mirabal",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "jerez",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "espana",
+     "rol": "origen",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1657",
+   "edad_jun_1722": 64,
+   "parentesco": "",
+   "situacion_1722": "Gouverneur du Conseil de Castille",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Letrado andaluz, antiguo embajador en La Haya. Gobierna el Consejo de Castilla desde 1716: es la primera voz de la justicia y de la policía del reino. Por su cargo corre las cortinillas del coche y no devuelve visitas.",
+   "historico": true
+  },
+  {
+   "id": "baron-ripperda",
+   "nombre": "Barón de Ripperdá",
+   "titulo": "Barón de Ripperdá",
+   "rama": "Ripperda",
+   "casa_id": "ripperda",
+   "casa_materna_id": null,
+   "casa_alianza_id": null,
+   "ciudad_nacimiento_id": "groninga",
+   "ciudad_nacimiento_conf": "probable",
+   "nacionalidades": [
+    {
+     "id": "provincias-unidas",
+     "rol": "origen",
+     "conf": "confirmado"
+    },
+    {
+     "id": "espana",
+     "rol": "naturalizado",
+     "conf": "confirmado"
+    }
+   ],
+   "nacimiento": "1684-03-07",
+   "edad_jun_1722": 38,
+   "parentesco": "",
+   "situacion_1722": "Ancien ambassadeur de Hollande",
+   "presencia_versalles": "ausente",
+   "verificacion": "verificado",
+   "notas": "Hidalgo de Groninga que llega a Madrid en 1715 como embajador de las Provincias Unidas y decide quedarse. Ha cambiado de religión más de una vez. Se arrimó a Alberoni; caído el cardenal, ofrece a la Reina fábricas, tratados y flotas que describe como si ya existieran.",
    "historico": true
   }
  ]
