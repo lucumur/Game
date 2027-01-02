@@ -29,7 +29,7 @@ function modoCarasUI(){
   const par=esPartida();
   $("#faces-title").textContent=par?"Personas que conoces":"Libro de caras";
   $("#faces-tools").hidden=par&&conocidos.size===0;
-  for(const id of ["#f-pres","#f-orden","#f-res"]){
+  for(const id of ["#f-pres","#f-orden","#f-res","#f-ret"]){
     const e=$(id); if(e)e.hidden=par;
   }
   if($("#f-simbolos"))$("#f-simbolos").hidden=par;
@@ -161,7 +161,7 @@ function drawFacesLibro(){
   const par=esPartida();
   const norm=s=>typeof normTxt==="function"?normTxt(s):String(s||"").toLowerCase();
   const q=norm($("#q")?.value||"").trim(), fp=par?"":($("#f-pres")?.value||"");
-  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||"");
+  const ord=par?"":($("#f-orden")?.value||""), fr=par?"":($("#f-res")?.value||""), fret=par?"":($("#f-ret")?.value||"");
   modoCarasUI();
   const hNom=id=>typeof Heraldica!=="undefined"?Heraldica.nombre(id):"";
   const pobNom=id=>typeof getPoblacion==="function"?(getPoblacion(id)?.nombre||""):"";
@@ -171,6 +171,7 @@ function drawFacesLibro(){
   const previa=base.filter(c=>
     (!fp||c.presencia_versalles===fp)
     &&(!fr||resDe(c).includes(fr))
+    &&(!fret||(fret==="sin"?!RETR[c.id]:Boolean(RETR[c.id])))
     &&(!q||norm([
       c.nombre,c.nombre_nac,(c.apodos||[]).join(" "),(c.apelaciones||[]).map(a=>a.texto).join(" "),
       c.titulo_nob,c.puesto,c.casa,hNom(c.casa_id),hNom(c.casa_materna_id),hNom(c.casa_alianza_id),

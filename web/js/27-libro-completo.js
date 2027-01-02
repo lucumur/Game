@@ -1109,6 +1109,7 @@ $("#ccat")?.addEventListener("change",renderCasas);
 $("#cest")?.addEventListener("change",renderCasas);
 $("#f-orden")?.addEventListener("change",drawFaces);
 $("#f-res")?.addEventListener("change",drawFaces);
+$("#f-ret")?.addEventListener("change",drawFaces);
 $("#ns-gen")?.addEventListener("click",()=>{
   const id=$("#ns-id").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");
   const nom=$("#ns-nom").value.trim(), grp=$("#ns-grp").value.trim()||"Papel en la corte", desc=$("#ns-desc").value.trim();
