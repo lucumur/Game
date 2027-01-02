@@ -35961,5 +35961,2499 @@
     ],
     "ciudad_nacimiento_id": "groninga",
     "ciudad_nacimiento_conf": "probable"
+  },
+  {
+    "id": "p232",
+    "escritorio_id": "borgona",
+    "orden": 232,
+    "nombre": "Luis de Francia, duque de Borgoña",
+    "nombre_nac": "Louis de France",
+    "sexo": "M",
+    "anio": 1682,
+    "edad": "29",
+    "nacimiento": "16/08/1682, Versalles",
+    "muerte": "18/02/1712, Marly",
+    "casa": "Borbón de Francia",
+    "casa_id": "borbon-francia",
+    "casa_materna_id": "wittelsbach-baviera",
+    "casa_alianza_id": "saboya",
+    "padre": "Luis, el Gran Delfín",
+    "madre": "María Ana Victoria de Baviera",
+    "conyuge": "María Adelaida de Saboya (07/12/1697)",
+    "titulo_nob": "Duque de Borgoña; Delfín de Francia (1711–1712)",
+    "cargo": "Padre del Rey",
+    "puesto": "Dauphin de France",
+    "faccion": "Corona",
+    "presencia_versalles": "ausente",
+    "residencia": [],
+    "estatus": "verificado",
+    "rangos": [
+      "sang"
+    ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "principe-sangre",
+      "orden-espiritu-santo",
+      "difunto"
+    ],
+    "hitos": "Nieto mayor de Luis XIV, hermano de Felipe V y padre de Luis XV. Niño feroz al que Beauvilliers y Fénelon convirtieron en un devoto. En 1708 manda en Flandes con Vendôme y pierde Audenarde y Lille. Delfín en abril de 1711, estudia con sus amigos cómo devolver el gobierno a la nobleza. El sarampión se lleva a su mujer el 12 de febrero de 1712, a él el 18 y a su hijo mayor el 8 de marzo. Queda el menor, de dos años.",
+    "apodos": [
+      "Monseigneur le duc de Bourgogne",
+      "Monsieur le Dauphin"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1682–1711",
+        "texto": "le duc de Bourgogne",
+        "nota": "Título de nacimiento",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "1711–1712",
+        "texto": "Monsieur le Dauphin",
+        "nota": "Tras la muerte de su padre, el 14 de abril de 1711",
+        "conf": "confirmado",
+        "estado": "anterior"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Más bien bajo; cara larga y morena, ojos magníficos, mentón agudo, dientes de arriba salidos, pelo castaño muy crespo y un hombro más alto que lo hace cojear",
+      "intelecto": "Prodigioso; se jugaba los saberes más abstractos",
+      "salud": "Robusto para andar y montar, torcido de talle",
+      "temperamento": "Nació terrible y se venció: piadoso, sobrio, tímido, enamorado de su mujer"
+    },
+    "quiere": "Un reino gobernado en conciencia",
+    "oculta": "De noche todavía oye rugir al niño que fue",
+    "habilidades": {
+      "galanteria": 4,
+      "erudicion": 9,
+      "intriga": 2,
+      "diplomacia": 4,
+      "armas": 4,
+      "devocion": 10
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (ed. Chéruel), t. 10, cap. 4 (retrato a su muerte; era de su partido)",
+        "Wikipedia (en), «Louis, Duke of Burgundy», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. Retrato físico y moral: Saint-Simon, muy favorable. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Louis of France, Duke of Burgundy, Dauphin, 29-year-old prince, autumn 1711, study at Versailles. Rather short, long brown-complexioned face, magnificent piercing gentle dark eyes, long high nose, pointed chin, lips closed over slightly protruding upper teeth, clean shaven. His own very thick frizzy chestnut hair, abundant and barely tamed, falling to the shoulders. One shoulder discreetly higher than the other. Plain dark brown velvet coat of Louis XIV cut, white cravat, sky-blue moiré sash of the Order of the Holy Spirit from right shoulder to left hip. Writing table with geometry drawings, reports from the provinces and a small crucifix, one candle against grey daylight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, handsome smooth straight hair, powdered 1720s wig, caricature hunchback, armor, gold luxury, smiling teeth",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": -2,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": 2,
+        "reactividad": -1,
+        "constancia": 2,
+        "inventiva": 1,
+        "pericia": 1,
+        "trato": -1,
+        "fantasia": 1
+      },
+      "eje": "dios",
+      "objetos": {
+        "demas": 2,
+        "propio": 0,
+        "dios": 2,
+        "rey": 1,
+        "casa": 0,
+        "riqueza": 0,
+        "gloria": -1,
+        "amor": 1,
+        "placer": -2,
+        "vida": -1,
+        "arte": 1,
+        "personas": [
+          {
+            "id": "p22",
+            "nombre": "Saint-Simon",
+            "v": 1,
+            "tipo": "amigo"
+          },
+          {
+            "id": "p40",
+            "nombre": "Felipe V",
+            "v": 1,
+            "tipo": "amigo"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Un rey es para sus súbditos, no al revés. Lo repetía hasta en Marly.",
+        "otros": "Ama a los hombres en general y tropieza con cada uno.",
+        "orden": "Consulta a su confesor lo que otros consultan al mapa.",
+        "temple": "Aprendió a callar la ira. Se le nota en las manos.",
+        "oficio": "Lee memorias de intendentes hasta la noche. En campaña duda.",
+        "mundo": "Geometría, salmos, música y su mujer."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "demas",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "dios",
+          "contra": "gloria"
+        },
+        "orden": {
+          "favor": "rey",
+          "contra": "vida"
+        },
+        "temple": {
+          "favor": "amor",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "arte",
+          "contra": "gloria"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "gobierno_ecl",
+          "pericia": 1,
+          "conf": "dudoso"
+        },
+        {
+          "especie": "ciencias",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "mando",
+          "pericia": -1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires (ed. Chéruel), t. 10, cap. 4 (retrato a su muerte; era de su partido)",
+          "Wikipedia (en), «Louis, Duke of Burgundy», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "confirmado",
+            "nota": "Piedad sólida y severa (Saint-Simon, t. 10, cap. 4)"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "probable",
+            "nota": "Vence su carácter de niño"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "probable",
+            "nota": "Tímido y encerrado en su gabinete"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Dios"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": "versailles",
+    "ciudad_nacimiento_conf": "confirmado"
+  },
+  {
+    "id": "p233",
+    "escritorio_id": "francesco-este",
+    "orden": 233,
+    "nombre": "Francisco de Este, príncipe heredero de Módena",
+    "nombre_nac": "Francesco Maria d'Este",
+    "sexo": "M",
+    "anio": 1698,
+    "edad": "23",
+    "nacimiento": "02/07/1698, Módena",
+    "muerte": "",
+    "casa": "Este",
+    "casa_id": "este",
+    "casa_materna_id": null,
+    "casa_alianza_id": "borbon-orleans",
+    "padre": "Rinaldo III de Este, duque de Módena",
+    "madre": "Carlota Felicidad de Brunswick",
+    "conyuge": "Carlota Aglaé de Orleans (por poderes, 12/02/1720)",
+    "titulo_nob": "Príncipe heredero de Módena",
+    "cargo": "Yerno del Regente",
+    "puesto": "Prince héréditaire de Modène",
+    "faccion": "Neutral",
+    "presencia_versalles": "ausente",
+    "residencia": [
+      "extranjero"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "etranger"
+    ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "principe-extranjero",
+      "extranjero",
+      "extranjero"
+    ],
+    "hitos": "Hijo del duque Rinaldo, que le mide el dinero y el aire. Casó por poderes en las Tullerías con una hija del Regente y la recibió en Italia en junio de 1720. Ella llegó llorando a Richelieu y pidió la anulación. Viven en el palacio del padre, vigilados, sin hijos y sin renta propia.",
+    "apodos": [
+      "le prince de Modène"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1698",
+        "texto": "le prince héréditaire de Modène",
+        "nota": "Hijo mayor del duque Rinaldo",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Joven, moreno, correcto, algo blando",
+      "intelecto": "Práctico; buen administrador en ciernes",
+      "salud": "Buena",
+      "temperamento": "Paciente, reservado, molesto en su propia casa"
+    },
+    "quiere": "Una casa lejos de su padre",
+    "oculta": "Lee las cartas que su mujer manda a París",
+    "habilidades": {
+      "galanteria": 4,
+      "erudicion": 4,
+      "intriga": 4,
+      "diplomacia": 5,
+      "armas": 3,
+      "devocion": 5
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Wikipedia (en), «Francesco III d'Este, Duke of Modena», como punto de partida",
+        "Wikipedia (fr), «François III de Modène», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. La Wikipedia inglesa fecha la boda en 1721; la francesa, el 12/02/1720 por poderes. Es el marido de la princesa de Módena, no su padre, que es el Regente. Duque en 1737 y primer hijo en 1723: futuro. Físico sin fuente cotejada. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Francesco d'Este, Hereditary Prince of Modena, 23-year-old Italian prince, June 1722, ducal palace of Modena. Olive skin, soft oval face, dark eyes, full lips, clean shaven, patient reserved look. Light powdered Regency wig tied back. Deep blue silk coat with silver embroidery, lace cravat, smallsword. He stands in a long frescoed gallery while his old father's ministers wait blurred in the background, warm Po valley light through shutters. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, blue sash, Golden Fleece, beard, middle-aged, military armor",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": -1,
+        "pericia": 1,
+        "trato": -1,
+        "fantasia": -1
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": 1,
+        "casa": 2,
+        "riqueza": 1,
+        "gloria": -1,
+        "amor": 0,
+        "placer": 0,
+        "vida": -1,
+        "arte": -1,
+        "personas": [
+          {
+            "id": "p86",
+            "nombre": "Carlota Aglaé",
+            "v": -1,
+            "tipo": "amante"
+          },
+          {
+            "id": "p03",
+            "nombre": "el Regente",
+            "v": 1,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Es un Este y todavía pide permiso para salir.",
+        "otros": "Observa a su mujer como a una plaza que no se rinde.",
+        "orden": "Obedece a su padre y cuenta los años.",
+        "temple": "No discute: se retira y vuelve a la misma hora.",
+        "oficio": "Entiende de cuentas mejor que de mujeres.",
+        "mundo": "El palacio, la caza y las noticias de París que nadie le da."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "gloria"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "vida"
+        },
+        "orden": {
+          "favor": "riqueza",
+          "contra": "arte"
+        },
+        "temple": {
+          "favor": "casa",
+          "contra": "gloria"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "vida"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "administracion",
+          "pericia": 1,
+          "conf": "probable"
+        },
+        {
+          "especie": "alianzas",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Wikipedia (en), «Francesco III d'Este, Duke of Modena», como punto de partida",
+          "Wikipedia (fr), «François III de Modène», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Wikipedia lo describe como administrador cuidadoso"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "modena",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": "modena",
+    "ciudad_nacimiento_conf": "confirmado"
+  },
+  {
+    "id": "p234",
+    "escritorio_id": "luis-iii-conde",
+    "orden": 234,
+    "nombre": "Luis III de Borbón-Condé",
+    "nombre_nac": "Louis de Bourbon-Condé",
+    "sexo": "M",
+    "anio": 1668,
+    "edad": "41",
+    "nacimiento": "10/11/1668, París",
+    "muerte": "04/03/1710",
+    "casa": "Borbón-Condé",
+    "casa_id": "borbon-conde",
+    "casa_materna_id": "wittelsbach-palatinado",
+    "casa_alianza_id": "borbon-legitimados",
+    "padre": "Enrique Julio de Borbón, príncipe de Condé",
+    "madre": "Ana Enriqueta del Palatinado (p98)",
+    "conyuge": "Luisa Francisca de Borbón, Mademoiselle de Nantes (24/07/1685)",
+    "titulo_nob": "6.º príncipe de Condé, duque de Borbón, par de Francia",
+    "cargo": "Gran maestre de la Casa del Rey; gobernador de Borgoña",
+    "puesto": "Grand maître de France",
+    "faccion": "Borbón-Condé",
+    "presencia_versalles": "ausente",
+    "residencia": [],
+    "estatus": "verificado",
+    "rangos": [
+      "sang",
+      "pair"
+    ],
+    "cuna": "real",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "principe-sangre",
+      "par",
+      "militar",
+      "gobernador",
+      "orden-espiritu-santo",
+      "difunto"
+    ],
+    "hitos": "Nieto del Gran Condé. Casado por orden del Rey con una hija legitimada, de la que tuvo nueve hijos y mucho desprecio. Valiente en Steinkerque y Neerwinden; insoportable en todas partes. Heredó a su padre en abril de 1709. El 3 de marzo de 1710, noche de Carnaval, sufrió un ataque en su coche sobre un puente de París y murió de madrugada.",
+    "apodos": [
+      "Monsieur le Duc"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1686–1710",
+        "texto": "Monsieur le Duc",
+        "nota": "Conservó el tratamiento tras heredar a su padre",
+        "conf": "confirmado",
+        "estado": "anterior"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Diminuto, grueso por todas partes, cabeza enorme y cara que da miedo, de un amarillo lívido",
+      "intelecto": "Ingenio, lectura y restos de una educación excelente",
+      "salud": "Mala; ataques y cólera",
+      "temperamento": "Feroz, soberbio, cruel en las bromas"
+    },
+    "quiere": "Más rango que el que le dejó su padre",
+    "oculta": "Sabe lo que se cuenta del enano de su madre",
+    "habilidades": {
+      "galanteria": 3,
+      "erudicion": 6,
+      "intriga": 6,
+      "diplomacia": 3,
+      "armas": 8,
+      "devocion": 2
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (ed. Chéruel), t. 8, cap. 6 (hostil)",
+        "Wikipedia (en), «Louis III, Prince of Condé», como punto de partida",
+        "Wikipedia (fr), «Louis III de Bourbon-Condé», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. Saint-Simon, adversario de los Condé, le reconoce valor, ingenio y lectura. Lugar de la muerte: hôtel de Condé según Wikipedia en inglés, Versalles según la francesa. Su hijo es el Monsieur le Duc de 1722. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Louis III de Bourbon, Prince of Condé, 40-year-old French prince of the blood, early 1709, Versailles. Extremely short and thick-set, disproportionately large head, sallow livid yellow complexion, furious proud eyes, heavy brows, clean shaven. Enormous dark full-bottomed Louis XIV wig. Dark crimson velvet coat heavily embroidered in gold, lace cravat, sky-blue moiré sash of the Order of the Holy Spirit from right shoulder to left hip, hand on sword hilt. He glares at someone out of frame, a footman blurred behind him keeps his distance, torchlight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, tall, handsome, dwarf costume, jester, comic caricature, white 1720s wig, smiling",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": -1,
+        "confianza": -2,
+        "benevolencia": -2,
+        "deferencia": -2,
+        "escrupulo": -2,
+        "reactividad": 2,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 1,
+        "trato": -1,
+        "fantasia": -1
+      },
+      "eje": "propio",
+      "objetos": {
+        "demas": 0,
+        "propio": 2,
+        "dios": -1,
+        "rey": 0,
+        "casa": 2,
+        "riqueza": 0,
+        "gloria": 2,
+        "amor": -2,
+        "placer": -1,
+        "vida": -1,
+        "arte": 1,
+        "personas": [
+          {
+            "id": "p14",
+            "nombre": "Madame la Duchesse",
+            "v": -1,
+            "tipo": "amante"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Un Condé. Lo demás es servidumbre.",
+        "otros": "Hace reír a la mesa a costa de un invitado. Mañana le toca a otro.",
+        "orden": "Usurpa un paso por día en la etiqueta y lo llama costumbre.",
+        "temple": "Una muela siempre en el aire. Los amigos no están seguros.",
+        "oficio": "En la guerra se aplicaba. En la paz hacía canciones.",
+        "mundo": "El vino, las burlas y un coche que corre de noche."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "propio",
+          "contra": "amor"
+        },
+        "otros": {
+          "favor": "casa",
+          "contra": "dios"
+        },
+        "orden": {
+          "favor": "gloria",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "arte",
+          "contra": "vida"
+        },
+        "oficio": {
+          "favor": "propio",
+          "contra": "amor"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "mando",
+          "pericia": 1,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "precedencia",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "letras",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires (ed. Chéruel), t. 8, cap. 6 (hostil)",
+          "Wikipedia (en), «Louis III, Prince of Condé», como punto de partida",
+          "Wikipedia (fr), «Louis III de Bourbon-Condé», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "probable",
+            "nota": "«Sa férocité étoit extrême» (Saint-Simon, hostil)"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "confirmado",
+            "nota": "«L’air presque toujours furieux» (Saint-Simon, t. 8, cap. 6)"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "probable",
+            "nota": "Aplicación e inteligencia en la guerra (Saint-Simon)"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Uno mismo"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado"
+  },
+  {
+    "id": "p235",
+    "escritorio_id": "francoise-adelaide-noailles",
+    "orden": 235,
+    "nombre": "Francisca Adelaida de Noailles, condesa de Armagnac",
+    "nombre_nac": "Françoise-Adélaïde de Noailles",
+    "sexo": "F",
+    "anio": 1704,
+    "edad": "17",
+    "nacimiento": "1704",
+    "muerte": "",
+    "casa": "Noailles",
+    "casa_id": "noailles",
+    "casa_materna_id": "aubigne",
+    "casa_alianza_id": "lorena-armagnac",
+    "padre": "Adrien-Maurice, duque de Noailles",
+    "madre": "Françoise-Charlotte d'Aubigné",
+    "conyuge": "Carlos de Lorena, conde de Armagnac (22/05/1717), separados",
+    "titulo_nob": "Condesa de Armagnac, princesa de Lorena",
+    "cargo": "Separada de su marido desde 1721",
+    "puesto": "Princesse de la maison de Lorraine",
+    "faccion": "Neutral",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "etranger"
+    ],
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "principe-extranjero",
+      "noble-espada",
+      "dama-corte",
+      "dama-alianza",
+      "parisino"
+    ],
+    "hitos": "Hija mayor del duque de Noailles y sobrina nieta de la Maintenon. A los doce años la casaron con el gran caballerizo, veinte años mayor. En 1721 él la devolvió a su familia sin pleito y sin explicación. Tiene diecisiete años, rango de princesa, ningún hijo y toda la vida por delante para no poder casarse.",
+    "apodos": [
+      "la princesse Charles",
+      "Madame d’Armagnac"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1704–1717",
+        "texto": "Mademoiselle de Noailles",
+        "nota": "Hija mayor del duque",
+        "conf": "probable",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "desde 1717",
+        "texto": "Madame d’Armagnac",
+        "nota": "Por su matrimonio con Carlos de Lorena",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Menuda, fresca, bien vestida, ojos de quien ha llorado y ya no",
+      "intelecto": "Despierta, más de lo que su marido preguntó",
+      "salud": "Buena",
+      "temperamento": "Orgullosa, callada en público, viva entre sus hermanas"
+    },
+    "quiere": "Saber qué hizo mal",
+    "oculta": "No quiere volver con él",
+    "habilidades": {
+      "galanteria": 5,
+      "erudicion": 4,
+      "intriga": 3,
+      "diplomacia": 3,
+      "armas": 0,
+      "devocion": 5
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Wikipedia (en), «Charles de Lorraine, Count of Armagnac», como punto de partida",
+        "Ficha de Carlos de Lorena (p31)"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. La Wikipedia inglesa habla de «divorcio» en 1721: en Francia solo cabía separación. Residencia en París con su familia: inferida. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Françoise-Adélaïde de Noailles, Countess of Armagnac, 17-year-old French noblewoman, June 1722, hôtel de Noailles in Paris. Petite, fresh oval face, light brown eyes with quiet wounded pride, natural skin under round court rouge. Light brown hair low and close to the head, lightly powdered, small lace cap with a blue ribbon. Modest high-necked robe volante in pale green silk with large pleats, lace sleeves. She sits by a window with an open book she is not reading, younger sisters blurred in the background, soft morning light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, deep neckline, glamour, seductive, older woman, wedding dress",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": -1,
+        "trato": 1,
+        "fantasia": 1
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 1,
+        "rey": 0,
+        "casa": 1,
+        "riqueza": 0,
+        "gloria": 0,
+        "amor": 1,
+        "placer": 0,
+        "vida": 0,
+        "arte": 1,
+        "personas": [
+          {
+            "id": "p24",
+            "nombre": "el duque de Noailles",
+            "v": 1,
+            "tipo": "señor"
+          },
+          {
+            "id": "p31",
+            "nombre": "el príncipe Carlos",
+            "v": -2,
+            "tipo": "amante"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Una Noailles no se devuelve como un caballo. Lo piensa; no lo dice.",
+        "otros": "Antes creía en las promesas. Fueron cuatro años.",
+        "orden": "Guarda las formas que otros rompieron.",
+        "temple": "No ha dado el espectáculo que esperaban.",
+        "oficio": "Aprende a vivir con rango y sin sitio.",
+        "mundo": "Sus hermanas, las novelas y la ventana de la calle Saint-Honoré."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "dios",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "casa",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "amor",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "arte",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "dios",
+          "contra": "placer"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "trato",
+          "pericia": 1,
+          "conf": "probable"
+        },
+        {
+          "especie": "precedencia",
+          "pericia": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Wikipedia (en), «Charles de Lorraine, Count of Armagnac», como punto de partida",
+          "Ficha de Carlos de Lorena (p31)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p236",
+    "escritorio_id": "charles-louis-la-tremoille",
+    "orden": 236,
+    "nombre": "Carlos Luis Bretaña, duque de La Trémoille",
+    "nombre_nac": "Charles-Louis-Bretagne de La Trémoille",
+    "sexo": "M",
+    "anio": 1683,
+    "edad": "36",
+    "nacimiento": "15/03/1683",
+    "muerte": "09/10/1719",
+    "casa": "La Trémoille",
+    "casa_id": "la-tremoille",
+    "casa_materna_id": "crequy",
+    "casa_alianza_id": "motier-la-fayette",
+    "padre": "Charles-Belgique-Hollande, duque de La Trémoille",
+    "madre": "Madeleine de Créquy",
+    "conyuge": "Marie-Madeleine Motier de La Fayette (13/04/1706)",
+    "titulo_nob": "Duque de La Trémoille y de Thouars, par de Francia, príncipe de Tarento",
+    "cargo": "Primer gentilhombre de la Cámara del Rey (1709–1719)",
+    "puesto": "Premier gentilhomme de la chambre",
+    "faccion": "Neutral",
+    "presencia_versalles": "ausente",
+    "residencia": [],
+    "estatus": "verificado",
+    "rangos": [
+      "etranger",
+      "pair",
+      "epee"
+    ],
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "principe-extranjero",
+      "duque",
+      "par",
+      "noble-espada",
+      "militar",
+      "casa-rey",
+      "difunto"
+    ],
+    "hitos": "Hereda en 1709 el ducado, el cargo de primer gentilhombre y la vieja pretensión al reino de Nápoles. Brigadier en enero de ese año y mariscal de campo en febrero de 1719. Enviuda en 1717 y muere el 9 de octubre de 1719. Deja un hijo de once años con todos sus títulos.",
+    "apodos": [
+      "le duc de La Trémoille",
+      "le prince de Tarente"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "antes de 1709",
+        "texto": "le prince de Tarente",
+        "nota": "Título del primogénito de la casa",
+        "conf": "probable",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "1709–1719",
+        "texto": "le duc de La Trémoille",
+        "nota": "Desde la muerte de su padre",
+        "conf": "confirmado",
+        "estado": "anterior"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Gran señor de buena planta, piel clara",
+      "intelecto": "Corriente",
+      "salud": "Buena hasta los treinta y seis",
+      "temperamento": "Amable, ceremonioso, celoso de su rango"
+    },
+    "quiere": "Que traten a los La Trémoille como a los Rohan",
+    "oculta": "La corona de Nápoles solo existe en su papel de cartas",
+    "habilidades": {
+      "galanteria": 6,
+      "erudicion": 4,
+      "intriga": 4,
+      "diplomacia": 4,
+      "armas": 6,
+      "devocion": 5
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Wikipedia (en), «Charles Louis Bretagne de La Trémoille, 6th Duke of Thouars», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. Carácter y físico: propuesta de Claude a partir de su hijo y de su casa, sin fuente directa. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Charles-Louis-Bretagne, Duke of La Trémoille, First Gentleman of the King's Chamber, 36-year-old French duke, spring 1719, Tuileries Palace in Paris. Well-built, fair skin, pleasant regular face, calm blue-grey eyes, clean shaven. Full powdered Regency wig parted in the middle. Plum velvet coat with gold embroidery, lace cravat and cuffs, smallsword. He waits beside the curtain of a royal bedchamber with a folded shirt on a silk cloth, as at the King's lever, early light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, blue sash, armor, old, child, red heels exaggerated",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": -1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": -1,
+        "propio": 0,
+        "dios": 0,
+        "rey": 1,
+        "casa": 2,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": 0,
+        "placer": 0,
+        "vida": -1,
+        "arte": -1,
+        "personas": [
+          {
+            "id": "p41",
+            "nombre": "su hijo",
+            "v": 1,
+            "tipo": "amigo"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Un La Trémoille no compite: espera a que se reconozca.",
+        "otros": "Saluda a cada uno según su sitio, sin equivocarse.",
+        "orden": "Presenta la camisa del Rey como quien firma un tratado.",
+        "temple": "Discute un taburete durante años, siempre con buenos modos.",
+        "oficio": "Cumple en el ejército y en la alcoba real.",
+        "mundo": "Su biblioteca de títulos y un reino perdido."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "demas"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "vida"
+        },
+        "orden": {
+          "favor": "gloria",
+          "contra": "arte"
+        },
+        "temple": {
+          "favor": "casa",
+          "contra": "demas"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "vida"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "precedencia",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "servicio",
+          "pericia": 1,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "mando",
+          "pericia": 1,
+          "conf": "confirmado"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Wikipedia (en), «Charles Louis Bretagne de La Trémoille, 6th Duke of Thouars», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p237",
+    "escritorio_id": "marie-anne-crozat",
+    "orden": 237,
+    "nombre": "María Ana Crozat, condesa de Évreux",
+    "nombre_nac": "Marie-Anne Crozat",
+    "sexo": "F",
+    "anio": 1695,
+    "edad": "27",
+    "nacimiento": "1695",
+    "muerte": "",
+    "casa": "Crozat",
+    "casa_id": "crozat",
+    "casa_materna_id": null,
+    "casa_alianza_id": "la-tour-dauvergne",
+    "padre": "Antoine Crozat, marqués du Châtel",
+    "madre": "Marguerite Le Gendre d'Armény",
+    "conyuge": "Luis Enrique de La Tour de Auvernia, conde de Évreux (03/08/1707), separados",
+    "titulo_nob": "Condesa de Évreux",
+    "cargo": "Vive en casa de su padre, en la plaza Vendôme",
+    "puesto": "Comtesse d’Évreux",
+    "faccion": "Neutral",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "etranger"
+    ],
+    "cuna": "nuevo",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "ennoblecido",
+      "principe-extranjero",
+      "marques-conde",
+      "dama-corte",
+      "dama-alianza",
+      "parisino"
+    ],
+    "hitos": "Hija del hombre más rico de Francia. A los doce años la casaron con un Bouillon arruinado, que tomó la dote y no la tocó a ella. Él hizo fortuna con Law, devolvió el dinero y levantó un palacio sin reservarle un cuarto. Ella tiene título de princesa y vive en casa de su padre.",
+    "apodos": [
+      "Madame d’Évreux",
+      "le petit lingot"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1707",
+        "texto": "la comtesse d’Évreux",
+        "nota": "Por su matrimonio",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Bonita, pálida, vestida mejor que las duquesas",
+      "intelecto": "Claro; sabe leer un contrato",
+      "salud": "Delicada",
+      "temperamento": "Digna, irónica, sin ilusiones"
+    },
+    "quiere": "Que la vean por algo que no sea el dinero de su padre",
+    "oculta": "Conserva el recibo de la dote devuelta",
+    "habilidades": {
+      "galanteria": 5,
+      "erudicion": 5,
+      "intriga": 4,
+      "diplomacia": 4,
+      "armas": 0,
+      "devocion": 5
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Saint-Simon, Mémoires (ed. Chéruel), t. 6, cap. 17 (Crozat, orgulloso de su yerno)",
+        "Wikipedia (en), «Louis Henri de La Tour d'Auvergne», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. Otras fuentes dan 1696. La separación de hecho y la devolución de la dote son tradición corriente, sin cotejar aquí. «Le petit lingot» se atribuye a la duquesa de Bouillon, su suegra; citado de memoria. Muere en 1729: futuro. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Marie-Anne Crozat, Countess of Évreux, 27-year-old daughter of a rich financier, June 1722, hôtel Crozat on Place Vendôme, Paris. Pretty pale face, intelligent grey eyes, slight ironic smile, round court rouge. Brown hair low and close to the head, lightly powdered, small diamond pin. Very expensive robe volante in silver and rose brocade with wide back pleats, fine Alençon lace, pearl necklace. She stands under paintings from the family collection, hand resting on a closed account book, soft north light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, vulgar jewels, tiara, sad weeping, deep neckline, middle-aged",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": -1,
+        "confianza": -2,
+        "benevolencia": -1,
+        "deferencia": -1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 1,
+        "inventiva": 1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "propio",
+      "objetos": {
+        "demas": 0,
+        "propio": 2,
+        "dios": 0,
+        "rey": 0,
+        "casa": 0,
+        "riqueza": 1,
+        "gloria": 0,
+        "amor": -2,
+        "placer": 0,
+        "vida": 0,
+        "arte": 1,
+        "personas": [
+          {
+            "id": "p137",
+            "nombre": "Antoine Crozat",
+            "v": 1,
+            "tipo": "señor"
+          },
+          {
+            "id": "p49",
+            "nombre": "el conde de Évreux",
+            "v": -2,
+            "tipo": "amante"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Costó dos millones y lo sabe todo París. Ella lleva la cabeza como si fuera al revés.",
+        "otros": "Distingue en una reverencia quién debe dinero a su padre.",
+        "orden": "Cumplió el contrato. Fue la única.",
+        "temple": "Sonríe cuando la llaman princesa. También cuando no.",
+        "oficio": "Entiende de cuadros y de intereses.",
+        "mundo": "Los dibujos de su tío Pierre y un salón bien iluminado."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "propio",
+          "contra": "amor"
+        },
+        "otros": {
+          "favor": "riqueza",
+          "contra": "amor"
+        },
+        "orden": {
+          "favor": "arte",
+          "contra": "amor"
+        },
+        "temple": {
+          "favor": "propio",
+          "contra": "amor"
+        },
+        "oficio": {
+          "favor": "riqueza",
+          "contra": "amor"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "mecenazgo",
+          "pericia": 1,
+          "conf": "dudoso"
+        },
+        {
+          "especie": "trato",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Saint-Simon, Mémoires (ed. Chéruel), t. 6, cap. 17 (Crozat, orgulloso de su yerno)",
+          "Wikipedia (en), «Louis Henri de La Tour d'Auvergne», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Uno mismo"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p238",
+    "escritorio_id": "anne-genevieve-levis",
+    "orden": 238,
+    "nombre": "Ana Genoveva de Lévis, duquesa de Rohan-Rohan",
+    "nombre_nac": "Anne-Geneviève de Lévis-Ventadour",
+    "sexo": "F",
+    "anio": 1673,
+    "edad": "49",
+    "nacimiento": "1673",
+    "muerte": "",
+    "casa": "Lévis-Ventadour",
+    "casa_id": "levis",
+    "casa_materna_id": "la-motte-houdancourt",
+    "casa_alianza_id": "rohan-soubise",
+    "padre": "Louis-Charles de Lévis, duque de Ventadour",
+    "madre": "Charlotte de La Motte-Houdancourt (p11)",
+    "conyuge": "Hercule-Mériadec de Rohan (15/02/1694); viuda del príncipe de Turena (1691–1692)",
+    "titulo_nob": "Duquesa de Rohan-Rohan, princesa de Soubise",
+    "cargo": "Hija de la aya del Rey",
+    "puesto": "Duchesse de Rohan-Rohan",
+    "faccion": "Príncipes Extranjeros",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "etranger",
+      "pair",
+      "epee"
+    ],
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "principe-extranjero",
+      "duque",
+      "par",
+      "noble-espada",
+      "dama-corte",
+      "dama-alianza",
+      "parisino",
+      "vieille-cour"
+    ],
+    "hitos": "Única hija de Madame de Ventadour. Viuda a los diecinueve años del príncipe de Turena, herido en Steinkerque; dos años después casa con el heredero de Soubise. Cinco hijos colocados en las mejores casas. Por ella, el cariño del Rey a su vieja aya es también capital de los Rohan.",
+    "apodos": [
+      "la princesse de Rohan",
+      "la duchesse de Rohan-Rohan"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "1673–1691",
+        "texto": "Mademoiselle de Ventadour",
+        "nota": "Hasta su primer matrimonio",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "1691–1694",
+        "texto": "la princesse de Turenne",
+        "nota": "Primer matrimonio",
+        "conf": "confirmado",
+        "estado": "anterior"
+      },
+      {
+        "fecha": "desde 1714",
+        "texto": "la duchesse de Rohan-Rohan",
+        "nota": "Ducado de su marido",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Majestuosa, llena, restos de la belleza de su madre",
+      "intelecto": "Buen sentido y memoria de todas las alianzas",
+      "salud": "Buena",
+      "temperamento": "Serena, familiar, tenaz"
+    },
+    "quiere": "Que la gobernanza de los hijos de Francia no salga de la familia",
+    "oculta": "Su madre quiere más al Rey que a ella",
+    "habilidades": {
+      "galanteria": 5,
+      "erudicion": 4,
+      "intriga": 6,
+      "diplomacia": 6,
+      "armas": 0,
+      "devocion": 6
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Wikipedia (en), «Anne Geneviève de Lévis», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. Nace en febrero de 1673. Muere el 20/03/1727: futuro. Carácter: propuesta, sin fuente directa. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Anne-Geneviève de Lévis-Ventadour, Duchess of Rohan-Rohan, 49-year-old French duchess, June 1722, hôtel de Soubise in Paris. Full-figured, majestic, handsome mature face with soft double chin, warm shrewd brown eyes, round red court rouge. Greying chestnut hair low and close to the head under black lace, lightly powdered. Deep garnet velvet gown with gold embroidery, lace sleeves, one old large pearl. Seated in a high-backed armchair with letters from her children on her lap, gilded room, afternoon light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, young, thin, stern villain, blue sash, deep neckline",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": 1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": 1,
+        "reactividad": -1,
+        "constancia": 2,
+        "inventiva": -1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": 1,
+        "casa": 2,
+        "riqueza": 0,
+        "gloria": 0,
+        "amor": 1,
+        "placer": -1,
+        "vida": -1,
+        "arte": -1,
+        "personas": [
+          {
+            "id": "p11",
+            "nombre": "Madame de Ventadour",
+            "v": 1,
+            "tipo": "señor"
+          },
+          {
+            "id": "p01",
+            "nombre": "Luis XV",
+            "v": 1,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Nació Lévis, enviudó Turena y manda Rohan.",
+        "otros": "Besa a todas las nueras y recuerda cada dote.",
+        "orden": "La costumbre es una herencia: se entrega entera.",
+        "temple": "Lleva treinta años empujando la misma puerta con la misma mano.",
+        "oficio": "Coloca hijos como otros colocan dinero.",
+        "mundo": "El cuarto de los niños de Francia y la mesa de Soubise."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "placer"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "vida"
+        },
+        "orden": {
+          "favor": "amor",
+          "contra": "arte"
+        },
+        "temple": {
+          "favor": "casa",
+          "contra": "placer"
+        },
+        "oficio": {
+          "favor": "rey",
+          "contra": "vida"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "alianzas",
+          "pericia": 2,
+          "conf": "probable"
+        },
+        {
+          "especie": "precedencia",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Wikipedia (en), «Anne Geneviève de Lévis», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p239",
+    "escritorio_id": "marie-joseph-hostun",
+    "orden": 239,
+    "nombre": "María José d'Hostun, duque de Hostun",
+    "nombre_nac": "Marie-Joseph d'Hostun de La Baume-Tallard",
+    "sexo": "M",
+    "anio": 1684,
+    "edad": "37",
+    "nacimiento": "17/09/1684",
+    "muerte": "",
+    "casa": "Hostun-Tallard",
+    "casa_id": "hostun-tallard",
+    "casa_materna_id": null,
+    "casa_alianza_id": "rohan-soubise",
+    "padre": "Camille d'Hostun, mariscal de Tallard (p160)",
+    "madre": "Marie-Catherine de Grolée-Viriville",
+    "conyuge": "Marie-Isabelle de Rohan-Soubise (13/03/1713)",
+    "titulo_nob": "Duque de Hostun, par de Francia",
+    "cargo": "Gobernador de Franche-Comté en survivance",
+    "puesto": "Duc d’Hostun",
+    "faccion": "Tradicionalistas",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "pair",
+      "epee"
+    ],
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "duque",
+      "par",
+      "noble-espada",
+      "militar",
+      "gobernador",
+      "parisino"
+    ],
+    "hitos": "Segundo hijo del mariscal de Tallard; heredó la primogenitura cuando su hermano murió de las heridas de Höchstädt. Casa en 1713 con una nieta de Madame de Ventadour y queda unido a los Rohan. Tiene asegurado el gobierno de Franche-Comté de su padre. Mientras espera, compra cuadros italianos.",
+    "apodos": [
+      "le duc d’Hostun"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1713",
+        "texto": "le duc d’Hostun",
+        "nota": "Su padre le cede el ducado",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Elegante, cuidado, más fino que su padre",
+      "intelecto": "Buen ojo; juicio lento",
+      "salud": "Buena",
+      "temperamento": "Cortés, prudente, coleccionista"
+    },
+    "quiere": "Un Veronés y el gobierno de Franche-Comté, por ese orden",
+    "oculta": "Su padre no confía en él y él lo sabe",
+    "habilidades": {
+      "galanteria": 6,
+      "erudicion": 6,
+      "intriga": 3,
+      "diplomacia": 4,
+      "armas": 4,
+      "devocion": 4
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "INHA, AGORHA, «HOSTUN Marie Joseph d'»",
+        "Saint-Simon, Mémoires (ed. Chéruel), t. 18, cap. 1 (sumario: survivance de Franche-Comté)"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas de AGORHA. Atribuye al hijo plazas en el Consejo de Regencia (1717) y de ministro (1726) que son del padre: no se recogen. Gobernador en 1728 y venta de su colección en 1756: futuro; aquí solo se recoge su afición. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Marie-Joseph d'Hostun, Duke of Hostun, 37-year-old French duke and art collector, June 1722, his cabinet in Paris. Slim, refined face, attentive hazel eyes, clean shaven. Light powdered Regency wig neatly curled. Dove-grey silk coat with restrained silver embroidery, lace cravat, smallsword. He tilts a small unframed Italian painting towards the window, drawings and oriental porcelain on the table, calm side light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, blue sash, armor, old, fat, stern general",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 2,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": -1,
+        "constancia": -1,
+        "inventiva": 1,
+        "pericia": 1,
+        "trato": 1,
+        "fantasia": 1
+      },
+      "eje": "gloria",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": -1,
+        "casa": 1,
+        "riqueza": 1,
+        "gloria": 1,
+        "amor": -1,
+        "placer": -1,
+        "vida": -1,
+        "arte": 2,
+        "personas": [
+          {
+            "id": "p160",
+            "nombre": "el mariscal de Tallard",
+            "v": 1,
+            "tipo": "señor"
+          },
+          {
+            "id": "p111",
+            "nombre": "la duquesa de Tallard",
+            "v": 1,
+            "tipo": "amante"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "El mariscal tiene una batalla perdida. Él prefiere tener un Tiziano.",
+        "otros": "Asiente, sonríe y pregunta el precio al salir.",
+        "orden": "Hace lo que pide su suegra, porque lo pide bien.",
+        "temple": "Empieza memoriales y termina catálogos.",
+        "oficio": "Ve una copia a seis pasos.",
+        "mundo": "Porcelana, dibujos y un gobierno en la frontera."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "arte",
+          "contra": "rey"
+        },
+        "otros": {
+          "favor": "casa",
+          "contra": "amor"
+        },
+        "orden": {
+          "favor": "riqueza",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "gloria",
+          "contra": "vida"
+        },
+        "oficio": {
+          "favor": "arte",
+          "contra": "rey"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "mecenazgo",
+          "pericia": 2,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "artes",
+          "pericia": 1,
+          "conf": "confirmado"
+        },
+        {
+          "especie": "mando",
+          "pericia": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "INHA, AGORHA, «HOSTUN Marie Joseph d'»",
+          "Saint-Simon, Mémoires (ed. Chéruel), t. 18, cap. 1 (sumario: survivance de Franche-Comté)"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Gloria"
+          },
+          "objetos": {
+            "conf": "probable",
+            "nota": "Arte ++: su colección sumaba 184 cuadros y 489 dibujos al venderse"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
+  },
+  {
+    "id": "p240",
+    "escritorio_id": "jules-francois-rohan-soubise",
+    "orden": 240,
+    "nombre": "Julio Francisco Luis de Rohan, príncipe de Soubise",
+    "nombre_nac": "Jules-François-Louis de Rohan",
+    "sexo": "M",
+    "anio": 1697,
+    "edad": "25",
+    "nacimiento": "16/01/1697, París",
+    "muerte": "",
+    "casa": "Rohan-Soubise",
+    "casa_id": "rohan-soubise",
+    "casa_materna_id": "levis",
+    "casa_alianza_id": "melun-epinoy",
+    "padre": "Hercule-Mériadec de Rohan, duque de Rohan-Rohan (p54)",
+    "madre": "Anne-Geneviève de Lévis-Ventadour",
+    "conyuge": "Anne-Julie de Melun (16/09/1714)",
+    "titulo_nob": "Príncipe de Soubise",
+    "cargo": "Heredero de los Soubise; gendarmes de la Guardia",
+    "puesto": "Prince de Soubise",
+    "faccion": "Príncipes Extranjeros",
+    "presencia_versalles": "frecuenta",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "verificado",
+    "rangos": [
+      "etranger",
+      "epee"
+    ],
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "principe-extranjero",
+      "noble-espada",
+      "militar",
+      "cortesano",
+      "parisino"
+    ],
+    "hitos": "Nieto de Madame de Ventadour y sobrino del cardenal de Rohan. Casado a los diecisiete años con Anne-Julie de Melun, que desde abril ayuda a cuidar a la Infanta. Cuatro hijos en siete años. Entra en el cuarto del Rey como en casa de su abuela, porque lo es.",
+    "apodos": [
+      "Monsieur de Soubise"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "desde 1714",
+        "texto": "le prince de Soubise",
+        "nota": "Título del primogénito",
+        "conf": "probable",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Alto, guapo, blanco de piel, heredero de la belleza de su abuela Soubise",
+      "intelecto": "Ligero",
+      "salud": "Buena",
+      "temperamento": "Alegre, confiado, familiar"
+    },
+    "quiere": "El mando de los gendarmes sin esperar a su padre",
+    "oculta": "Está enamorado de su mujer y lo disimula por vergüenza",
+    "habilidades": {
+      "galanteria": 8,
+      "erudicion": 3,
+      "intriga": 3,
+      "diplomacia": 4,
+      "armas": 6,
+      "devocion": 4
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Wikipedia (en), «Jules de Rohan, 3rd Prince of Soubise», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Fechas según Wikipedia como punto de partida. La survivance de los gendarmes de la Guardia se cita de memoria, sin cotejar. Él y su mujer mueren de viruela en mayo de 1724: futuro. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Jules de Rohan, Prince of Soubise, 25-year-old French nobleman, June 1722, Versailles. Tall, strikingly handsome, very fair skin, bright blue eyes, clean shaven, easy happy half-smile. Light powdered Regency wig tied with a black ribbon. Scarlet coat of the Gendarmes of the Royal Guard with gold braid, lace cravat, smallsword, hat under his arm. He leans by a tall window of the children's apartments, a wooden toy horse on the floor beside him, clear summer light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, blue sash, armor, beard, middle-aged, epaulettes, Napoleonic uniform",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": -1,
+        "apetito": 1,
+        "confianza": 1,
+        "benevolencia": 1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": 1,
+        "constancia": -1,
+        "inventiva": -1,
+        "pericia": -1,
+        "trato": 2,
+        "fantasia": 1
+      },
+      "eje": "amor",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": -1,
+        "rey": 1,
+        "casa": 1,
+        "riqueza": 0,
+        "gloria": 1,
+        "amor": 2,
+        "placer": -1,
+        "vida": -1,
+        "arte": -1,
+        "vicio": 0,
+        "personas": [
+          {
+            "id": "p122",
+            "nombre": "Anne-Julie de Melun",
+            "v": 2,
+            "tipo": "amante"
+          },
+          {
+            "id": "p11",
+            "nombre": "Madame de Ventadour",
+            "v": 1,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Guapo, rico y querido. No ve por qué complicarlo.",
+        "otros": "Da la mano a todos, también a quienes pleitean con su padre.",
+        "orden": "Cumple su servicio si el servicio no cae en domingo.",
+        "temple": "Se ríe pronto, se enfada pronto y a la hora no recuerda por qué.",
+        "oficio": "Monta muy bien. Los papeles los lleva el cardenal, su tío.",
+        "mundo": "Sus hijos, los bailes y un caballo nuevo."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "amor",
+          "contra": "dios"
+        },
+        "otros": {
+          "favor": "rey",
+          "contra": "placer"
+        },
+        "orden": {
+          "favor": "casa",
+          "contra": "vida"
+        },
+        "temple": {
+          "favor": "gloria",
+          "contra": "arte"
+        },
+        "oficio": {
+          "favor": "amor",
+          "contra": "dios"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "trato",
+          "pericia": 2,
+          "conf": "dudoso"
+        },
+        {
+          "especie": "armas",
+          "pericia": 1,
+          "conf": "probable"
+        }
+      ],
+      "vicios": [
+        {
+          "especie": "caza",
+          "v": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Wikipedia (en), «Jules de Rohan, 3rd Prince of Soubise», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Amor"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": "paris",
+    "ciudad_nacimiento_conf": "confirmado"
+  },
+  {
+    "id": "p241",
+    "escritorio_id": "jean-honore-sabran",
+    "orden": 241,
+    "nombre": "Juan Honorato, conde de Sabran y de Forcalquier",
+    "nombre_nac": "Jean-Honoré de Sabran",
+    "sexo": "M",
+    "anio": 1685,
+    "edad": "37",
+    "nacimiento": "1685",
+    "muerte": "",
+    "casa": "Sabran",
+    "casa_id": "sabran",
+    "casa_materna_id": null,
+    "casa_alianza_id": "foix-rabat",
+    "padre": "",
+    "madre": "",
+    "conyuge": "Louise-Charlotte de Foix-Rabat (15/07/1714)",
+    "titulo_nob": "Conde de Sabran y de Forcalquier",
+    "cargo": "Marido de la condesa de Sabran",
+    "puesto": "Comte de Sabran",
+    "faccion": "Orleans",
+    "presencia_versalles": "ocasional",
+    "residencia": [
+      "habitante_paris"
+    ],
+    "estatus": "por verificar",
+    "rangos": [
+      "epee"
+    ],
+    "cuna": "espada",
+    "cuna_conf": "confirmado",
+    "simbolos": [
+      "marques-conde",
+      "noble-espada",
+      "parisino"
+    ],
+    "hitos": "De una de las casas más antiguas de Provenza, con dos santos en el árbol y ninguna renta en la caja. Madame de Sabran se escapó de casa de su madre para casarse con él en julio de 1714. Después ella cenó con el Regente, y él cenó solo. Cinco hijos en ocho años; la pequeña Ana nace este año.",
+    "apodos": [
+      "Monsieur de Sabran"
+    ],
+    "apelaciones": [
+      {
+        "fecha": "vigente",
+        "texto": "le comte de Sabran",
+        "nota": "Cabeza de su casa",
+        "conf": "confirmado",
+        "estado": "vigente"
+      }
+    ],
+    "innatos": {
+      "aspecto": "Buena figura gastada, ropa de hace cinco años",
+      "intelecto": "Mediano",
+      "salud": "Buena",
+      "temperamento": "Indolente, orgulloso del nombre, ciego por decisión"
+    },
+    "quiere": "Que la casa de Sabran vuelva a tener tierras",
+    "oculta": "Sabe exactamente qué noches no está su mujer",
+    "habilidades": {
+      "galanteria": 5,
+      "erudicion": 3,
+      "intriga": 2,
+      "diplomacia": 2,
+      "armas": 4,
+      "devocion": 3
+    },
+    "perfil_fuentes": {
+      "fuentes": [
+        "Les Favorites Royales, «Louise-Charlotte de Foix-Rabat, comtesse de Sabran»",
+        "Wikipedia (en), «Louise-Charlotte de Foix-Rabat, comtesse de Sabran», como punto de partida"
+      ],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Tratamiento de uso en la corte"
+        }
+      },
+      "nota": "Nacimiento estimado hacia 1685. Una página moderna lo llama hombre de gran nombre, «sans bien et sans mérite». Muere en 1750: futuro. Los motes son el tratamiento de uso en la corte."
+    },
+    "prompt": "Jean-Honoré, Count of Sabran and Forcalquier, about 37-year-old impoverished Provençal nobleman, June 1722, a rented apartment in Paris. Olive southern skin, once handsome face now slack and tired, dark eyes avoiding the viewer, clean shaven. Slightly neglected powdered wig. Good old coat of faded blue velvet with worn gold braid, lace cravat mended, smallsword. Alone at a supper table set for two, one untouched place, an old family shield above the fireplace, candlelight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, modern clothing, tall pouf hairstyle, 1770s fashion, airbrushed skin, crown, blue sash, rich interior, comic cuckold, drunk, beard",
+    "caracter": {
+      "sistema": 2,
+      "ejes": {
+        "amor_propio": 1,
+        "apetito": -1,
+        "confianza": -1,
+        "benevolencia": -1,
+        "deferencia": 1,
+        "escrupulo": -1,
+        "reactividad": -1,
+        "constancia": -1,
+        "inventiva": -1,
+        "pericia": -1,
+        "trato": 1,
+        "fantasia": -1
+      },
+      "eje": "casa",
+      "objetos": {
+        "demas": 0,
+        "propio": 0,
+        "dios": 0,
+        "rey": -1,
+        "casa": 2,
+        "riqueza": 1,
+        "gloria": -1,
+        "amor": 0,
+        "placer": -1,
+        "vida": -1,
+        "arte": -1,
+        "personas": [
+          {
+            "id": "p110",
+            "nombre": "Madame de Sabran",
+            "v": 1,
+            "tipo": "amante"
+          },
+          {
+            "id": "p03",
+            "nombre": "el Regente",
+            "v": -1,
+            "tipo": "señor"
+          }
+        ]
+      },
+      "explica": {
+        "yo": "Tiene santos en la familia y deudas en la esquina.",
+        "otros": "No pregunta. Así nadie tiene que mentirle.",
+        "orden": "Saluda al Regente con una corrección perfecta.",
+        "temple": "Deja el enfado para mañana desde hace siete años.",
+        "oficio": "Sabe ser conde. No se le conoce otro oficio.",
+        "mundo": "La genealogía, el vino de Provenza y la silla de enfrente."
+      },
+      "compensa": {
+        "yo": {
+          "favor": "casa",
+          "contra": "rey"
+        },
+        "otros": {
+          "favor": "riqueza",
+          "contra": "gloria"
+        },
+        "orden": {
+          "favor": "casa",
+          "contra": "placer"
+        },
+        "temple": {
+          "favor": "riqueza",
+          "contra": "vida"
+        },
+        "oficio": {
+          "favor": "casa",
+          "contra": "arte"
+        }
+      },
+      "oficios": [
+        {
+          "especie": "genealogia",
+          "pericia": 1,
+          "conf": "dudoso"
+        },
+        {
+          "especie": "armas",
+          "pericia": 1,
+          "conf": "dudoso"
+        }
+      ],
+      "vicios": [],
+      "perfil_fuentes": {
+        "fuentes": [
+          "Les Favorites Royales, «Louise-Charlotte de Foix-Rabat, comtesse de Sabran»",
+          "Wikipedia (en), «Louise-Charlotte de Foix-Rabat, comtesse de Sabran», como punto de partida"
+        ],
+        "valores": {
+          "amor_propio": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje"
+          },
+          "apetito": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "confianza": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "benevolencia": {
+            "conf": "dudoso",
+            "nota": "Regla de su eje y de su temple"
+          },
+          "deferencia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "escrupulo": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "reactividad": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "constancia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "inventiva": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "pericia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "trato": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "fantasia": {
+            "conf": "dudoso",
+            "nota": "Conjetura de juego, sin fuente directa"
+          },
+          "eje": {
+            "conf": "dudoso",
+            "nota": "Objeto principal propuesto: Linaje"
+          },
+          "objetos": {
+            "conf": "dudoso",
+            "nota": "Reparto de puntos propuesto, apetito incluido"
+          }
+        }
+      }
+    },
+    "nacionalidades": [
+      {
+        "id": "francia",
+        "rol": "origen",
+        "conf": "confirmado"
+      }
+    ],
+    "ciudad_nacimiento_id": null,
+    "ciudad_nacimiento_conf": "por_verificar"
   }
 ]

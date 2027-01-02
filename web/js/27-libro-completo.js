@@ -986,8 +986,8 @@ function renderFichaPersonajeTabs(c,container){
       dlPair(dl,"Nació",c.nacimiento);
       dlPair(dl,"Ciudad de nacimiento",ciudadNacimientoEl(c));
       dlPair(dl,"Nacionalidad",nacionalidadesEl(c));
-      dlPair(dl,"Muere",c.muerte);
-      if(c.edad)dlPair(dl,"Edad",c.edad+" años");
+      dlPair(dl,anioMuertePj(c)?"Murió":"Muere",c.muerte);
+      if(c.edad)dlPair(dl,anioMuertePj(c)?"Edad al morir":"Edad",c.edad+" años");
       if(rs.length)dlPair(dl,"Residencia",rs.map(r=>RES_FULL[r]||r).join(" · "));
       dlPair(dl,"Facción",c.faccion);
       dlPair(dl,"Con el rey",c.relacion_rey);

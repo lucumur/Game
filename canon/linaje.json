@@ -6794,6 +6794,25 @@
       "nota": "Último rey de España de la casa de Austria",
       "conf": "confirmado",
       "fuera_de_corte": true
+    },
+    "rinaldo-este": {
+      "nombre": "Rinaldo III de Este, duque de Módena",
+      "nacimiento": "1655",
+      "muerte": null,
+      "origen": "Módena",
+      "casa_id": "este",
+      "nota": "Duque de Módena reinante en 1722",
+      "conf": "confirmado",
+      "fuera_de_corte": true
+    },
+    "carlota-felicidad-brunswick": {
+      "nombre": "Carlota Felicidad de Brunswick",
+      "nacimiento": "1671",
+      "muerte": "1710",
+      "origen": "Hannover",
+      "nota": "Duquesa de Módena",
+      "conf": "confirmado",
+      "fuera_de_corte": true
     }
   },
   "padres": {
@@ -8824,6 +8843,10 @@
     "duque-liria": [
       "duc-de-berwick",
       "honora-burke"
+    ],
+    "francesco-este": [
+      "rinaldo-este",
+      "carlota-felicidad-brunswick"
     ]
   },
   "consortes": [
@@ -9462,6 +9485,13 @@
       "b": "mariana-neoburgo",
       "desde": "1690",
       "hasta": "1700",
+      "estado": "viudez"
+    },
+    {
+      "a": "charles-louis-la-tremoille",
+      "b": "marie-madeleine-la-fayette",
+      "desde": "1706",
+      "hasta": "1717",
       "estado": "viudez"
     }
   ],

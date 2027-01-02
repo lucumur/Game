@@ -1395,5 +1395,18 @@
         }
       ]
     }
+  },
+  {
+    "id": "difunto",
+    "nombre": "Feu",
+    "grupo": "Residencia",
+    "desc": "Murió antes de junio de 1722. Está en el libro por su familia.",
+    "svg": "<path d='M12 3v18M7 8h10M5 21h14'/>",
+    "ficha": {
+      "significado": "Señala a quienes ya han muerto cuando empieza la partida y siguen pesando por sus hijos, su viuda o su recuerdo.",
+      "motivo": "La cruz sencilla acompaña en la época los retratos y libros de difuntos.",
+      "contexto": "En la corte se antepone «feu» al nombre: «feu Monseigneur», «feu Monsieur le Duc».",
+      "confianza": "probable"
+    }
   }
 ]

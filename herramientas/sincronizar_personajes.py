@@ -110,6 +110,9 @@ def construir_canon(datos, old_canon):
         rama = limpiar(old.get("rama")) or limpiar(d.get("casa"))
         nac = normalizar_nacimiento(d.get("nacimiento"))
         edad = calcular_edad(nac, d.get("edad"))
+        m_mu = re.search(r"\b(\d{4})\b", str(d.get("muerte") or ""))
+        if m_mu and int(m_mu.group(1)) < 1722:  # difunto: la edad es la que tenía al morir
+            edad = int(re.search(r"\d+", str(d.get("edad"))).group(0))
         parentesco = limpiar(old.get("parentesco"))
         if not parentesco:
             padre = limpiar(d.get("padre"))
