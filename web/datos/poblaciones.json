@@ -266,7 +266,12 @@
       "gentilicio": "Parmesano",
       "nota": "Estado soberano de los Farnesio en 1722; patria de la reina Isabel.",
       "conf": "confirmado",
-      "escudo": null
+      "escudo": {
+        "archivo": "parma.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_the_House_of_Farnese.svg",
+        "conf": "confirmado",
+        "blason": "De oro con seis flores de lis de azur puestas 3, 2 y 1 (Casa de Farnesio, Ducado de Parma y Plasencia)."
+      }
     },
     {
       "id": "napoles",
@@ -274,7 +279,12 @@
       "gentilicio": "Napolitano",
       "nota": "Reino de la Monarquía Hispánica hasta 1707; en 1722, bajo el emperador Carlos VI.",
       "conf": "confirmado",
-      "escudo": null
+      "escudo": {
+        "archivo": "napoles.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3AArms_of_the_Kingdom_of_Naples.svg",
+        "conf": "confirmado",
+        "blason": "De azur sembrado de flores de lis de oro, con lambel de gules (armas históricas del Reino de Nápoles)."
+      }
     },
     {
       "id": "milan",
@@ -282,7 +292,12 @@
       "gentilicio": "Milanés",
       "nota": "Estado de la Monarquía Hispánica hasta 1706; en 1722, bajo el emperador Carlos VI.",
       "conf": "confirmado",
-      "escudo": null
+      "escudo": {
+        "archivo": "milan.svg",
+        "fuente": "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_the_Duchy_of_Milan_%28Sforza_period%29.svg",
+        "conf": "confirmado",
+        "blason": "Cuartelado: 1.º y 4.º de oro con águila imperial de sable coronada; 2.º y 3.º de plata con biscione de azur engullendo a un hombre de gules (Ducado de Milán)."
+      }
     }
   ],
   "poblaciones": [
