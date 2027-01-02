@@ -9453,7 +9453,8 @@
     "anio": 1683,
     "apodos": [
       "el Animoso",
-      "le duc d'Anjou"
+      "le duc d'Anjou",
+      "el Rey Católico"
     ],
     "cargo": "Rey de España; tío del rey",
     "casa": "Borbón (Casa Real de España)",
@@ -9616,7 +9617,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (audiencias de 1721–1722)",
         "Wikipedia (en), «Philip V of Spain», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Saint-Simon lo conoció de niño y lo encontró irreconocible en 1721. Abdica en enero de 1724, vuelve en agosto y muere el 09/07/1746: futuro. Retrato nuevo propuesto en el prompt; el anterior era pictórico. Referencia visual: Ranc."
     },
     "caracter": {
@@ -14804,7 +14810,8 @@
     "nombre": "Luisa Isabel de Orleans",
     "nombre_nac": "Louise-Élisabeth d'Orléans",
     "apodos": [
-      "la princesse des Asturies"
+      "la princesse des Asturies",
+      "la Princesa"
     ],
     "anio": 1709,
     "edad": "12",
@@ -14914,7 +14921,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (testigo de la boda y de los primeros meses)",
         "Wikipedia (en), «Louise Élisabeth d'Orléans», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Saint-Simon, amigo de su padre, cuenta sus desaires con escándalo. El matrimonio no se consuma por orden de los reyes. Reina en 1724, viuda a los 14 años y devuelta a Francia en 1725: futuro. Apelaciones posteriores, retiradas de la ficha: la reine d'Espagne (enero a agosto de 1724) y la reine douairière d'Espagne (1724–1742)."
     },
     "caracter": {
@@ -17086,7 +17098,8 @@
     "nombre": "Patricio Laules",
     "nombre_nac": "Patrick Lawless",
     "apodos": [
-      "Don Patricio Laules"
+      "Don Patricio Laules",
+      "el embajador Laules"
     ],
     "anio": 1676,
     "edad": "45–46",
@@ -17217,7 +17230,16 @@
         "conf": "probable",
         "nota": "Al servicio militar y diplomático de Felipe V"
       }
-    ]
+    ],
+    "perfil_fuentes": {
+      "fuentes": [],
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      }
+    }
   },
   {
     "id": "p105",
@@ -25689,7 +25711,8 @@
     ],
     "hitos": "Conde de Pinto mientras vivió su hermano mayor; duque de Osuna desde 1716, tras un pleito con su sobrina. Combate en Almansa y cae herido en Lérida (1707); teniente general (1719) y capitán de la primera compañía de Guardias de Corps. En otoño de 1721 viene a París a pedir la mano de Mademoiselle de Montpensier para el príncipe de Asturias y firma el contrato. En marzo de 1722 celebra la llegada de la Infanta con carrozas, baile y fuegos sobre el Sena.",
     "apodos": [
-      "le duc d’Ossone"
+      "le duc d’Ossone",
+      "el duque de Osuna"
     ],
     "apelaciones": [
       {
@@ -25734,6 +25757,10 @@
         "hermano": {
           "conf": "confirmado",
           "nota": "Saint-Simon lo llama hermano del duque que estuvo en Utrecht y murió sin hijos"
+        },
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
         }
       },
       "nota": "Muere el 18/05/1733. Entre fines de 1722 y enero de 1723 acompaña a Mademoiselle de Beaujolais. Sus hijos nacen desde 1724. Fechas de nacimiento, boda y grados: solo Wikipedia; la ficha de la Real Academia de la Historia no se pudo abrir. Escudo sin verificar. Retrato sin localizar."
@@ -29055,7 +29082,8 @@
     ],
     "hitos": "Jesuita. Llega a Madrid con Felipe V en diciembre de 1701 y lo confiesa hasta que Luis XIV lo llama en 1705. Pasa a Roma como asistente de Francia y trabaja con el cardenal Fabroni en la bula Unigenitus. Vuelve junto a Felipe V en 1715. En 1721 ayuda a concertar las bodas entre las dos casas de Borbón.",
     "apodos": [
-      "le Père Daubenton"
+      "le Père Daubenton",
+      "el Padre Confesor"
     ],
     "apelaciones": [
       {
@@ -29088,7 +29116,12 @@
         "Saint-Simon, Mémoires, t. 19, cap. 12",
         "Wikipedia (fr), «Guillaume Daubenton», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "El día de nacimiento (21-10-1648) no está cotejado; el año y Auxerre, sí. Que redactara la bula lo dice Saint-Simon, hostil a los jesuitas. Futuro: muere en Madrid en agosto de 1723. Familia sin verificar."
     },
     "prompt": "Father Guillaume Daubenton, French Jesuit, confessor to the King of Spain, 73-year-old man, February 1722, Madrid Alcazar. Small, thin, clean-shaven face with soft voice and watchful intelligent eyes, short white hair, black skullcap. Plain black Jesuit cassock with narrow white collar, folded hands, a sealed letter under his fingers. Dark carved Spanish desk, brass brazier, winter side light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, jewels, blue sash, rouge, beard, mustache, text, watermark, frame, extra fingers",
@@ -30153,7 +30186,9 @@
     ],
     "hitos": "Crece apartada en el palacio de Parma. Casa con Felipe V en 1714 y, antes de llegar a Madrid, despide en Jadraque a la princesa de los Ursinos. No se separa del Rey ni de día ni de noche: despacho, caza, misa y mesa. Madre de Carlos (1716), Mariana Victoria (1718) y Felipe (1720). En 1719 deja caer a Alberoni; en enero de 1722 casa a su hijastro Luis con una hija del Regente y envía a su propia hija a Versalles.",
     "apodos": [
-      "la Parmesana"
+      "la Parmesana",
+      "la Farnesio",
+      "la Reina"
     ],
     "apelaciones": [
       {
@@ -30192,7 +30227,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (embajada de 1721–1722, testigo presencial)",
         "Wikipedia (en y es), «Isabel de Farnesio», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Alegría, viruela y crianza «en un granero» de Parma: Saint-Simon. Muere el 11/07/1766. Sus hijos reinan en Nápoles (1734) y Parma (1748): futuro. Referencia visual: Ranc."
     },
     "prompt": "Elisabeth Farnese, Queen of Spain, 29-year-old woman, June 1722, Royal Alcazar of Madrid. Tall slender figure, very fair skin with faint smallpox scars on cheeks and forehead left visible, lively blue-grey eyes, strong nose, spontaneous warm half-laugh caught mid-conversation, youthful and mischievous, quietly majestic. Light brown hair dressed low and close to the head, lightly powdered, small diamond aigrette, two curls on the neck. Silver brocade French court gown with fitted bodice, fine lace sleeves, ermine-lined crimson velvet mantle slipping from one shoulder, strong round court rouge, pearl earrings. Beside a tall window, a hunting glove forgotten on the gilded table. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, tall pouf hairstyle, 1770s fashion, middle-aged, matronly, stern cold expression, airbrushed porcelain skin, crown on head, cleavage emphasis, Habsburg farthingale",
@@ -30409,7 +30449,9 @@
       "extranjero"
     ],
     "hitos": "Primer Borbón nacido en España. Jurado heredero en abril de 1709, pierde a su madre a los seis años. El duque de Popoli dirige su casa desde 1716. Casa en Lerma el 20 de enero de 1722 con Luisa Isabel de Orleans, hija del Regente; por su edad y su salud, los esposos viven todavía separados.",
-    "apodos": [],
+    "apodos": [
+      "el Príncipe"
+    ],
     "apelaciones": [
       {
         "fecha": "desde 1709",
@@ -30440,7 +30482,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19",
         "Wikipedia (en), «Louis I of Spain», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Retrato físico favorable de Saint-Simon; otras fuentes lo dan por poco agraciado. Matrimonio sin consumar por orden de los reyes. Reina de enero a agosto de 1724 y muere de viruela el 31/08/1724: futuro. Referencia visual: Houasse."
     },
     "prompt": "Louis, Prince of Asturias, heir of Spain, 14-year-old boy, June 1722, Madrid. A real teenager: tall, thin, slightly awkward limbs, long fair face without beard, beautiful eyes set a little too close to the nose, natural blond hair loosely tied back and lightly powdered, shy courteous smile. Pearl-grey silk coat embroidered in silver, fine lace cravat, Golden Fleece on a red ribbon at the neck. Palace gallery, soft morning light, hunting dog out of focus behind him. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, lipstick, adult proportions, adult features, heavy makeup, crown, toys from later periods, grown man, stubble, muscular build, large full-bottomed wig, armor",
@@ -30559,7 +30606,9 @@
       "extranjero"
     ],
     "hitos": "Hijo menor de la primera reina, que murió cuando él tenía cinco meses. Crece en el cuarto de los infantes junto a Carlos, hijo de Isabel de Farnesio. Entre él y el trono solo está su hermano Luis.",
-    "apodos": [],
+    "apodos": [
+      "el infante don Fernando"
+    ],
     "apelaciones": [
       {
         "fecha": "desde 1713",
@@ -30590,7 +30639,12 @@
         "Wikipedia (en), «Ferdinand VI», como punto de partida",
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (los infantes en 1721)"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Timidez y melancolía: rasgos que las fuentes dan del adulto, proyectados aquí al niño. Príncipe de Asturias en 1724 y rey en 1746: futuro."
     },
     "prompt": "Infante Fernando of Spain, 8-year-old boy, June 1722, Madrid royal nursery rooms. Small, well-made child with a round serious face, soft brown eyes, light chestnut hair tied with a ribbon, slightly worried look. Miniature blue silk court coat with silver braid, lace cravat, white stockings. He stands very straight beside a tall chair, one hand on its arm, grey side light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, lipstick, adult proportions, adult features, heavy makeup, crown, toys from later periods, wig, armor, laughing, military decorations",
@@ -30701,7 +30755,9 @@
       "extranjero"
     ],
     "hitos": "Primogénito de Isabel de Farnesio. La Cuádruple Alianza le reserva la sucesión de Parma y Toscana, cuyos dueños no tienen hijos. Su madre ha puesto en él la mitad de la política de España.",
-    "apodos": [],
+    "apodos": [
+      "el infante don Carlos"
+    ],
     "apelaciones": [
       {
         "fecha": "desde 1716",
@@ -30732,7 +30788,12 @@
         "Wikipedia (en), «Charles III of Spain», como punto de partida",
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (los infantes en 1721)"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Retrato físico según un diplomático británico posterior. Duque de Parma (1731), rey de Nápoles (1734) y de España (1759): futuro. El proyecto de boda con Mademoiselle de Beaujolais se declara en agosto de 1722."
     },
     "prompt": "Infante Carlos of Spain, 6-year-old boy, June 1722, Royal Alcazar of Madrid. Slim brown-complexioned child, long nose, bright cheerful eyes, natural light brown hair, open gap-toothed smile. Small red velvet court coat with gold braid, lace collar. He sits on palace steps next to a patient hunting dog, warm afternoon light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, lipstick, adult proportions, adult features, heavy makeup, crown, toys from later periods, wig, armor, sad expression, Order insignia",
@@ -30823,7 +30884,9 @@
       "extranjero"
     ],
     "hitos": "El más pequeño de la casa. Saint-Simon lo vio en mantillas y no recordaba otro más hermoso. Vive con su aya y todavía no tiene Estado, aunque su madre ya lo busca.",
-    "apodos": [],
+    "apodos": [
+      "el infante don Felipe"
+    ],
     "apelaciones": [
       {
         "fecha": "desde 1720",
@@ -30854,7 +30917,12 @@
         "Wikipedia (en), «Philip, Duke of Parma», como punto de partida",
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (los infantes en 1721)"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Duque de Parma en 1748: futuro."
     },
     "prompt": "Infante Felipe of Spain, 2-year-old toddler, June 1722, royal nursery in Madrid. Chubby fair child with large curious eyes, fine blond hair under a white lace cap, long white and pale blue silk gown with leading strings as worn by small boys of the period, coral rattle in one hand. He stands holding the skirt of a governess who is out of frame, soft window light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, quiet natural dignity --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, lipstick, adult proportions, adult features, heavy makeup, crown, toys from later periods, wig, trousers, modern baby clothes",
@@ -30943,7 +31011,9 @@
       "provinciano"
     ],
     "hitos": "Segunda esposa del último Austria. Defendió la causa del archiduque y Felipe V la alejó de España; vive en Bayona desde 1706. Es tía de Isabel de Farnesio, hermana de su madre. Madrid le debe años de pensión: sostiene una corte de reina con deudas de burguesa.",
-    "apodos": [],
+    "apodos": [
+      "la Reina viuda"
+    ],
     "apelaciones": [
       {
         "fecha": "1690–1700",
@@ -30981,7 +31051,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 19 (visita en Bayona, 1722)",
         "Wikipedia (en), «Maria Anna of Neuburg», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Los rumores de matrimonio secreto en Bayona son anécdota. Vuelve a España en 1739 y muere en Guadalajara el 16/07/1740: futuro. Nace en el palacio de Benrath, junto a Düsseldorf."
     },
     "prompt": "Maria Anna of Neuburg, dowager Queen of Spain, 54-year-old woman, 1722, modest country house near Bayonne. Very tall, upright, pale German complexion, remains of great beauty, reddish-blond hair greying and visible through a sheer black veil. Plain black silk widow's gown, very large old diamonds at bodice and ears. Courteous, tired, proud gaze. Small low-ceilinged room with a royal armchair too big for it, Atlantic grey light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, young, smiling broadly, white powdered pouf, colourful dress, crown, nun habit, glamour makeup",
@@ -31187,7 +31262,10 @@
       "extranjero"
     ],
     "hitos": "Empieza de oficial en la secretaría de Indias; Orry lo descubre y lo sube. Secretario de Guerra y Hacienda desde 1705 y marqués en 1714. Alberoni lo arrincona sin lograr que el Rey lo olvide; en 1719 vuelve al despacho de Estado. Es el ministro que trabaja a solas con los reyes, cartera en mano.",
-    "apodos": [],
+    "apodos": [
+      "el marqués de Grimaldo",
+      "el señor Secretario"
+    ],
     "apelaciones": [
       {
         "fecha": "antes de 1714",
@@ -31229,6 +31307,10 @@
         "nacimiento": {
           "conf": "probable",
           "nota": "1660 según Wikipedia; 1664 en otra fuente"
+        },
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
         }
       },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Otra fuente da 1664 como año de nacimiento. Origen humilde y uso de las armas de los Grimaldi: Saint-Simon, favorable a él. Toisón y retirada en 1724: futuro."
@@ -31449,7 +31531,9 @@
       "extranjero"
     ],
     "hitos": "Llega a Madrid como hombre del duque de Parma y en 1719 sirve para llevar el golpe contra Alberoni. La Reina lo usa, se ríe de él y lo protege. Cuida de los cómicos italianos de los Caños del Peral.",
-    "apodos": [],
+    "apodos": [
+      "el marqués Scotti"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Grande, gordo y pesado",
@@ -31472,7 +31556,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19",
         "Wikipedia (it y es), «Annibale Scotti», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Saint-Simon lo llama buen hombre, honrado e incapaz. Toisón, Saint-Esprit y cargo de ayo del infante Luis: futuro. El grado de su representación diplomática en junio de 1722 no está cotejado."
     },
     "prompt": "Marquis Annibale Scotti, minister of Parma in Madrid, 45-year-old Italian nobleman, June 1722. Large, heavy, corpulent man with a broad good-natured face, double chin, slightly puzzled brown eyes, clean shaven, full chestnut Regency wig. Worn but good bottle-green velvet coat straining at the buttons, lace cravat a little crooked. He waits in a royal antechamber holding theatre bills, kind patient smile. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, slim, elegant, sinister, sash, Order insignia, military uniform",
@@ -31692,7 +31781,10 @@
       "extranjero"
     ],
     "hitos": "Virrey de Navarra, Aragón, Cataluña, Sicilia y Nápoles. Resiste en Gaeta en 1707 y paga con años de prisión y grilletes. Funda en su casa la Real Academia Española (1713) y la dirige. Un día Alberoni quiso echarlo del cuarto del Rey enfermo: el viejo marqués le dio de bastonazos delante de la cama.",
-    "apodos": [],
+    "apodos": [
+      "el marqués de Villena",
+      "el Mayordomo mayor"
+    ],
     "apelaciones": [
       {
         "fecha": "desde 1674",
@@ -31730,7 +31822,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19",
         "Wikipedia (es), «Juan Manuel Fernández Pacheco», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Saint-Simon le da 74 años. Los padres se citan de memoria, sin cotejar. El bastonazo lo cuenta Saint-Simon, que se lo oyó a él. Muere el 29/06/1725; el Diccionario sale desde 1726: futuro."
     },
     "prompt": "Juan Manuel Fernández Pacheco, Marquis of Villena, founder of the Spanish Academy, 71-year-old grandee, June 1722, his Madrid library. Medium height, very lean, majestic deeply lined face, calm dark eyes, short natural white hair, thin legs slightly bowed. Austere black Spanish velvet coat, plain white collar, Golden Fleece on a red ribbon, steward's cane in hand. Shelves of vellum-bound books, scientific instruments, cool side light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, large powdered wig, rouge, fat, blue sash, bright colours, wheelchair",
@@ -31936,7 +32033,9 @@
       "extranjero"
     ],
     "hitos": "Nieto de almirantes. Vivió años apartado en sus tierras, entre pleitos, hasta que detuvo a una columna enemiga con sus vasallos y Berwick habló de él al Rey. Hoy gobierna la casa de la Reina y comparte con el duque del Arco el servicio diario de la cámara. En enero de 1722 llevó a la Infanta a la raya de Francia.",
-    "apodos": [],
+    "apodos": [
+      "el marqués de Santa Cruz"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Muy grande y fornido, moreno y colorado, cejas negras espesas y mirada de lado",
@@ -31960,7 +32059,12 @@
         "PARES, registro «Bazán Benavides, Álvaro de (1673-1737)» (solo el encabezamiento)",
         "Wikipedia (es), «Marquesado de Santa Cruz»"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Año de nacimiento según el encabezamiento de PARES; la ficha no se abrió. Carácter, pleitos y servicio de guerra: Saint-Simon, que lo trató y le tenía simpatía. Muere en septiembre de 1737. Toisón y Saint-Esprit: posteriores."
     },
     "prompt": "Álvaro de Bazán, Marquis of Santa Cruz, lord steward to the Queen of Spain, about 49-year-old Spanish grandee, June 1722, Madrid. Very tall, broad and heavy, swarthy reddish face, thick black eyebrows, dark eyes glancing sideways, clean shaven, sly mocking corner of a smile. Dark natural-coloured Regency wig, black and deep burgundy court coat with little embroidery, steward's staff. Half shadow beside a doorway of the Queen's apartment, other courtiers blurred. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, friendly grin, slim, blond, sash, Golden Fleece, pastel clothes",
@@ -32181,7 +32285,10 @@
       "extranjero"
     ],
     "hitos": "Gentilhombre de fortuna mediana a quien el Rey tomó cariño en la caza y en la guerra. Duque y Grande desde su favor; gobierna El Pardo, la Zarzuela, Valsaín y las obras de San Ildefonso. Nunca se inclinó ante Alberoni y nunca se aprovechó del Rey.",
-    "apodos": [],
+    "apodos": [
+      "el duque del Arco",
+      "el Caballerizo mayor"
+    ],
     "apelaciones": [
       {
         "fecha": "antes del ducado",
@@ -32223,6 +32330,10 @@
         "ducado": {
           "conf": "probable",
           "nota": "1718 en la lista de Grandes de Saint-Simon"
+        },
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
         }
       },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Saint-Simon data el ducado en 1718 y elogia su carácter. Toisón posterior, sin cotejar."
@@ -32447,7 +32558,9 @@
       "extranjero"
     ],
     "hitos": "Napolitano fiel a Felipe V cuando Nápoles se perdió. Capitán de la compañía italiana de Guardias de Corps y general del bloqueo de Barcelona en 1713. Ayo del príncipe de Asturias desde 1716; tras la boda de enero dirige su casa. Educa al heredero sin soltarlo de la mano.",
-    "apodos": [],
+    "apodos": [
+      "el duque de Popoli"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Alto, moreno, hermoso rostro varonil a pesar de los años",
@@ -32470,7 +32583,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (hostil)",
         "Wikipedia (it), «Restaino Cantelmo», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Saint-Simon lo detesta: lo pinta avaro, cobarde y falso y recoge el rumor de que envenenó a su mujer, sin prueba. Muere el 16/01/1723: futuro."
     },
     "prompt": "Restaino Cantelmo, Duke of Popoli, lord steward to the Prince of Asturias, 71-year-old Neapolitan nobleman, June 1722, Madrid. Tall, dark, still handsome manly face with deep lines, aquiline nose, eloquent dark eyes, clean shaven, full dark wig. Black velvet coat richly embroidered in dull gold, sky-blue moiré sash of the Holy Spirit from right shoulder to left hip, Golden Fleece on a red ribbon. One hand resting on the back of an empty gilded chair, measured unreadable smile. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, fat, feeble, jolly, armor, white pouf, modern suit",
@@ -32687,7 +32805,10 @@
       "extranjero"
     ],
     "hitos": "Hija de una de las primeras casas de Aragón. Sucede en 1714 a la princesa de los Ursinos y toma el ejemplo contrario: no manda, no intriga y no se aparta un paso de la etiqueta. Espera sentada en un cojín, a la manera antigua.",
-    "apodos": [],
+    "apodos": [
+      "la condesa de Altamira",
+      "la Camarera mayor"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Pequeña, contrahecha y fea, con un aire de grandeza que nadie discute",
@@ -32709,7 +32830,12 @@
       "fuentes": [
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "El año de nacimiento es una estimación: Saint-Simon le da unos sesenta años y dice que aparenta setenta y cinco. Filiación y viudez sin cotejar con una genealogía."
     },
     "prompt": "Ángela Folch de Cardona, dowager Countess of Altamira, chief lady of the household to the Queen of Spain, about 60-year-old woman who looks older, June 1722, Royal Alcazar of Madrid. Very small, slightly hunched, plain deeply wrinkled face, grave kind eyes, immense natural dignity. Black Spanish widow's dress with white linen toque and black veil, rosary, one old family jewel. Seated on a velvet cushion on the floor by the old custom, tapestries behind, candle and window light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, tall, pretty, rouge, powdered wig, French pastel gown, nun habit, caricature, witch-like",
@@ -32914,7 +33040,9 @@
       "extranjero"
     ],
     "hitos": "Flamenca de la casa de Isenghien, casada en la familia de un gobernador del Consejo de Castilla. Desde enero de 1722 dirige la casa de la princesa de Asturias. Habla francés, conoce el mundo y es la única que intenta que la niña baje a ver a la Reina.",
-    "apodos": [],
+    "apodos": [
+      "la duquesa de Montellano"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Distinguida, de rostro cansado y ojos atentos",
@@ -32937,7 +33065,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18, cap. 16",
         "Wikipedia (es), «José Ignacio de Solís y Gand-Vilain», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "El año de nacimiento es una estimación. Saint-Simon la hace esposa del duque que gobernó el Consejo de Castilla (José de Solís); Wikipedia, de Alonso Gregorio de Solís. Sin resolver."
     },
     "prompt": "Louise de Gand-Vilain, Duchess of Montellano, chief lady to the Princess of Asturias, about 42-year-old Flemish noblewoman, June 1722, Madrid. Fair skin, tired intelligent grey eyes, light brown hair dressed low and close to the head under a small black lace cap. Sober black and dove-grey silk gown in French cut, white lace sleeves, light court rouge, folded fan. She stands beside a closed bedroom door, patient and slightly ironic. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, young girl, pouf hairstyle, bright colours, heavy jewels, sinister",
@@ -33145,7 +33278,10 @@
       "extranjero"
     ],
     "hitos": "Campesina de Parma que dio el pecho a la Reina. Llega a Madrid en 1715 y se queda a los pies de la cama: viste y desviste a la señora y le habla en su dialecto. En 1719 ayudó a derribar a Alberoni, que en Parma la había mirado por encima del hombro. Los ministros le regalan chocolate.",
-    "apodos": [],
+    "apodos": [
+      "la Nodriza",
+      "la Azafata"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Robusta, coloradota, manos de trabajo y anillos nuevos",
@@ -33167,7 +33303,12 @@
       "fuentes": [
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "confirmado",
+          "nota": "«Nourrice et assafeta de la reine» (Saint-Simon, t. 19, cap. 2)"
+        }
+      },
       "nota": "El año de nacimiento es una estimación a partir de la lactancia de la Reina (1692). Saint-Simon la llama muy interesada, pero no mala."
     },
     "prompt": "Laura Pescatori, former wet nurse and dresser of the Queen of Spain, about 54-year-old peasant woman from Parma, June 1722, Queen's dressing room in Madrid. Sturdy, ruddy weathered face, shrewd dark eyes, strong working hands with too many new gold rings, greying hair under a clean white linen cap. Good dark red wool dress with white apron and a costly lace shawl that does not match. She folds a royal silver gown and looks straight at someone who wants a favour. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, aristocratic pose, powdered hair, rouge, slim, young, rags, caricature",
@@ -33375,7 +33516,10 @@
       "extranjero"
     ],
     "hitos": "Irlandés, doctor por Montpellier en 1700 y médico de los ejércitos de Felipe V. Primer médico desde 1713 y protomédico. Preside la academia médica de Sevilla. Vigila el cuerpo de un rey sano que se cree enfermo; en el invierno de 1721 curó de viruela al embajador de Francia.",
-    "apodos": [],
+    "apodos": [
+      "don Juan Higgins",
+      "el Protomédico"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Delgado, sereno, mirada franca",
@@ -33398,7 +33542,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (lo trató de viruela)",
         "Wikipedia (en), «John Higgins (physician)», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Saint-Simon lo elogia sin reserva. La Reina prefería a Servi, médico parmesano. Muere en 1729: futuro."
     },
     "prompt": "John Higgins, Irish first physician to the King of Spain, 44-year-old man, June 1722, antechamber of the royal bedchamber, Madrid. Lean calm face, pale Irish skin, light eyes with a frank kind look, clean shaven, modest short brown physician's wig. Sober black wool coat, plain white cravat, gold-headed physician's cane under his arm, small pocket watch in hand. Botanical specimens and glass vials on a table, dawn light after a sleepless night. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, blood, syringe, stethoscope, lab coat, embroidery, sash, sinister",
@@ -33607,7 +33756,10 @@
       "extranjero"
     ],
     "hitos": "Hijo de un jardinero de Plasencia. Divierte a Vendôme, hace reina a Isabel de Farnesio y gobierna España sin título. Cardenal en 1717, lanza dos flotas sobre Cerdeña y Sicilia y se encuentra con media Europa enfrente. Expulsado el 5 de diciembre de 1719, se esconde en Liguria. Reaparece en el cónclave de 1721 y espera en Roma que los cardenales terminen de juzgarlo.",
-    "apodos": [],
+    "apodos": [
+      "el Cardenal",
+      "el Abate"
+    ],
     "apelaciones": [
       {
         "fecha": "antes de 1717",
@@ -33645,7 +33797,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (hostil)",
         "Wikipedia (en, it), «Giulio Alberoni», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. El nacimiento se da el 21, el 30 o el 31 de mayo según la fuente. Saint-Simon es hostil. Absolución y capelo, en 1723–1724: futuro; por eso el retrato no lleva el sombrero."
     },
     "prompt": "Cardinal Giulio Alberoni, disgraced former minister of Spain, 58-year-old Italian churchman, June 1722, rented palace room in Rome. Short, massive and corpulent, very large head, swarthy skin, thick dark brows, commanding black eyes, broad nose, clean shaven with blue beard shadow, short greying hair under a red skullcap. Scarlet cardinal's cassock and mozzetta, plain pectoral cross. Leaning over a table covered with maps of Sicily and unfinished letters, restless energy, hot Roman shutters half closed. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, thin, pale, gentle old priest, red galero hat, mitre, beard, blue sash, throne",
@@ -33861,7 +34018,10 @@
       "extranjero"
     ],
     "hitos": "Hijo del duque de Gandía y biznieto de un santo. Patriarca de las Indias desde 1708, cardenal en 1720. Volvió de Roma en enero con el tiempo justo para casar en Lerma a los príncipes de Asturias.",
-    "apodos": [],
+    "apodos": [
+      "el cardenal de Borja",
+      "el Patriarca"
+    ],
     "apelaciones": [
       {
         "fecha": "1708–1720",
@@ -33899,7 +34059,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19",
         "Wikipedia (es), «Carlos de Borja Centellas», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Otras fuentes dan marzo de 1663. Saint-Simon le concede bondad y le niega sentido común. Los padres se citan de memoria, sin cotejar."
     },
     "prompt": "Cardinal Carlos de Borja, Patriarch of the Indies, 59-year-old Spanish prelate, June 1722, royal chapel of the Alcazar of Madrid. Tall, good-looking, fine silver hair, mild vague brown eyes, clean shaven, benevolent slightly lost expression. Scarlet cardinal's silk cassock and mozzetta over fine lace rochet, red skullcap, gold pectoral cross. He holds the ceremonial book open at the wrong page, candles and incense haze. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, sinister, fat, red galero hat, mitre, beard, comic exaggeration",
@@ -34099,7 +34264,9 @@
       "extranjero"
     ],
     "hitos": "Hijo de un oficial español de Milán e intendente durante la guerra. Secretario del Despacho de Guerra desde 1721. Trabaja poco, deprisa y bien, y pasa el resto del día en mejor compañía. No se habla con su hermano José.",
-    "apodos": [],
+    "apodos": [
+      "el marqués de Castelar"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Alto y bien hecho, con un ojo desviado",
@@ -34122,7 +34289,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19",
         "Archivo de la RAE, «Patiño Rosales, Baltasar (1666-1733)»"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Nacimiento en Milán hacia 1666 (Archivo de la RAE). No casa con el 11/04/1666 de su hermano José, salvo que fueran gemelos, ni con Saint-Simon, que lo ve joven. Embajador en París y muerto allí en 1733: futuro."
     },
     "prompt": "Baltasar Patiño, Marquis of Castelar, Spanish Secretary of War, about 56-year-old man who looks younger, June 1722, Madrid. Tall, well built, agreeable face with one eye slightly turned outward, relaxed charming half-smile, clean shaven, well-curled light Regency wig. Elegant blue-grey silk coat with silver embroidery, waistcoat half unbuttoned, lace cuffs. Leaning on a desk of unsigned military papers with his hat already in hand, late afternoon. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, sash, armor, old frail, grim, eye patch, cartoonish squint",
@@ -34338,7 +34510,10 @@
       "extranjero"
     ],
     "hitos": "Dejó la Compañía de Jesús por las intendencias. Aplica en Cataluña la Nueva Planta de la hacienda y desde 1717 levanta en Cádiz la Marina: astilleros, guardias marinas y la Casa de la Contratación. Preparó las expediciones de Cerdeña y Sicilia; cayó Alberoni y él siguió contando barcos.",
-    "apodos": [],
+    "apodos": [
+      "don José Patiño",
+      "el Intendente"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Delgado, sobrio, ojos cansados de leer",
@@ -34361,7 +34536,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19",
         "Wikipedia (es y en), «José Patiño Rosales», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Residencia en Cádiz en junio de 1722: inferida de su cargo. Ministro universal desde 1726: futuro."
     },
     "prompt": "José Patiño, Intendant General of the Spanish Navy, 56-year-old man, June 1722, naval office in Cádiz. Lean, austere, intelligent face, tired reading eyes, clean shaven, simple short grey wig. Plain dark blue coat without embroidery, ink-stained fingers, ship plans and account books on a long table. Behind him a bright window with masts and a hull under construction, hard Atlantic light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, sash, rich embroidery, smiling, fat, admiral uniform with epaulettes, steamship",
@@ -34580,7 +34760,10 @@
       "extranjero"
     ],
     "hitos": "Teniente general enviado a Madrid en 1720. Negocia la reconciliación y firma las bodas de 1721, que Saint-Simon llega a lucir con más criados y más dinero. Los dos embajadores se detestaron tres meses bajo el mismo protocolo.",
-    "apodos": [],
+    "apodos": [
+      "Monsieur de Maulévrier",
+      "el embajador de Francia"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Tosco, envarado, mal vestido para su rango",
@@ -34603,7 +34786,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (hostil)",
         "Wikipedia (fr), «Jean-Baptiste Louis Andrault de Langeron», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Casi todo el retrato procede de Saint-Simon, su enemigo declarado. Mariscal de Francia en 1745: futuro."
     },
     "prompt": "Marquis de Maulévrier-Langeron, French ambassador in Madrid, 44-year-old lieutenant general, June 1722. Coarse square soldier's face, heavy jaw, suspicious eyes, clean shaven, slightly neglected powdered Regency wig. Good French court coat in dull red and gold that fits badly, Golden Fleece on a red ribbon at the neck, smallsword. He grips a sealed dispatch in an embassy room with half-empty shelves, dusty summer light. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, elegant, charming smile, blue sash, armor, Spanish black costume",
@@ -34812,7 +35000,9 @@
       "extranjero"
     ],
     "hitos": "Hijo del mariscal de Berwick y nieto de Jacobo II. Su padre le cede Liria y Jérica y lo hace español por matrimonio con la heredera de Veragua. En la guerra de 1719 sirvió a Felipe V mientras su padre mandaba el ejército de enfrente. Habla media docena de lenguas y se aburre en todas.",
-    "apodos": [],
+    "apodos": [
+      "el duque de Liria"
+    ],
     "apelaciones": [
       {
         "fecha": "1696–1716",
@@ -34850,7 +35040,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19 (amigo y guía en Madrid)",
         "Wikipedia (en), «James FitzJames Stuart, 2nd Duke of Berwick», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Embajador en Rusia desde 1727: futuro. Hereda el título de Berwick en 1734."
     },
     "prompt": "James Fitz-James Stuart, Duke of Liria, 25-year-old Jacobite nobleman in Spanish service, June 1722, Madrid. Slim, elegant, fair Stuart complexion, long face, amused intelligent hazel eyes, clean shaven, light powdered Regency wig tied back. Sea-green silk coat with silver embroidery, fine lace, Golden Fleece on a red ribbon at the neck. Bored and witty, leaning at a balcony during a court reception, letters half hidden in his cuff. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, middle-aged, stern, armor, kilt, tartan, blue garter sash, beard",
@@ -35078,7 +35273,10 @@
       "extranjero"
     ],
     "hitos": "Gobernó España trece años desde la alcoba de María Luisa de Saboya. En diciembre de 1714 salió a recibir en Jadraque a la nueva reina, que la puso en un coche de noche, en plena nevada y en traje de corte, camino de Francia. Hoy hace los honores en Roma a otro rey sin trono.",
-    "apodos": [],
+    "apodos": [
+      "la princesse des Ursins",
+      "la princesa de los Ursinos"
+    ],
     "apelaciones": [
       {
         "fecha": "1675–1698",
@@ -35116,7 +35314,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), passim (amigo suyo)",
         "Wikipedia (fr y en), «Princesse des Ursins», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Datos familiares y fechas citados de memoria, sin cotejar; algunas fuentes dan 1641 o 1642. Saint-Simon fue amigo suyo. Muere en Roma el 05/12/1722: futuro."
     },
     "prompt": "Princesse des Ursins, Marie-Anne de La Trémoille, 80-year-old French noblewoman, June 1722, palace apartment in Rome at the exiled Stuart court. Upright slender old woman, fine wrinkled face, clear blue eyes still seductive and commanding, white hair dressed low under black lace. Dark violet silk gown of an older cut, pearls, light rouge, one gloved hand on an armchair. Roman dusk through tall shutters, an unopened letter with a Spanish seal on the table. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, young, pouf hairstyle, sad victim, crown, nun habit, glamour makeup",
@@ -35326,7 +35529,9 @@
       "extranjero"
     ],
     "hitos": "Letrado andaluz, antiguo embajador en La Haya. Gobierna el Consejo de Castilla desde 1716: es la primera voz de la justicia y de la policía del reino. Por su cargo corre las cortinillas del coche y no devuelve visitas.",
-    "apodos": [],
+    "apodos": [
+      "el señor Gobernador"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Alto, de buena figura",
@@ -35349,7 +35554,12 @@
         "Saint-Simon, Mémoires (ed. Chéruel), t. 18 y 19",
         "Wikipedia (es), «Luis de Mirabal y Espínola», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Fechas tomadas de Wikipedia como punto de partida; la ficha de la Real Academia de la Historia no se pudo cotejar. Saint-Simon lo llama ya marqués; el título se fecha el 31/10/1722, así que aquí no lo lleva. Deja el cargo en 1724: futuro."
     },
     "prompt": "Luis de Mirabal, Governor of the Council of Castile, 64-year-old Spanish magistrate, June 1722, Madrid. Tall, good figure, gentle grave face, grey moustache-free clean-shaven features, own grey hair to the collar. Black Spanish judge's gown, stiff white golilla collar, black cap in hand, silver inkstand and legal bundles tied with red tape. Dark panelled council chamber, single high window. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, powdered French wig, embroidery, sash, English judge wig, ruff, beard",
@@ -35553,7 +35763,10 @@
       "extranjero"
     ],
     "hitos": "Hidalgo de Groninga que llega a Madrid en 1715 como embajador de las Provincias Unidas y decide quedarse. Ha cambiado de religión más de una vez. Se arrimó a Alberoni; caído el cardenal, ofrece a la Reina fábricas, tratados y flotas que describe como si ya existieran.",
-    "apodos": [],
+    "apodos": [
+      "el barón de Ripperdá",
+      "el Holandés"
+    ],
     "apelaciones": [],
     "innatos": {
       "aspecto": "Rubio, vistoso, gestos amplios",
@@ -35575,7 +35788,12 @@
       "fuentes": [
         "Wikipedia (en), «John William, Baron Ripperda», como punto de partida"
       ],
-      "valores": {},
+      "valores": {
+        "apodos": {
+          "conf": "probable",
+          "nota": "Añadidos como tratamiento de uso en la corte, según título o cargo; no son sobrenombres documentados en una fuente concreta"
+        }
+      },
       "nota": "Otras fuentes dan 1680. Su actividad exacta en 1721–1722 no está verificada. Tratado de Viena, ducado y caída (1725–1726): futuro."
     },
     "prompt": "Baron Ripperda, Dutch adventurer in Spanish service, 38-year-old man, June 1722, Madrid. Fair northern complexion, blond eyebrows, bright too-confident blue eyes, clean shaven, fashionable blond powdered wig. Showy peach and gold silk coat a little overdone for his rank, rings, expansive gesture over samples of cloth and a grand unfinished project plan. Convincing salesman's smile, warm candlelight. Photorealistic period film still, 35mm, shallow depth of field, natural skin texture, Rigaud-like dignity without pose --ar 4:5 --style raw --no oil painting, painted texture, canvas, modern clothing, text, watermark, frame, extra fingers, sash, Order insignia, humble, old, turban, Moorish costume, beard",
